@@ -1,0 +1,207 @@
+{
+ "id": "language-designer",
+ "prompt": "Name a programming language designer",
+ "subtitle": "Who designed the language, not who only implemented it",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "Alan Kay": "accepted:Alan Kay",
+  "Anders Hejlsberg": "accepted:Anders Hejlsberg",
+  "Bjarne": "accepted:Bjarne Stroustrup",
+  "Bjarne Stroustrup": "accepted:Bjarne Stroustrup",
+  "Brendan Eich": "accepted:Brendan Eich",
+  "Chris Lattner": "accepted:Chris Lattner",
+  "Dennis Ritchie": "accepted:Dennis Ritchie",
+  "Eich": "accepted:Brendan Eich",
+  "Gosling": "accepted:James Gosling",
+  "Grace Hopper": "accepted:Grace Hopper",
+  "Graydon Hoare": "accepted:Graydon Hoare",
+  "Guido": "accepted:Guido van Rossum",
+  "Guido van Rossum": "accepted:Guido van Rossum",
+  "Hejlsberg": "accepted:Anders Hejlsberg",
+  "James Gosling": "accepted:James Gosling",
+  "John Backus": "accepted:John Backus",
+  "John McCarthy": "accepted:John McCarthy",
+  "Jose Valim": "accepted:José Valim",
+  "Ken Thompson": "accepted:Ken Thompson",
+  "Kristen Nygaard": "accepted:Kristen Nygaard",
+  "Larry Wall": "accepted:Larry Wall",
+  "Martin Odersky": "accepted:Martin Odersky",
+  "Matz": "accepted:Yukihiro Matsumoto",
+  "Niklaus Wirth": "accepted:Niklaus Wirth",
+  "Rasmus Lerdorf": "accepted:Rasmus Lerdorf",
+  "Rich Hickey": "accepted:Rich Hickey",
+  "Ritchie": "accepted:Dennis Ritchie",
+  "Rob Pike": "accepted:Rob Pike",
+  "Simon Peyton Jones": "accepted:Simon Peyton Jones",
+  "Stroustrup": "accepted:Bjarne Stroustrup",
+  "Thompson": "accepted:Ken Thompson",
+  "Van Rossum": "accepted:Guido van Rossum",
+  "Wirth": "accepted:Niklaus Wirth",
+  "Yukihiro Matsumoto": "accepted:Yukihiro Matsumoto"
+ },
+ "rows": [
+  {
+   "guess": "Ada Lovelace",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Theorists with no language",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "Alan Turing",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Theorists with no language",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "COBOL",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Language names, paradigms or books",
+   "jev": 0.07,
+   "cost": 0
+  },
+  {
+   "guess": "Google",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.13,
+   "cost": 0
+  },
+  {
+   "guess": "IBM",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.15,
+   "cost": 0
+  },
+  {
+   "guess": "JetBrains",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.13,
+   "cost": 0
+  },
+  {
+   "guess": "Larry Wall's Perl",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The answer is the designer by name",
+   "jev": 0.87,
+   "cost": 1
+  },
+  {
+   "guess": "Linus Torvalds",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Language implementers or compiler authors not credited with the design",
+   "jev": 1.32,
+   "cost": 1
+  },
+  {
+   "guess": "Microsoft",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.08,
+   "cost": 0
+  }
+ ]
+}

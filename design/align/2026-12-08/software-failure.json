@@ -1,0 +1,1336 @@
+{
+ "id": "software-failure",
+ "prompt": "Name a software failure",
+ "subtitle": "A named incident or disaster, not outages or general bug types",
+ "has_spec": true,
+ "probes": 97,
+ "accepted": {
+  "1202 alarm": "accepted:Apollo 1202 alarm",
+  "Ariane 5": "accepted:Ariane 5 Flight 501",
+  "Boeing 737 MAX": "accepted:Boeing 737 MAX",
+  "Boeing 737 MAX MCAS": "accepted:Boeing 737 MAX MCAS",
+  "Cloudbleed": "accepted:Cloudbleed",
+  "Dirty COW": "accepted:Dirty COW",
+  "HealthCare.gov": "accepted:HealthCare.gov",
+  "Heartbleed": "accepted:Heartbleed",
+  "Heartbleed bug": "accepted:Heartbleed",
+  "Knight Capital": "accepted:Knight Capital",
+  "Log4Shell": "accepted:Log4Shell",
+  "Mariner 1": "accepted:Mariner 1",
+  "Mars Climate Orbiter": "accepted:Mars Climate Orbiter",
+  "Meltdown": "accepted:Meltdown",
+  "Millennium bug": "accepted:Y2K bug",
+  "Pentium FDIV bug": "accepted:Pentium FDIV bug",
+  "Pentium bug": "accepted:Pentium FDIV bug",
+  "Shellshock": "accepted:Shellshock",
+  "Spectre": "accepted:Spectre",
+  "Therac-25": "accepted:Therac-25",
+  "Toyota unintended acceleration": "accepted:Toyota unintended acceleration",
+  "Y2K": "accepted:Y2K bug",
+  "Y2K bug": "accepted:Y2K bug",
+  "npm left-pad incident": "accepted:npm left-pad incident",
+  "the Y2K bug": "accepted:Y2K bug"
+ },
+ "rows": [
+  {
+   "guess": "AT&T 1990",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named incidents: software-caused accidents and losses with a documented story",
+   "jev": 1.7,
+   "cost": 1
+  },
+  {
+   "guess": "AWS S3 outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "cloud provider outages",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "Apollo 11 1202 alarm",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "error codes or exception class names",
+   "jev": 1.61,
+   "cost": 1
+  },
+  {
+   "guess": "Ariane",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Each answer should be a specific failure",
+   "jev": 1.73,
+   "cost": 1
+  },
+  {
+   "guess": "Ariane 5 explosion",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named incidents: software-caused accidents and losses",
+   "jev": 1.81,
+   "cost": 1
+  },
+  {
+   "guess": "BSOD",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Each answer should be a specific failure",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "Blaster worm",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 1.18,
+   "cost": 1
+  },
+  {
+   "guess": "CrowdStrike",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Service outages and IT outages with no separate named failure",
+   "jev": 1.37,
+   "cost": 2
+  },
+  {
+   "guess": "CrowdStrike outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IT outages with no separate named failure",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "Cyberpunk 2077 launch",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Service outages and IT outages with no separate named failure",
+   "jev": 1.38,
+   "cost": 1
+  },
+  {
+   "guess": "DAO hack",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 1.58,
+   "cost": 1
+  },
+  {
+   "guess": "Denver airport baggage system",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named incidents: software-caused accidents and losses with a documented story",
+   "jev": 1.71,
+   "cost": 1
+  },
+  {
+   "guess": "Denver baggage",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named incidents: software-caused accidents and losses with a documented story",
+   "jev": 1.69,
+   "cost": 1
+  },
+  {
+   "guess": "Equifax breach",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 0.97,
+   "cost": 1
+  },
+  {
+   "guess": "Ethereum DAO hack",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 1.66,
+   "cost": 1
+  },
+  {
+   "guess": "Excel 65536 rows",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Each answer should be a specific failure that people refer to by name",
+   "jev": 0.54,
+   "cost": 1
+  },
+  {
+   "guess": "Facebook outage 2021",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Service outages and IT outages with no separate named failure",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "GTA online glitch",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Unnamed one-off bugs",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "Gangnam Style Excel bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "bugs found in a codebase without a documented story",
+   "jev": 0.9,
+   "cost": 1
+  },
+  {
+   "guess": "GitLab database deletion",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "IT outages with no separate named failure",
+   "jev": 1.29,
+   "cost": 1
+  },
+  {
+   "guess": "Google Cloud outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "cloud provider outages",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Hackers Dragonfly",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "fictional failures from films or games",
+   "jev": 0.32,
+   "cost": 1
+  },
+  {
+   "guess": "Healthcare.gov crash",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Service outages and IT outages with no separate named failure",
+   "jev": 0.84,
+   "cost": 1
+  },
+  {
+   "guess": "ILOVEYOU",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 1.83,
+   "cost": 1
+  },
+  {
+   "guess": "Intel FDIV",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named defects",
+   "jev": 0.53,
+   "cost": 1
+  },
+  {
+   "guess": "Java Y2038",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.79,
+   "cost": 1
+  },
+  {
+   "guess": "Knight Capital glitch",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Knight Capital's 2012 trading loss",
+   "jev": 1.85,
+   "cost": 1
+  },
+  {
+   "guess": "Log4j",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Named vulnerabilities that became a failure with a documented story",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "Lost Arrow",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Each answer should be a specific failure that people refer to by name",
+   "jev": 0.99,
+   "cost": 1
+  },
+  {
+   "guess": "Mac OS 9 crash",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Unnamed one-off bugs",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "Millennium Falcon bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "fictional failures from films or games",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "Morris worm",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 1.71,
+   "cost": 2
+  },
+  {
+   "guess": "NASA Mars Polar Lander",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named incidents: software-caused accidents and losses with a documented story",
+   "jev": 1.53,
+   "cost": 1
+  },
+  {
+   "guess": "NPE",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general, such as off-by-one, null pointer",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "No Man's Sky launch",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Service outages and IT outages with no separate named failure",
+   "jev": 1.57,
+   "cost": 1
+  },
+  {
+   "guess": "Northeast blackout",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Failures of historical or current systems, in any domain",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "Patriot missile",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Each answer should be a specific failure",
+   "jev": 1.84,
+   "cost": 2
+  },
+  {
+   "guess": "Patriot missile failure",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named computing errors",
+   "jev": 1.89,
+   "cost": 1
+  },
+  {
+   "guess": "Pentium FDIV",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named defects",
+   "jev": 0.73,
+   "cost": 1
+  },
+  {
+   "guess": "Post Office Horizon",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Failures of historical or current systems, in any domain",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "SQL injection",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Sasser",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 1.07,
+   "cost": 1
+  },
+  {
+   "guess": "Sega Saturn",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Each answer should be a specific failure",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Segmentation fault",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Sony rootkit",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "Spectre bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a hardware flaw that software exposed",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "Stuxnet",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 0.54,
+   "cost": 2
+  },
+  {
+   "guess": "Therac",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a named accident",
+   "jev": 1.83,
+   "cost": 1
+  },
+  {
+   "guess": "WannaCry",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 1.41,
+   "cost": 1
+  },
+  {
+   "guess": "Windows ME",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Each answer should be a specific failure",
+   "jev": 0.87,
+   "cost": 1
+  },
+  {
+   "guess": "Windows Millennium",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Each answer should be a specific failure",
+   "jev": 0.99,
+   "cost": 1
+  },
+  {
+   "guess": "Windows Vista",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Each answer should be a specific failure",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "Windows update",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Each answer should be a specific failure",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "Windows update bricked PCs",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Unnamed one-off bugs",
+   "jev": 0.48,
+   "cost": 1
+  },
+  {
+   "guess": "Y2038",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a named defect",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "Y2K38",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a named defect",
+   "jev": 1.28,
+   "cost": 1
+  },
+  {
+   "guess": "Zune leap year",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "has its own name or a well-known story",
+   "jev": 1.49,
+   "cost": 1
+  },
+  {
+   "guess": "blue screen of death",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "error codes or exception class names",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "buffer overflow",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "core dump",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "deadlock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "infinite loop",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "kernel panic",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "left-pad",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "has its own name or a well-known story",
+   "jev": 1.61,
+   "cost": 1
+  },
+  {
+   "guess": "memory leak",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "null pointer exception",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "error codes or exception class names",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "off-by-one error",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "race condition",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "segfault",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "stack overflow",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bug types in general",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "the 2038 problem",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a named defect",
+   "jev": 1.57,
+   "cost": 1
+  },
+  {
+   "guess": "the Morris worm",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Security attacks and breaches as such",
+   "jev": 1.6,
+   "cost": 1
+  }
+ ]
+}

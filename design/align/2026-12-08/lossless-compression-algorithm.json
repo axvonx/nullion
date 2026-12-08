@@ -1,0 +1,257 @@
+{
+ "id": "lossless-compression-algorithm",
+ "prompt": "Name a lossless compression algorithm",
+ "subtitle": "The method itself, not a tool or file format like gzip or PNG",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "ALAC": "accepted:Apple Lossless Audio Codec",
+  "Arithmetic coding": "accepted:arithmetic coding",
+  "Brotli": "accepted:Brotli",
+  "DEFLATE": "accepted:DEFLATE",
+  "FLAC": "accepted:FLAC",
+  "Huffman": "accepted:Huffman coding",
+  "JPEG-LS": "accepted:JPEG-LS",
+  "LZ4": "accepted:LZ4",
+  "LZ77": "accepted:LZ77",
+  "LZ78": "accepted:LZ78",
+  "LZMA": "accepted:LZMA",
+  "LZO": "accepted:LZO",
+  "LZW": "accepted:LZW",
+  "Lempel-Ziv": "accepted:Lempel-Ziv",
+  "PPM": "accepted:PPM",
+  "RLE": "accepted:run-length encoding",
+  "Run-length encoding": "accepted:run-length encoding",
+  "Snappy": "accepted:Snappy",
+  "Zstandard": "accepted:Zstandard",
+  "bzip2": "accepted:bzip2",
+  "huffman coding": "accepted:Huffman coding",
+  "zstd": "accepted:Zstandard"
+ },
+ "rows": [
+  {
+   "guess": "7z",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Programs named by their command: gzip, bzip2, xz, zstd, 7z, zip",
+   "jev": 0.18,
+   "cost": 2
+  },
+  {
+   "guess": "GIF",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not the program or file format that carries it",
+   "jev": 0.27,
+   "cost": 0
+  },
+  {
+   "guess": "LZ77 and LZ78",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "dictionary coders: LZ77, LZ78",
+   "jev": 1.8,
+   "cost": 0
+  },
+  {
+   "guess": "LZ77/LZSS",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "dictionary coders: LZ77, LZ78, LZSS",
+   "jev": 1.96,
+   "cost": 0
+  },
+  {
+   "guess": "PNG",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not the program or file format that carries it",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "WebP lossless",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "lossless WebP",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "burrows-wheeler",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "bare Burrows-Wheeler transform",
+   "jev": 1.67,
+   "cost": 1
+  },
+  {
+   "guess": "compress",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Programs named by their command",
+   "jev": 0.57,
+   "cost": 0
+  },
+  {
+   "guess": "gzip",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Programs named by their command: gzip",
+   "jev": 0.13,
+   "cost": 2
+  },
+  {
+   "guess": "rar",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Archive and container formats",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "xz",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Programs named by their command: gzip, bzip2, xz",
+   "jev": 0.53,
+   "cost": 1
+  },
+  {
+   "guess": "zip",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Archive and container formats: tar, ZIP",
+   "jev": 0.3,
+   "cost": 2
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "id": "home-computer-1980s",
+ "prompt": "Name a home computer from the 1980s",
+ "subtitle": "Home micros first sold 1980-89, not consoles or the IBM PC",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "Acorn Electron": "accepted:Acorn Electron",
+  "Amiga": "accepted:Amiga",
+  "Amiga 500": "accepted:Amiga 500",
+  "Amstrad CPC": "accepted:Amstrad CPC",
+  "Amstrad CPC 464": "accepted:Amstrad CPC",
+  "Apple II": "accepted:Apple II",
+  "Apple IIe": "accepted:Apple II",
+  "Apple Macintosh": "accepted:Apple Macintosh 128K",
+  "Atari 800": "accepted:Atari 800",
+  "Atari 800XL": "accepted:Atari 800",
+  "Atari ST": "accepted:Atari ST",
+  "BBC Micro": "accepted:BBC Micro",
+  "C64": "accepted:Commodore 64",
+  "CPC": "accepted:Amstrad CPC",
+  "Coleco Adam": "accepted:Coleco Adam",
+  "Commodore 64": "accepted:Commodore 64",
+  "Commodore Amiga": "accepted:Amiga",
+  "Commodore Plus/4": "accepted:Commodore Plus/4",
+  "Commodore Vic-20": "accepted:VIC-20",
+  "Dragon 32": "accepted:Dragon 32",
+  "IBM PCjr": "accepted:IBM PCjr",
+  "MSX": "accepted:MSX",
+  "Macintosh": "accepted:Apple Macintosh 128K",
+  "Macintosh 128K": "accepted:Apple Macintosh 128K",
+  "Sharp X68000": "accepted:Sharp X68000",
+  "Sinclair ZX Spectrum": "accepted:ZX Spectrum",
+  "Sinclair ZX81": "accepted:Sinclair ZX81",
+  "Spectrum": "accepted:ZX Spectrum",
+  "TI-99/4A": "accepted:TI-99/4A",
+  "Tandy 1000": "accepted:Tandy 1000",
+  "VIC-20": "accepted:VIC-20",
+  "ZX Spectrum": "accepted:ZX Spectrum"
+ },
+ "rows": [
+  {
+   "guess": "Commodore 8-bit computers",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Brand names and companies",
+   "jev": 1.27,
+   "cost": 0
+  },
+  {
+   "guess": "IBM PC",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "home-oriented business machines",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "Mac",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Apple Macintosh 128K",
+   "jev": 1.55,
+   "cost": 1
+  },
+  {
+   "guess": "PC XT",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "home-oriented business machines",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "TRS-80",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Tandy TRS-80 Color Computer",
+   "jev": 1.54,
+   "cost": 1
+  },
+  {
+   "guess": "Tandy TRS-80 Color Computer",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "TRS-80 Color Computer",
+   "jev": 1.78,
+   "cost": 1
+  },
+  {
+   "guess": "Timex Sinclair",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Timex Sinclair 1000",
+   "jev": 1.87,
+   "cost": 0
+  },
+  {
+   "guess": "apple mac se",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named machines and product lines as sold in the 1980s",
+   "jev": 0.85,
+   "cost": 1
+  },
+  {
+   "guess": "apple se",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named machines and product lines as sold in the 1980s",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "mac se",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named machines and product lines as sold in the 1980s",
+   "jev": 1.14,
+   "cost": 1
+  }
+ ]
+}

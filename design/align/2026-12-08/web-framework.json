@@ -1,0 +1,98 @@
+{
+ "id": "web-framework",
+ "prompt": "Name a web framework",
+ "subtitle": "Frameworks for building web apps, not CSS kits or CMSs",
+ "has_spec": false,
+ "probes": 36,
+ "accepted": {
+  "ASP.NET": "accepted:ASP.NET",
+  "Angular": "accepted:Angular",
+  "Astro": "accepted:Astro",
+  "Backbone": "accepted:Backbone.js",
+  "Bootstrap": "accepted:Bootstrap",
+  "CodeIgniter": "accepted:CodeIgniter",
+  "Django": "accepted:Django",
+  "Echo": "accepted:Echo",
+  "Express": "accepted:Express",
+  "Express.js": "accepted:Express",
+  "FastAPI": "accepted:FastAPI",
+  "Flask": "accepted:Flask",
+  "Gin": "accepted:Gin",
+  "Koa": "accepted:Koa",
+  "Laravel": "accepted:Laravel",
+  "Meteor": "accepted:Meteor",
+  "NestJS": "accepted:Nest.js",
+  "Next.js": "accepted:Next.js",
+  "Nuxt": "accepted:Nuxt",
+  "Phoenix": "accepted:Phoenix",
+  "Rails": "accepted:Ruby on Rails",
+  "React": "accepted:React",
+  "Remix": "accepted:Remix",
+  "Ruby on Rails": "accepted:Ruby on Rails",
+  "Sinatra": "accepted:Sinatra",
+  "Spring": "accepted:Spring",
+  "Spring Boot": "accepted:Spring Boot",
+  "Svelte": "accepted:Svelte",
+  "Svelte Kit": "accepted:SvelteKit",
+  "SvelteKit": "accepted:SvelteKit",
+  "Symfony": "accepted:Symfony",
+  "Vue": "accepted:Vue.js",
+  "Vue.js": "accepted:Vue.js"
+ },
+ "rows": [
+  {
+   "guess": "Ember",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "for building web applications",
+   "jev": 1.71,
+   "cost": 1
+  },
+  {
+   "guess": "Node",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named software framework",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "jQuery",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "for building web applications",
+   "jev": 0.52,
+   "cost": 1
+  }
+ ]
+}

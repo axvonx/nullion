@@ -1,0 +1,139 @@
+{
+ "id": "bus-standard",
+ "prompt": "Name a computer bus or peripheral interface standard",
+ "subtitle": "Internal buses and external ports, old or new",
+ "has_spec": false,
+ "probes": 41,
+ "accepted": {
+  "AGP": "accepted:AGP",
+  "ATA": "accepted:ATA",
+  "CAN bus": "accepted:CAN bus",
+  "Centronics": "accepted:Centronics",
+  "DVI": "accepted:DVI",
+  "DisplayPort": "accepted:DisplayPort",
+  "FireWire": "accepted:FireWire",
+  "Firewire 800": "accepted:FireWire",
+  "GPIB": "accepted:GPIB",
+  "HDMI": "accepted:HDMI",
+  "I2C": "accepted:I2C",
+  "IDE": "accepted:ATA",
+  "IEEE 1394": "accepted:FireWire",
+  "ISA": "accepted:ISA",
+  "Lightning": "accepted:Lightning",
+  "M.2": "accepted:M.2",
+  "MIDI": "accepted:MIDI",
+  "NVMe": "accepted:NVMe",
+  "PCI": "accepted:PCI",
+  "PCI Express": "accepted:PCIe",
+  "PCIe": "accepted:PCIe",
+  "PS/2": "accepted:PS/2",
+  "Parallel port": "accepted:Parallel port",
+  "RS-232": "accepted:RS-232",
+  "SATA": "accepted:SATA",
+  "SCSI": "accepted:SCSI",
+  "SPI": "accepted:SPI",
+  "Thunderbolt": "accepted:Thunderbolt",
+  "Thunderbolt 4": "accepted:Thunderbolt",
+  "UART": "accepted:UART",
+  "USB": "accepted:USB",
+  "USB 3.0": "accepted:USB",
+  "USB-C": "accepted:USB",
+  "USB4": "accepted:USB4",
+  "VGA": "accepted:VGA",
+  "eSATA": "accepted:eSATA"
+ },
+ "rows": [
+  {
+   "guess": "Bluetooth",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "peripheral interface",
+   "jev": 1.75,
+   "cost": 2
+  },
+  {
+   "guess": "Ethernet",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "computer system bus",
+   "jev": 1.3,
+   "cost": 2
+  },
+  {
+   "guess": "Serial",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named standard",
+   "jev": 0.87,
+   "cost": 1
+  },
+  {
+   "guess": "Wi-Fi",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "peripheral interface",
+   "jev": 1.15,
+   "cost": 1
+  },
+  {
+   "guess": "parallel",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named standard",
+   "jev": 0.79,
+   "cost": 0
+  }
+ ]
+}

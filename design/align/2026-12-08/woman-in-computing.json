@@ -1,0 +1,271 @@
+{
+ "id": "woman-in-computing",
+ "prompt": "Name a woman in computing",
+ "subtitle": "Real women classed in computing on Wikipedia, not just tech figures",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Ada Lovelace": "accepted:Ada Lovelace",
+  "Adele Goldberg": "accepted:Adele Goldberg",
+  "Anita Borg": "accepted:Anita Borg",
+  "Barbara Liskov": "accepted:Barbara Liskov",
+  "Betty Holberton": "accepted:Betty Holberton",
+  "Carol Shaw": "accepted:Carol Shaw",
+  "Dorothy Vaughan": "accepted:Dorothy Vaughan",
+  "Fei-Fei Li": "accepted:Fei-Fei Li",
+  "Frances Allen": "accepted:Frances Allen",
+  "Grace Hopper": "accepted:Grace Hopper",
+  "Ida Rhodes": "accepted:Ida Rhodes",
+  "Jean Bartik": "accepted:Jean Bartik",
+  "Joy Buolamwini": "accepted:Joy Buolamwini",
+  "Kathleen Booth": "accepted:Kathleen Booth",
+  "Lisa Su": "accepted:Lisa Su",
+  "Lois Haibt": "accepted:Lois Haibt",
+  "Lynn Conway": "accepted:Lynn Conway",
+  "Margaret Hamilton": "accepted:Margaret Hamilton",
+  "Marissa Mayer": "accepted:Marissa Mayer",
+  "Radia Perlman": "accepted:Radia Perlman",
+  "Shafi Goldwasser": "accepted:Shafi Goldwasser",
+  "Sister Mary Kenneth Keller": "accepted:Sister Mary Kenneth Keller",
+  "Sophie Wilson": "accepted:Sophie Wilson",
+  "Timnit Gebru": "accepted:Timnit Gebru"
+ },
+ "rows": [
+  {
+   "guess": "Ada",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Ada, the Ada language",
+   "jev": 1.48,
+   "cost": 1
+  },
+  {
+   "guess": "Edith Clarke",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "classifies them outside computing",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "Ginni Rometty",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "classifies them outside computing",
+   "jev": 0.68,
+   "cost": 1
+  },
+  {
+   "guess": "Grace",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Grace Hopper (COBOL)",
+   "jev": 1.23,
+   "cost": 1
+  },
+  {
+   "guess": "Hedy Lamarr",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hedy Lamarr (actress and inventor)",
+   "jev": 1.28,
+   "cost": 2
+  },
+  {
+   "guess": "Joan Clarke",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Her article must place her in computing",
+   "jev": 1.59,
+   "cost": 1
+  },
+  {
+   "guess": "Katherine Johnson",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "mathematician working in computing",
+   "jev": 1.15,
+   "cost": 2
+  },
+  {
+   "guess": "Mary Shelley",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "classifies them outside computing",
+   "jev": 0.81,
+   "cost": 1
+  },
+  {
+   "guess": "Meg Whitman",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "classifies them outside computing",
+   "jev": 0.8,
+   "cost": 1
+  },
+  {
+   "guess": "Roberta Williams",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "designing, programming",
+   "jev": 1.09,
+   "cost": 1
+  },
+  {
+   "guess": "Sheryl Sandberg",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "classifies them outside computing",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "Susan Kare",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Her article must place her in computing, software",
+   "jev": 1.29,
+   "cost": 1
+  },
+  {
+   "guess": "Susan Wojcicki",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "classifies them outside computing",
+   "jev": 0.77,
+   "cost": 1
+  }
+ ]
+}

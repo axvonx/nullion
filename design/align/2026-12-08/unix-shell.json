@@ -1,0 +1,93 @@
+{
+ "id": "unix-shell",
+ "prompt": "Name a Unix shell",
+ "subtitle": "Any era or system, even obscure ones; not terminals or PowerShell",
+ "has_spec": true,
+ "probes": 31,
+ "accepted": {
+  "Bourne Again Shell": "accepted:bash",
+  "Bourne shell": "accepted:sh",
+  "C shell": "accepted:csh",
+  "Korn shell": "accepted:ksh",
+  "PowerShell": "accepted:PowerShell",
+  "Z shell": "accepted:zsh",
+  "ash": "accepted:ash",
+  "bash": "accepted:bash",
+  "bash shell": "accepted:bash",
+  "csh": "accepted:csh",
+  "dash": "accepted:dash",
+  "elvish": "accepted:elvish",
+  "eshell": "accepted:Eshell",
+  "fish": "accepted:fish",
+  "ksh": "accepted:ksh",
+  "mksh": "accepted:mksh",
+  "nu": "accepted:nushell",
+  "nushell": "accepted:nushell",
+  "oil": "accepted:Oils",
+  "pwsh": "accepted:PowerShell",
+  "rc": "accepted:rc",
+  "sh": "accepted:sh",
+  "sh shell": "accepted:sh",
+  "tcsh": "accepted:tcsh",
+  "tcsh shell": "accepted:tcsh",
+  "xonsh": "accepted:xonsh",
+  "zsh": "accepted:zsh",
+  "zsh shell": "accepted:zsh"
+ },
+ "rows": [
+  {
+   "guess": "busybox",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "BusyBox itself, which is one multi-call binary",
+   "jev": 0.54,
+   "cost": 1
+  },
+  {
+   "guess": "cmd",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Windows command interpreters: cmd.exe",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "xsh",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "A name counts when people say it as the shell, by its program name or its project name",
+   "jev": 1.31,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "id": "stream-processing-system",
+ "prompt": "Name a stream processing system",
+ "subtitle": "Data-processing software, not video streaming or a message broker",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Apache Beam": "accepted:Apache Beam",
+  "Apache Flink": "accepted:Apache Flink",
+  "Apache Heron": "accepted:Apache Heron",
+  "Apache Samza": "accepted:Apache Samza",
+  "Apache Storm": "accepted:Apache Storm",
+  "Arroyo": "accepted:Arroyo",
+  "Beam": "accepted:Apache Beam",
+  "Esper": "accepted:Esper",
+  "Flink": "accepted:Apache Flink",
+  "Heron": "accepted:Apache Heron",
+  "Kafka Streams": "accepted:Kafka Streams",
+  "Materialize": "accepted:Materialize",
+  "Pulsar": "accepted:Pulsar Functions",
+  "RisingWave": "accepted:RisingWave",
+  "Samza": "accepted:Apache Samza",
+  "Spark Streaming": "accepted:Spark Structured Streaming",
+  "Spark Structured Streaming": "accepted:Spark Structured Streaming",
+  "Storm": "accepted:Apache Storm",
+  "ksqlDB": "accepted:ksqlDB"
+ },
+ "rows": [
+  {
+   "guess": "AWS Kinesis",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Message brokers and logs alone",
+   "jev": 1.31,
+   "cost": 2
+  },
+  {
+   "guess": "Amazon Kinesis Data Streams",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Kinesis Data Streams",
+   "jev": 0.65,
+   "cost": 0
+  },
+  {
+   "guess": "Apache Kafka",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Message brokers and logs alone",
+   "jev": 0.12,
+   "cost": 2
+  },
+  {
+   "guess": "Apache Pulsar",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Pulsar",
+   "jev": 0.19,
+   "cost": 2
+  },
+  {
+   "guess": "Apache Spark",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Spark Structured Streaming",
+   "jev": 1.62,
+   "cost": 1
+  },
+  {
+   "guess": "Dataflow",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the Dataflow model",
+   "jev": 1.19,
+   "cost": 2
+  },
+  {
+   "guess": "Flink SQL",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Query languages as such",
+   "jev": 1.08,
+   "cost": 1
+  },
+  {
+   "guess": "Google Dataflow",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Google Cloud Dataflow",
+   "jev": 1.9,
+   "cost": 2
+  },
+  {
+   "guess": "Kafka",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Message brokers and logs alone",
+   "jev": 0.09,
+   "cost": 2
+  },
+  {
+   "guess": "Kinesis",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Message brokers and logs alone",
+   "jev": 1.0,
+   "cost": 2
+  },
+  {
+   "guess": "NATS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "NATS",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "RabbitMQ",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "RabbitMQ",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Redpanda",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Message brokers and logs alone",
+   "jev": 0.3,
+   "cost": 2
+  }
+ ]
+}

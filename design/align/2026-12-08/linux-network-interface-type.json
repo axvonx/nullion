@@ -1,0 +1,254 @@
+{
+ "id": "linux-network-interface-type",
+ "prompt": "Name a Linux network interface type",
+ "subtitle": "The kind of link (as in ip link add), not names like eth0 or wg0",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "bond": "accepted:bond",
+  "bridge": "accepted:bridge",
+  "dummy": "accepted:dummy",
+  "ethernet": "accepted:Ethernet",
+  "geneve": "accepted:geneve",
+  "gre": "accepted:gre",
+  "infiniband": "accepted:IPoIB",
+  "ipip": "accepted:ipip",
+  "ipvlan": "accepted:ipvlan",
+  "loopback": "accepted:loopback",
+  "macvlan": "accepted:macvlan",
+  "sit": "accepted:sit",
+  "tap": "accepted:tap",
+  "team": "accepted:team",
+  "tun": "accepted:tun",
+  "veth": "accepted:veth",
+  "vlan": "accepted:VLAN",
+  "vxlan": "accepted:vxlan",
+  "wifi": "accepted:wlan",
+  "wireguard": "accepted:wireguard"
+ },
+ "rows": [
+  {
+   "guess": "bond0",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances: eth0, br0, bond0",
+   "jev": 0.48,
+   "cost": 1
+  },
+  {
+   "guess": "can0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances",
+   "jev": 0.57,
+   "cost": 2
+  },
+  {
+   "guess": "docker0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances: ... docker0",
+   "jev": 0.09,
+   "cost": 2
+  },
+  {
+   "guess": "enp0s3",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances: ... enp3s0",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "eth0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances: eth0",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "ib0",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances",
+   "jev": 0.3,
+   "cost": 1
+  },
+  {
+   "guess": "lo",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "loopback (lo)",
+   "jev": 0.36,
+   "cost": 2
+  },
+  {
+   "guess": "ppp0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances",
+   "jev": 0.25,
+   "cost": 2
+  },
+  {
+   "guess": "usb0",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Buses and hardware standards: PCI, PCIe, USB",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "wg0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances: ... wg0",
+   "jev": 0.07,
+   "cost": 2
+  },
+  {
+   "guess": "wlan0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances: ... wlan0",
+   "jev": 0.09,
+   "cost": 2
+  },
+  {
+   "guess": "wlp2s0",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interface names and instances",
+   "jev": 0.08,
+   "cost": 1
+  }
+ ]
+}

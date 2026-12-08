@@ -1,0 +1,154 @@
+{
+ "id": "linux-system-call",
+ "prompt": "Name a Linux system call",
+ "subtitle": "Kernel syscalls, not C library functions or shell commands",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "accept": "accepted:accept",
+  "bind": "accepted:bind",
+  "brk": "accepted:brk",
+  "chdir": "accepted:chdir",
+  "clone": "accepted:clone",
+  "close": "accepted:close",
+  "connect": "accepted:connect",
+  "dup2": "accepted:dup2",
+  "epoll_wait": "accepted:epoll_wait",
+  "exec": "accepted:execve",
+  "execve": "accepted:execve",
+  "exit": "accepted:_exit",
+  "fork": "accepted:fork",
+  "fstat": "accepted:fstat",
+  "futex": "accepted:futex",
+  "getpid": "accepted:getpid",
+  "getuid": "accepted:getuid",
+  "ioctl": "accepted:ioctl",
+  "kill": "accepted:kill",
+  "listen": "accepted:listen",
+  "lseek": "accepted:lseek",
+  "mkdir": "accepted:mkdir",
+  "mmap": "accepted:mmap",
+  "munmap": "accepted:munmap",
+  "open": "accepted:open",
+  "pipe": "accepted:pipe",
+  "poll": "accepted:poll",
+  "read": "accepted:read",
+  "select": "accepted:select",
+  "socket": "accepted:socket",
+  "stat": "accepted:stat",
+  "wait": "accepted:waitpid",
+  "wait4": "accepted:waitpid",
+  "waitpid": "accepted:waitpid",
+  "write": "accepted:write"
+ },
+ "rows": [
+  {
+   "guess": "mm",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Kernel-internal helpers never exposed to userspace",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "old_mmap",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Retired, deprecated or stubbed calls that remain listed there",
+   "jev": 1.59,
+   "cost": 1
+  },
+  {
+   "guess": "old_munmap",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The call named by its plain name",
+   "jev": 1.56,
+   "cost": 1
+  },
+  {
+   "guess": "page_prot",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Constants, flags, errno values and structs",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "r",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The call named by its plain name",
+   "jev": 0.52,
+   "cost": 1
+  },
+  {
+   "guess": "sys_old_mmap",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not as a kernel-internal symbol",
+   "jev": 1.59,
+   "cost": 1
+  }
+ ]
+}

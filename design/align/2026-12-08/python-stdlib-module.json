@@ -1,0 +1,140 @@
+{
+ "id": "python-stdlib-module",
+ "prompt": "Name a Python standard library module",
+ "subtitle": "Modules that ship with Python, not keywords, functions or add-ons",
+ "has_spec": true,
+ "probes": 78,
+ "accepted": {
+  "abc": "accepted:abc",
+  "argparse": "accepted:argparse",
+  "array": "accepted:array",
+  "asyncio": "accepted:asyncio",
+  "base64": "accepted:base64",
+  "bisect": "accepted:bisect",
+  "cProfile": "accepted:cProfile",
+  "calendar": "accepted:calendar",
+  "codecs": "accepted:codecs",
+  "collections": "accepted:collections",
+  "concurrent": "accepted:concurrent",
+  "configparser": "accepted:configparser",
+  "contextlib": "accepted:contextlib",
+  "copy": "accepted:copy",
+  "csv": "accepted:csv",
+  "ctypes": "accepted:ctypes",
+  "dataclasses": "accepted:dataclasses",
+  "datetime": "accepted:datetime",
+  "decimal": "accepted:decimal",
+  "difflib": "accepted:difflib",
+  "doctest": "accepted:doctest",
+  "email": "accepted:email",
+  "enum": "accepted:enum",
+  "fractions": "accepted:fractions",
+  "functools": "accepted:functools",
+  "gc": "accepted:gc",
+  "getpass": "accepted:getpass",
+  "gettext": "accepted:gettext",
+  "glob": "accepted:glob",
+  "hashlib": "accepted:hashlib",
+  "heapq": "accepted:heapq",
+  "http": "accepted:http",
+  "inspect": "accepted:inspect",
+  "itertools": "accepted:itertools",
+  "json": "accepted:json",
+  "locale": "accepted:locale",
+  "logging": "accepted:logging",
+  "math": "accepted:math",
+  "multiprocessing": "accepted:multiprocessing",
+  "operator": "accepted:operator",
+  "os": "accepted:os",
+  "pathlib": "accepted:pathlib",
+  "pdb": "accepted:pdb",
+  "pickle": "accepted:pickle",
+  "platform": "accepted:platform",
+  "pprint": "accepted:pprint",
+  "queue": "accepted:queue",
+  "random": "accepted:random",
+  "re": "accepted:re",
+  "secrets": "accepted:secrets",
+  "select": "accepted:select",
+  "shutil": "accepted:shutil",
+  "signal": "accepted:signal",
+  "socket": "accepted:socket",
+  "sqlite3": "accepted:sqlite3",
+  "ssl": "accepted:ssl",
+  "statistics": "accepted:statistics",
+  "string": "accepted:string",
+  "struct": "accepted:struct",
+  "subprocess": "accepted:subprocess",
+  "sys": "accepted:sys",
+  "tempfile": "accepted:tempfile",
+  "textwrap": "accepted:textwrap",
+  "threading": "accepted:threading",
+  "time": "accepted:time",
+  "timeit": "accepted:timeit",
+  "tkinter": "accepted:tkinter",
+  "turtle": "accepted:turtle",
+  "typing": "accepted:typing",
+  "unittest": "accepted:unittest",
+  "urllib": "accepted:urllib",
+  "uuid": "accepted:uuid",
+  "venv": "accepted:venv",
+  "xml": "accepted:xml",
+  "zipfile": "accepted:zipfile"
+ },
+ "rows": [
+  {
+   "guess": "except",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Python keywords and syntax",
+   "jev": 0.0,
+   "cost": 1
+  },
+  {
+   "guess": "json5",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Third-party packages not shipped with CPython",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "pathlib2",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Third-party packages not shipped with CPython",
+   "jev": 0.13,
+   "cost": 1
+  }
+ ]
+}

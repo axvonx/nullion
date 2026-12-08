@@ -1,0 +1,363 @@
+{
+ "id": "web-server",
+ "prompt": "Name a web server",
+ "subtitle": "Real server software, not dev launchers, hosts or typos",
+ "has_spec": true,
+ "probes": 44,
+ "accepted": {
+  "Apache": "accepted:Apache httpd",
+  "Apache HTTP Server": "accepted:Apache httpd",
+  "Apache Tomcat": "accepted:Apache Tomcat",
+  "Caddy": "accepted:Caddy",
+  "Cherokee": "accepted:Cherokee",
+  "GWS": "accepted:Google Web Server",
+  "Google Web Server": "accepted:Google Web Server",
+  "Gunicorn": "accepted:Gunicorn",
+  "Hiawatha": "accepted:Hiawatha",
+  "IIS": "accepted:IIS",
+  "Jetty": "accepted:Jetty",
+  "Kestrel": "accepted:Kestrel",
+  "Lighttpd": "accepted:lighttpd",
+  "LiteSpeed": "accepted:LiteSpeed Web Server",
+  "Microsoft IIS": "accepted:IIS",
+  "Nginx Unit": "accepted:NGINX Unit",
+  "OpenResty": "accepted:OpenResty",
+  "Puma": "accepted:Puma",
+  "Tomcat": "accepted:Apache Tomcat",
+  "Tornado": "accepted:Tornado",
+  "Traefik": "accepted:Traefik",
+  "Unicorn": "accepted:Unicorn",
+  "Uvicorn": "accepted:Uvicorn",
+  "httpd": "accepted:Apache httpd",
+  "nginx": "accepted:nginx",
+  "uWSGI": "accepted:uWSGI"
+ },
+ "rows": [
+  {
+   "guess": "Django",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Frameworks and libraries that handle HTTP",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Envoy",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Envoy used only as a proxy",
+   "jev": 1.19,
+   "cost": 1
+  },
+  {
+   "guess": "Express",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Frameworks and libraries that handle HTTP",
+   "jev": 0.92,
+   "cost": 2
+  },
+  {
+   "guess": "Flask",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Frameworks and libraries that handle HTTP",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "HAProxy",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Pure load balancers and forward proxies: HAProxy",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "Monkey",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Monkey HTTP Server",
+   "jev": 0.63,
+   "cost": 1
+  },
+  {
+   "guess": "Node.js",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Node's `http` module",
+   "jev": 0.55,
+   "cost": 2
+  },
+  {
+   "guess": "Python http.server",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Dev-only launchers: `python -m http.server`",
+   "jev": 0.85,
+   "cost": 1
+  },
+  {
+   "guess": "WampServer",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not the name of the project that ships it",
+   "jev": 0.11,
+   "cost": 0
+  },
+  {
+   "guess": "XAMPP",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not the name of the project that ships it",
+   "jev": 0.08,
+   "cost": 0
+  },
+  {
+   "guess": "asdkfj",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named program",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "aws",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "CDNs and hosted services",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "axum",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Frameworks and libraries that handle HTTP",
+   "jev": 0.98,
+   "cost": 1
+  },
+  {
+   "guess": "http.server",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Dev-only launchers: `python -m http.server`",
+   "jev": 1.08,
+   "cost": 1
+  },
+  {
+   "guess": "localhost",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Specific instances, hostnames and deployments",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "nign",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A server by its program name",
+   "jev": 0.79,
+   "cost": 1
+  },
+  {
+   "guess": "skdfa",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named program",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "toki",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named program",
+   "jev": 0.42,
+   "cost": 1
+  }
+ ]
+}

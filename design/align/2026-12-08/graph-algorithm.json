@@ -1,0 +1,604 @@
+{
+ "id": "graph-algorithm",
+ "prompt": "Name a graph algorithm",
+ "subtitle": "A named algorithm, not a problem like graph colouring",
+ "has_spec": true,
+ "probes": 64,
+ "accepted": {
+  "A star": "accepted:A* search",
+  "A*": "accepted:A* search",
+  "BFS": "accepted:breadth-first search",
+  "Bellman-Ford": "accepted:Bellman-Ford algorithm",
+  "Bidirectional search": "accepted:bidirectional search",
+  "Boruvka": "accepted:Borůvka's algorithm",
+  "Borůvka": "accepted:Borůvka's algorithm",
+  "Christofides": "accepted:Christofides algorithm",
+  "DFS": "accepted:depth-first search",
+  "Dijkstra": "accepted:Dijkstra's algorithm",
+  "Dijkstra's": "accepted:Dijkstra's algorithm",
+  "Dinic": "accepted:Dinic's algorithm",
+  "Edmonds-Karp": "accepted:Edmonds-Karp algorithm",
+  "Fleury": "accepted:Fleury's algorithm",
+  "Floyd-Warshall": "accepted:Floyd-Warshall algorithm",
+  "Ford-Fulkerson": "accepted:Ford-Fulkerson algorithm",
+  "Hierholzer": "accepted:Hierholzer's algorithm",
+  "Hopcroft-Karp": "accepted:Hopcroft-Karp algorithm",
+  "Hungarian": "accepted:Hungarian algorithm",
+  "Hungarian algorithm": "accepted:Hungarian algorithm",
+  "Johnson's": "accepted:Johnson's algorithm",
+  "Johnson's algorithm": "accepted:Johnson's algorithm",
+  "Kahn's": "accepted:Kahn's algorithm",
+  "Kahn's algorithm": "accepted:Kahn's algorithm",
+  "Kosaraju": "accepted:Kosaraju's algorithm",
+  "Kruskal": "accepted:Kruskal's algorithm",
+  "PageRank": "accepted:PageRank",
+  "Prim": "accepted:Prim's algorithm",
+  "Prim's": "accepted:Prim's algorithm",
+  "Tarjan": "accepted:Tarjan's strongly connected components algorithm",
+  "Topological sort": "accepted:topological sort",
+  "breadth first search": "accepted:breadth-first search",
+  "depth first search": "accepted:depth-first search"
+ },
+ "rows": [
+  {
+   "guess": "3-sat",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "whose input is a graph",
+   "jev": 0.0,
+   "cost": 1
+  },
+  {
+   "guess": "All-pairs shortest paths",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "shortest paths",
+   "jev": 0.22,
+   "cost": 0
+  },
+  {
+   "guess": "Ant colony optimization",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose purpose is to compute a graph property, a path",
+   "jev": 1.09,
+   "cost": 0
+  },
+  {
+   "guess": "Cone algorithm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the algorithm's name (by its author",
+   "jev": 0.33,
+   "cost": 0
+  },
+  {
+   "guess": "Connect & Follow",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the algorithm's name (by its author",
+   "jev": 0.18,
+   "cost": 0
+  },
+  {
+   "guess": "Connected components",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "compute a graph property",
+   "jev": 0.34,
+   "cost": 0
+  },
+  {
+   "guess": "Cuts",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the algorithm's name",
+   "jev": 0.14,
+   "cost": 0
+  },
+  {
+   "guess": "D-adjacent",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the algorithm's name",
+   "jev": 0.04,
+   "cost": 0
+  },
+  {
+   "guess": "D-tree",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the algorithm's name",
+   "jev": 0.17,
+   "cost": 0
+  },
+  {
+   "guess": "Hamiltonian path",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hamiltonian cycle",
+   "jev": 0.07,
+   "cost": 0
+  },
+  {
+   "guess": "In-order traversal",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "whose purpose is to compute a graph property, a path, a tree, a flow or a matching",
+   "jev": 0.99,
+   "cost": 0
+  },
+  {
+   "guess": "Maximum flow",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a flow",
+   "jev": 0.27,
+   "cost": 0
+  },
+  {
+   "guess": "Maximum flow problem",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the algorithm's name",
+   "jev": 0.06,
+   "cost": 0
+  },
+  {
+   "guess": "Minimum Spanning Tree",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "spanning trees",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "Network flow",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a flow",
+   "jev": 0.29,
+   "cost": 0
+  },
+  {
+   "guess": "Reachability",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "traversal and reachability",
+   "jev": 0.09,
+   "cost": 0
+  },
+  {
+   "guess": "Shortest Path",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "shortest paths",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "Strongly connected components",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Tarjan's strongly connected components algorithm",
+   "jev": 0.43,
+   "cost": 0
+  },
+  {
+   "guess": "Transitive closure",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "compute a graph property",
+   "jev": 0.36,
+   "cost": 0
+  },
+  {
+   "guess": "Traveling salesman problem",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the travelling salesman problem",
+   "jev": 0.03,
+   "cost": 0
+  },
+  {
+   "guess": "Travelling salesman problem",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the travelling salesman problem",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "Union-Find",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Named data structures on their own",
+   "jev": 1.55,
+   "cost": 1
+  },
+  {
+   "guess": "Vertex coloring",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "graph colouring",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "Vertex cover",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Graph models and problems without a named algorithm",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "Viterbi search",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose purpose is to compute a graph property, a path",
+   "jev": 1.19,
+   "cost": 0
+  },
+  {
+   "guess": "Yen's k-shortest",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Algorithms named after a person",
+   "jev": 1.74,
+   "cost": 1
+  },
+  {
+   "guess": "bipartite matching",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "matchings",
+   "jev": 0.19,
+   "cost": 0
+  },
+  {
+   "guess": "graph coloring",
+   "from": [
+    "playtest",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "graph colouring",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "hard split",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the algorithm's name",
+   "jev": 0.16,
+   "cost": 0
+  },
+  {
+   "guess": "random walk",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the algorithm's name",
+   "jev": 1.59,
+   "cost": 0
+  },
+  {
+   "guess": "spanning tree",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "spanning trees",
+   "jev": 0.17,
+   "cost": 0
+  }
+ ]
+}

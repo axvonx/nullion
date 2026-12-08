@@ -1,0 +1,255 @@
+{
+ "id": "refactoring",
+ "prompt": "Name a refactoring",
+ "subtitle": "A named behaviour-preserving change, not a smell, pattern or tool",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Change Signature": "accepted:rename method",
+  "Consolidate Duplicate Conditional Fragments": "accepted:slide statements",
+  "Decompose Conditional": "accepted:decompose conditional",
+  "Encapsulate Field": "accepted:encapsulate field",
+  "Extract Class": "accepted:extract class",
+  "Extract Function": "accepted:extract method",
+  "Extract Method": "accepted:extract method",
+  "Extract Variable": "accepted:extract variable",
+  "Extract interface": "accepted:extract interface",
+  "Guard clause": "accepted:replace nested conditional with guard clauses",
+  "Inline Method": "accepted:inline method",
+  "Inline Variable": "accepted:inline variable",
+  "Inline class": "accepted:inline class",
+  "Introduce Null Object": "accepted:introduce null object",
+  "Introduce Parameter Object": "accepted:introduce parameter object",
+  "Move Function": "accepted:move method",
+  "Move Method": "accepted:move method",
+  "Pull Up Method": "accepted:pull up method",
+  "Push Down Method": "accepted:push down method",
+  "Remove Dead Code": "accepted:remove dead code",
+  "Rename": "accepted:rename method",
+  "Rename Variable": "accepted:rename variable",
+  "Replace Conditional with Polymorphism": "accepted:replace conditional with polymorphism",
+  "Replace Nested Conditional with Guard Clauses": "accepted:replace nested conditional with guard clauses",
+  "Replace Temp with Query": "accepted:replace temp with query",
+  "Split Loop": "accepted:split loop"
+ },
+ "rows": [
+  {
+   "guess": "DRY",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the name people use for the change",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Dead code elimination",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Refactoring names that are established terms",
+   "jev": 1.39,
+   "cost": 1
+  },
+  {
+   "guess": "Dependency injection",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "Replace Magic Number with Constant",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named refactorings from Fowler's catalogue and its editions",
+   "jev": 1.78,
+   "cost": 2
+  },
+  {
+   "guess": "Simplify Conditional",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 1.72,
+   "cost": 2
+  },
+  {
+   "guess": "Wrap method",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 1.45,
+   "cost": 1
+  },
+  {
+   "guess": "beep",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "f",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 0.37,
+   "cost": 1
+  },
+  {
+   "guess": "modular",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "modularization",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 0.92,
+   "cost": 1
+  },
+  {
+   "guess": "rope",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tools and products",
+   "jev": 1.21,
+   "cost": 1
+  },
+  {
+   "guess": "unspaghetti",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 0.26,
+   "cost": 1
+  }
+ ]
+}

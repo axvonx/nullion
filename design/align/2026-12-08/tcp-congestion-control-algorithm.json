@@ -1,0 +1,149 @@
+{
+ "id": "tcp-congestion-control-algorithm",
+ "prompt": "Name a TCP congestion control algorithm",
+ "subtitle": "Rules for the sender's window, not queue managers like CAKE",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "AIMD": "accepted:additive increase/multiplicative decrease",
+  "BBR": "accepted:BBR",
+  "BBRv2": "accepted:BBRv2",
+  "BBRv3": "accepted:BBRv3",
+  "BIC": "accepted:TCP BIC",
+  "CTCP": "accepted:Compound TCP",
+  "Compound TCP": "accepted:Compound TCP",
+  "Cubic": "accepted:CUBIC",
+  "DCTCP": "accepted:DCTCP",
+  "Fast TCP": "accepted:FAST TCP",
+  "H-TCP": "accepted:H-TCP",
+  "HTCP": "accepted:H-TCP",
+  "Hybla": "accepted:Hybla",
+  "Illinois": "accepted:Illinois",
+  "LEDBAT": "accepted:LEDBAT",
+  "NewReno": "accepted:NewReno",
+  "Prague": "accepted:TCP Prague",
+  "Reno": "accepted:Reno",
+  "Sprout": "accepted:Sprout",
+  "TCP BBR": "accepted:BBR",
+  "TCP Cubic": "accepted:CUBIC",
+  "TCP NewReno": "accepted:NewReno",
+  "TCP Tahoe": "accepted:TCP Tahoe",
+  "TCP Westwood": "accepted:TCP Westwood",
+  "Tahoe": "accepted:TCP Tahoe",
+  "Vegas": "accepted:TCP Vegas",
+  "Veno": "accepted:Veno",
+  "Westwood": "accepted:TCP Westwood",
+  "Westwood+": "accepted:TCP Westwood+",
+  "Yeah": "accepted:YeAH"
+ },
+ "rows": [
+  {
+   "guess": "Fast Retransmit/Fast Recovery",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Loss detection and recovery mechanisms",
+   "jev": 1.68,
+   "cost": 0
+  },
+  {
+   "guess": "HighSpeed",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "HighSpeed TCP",
+   "jev": 1.76,
+   "cost": 1
+  },
+  {
+   "guess": "Reno TCP",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Reno",
+   "jev": 1.91,
+   "cost": 1
+  },
+  {
+   "guess": "Scalable",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Scalable TCP",
+   "jev": 1.35,
+   "cost": 1
+  },
+  {
+   "guess": "TCP Congestion Control (RFC 5681)",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "it may be the Linux module, the RFC or the research-paper title",
+   "jev": 0.88,
+   "cost": 0
+  },
+  {
+   "guess": "Vegas TCP",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "TCP Vegas",
+   "jev": 1.93,
+   "cost": 1
+  }
+ ]
+}

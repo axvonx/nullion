@@ -1,0 +1,257 @@
+{
+ "id": "removable-storage",
+ "prompt": "Name an optical disc or removable storage format",
+ "subtitle": "Discs and disks, not flash drives, memory cards or tape",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "3.5 inch floppy": "corrected:3.5-inch floppy disk",
+  "3.5-inch floppy": "corrected:3.5-inch floppy disk",
+  "BD": "accepted:Blu-ray",
+  "Blu-ray": "accepted:Blu-ray",
+  "CD": "accepted:compact disc",
+  "CD-R": "accepted:CD-R",
+  "CD-ROM": "accepted:CD-ROM",
+  "CD-RW": "accepted:CD-RW",
+  "DVD": "accepted:DVD",
+  "DVD+R": "accepted:DVD+R",
+  "DVD-R": "accepted:DVD-R",
+  "DVD-RAM": "accepted:DVD-RAM",
+  "HD DVD": "accepted:HD DVD",
+  "Jaz disk": "accepted:Jaz",
+  "LS-120": "accepted:SuperDisk",
+  "Laserdisc": "accepted:LaserDisc",
+  "MiniDisc": "accepted:MiniDisc",
+  "SuperDisk": "accepted:SuperDisk",
+  "UMD": "accepted:Universal Media Disc",
+  "VCD": "accepted:Video CD",
+  "Zip disk": "accepted:Zip",
+  "floppy": "accepted:floppy disk",
+  "floppy disk": "accepted:floppy disk"
+ },
+ "rows": [
+  {
+   "guess": "5.25 inch floppy",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "5.25-inch floppy disks",
+   "jev": 1.76,
+   "cost": 1
+  },
+  {
+   "guess": "CompactFlash",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SD and CompactFlash cards",
+   "jev": 0.08,
+   "cost": 2
+  },
+  {
+   "guess": "Double-sided disk",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named as a standard, product line or format",
+   "jev": 1.14,
+   "cost": 0
+  },
+  {
+   "guess": "External SSD",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SSDs",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Jaz drive",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not the drive that reads it",
+   "jev": 0.56,
+   "cost": 1
+  },
+  {
+   "guess": "LTO",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "DAT, LTO",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Magnetic tape",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Magnetic tape",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "SD card",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SD and CompactFlash cards",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "USB flash drive",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "USB flash drives",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "memory stick",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Memory Stick",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "microSD",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SD and CompactFlash cards",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "thumb drive",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "USB flash drives",
+   "jev": 0.02,
+   "cost": 2
+  }
+ ]
+}

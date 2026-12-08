@@ -1,0 +1,359 @@
+{
+ "id": "display-technology",
+ "prompt": "Name a display technology",
+ "subtitle": "How the image is made, not resolution, size or connector",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "AMOLED": "accepted:OLED",
+  "CRT": "accepted:cathode ray tube",
+  "DLP": "accepted:Digital light processing",
+  "E-ink": "accepted:E Ink",
+  "IPS": "accepted:in-plane switching",
+  "LCD": "accepted:liquid-crystal display",
+  "LCoS": "accepted:liquid crystal on silicon",
+  "LED": "accepted:LED",
+  "MicroLED": "accepted:MicroLED",
+  "Mini LED": "accepted:Mini-LED",
+  "Mini-LED": "accepted:Mini-LED",
+  "Nixie tube": "accepted:Nixie tube",
+  "OLED": "accepted:OLED",
+  "Plasma": "accepted:plasma display",
+  "QD-OLED": "accepted:QD-OLED",
+  "QLED": "accepted:QLED",
+  "TFT": "accepted:TFT LCD",
+  "TN": "accepted:twisted nematic field effect",
+  "VA": "accepted:VA",
+  "VFD": "accepted:vacuum fluorescent display",
+  "e-paper": "accepted:E Ink",
+  "holographic display": "accepted:holographic display"
+ },
+ "rows": [
+  {
+   "guess": "4K",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Resolutions and pixel densities: 4K",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "7-segment display",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Character-only displays such as Nixie, VFD",
+   "jev": 1.73,
+   "cost": 2
+  },
+  {
+   "guess": "DVI",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards: HDMI, DisplayPort, DVI",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "DisplayPort",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards: HDMI, DisplayPort",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "HDMI",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards: HDMI",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "HDR",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sync, refresh and colour features: G-Sync",
+   "jev": 0.48,
+   "cost": 1
+  },
+  {
+   "guess": "HUD",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Finished products: monitors, TVs, projectors",
+   "jev": 1.15,
+   "cost": 1
+  },
+  {
+   "guess": "Monitor",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products: monitors, TVs",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "Projector",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products: monitors, TVs, projectors",
+   "jev": 1.5,
+   "cost": 1
+  },
+  {
+   "guess": "Resistive touchscreen",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Touch sensing: capacitive and resistive touchscreens",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "Retina",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Resolutions and pixel densities: 4K, 1080p, VGA resolution, Retina",
+   "jev": 0.3,
+   "cost": 2
+  },
+  {
+   "guess": "TN panel",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "transmissive liquid crystal: LCD, TN",
+   "jev": 1.68,
+   "cost": 1
+  },
+  {
+   "guess": "Thin-film transistor",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "transmissive liquid crystal: LCD, TN, IPS, VA, TFT-LCD",
+   "jev": 0.9,
+   "cost": 0
+  },
+  {
+   "guess": "Touchscreen",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Touch sensing: capacitive and resistive touchscreens are input technologies",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "VA panel",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "transmissive liquid crystal: LCD, TN, IPS, VA",
+   "jev": 1.73,
+   "cost": 1
+  },
+  {
+   "guess": "VGA",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards: HDMI, DisplayPort, DVI, VGA",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "Video projector",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products: monitors, TVs, projectors",
+   "jev": 1.6,
+   "cost": 0
+  },
+  {
+   "guess": "laser projector",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products: monitors, TVs, projectors",
+   "jev": 1.67,
+   "cost": 1
+  }
+ ]
+}

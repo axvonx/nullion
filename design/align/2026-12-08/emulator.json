@@ -1,0 +1,166 @@
+{
+ "id": "emulator",
+ "prompt": "Name an emulator",
+ "subtitle": "Hardware or console emulators, not VMs, dev tools or frontends",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "Bochs": "accepted:Bochs",
+  "Cemu": "accepted:Cemu",
+  "Citra": "accepted:Citra",
+  "DOSBox": "accepted:DOSBox",
+  "DeSmuME": "accepted:DeSmuME",
+  "Dolphin": "accepted:Dolphin",
+  "Dolphin emu": "accepted:Dolphin",
+  "DuckStation": "accepted:DuckStation",
+  "FCEUX": "accepted:FCEUX",
+  "MAME": "accepted:MAME",
+  "Nestopia": "accepted:Nestopia",
+  "PCSX2": "accepted:PCSX2",
+  "PPSSPP": "accepted:PPSSPP",
+  "Project64": "accepted:Project64",
+  "QEMU": "accepted:QEMU",
+  "RPCS3": "accepted:RPCS3",
+  "Ryujinx": "accepted:Ryujinx",
+  "Snes9x": "accepted:Snes9x",
+  "Stella": "accepted:Stella",
+  "VBA": "accepted:VisualBoyAdvance",
+  "VICE": "accepted:VICE",
+  "VisualBoyAdvance": "accepted:VisualBoyAdvance",
+  "Xenia": "accepted:Xenia",
+  "Yuzu": "accepted:Yuzu",
+  "ZSNES": "accepted:ZSNES",
+  "ePSXe": "accepted:EPSXe",
+  "mGBA": "accepted:mGBA"
+ },
+ "rows": [
+  {
+   "guess": "BizHawk",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any hardware or game-console emulator a major distribution packages or that has a Wikipedia article",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "BlueStacks",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not code that only translates instructions or virtualises the host",
+   "jev": 0.9,
+   "cost": 0
+  },
+  {
+   "guess": "RetroArch",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Frontends and launchers: RetroArch",
+   "jev": 0.22,
+   "cost": 2
+  },
+  {
+   "guess": "ScummVM",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Engine reimplementations and source ports: ScummVM",
+   "jev": 0.15,
+   "cost": 2
+  },
+  {
+   "guess": "kytyps5",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "One-off hobby repositories that no distribution packages and that have no Wikipedia article",
+   "jev": 0.63,
+   "cost": 1
+  },
+  {
+   "guess": "kytypsp5",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "One-off hobby repositories that no distribution packages and that have no Wikipedia article",
+   "jev": 0.72,
+   "cost": 1
+  },
+  {
+   "guess": "sharpemu",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "One-off hobby repositories that no distribution packages and that have no Wikipedia article",
+   "jev": 1.43,
+   "cost": 1
+  }
+ ]
+}

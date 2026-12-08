@@ -1,0 +1,315 @@
+{
+ "id": "test-framework",
+ "prompt": "Name a test framework",
+ "subtitle": "Tools that run tests, not browser drivers or API clients",
+ "has_spec": true,
+ "probes": 46,
+ "accepted": {
+  "Ava": "accepted:AVA",
+  "Boost.Test": "accepted:Boost.Test",
+  "Catch2": "accepted:Catch2",
+  "Cucumber": "accepted:Cucumber",
+  "Cypress": "accepted:Cypress",
+  "Espresso": "accepted:Espresso",
+  "Go testing": "accepted:Go testing",
+  "GoogleTest": "accepted:googletest",
+  "Hypothesis": "accepted:Hypothesis",
+  "JUnit": "accepted:JUnit",
+  "JUnit 5": "accepted:JUnit",
+  "Jasmine": "accepted:Jasmine",
+  "Jest": "accepted:Jest",
+  "Karma": "accepted:Karma",
+  "Minitest": "accepted:Minitest",
+  "Mocha": "accepted:Mocha",
+  "NUnit": "accepted:NUnit",
+  "PHPUnit": "accepted:PHPUnit",
+  "Playwright": "accepted:Playwright Test",
+  "QUnit": "accepted:QUnit",
+  "RSpec": "accepted:RSpec",
+  "Robot Framework": "accepted:Robot Framework",
+  "ScalaTest": "accepted:ScalaTest",
+  "Tape": "accepted:tape",
+  "TestNG": "accepted:TestNG",
+  "Vitest": "accepted:Vitest",
+  "XCTest": "accepted:XCTest",
+  "gtest": "accepted:googletest",
+  "pytest": "accepted:pytest",
+  "unittest": "accepted:unittest",
+  "xUnit": "accepted:xUnit"
+ },
+ "rows": [
+  {
+   "guess": "Appium",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Browser drivers, not test frameworks",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "Chai",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Assertion and matcher libraries alone: Chai",
+   "jev": 0.88,
+   "cost": 1
+  },
+  {
+   "guess": "Hamcrest",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Assertion and matcher libraries alone: Hamcrest",
+   "jev": 0.89,
+   "cost": 0
+  },
+  {
+   "guess": "Katalon",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Frameworks that ship their own discovery, execution and reporting",
+   "jev": 0.59,
+   "cost": 1
+  },
+  {
+   "guess": "Mockito",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mocking libraries alone: Mockito",
+   "jev": 0.9,
+   "cost": 0
+  },
+  {
+   "guess": "Postman",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Frameworks whose main job is running tests",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "Puppeteer",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Browser drivers, not test frameworks: Selenium, Puppeteer",
+   "jev": 0.18,
+   "cost": 1
+  },
+  {
+   "guess": "Ruby test",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Count a framework by its project name",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "Selenium",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Browser drivers, not test frameworks: Selenium",
+   "jev": 0.15,
+   "cost": 2
+  },
+  {
+   "guess": "Selenium WebDriver",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Browser drivers, not test frameworks: Selenium",
+   "jev": 0.09,
+   "cost": 0
+  },
+  {
+   "guess": "Tap",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Test protocols and report formats: TAP",
+   "jev": 1.45,
+   "cost": 1
+  },
+  {
+   "guess": "Testify",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Assertion and matcher libraries alone",
+   "jev": 1.5,
+   "cost": 1
+  },
+  {
+   "guess": "gMock",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "gmock on its own",
+   "jev": 1.67,
+   "cost": 0
+  },
+  {
+   "guess": "k6",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Coverage, fuzzing and benchmarking tools",
+   "jev": 0.83,
+   "cost": 1
+  },
+  {
+   "guess": "pytest-cov",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Coverage, fuzzing and benchmarking tools",
+   "jev": 0.77,
+   "cost": 1
+  }
+ ]
+}

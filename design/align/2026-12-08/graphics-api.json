@@ -1,0 +1,237 @@
+{
+ "id": "graphics-api",
+ "prompt": "Name a graphics API",
+ "subtitle": "An API for drawing or GPU compute, not a game engine",
+ "has_spec": false,
+ "probes": 37,
+ "accepted": {
+  "BGFX": "accepted:bgfx",
+  "CUDA": "accepted:CUDA",
+  "Direct2D": "accepted:Direct2D",
+  "Direct3D": "accepted:Direct3D",
+  "Direct3D 11": "accepted:Direct3D",
+  "DirectX": "accepted:Direct3D",
+  "DirectX 12": "accepted:Direct3D",
+  "GDI": "accepted:GDI",
+  "GLES": "accepted:OpenGL ES",
+  "Glide": "accepted:Glide",
+  "Mantle": "accepted:Mantle",
+  "Metal": "accepted:Metal",
+  "OpenCL": "accepted:OpenCL",
+  "OpenGL": "accepted:OpenGL",
+  "OpenGL ES": "accepted:OpenGL ES",
+  "OpenVG": "accepted:OpenVG",
+  "Raylib": "accepted:raylib",
+  "SDL": "accepted:SDL",
+  "SFML": "accepted:SFML",
+  "Skia": "accepted:Skia",
+  "Three.js": "accepted:Three.js",
+  "Vulkan": "accepted:Vulkan",
+  "Vulkan API": "accepted:Vulkan",
+  "WebGL": "accepted:WebGL",
+  "WebGL 2": "accepted:WebGL",
+  "WebGPU": "accepted:WebGPU"
+ },
+ "rows": [
+  {
+   "guess": "Cairo",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "for issuing GPU rendering or compute commands",
+   "jev": 1.79,
+   "cost": 1
+  },
+  {
+   "guess": "DX11",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named programming interface",
+   "jev": 1.92,
+   "cost": 2
+  },
+  {
+   "guess": "DX12",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named programming interface",
+   "jev": 1.97,
+   "cost": 2
+  },
+  {
+   "guess": "DX9",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named programming interface",
+   "jev": 1.67,
+   "cost": 1
+  },
+  {
+   "guess": "GL",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named programming interface",
+   "jev": 1.69,
+   "cost": 1
+  },
+  {
+   "guess": "Mesa",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "named programming interface",
+   "jev": 0.9,
+   "cost": 1
+  },
+  {
+   "guess": "OpenGL 4.6",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "historical or current",
+   "jev": 1.8,
+   "cost": 1
+  },
+  {
+   "guess": "SPIR-V",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "for issuing GPU rendering or compute commands",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "Sokol",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named programming interface",
+   "jev": 1.1,
+   "cost": 1
+  },
+  {
+   "guess": "Wayland",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "for issuing GPU rendering or compute commands",
+   "jev": 0.76,
+   "cost": 1
+  },
+  {
+   "guess": "X11",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "for issuing GPU rendering or compute commands",
+   "jev": 0.97,
+   "cost": 1
+  }
+ ]
+}

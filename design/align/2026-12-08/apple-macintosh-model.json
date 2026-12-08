@@ -1,0 +1,206 @@
+{
+ "id": "apple-macintosh-model",
+ "prompt": "Name an Apple Macintosh model",
+ "subtitle": "Any era, servers too; not Apple I, Apple II or Lisa",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "Mac 128K": "accepted:Macintosh 128K",
+  "Mac Classic": "accepted:Macintosh Classic",
+  "Mac II": "accepted:Macintosh II",
+  "Mac IIci": "accepted:Macintosh IIci",
+  "Mac IIfx": "accepted:Macintosh IIfx",
+  "Mac Plus": "accepted:Macintosh Plus",
+  "Mac Pro": "accepted:Mac Pro",
+  "Mac SE": "accepted:Macintosh SE",
+  "Mac Studio": "accepted:Mac Studio",
+  "Mac mini": "accepted:Mac mini",
+  "MacBook": "accepted:MacBook",
+  "MacBook Air": "accepted:MacBook Air",
+  "MacBook Pro": "accepted:MacBook Pro",
+  "Macintosh 128K": "accepted:Macintosh 128K",
+  "Macintosh Classic": "accepted:Macintosh Classic",
+  "Macintosh Color Classic": "accepted:Macintosh Color Classic",
+  "Macintosh II": "accepted:Macintosh II",
+  "Macintosh LC": "accepted:Macintosh LC",
+  "Macintosh Plus": "accepted:Macintosh Plus",
+  "Macintosh SE": "accepted:Macintosh SE",
+  "Power Mac G4": "accepted:Power Macintosh G4",
+  "Power Mac G5": "accepted:Power Mac G5",
+  "PowerBook 100": "accepted:PowerBook 100",
+  "Quadra 700": "accepted:Quadra 700",
+  "Xserve": "accepted:Xserve",
+  "eMac": "accepted:eMac",
+  "iBook": "accepted:iBook",
+  "iMac": "accepted:iMac",
+  "iMac G3": "accepted:iMac G3",
+  "iMac G4": "accepted:iMac G4",
+  "iMac Pro": "accepted:iMac Pro"
+ },
+ "rows": [
+  {
+   "guess": "Macintosh Performa",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare series names covering several models",
+   "jev": 1.52,
+   "cost": 1
+  },
+  {
+   "guess": "Macintosh Quadra",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare series names covering several models",
+   "jev": 1.67,
+   "cost": 1
+  },
+  {
+   "guess": "PowerBook",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare series names covering several models",
+   "jev": 1.45,
+   "cost": 1
+  },
+  {
+   "guess": "PowerBook G4",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Bare series names covering several models",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "apple 1",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "non-Macintosh Apple computers",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "apple 2",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "non-Macintosh Apple computers",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "apple 3",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "non-Macintosh Apple computers",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "apple i",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "non-Macintosh Apple computers",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "lisa",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "non-Macintosh Apple computers",
+   "jev": 0.03,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "logging-library",
+ "prompt": "Name a logging library",
+ "subtitle": "A library, not syslog, log collectors or analysis tools like Splunk",
+ "has_spec": true,
+ "probes": 31,
+ "accepted": {
+  "Bunyan": "accepted:Bunyan",
+  "Log4J 2": "accepted:log4j",
+  "Logback": "accepted:Logback",
+  "Loguru": "accepted:loguru",
+  "Monolog": "accepted:Monolog",
+  "NLog": "accepted:NLog",
+  "Pino": "accepted:pino",
+  "Python logging": "accepted:Python logging module",
+  "SLF4J": "accepted:SLF4J",
+  "Serilog": "accepted:Serilog",
+  "Winston": "accepted:winston",
+  "Zap": "accepted:zap",
+  "commons-logging": "accepted:Apache Commons Logging",
+  "env_logger": "accepted:env_logger",
+  "glog": "accepted:glog",
+  "jul": "accepted:java.util.logging",
+  "log4cxx": "accepted:log4cxx",
+  "log4j": "accepted:log4j",
+  "log4j2": "accepted:log4j",
+  "log4net": "accepted:log4net",
+  "logging": "accepted:Python logging module",
+  "logrus": "accepted:logrus",
+  "slog": "accepted:slog",
+  "spdlog": "accepted:spdlog",
+  "structlog": "accepted:structlog",
+  "tracing": "accepted:tracing",
+  "zerolog": "accepted:zerolog"
+ },
+ "rows": [
+  {
+   "guess": "NSLog",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Calls and functions",
+   "jev": 1.49,
+   "cost": 0
+  },
+  {
+   "guess": "Timber",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A library by its project name",
+   "jev": 1.68,
+   "cost": 1
+  },
+  {
+   "guess": "morgan",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "record leveled diagnostic messages",
+   "jev": 1.12,
+   "cost": 1
+  },
+  {
+   "guess": "syslog",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "syslog(3)",
+   "jev": 0.05,
+   "cost": 1
+  }
+ ]
+}

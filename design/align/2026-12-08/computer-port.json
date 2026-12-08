@@ -1,0 +1,354 @@
+{
+ "id": "computer-port",
+ "prompt": "Name a computer port or connector",
+ "subtitle": "Physical plugs only; not Ethernet, PCIe or wireless",
+ "has_spec": true,
+ "probes": 48,
+ "accepted": {
+  "Audio jack": "accepted:phone connector",
+  "Barrel connector": "accepted:coaxial power connector",
+  "DVI": "accepted:DVI",
+  "DisplayPort": "accepted:DisplayPort",
+  "Firewire": "accepted:FireWire",
+  "Game port": "accepted:game port",
+  "HDMI": "accepted:HDMI",
+  "Headphone jack": "accepted:phone connector",
+  "IEC C13": "accepted:IEC C13",
+  "Joystick port": "accepted:game port",
+  "Lightning": "accepted:Lightning",
+  "MagSafe": "accepted:MagSafe",
+  "Micro USB": "accepted:Micro-USB",
+  "Mini USB": "accepted:Mini-USB",
+  "Molex": "accepted:Molex connector",
+  "PS/2": "accepted:PS/2",
+  "RCA": "accepted:RCA",
+  "RJ11": "accepted:RJ-11",
+  "RJ45": "accepted:modular connector",
+  "S-Video": "accepted:S-Video",
+  "SATA": "accepted:SATA",
+  "SCSI": "accepted:SCSI connector",
+  "Thunderbolt": "accepted:Thunderbolt",
+  "Toslink": "accepted:TOSLINK",
+  "USB": "accepted:USB",
+  "USB-A": "accepted:USB",
+  "USB-B": "accepted:USB Type-B",
+  "USB-C": "accepted:USB Type-C",
+  "VGA": "accepted:VGA",
+  "barrel jack": "accepted:coaxial power connector",
+  "eSATA": "accepted:eSATA"
+ },
+ "rows": [
+  {
+   "guess": "3.5mm",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "named by their form factor",
+   "jev": 1.87,
+   "cost": 1
+  },
+  {
+   "guess": "3.5mm audio jack",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "3.5 mm TRS jack",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "CGA",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and signalling standards named without a connector",
+   "jev": 1.13,
+   "cost": 0
+  },
+  {
+   "guess": "Composite video",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "composite RCA",
+   "jev": 1.39,
+   "cost": 0
+  },
+  {
+   "guess": "EIA-232",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "RS-232 as a signal standard",
+   "jev": 1.03,
+   "cost": 0
+  },
+  {
+   "guess": "Ethernet",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and signalling standards named without a connector",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "LPT",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance device names",
+   "jev": 1.58,
+   "cost": 1
+  },
+  {
+   "guess": "Line-out",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named by its connector or standard",
+   "jev": 1.55,
+   "cost": 0
+  },
+  {
+   "guess": "NVMe",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and signalling standards named without a connector",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "Optical",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named by its connector or standard",
+   "jev": 0.82,
+   "cost": 1
+  },
+  {
+   "guess": "PCIe",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Internal bus slots and sockets",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "Parallel",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "DB-25 parallel printer port",
+   "jev": 1.55,
+   "cost": 2
+  },
+  {
+   "guess": "Power plug",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Edison plug",
+   "jev": 1.24,
+   "cost": 1
+  },
+  {
+   "guess": "RS-232",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "RS-232 as a signal standard",
+   "jev": 1.0,
+   "cost": 1
+  },
+  {
+   "guess": "S/PDIF",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and signalling standards named without a connector",
+   "jev": 1.41,
+   "cost": 0
+  },
+  {
+   "guess": "SD card slot",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Physical sockets, plugs and connectors",
+   "jev": 1.51,
+   "cost": 1
+  },
+  {
+   "guess": "Serial",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "DB-25 serial",
+   "jev": 1.6,
+   "cost": 2
+  }
+ ]
+}

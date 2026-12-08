@@ -1,0 +1,275 @@
+{
+ "id": "garbage-collection-algorithm",
+ "prompt": "Name a garbage collection algorithm",
+ "subtitle": "A GC scheme or collector, not tuning flags or allocators",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "Baker's algorithm": "accepted:Baker's algorithm",
+  "Boehm GC": "accepted:Boehm GC",
+  "CMS": "accepted:Concurrent Mark Sweep",
+  "Cheney": "accepted:Cheney's algorithm",
+  "Cheney's algorithm": "accepted:Cheney's algorithm",
+  "Concurrent mark sweep": "accepted:Concurrent Mark Sweep",
+  "Copying GC": "accepted:copying garbage collection",
+  "Copying collector": "accepted:copying garbage collection",
+  "Epsilon": "accepted:Epsilon GC",
+  "G1": "accepted:G1",
+  "G1GC": "accepted:G1",
+  "Garbage first": "accepted:G1",
+  "Generational": "accepted:generational garbage collection",
+  "Generational GC": "accepted:generational garbage collection",
+  "Immix": "accepted:Immix",
+  "Incremental GC": "accepted:incremental garbage collection",
+  "LXR": "accepted:LXR",
+  "Mark and compact": "accepted:mark-compact",
+  "Mark and sweep": "accepted:mark-sweep",
+  "Mark sweep": "accepted:mark-sweep",
+  "Mark-and-sweep": "accepted:mark-sweep",
+  "Mark-compact": "accepted:mark-compact",
+  "Parallel GC": "accepted:Parallel GC",
+  "Ref counting": "accepted:reference counting",
+  "Reference counting": "accepted:reference counting",
+  "Semi-space": "accepted:copying garbage collection",
+  "Shenandoah": "accepted:Shenandoah",
+  "Tri-color marking": "accepted:tri-color marking",
+  "ZGC": "accepted:ZGC",
+  "stop and copy": "accepted:copying garbage collection"
+ },
+ "rows": [
+  {
+   "guess": "ARC",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "reference counting",
+   "jev": 1.7,
+   "cost": 1
+  },
+  {
+   "guess": "Boehm",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a named algorithm or collector design",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "Java GC",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "a named algorithm or collector design",
+   "jev": 0.33,
+   "cost": 1
+  },
+  {
+   "guess": "Python GC",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "CPython's refcount with cycle collector",
+   "jev": 0.66,
+   "cost": 1
+  },
+  {
+   "guess": "Refcount",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "reference counting",
+   "jev": 1.61,
+   "cost": 1
+  },
+  {
+   "guess": "Stop-the-world",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic events and phases",
+   "jev": 0.37,
+   "cost": 1
+  },
+  {
+   "guess": "Tracing GC",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "tracing collectors",
+   "jev": 1.73,
+   "cost": 1
+  },
+  {
+   "guess": "compaction",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "a named algorithm or collector design",
+   "jev": 1.09,
+   "cost": 1
+  },
+  {
+   "guess": "concurrent",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "concurrent collectors",
+   "jev": 0.47,
+   "cost": 1
+  },
+  {
+   "guess": "copying",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "copying collectors",
+   "jev": 1.91,
+   "cost": 1
+  },
+  {
+   "guess": "incremental",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "incremental collectors",
+   "jev": 1.12,
+   "cost": 1
+  },
+  {
+   "guess": "regional",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "region-based collectors",
+   "jev": 0.64,
+   "cost": 1
+  },
+  {
+   "guess": "tracing",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "tracing collectors",
+   "jev": 1.12,
+   "cost": 1
+  }
+ ]
+}

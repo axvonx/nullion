@@ -1,0 +1,182 @@
+{
+ "id": "approximate-nearest-neighbor-index",
+ "prompt": "Name an approximate nearest neighbor index",
+ "subtitle": "Index algorithms or libraries, not vector database products",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Annoy": "accepted:Annoy",
+  "Ball tree": "accepted:ball tree",
+  "DiskANN": "accepted:DiskANN",
+  "FAISS": "accepted:FAISS",
+  "FLANN": "accepted:FLANN",
+  "HNSW": "accepted:HNSW",
+  "Hierarchical Navigable Small World": "accepted:HNSW",
+  "IVF": "accepted:IVF",
+  "IVFFlat": "accepted:IVF-Flat",
+  "IVFPQ": "accepted:IVF-PQ",
+  "IVFSQ": "accepted:IVF-SQ",
+  "KD-tree": "accepted:KD-tree",
+  "KGraph": "accepted:KGraph",
+  "LSH": "accepted:LSH",
+  "Locality Sensitive Hashing": "accepted:LSH",
+  "NGT": "accepted:NGT",
+  "NSW": "accepted:NSW",
+  "Product Quantization": "accepted:product quantization",
+  "Random projection tree": "corrected:random projection trees",
+  "SPTAG": "accepted:SPTAG",
+  "ScaNN": "accepted:ScaNN",
+  "VP-tree": "accepted:vp-tree",
+  "Vamana": "accepted:Vamana",
+  "k-d tree": "accepted:KD-tree",
+  "kd tree": "accepted:KD-tree"
+ },
+ "rows": [
+  {
+   "guess": "Elasticsearch",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the published designs, the named algorithms behind them",
+   "jev": 0.65,
+   "cost": 0
+  },
+  {
+   "guess": "HNSWFlat",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "API classes and function names",
+   "jev": 1.19,
+   "cost": 1
+  },
+  {
+   "guess": "Milvus",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Vector database products as products",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "OpenSearch",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the published designs, the named algorithms behind them",
+   "jev": 0.86,
+   "cost": 0
+  },
+  {
+   "guess": "PQ",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "product quantization (PQ)",
+   "jev": 1.75,
+   "cost": 2
+  },
+  {
+   "guess": "Pinecone",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Vector database products as products",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "R-tree",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Exact spatial indexes used exactly, such as B-trees, R-trees",
+   "jev": 1.15,
+   "cost": 1
+  },
+  {
+   "guess": "pgvector",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "systems people call by name when they discuss those designs",
+   "jev": 0.76,
+   "cost": 0
+  }
+ ]
+}

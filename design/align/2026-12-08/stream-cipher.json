@@ -1,0 +1,238 @@
+{
+ "id": "stream-cipher",
+ "prompt": "Name a stream cipher",
+ "subtitle": "A named keystream cipher, not a block cipher or mode like AES-CTR",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "A5/1": "accepted:A5/1",
+  "A5/2": "accepted:A5/2",
+  "ChaCha": "accepted:ChaCha20",
+  "ChaCha20": "accepted:ChaCha20",
+  "ChaCha20-Poly1305": "accepted:ChaCha20",
+  "E0": "accepted:E0",
+  "Grain": "accepted:Grain",
+  "HC-128": "accepted:HC-128",
+  "ISAAC": "accepted:ISAAC",
+  "OTP": "accepted:one-time pad",
+  "One-time pad": "accepted:one-time pad",
+  "Panama": "accepted:Panama",
+  "RC4": "accepted:RC4",
+  "RC4 cipher": "accepted:RC4",
+  "RC4A": "accepted:RC4A",
+  "Rabbit": "accepted:Rabbit",
+  "SEAL": "accepted:SEAL",
+  "SOSEMANUK": "accepted:SOSEMANUK",
+  "Salsa": "accepted:Salsa20",
+  "Salsa20": "accepted:Salsa20",
+  "Snow 3G": "accepted:SNOW 3G",
+  "Spritz": "accepted:Spritz",
+  "Trivium": "accepted:Trivium",
+  "Vernam": "accepted:one-time pad",
+  "Wake": "accepted:WAKE",
+  "XSalsa20": "accepted:XSalsa20",
+  "ZUC": "accepted:ZUC",
+  "one time pad": "accepted:one-time pad"
+ },
+ "rows": [
+  {
+   "guess": "A5",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "LFSR-based telecom and radio ciphers: A5/1, A5/2",
+   "jev": 1.31,
+   "cost": 1
+  },
+  {
+   "guess": "AES in CTR mode",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "modes such as AES-CTR, OFB or CFB",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "AES-CTR",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "modes such as AES-CTR, OFB or CFB",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "AES-CTR mode",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "modes such as AES-CTR, OFB or CFB",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "AES-GCM",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "AEAD constructions and hash functions",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "WEP RC4",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "synchronous software stream ciphers: RC4",
+   "jev": 1.22,
+   "cost": 1
+  },
+  {
+   "guess": "XOR",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Methods rather than named ciphers",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "XOR cipher",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Methods rather than named ciphers",
+   "jev": 0.42,
+   "cost": 1
+  },
+  {
+   "guess": "crc",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named symmetric cipher that encrypts data",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "des",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Block ciphers and their modes: AES, DES",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "stream cipher",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named symmetric cipher that encrypts data",
+   "jev": 0.12,
+   "cost": 1
+  }
+ ]
+}

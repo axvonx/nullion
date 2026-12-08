@@ -1,0 +1,202 @@
+{
+ "id": "compiler",
+ "prompt": "Name a compiler",
+ "subtitle": "Any language, any target; interpreters and linkers don't count",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Babel": "accepted:Babel",
+  "Clang": "accepted:Clang",
+  "Delphi": "accepted:Delphi",
+  "Emscripten": "accepted:Emscripten",
+  "GCC": "accepted:GCC",
+  "GHC": "accepted:GHC",
+  "Go": "accepted:Go",
+  "ICC": "accepted:ICC",
+  "Intel C++": "accepted:ICC",
+  "Java compiler": "accepted:javac",
+  "LLVM": "accepted:LLVM",
+  "MSVC": "accepted:MSVC",
+  "Roslyn": "accepted:Roslyn",
+  "Swift": "accepted:Swift",
+  "TCC": "accepted:TCC",
+  "Turbo C": "accepted:Turbo C",
+  "Visual C++": "accepted:MSVC",
+  "g++": "accepted:g++",
+  "javac": "accepted:javac",
+  "kotlin": "accepted:kotlinc",
+  "mingw": "accepted:MinGW",
+  "ocaml": "accepted:OCaml",
+  "ocamlopt": "accepted:ocamlc",
+  "pypy": "accepted:PyPy",
+  "rustc": "accepted:Rust",
+  "tinycc": "accepted:TCC",
+  "tsc": "accepted:tsc",
+  "zig": "accepted:Zig"
+ },
+ "rows": [
+  {
+   "guess": "Borland",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Answers are the compiler's program or project name",
+   "jev": 0.87,
+   "cost": 2
+  },
+  {
+   "guess": "GNU Assembler",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Assemblers as a class",
+   "jev": 0.15,
+   "cost": 0
+  },
+  {
+   "guess": "Python",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interpreters and REPLs that run code without translating it",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "cc",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Answers are the compiler's program or project name",
+   "jev": 1.73,
+   "cost": 1
+  },
+  {
+   "guess": "esbuild",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "source-to-source translators",
+   "jev": 1.42,
+   "cost": 1
+  },
+  {
+   "guess": "nasm",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Assemblers as a class",
+   "jev": 0.71,
+   "cost": 1
+  },
+  {
+   "guess": "swc",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "source-to-source translators",
+   "jev": 1.39,
+   "cost": 1
+  },
+  {
+   "guess": "v8",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "JIT tiers inside runtimes",
+   "jev": 0.76,
+   "cost": 1
+  },
+  {
+   "guess": "yasm",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Assemblers as a class",
+   "jev": 1.1,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "id": "timekeeping-bug",
+ "prompt": "Name a timekeeping bug",
+ "subtitle": "Date, leap or rollover bugs, not time zones, DST or clock drift",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "2038 bug": "accepted:Year 2038 problem",
+  "Excel 1900 leap year bug": "accepted:Excel 1900 leap year bug",
+  "GPS week rollover": "accepted:GPS week number rollover",
+  "Y10K": "accepted:Year 10,000 problem",
+  "Y2038": "accepted:Year 2038 problem",
+  "Y2038 problem": "accepted:Year 2038 problem",
+  "Y2K": "accepted:Year 2000 problem",
+  "Y2K bug": "accepted:Year 2000 problem",
+  "Year 2038 problem": "accepted:Year 2038 problem",
+  "Zune leap year bug": "accepted:Zune leap-year freeze",
+  "epochalypse": "accepted:Year 2038 problem",
+  "leap second": "accepted:2012 leap second",
+  "leap second bug": "accepted:2012 leap second",
+  "millennium bug": "accepted:Year 2000 problem",
+  "year 2000 bug": "accepted:Year 2000 problem"
+ },
+ "rows": [
+  {
+   "guess": "32-bit time overflow",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Rollover and wraparound problems in counters that represent time",
+   "jev": 1.92,
+   "cost": 1
+  },
+  {
+   "guess": "32-bit timestamp overflow",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Rollover and wraparound problems in counters that represent time",
+   "jev": 1.9,
+   "cost": 1
+  },
+  {
+   "guess": "49.7 day Windows 95 bug",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the Windows NT 49.7-day tick counter",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "DST bug",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "daylight-saving transitions",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "Feb 29 bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "leap years mishandled",
+   "jev": 1.77,
+   "cost": 1
+  },
+  {
+   "guess": "GPS rollover",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "GPS week counters that wrap at 1024 weeks",
+   "jev": 1.77,
+   "cost": 1
+  },
+  {
+   "guess": "Mac 1904 epoch",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named events and named bug families",
+   "jev": 0.84,
+   "cost": 1
+  },
+  {
+   "guess": "NTP bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Generic bug classes with no time-specific name",
+   "jev": 0.3,
+   "cost": 1
+  },
+  {
+   "guess": "NTP drift",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "clock arithmetic drift",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Patriot missile bug",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the 1991 Patriot missile failure at Dhahran",
+   "jev": 1.29,
+   "cost": 1
+  },
+  {
+   "guess": "UTC offset",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Time zones",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Unix epoch overflow",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Y2038 (32-bit time_t)",
+   "jev": 1.74,
+   "cost": 1
+  },
+  {
+   "guess": "clock drift",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "crystal oscillator drift",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "clock skew",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Clock hardware",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "daylight saving bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "daylight-saving rules",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "daylight saving time",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "daylight-saving transitions",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "epoch bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named events and named bug families",
+   "jev": 1.39,
+   "cost": 1
+  },
+  {
+   "guess": "floating point time",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic bug classes with no time-specific name",
+   "jev": 0.37,
+   "cost": 1
+  },
+  {
+   "guess": "iOS 1970 brick bug",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named events and named bug families",
+   "jev": 1.45,
+   "cost": 1
+  },
+  {
+   "guess": "integer overflow time",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Rollover and wraparound problems in counters that represent time",
+   "jev": 1.08,
+   "cost": 1
+  },
+  {
+   "guess": "leap year",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "leap years mishandled",
+   "jev": 0.66,
+   "cost": 0
+  },
+  {
+   "guess": "leap year bug",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the Zune leap-year freeze of 2008",
+   "jev": 1.95,
+   "cost": 2
+  },
+  {
+   "guess": "midnight bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Generic bug classes with no time-specific name",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "off by one time",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "off-by-one",
+   "jev": 0.69,
+   "cost": 1
+  },
+  {
+   "guess": "time overflow",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Rollover and wraparound problems in counters that represent time",
+   "jev": 0.85,
+   "cost": 1
+  },
+  {
+   "guess": "time zone bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Time zones, tzdata errors",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "timezone bug",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Time zones, tzdata errors",
+   "jev": 0.02,
+   "cost": 2
+  }
+ ]
+}

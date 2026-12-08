@@ -1,0 +1,243 @@
+{
+ "id": "defunct-computer-company",
+ "prompt": "Name a computer hardware company that no longer exists",
+ "subtitle": "Makers gone or absorbed; brands still sold today don't count",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "3dfx": "accepted:3dfx Interactive",
+  "Acorn": "accepted:Acorn Computers",
+  "Amstrad": "accepted:Amstrad",
+  "Atari": "accepted:Atari Corporation",
+  "Burroughs": "accepted:Burroughs Corporation",
+  "Commodore": "accepted:Commodore",
+  "Compaq": "accepted:Compaq",
+  "Control Data Corporation": "accepted:Control Data Corporation",
+  "Cray Research": "accepted:Cray",
+  "Cromemco": "accepted:Cromemco",
+  "DEC": "accepted:Digital Equipment Corporation",
+  "Data General": "accepted:Data General",
+  "Digital Equipment Corporation": "accepted:Digital Equipment Corporation",
+  "Hewlett-Packard": "accepted:Hewlett-Packard",
+  "Kaypro": "accepted:Kaypro",
+  "NeXT": "accepted:NeXT",
+  "Osborne": "accepted:Osborne Computer Corporation",
+  "Palm": "accepted:Palm",
+  "SGI": "accepted:Silicon Graphics",
+  "Silicon Graphics": "accepted:Silicon Graphics",
+  "Sinclair": "accepted:Sinclair Research",
+  "Sperry": "accepted:Sperry Corporation",
+  "Sun": "accepted:Sun Microsystems",
+  "Sun Microsystems": "accepted:Sun Microsystems",
+  "Tandem": "accepted:Tandem Computers",
+  "Tandy": "accepted:Tandy Corporation",
+  "Univac": "accepted:UNIVAC",
+  "Wang": "accepted:Wang Laboratories",
+  "Wang Laboratories": "accepted:Wang Laboratories"
+ },
+ "rows": [
+  {
+   "guess": "Amiga",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Amiga Corporation",
+   "jev": 0.72,
+   "cost": 1
+  },
+  {
+   "guess": "Apple Lisa",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products, models and lines",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Gateway",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands a living owner still sells under",
+   "jev": 1.72,
+   "cost": 2
+  },
+  {
+   "guess": "Honeywell",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Companies still trading under their own name",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "IBM Personal Computer Company",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A company that was absorbed and whose name survives only as a division",
+   "jev": 0.76,
+   "cost": 0
+  },
+  {
+   "guess": "Linksys",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands a living owner still sells under",
+   "jev": 0.39,
+   "cost": 0
+  },
+  {
+   "guess": "Packard Bell",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands a living owner still sells under: Gateway, Packard Bell, eMachines",
+   "jev": 1.11,
+   "cost": 2
+  },
+  {
+   "guess": "RadioShack",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Retailers and resellers that sold hardware without making it",
+   "jev": 1.06,
+   "cost": 0
+  },
+  {
+   "guess": "Texas Instruments",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Companies still trading under their own name",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "Xerox",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Companies still trading under their own name",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "eMachines",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands a living owner still sells under: Gateway, Packard Bell, eMachines",
+   "jev": 1.59,
+   "cost": 1
+  }
+ ]
+}

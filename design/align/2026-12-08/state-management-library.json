@@ -1,0 +1,185 @@
+{
+ "id": "state-management-library",
+ "prompt": "Name a state management library",
+ "subtitle": "Front-end app state libraries, not built-in hooks or state machines",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Akita": "accepted:Akita",
+  "Apollo Client": "accepted:Apollo Client",
+  "Bloc": "accepted:BLoC",
+  "Easy Peasy": "accepted:Easy Peasy",
+  "Effector": "accepted:Effector",
+  "Flux": "accepted:Flux",
+  "Hookstate": "accepted:Hookstate",
+  "Jotai": "accepted:Jotai",
+  "MobX": "accepted:MobX",
+  "MobX-State-Tree": "accepted:MobX State Tree",
+  "Nanostores": "accepted:Nanostores",
+  "NgRx": "accepted:NgRx",
+  "Overmind": "accepted:Overmind",
+  "Pinia": "accepted:Pinia",
+  "RTK": "accepted:Redux Toolkit",
+  "React Context": "corrected:react-recontext",
+  "React Query": "accepted:TanStack Query",
+  "React Redux": "accepted:Redux",
+  "Recoil": "accepted:Recoil",
+  "Redux": "accepted:Redux",
+  "Redux Toolkit": "accepted:Redux Toolkit",
+  "Relay": "accepted:Relay",
+  "SWR": "accepted:SWR",
+  "Svelte stores": "accepted:Svelte stores",
+  "TanStack Query": "accepted:TanStack Query",
+  "Valtio": "accepted:Valtio",
+  "Vuex": "accepted:Vuex",
+  "XState": "accepted:XState",
+  "Zustand": "accepted:Zustand"
+ },
+ "rows": [
+  {
+   "guess": "Context API",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Built-in framework APIs and their calls",
+   "jev": 0.36,
+   "cost": 2
+  },
+  {
+   "guess": "Elf",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A library by its package or project name",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "Provider",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Built-in framework APIs and their calls",
+   "jev": 1.22,
+   "cost": 1
+  },
+  {
+   "guess": "Riverpod",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "from any frontend or client-side ecosystem",
+   "jev": 1.24,
+   "cost": 1
+  },
+  {
+   "guess": "Signals",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Atomic and signal stores",
+   "jev": 0.98,
+   "cost": 1
+  },
+  {
+   "guess": "Vue Pinia",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Pinia",
+   "jev": 1.91,
+   "cost": 1
+  },
+  {
+   "guess": "f",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A library by its package or project name",
+   "jev": 0.51,
+   "cost": 1
+  },
+  {
+   "guess": "threeJS",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "holds an app's client-side state",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

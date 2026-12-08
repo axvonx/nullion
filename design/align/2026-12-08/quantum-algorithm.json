@@ -1,0 +1,184 @@
+{
+ "id": "quantum-algorithm",
+ "prompt": "Name a quantum algorithm",
+ "subtitle": "A named quantum computing algorithm, not a protocol or a gate",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "Adiabatic quantum computation": "accepted:Adiabatic quantum computation",
+  "Amplitude amplification": "accepted:amplitude amplification",
+  "Bernstein-Vazirani": "accepted:Bernstein–Vazirani algorithm",
+  "Boson sampling": "accepted:Boson Sampling",
+  "Deutsch Jozsa algorithm": "accepted:Deutsch–Jozsa algorithm",
+  "Deutsch's algorithm": "accepted:Deutsch's algorithm",
+  "Deutsch-Jozsa": "accepted:Deutsch–Jozsa algorithm",
+  "Grover": "accepted:Grover's algorithm",
+  "Grover search": "corrected:Grover's algorithm",
+  "Grover's algorithm": "accepted:Grover's algorithm",
+  "Grover's search": "accepted:Grover's algorithm",
+  "HHL": "accepted:HHL",
+  "HHL algorithm": "accepted:HHL",
+  "QAOA": "accepted:quantum approximate optimization algorithm",
+  "QFT": "accepted:quantum Fourier transform",
+  "QPE": "accepted:quantum phase estimation",
+  "Quantum Fourier Transform": "accepted:quantum Fourier transform",
+  "Quantum approximate optimization": "accepted:quantum approximate optimization algorithm",
+  "Quantum counting": "accepted:quantum counting",
+  "Quantum phase estimation": "accepted:quantum phase estimation",
+  "Quantum walk": "accepted:Quantum walk",
+  "Shor": "accepted:Shor's algorithm",
+  "Shor's algorithm": "accepted:Shor's algorithm",
+  "Shor's factoring": "accepted:Shor's algorithm",
+  "Shor's factoring algorithm": "accepted:Shor's algorithm",
+  "Simon's algorithm": "accepted:Simon's algorithm",
+  "VQE": "accepted:VQE",
+  "Variational Quantum Eigensolver": "accepted:VQE"
+ },
+ "rows": [
+  {
+   "guess": "BB84",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Communication protocols: BB84",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Quantum Monte Carlo",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "for a quantum computer",
+   "jev": 1.06,
+   "cost": 1
+  },
+  {
+   "guess": "Quantum SVM",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named variants with their own paper and name",
+   "jev": 1.24,
+   "cost": 1
+  },
+  {
+   "guess": "Quantum annealing",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Hardware, metrics and software",
+   "jev": 0.98,
+   "cost": 1
+  },
+  {
+   "guess": "Quantum teleportation",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Communication protocols: BB84, E91, quantum teleportation",
+   "jev": 0.11,
+   "cost": 2
+  },
+  {
+   "guess": "Shor's code",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Error-correcting codes: the Shor code",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "Superdense coding",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "superdense coding",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "Surface code",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Error-correcting codes: the Shor code, Steane code, surface code",
+   "jev": 0.14,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "id": "programming-contest",
+ "prompt": "Name a programming contest or online judge (not a national or regional olympiad)",
+ "subtitle": "Worldwide contests and judges, not just algorithm puzzle sites",
+ "has_spec": true,
+ "probes": 44,
+ "accepted": {
+  "ACM ICPC": "accepted:ICPC",
+  "Advent of Code": "accepted:Advent of Code",
+  "Aizu Online Judge": "accepted:Aizu Online Judge",
+  "AtCoder": "accepted:AtCoder",
+  "CF": "accepted:Codeforces",
+  "CodeChef": "accepted:CodeChef",
+  "Codeforces": "accepted:Codeforces",
+  "Coderbyte": "accepted:Coderbyte",
+  "Codewars": "accepted:Codewars",
+  "CodinGame": "accepted:CodinGame",
+  "DMOJ": "accepted:DMOJ",
+  "Exercism": "accepted:Exercism",
+  "Facebook Hacker Cup": "accepted:Meta Hacker Cup",
+  "Google Code Jam": "accepted:Google Code Jam",
+  "HackerEarth": "accepted:HackerEarth",
+  "HackerRank": "accepted:HackerRank",
+  "ICPC": "accepted:ICPC",
+  "ICPC World Finals": "accepted:ICPC",
+  "IOI": "accepted:IOI",
+  "Kattis": "accepted:Kattis",
+  "Kick Start": "accepted:Kick Start",
+  "LeetCode": "accepted:LeetCode",
+  "LightOJ": "accepted:LightOJ",
+  "Meta Hacker Cup": "accepted:Meta Hacker Cup",
+  "Project Euler": "accepted:Project Euler",
+  "Project Euler.net": "accepted:Project Euler",
+  "SPOJ": "accepted:SPOJ",
+  "Sphere Online Judge": "accepted:SPOJ",
+  "Timus": "accepted:Timus",
+  "TopCoder": "accepted:Topcoder",
+  "Topcoder SRM": "accepted:Topcoder",
+  "UVa": "accepted:UVa Online Judge",
+  "UVa Online Judge": "accepted:UVa Online Judge",
+  "Yandex Algorithm": "accepted:Yandex Algorithm",
+  "e-olymp": "accepted:E-Olymp"
+ },
+ "rows": [
+  {
+   "guess": "ABC",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Contests and series, current or defunct",
+   "jev": 1.12,
+   "cost": 1
+  },
+  {
+   "guess": "AOJ",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "online judge/practice platform",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "CSES",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "online judge/practice platform",
+   "jev": 1.84,
+   "cost": 2
+  },
+  {
+   "guess": "Codeforces Round",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Single rounds, problems or editions",
+   "jev": 1.65,
+   "cost": 1
+  },
+  {
+   "guess": "Codeforces.com",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Online judges and practice sites, by site name",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "Google Kick Start",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "company-run contests: Google Code Jam",
+   "jev": 1.87,
+   "cost": 2
+  },
+  {
+   "guess": "Hackerrank contests",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "practice and interview platforms: HackerRank",
+   "jev": 1.75,
+   "cost": 1
+  },
+  {
+   "guess": "TC",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "TCO (TopCoder Open)",
+   "jev": 1.27,
+   "cost": 1
+  },
+  {
+   "guess": "USACO",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "National and regional olympiads",
+   "jev": 0.3,
+   "cost": 2
+  }
+ ]
+}

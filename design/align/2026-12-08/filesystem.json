@@ -1,0 +1,148 @@
+{
+ "id": "filesystem",
+ "prompt": "Name a filesystem",
+ "subtitle": "Disk or in-memory filesystems, not network or distributed ones",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "APFS": "accepted:APFS",
+  "Btrfs": "accepted:Btrfs",
+  "CIFS": "accepted:CIFS",
+  "F2FS": "accepted:F2FS",
+  "FAT": "accepted:FAT32",
+  "FAT16": "accepted:FAT16",
+  "FAT32": "accepted:FAT32",
+  "FFS": "accepted:UFS",
+  "HFS": "accepted:HFS",
+  "HFS+": "accepted:HFS+",
+  "ISO 9660": "accepted:ISO 9660",
+  "JFS": "accepted:JFS",
+  "Lustre": "accepted:Lustre",
+  "NFS": "accepted:NFS",
+  "NTFS": "accepted:NTFS",
+  "ReFS": "accepted:ReFS",
+  "ReiserFS": "accepted:ReiserFS",
+  "SMB": "accepted:CIFS",
+  "UDF": "accepted:UDF",
+  "UFS": "accepted:UFS",
+  "XFS": "accepted:XFS",
+  "ZFS": "accepted:ZFS",
+  "exFAT": "accepted:exFAT",
+  "ext2": "accepted:ext2",
+  "ext3": "accepted:ext3",
+  "ext4": "accepted:ext4",
+  "procfs": "accepted:procfs",
+  "sysfs": "accepted:sysfs",
+  "tmpfs": "accepted:tmpfs"
+ },
+ "rows": [
+  {
+   "guess": "FAT12 / FAT16 / FAT32",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named file system implementation",
+   "jev": 1.93,
+   "cost": 0
+  },
+  {
+   "guess": "Google File System",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Network and distributed filesystems",
+   "jev": 0.04,
+   "cost": 0
+  },
+  {
+   "guess": "HDFS",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Network and distributed filesystems",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "Hadoop Distributed File System",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Network and distributed filesystems",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "ReiserFS / Reiser4",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "ReiserFS",
+   "jev": 1.98,
+   "cost": 0
+  },
+  {
+   "guess": "ext ext2",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Current and historic implementations",
+   "jev": 1.79,
+   "cost": 0
+  }
+ ]
+}

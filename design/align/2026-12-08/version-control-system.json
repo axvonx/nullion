@@ -1,0 +1,237 @@
+{
+ "id": "version-control-system",
+ "prompt": "Name a version control system",
+ "subtitle": "The version control software itself, not sites that host it",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Bazaar": "accepted:Bazaar",
+  "CVS": "accepted:CVS",
+  "Darcs": "accepted:Darcs",
+  "Fossil": "accepted:Fossil",
+  "Git": "accepted:git",
+  "Mercurial": "accepted:Mercurial",
+  "Monotone": "accepted:Monotone",
+  "Perforce": "accepted:Perforce",
+  "Pijul": "accepted:Pijul",
+  "Plastic SCM": "accepted:Unity Version Control",
+  "RCS": "accepted:RCS",
+  "SCCS": "accepted:SCCS",
+  "SVN": "accepted:Subversion",
+  "Sapling": "accepted:Sapling",
+  "Subversion": "accepted:Subversion",
+  "bitkeeper": "accepted:BitKeeper",
+  "bzr": "accepted:Bazaar",
+  "clearcase": "accepted:ClearCase",
+  "jujutsu": "accepted:Jujutsu",
+  "tfvc": "accepted:Team Foundation Version Control",
+  "visual sourcesafe": "accepted:Visual SourceSafe",
+  "vss": "accepted:Visual SourceSafe"
+ },
+ "rows": [
+  {
+   "guess": "Azure DevOps",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosting and review sites and forges",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "Git LFS",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "git-lfs (an extension, not a system)",
+   "jev": 0.47,
+   "cost": 1
+  },
+  {
+   "guess": "GitHub",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosting and review sites and forges",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "GitLab",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosting and review sites and forges",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "Gitea",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosting and review sites and forges",
+   "jev": 0.84,
+   "cost": 0
+  },
+  {
+   "guess": "TFS",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Team Foundation Version Control",
+   "jev": 1.65,
+   "cost": 2
+  },
+  {
+   "guess": "Team Foundation Server",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Team Foundation Version Control",
+   "jev": 1.43,
+   "cost": 2
+  },
+  {
+   "guess": "hg",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named by its program name",
+   "jev": 1.88,
+   "cost": 2
+  },
+  {
+   "guess": "jj",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named by its program name",
+   "jev": 1.04,
+   "cost": 1
+  },
+  {
+   "guess": "p4",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Client commands, subcommands and plumbing",
+   "jev": 1.78,
+   "cost": 2
+  },
+  {
+   "guess": "plastic",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Plastic SCM",
+   "jev": 0.96,
+   "cost": 1
+  }
+ ]
+}

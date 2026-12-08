@@ -1,0 +1,135 @@
+{
+ "id": "3d-model-file-format",
+ "prompt": "Name a 3D model file format",
+ "subtitle": "File formats for 3D data, not programs like Blender",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "3DS": "accepted:3DS",
+  "3ds Max": "accepted:MAX",
+  "3mf": "accepted:3MF",
+  "BLEND": "accepted:BLEND",
+  "C4D": "accepted:C4D",
+  "COLLADA": "accepted:COLLADA",
+  "DAE": "accepted:COLLADA",
+  "DXF": "accepted:DXF",
+  "FBX": "accepted:FBX",
+  "GLB": "accepted:glTF",
+  "IFC": "accepted:IFC",
+  "LWO": "accepted:LWO",
+  "MA": "accepted:MA",
+  "MAX": "accepted:MAX",
+  "MB": "accepted:MB",
+  "OBJ": "accepted:OBJ",
+  "PLY": "accepted:PLY",
+  "STL": "accepted:STL",
+  "STP": "accepted:STEP",
+  "USD": "accepted:USD",
+  "USDZ": "accepted:USD",
+  "VRML": "accepted:VRML",
+  "WRL": "accepted:VRML",
+  "X3D": "accepted:X3D",
+  "abc": "accepted:Alembic",
+  "alembic": "accepted:Alembic",
+  "glTF": "accepted:glTF",
+  "iges": "accepted:IGES",
+  "igs": "accepted:IGES",
+  "object file": "accepted:OFF",
+  "off": "accepted:OFF",
+  "step": "accepted:STEP",
+  "usda": "accepted:USD",
+  "usdc": "accepted:USD"
+ },
+ "rows": [
+  {
+   "guess": "FBX file",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "proprietary exchange: FBX",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "MTL",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "stores 3D geometry, scenes or animation data",
+   "jev": 1.4,
+   "cost": 0
+  },
+  {
+   "guess": "OBJ file",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "mesh and solid geometry: OBJ",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "SketchUp",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "programs (Blender, Maya, 3ds Max, SketchUp)",
+   "jev": 0.56,
+   "cost": 0
+  },
+  {
+   "guess": "Wavefront",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Formats known by file extension or by format name",
+   "jev": 1.25,
+   "cost": 1
+  }
+ ]
+}

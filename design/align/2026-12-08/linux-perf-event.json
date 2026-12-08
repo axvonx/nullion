@@ -1,0 +1,359 @@
+{
+ "id": "linux-perf-event",
+ "prompt": "Name a Linux perf event",
+ "subtitle": "Any event from perf list, not just CPU stats",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "L1-dcache-load-misses": "accepted:L1-dcache-load-misses",
+  "L1-dcache-loads": "accepted:L1-dcache-loads",
+  "LLC-load-misses": "accepted:LLC-load-misses",
+  "LLC-loads": "accepted:LLC-loads",
+  "branch-misses": "accepted:branch-misses",
+  "branches": "accepted:branch-instructions",
+  "cache-misses": "accepted:cache-misses",
+  "cache-references": "accepted:cache-references",
+  "context-switches": "accepted:context-switches",
+  "cpu-clock": "accepted:cpu-clock",
+  "cpu-migrations": "accepted:cpu-migrations",
+  "cycles": "accepted:cycles",
+  "dTLB-load-misses": "accepted:dTLB-load-misses",
+  "iTLB-load-misses": "accepted:iTLB-load-misses",
+  "instructions": "accepted:instructions",
+  "major-faults": "accepted:major-faults",
+  "mem-loads": "accepted:mem-loads",
+  "minor-faults": "accepted:minor-faults",
+  "page-faults": "accepted:page-faults",
+  "sched:sched_switch": "accepted:sched:sched_switch",
+  "stalled-cycles-backend": "accepted:stalled-cycles-backend",
+  "stalled-cycles-frontend": "accepted:stalled-cycles-frontend",
+  "task-clock": "accepted:task-clock"
+ },
+ "rows": [
+  {
+   "guess": "PERF_TYPE_SOFTWARE",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A named event that the Linux perf subsystem counts or traces",
+   "jev": 0.62,
+   "cost": 1
+  },
+  {
+   "guess": "dTLB-loads",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "hardware cache events",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "kprobes",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Probes you define yourself",
+   "jev": 1.02,
+   "cost": 1
+  },
+  {
+   "guess": "mmiotrace",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "ftrace, which are APIs and tools rather than events",
+   "jev": 1.36,
+   "cost": 1
+  },
+  {
+   "guess": "perf",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "perf annotate",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "perf c2c",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "perf list",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "perf mem",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.4,
+   "cost": 1
+  },
+  {
+   "guess": "perf record",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "perf report",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "perf sched",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "perf stat",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "perf top",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "perf trace",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Perf commands and tools",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "sigsegv",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named event that the Linux perf subsystem counts or traces",
+   "jev": 1.17,
+   "cost": 1
+  },
+  {
+   "guess": "syscalls:sys_enter_read",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Tracepoints named as `subsystem:event`",
+   "jev": 1.86,
+   "cost": 2
+  },
+  {
+   "guess": "tracepoints",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tracepoints named as `subsystem:event`",
+   "jev": 1.15,
+   "cost": 1
+  }
+ ]
+}

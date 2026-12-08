@@ -1,0 +1,225 @@
+{
+ "id": "non-cryptographic-hash-function",
+ "prompt": "Name a non-cryptographic hash function",
+ "subtitle": "A specific named function, not a scheme like the division method",
+ "has_spec": true,
+ "probes": 44,
+ "accepted": {
+  "Adler-32": "accepted:Adler-32",
+  "Adler32": "accepted:Adler-32",
+  "Buzhash": "accepted:Buzhash",
+  "CRC": "accepted:CRC32",
+  "CRC-32": "accepted:CRC32",
+  "CRC32": "accepted:CRC32",
+  "CityHash": "accepted:CityHash",
+  "FNV": "accepted:FNV-1a",
+  "FNV-1": "accepted:FNV-1",
+  "FNV-1a": "accepted:FNV-1a",
+  "FarmHash": "accepted:FarmHash",
+  "HighwayHash": "accepted:HighwayHash",
+  "Jenkins hash": "accepted:lookup3",
+  "Lookup3": "accepted:lookup3",
+  "MD5": "accepted:MD5",
+  "MetroHash": "accepted:MetroHash",
+  "Murmur": "accepted:MurmurHash",
+  "Murmur3": "accepted:MurmurHash",
+  "MurmurHash": "accepted:MurmurHash",
+  "MurmurHash3": "accepted:MurmurHash",
+  "Pearson hash": "accepted:Pearson hashing",
+  "Pearson hashing": "accepted:Pearson hashing",
+  "Rabin fingerprint": "accepted:Rabin fingerprint",
+  "Rabin-Karp rolling hash": "accepted:Rabin-Karp rolling hash",
+  "SHA-1": "accepted:SHA-1",
+  "SipHash": "accepted:SipHash",
+  "SpookyHash": "accepted:SpookyHash",
+  "Tabulation hashing": "accepted:tabulation hashing",
+  "Wyhash": "accepted:wyhash",
+  "Zobrist hashing": "accepted:Zobrist hashing",
+  "djb2": "accepted:djb2",
+  "one-at-a-time": "accepted:lookup3",
+  "sdbm": "accepted:sdbm",
+  "xxHash": "accepted:xxHash"
+ },
+ "rows": [
+  {
+   "guess": "BLAKE3",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and digests (SHA-2, SHA-3, BLAKE2, BLAKE3, MD5)",
+   "jev": 0.16,
+   "cost": 0
+  },
+  {
+   "guess": "Fletcher checksum",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the checksum codes (CRC, Adler, Fletcher)",
+   "jev": 1.65,
+   "cost": 1
+  },
+  {
+   "guess": "Knuth multiplicative hash",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "table and hash-map hashes of the 1970s-80s",
+   "jev": 1.23,
+   "cost": 1
+  },
+  {
+   "guess": "SHA",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and digests (SHA-2, SHA-3, BLAKE2, BLAKE3, MD5)",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "SHA-2",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and digests (SHA-2, SHA-3, BLAKE2, BLAKE3, MD5)",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "SHA-512",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and digests (SHA-2, SHA-3, BLAKE2, BLAKE3, MD5)",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "djb2 hash",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "byte-at-a-time table hashes: djb2",
+   "jev": 1.89,
+   "cost": 1
+  },
+  {
+   "guess": "modulo hash",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hash-table data structures and bucket schemes",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "multiplicative hash",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Named designs and their published variants",
+   "jev": 0.68,
+   "cost": 1
+  },
+  {
+   "guess": "xxHash3",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "wide-word fast hashes: xxHash",
+   "jev": 1.79,
+   "cost": 1
+  }
+ ]
+}

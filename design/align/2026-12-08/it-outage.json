@@ -1,0 +1,1275 @@
+{
+ "id": "it-outage",
+ "prompt": "Name a famous IT outage",
+ "subtitle": "One specific incident, not a data breach, blackout or shutdown",
+ "has_spec": true,
+ "probes": 90,
+ "accepted": {
+  "AT&T long distance crash": "accepted:AT&T long-distance crash",
+  "AWS outage": "accepted:2017 AWS S3 outage",
+  "AWS us-east-1": "accepted:2021 AWS us-east-1 outage",
+  "AWS us-east-1 outage": "accepted:2021 AWS us-east-1 outage",
+  "Azure outage": "accepted:2012 Azure leap day outage",
+  "Cloudflare outage": "accepted:Cloudflare outage (2019)",
+  "CrowdStrike": "accepted:CrowdStrike outage",
+  "CrowdStrike outage": "accepted:CrowdStrike outage",
+  "Facebook outage": "accepted:Facebook outage",
+  "Fastly outage": "accepted:Fastly outage",
+  "Google Cloud outage": "accepted:Google Cloud outage (2019)",
+  "Meta outage": "accepted:Facebook outage",
+  "Microsoft Azure outage": "accepted:2012 Azure leap day outage",
+  "Optus outage": "accepted:Optus outage",
+  "PSN outage": "accepted:PlayStation Network outage",
+  "PlayStation Network": "accepted:PlayStation Network outage",
+  "Roblox outage": "accepted:2021 Roblox outage",
+  "Rogers outage": "accepted:2022 Rogers outage",
+  "Slack outage": "accepted:2021 Slack outage",
+  "Teams outage": "corrected:Steam outage",
+  "Twitter fail whale": "accepted:Fail Whale"
+ },
+ "rows": [
+  {
+   "guess": "2038 problem",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "AT&T outage",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 0.93,
+   "cost": 1
+  },
+  {
+   "guess": "AT&T outage 1990",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "1990 AT&T long-distance crash",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "Ariane 5",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down: Ariane 5",
+   "jev": 1.48,
+   "cost": 1
+  },
+  {
+   "guess": "Ariane 5 Flight 501",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down: Ariane 5",
+   "jev": 1.17,
+   "cost": 0
+  },
+  {
+   "guess": "Ariane 5 explosion",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down: Ariane 5",
+   "jev": 1.05,
+   "cost": 1
+  },
+  {
+   "guess": "Atlassian outage",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 1.41,
+   "cost": 2
+  },
+  {
+   "guess": "Azure Front Door outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a cloud, CDN or DNS provider failing",
+   "jev": 1.68,
+   "cost": 1
+  },
+  {
+   "guess": "Blue Screen of Death",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "Boeing 737 MAX software",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "British Airways",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 0.78,
+   "cost": 1
+  },
+  {
+   "guess": "Capital One breach",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data breaches and malware outbreaks remembered for the theft or the spread",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Cloudbleed",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data breaches and malware outbreaks remembered for the theft",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "Cloudflare down",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 1.33,
+   "cost": 1
+  },
+  {
+   "guess": "Dyn DNS attack",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Attacks count when the outage is what people remember",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "Equifax breach",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data breaches and malware outbreaks remembered for the theft",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Facebook BGP",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "2021 Facebook outage (BGP)",
+   "jev": 1.77,
+   "cost": 1
+  },
+  {
+   "guess": "Facebook down 2021",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "2021 Facebook outage",
+   "jev": 0.95,
+   "cost": 1
+  },
+  {
+   "guess": "GitHub outage",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 1.3,
+   "cost": 1
+  },
+  {
+   "guess": "GitLab outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "2017 GitLab database deletion",
+   "jev": 1.39,
+   "cost": 1
+  },
+  {
+   "guess": "Google Gmail outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 1.53,
+   "cost": 1
+  },
+  {
+   "guess": "Healthcare.gov crash",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Healthcare.gov launch (2013)",
+   "jev": 0.82,
+   "cost": 1
+  },
+  {
+   "guess": "Heartbleed",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "ILOVEYOU",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "malware outbreaks remembered for the theft or the spread",
+   "jev": 0.62,
+   "cost": 1
+  },
+  {
+   "guess": "Instagram down",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 1.16,
+   "cost": 1
+  },
+  {
+   "guess": "Kaseya ransomware",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "malware outbreaks remembered for the theft or the spread",
+   "jev": 0.34,
+   "cost": 1
+  },
+  {
+   "guess": "Knight Capital",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down: Knight Capital",
+   "jev": 1.4,
+   "cost": 1
+  },
+  {
+   "guess": "Knight Capital glitch",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down: Knight Capital",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "Leap second outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "a specific, named incident",
+   "jev": 1.49,
+   "cost": 1
+  },
+  {
+   "guess": "Left-pad incident",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "a computer system or online service people rely on went down",
+   "jev": 1.3,
+   "cost": 1
+  },
+  {
+   "guess": "Log4Shell",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "Log4j",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "Mars Climate Orbiter",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.53,
+   "cost": 1
+  },
+  {
+   "guess": "Microsoft 365",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "Microsoft 365 outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 1.17,
+   "cost": 1
+  },
+  {
+   "guess": "Millennium bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.6,
+   "cost": 1
+  },
+  {
+   "guess": "Mirai botnet",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Attacks count when the outage is what people remember",
+   "jev": 1.3,
+   "cost": 1
+  },
+  {
+   "guess": "Morris worm",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "malware outbreaks remembered for the theft or the spread",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "NotPetya",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "malware outbreaks remembered for the theft or the spread",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "OVHcloud fire",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a cloud, CDN or DNS provider failing",
+   "jev": 1.0,
+   "cost": 1
+  },
+  {
+   "guess": "Okta",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "a specific, named incident",
+   "jev": 0.75,
+   "cost": 1
+  },
+  {
+   "guess": "Pentium FDIV bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Pentium FDIV bug",
+   "jev": 0.7,
+   "cost": 1
+  },
+  {
+   "guess": "Pentium bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Pentium FDIV bug",
+   "jev": 0.71,
+   "cost": 1
+  },
+  {
+   "guess": "Reddit outage",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "SolarWinds hack",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data breaches and malware outbreaks",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "Sony PSN hack",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data breaches and malware outbreaks",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "Southwest Airlines",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "2022 Southwest meltdown",
+   "jev": 0.83,
+   "cost": 1
+  },
+  {
+   "guess": "Spotify outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 1.04,
+   "cost": 1
+  },
+  {
+   "guess": "Sun Microsystems outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "a specific, named incident",
+   "jev": 0.56,
+   "cost": 1
+  },
+  {
+   "guess": "Target breach",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data breaches and malware outbreaks",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Telstra outage",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 0.89,
+   "cost": 1
+  },
+  {
+   "guess": "Therac-25",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Therac-25",
+   "jev": 0.33,
+   "cost": 1
+  },
+  {
+   "guess": "Ticketmaster Taylor Swift crash",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a launch or sale melting under its own traffic",
+   "jev": 1.07,
+   "cost": 1
+  },
+  {
+   "guess": "Toyota recall software",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.58,
+   "cost": 1
+  },
+  {
+   "guess": "Twitch outage",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a platform going dark",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "Verizon outage",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 0.77,
+   "cost": 1
+  },
+  {
+   "guess": "WannaCry",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "remembered for the theft or the spread",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "Windows BSOD",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms",
+   "jev": 0.3,
+   "cost": 1
+  },
+  {
+   "guess": "Y2K",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "Y2K bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 0.51,
+   "cost": 1
+  },
+  {
+   "guess": "Yahoo breach",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data breaches and malware outbreaks",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "YouTube down",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a platform going dark",
+   "jev": 0.8,
+   "cost": 1
+  },
+  {
+   "guess": "github",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "only the most famous one also answers to the bare company name",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "github 2019",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 0.85,
+   "cost": 1
+  },
+  {
+   "guess": "instagram",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "only the most famous one also answers to the bare company name",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "microsoft outlook november",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a specific, named incident",
+   "jev": 0.8,
+   "cost": 1
+  },
+  {
+   "guess": "npm left-pad",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software failures that did not take a service down",
+   "jev": 1.33,
+   "cost": 1
+  },
+  {
+   "guess": "outlook",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "outlook 2026",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "where that company had several, the year",
+   "jev": 0.13,
+   "cost": 1
+  }
+ ]
+}

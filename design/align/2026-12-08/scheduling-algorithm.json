@@ -1,0 +1,100 @@
+{
+ "id": "scheduling-algorithm",
+ "prompt": "Name a scheduling algorithm",
+ "subtitle": "Anything deciding what is served next: tasks, disk requests, packets",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "BFS": "accepted:BFS",
+  "C-SCAN": "accepted:C-SCAN",
+  "CFS": "accepted:Completely Fair Scheduler",
+  "Completely Fair Scheduler": "accepted:Completely Fair Scheduler",
+  "EDF": "accepted:Earliest deadline first",
+  "EEVDF": "accepted:EEVDF",
+  "Earliest Deadline First": "accepted:Earliest deadline first",
+  "Elevator algorithm": "accepted:Elevator algorithm",
+  "FCFS": "accepted:First come first served",
+  "FIFO": "accepted:First come first served",
+  "First Come First Serve": "corrected:First come first served",
+  "Gang scheduling": "accepted:Gang scheduling",
+  "HRRN": "accepted:Highest response ratio next",
+  "Highest Response Ratio Next": "accepted:Highest response ratio next",
+  "LOOK": "accepted:LOOK",
+  "Lottery": "accepted:Lottery scheduling",
+  "Lottery scheduling": "accepted:Lottery scheduling",
+  "MLFQ": "accepted:Multilevel feedback queue",
+  "Multilevel Feedback Queue": "accepted:Multilevel feedback queue",
+  "Multilevel Queue": "accepted:Multilevel queue",
+  "O(1) scheduler": "accepted:O(1) scheduler",
+  "Priority": "accepted:Priority scheduling",
+  "Priority scheduling": "accepted:Priority scheduling",
+  "RMS": "accepted:Rate-monotonic scheduling",
+  "Rate Monotonic": "accepted:Rate-monotonic scheduling",
+  "Round Robin": "accepted:Round robin",
+  "Round robin scheduling": "accepted:Round robin",
+  "SCAN": "accepted:Elevator algorithm",
+  "SJF": "accepted:Shortest job first",
+  "SRTF": "accepted:Shortest remaining time first",
+  "Shortest Job First": "accepted:Shortest job first",
+  "Shortest Remaining Time First": "accepted:Shortest remaining time first",
+  "Stride": "accepted:Stride scheduling",
+  "Work stealing": "accepted:Work stealing"
+ },
+ "rows": [
+  {
+   "guess": "LIFO",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic words with no named policy",
+   "jev": 1.59,
+   "cost": 1
+  },
+  {
+   "guess": "Max-min fair share",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "fair-share and research algorithms",
+   "jev": 1.27,
+   "cost": 1
+  },
+  {
+   "guess": "RR",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Common spellings and abbreviations are aliases",
+   "jev": 1.89,
+   "cost": 2
+  }
+ ]
+}

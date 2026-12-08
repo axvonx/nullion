@@ -1,0 +1,166 @@
+{
+ "id": "image-file-format",
+ "prompt": "Name an image file format",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "AI": "accepted:AI",
+  "AVIF": "accepted:AVIF",
+  "BMP": "accepted:BMP",
+  "CR2": "accepted:CR2",
+  "DNG": "accepted:DNG",
+  "EPS": "accepted:EPS",
+  "GIF": "accepted:GIF",
+  "HEIC": "accepted:HEIC",
+  "ICO": "accepted:ICO",
+  "JPEG": "accepted:JPEG",
+  "JPG": "accepted:JPEG",
+  "JXL": "accepted:JPEG XL",
+  "NEF": "accepted:NEF",
+  "PBM": "accepted:PBM",
+  "PCX": "accepted:PCX",
+  "PNG": "accepted:PNG",
+  "PPM": "accepted:PPM",
+  "PSD": "accepted:PSD",
+  "SVG": "accepted:SVG",
+  "TIF": "accepted:TIFF",
+  "TIFF": "accepted:TIFF",
+  "WEBP": "accepted:WebP",
+  "XBM": "accepted:XBM",
+  "bitmap": "accepted:BMP",
+  "jp2": "accepted:JPEG 2000",
+  "tga": "accepted:TGA",
+  "xcf": "accepted:XCF"
+ },
+ "rows": [
+  {
+   "guess": "PDF",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Page description and document formats (PDF, PostScript as a language)",
+   "jev": 0.29,
+   "cost": 2
+  },
+  {
+   "guess": "PNG image",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "by its name or its common abbreviation",
+   "jev": 1.92,
+   "cost": 1
+  },
+  {
+   "guess": "PostScript",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "PostScript as a language",
+   "jev": 0.93,
+   "cost": 0
+  },
+  {
+   "guess": "RAW",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Any raster or vector image format, current or historical",
+   "jev": 1.69,
+   "cost": 2
+  },
+  {
+   "guess": "svgz",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Per-file names and extensions that point at one particular image",
+   "jev": 1.8,
+   "cost": 1
+  },
+  {
+   "guess": "woff",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "3D model, font and CAD exchange formats",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "yiff",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the format itself",
+   "jev": 0.11,
+   "cost": 1
+  }
+ ]
+}

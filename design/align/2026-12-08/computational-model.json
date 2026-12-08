@@ -1,0 +1,275 @@
+{
+ "id": "computational-model",
+ "prompt": "Name a computational model",
+ "subtitle": "Formal models of computing, not architectures or AI models",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "Boolean circuit": "accepted:Boolean circuit",
+  "Cellular automaton": "accepted:cellular automaton",
+  "Conway's Game of Life": "accepted:Game of Life",
+  "DFA": "accepted:finite automaton",
+  "FSM": "accepted:finite automaton",
+  "Finite automaton": "accepted:finite automaton",
+  "Game of Life": "accepted:Game of Life",
+  "Lambda calculus": "accepted:lambda calculus",
+  "MapReduce": "accepted:MapReduce",
+  "Markov chain": "accepted:Markov chain",
+  "NFA": "accepted:nondeterministic finite automaton",
+  "PDA": "accepted:pushdown automaton",
+  "PRAM": "accepted:parallel random-access machine",
+  "Perceptron": "accepted:perceptron",
+  "Petri net": "accepted:Petri net",
+  "Pushdown automaton": "accepted:pushdown automaton",
+  "RAM model": "accepted:random-access machine",
+  "Random access machine": "accepted:random-access machine",
+  "Register machine": "accepted:register machine",
+  "SKI calculus": "accepted:SKI combinator calculus",
+  "Stack machine": "accepted:stack machine",
+  "Turing machine": "accepted:Turing machine",
+  "actor model": "accepted:actor model",
+  "counter machine": "accepted:counter machine",
+  "finite state machine": "accepted:finite automaton",
+  "universal Turing machine": "accepted:universal Turing machine"
+ },
+ "rows": [
+  {
+   "guess": "Chomsky hierarchy",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a system of rules that defines what can be computed",
+   "jev": 0.73,
+   "cost": 0
+  },
+  {
+   "guess": "Church-Turing thesis",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Church–Turing thesis",
+   "jev": 0.51,
+   "cost": 1
+  },
+  {
+   "guess": "Combinator",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "combinatory logic",
+   "jev": 1.64,
+   "cost": 1
+  },
+  {
+   "guess": "Context-free grammar",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a system of rules that defines what can be computed",
+   "jev": 1.49,
+   "cost": 1
+  },
+  {
+   "guess": "Harvard architecture",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Harvard architecture",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Lambda",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "lambda calculus",
+   "jev": 1.78,
+   "cost": 1
+  },
+  {
+   "guess": "Logic gates",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Boolean circuit",
+   "jev": 0.29,
+   "cost": 1
+  },
+  {
+   "guess": "Neural network",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "neural models",
+   "jev": 0.17,
+   "cost": 2
+  },
+  {
+   "guess": "Quantum computer",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "quantum circuit model",
+   "jev": 0.71,
+   "cost": 2
+  },
+  {
+   "guess": "Regular expression",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a system of rules that defines what can be computed",
+   "jev": 0.98,
+   "cost": 1
+  },
+  {
+   "guess": "TM",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Turing machine",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "Turing",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic words (model, system, machine) without a named formal definition",
+   "jev": 1.2,
+   "cost": 1
+  },
+  {
+   "guess": "Von Neumann architecture",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "architectures (x86, ARM, RISC-V, Harvard architecture)",
+   "jev": 0.04,
+   "cost": 2
+  }
+ ]
+}

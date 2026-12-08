@@ -1,0 +1,133 @@
+{
+ "id": "map-software",
+ "prompt": "Name a map app or GIS program",
+ "subtitle": "Programs and libraries, not map data files or single maps",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "AllTrails": "accepted:AllTrails",
+  "Apple Maps": "accepted:Apple Maps",
+  "ArcGIS": "accepted:ArcGIS",
+  "ArcGIS Pro": "accepted:ArcGIS Pro",
+  "ArcMap": "accepted:ArcMap",
+  "Bing Maps": "accepted:Bing Maps",
+  "Carto": "accepted:CARTO",
+  "Citymapper": "accepted:Citymapper",
+  "GRASS GIS": "accepted:GRASS GIS",
+  "Gaia GPS": "accepted:Gaia GPS",
+  "Garmin": "accepted:Garmin BaseCamp",
+  "Garmin BaseCamp": "accepted:Garmin BaseCamp",
+  "Google Earth": "accepted:Google Earth",
+  "Google Maps": "accepted:Google Maps",
+  "HERE Maps": "accepted:Here WeGo",
+  "Here WeGo": "accepted:Here WeGo",
+  "Komoot": "accepted:Komoot",
+  "Leaflet": "accepted:Leaflet",
+  "MapInfo": "accepted:MapInfo Pro",
+  "MapQuest": "accepted:MapQuest",
+  "Mapbox": "accepted:Mapbox",
+  "OpenStreetMap": "accepted:OpenStreetMap",
+  "Organic Maps": "accepted:Organic Maps",
+  "OsmAnd": "accepted:OsmAnd",
+  "PostGIS": "accepted:PostGIS",
+  "QGIS": "accepted:QGIS",
+  "SAGA GIS": "accepted:SAGA GIS",
+  "TomTom": "accepted:TomTom",
+  "Waze": "accepted:Waze",
+  "Yandex Maps": "accepted:Yandex Maps",
+  "gvSIG": "accepted:gvSIG",
+  "uDig": "accepted:uDig"
+ },
+ "rows": [
+  {
+   "guess": "Esri",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "named by the way people say it",
+   "jev": 0.52,
+   "cost": 1
+  },
+  {
+   "guess": "GIS",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named piece of software",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "Google Maps app",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "consumer map and navigation apps: Google Maps",
+   "jev": 1.91,
+   "cost": 1
+  },
+  {
+   "guess": "Maps",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named by the way people say it",
+   "jev": 1.58,
+   "cost": 1
+  },
+  {
+   "guess": "Vector Map",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Map data files, formats and standards on their own",
+   "jev": 0.62,
+   "cost": 0
+  }
+ ]
+}

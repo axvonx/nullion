@@ -1,0 +1,291 @@
+{
+ "id": "memory-consistency-model",
+ "prompt": "Name a memory consistency model",
+ "subtitle": "How CPUs and languages order memory, not databases",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "C++11 memory model": "accepted:C++11 memory model",
+  "Causal consistency": "accepted:causal memory",
+  "Entry consistency": "accepted:entry consistency",
+  "JMM": "accepted:Java memory model",
+  "Java memory model": "accepted:Java memory model",
+  "Linearizability": "accepted:linearizability",
+  "PRAM consistency": "accepted:PRAM consistency",
+  "PSO": "accepted:SPARC PSO",
+  "Partial Store Order": "accepted:SPARC PSO",
+  "Processor consistency": "accepted:processor consistency",
+  "RMO": "accepted:SPARC RMO",
+  "Relaxed memory order": "accepted:SPARC RMO",
+  "Release consistency": "accepted:release consistency",
+  "Sequential consistency": "accepted:sequential consistency",
+  "Strict consistency": "accepted:strict consistency",
+  "Total Store Ordering": "accepted:x86-TSO",
+  "Total store order": "accepted:x86-TSO",
+  "Weak consistency": "accepted:weak ordering",
+  "Weak ordering": "accepted:weak ordering",
+  "x86-TSO": "accepted:x86-TSO"
+ },
+ "rows": [
+  {
+   "guess": "Acquire release",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Fences, barriers and atomic operations",
+   "jev": 1.89,
+   "cost": 1
+  },
+  {
+   "guess": "Acquire-release",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Fences, barriers and atomic operations",
+   "jev": 1.93,
+   "cost": 2
+  },
+  {
+   "guess": "Atomic consistency",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Classical models that exist only in the literature",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "Cache coherence",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "They govern writes to one location",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "Eventual consistency",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Replicated-database and service consistency levels",
+   "jev": 0.37,
+   "cost": 2
+  },
+  {
+   "guess": "FIFO consistency",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Classical models that exist only in the literature",
+   "jev": 0.75,
+   "cost": 1
+  },
+  {
+   "guess": "Monotonic reads",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Replicated-database and service consistency levels",
+   "jev": 1.59,
+   "cost": 1
+  },
+  {
+   "guess": "Read-your-writes",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Replicated-database and service consistency levels",
+   "jev": 1.7,
+   "cost": 1
+  },
+  {
+   "guess": "Relaxed consistency",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named rule for the order",
+   "jev": 1.7,
+   "cost": 2
+  },
+  {
+   "guess": "SC",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "sequential consistency (Lamport 1979)",
+   "jev": 1.78,
+   "cost": 2
+  },
+  {
+   "guess": "Sequential",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "sequential consistency (Lamport 1979)",
+   "jev": 1.87,
+   "cost": 1
+  },
+  {
+   "guess": "Serializable",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Transaction isolation levels",
+   "jev": 0.28,
+   "cost": 0
+  },
+  {
+   "guess": "Strong consistency",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Replicated-database and service consistency levels",
+   "jev": 0.9,
+   "cost": 2
+  },
+  {
+   "guess": "TSO",
+   "from": [
+    "haiku",
+    "gemini",
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "SPARC TSO/PSO/RMO",
+   "jev": 1.98,
+   "cost": 3
+  }
+ ]
+}

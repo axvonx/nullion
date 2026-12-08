@@ -1,0 +1,133 @@
+{
+ "id": "numerical-root-finding-method",
+ "prompt": "Name a numerical root-finding method",
+ "subtitle": "Zeros of a function, not minima; Babylonian method is out",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Aberth method": "accepted:Aberth method",
+  "Bairstow's method": "accepted:Bairstow's method",
+  "Bisection": "accepted:bisection method",
+  "Bisection method": "accepted:bisection method",
+  "Brent": "accepted:Brent's method",
+  "Brent's method": "accepted:Brent's method",
+  "Brent-Dekker": "accepted:Brent's method",
+  "Chandrupatla": "accepted:Chandrupatla's method",
+  "Dekker's method": "accepted:Dekker's method",
+  "Durand-Kerner": "accepted:Durand–Kerner method",
+  "False position": "accepted:false position method",
+  "Fixed point": "accepted:fixed-point iteration",
+  "Fixed-point iteration": "accepted:fixed-point iteration",
+  "Halley": "accepted:Halley's method",
+  "Halley's method": "accepted:Halley's method",
+  "Householder's method": "accepted:Householder's method",
+  "Illinois method": "accepted:Illinois algorithm",
+  "Inverse quadratic interpolation": "accepted:inverse quadratic interpolation",
+  "Jenkins-Traub": "accepted:Jenkins–Traub algorithm",
+  "Laguerre's method": "accepted:Laguerre's method",
+  "Muller": "accepted:Muller's method",
+  "Muller's method": "accepted:Muller's method",
+  "Newton": "accepted:Newton's method",
+  "Newton's method": "accepted:Newton's method",
+  "Newton-Raphson": "accepted:Newton's method",
+  "Regula falsi": "accepted:false position method",
+  "Ridders": "accepted:Ridders' method",
+  "Ridders' method": "accepted:Ridders' method",
+  "Secant": "accepted:secant method",
+  "Secant method": "accepted:secant method",
+  "Steffensen": "accepted:Steffensen's method",
+  "Steffensen's method": "accepted:Steffensen's method"
+ },
+ "rows": [
+  {
+   "guess": "Newton-Cotes",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Numerical integration and ODE solvers",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "binary search",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "binary search: a search for a sign change or a solution, not a root-finding method",
+   "jev": 0.99,
+   "cost": 1
+  },
+  {
+   "guess": "fzero",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "API calls and library functions: ... MATLAB fzero",
+   "jev": 0.89,
+   "cost": 1
+  },
+  {
+   "guess": "golden section search",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Optimisation (finding minima or maxima): golden-section search",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "gradient descent",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Optimisation (finding minima or maxima): golden-section search, Nelder–Mead, gradient descent",
+   "jev": 0.04,
+   "cost": 1
+  }
+ ]
+}

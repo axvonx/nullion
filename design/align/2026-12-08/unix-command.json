@@ -1,0 +1,474 @@
+{
+ "id": "unix-command",
+ "prompt": "Name a Unix command",
+ "subtitle": "Standard Unix tools, not shell builtins or add-on package managers",
+ "has_spec": true,
+ "probes": 70,
+ "accepted": {
+  "awk": "accepted:awk",
+  "cal": "accepted:cal",
+  "cat": "accepted:cat",
+  "cd": "accepted:cd",
+  "chmod": "accepted:chmod",
+  "chown": "accepted:chown",
+  "cp": "accepted:cp",
+  "curl": "accepted:curl",
+  "date": "accepted:date",
+  "df": "accepted:df",
+  "diff": "accepted:diff",
+  "du": "accepted:du",
+  "echo": "accepted:echo",
+  "env": "accepted:env",
+  "find": "accepted:find",
+  "grep": "accepted:grep",
+  "grep -r": "corrected:grep",
+  "head": "accepted:head",
+  "ifconfig": "accepted:ifconfig",
+  "kill": "accepted:kill",
+  "less": "accepted:less",
+  "ln": "accepted:ln",
+  "ls": "accepted:ls",
+  "man": "accepted:man",
+  "mkdir": "accepted:mkdir",
+  "more": "accepted:more",
+  "mv": "accepted:mv",
+  "nohup": "accepted:nohup",
+  "ping": "accepted:ping",
+  "ps": "accepted:ps",
+  "pwd": "accepted:pwd",
+  "rm": "accepted:rm",
+  "sed": "accepted:sed",
+  "sort": "accepted:sort",
+  "ssh": "accepted:ssh",
+  "sudo": "accepted:sudo",
+  "tail": "accepted:tail",
+  "tar": "accepted:tar",
+  "top": "accepted:top",
+  "touch": "accepted:touch",
+  "uname": "accepted:uname",
+  "uniq": "accepted:uniq",
+  "wc": "accepted:wc",
+  "wget": "accepted:wget",
+  "which": "accepted:which",
+  "whoami": "accepted:whoami",
+  "xargs": "accepted:xargs"
+ },
+ "rows": [
+  {
+   "guess": "GCC",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Compilers, assemblers, linkers",
+   "jev": 0.71,
+   "cost": 0
+  },
+  {
+   "guess": "GNU Emacs",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Third-party tools outside standard Unix toolsets",
+   "jev": 0.5,
+   "cost": 0
+  },
+  {
+   "guess": "alias",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Shell builtins with no standalone program",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "bash",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interpreters and language runtimes",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "cat /etc/passwd",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Names are the program's own, not an instance",
+   "jev": 0.98,
+   "cost": 1
+  },
+  {
+   "guess": "cc",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Compilers, assemblers, linkers",
+   "jev": 1.53,
+   "cost": 0
+  },
+  {
+   "guess": "chmod 777",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Names are the program's own, not an instance, option",
+   "jev": 1.25,
+   "cost": 1
+  },
+  {
+   "guess": "cron",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Daemons and background services",
+   "jev": 1.24,
+   "cost": 0
+  },
+  {
+   "guess": "export",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Shell builtins with no standalone program",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "git",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Third-party tools outside standard Unix toolsets",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "history",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Shell builtins with no standalone program",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "htop",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Third-party tools outside standard Unix toolsets",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "ls -l",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Options, flags and sub-commands",
+   "jev": 1.34,
+   "cost": 1
+  },
+  {
+   "guess": "ls -la",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Options, flags and sub-commands",
+   "jev": 1.28,
+   "cost": 1
+  },
+  {
+   "guess": "nano",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Third-party tools outside standard Unix toolsets",
+   "jev": 0.33,
+   "cost": 1
+  },
+  {
+   "guess": "ps aux",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Names are the program's own, not an instance, option",
+   "jev": 1.37,
+   "cost": 1
+  },
+  {
+   "guess": "rm -rf",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Names are the program's own, not an instance, option",
+   "jev": 1.2,
+   "cost": 1
+  },
+  {
+   "guess": "sudo apt-get",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Options, flags and sub-commands",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "tar -xzf",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Names are the program's own, not an instance, option",
+   "jev": 1.25,
+   "cost": 1
+  },
+  {
+   "guess": "tree",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Third-party tools outside standard Unix toolsets",
+   "jev": 0.58,
+   "cost": 1
+  },
+  {
+   "guess": "true and false",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "shell builtins that also ship as standalone programs",
+   "jev": 1.08,
+   "cost": 0
+  },
+  {
+   "guess": "vim",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Third-party tools outside standard Unix toolsets",
+   "jev": 0.89,
+   "cost": 1
+  },
+  {
+   "guess": "zsh",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interpreters and language runtimes",
+   "jev": 0.23,
+   "cost": 1
+  }
+ ]
+}

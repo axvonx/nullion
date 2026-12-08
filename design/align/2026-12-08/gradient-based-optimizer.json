@@ -1,0 +1,167 @@
+{
+ "id": "gradient-based-optimizer",
+ "prompt": "Name a gradient-based optimizer",
+ "subtitle": "Named optimizer, not a schedule or a gradient-free method",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "AMSGrad": "accepted:AMSGrad",
+  "Adadelta": "accepted:Adadelta",
+  "Adafactor": "accepted:Adafactor",
+  "Adagrad": "accepted:Adagrad",
+  "Adam": "accepted:Adam",
+  "AdamW": "accepted:AdamW",
+  "Adamax": "accepted:Adamax",
+  "BFGS": "accepted:BFGS",
+  "Conjugate gradient": "accepted:conjugate gradient",
+  "K-FAC": "accepted:K-FAC",
+  "L-BFGS": "accepted:L-BFGS",
+  "LAMB": "accepted:LAMB",
+  "Lion": "accepted:Lion",
+  "Lookahead": "accepted:Lookahead",
+  "Momentum": "accepted:momentum",
+  "Muon": "accepted:Muon",
+  "NAG": "accepted:Nesterov accelerated gradient",
+  "Nadam": "accepted:NAdam",
+  "Newton's method": "accepted:Newton's method",
+  "RAdam": "accepted:RAdam",
+  "RMSprop": "accepted:RMSProp",
+  "Rprop": "accepted:Rprop",
+  "SGD": "accepted:SGD",
+  "Shampoo": "accepted:Shampoo",
+  "Sophia": "accepted:Sophia",
+  "gradient descent": "accepted:SGD",
+  "momentum SGD": "accepted:momentum",
+  "stochastic gradient descent": "accepted:SGD"
+ },
+ "rows": [
+  {
+   "guess": "Nesterov",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Nesterov accelerated gradient",
+   "jev": 1.76,
+   "cost": 2
+  },
+  {
+   "guess": "abgs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named algorithm",
+   "jev": 0.96,
+   "cost": 1
+  },
+  {
+   "guess": "batch gradient descent",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "first-order (using only gradients)",
+   "jev": 1.15,
+   "cost": 1
+  },
+  {
+   "guess": "dbgs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named algorithm",
+   "jev": 1.01,
+   "cost": 1
+  },
+  {
+   "guess": "ebgs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named algorithm",
+   "jev": 1.32,
+   "cost": 1
+  },
+  {
+   "guess": "mini-batch SGD",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "SGD family: SGD",
+   "jev": 1.25,
+   "cost": 2
+  },
+  {
+   "guess": "pbgs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named algorithm",
+   "jev": 1.3,
+   "cost": 1
+  }
+ ]
+}

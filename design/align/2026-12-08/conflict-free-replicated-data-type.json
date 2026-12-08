@@ -1,0 +1,255 @@
+{
+ "id": "conflict-free-replicated-data-type",
+ "prompt": "Name a conflict-free replicated data type",
+ "subtitle": "A specific CRDT design, not a library or a clock mechanism",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "2P-Set": "accepted:2P-Set",
+  "CmRDT": "accepted:CmRDT",
+  "CvRDT": "accepted:CvRDT",
+  "G Counter": "accepted:G-Counter",
+  "G-Counter": "accepted:G-Counter",
+  "G-Set": "accepted:G-Set",
+  "LSEQ": "accepted:LSEQ",
+  "LWW-Element-Set": "accepted:LWW-Element-Set",
+  "LWW-Register": "accepted:LWW-Register",
+  "Logoot": "accepted:Logoot",
+  "MV-Register": "accepted:MV-Register",
+  "OR-Set": "accepted:OR-Set",
+  "PN Counter": "accepted:PN-Counter",
+  "PN-Counter": "accepted:PN-Counter",
+  "RGA": "accepted:RGA",
+  "Replicated Growable Array": "accepted:RGA",
+  "Treedoc": "accepted:Treedoc",
+  "WOOT": "accepted:WOOT",
+  "causal tree": "accepted:Causal Tree",
+  "grow-only counter": "accepted:G-Counter",
+  "last writer wins register": "accepted:LWW-Register",
+  "observed-remove set": "accepted:OR-Set",
+  "operation-based CRDT": "accepted:CmRDT",
+  "state-based CRDT": "accepted:CvRDT"
+ },
+ "rows": [
+  {
+   "guess": "Automerge",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products and libraries: Automerge",
+   "jev": 0.34,
+   "cost": 2
+  },
+  {
+   "guess": "CRDT counter",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "counters",
+   "jev": 1.4,
+   "cost": 1
+  },
+  {
+   "guess": "Figma",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products and libraries",
+   "jev": 0.19,
+   "cost": 0
+  },
+  {
+   "guess": "OR-Map",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named sub-designs that experts treat as their own type",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "Yjs",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Yjs",
+   "jev": 0.15,
+   "cost": 2
+  },
+  {
+   "guess": "add-wins set",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "OR-Set (observed-remove, add wins)",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "counter CRDT",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "counters",
+   "jev": 1.64,
+   "cost": 1
+  },
+  {
+   "guess": "delta-state CRDT",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "delta-state dissemination",
+   "jev": 0.53,
+   "cost": 1
+  },
+  {
+   "guess": "remove-wins set",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named design from a paper, spec or project doc",
+   "jev": 1.93,
+   "cost": 1
+  },
+  {
+   "guess": "sequence CRDT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "sequences and text",
+   "jev": 0.87,
+   "cost": 2
+  },
+  {
+   "guess": "set CRDT",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "sets",
+   "jev": 1.49,
+   "cost": 1
+  },
+  {
+   "guess": "text CRDT",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "sequences and text",
+   "jev": 0.8,
+   "cost": 1
+  }
+ ]
+}

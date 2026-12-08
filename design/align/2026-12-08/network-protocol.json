@@ -1,0 +1,256 @@
+{
+ "id": "network-protocol",
+ "prompt": "Name a network protocol",
+ "subtitle": "Not file formats or ports; any era, wired or wireless",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "ARP": "accepted:ARP",
+  "BGP": "accepted:BGP",
+  "DHCP": "accepted:DHCP",
+  "DNS": "accepted:DNS",
+  "Ethernet": "accepted:Ethernet",
+  "FTP": "accepted:FTP",
+  "HTTP": "accepted:HTTP",
+  "HTTP/2": "accepted:HTTP/2",
+  "HTTPS": "accepted:HTTP",
+  "ICMP": "accepted:ICMP",
+  "IMAP": "accepted:IMAP",
+  "IP": "accepted:IP",
+  "MQTT": "accepted:MQTT",
+  "NTP": "accepted:NTP",
+  "OSPF": "accepted:OSPF",
+  "POP3": "accepted:POP3",
+  "QUIC": "accepted:QUIC",
+  "RS-232": "accepted:RS-232",
+  "RTP": "accepted:RTP",
+  "SIP": "accepted:SIP",
+  "SMTP": "accepted:SMTP",
+  "SNMP": "accepted:SNMP",
+  "SSH": "accepted:SSH",
+  "SSL": "accepted:SSL",
+  "TCP": "accepted:TCP",
+  "TLS": "accepted:TLS",
+  "Telnet": "accepted:Telnet",
+  "UDP": "accepted:UDP",
+  "WebSocket": "accepted:WebSocket"
+ },
+ "rows": [
+  {
+   "guess": "3G",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "specified in an RFC, IEEE, ITU or vendor standard",
+   "jev": 0.99,
+   "cost": 0
+  },
+  {
+   "guess": "5G",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "specified in an RFC, IEEE, ITU or vendor standard",
+   "jev": 1.0,
+   "cost": 0
+  },
+  {
+   "guess": "EIA RS-232",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "at any layer from link to application",
+   "jev": 0.82,
+   "cost": 0
+  },
+  {
+   "guess": "MIME",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Message, file and encoding formats",
+   "jev": 0.33,
+   "cost": 0
+  },
+  {
+   "guess": "RFC 3588",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Standards documents and their numbers",
+   "jev": 0.79,
+   "cost": 0
+  },
+  {
+   "guess": "SFTP",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A protocol by its acronym or its full name",
+   "jev": 1.66,
+   "cost": 1
+  },
+  {
+   "guess": "SMS",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named set of rules for communication between networked endpoints",
+   "jev": 1.26,
+   "cost": 0
+  },
+  {
+   "guess": "USB",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "at any layer from link to application",
+   "jev": 0.28,
+   "cost": 0
+  },
+  {
+   "guess": "etp",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "specified in an RFC, IEEE, ITU or vendor standard, or documented as a historic protocol",
+   "jev": 0.82,
+   "cost": 1
+  },
+  {
+   "guess": "gpt",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "specified in an RFC, IEEE, ITU or vendor standard, or documented as a historic protocol",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "itp",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "specified in an RFC, IEEE, ITU or vendor standard, or documented as a historic protocol",
+   "jev": 1.42,
+   "cost": 1
+  },
+  {
+   "guess": "otp",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Algorithms and ciphers",
+   "jev": 0.73,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "git-hosting-service",
+ "prompt": "Name a git hosting service",
+ "subtitle": "Where repos are hosted, not git clients or protocols",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "AWS CodeCommit": "accepted:AWS CodeCommit",
+  "Assembla": "accepted:Assembla",
+  "Azure DevOps": "accepted:Azure DevOps",
+  "Beanstalk": "accepted:Beanstalk",
+  "Bitbucket": "accepted:Bitbucket",
+  "Codeberg": "accepted:Codeberg",
+  "Forgejo": "accepted:Forgejo",
+  "Gerrit": "accepted:Gerrit",
+  "GitBucket": "accepted:GitBucket",
+  "GitHub": "accepted:GitHub",
+  "GitHub.com": "accepted:GitHub",
+  "GitLab": "accepted:GitLab",
+  "Gitea": "accepted:Gitea",
+  "Gitee": "accepted:Gitee",
+  "Gitolite": "accepted:Gitolite",
+  "Gogs": "accepted:Gogs",
+  "Google Cloud Source Repositories": "accepted:Google Cloud Source Repositories",
+  "Kallithea": "accepted:Kallithea",
+  "Launchpad": "accepted:Launchpad",
+  "OneDev": "accepted:OneDev",
+  "Perforce Helix": "accepted:Perforce Helix",
+  "Phabricator": "accepted:Phabricator",
+  "Radicle": "accepted:Radicle",
+  "RhodeCode": "accepted:RhodeCode",
+  "Savannah": "accepted:Savannah",
+  "SourceForge": "accepted:SourceForge",
+  "Sourcehut": "accepted:SourceHut",
+  "git hub": "accepted:GitHub",
+  "gitlab.com": "accepted:GitLab",
+  "sr.ht": "accepted:SourceHut"
+ },
+ "rows": [
+  {
+   "guess": "GitKraken",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "git itself and its client programs or GUIs",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "GitWeb",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Read-only viewers that do not host",
+   "jev": 0.46,
+   "cost": 1
+  },
+  {
+   "guess": "cgit",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Read-only viewers that do not host",
+   "jev": 0.23,
+   "cost": 1
+  }
+ ]
+}

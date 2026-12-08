@@ -1,0 +1,199 @@
+{
+ "id": "disassembler",
+ "prompt": "Name a disassembler or decompiler",
+ "subtitle": "Not debuggers like gdb; bytecode and native tools both count",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Binary Ninja": "accepted:Binary Ninja",
+  "CFR": "accepted:CFR",
+  "Capstone": "accepted:Capstone",
+  "Cutter": "accepted:Cutter",
+  "Ghidra": "accepted:Ghidra",
+  "Ghidra decompiler": "accepted:Ghidra",
+  "Hex-Rays": "accepted:Hex-Rays",
+  "Hopper": "accepted:Hopper",
+  "IDA": "accepted:IDA Pro",
+  "IDA Pro": "accepted:IDA Pro",
+  "ILSpy": "accepted:ILSpy",
+  "JD-GUI": "accepted:JD-GUI",
+  "Procyon": "accepted:Procyon",
+  "Radare": "accepted:radare2",
+  "Recaf": "accepted:Recaf",
+  "Snowman": "accepted:Snowman",
+  "dnSpy": "accepted:dnSpy",
+  "jadx": "accepted:jadx",
+  "objdump": "accepted:objdump",
+  "r2": "accepted:radare2",
+  "radare2": "accepted:radare2",
+  "reko": "accepted:Reko",
+  "retdec": "accepted:RetDec"
+ },
+ "rows": [
+  {
+   "guess": "OllyDbg",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Subcommands of debuggers",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "angr",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named framework that turns machine code",
+   "jev": 1.1,
+   "cost": 1
+  },
+  {
+   "guess": "apktool",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "compiled bytecode back into a readable listing",
+   "jev": 1.64,
+   "cost": 1
+  },
+  {
+   "guess": "decompiler.com",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tools are accepted by program or project name",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "dumpbin",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "one-shot commands",
+   "jev": 1.2,
+   "cost": 1
+  },
+  {
+   "guess": "gdb",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Subcommands of debuggers",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "lldb",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Subcommands of debuggers",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "otool",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "one-shot commands",
+   "jev": 1.68,
+   "cost": 2
+  },
+  {
+   "guess": "x64dbg",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Subcommands of debuggers",
+   "jev": 0.35,
+   "cost": 2
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "sigint-codename",
+ "prompt": "Name a leaked NSA or GCHQ program codename",
+ "subtitle": "Exact codename of one program or tool; exploits and implants count",
+ "has_spec": true,
+ "probes": 30,
+ "accepted": {
+  "Blarney": "accepted:Blarney",
+  "Boundless Informant": "accepted:Boundless Informant",
+  "Bullrun": "accepted:Bullrun",
+  "Dishfire": "accepted:DISHFIRE",
+  "Echelon": "accepted:ECHELON",
+  "Edgehill": "accepted:Edgehill",
+  "Fairview": "accepted:FAIRVIEW",
+  "Karma Police": "accepted:Karma Police",
+  "MYSTIC": "accepted:MYSTIC",
+  "Muscular": "accepted:MUSCULAR",
+  "Oakstar": "accepted:OAKSTAR",
+  "Optic Nerve": "accepted:Optic Nerve",
+  "PRISM": "accepted:PRISM",
+  "Quantum": "accepted:QUANTUM",
+  "Ragtime": "accepted:RAGTIME",
+  "Shotgiant": "accepted:SHOTGIANT",
+  "Stellar Wind": "accepted:Stellar Wind",
+  "Stormbrew": "accepted:STORMBREW",
+  "TURBINE": "accepted:TURBINE",
+  "TURMOIL": "accepted:TURMOIL",
+  "Tempora": "accepted:Tempora",
+  "ThinThread": "accepted:ThinThread",
+  "Trailblazer": "accepted:Trailblazer",
+  "Upstream": "accepted:Upstream",
+  "XKeyscore": "accepted:XKeyscore",
+  "smurfs": "accepted:Smurf Suite",
+  "the three smurfs": "accepted:Smurf Suite",
+  "three smurfs": "accepted:Smurf Suite"
+ },
+ "rows": [
+  {
+   "guess": "Dropkick",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Program, system, tool, implant and operation codenames from leaked NSA or GCHQ documents.",
+   "jev": 0.98,
+   "cost": 1
+  },
+  {
+   "guess": "NSA PRISM",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "bulk collection programs: PRISM",
+   "jev": 1.79,
+   "cost": 1
+  }
+ ]
+}

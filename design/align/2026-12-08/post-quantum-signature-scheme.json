@@ -1,0 +1,361 @@
+{
+ "id": "post-quantum-signature-scheme",
+ "prompt": "Name a post-quantum signature scheme",
+ "subtitle": "Signatures only, not key exchange like Kyber or classical like ECDSA",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "BLISS": "accepted:BLISS",
+  "CROSS": "accepted:CROSS",
+  "CRYSTALS-Dilithium": "accepted:ML-DSA",
+  "Dilithium": "accepted:ML-DSA",
+  "Falcon": "accepted:Falcon",
+  "GeMSS": "accepted:GeMSS",
+  "HAWK": "accepted:HAWK",
+  "HSS": "accepted:HSS",
+  "LESS": "accepted:LESS",
+  "LMS": "accepted:LMS",
+  "Lamport": "accepted:Lamport",
+  "MAYO": "accepted:MAYO",
+  "ML-DSA": "accepted:ML-DSA",
+  "Merkle signature": "accepted:Merkle signature scheme",
+  "Picnic": "accepted:Picnic",
+  "Rainbow": "accepted:Rainbow",
+  "SLH-DSA": "accepted:SLH-DSA",
+  "SPHINCS": "accepted:SPHINCS",
+  "SPHINCS+": "accepted:SLH-DSA",
+  "SQIsign": "accepted:SQIsign",
+  "Snova": "accepted:SNOVA",
+  "UOV": "accepted:UOV",
+  "Wave": "accepted:Wave",
+  "XMSS": "accepted:XMSS",
+  "qTESLA": "accepted:qTESLA"
+ },
+ "rows": [
+  {
+   "guess": "BIKE",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Key encapsulation and encryption schemes",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "CSIDH",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Key exchange, encryption, and classical signatures are out",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Dilithium3",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Parameter sets and security levels",
+   "jev": 1.73,
+   "cost": 1
+  },
+  {
+   "guess": "FALCON-512",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Parameter sets and security levels (ML-DSA-65, Falcon-512)",
+   "jev": 1.93,
+   "cost": 1
+  },
+  {
+   "guess": "FIPS 204",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Standards documents (FIPS 204, FIPS 205)",
+   "jev": 1.43,
+   "cost": 1
+  },
+  {
+   "guess": "Hash-based signatures",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "from any post-quantum family: lattice, hash",
+   "jev": 1.5,
+   "cost": 1
+  },
+  {
+   "guess": "Kyber",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Key encapsulation and encryption schemes (ML-KEM/Kyber",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "Lattice signatures",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "from any post-quantum family: lattice",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "ML-DSA-65",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Parameter sets and security levels (ML-DSA-65",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "McEliece",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Classic McEliece as a KEM",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "NIST PQC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named digital signature scheme",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "NTRU",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Key encapsulation and encryption schemes",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "SPHINCS+-SHA2",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Parameter sets and security levels",
+   "jev": 1.93,
+   "cost": 1
+  },
+  {
+   "guess": "Winternitz",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named post-quantum signature scheme",
+   "jev": 1.82,
+   "cost": 1
+  },
+  {
+   "guess": "ec-dsa",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Classical signatures (RSA, ECDSA, Ed25519)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "ed-dsa",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Classical signatures (RSA, ECDSA, Ed25519)",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "rc-dsa",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "designed to resist quantum attacks",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "stl-dsa",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "designed to resist quantum attacks",
+   "jev": 1.36,
+   "cost": 1
+  }
+ ]
+}

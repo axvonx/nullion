@@ -1,0 +1,290 @@
+{
+ "id": "matrix-factorization",
+ "prompt": "Name a matrix factorization",
+ "subtitle": "A named decomposition into matrix factors, not PCA",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "ALS": "accepted:alternating least squares",
+  "CUR": "accepted:CUR decomposition",
+  "Cholesky": "accepted:Cholesky decomposition",
+  "Cholesky decomposition": "accepted:Cholesky decomposition",
+  "Eigendecomposition": "accepted:eigendecomposition",
+  "Jordan decomposition": "accepted:Jordan normal form",
+  "LDL": "accepted:LDL decomposition",
+  "LU decomposition": "accepted:LU decomposition",
+  "LU factorization": "accepted:LU decomposition",
+  "NMF": "accepted:non-negative matrix factorization",
+  "QR decomposition": "accepted:QR decomposition",
+  "SVD": "accepted:singular value decomposition",
+  "Schur": "accepted:Schur decomposition",
+  "Schur decomposition": "accepted:Schur decomposition",
+  "UL decomposition": "accepted:UL decomposition",
+  "bidiagonalization": "accepted:bidiagonal reduction",
+  "eigen decomposition": "accepted:eigendecomposition",
+  "non-negative matrix factorization": "accepted:non-negative matrix factorization",
+  "polar decomposition": "accepted:polar decomposition",
+  "rank factorization": "accepted:rank factorization",
+  "singular value decomposition": "accepted:singular value decomposition",
+  "spectral decomposition": "accepted:eigendecomposition",
+  "tridiagonalization": "accepted:tridiagonal reduction"
+ },
+ "rows": [
+  {
+   "guess": "CCA",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Methods that use a factorization but are not one",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "Givens rotation",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "QR (Householder and Givens)",
+   "jev": 0.66,
+   "cost": 1
+  },
+  {
+   "guess": "Hessenberg",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Hessenberg reduction",
+   "jev": 0.73,
+   "cost": 2
+  },
+  {
+   "guess": "Householder",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "QR (Householder and Givens)",
+   "jev": 1.02,
+   "cost": 1
+  },
+  {
+   "guess": "ICA",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Methods that use a factorization but are not one",
+   "jev": 1.34,
+   "cost": 1
+  },
+  {
+   "guess": "Jordan",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Jordan normal form",
+   "jev": 1.36,
+   "cost": 1
+  },
+  {
+   "guess": "LDU",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "including its common variants and abbreviations",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "LU",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "LU (with partial or full pivoting)",
+   "jev": 1.97,
+   "cost": 2
+  },
+  {
+   "guess": "LUP",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "including its common variants and abbreviations",
+   "jev": 1.84,
+   "cost": 1
+  },
+  {
+   "guess": "PCA",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "principal component analysis (PCA)",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "PLU",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "including its common variants and abbreviations",
+   "jev": 1.64,
+   "cost": 2
+  },
+  {
+   "guess": "Pivoted",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Pivoted symmetric forms",
+   "jev": 0.57,
+   "cost": 0
+  },
+  {
+   "guess": "QR",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "QR (Householder and Givens)",
+   "jev": 1.96,
+   "cost": 2
+  },
+  {
+   "guess": "SVD decomposition",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "including its common variants and abbreviations",
+   "jev": 1.72,
+   "cost": 1
+  }
+ ]
+}

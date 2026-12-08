@@ -1,0 +1,217 @@
+{
+ "id": "procedural-noise-function",
+ "prompt": "Name a procedural noise function",
+ "subtitle": "Texture and terrain noise, not audio noise like white or pink",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "Billow noise": "accepted:billow noise",
+  "Blue noise": "corrected:value noise",
+  "Curl noise": "accepted:curl noise",
+  "Diamond-square": "accepted:diamond-square algorithm",
+  "Gabor noise": "accepted:Gabor noise",
+  "OpenSimplex": "accepted:OpenSimplex",
+  "OpenSimplex noise": "accepted:OpenSimplex",
+  "Perlin": "accepted:Perlin noise",
+  "Perlin noise": "accepted:Perlin noise",
+  "Ridged multifractal": "accepted:ridged multifractal",
+  "Simplex": "accepted:simplex noise",
+  "Sparse convolution noise": "accepted:sparse convolution noise",
+  "Voronoi noise": "accepted:Worley noise",
+  "Wavelet noise": "accepted:wavelet noise",
+  "Worley": "accepted:Worley noise",
+  "Worley noise": "accepted:Worley noise",
+  "cellular noise": "accepted:cellular noise",
+  "domain warping": "accepted:domain warping",
+  "fBm": "accepted:fBm",
+  "fractal brownian motion": "accepted:fBm",
+  "gradient noise": "accepted:gradient noise",
+  "simplex noise": "accepted:simplex noise",
+  "turbulence": "accepted:turbulence",
+  "value noise": "accepted:value noise"
+ },
+ "rows": [
+  {
+   "guess": "Anisotropic noise",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named algorithm or family",
+   "jev": 1.56,
+   "cost": 1
+  },
+  {
+   "guess": "Brown noise",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Random walks, Brownian motion as a stochastic process",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Brownian noise",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Brownian motion as a stochastic process",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "Juliet noise",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named algorithm or family",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "Ken Perlin's noise",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Noise families known by their author or project name",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "Lattice noise",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "lattice value noise",
+   "jev": 1.55,
+   "cost": 1
+  },
+  {
+   "guess": "Midpoint displacement",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Named fractal or domain-warp techniques that are standardly called noise functions",
+   "jev": 0.98,
+   "cost": 1
+  },
+  {
+   "guess": "Perlin noise 3D",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "not individual implementations",
+   "jev": 1.97,
+   "cost": 1
+  },
+  {
+   "guess": "pink noise",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "coherent pseudo-random noise",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "white noise",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "coherent pseudo-random noise",
+   "jev": 0.05,
+   "cost": 2
+  }
+ ]
+}

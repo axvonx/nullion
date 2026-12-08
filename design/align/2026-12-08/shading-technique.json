@@ -1,0 +1,167 @@
+{
+ "id": "shading-technique",
+ "prompt": "Name a shading technique",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Blinn-Phong": "accepted:Blinn-Phong",
+  "Cook-Torrance": "accepted:Cook-Torrance",
+  "Gouraud": "accepted:Gouraud shading",
+  "Gouraud shading": "accepted:Gouraud shading",
+  "Lambert": "accepted:Lambertian shading",
+  "Lambertian": "accepted:Lambertian shading",
+  "Oren-Nayar": "accepted:Oren-Nayar",
+  "PBR": "accepted:physically based rendering",
+  "Phong": "accepted:Phong shading",
+  "Phong shading": "accepted:Phong shading",
+  "SSAO": "accepted:ambient occlusion",
+  "ambient occlusion": "accepted:ambient occlusion",
+  "bump mapping": "accepted:bump mapping",
+  "cel": "accepted:cel shading",
+  "cel shading": "accepted:cel shading",
+  "cell shading": "corrected:cel shading",
+  "deferred shading": "accepted:deferred shading",
+  "flat shading": "accepted:flat shading",
+  "forward shading": "accepted:forward shading",
+  "normal mapping": "accepted:normal mapping",
+  "parallax mapping": "accepted:parallax mapping",
+  "path tracing": "accepted:path tracing",
+  "per-pixel lighting": "accepted:per-pixel lighting",
+  "physically based rendering": "accepted:physically based rendering",
+  "radiosity": "accepted:radiosity",
+  "ray tracing": "accepted:ray tracing",
+  "shadow mapping": "accepted:shadow mapping",
+  "smooth shading": "accepted:Gouraud shading",
+  "subsurface scattering": "accepted:subsurface scattering",
+  "toon shading": "accepted:cel shading"
+ },
+ "rows": [
+  {
+   "guess": "Blinn",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Techniques whose names describe the method rather than a person",
+   "jev": 1.75,
+   "cost": 1
+  },
+  {
+   "guess": "Fresnel",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Techniques whose names describe the method rather than a person",
+   "jev": 1.39,
+   "cost": 1
+  },
+  {
+   "guess": "anisotropic",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Texture and sampling methods: mipmapping, anisotropic filtering",
+   "jev": 0.58,
+   "cost": 1
+  },
+  {
+   "guess": "diffuse",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "analytic reflectance models",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "specular",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "analytic reflectance models",
+   "jev": 1.1,
+   "cost": 1
+  },
+  {
+   "guess": "toon",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "stylised and physically based models: cel shading",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "wireframe",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "computing how a rendered surface is shaded or lit",
+   "jev": 0.46,
+   "cost": 1
+  }
+ ]
+}

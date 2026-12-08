@@ -1,0 +1,256 @@
+{
+ "id": "parser-generator",
+ "prompt": "Name a parser generator",
+ "subtitle": "Makes parsers from a grammar; lex and flex only make tokenisers",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "ANTLR": "accepted:ANTLR",
+  "ANTLR4": "accepted:ANTLR",
+  "Boost.Spirit": "accepted:Spirit Parser Framework",
+  "Byacc": "accepted:yacc",
+  "CUP": "accepted:CUP",
+  "Coco/R": "accepted:Coco/R",
+  "GNU Bison": "accepted:Bison",
+  "Happy": "accepted:Happy",
+  "JavaCC": "accepted:JavaCC",
+  "LALRPOP": "accepted:LALRPOP",
+  "Lemon": "accepted:Lemon",
+  "Menhir": "accepted:Menhir",
+  "Nearley": "accepted:Nearley",
+  "PEG.js": "accepted:PEG.js",
+  "PLY": "accepted:PLY",
+  "Peggy": "accepted:Peggy",
+  "Tree-sitter": "accepted:tree-sitter",
+  "bison": "accepted:Bison",
+  "lark": "accepted:Lark",
+  "lemon parser generator": "accepted:Lemon",
+  "ocamlyacc": "accepted:ocamlyacc",
+  "pegjs": "accepted:PEG.js",
+  "pest": "accepted:Pest",
+  "yacc": "accepted:yacc"
+ },
+ "rows": [
+  {
+   "guess": "Alex",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Lexer generators",
+   "jev": 0.91,
+   "cost": 1
+  },
+  {
+   "guess": "Chevrotain",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "build a parser at runtime",
+   "jev": 1.79,
+   "cost": 1
+  },
+  {
+   "guess": "LALR parser generator",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Parsing algorithms (LALR, Earley, GLR)... are not separate answers",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "Ohm",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "build a parser at runtime",
+   "jev": 1.36,
+   "cost": 1
+  },
+  {
+   "guess": "Parsec",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Parser libraries written by hand: Parsec",
+   "jev": 1.43,
+   "cost": 2
+  },
+  {
+   "guess": "Pyparsing",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Parser libraries written by hand: ... pyparsing",
+   "jev": 1.41,
+   "cost": 1
+  },
+  {
+   "guess": "Ragel",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Lexer generators: ... Ragel",
+   "jev": 1.11,
+   "cost": 2
+  },
+  {
+   "guess": "flex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Lexer generators: lex, flex",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "lex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Lexer generators: lex",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "nom",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Parser libraries written by hand: ... nom",
+   "jev": 1.32,
+   "cost": 1
+  },
+  {
+   "guess": "peg",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "PEG and EBNF as ideas or notations",
+   "jev": 1.7,
+   "cost": 1
+  },
+  {
+   "guess": "yacc/bison",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "LR and LALR generators: yacc, Bison",
+   "jev": 1.99,
+   "cost": 1
+  }
+ ]
+}

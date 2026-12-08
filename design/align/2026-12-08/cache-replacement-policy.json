@@ -1,0 +1,299 @@
+{
+ "id": "cache-replacement-policy",
+ "prompt": "Name a cache replacement policy",
+ "subtitle": "A named eviction rule, from CPUs to web caches; not expiry timers",
+ "has_spec": true,
+ "probes": 47,
+ "accepted": {
+  "2Q": "accepted:2Q",
+  "ARC": "accepted:ARC",
+  "Adaptive Replacement Cache": "accepted:ARC",
+  "Clock": "accepted:CLOCK",
+  "DRRIP": "accepted:DRRIP",
+  "FIFO": "accepted:FIFO",
+  "First In First Out": "accepted:FIFO",
+  "LFRU": "accepted:LFRU",
+  "LFU": "accepted:LFU",
+  "LIRS": "accepted:LIRS",
+  "LRU": "accepted:LRU",
+  "LRU-K": "accepted:LRU-K",
+  "Least Frequently Used": "accepted:LFU",
+  "Least Recently Used": "accepted:LRU",
+  "MQ": "accepted:MQ",
+  "MRU": "accepted:MRU",
+  "Most Recently Used": "accepted:MRU",
+  "NRU": "accepted:NRU",
+  "Not Recently Used": "accepted:NRU",
+  "RRIP": "accepted:RRIP",
+  "Random": "accepted:random replacement",
+  "Random eviction": "accepted:random replacement",
+  "Random replacement": "accepted:random replacement",
+  "S3-FIFO": "accepted:S3-FIFO",
+  "SLRU": "accepted:SLRU",
+  "SRRIP": "accepted:SRRIP",
+  "Segmented LRU": "accepted:SLRU",
+  "Sieve": "accepted:SIEVE",
+  "TinyLFU": "accepted:TinyLFU",
+  "Two Queue": "accepted:2Q",
+  "W-TinyLFU": "accepted:W-TinyLFU",
+  "pseudo-LRU": "accepted:tree-PLRU",
+  "second chance": "accepted:second chance"
+ },
+ "rows": [
+  {
+   "guess": "Belady's",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Belady's MIN/OPT: an offline oracle used as a bound in papers",
+   "jev": 1.39,
+   "cost": 2
+  },
+  {
+   "guess": "Bélády's algorithm",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Belady's MIN/OPT: an offline oracle used as a bound in papers",
+   "jev": 1.78,
+   "cost": 1
+  },
+  {
+   "guess": "FIFO with second chance",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "FIFO, second chance, and CLOCK",
+   "jev": 1.82,
+   "cost": 1
+  },
+  {
+   "guess": "LIFO",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "any policy experts call a kind of eviction rule",
+   "jev": 1.68,
+   "cost": 1
+  },
+  {
+   "guess": "LRU approximation",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the approximations real systems ship",
+   "jev": 1.78,
+   "cost": 1
+  },
+  {
+   "guess": "Least Costly",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Size and cost aware",
+   "jev": 0.68,
+   "cost": 1
+  },
+  {
+   "guess": "MRU eviction",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Recency: LRU, MRU, NRU",
+   "jev": 1.94,
+   "cost": 1
+  },
+  {
+   "guess": "OPT",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Belady's MIN/OPT: an offline oracle used as a bound in papers",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "Optimal",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Belady's MIN/OPT: an offline oracle used as a bound in papers",
+   "jev": 1.95,
+   "cost": 2
+  },
+  {
+   "guess": "PLRU",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "tree-PLRU in CPUs and bit-PLRU",
+   "jev": 1.95,
+   "cost": 2
+  },
+  {
+   "guess": "Round robin",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "any policy experts call a kind of eviction rule",
+   "jev": 1.2,
+   "cost": 1
+  },
+  {
+   "guess": "TTL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Eviction triggers rather than rules: TTL expiry",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Time-based expiry",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Eviction triggers rather than rules: TTL expiry",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Working Set",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "any policy experts call a kind of eviction rule",
+   "jev": 1.57,
+   "cost": 1
+  }
+ ]
+}

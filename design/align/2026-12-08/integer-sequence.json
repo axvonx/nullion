@@ -1,0 +1,204 @@
+{
+ "id": "integer-sequence",
+ "prompt": "Name an integer sequence",
+ "subtitle": "A named list of whole numbers, not a counter, ID or digits of pi",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "2^n": "accepted:powers of two",
+  "Bell numbers": "accepted:Bell numbers",
+  "Catalan": "accepted:Catalan numbers",
+  "Catalan numbers": "accepted:Catalan numbers",
+  "Collatz": "accepted:Collatz sequence",
+  "Factorial": "accepted:factorials",
+  "Fibonacci": "accepted:Fibonacci sequence",
+  "Fibonacci sequence": "accepted:Fibonacci sequence",
+  "Golomb": "accepted:Golomb sequence",
+  "Hamming numbers": "accepted:regular numbers",
+  "Happy numbers": "accepted:happy numbers",
+  "Look-and-say": "accepted:look-and-say sequence",
+  "Lucas": "accepted:Lucas sequence",
+  "Lucas numbers": "accepted:Lucas numbers",
+  "Odd numbers": "accepted:odd numbers",
+  "Padovan": "accepted:Padovan sequence",
+  "Pascal's triangle": "accepted:Pascal's triangle",
+  "Pell": "accepted:Pell numbers",
+  "Pell numbers": "accepted:Pell numbers",
+  "Perfect numbers": "accepted:perfect numbers",
+  "Powers of 2": "accepted:powers of two",
+  "Prime numbers": "accepted:prime numbers",
+  "Primes": "accepted:prime numbers",
+  "Recaman": "accepted:Recamán's sequence",
+  "Square numbers": "accepted:square numbers",
+  "Stirling numbers": "accepted:Stirling numbers",
+  "Thue-Morse": "accepted:Thue–Morse sequence",
+  "Triangular numbers": "accepted:triangular numbers",
+  "even numbers": "accepted:even numbers",
+  "factorials": "accepted:factorials",
+  "natural numbers": "accepted:natural numbers"
+ },
+ "rows": [
+  {
+   "guess": "1, 1, 2, 3, 5, 8",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "refer to by name",
+   "jev": 1.89,
+   "cost": 1
+  },
+  {
+   "guess": "2, 3, 5, 7, 11",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the primes in increasing order are accepted",
+   "jev": 1.83,
+   "cost": 1
+  },
+  {
+   "guess": "3, 1, 4, 1, 5, 9",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "digit streams (pi",
+   "jev": 0.29,
+   "cost": 1
+  },
+  {
+   "guess": "Busy Beaver",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "unless named as a sequence of values over n",
+   "jev": 1.57,
+   "cost": 1
+  },
+  {
+   "guess": "Motzkin",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "combinatorial counting sequences",
+   "jev": 1.81,
+   "cost": 1
+  },
+  {
+   "guess": "Pascal's triangle row sums",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "identified only by a description",
+   "jev": 1.77,
+   "cost": 1
+  },
+  {
+   "guess": "Pi digits",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "their digit streams (pi",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "arithmetic progression",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "progression with no name",
+   "jev": 1.1,
+   "cost": 1
+  },
+  {
+   "guess": "n!",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not a function or API that merely generates numbers",
+   "jev": 1.14,
+   "cost": 1
+  }
+ ]
+}

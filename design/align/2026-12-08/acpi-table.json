@@ -1,0 +1,114 @@
+{
+ "id": "acpi-table",
+ "prompt": "Name an ACPI table",
+ "subtitle": "Tables with a four-letter signature, not methods like _OSC",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "BERT": "accepted:BERT",
+  "BGRT": "accepted:BGRT",
+  "DMAR": "accepted:DMAR",
+  "DSDT": "accepted:DSDT",
+  "Differentiated System Description Table": "accepted:DSDT",
+  "EINJ": "accepted:EINJ",
+  "ERST": "accepted:ERST",
+  "FACP": "accepted:FADT",
+  "FACS": "accepted:FACS",
+  "FADT": "accepted:FADT",
+  "FPDT": "accepted:FPDT",
+  "Fixed ACPI Description Table": "accepted:FADT",
+  "GTDT": "accepted:GTDT",
+  "HEST": "accepted:HEST",
+  "HPET": "accepted:HPET",
+  "IVRS": "accepted:IVRS",
+  "MADT": "accepted:MADT",
+  "MCFG": "accepted:MCFG",
+  "Multiple APIC Description Table": "accepted:MADT",
+  "PPTT": "accepted:PPTT",
+  "RSDP": "accepted:RSDP",
+  "RSDT": "accepted:RSDT",
+  "SLIT": "accepted:SLIT",
+  "SPCR": "accepted:SPCR",
+  "SPMI": "accepted:SPMI",
+  "SRAT": "accepted:SRAT",
+  "SSDT": "accepted:SSDT",
+  "TPM2": "accepted:TPM2",
+  "WDAT": "accepted:WDAT",
+  "XSDT": "accepted:XSDT"
+ },
+ "rows": [
+  {
+   "guess": "APIC",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "MADT (APIC)",
+   "jev": 1.67,
+   "cost": 2
+  },
+  {
+   "guess": "BIOS table",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Judged by whether the ACPI spec, a kernel doc or a firmware vendor's documentation names it as a table.",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "mrat",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Judged by whether the ACPI spec, a kernel doc or a firmware vendor's documentation names it as a table.",
+   "jev": 1.09,
+   "cost": 1
+  },
+  {
+   "guess": "power table",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Judged by whether the ACPI spec, a kernel doc or a firmware vendor's documentation names it as a table.",
+   "jev": 0.36,
+   "cost": 1
+  }
+ ]
+}

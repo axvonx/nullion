@@ -1,0 +1,408 @@
+{
+ "id": "concurrency-control-protocol",
+ "prompt": "Name a concurrency control protocol",
+ "subtitle": "Transaction protocols, not mutexes, semaphores or locking patterns",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "2PL": "accepted:two-phase locking",
+  "MVCC": "accepted:multiversion concurrency control",
+  "Multiversion concurrency control": "accepted:multiversion concurrency control",
+  "OCC": "accepted:optimistic concurrency control",
+  "Optimistic concurrency control": "accepted:optimistic concurrency control",
+  "SSI": "accepted:serializable snapshot isolation",
+  "Serializable snapshot isolation": "accepted:serializable snapshot isolation",
+  "Snapshot isolation": "accepted:snapshot isolation",
+  "Strict two-phase locking": "accepted:strict two-phase locking",
+  "Timestamp ordering": "accepted:timestamp ordering",
+  "Two-phase locking": "accepted:two-phase locking",
+  "multi-version concurrency control": "accepted:multiversion concurrency control",
+  "strict 2PL": "accepted:strict two-phase locking",
+  "two phase locking": "accepted:two-phase locking",
+  "wait-die": "accepted:wait-die",
+  "wound-wait": "accepted:wound-wait"
+ },
+ "rows": [
+  {
+   "guess": "2-phase locking",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "two-phase locking (2PL)",
+   "jev": 1.59,
+   "cost": 1
+  },
+  {
+   "guess": "Bakery algorithm",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Lamport's bakery",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "CAS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "lock implementations",
+   "jev": 0.64,
+   "cost": 1
+  },
+  {
+   "guess": "Lamport timestamps",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "They order threads, not transactions.",
+   "jev": 0.57,
+   "cost": 1
+  },
+  {
+   "guess": "Lock-free",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "lock-free",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "Monitors",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mutual exclusion and lock implementations",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "Mutex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mutual exclusion and lock implementations",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "Pessimistic locking",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "'pessimistic locking'",
+   "jev": 0.73,
+   "cost": 1
+  },
+  {
+   "guess": "Peterson's algorithm",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Peterson's algorithm",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "RCU",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "read-copy-update (RCU)",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "Read-write locks",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mutual exclusion and lock implementations",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "STM",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "software transactional memory",
+   "jev": 1.87,
+   "cost": 1
+  },
+  {
+   "guess": "Semaphore",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mutual exclusion and lock implementations",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "Spinlock",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "spinlock",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "T/O",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "basic timestamp ordering",
+   "jev": 1.67,
+   "cost": 1
+  },
+  {
+   "guess": "Transactional memory",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Protocols for transactions in databases, transactional memory",
+   "jev": 1.55,
+   "cost": 0
+  },
+  {
+   "guess": "Two-phase commit",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "two-phase commit (2PC, not 2PL)",
+   "jev": 1.02,
+   "cost": 1
+  },
+  {
+   "guess": "compare-and-swap",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "lock implementations",
+   "jev": 0.4,
+   "cost": 1
+  },
+  {
+   "guess": "locks",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic phrases: \"locking\"",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "read-write lock",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mutual exclusion and lock implementations",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "software transactional memory",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "software transactional memory",
+   "jev": 1.47,
+   "cost": 1
+  }
+ ]
+}

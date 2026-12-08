@@ -1,0 +1,163 @@
+{
+ "id": "text-editor",
+ "prompt": "Name a text editor",
+ "subtitle": "Plain-text editors, not word processors or file viewers",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Atom": "accepted:Atom",
+  "BBEdit": "accepted:BBEdit",
+  "Brackets": "accepted:Brackets",
+  "Geany": "accepted:Geany",
+  "Helix": "accepted:Helix",
+  "Kate": "accepted:Kate",
+  "Neovim": "accepted:neovim",
+  "Notepad++": "accepted:Notepad++",
+  "Sublime Text": "accepted:Sublime Text",
+  "TextEdit": "accepted:TextEdit",
+  "TextMate": "accepted:TextMate",
+  "VS Code": "accepted:VS Code",
+  "Zed": "accepted:Zed",
+  "ed": "accepted:ed",
+  "emacs": "accepted:emacs",
+  "gedit": "accepted:gedit",
+  "joe": "accepted:JOE",
+  "kakoune": "accepted:Kakoune",
+  "micro": "accepted:micro",
+  "nano": "accepted:nano",
+  "notepad": "accepted:Notepad",
+  "nvim": "accepted:neovim",
+  "pico": "accepted:pico",
+  "vi": "accepted:vi",
+  "vim": "accepted:vim",
+  "vscode": "accepted:VS Code"
+ },
+ "rows": [
+  {
+   "guess": "IntelliJ",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDEs whose main job is building and debugging projects: IntelliJ IDEA",
+   "jev": 0.59,
+   "cost": 1
+  },
+  {
+   "guess": "JetBrains",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "full IDEs",
+   "jev": 0.46,
+   "cost": 1
+  },
+  {
+   "guess": "Microsoft Word",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Word processors and rich-text editors: Microsoft Word",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "WordPad",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "WordPad",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "Xcode",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Xcode",
+   "jev": 0.86,
+   "cost": 1
+  },
+  {
+   "guess": "cat",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "whose main purpose is editing plain text files",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "sed",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose main purpose is editing plain text files",
+   "jev": 0.61,
+   "cost": 0
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": "supercomputer-pre-2000",
+ "prompt": "Name a supercomputer built before 2000",
+ "subtitle": "Not chess machines like Deep Blue; clusters and prototypes count",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "ASCI Blue Pacific": "accepted:ASCI Blue Pacific",
+  "ASCI Red": "accepted:Intel ASCI Red",
+  "CDC 6600": "accepted:CDC 6600",
+  "CDC 7600": "accepted:CDC 7600",
+  "CM-2": "accepted:Connection Machine",
+  "CM-5": "accepted:Connection Machine",
+  "Connection Machine": "accepted:Connection Machine",
+  "Cray T3D": "accepted:Cray T3D",
+  "Cray T3E": "accepted:Cray T3E",
+  "Cray X-MP": "accepted:Cray X-MP",
+  "Cray Y-MP": "accepted:Cray Y-MP",
+  "Cray-1": "accepted:Cray-1",
+  "Cray-2": "accepted:Cray-2",
+  "Cray-3": "accepted:Cray-3",
+  "ETA10": "accepted:ETA-10",
+  "Fujitsu Numerical Wind Tunnel": "accepted:Numerical Wind Tunnel",
+  "Fujitsu VP-200": "accepted:Fujitsu VP",
+  "Hitachi S-3800": "accepted:Hitachi S-3800",
+  "Hitachi S-810": "accepted:HITAC S-810",
+  "IBM SP2": "accepted:IBM SP2",
+  "ILLIAC IV": "accepted:ILLIAC IV",
+  "Intel ASCI Red": "accepted:Intel ASCI Red",
+  "Intel Paragon": "accepted:Intel Paragon",
+  "NEC SX-3": "accepted:NEC SX-3",
+  "NEC SX-4": "accepted:NEC SX-4",
+  "nCUBE 2": "accepted:nCUBE"
+ },
+ "rows": [
+  {
+   "guess": "ASCI White",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "first delivered in 2000 or later: ASCI White",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "Blue Gene/L",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "first delivered in 2000 or later: ... Blue Gene/L",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "Cray",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "The answer is the machine, model family or project name",
+   "jev": 0.84,
+   "cost": 1
+  },
+  {
+   "guess": "Deep Blue",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named computer that experts call a supercomputer",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "ENIAC",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named computer that experts call a supercomputer",
+   "jev": 1.04,
+   "cost": 1
+  },
+  {
+   "guess": "Earth Simulator",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "first delivered in 2000 or later: ... Earth Simulator",
+   "jev": 0.19,
+   "cost": 2
+  },
+  {
+   "guess": "IBM ASCI Blue",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "first delivered before 1 January 2000",
+   "jev": 1.2,
+   "cost": 1
+  },
+  {
+   "guess": "ILLIAC",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "ILLIAC IV",
+   "jev": 1.8,
+   "cost": 1
+  },
+  {
+   "guess": "SAGE",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named computer that experts call a supercomputer",
+   "jev": 1.02,
+   "cost": 1
+  },
+  {
+   "guess": "Thinking Machines",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "The answer is the machine, model family or project name",
+   "jev": 1.34,
+   "cost": 1
+  },
+  {
+   "guess": "Thinking Machines CM-2",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Connection Machine (CM-1, CM-2, CM-5)",
+   "jev": 1.93,
+   "cost": 1
+  }
+ ]
+}

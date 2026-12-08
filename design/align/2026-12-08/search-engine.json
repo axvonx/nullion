@@ -1,0 +1,182 @@
+{
+ "id": "search-engine",
+ "prompt": "Name a search engine",
+ "subtitle": "Public web search, not search software for developers",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "AltaVista": "accepted:AltaVista",
+  "Ask": "accepted:Ask Jeeves",
+  "Ask Jeeves": "accepted:Ask Jeeves",
+  "Ask.com": "accepted:Ask Jeeves",
+  "Baidu": "accepted:Baidu",
+  "Bing": "accepted:Bing",
+  "Brave Search": "accepted:Brave Search",
+  "DDG": "accepted:DuckDuckGo",
+  "Dogpile": "accepted:Dogpile",
+  "DuckDuckGo": "accepted:DuckDuckGo",
+  "Ecosia": "accepted:Ecosia",
+  "Excite": "accepted:Excite",
+  "Google": "accepted:Google",
+  "Google Search": "accepted:Google",
+  "Google.com": "accepted:Google",
+  "Hotbot": "accepted:HotBot",
+  "Kagi": "accepted:Kagi",
+  "Lycos": "accepted:Lycos",
+  "Perplexity": "accepted:Perplexity AI",
+  "Qwant": "accepted:Qwant",
+  "SearXNG": "accepted:SearXNG",
+  "Searx": "accepted:Searx",
+  "Startpage": "accepted:Startpage",
+  "WebCrawler": "accepted:WebCrawler",
+  "Yahoo": "accepted:Yahoo Search",
+  "Yandex": "accepted:Yandex"
+ },
+ "rows": [
+  {
+   "guess": "AOL",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "answers free-text queries by searching an index of the public web",
+   "jev": 0.86,
+   "cost": 1
+  },
+  {
+   "guess": "Algolia",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Search APIs and endpoints",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Elasticsearch",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Lucene",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Meilisearch",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Solr",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "Typesense",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "WolframAlpha",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Answer and computation engines that do not search the web",
+   "jev": 0.83,
+   "cost": 1
+  }
+ ]
+}

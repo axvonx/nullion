@@ -1,0 +1,383 @@
+{
+ "id": "parsing-algorithm",
+ "prompt": "Name a parsing algorithm",
+ "subtitle": "A grammar-based method, not a tool (Bison, yacc) or regex",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "CYK": "accepted:CYK algorithm",
+  "Chart parser": "accepted:chart parser",
+  "Cocke-Younger-Kasami": "accepted:CYK algorithm",
+  "Earley": "accepted:Earley parser",
+  "Earley parser": "accepted:Earley parser",
+  "GLL": "accepted:GLL",
+  "GLR": "accepted:GLR parser",
+  "LALR": "accepted:LALR parser",
+  "LALR(1)": "accepted:LALR parser",
+  "LL parser": "accepted:LL parser",
+  "LL(1)": "accepted:LL parser",
+  "LL(k)": "accepted:LL(k) parsing",
+  "LR parser": "accepted:LR parser",
+  "Pratt": "accepted:Pratt parsing",
+  "Pratt parser": "accepted:Pratt parsing",
+  "Recursive descent": "accepted:recursive descent parser",
+  "Recursive descent parser": "accepted:recursive descent parser",
+  "SLR": "accepted:simple LR parser",
+  "Shunting yard": "accepted:shunting yard algorithm",
+  "Shunting-yard": "accepted:shunting yard algorithm",
+  "left-corner": "accepted:left corner parser",
+  "predictive parser": "accepted:Predictive parser"
+ },
+ "rows": [
+  {
+   "guess": "AST",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "parse tree or AST",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Bottom-up",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "bottom-up (LR)",
+   "jev": 1.13,
+   "cost": 2
+  },
+  {
+   "guess": "Bottom-up parsing",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "generic words 'parser' and 'parsing'",
+   "jev": 1.54,
+   "cost": 0
+  },
+  {
+   "guess": "LR(0)",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "LR(0)",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "LR(1)",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "canonical LR(1)",
+   "jev": 1.98,
+   "cost": 2
+  },
+  {
+   "guess": "Operator precedence",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "operator-precedence parsing (Floyd)",
+   "jev": 0.96,
+   "cost": 2
+  },
+  {
+   "guess": "PEG",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "PEG (parsing expression grammars)",
+   "jev": 1.88,
+   "cost": 2
+  },
+  {
+   "guess": "Packrat",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "packrat parsing",
+   "jev": 1.96,
+   "cost": 2
+  },
+  {
+   "guess": "Shift-reduce",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "'shift-reduce' alone",
+   "jev": 1.64,
+   "cost": 2
+  },
+  {
+   "guess": "Shift-reduce parser",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "'shift-reduce' alone",
+   "jev": 1.84,
+   "cost": 0
+  },
+  {
+   "guess": "Thompson",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "regex or DFA matching (Thompson NFA, Glushkov construction)",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "Top-down",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "top-down (LL)",
+   "jev": 1.01,
+   "cost": 2
+  },
+  {
+   "guess": "Top-down parsing",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "generic words 'parser' and 'parsing'",
+   "jev": 1.41,
+   "cost": 0
+  },
+  {
+   "guess": "Yacc",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "yacc, Bison, ANTLR",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "bison",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "yacc, Bison, ANTLR",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "lexer",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Lexing and tokenizing as such",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "recursive",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "recursive descent",
+   "jev": 0.92,
+   "cost": 1
+  },
+  {
+   "guess": "regex",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "regex or DFA matching",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "top down",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "top-down (LL)",
+   "jev": 0.99,
+   "cost": 1
+  }
+ ]
+}

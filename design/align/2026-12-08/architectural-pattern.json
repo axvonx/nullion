@@ -1,0 +1,233 @@
+{
+ "id": "architectural-pattern",
+ "prompt": "Name an architectural pattern",
+ "subtitle": "System-level styles, not class-level patterns like Singleton",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "Blackboard": "accepted:blackboard",
+  "Broker": "accepted:Broker",
+  "CQRS": "accepted:CQRS",
+  "Clean architecture": "accepted:Clean architecture",
+  "Client-server": "accepted:client-server",
+  "Event Sourcing": "accepted:event sourcing",
+  "Event-driven": "accepted:event-driven architecture",
+  "Hexagonal": "accepted:hexagonal architecture",
+  "Layered": "accepted:layered architecture",
+  "MVC": "accepted:MVC",
+  "MVP": "accepted:model–view–presenter",
+  "MVVM": "accepted:model–view–viewmodel",
+  "Microservices": "accepted:microservices",
+  "Model-view-controller": "accepted:MVC",
+  "Monolith": "accepted:monolith",
+  "Onion Architecture": "accepted:onion architecture",
+  "P2P": "accepted:peer-to-peer",
+  "Peer-to-peer": "accepted:peer-to-peer",
+  "Pipe and Filter": "accepted:pipe and filter",
+  "Pipes and filters": "accepted:pipe and filter",
+  "Ports and Adapters": "accepted:hexagonal architecture",
+  "SOA": "accepted:service-oriented architecture",
+  "Service-Oriented Architecture": "accepted:service-oriented architecture"
+ },
+ "rows": [
+  {
+   "guess": "Factory",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns of the class or object level",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Microkernel",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "microkernel (plug-in architecture)",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "N-tier",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "layered (n-tier, three-tier)",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "Observer",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns of the class or object level",
+   "jev": 0.3,
+   "cost": 1
+  },
+  {
+   "guess": "Onion",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "onion",
+   "jev": 1.68,
+   "cost": 1
+  },
+  {
+   "guess": "Pub-Sub",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "aliases for the same pattern",
+   "jev": 1.91,
+   "cost": 1
+  },
+  {
+   "guess": "Repository",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "not the code inside one class",
+   "jev": 0.47,
+   "cost": 1
+  },
+  {
+   "guess": "Serverless",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "cloud and distributed-systems references",
+   "jev": 1.69,
+   "cost": 2
+  },
+  {
+   "guess": "Singleton",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns of the class or object level",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Space-based",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "space-based architecture",
+   "jev": 1.76,
+   "cost": 1
+  },
+  {
+   "guess": "Throttling",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the answer's scope is the system's shape",
+   "jev": 0.23,
+   "cost": 0
+  }
+ ]
+}

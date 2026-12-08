@@ -1,0 +1,58 @@
+{
+ "id": "programming-language",
+ "prompt": "Name a programming language",
+ "subtitle": "Markup, query and hardware description languages don't count",
+ "has_spec": true,
+ "probes": 30,
+ "accepted": {
+  "Assembly": "accepted:assembly language",
+  "Bash": "accepted:Bash",
+  "C": "accepted:C",
+  "C#": "accepted:C#",
+  "C++": "accepted:C++",
+  "Dart": "accepted:Dart",
+  "Elixir": "accepted:Elixir",
+  "Erlang": "accepted:Erlang",
+  "Go": "accepted:Go",
+  "Golang": "accepted:Go",
+  "Haskell": "accepted:Haskell",
+  "JS": "accepted:JavaScript",
+  "Java": "accepted:Java",
+  "JavaScript": "accepted:JavaScript",
+  "Julia": "accepted:Julia",
+  "Kotlin": "accepted:Kotlin",
+  "Lua": "accepted:Lua",
+  "MATLAB": "accepted:MATLAB",
+  "PHP": "accepted:PHP",
+  "Pascal": "accepted:Pascal",
+  "Perl": "accepted:Perl",
+  "Python": "accepted:Python",
+  "R": "accepted:R",
+  "Ruby": "accepted:Ruby",
+  "Rust": "accepted:Rust",
+  "SQL": "accepted:SQL",
+  "Scala": "accepted:Scala",
+  "Swift": "accepted:Swift",
+  "TypeScript": "accepted:TypeScript"
+ },
+ "rows": [
+  {
+   "guess": "Machine code",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "in which people write programs that a compiler, interpreter or runtime executes",
+   "jev": 1.14,
+   "cost": 0
+  }
+ ]
+}

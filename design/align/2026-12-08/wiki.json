@@ -1,0 +1,200 @@
+{
+ "id": "wiki",
+ "prompt": "Name a wiki",
+ "subtitle": "Wiki software, hosts or famous sites, not ordinary fan wikis",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Arch Wiki": "accepted:ArchWiki",
+  "BookStack": "accepted:BookStack",
+  "Confluence": "accepted:Confluence",
+  "DokuWiki": "accepted:DokuWiki",
+  "Fandom": "accepted:Fandom",
+  "Gamepedia": "accepted:Gamepedia",
+  "GitHub Wiki": "accepted:GitHub Wiki",
+  "MediaWiki": "accepted:MediaWiki",
+  "Memory Alpha": "accepted:Memory Alpha",
+  "Moin Moin": "accepted:MoinMoin",
+  "Notion": "accepted:Notion",
+  "Outline": "accepted:Outline",
+  "TV Tropes": "accepted:TV Tropes",
+  "TiddlyWiki": "accepted:TiddlyWiki",
+  "Uncyclopedia": "accepted:Uncyclopedia",
+  "Wiki.js": "accepted:Wiki.js",
+  "WikiWikiWeb": "accepted:WikiWikiWeb",
+  "Wikia": "accepted:Fandom",
+  "Wikibooks": "accepted:Wikibooks",
+  "Wikidata": "accepted:Wikidata",
+  "Wikihow": "accepted:wikiHow",
+  "Wikipedia": "accepted:Wikipedia",
+  "Wikipedia.org": "accepted:Wikipedia",
+  "Wikiquote": "accepted:Wikiquote",
+  "Wiktionary": "accepted:Wiktionary",
+  "Wookieepedia": "accepted:Wookieepedia"
+ },
+ "rows": [
+  {
+   "guess": "Bulbapedia",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Wikis for one game or show as one-off instances",
+   "jev": 0.48,
+   "cost": 1
+  },
+  {
+   "guess": "Dead wiki",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A website or software system",
+   "jev": 0.37,
+   "cost": 1
+  },
+  {
+   "guess": "MDN",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "usually with page history and links between pages",
+   "jev": 0.9,
+   "cost": 1
+  },
+  {
+   "guess": "Minecraft Wiki",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Wikis for one game or show as one-off instances",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "Terraria Wiki",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Wikis for one game or show as one-off instances",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "Ward Cunningham's wiki",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "WikiWikiWeb (the original, Ward Cunningham, 1995)",
+   "jev": 1.58,
+   "cost": 1
+  },
+  {
+   "guess": "WikiLeaks",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "whose pages are written and edited collaboratively by its users",
+   "jev": 1.36,
+   "cost": 1
+  },
+  {
+   "guess": "Wikimedia",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Wikimedia Foundation as an organization",
+   "jev": 1.63,
+   "cost": 1
+  },
+  {
+   "guess": "wiki",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A website or software system",
+   "jev": 1.0,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,481 @@
+{
+ "id": "collision-detection-algorithm",
+ "prompt": "Name a collision detection algorithm",
+ "subtitle": "Geometry overlap methods, not networks, hitboxes or ray casts",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "AABB tree": "accepted:AABB tree",
+  "BSP tree": "accepted:binary space partitioning",
+  "BVH": "accepted:AABB tree",
+  "Bounding volume hierarchy": "accepted:AABB tree",
+  "Dynamic AABB tree": "accepted:AABB tree",
+  "EPA": "accepted:expanding polytope algorithm",
+  "GJK": "accepted:GJK",
+  "Gilbert-Johnson-Keerthi": "accepted:GJK",
+  "Octree": "accepted:octree",
+  "Quadtree": "accepted:quadtree",
+  "SAT": "accepted:separating axis theorem",
+  "Separating axis theorem": "accepted:separating axis theorem",
+  "Sort and sweep": "accepted:sweep and prune",
+  "Spatial hash": "accepted:spatial hash",
+  "Spatial hashing": "accepted:spatial hash",
+  "Sweep and prune": "accepted:sweep and prune",
+  "Uniform grid": "accepted:uniform grid",
+  "k-d tree": "accepted:k-d tree"
+ },
+ "rows": [
+  {
+   "guess": "AABB",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "an AABB overlap check",
+   "jev": 0.69,
+   "cost": 2
+  },
+  {
+   "guess": "Axis-Aligned Bounding Box",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A bounding volume is a shape, not a method.",
+   "jev": 0.69,
+   "cost": 0
+  },
+  {
+   "guess": "Axis-aligned bounding box (AABB) overlap test",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "an AABB overlap check",
+   "jev": 1.24,
+   "cost": 0
+  },
+  {
+   "guess": "Bounding box",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "'bounding box' alone",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "Bounding sphere",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A bounding volume is a shape, not a method.",
+   "jev": 0.75,
+   "cost": 1
+  },
+  {
+   "guess": "Brute force",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "any named method or data structure whose purpose is to detect contact",
+   "jev": 1.29,
+   "cost": 1
+  },
+  {
+   "guess": "CCD",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Continuous collision detection: swept AABB tests",
+   "jev": 0.62,
+   "cost": 1
+  },
+  {
+   "guess": "Grid",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "uniform grid",
+   "jev": 1.3,
+   "cost": 1
+  },
+  {
+   "guess": "Minkowski difference",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Convex narrow phase: Gilbert–Johnson–Keerthi (GJK)",
+   "jev": 1.48,
+   "cost": 1
+  },
+  {
+   "guess": "O(n^2) check",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Only the method's name counts",
+   "jev": 1.09,
+   "cost": 1
+  },
+  {
+   "guess": "OBB",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A bounding volume is a shape, not a method.",
+   "jev": 0.82,
+   "cost": 1
+  },
+  {
+   "guess": "Oriented bounding box",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A bounding volume is a shape, not a method.",
+   "jev": 0.91,
+   "cost": 0
+  },
+  {
+   "guess": "Point-in-polygon",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Single tests and bare shapes",
+   "jev": 1.74,
+   "cost": 0
+  },
+  {
+   "guess": "R-tree",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Broad-phase structures that experts name as the method",
+   "jev": 1.03,
+   "cost": 2
+  },
+  {
+   "guess": "Ray casting",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ray queries and picking: ray casting",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Sweep line algorithm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Sweep methods: sweep and prune",
+   "jev": 1.61,
+   "cost": 0
+  },
+  {
+   "guess": "Verlet",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "whose purpose is to detect contact",
+   "jev": 0.5,
+   "cost": 1
+  },
+  {
+   "guess": "broad phase",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Only the method's name counts",
+   "jev": 0.78,
+   "cost": 1
+  },
+  {
+   "guess": "capsule-capsule",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "a capsule or hitbox",
+   "jev": 1.0,
+   "cost": 1
+  },
+  {
+   "guess": "circle-circle",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "a sphere test",
+   "jev": 1.33,
+   "cost": 1
+  },
+  {
+   "guess": "continuous collision detection",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Continuous collision detection: swept AABB tests",
+   "jev": 0.7,
+   "cost": 1
+  },
+  {
+   "guess": "narrow phase",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Only the method's name counts",
+   "jev": 0.59,
+   "cost": 1
+  },
+  {
+   "guess": "pixel-perfect",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Single tests and bare shapes",
+   "jev": 1.16,
+   "cost": 1
+  },
+  {
+   "guess": "raycasting",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ray queries and picking: ray casting",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "sphere-sphere",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "a sphere test",
+   "jev": 1.39,
+   "cost": 1
+  }
+ ]
+}

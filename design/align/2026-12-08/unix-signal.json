@@ -1,0 +1,109 @@
+{
+ "id": "unix-signal",
+ "prompt": "Name a Unix signal",
+ "subtitle": "From any Unix-like system, not just Linux; not kill or Ctrl-C",
+ "has_spec": true,
+ "probes": 30,
+ "accepted": {
+  "HUP": "accepted:SIGHUP",
+  "INT": "accepted:SIGINT",
+  "SEGV": "accepted:SIGSEGV",
+  "SIGABRT": "accepted:SIGABRT",
+  "SIGALRM": "accepted:SIGALRM",
+  "SIGBUS": "accepted:SIGBUS",
+  "SIGCHLD": "accepted:SIGCHLD",
+  "SIGCONT": "accepted:SIGCONT",
+  "SIGFPE": "accepted:SIGFPE",
+  "SIGHUP": "accepted:SIGHUP",
+  "SIGILL": "accepted:SIGILL",
+  "SIGINT": "accepted:SIGINT",
+  "SIGKILL": "accepted:SIGKILL",
+  "SIGPIPE": "accepted:SIGPIPE",
+  "SIGQUIT": "accepted:SIGQUIT",
+  "SIGSEGV": "accepted:SIGSEGV",
+  "SIGSTOP": "accepted:SIGSTOP",
+  "SIGTERM": "accepted:SIGTERM",
+  "SIGTRAP": "accepted:SIGTRAP",
+  "SIGTSTP": "accepted:SIGTSTP",
+  "SIGTTIN": "accepted:SIGTTIN",
+  "SIGUSR1": "accepted:SIGUSR1",
+  "SIGUSR2": "accepted:SIGUSR2",
+  "SIGWINCH": "accepted:SIGWINCH",
+  "TERM": "accepted:SIGTERM",
+  "kill": "accepted:SIGKILL"
+ },
+ "rows": [
+  {
+   "guess": "9",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Signal numbers and offsets: 9",
+   "jev": 1.64,
+   "cost": 1
+  },
+  {
+   "guess": "Ctrl+C",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Keys that send signals: Ctrl-C",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "kill -9",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Commands and shell builtins: kill",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "segfault",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Plain descriptions of a signal (\"segmentation fault\")",
+   "jev": 0.72,
+   "cost": 1
+  }
+ ]
+}

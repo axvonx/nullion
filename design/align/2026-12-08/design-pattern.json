@@ -1,0 +1,111 @@
+{
+ "id": "design-pattern",
+ "prompt": "Name a design pattern",
+ "subtitle": "Any published pattern, not OOP concepts like inheritance",
+ "has_spec": false,
+ "probes": 32,
+ "accepted": {
+  "Abstract Factory": "accepted:abstract factory",
+  "Adapter": "accepted:adapter",
+  "Bridge": "accepted:bridge",
+  "Builder": "accepted:builder",
+  "Chain of Responsibility": "accepted:chain of responsibility",
+  "Command": "accepted:command",
+  "Composite": "accepted:composite",
+  "Decorator": "accepted:decorator",
+  "Dependency Injection": "accepted:dependency injection",
+  "Facade": "accepted:facade",
+  "Factory": "accepted:factory",
+  "Factory Method": "accepted:factory method",
+  "Flyweight": "accepted:flyweight",
+  "Iterator": "accepted:iterator",
+  "MVC": "accepted:model-view-controller",
+  "Mediator": "accepted:mediator",
+  "Memento": "accepted:memento",
+  "Model-View-Controller": "accepted:model-view-controller",
+  "Observer": "accepted:observer",
+  "Prototype": "accepted:prototype",
+  "Proxy": "accepted:proxy",
+  "Pub/Sub": "accepted:publish-subscribe",
+  "Repository": "accepted:repository",
+  "Singleton": "accepted:singleton",
+  "State": "accepted:state",
+  "Strategy": "accepted:strategy",
+  "Template Method": "accepted:template method",
+  "Visitor": "accepted:visitor"
+ },
+ "rows": [
+  {
+   "guess": "DI",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "published pattern language",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "composition",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Gang of Four catalogue",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "encapsulation",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named reusable object-oriented design solution",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "inheritance",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named reusable object-oriented design solution",
+   "jev": 0.02,
+   "cost": 1
+  }
+ ]
+}

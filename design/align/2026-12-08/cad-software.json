@@ -1,0 +1,129 @@
+{
+ "id": "cad-software",
+ "prompt": "Name a CAD program",
+ "subtitle": "Engineering design tools, not 3D art tools like Blender",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Altium": "accepted:Altium Designer",
+  "ArchiCAD": "accepted:ArchiCAD",
+  "AutoCAD": "accepted:AutoCAD",
+  "CATIA": "accepted:CATIA",
+  "Creo": "accepted:Creo",
+  "Eagle": "accepted:Eagle",
+  "FreeCAD": "accepted:FreeCAD",
+  "Fusion": "accepted:Fusion 360",
+  "Fusion 360": "accepted:Fusion 360",
+  "Inventor": "accepted:Inventor",
+  "KiCad": "accepted:KiCad",
+  "LibreCAD": "accepted:LibreCAD",
+  "NX": "accepted:NX",
+  "Onshape": "accepted:Onshape",
+  "OpenSCAD": "accepted:OpenSCAD",
+  "ProE": "accepted:Creo",
+  "QCAD": "accepted:QCAD",
+  "Revit": "accepted:Revit",
+  "Rhino": "accepted:Rhino",
+  "Rhinoceros": "accepted:Rhino",
+  "Shapr3D": "accepted:Shapr3D",
+  "Siemens NX": "accepted:NX",
+  "SketchUp": "accepted:SketchUp",
+  "Solid Edge": "accepted:Solid Edge",
+  "SolidWorks": "accepted:SolidWorks",
+  "TinkerCAD": "accepted:Tinkercad",
+  "Vectorworks": "accepted:Vectorworks"
+ },
+ "rows": [
+  {
+   "guess": "3ds Max",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General 3D art and animation tools with no engineering modeling focus",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "Blender",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Blender itself, except its named CAD add-ons",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "Cinema 4D",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General 3D art and animation tools with no engineering modeling focus",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Maya",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General 3D art and animation tools with no engineering modeling focus",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "ZBrush",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General 3D art and animation tools with no engineering modeling focus",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

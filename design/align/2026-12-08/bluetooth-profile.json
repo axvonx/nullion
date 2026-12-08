@@ -1,0 +1,237 @@
+{
+ "id": "bluetooth-profile",
+ "prompt": "Name a Bluetooth profile",
+ "subtitle": "Official SIG profiles, not protocols like GATT or SDP",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "A2DP": "accepted:A2DP",
+  "A2DP profile": "accepted:A2DP",
+  "AVRCP": "accepted:AVRCP",
+  "Advanced Audio Distribution Profile": "accepted:A2DP",
+  "BAP": "accepted:BAP",
+  "DUN": "accepted:DUN",
+  "FTP": "accepted:FTP",
+  "GAP": "accepted:GAP",
+  "HFP": "accepted:HFP",
+  "HID": "accepted:HID",
+  "HOGP": "accepted:HOGP",
+  "HSP": "accepted:HSP",
+  "Hands-Free": "accepted:HFP",
+  "Hands-Free Profile": "accepted:HFP",
+  "Headset": "accepted:HSP",
+  "Headset Profile": "accepted:HSP",
+  "Human Interface Device": "accepted:HID",
+  "MAP": "accepted:MAP",
+  "OPP": "accepted:OPP",
+  "PAN": "accepted:PAN",
+  "PBAP": "accepted:PBAP",
+  "Phone Book Access Profile": "accepted:PBAP",
+  "SPP": "accepted:SPP",
+  "Serial Port Profile": "accepted:SPP"
+ },
+ "rows": [
+  {
+   "guess": "A2DP sink",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Roles and device types: source, sink, central, peripheral, headset.",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "BNEP",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and layers: L2CAP, RFCOMM, SDP, AVDTP, AVCTP, GATT, ATT, BNEP, SMP, HCI.",
+   "jev": 0.72,
+   "cost": 2
+  },
+  {
+   "guess": "GATT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and layers: L2CAP, RFCOMM, SDP, AVDTP, AVCTP, GATT, ATT, BNEP, SMP, HCI.",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "LDAC",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Codecs: SBC, AAC, aptX, LC3.",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "LE Audio",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Feature and brand names: LE Audio, Auracast, Bluetooth 5.2, AirPods.",
+   "jev": 0.61,
+   "cost": 2
+  },
+  {
+   "guess": "OBEX",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Players name the profile, not the protocol, service or codec it relies on.",
+   "jev": 0.38,
+   "cost": 2
+  },
+  {
+   "guess": "RFCOMM",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and layers: L2CAP, RFCOMM, SDP, AVDTP, AVCTP, GATT, ATT, BNEP, SMP, HCI.",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "SDP",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and layers: L2CAP, RFCOMM, SDP, AVDTP, AVCTP, GATT, ATT, BNEP, SMP, HCI.",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "aptX",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Codecs: SBC, AAC, aptX, LC3.",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "ble",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Players name the profile, not the protocol, service or codec it relies on.",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "bluetooth low energy",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Players name the profile, not the protocol, service or codec it relies on.",
+   "jev": 0.05,
+   "cost": 1
+  }
+ ]
+}

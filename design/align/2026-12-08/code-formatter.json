@@ -1,0 +1,148 @@
+{
+ "id": "code-formatter",
+ "prompt": "Name a code formatter",
+ "subtitle": "Rewrites layout only; not linters or editor features",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Biome": "accepted:Biome",
+  "Black": "accepted:Black",
+  "Prettier": "accepted:Prettier",
+  "Ruff": "accepted:Ruff",
+  "Spotless": "accepted:Spotless",
+  "astyle": "accepted:astyle",
+  "autopep8": "accepted:autopep8",
+  "clang-format": "accepted:clang-format",
+  "dprint": "accepted:dprint",
+  "gofmt": "accepted:gofmt",
+  "gofumpt": "accepted:gofumpt",
+  "google-java-format": "accepted:google-java-format",
+  "indent": "accepted:GNU indent",
+  "js-beautify": "accepted:js-beautify",
+  "ktlint": "accepted:ktlint",
+  "perltidy": "accepted:perltidy",
+  "php-cs-fixer": "accepted:php-cs-fixer",
+  "ruff format": "accepted:Ruff",
+  "rustfmt": "accepted:rustfmt",
+  "scalafmt": "accepted:scalafmt",
+  "shfmt": "accepted:shfmt",
+  "sqlfluff": "accepted:sqlfluff",
+  "stylua": "accepted:stylua",
+  "swift-format": "accepted:swift-format",
+  "swiftformat": "accepted:swift-format",
+  "uncrustify": "accepted:uncrustify",
+  "yapf": "accepted:yapf"
+ },
+ "rows": [
+  {
+   "guess": "ESLint",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "eslint without `--fix`",
+   "jev": 0.16,
+   "cost": 2
+  },
+  {
+   "guess": "StandardJS",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Linters with autofix",
+   "jev": 0.88,
+   "cost": 2
+  },
+  {
+   "guess": "beautify",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "the pretty-printers and beautifiers",
+   "jev": 1.56,
+   "cost": 1
+  },
+  {
+   "guess": "isort",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "rewrites source code's layout (indentation, spacing, line breaks, brace placement)",
+   "jev": 1.38,
+   "cost": 1
+  },
+  {
+   "guess": "rubocop",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "RuboCop's autocorrect are linters",
+   "jev": 0.64,
+   "cost": 1
+  },
+  {
+   "guess": "standard",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Linters with autofix",
+   "jev": 1.54,
+   "cost": 1
+  }
+ ]
+}

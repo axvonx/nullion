@@ -1,0 +1,112 @@
+{
+ "id": "windows-version",
+ "prompt": "Name a Windows version",
+ "subtitle": "Server, phone and embedded count too; not editions or service packs",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Win10": "accepted:Windows 10",
+  "Win11": "accepted:Windows 11",
+  "Win2k": "accepted:Windows 2000",
+  "Win7": "accepted:Windows 7",
+  "Win95": "accepted:Windows 95",
+  "Win98": "accepted:Windows 98",
+  "WinXP": "accepted:Windows XP",
+  "Windows 1.0": "accepted:Windows 10",
+  "Windows 10": "accepted:Windows 10",
+  "Windows 11": "accepted:Windows 11",
+  "Windows 2000": "accepted:Windows 2000",
+  "Windows 3.1": "accepted:Windows 3.1",
+  "Windows 3.11": "accepted:Windows 3.11",
+  "Windows 7": "accepted:Windows 7",
+  "Windows 8": "accepted:Windows 8",
+  "Windows 8.1": "accepted:Windows 8.1",
+  "Windows 95": "accepted:Windows 95",
+  "Windows 98": "accepted:Windows 98",
+  "Windows CE": "accepted:Windows CE",
+  "Windows ME": "accepted:Windows Me",
+  "Windows Mobile": "accepted:Windows Mobile",
+  "Windows NT": "accepted:Windows NT",
+  "Windows Server 2003": "accepted:Windows Server 2003",
+  "Windows Server 2012": "accepted:Windows Server 2012",
+  "Windows Server 2016": "accepted:Windows Server 2016",
+  "Windows Server 2019": "accepted:Windows Server 2019",
+  "Windows Server 2022": "accepted:Windows Server 2022",
+  "Windows Vista": "accepted:Windows Vista",
+  "Windows XP": "accepted:Windows XP"
+ },
+ "rows": [
+  {
+   "guess": "Vista",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any released Microsoft Windows version by name",
+   "jev": 1.97,
+   "cost": 1
+  },
+  {
+   "guess": "Windows Server",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Named Server releases",
+   "jev": 1.34,
+   "cost": 0
+  },
+  {
+   "guess": "Windows for Workgroups",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any released Microsoft Windows version by name",
+   "jev": 1.49,
+   "cost": 1
+  },
+  {
+   "guess": "XP",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the NT-based 2000, XP, Vista",
+   "jev": 1.88,
+   "cost": 1
+  }
+ ]
+}

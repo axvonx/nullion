@@ -1,0 +1,311 @@
+{
+ "id": "video-game-console-1990s",
+ "prompt": "Name a video game console from the 1990s",
+ "subtitle": "A specific console, handhelds included, not a brand or add-on",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "3DO": "accepted:3DO",
+  "Atari Jaguar": "accepted:Atari Jaguar",
+  "Dreamcast": "accepted:Dreamcast",
+  "GBC": "accepted:Game Boy Color",
+  "Game Boy Color": "accepted:Game Boy Color",
+  "Game Gear": "accepted:Game Gear",
+  "N64": "accepted:Nintendo 64",
+  "Neo Geo": "accepted:Neo Geo AES",
+  "Nintendo 64": "accepted:Nintendo 64",
+  "PS1": "accepted:PlayStation",
+  "PlayStation": "accepted:PlayStation",
+  "SNES": "accepted:Super Nintendo Entertainment System",
+  "Saturn": "accepted:Sega Saturn",
+  "Sega Dreamcast": "accepted:Dreamcast",
+  "Sega Game Gear": "accepted:Game Gear",
+  "Sega Saturn": "accepted:Sega Saturn",
+  "Sony PlayStation": "accepted:PlayStation",
+  "Super NES": "accepted:Super Nintendo Entertainment System",
+  "Super Nintendo": "accepted:Super Nintendo Entertainment System",
+  "Virtual Boy": "accepted:Virtual Boy",
+  "jaguar": "accepted:Atari Jaguar",
+  "philips cd-i": "accepted:Philips CD-i",
+  "psx": "accepted:PlayStation"
+ },
+ "rows": [
+  {
+   "guess": "GB",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "first released (in any market) between 1990 and 1999",
+   "jev": 1.29,
+   "cost": 1
+  },
+  {
+   "guess": "Game Boy",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "first released (in any market) between 1990 and 1999",
+   "jev": 1.55,
+   "cost": 2
+  },
+  {
+   "guess": "Game Boy Pocket",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model revisions and hardware variants of one console: PSone, Game Boy Pocket",
+   "jev": 1.69,
+   "cost": 0
+  },
+  {
+   "guess": "Genesis",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Consoles from before 1990",
+   "jev": 1.75,
+   "cost": 2
+  },
+  {
+   "guess": "Mega Drive",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Consoles from before 1990",
+   "jev": 1.67,
+   "cost": 2
+  },
+  {
+   "guess": "NES",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Consoles from before 1990 (NES",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "PC Engine",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Consoles from before 1990",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "Sega CD",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Add-ons and peripherals that need another console",
+   "jev": 0.21,
+   "cost": 2
+  },
+  {
+   "guess": "Sega Genesis",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Consoles from before 1990",
+   "jev": 1.77,
+   "cost": 2
+  },
+  {
+   "guess": "Sega Mega-CD",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Add-ons and peripherals that need another console: Sega 32X, Mega-CD",
+   "jev": 0.16,
+   "cost": 0
+  },
+  {
+   "guess": "TurboGrafx-16",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Consoles from before 1990",
+   "jev": 1.62,
+   "cost": 2
+  },
+  {
+   "guess": "atar",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not the name of a model revision, add-on, or company",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "atari",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Atari as a company",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "atari 26000",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Consoles from before 1990",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "atari 3000",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "first released (in any market) between 1990 and 1999",
+   "jev": 0.78,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "video-codec",
+ "prompt": "Name a video codec",
+ "subtitle": "A specific codec, not a container or pixel format",
+ "has_spec": false,
+ "probes": 32,
+ "accepted": {
+  "AV1": "accepted:AV1",
+  "AVC": "accepted:H.264",
+  "DNxHD": "accepted:DNxHD",
+  "Dirac": "accepted:Dirac",
+  "DivX": "accepted:DivX",
+  "H.263": "accepted:H.263",
+  "H.264": "accepted:H.264",
+  "H.265": "accepted:HEVC",
+  "H264": "accepted:H.264",
+  "HEVC": "accepted:HEVC",
+  "MJPEG": "accepted:Motion JPEG",
+  "MPEG-2": "accepted:MPEG-2",
+  "MPEG-4": "accepted:MPEG-4",
+  "Motion JPEG": "accepted:Motion JPEG",
+  "ProRes": "accepted:ProRes",
+  "Theora": "accepted:Theora",
+  "VC-1": "accepted:VC-1",
+  "VP8": "accepted:VP8",
+  "VP9": "accepted:VP9",
+  "WMV": "accepted:WMV",
+  "XviD": "accepted:Xvid",
+  "apple prores": "accepted:ProRes",
+  "cinepak": "accepted:Cinepak",
+  "h.266": "accepted:VVC",
+  "h265": "accepted:HEVC",
+  "mpeg2": "accepted:MPEG-2",
+  "mpeg4": "accepted:MPEG-4",
+  "vvc": "accepted:VVC",
+  "x264": "accepted:H.264",
+  "x265": "accepted:HEVC"
+ },
+ "rows": [
+  {
+   "guess": "MP4",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named video compression codec",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "VP10",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "historical",
+   "jev": 1.92,
+   "cost": 1
+  }
+ ]
+}

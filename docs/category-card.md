@@ -173,6 +173,42 @@ So the written definition made the judge more consistent. That's one model and 1
 - Gemini also fuzzes the loose readings (memory usage, CPU usage, console.log, rubber duck), which is exactly what
   probes a subtitle's edges.
 
+## Phase 0 results (2026-12-08, `design/align/2026-12-08/README.md`)
+
+All 222 approved categories, 1,148 calls, 3.09M input and 1.31M output tokens. Gemini, batched six categories a call,
+didn't move its weekly quota (67% before and after).
+
+Totals: **391 gap, 132 misaligned, 1,099 excluded (161 of them named by both reader families unprompted), 1,037 split.**
+
+- **Misaligned is mostly about level, as before.** The card is at one level and the player names another, while the
+  subtitle is silent on it. Top categories: microprocessor 13, linux-kernel-thread 9, linux-boot-parameter 7,
+  video-game-console-1990s 6. Examples:
+  - **instance vs. family:** `kswapd0` for kswapd;
+  - **value vs. key:** `console=ttyS0` for `console=`;
+  - **SKU vs. model:** Intel Core i7-7700K;
+  - **marketing name vs. chip:** Apple M1;
+  - **a date rule:** "first released in any market", so the Genesis (Japan 1988) and Game Boy (1989) are not 1990s
+    consoles.
+
+  The one-member alias rule (`docs/decisions.md`) settles the first two outright.
+- **Gaps are mostly real.** In a sample of 30 I read, about 14 were missing answers and about 8 were name forms of an
+  existing line (OSPF routing, TCP Vegas spelled "Vegas TCP", MRU eviction). About 4 were junk:
+  - the prompt's own noun ("Bootloader");
+  - joined names ("Dennis Ritchie / Ken Thompson");
+  - garbage ("Alan Turing gay").
+
+  The missing answers included RTX 3090, Radeon 7900 XTX, PRTG, Mantine, CONFIG_SECCOMP, OKLCH and Skip Ellis.
+- **Reader diversity holds at scale.** Of the 391 gaps, 200 came from Haiku alone, 109 from Gemini alone and 47 from
+  both.
+- **High-cost exclusions are the definition choices most at odds with natural reading.** Examples: Pentium
+  (microprocessor: "a brand"), npm (build tool), Express (web server), IEEE 754 (floating-point format), Ed25519
+  (elliptic curve), Prettier (static analysis tool).
+- **Judge noise to filter before Phase 1:**
+  - J_text sometimes accepts the prompt's own noun ("fuzzer" for "Name a fuzzer"). A deterministic rule should
+    reject the category noun and joined names before any judge sees them.
+  - Split (1,037) is the biggest class. Most of it is one J_text flip or borderline, so Phase 1 needs the
+    stronger-judge pass before splits become rulings.
+
 ## Cost and model choice (checked 2026-12-08)
 
 | Call | Input tokens | Notes |

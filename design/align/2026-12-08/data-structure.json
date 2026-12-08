@@ -1,0 +1,63 @@
+{
+ "id": "data-structure",
+ "prompt": "Name a data structure",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "AVL tree": "accepted:AVL tree",
+  "ArrayList": "accepted:array",
+  "B-tree": "accepted:B-tree",
+  "Fenwick tree": "accepted:Fenwick tree",
+  "adjacency list": "accepted:adjacency list",
+  "array": "accepted:array",
+  "array list": "accepted:array",
+  "binary search tree": "accepted:binary search tree",
+  "binary tree": "accepted:binary tree",
+  "bloom filter": "accepted:bloom filter",
+  "deque": "accepted:deque",
+  "dictionary": "accepted:hash table",
+  "disjoint set": "accepted:disjoint-set",
+  "doubly linked list": "accepted:doubly linked list",
+  "graph": "accepted:graph",
+  "hash map": "accepted:hash table",
+  "hash table": "accepted:hash table",
+  "hashmap": "accepted:hash table",
+  "heap": "accepted:heap",
+  "linked list": "accepted:linked list",
+  "linked-list": "accepted:linked list",
+  "matrix": "accepted:matrix",
+  "priority queue": "accepted:priority queue",
+  "queue": "accepted:queue",
+  "red-black tree": "accepted:tree",
+  "segment tree": "accepted:segment tree",
+  "set": "accepted:set",
+  "skip list": "accepted:skip list",
+  "stack": "accepted:stack",
+  "struct": "accepted:Struct",
+  "tree": "accepted:tree",
+  "trie": "accepted:trie",
+  "union-find": "accepted:disjoint-set",
+  "vector": "accepted:array"
+ },
+ "rows": [
+  {
+   "guess": "Square matrix",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Abstract designs and textbook structures named for their shape",
+   "jev": 1.31,
+   "cost": 0
+  }
+ ]
+}

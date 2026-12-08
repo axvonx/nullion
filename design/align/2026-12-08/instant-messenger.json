@@ -1,0 +1,115 @@
+{
+ "id": "instant-messenger",
+ "prompt": "Name an instant messenger",
+ "subtitle": "Chat apps or protocols, not social networks or email",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "AIM": "accepted:AIM",
+  "AOL Instant Messenger": "accepted:AIM",
+  "Adium": "accepted:Adium",
+  "BBM": "accepted:BlackBerry Messenger",
+  "Discord": "accepted:Discord",
+  "Element": "accepted:Element",
+  "Facebook Messenger": "accepted:Facebook Messenger",
+  "Google Chat": "accepted:Google Chat",
+  "Google Talk": "accepted:Google Talk",
+  "Gtalk": "accepted:Google Talk",
+  "ICQ": "accepted:ICQ",
+  "IRC": "accepted:IRC",
+  "Jabber": "accepted:XMPP",
+  "KakaoTalk": "accepted:KakaoTalk",
+  "Line": "accepted:LINE",
+  "MSN Messenger": "accepted:MSN Messenger",
+  "Matrix": "accepted:Matrix",
+  "Messenger": "accepted:Messenger",
+  "Microsoft Teams": "accepted:Microsoft Teams",
+  "Pidgin": "accepted:Pidgin",
+  "Signal": "accepted:Signal",
+  "Skype": "accepted:Skype",
+  "Slack": "accepted:Slack",
+  "Telegram": "accepted:Telegram",
+  "Trillian": "accepted:Trillian",
+  "Viber": "accepted:Viber",
+  "WeChat": "accepted:WeChat",
+  "WhatsApp": "accepted:WhatsApp",
+  "Windows Live Messenger": "accepted:MSN Messenger",
+  "XMPP": "accepted:XMPP",
+  "Yahoo Messenger": "accepted:Yahoo! Messenger",
+  "iMessage": "accepted:iMessage"
+ },
+ "rows": [
+  {
+   "guess": "Rich Communication Services",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the wire standards messengers spoke",
+   "jev": 1.47,
+   "cost": 0
+  },
+  {
+   "guess": "SMS",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SMS and MMS as standards",
+   "jev": 0.56,
+   "cost": 0
+  },
+  {
+   "guess": "Snapchat",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Social networks whose main purpose is not messaging",
+   "jev": 0.76,
+   "cost": 1
+  },
+  {
+   "guess": "Teams",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Team and workplace chat apps where the core activity is",
+   "jev": 1.36,
+   "cost": 1
+  }
+ ]
+}

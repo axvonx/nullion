@@ -1,0 +1,152 @@
+{
+ "id": "tech-conference",
+ "prompt": "Name a tech conference or trade show",
+ "subtitle": "A recurring series, industry or academic, not a single year's edition",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "AWS re:Invent": "accepted:AWS re:Invent",
+  "Black Hat": "accepted:Black Hat",
+  "Build": "accepted:Microsoft Build",
+  "CES": "accepted:CES",
+  "CeBIT": "accepted:CeBIT",
+  "Comdex": "accepted:COMDEX",
+  "Computex": "accepted:Computex",
+  "DEF CON": "accepted:DEF CON",
+  "Defcon": "accepted:DEF CON",
+  "Dreamforce": "accepted:Dreamforce",
+  "E3": "accepted:E3",
+  "FOSDEM": "accepted:FOSDEM",
+  "GDC": "accepted:Game Developers Conference",
+  "GTC": "accepted:Nvidia GTC",
+  "Gamescom": "accepted:Gamescom",
+  "Google I/O": "accepted:Google I/O",
+  "Hot Chips": "accepted:Hot Chips",
+  "Ignite": "accepted:Microsoft Ignite",
+  "KubeCon": "accepted:KubeCon",
+  "MWC": "accepted:MWC",
+  "Microsoft Build": "accepted:Microsoft Build",
+  "Mobile World Congress": "accepted:MWC",
+  "Nvidia GTC": "accepted:Nvidia GTC",
+  "Oracle OpenWorld": "accepted:Oracle OpenWorld",
+  "PAX": "accepted:PAX",
+  "PyCon": "accepted:PyCon",
+  "RSA": "accepted:RSA Conference",
+  "RSA Conference": "accepted:RSA Conference",
+  "SIGGRAPH": "accepted:SIGGRAPH",
+  "SXSW": "accepted:South by Southwest",
+  "WWDC": "accepted:Worldwide Developers Conference",
+  "Web Summit": "accepted:Web Summit",
+  "re:Invent": "accepted:AWS re:Invent"
+ },
+ "rows": [
+  {
+   "guess": "Apple event",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "one-off keynotes with no recurring series",
+   "jev": 0.88,
+   "cost": 1
+  },
+  {
+   "guess": "CES 2027",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A single edition as its own answer",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "Money20/20",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Computing-adjacent shows with a substantial technology program",
+   "jev": 1.51,
+   "cost": 1
+  },
+  {
+   "guess": "NAB Show",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "NAB broadcast beyond its computing content",
+   "jev": 1.64,
+   "cost": 1
+  },
+  {
+   "guess": "SXSW Interactive",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Computing-adjacent shows with a substantial technology program",
+   "jev": 1.62,
+   "cost": 1
+  },
+  {
+   "guess": "TechCrunch Disrupt",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any recurring named event whose subject is computing, software, hardware",
+   "jev": 1.95,
+   "cost": 1
+  }
+ ]
+}

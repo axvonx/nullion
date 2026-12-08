@@ -1,0 +1,237 @@
+{
+ "id": "ide",
+ "prompt": "Name an IDE",
+ "subtitle": "Not plain text editors or game engine editors",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Android Studio": "accepted:Android Studio",
+  "CLion": "accepted:CLion",
+  "Code::Blocks": "accepted:Code::Blocks",
+  "Cursor": "accepted:Cursor",
+  "Eclipse": "accepted:Eclipse",
+  "GoLand": "accepted:GoLand",
+  "IDEA": "accepted:IntelliJ IDEA",
+  "IntelliJ": "accepted:IntelliJ IDEA",
+  "IntelliJ IDEA": "accepted:IntelliJ IDEA",
+  "NetBeans": "accepted:NetBeans",
+  "PhpStorm": "accepted:PhpStorm",
+  "PyCharm": "accepted:PyCharm",
+  "Qt Creator": "accepted:Qt Creator",
+  "RStudio": "accepted:RStudio",
+  "Rider": "accepted:JetBrains Rider",
+  "RubyMine": "accepted:RubyMine",
+  "Spyder": "accepted:Spyder",
+  "VS Code": "accepted:Visual Studio Code",
+  "VSCode": "accepted:Visual Studio Code",
+  "Visual Studio": "accepted:Visual Studio",
+  "Visual Studio Code": "accepted:Visual Studio Code",
+  "WebStorm": "accepted:WebStorm",
+  "Xcode": "accepted:Xcode",
+  "Zed": "accepted:Zed"
+ },
+ "rows": [
+  {
+   "guess": "Atom",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors",
+   "jev": 0.6,
+   "cost": 2
+  },
+  {
+   "guess": "Code",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Only named products count",
+   "jev": 0.73,
+   "cost": 1
+  },
+  {
+   "guess": "Emacs",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Emacs is a near miss and needs an owner ruling",
+   "jev": 0.47,
+   "cost": 2
+  },
+  {
+   "guess": "GNU Emacs",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Emacs is a near miss and needs an owner ruling",
+   "jev": 0.43,
+   "cost": 0
+  },
+  {
+   "guess": "Neovim",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors, including vi, Vim",
+   "jev": 0.29,
+   "cost": 1
+  },
+  {
+   "guess": "Notepad++",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors, including",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "Sublime",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors, including",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "Sublime Text",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors, including",
+   "jev": 0.22,
+   "cost": 2
+  },
+  {
+   "guess": "VS",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Only named products count",
+   "jev": 1.55,
+   "cost": 1
+  },
+  {
+   "guess": "Vim",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors, including vi, Vim",
+   "jev": 0.12,
+   "cost": 2
+  },
+  {
+   "guess": "Visual Basic .NET",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Only named products count",
+   "jev": 0.86,
+   "cost": 0
+  }
+ ]
+}

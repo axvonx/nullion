@@ -1,0 +1,320 @@
+{
+ "id": "fuzzer",
+ "prompt": "Name a fuzzer",
+ "subtitle": "Not web proxies or scanners like Burp Suite or OWASP ZAP",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "AFL": "accepted:AFL",
+  "AFL++": "accepted:AFL++",
+  "Atheris": "accepted:Atheris",
+  "Driller": "accepted:Driller",
+  "Jazzer": "accepted:Jazzer",
+  "Peach": "accepted:Peach",
+  "Radamsa": "accepted:Radamsa",
+  "Sulley": "accepted:Sulley",
+  "Wfuzz": "accepted:wfuzz",
+  "boofuzz": "accepted:boofuzz",
+  "cargo-fuzz": "accepted:cargo-fuzz",
+  "ffuf": "accepted:ffuf",
+  "go-fuzz": "accepted:go-fuzz",
+  "honggfuzz": "accepted:honggfuzz",
+  "libFuzzer": "accepted:libFuzzer",
+  "syzkaller": "accepted:syzkaller",
+  "zzuf": "accepted:zzuf"
+ },
+ "rows": [
+  {
+   "guess": "Burp Intruder",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "even where they include a fuzzing feature",
+   "jev": 0.11,
+   "cost": 2
+  },
+  {
+   "guess": "ClusterFuzz",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "these run fuzzers, they are not one",
+   "jev": 1.97,
+   "cost": 2
+  },
+  {
+   "guess": "DirBuster",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "web and HTTP: wfuzz, ffuf",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "Echidna",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "on any platform",
+   "jev": 1.89,
+   "cost": 1
+  },
+  {
+   "guess": "Gobuster",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "web and HTTP: wfuzz, ffuf",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "Hypothesis",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Property-based testing frameworks (QuickCheck, Hypothesis, proptest)",
+   "jev": 0.92,
+   "cost": 1
+  },
+  {
+   "guess": "KLEE",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Symbolic and concolic execution engines (KLEE, angr, SAGE)",
+   "jev": 1.22,
+   "cost": 2
+  },
+  {
+   "guess": "Mayhem",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Named fuzzers as tools, frameworks or research systems",
+   "jev": 1.44,
+   "cost": 1
+  },
+  {
+   "guess": "Medusa",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named fuzzers as tools, frameworks or research systems",
+   "jev": 0.86,
+   "cost": 1
+  },
+  {
+   "guess": "OSS-Fuzz",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Fuzzing services and infrastructure (OSS-Fuzz, ClusterFuzz)",
+   "jev": 1.25,
+   "cost": 2
+  },
+  {
+   "guess": "QuickCheck",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Property-based testing frameworks (QuickCheck, Hypothesis, proptest)",
+   "jev": 1.25,
+   "cost": 1
+  },
+  {
+   "guess": "fuzz tester",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A player may name a fuzzer by its tool name or its project name",
+   "jev": 1.09,
+   "cost": 1
+  },
+  {
+   "guess": "fuzzer",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A player may name a fuzzer by its tool name or its project name",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "fuzzing tool",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A player may name a fuzzer by its tool name or its project name",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "random input generator",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A player may name a fuzzer by its tool name or its project name",
+   "jev": 1.28,
+   "cost": 1
+  },
+  {
+   "guess": "sqlmap",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Vulnerability scanners and web proxies",
+   "jev": 0.35,
+   "cost": 1
+  }
+ ]
+}

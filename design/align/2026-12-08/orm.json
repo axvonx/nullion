@@ -1,0 +1,212 @@
+{
+ "id": "orm",
+ "prompt": "Name an ORM",
+ "subtitle": "Document-database mappers count; query builders and drivers don't",
+ "has_spec": true,
+ "probes": 45,
+ "accepted": {
+  "ActiveRecord": "accepted:ActiveRecord",
+  "Beego ORM": "accepted:Beego ORM",
+  "Core Data": "accepted:Core Data",
+  "Dapper": "accepted:Dapper",
+  "Diesel": "accepted:Diesel",
+  "Django ORM": "accepted:Django ORM",
+  "Doctrine": "accepted:Doctrine",
+  "Drizzle": "accepted:Drizzle ORM",
+  "EF Core": "accepted:Entity Framework",
+  "Ecto": "accepted:Ecto",
+  "Eloquent": "accepted:Eloquent",
+  "Ent": "accepted:Ent",
+  "Entity Framework": "accepted:Entity Framework",
+  "GORM": "accepted:GORM",
+  "Hibernate": "accepted:Hibernate",
+  "Hibernate ORM": "accepted:Hibernate",
+  "LINQ to SQL": "accepted:LINQ to SQL",
+  "Laravel Eloquent": "accepted:Eloquent",
+  "MikroORM": "accepted:MikroORM",
+  "Mongoose": "accepted:Mongoose",
+  "NHibernate": "accepted:NHibernate",
+  "Objection.js": "accepted:Objection.js",
+  "Peewee": "accepted:Peewee",
+  "Pony ORM": "accepted:Pony ORM",
+  "Prisma": "accepted:Prisma",
+  "Propel": "accepted:Propel",
+  "Realm": "accepted:Realm",
+  "Room": "accepted:Room",
+  "SQLAlchemy": "accepted:SQLAlchemy",
+  "SQLAlchemy ORM": "accepted:SQLAlchemy",
+  "SQLObject": "accepted:SQLObject",
+  "Sea-ORM": "accepted:SeaORM",
+  "SeaORM": "accepted:SeaORM",
+  "Sequelize": "accepted:Sequelize",
+  "Tortoise ORM": "accepted:Tortoise ORM",
+  "TypeORM": "accepted:TypeORM"
+ },
+ "rows": [
+  {
+   "guess": "Knex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query builders and SQL-first mappers",
+   "jev": 0.07,
+   "cost": 2
+  },
+  {
+   "guess": "Kysely",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query builders and SQL-first mappers",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "MyBatis",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SQL-first mappers",
+   "jev": 0.5,
+   "cost": 2
+  },
+  {
+   "guess": "ORM",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Judged by the name people say for the tool",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "Rails ORM",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "the Active Record ORM",
+   "jev": 1.49,
+   "cost": 1
+  },
+  {
+   "guess": "SQLx",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Database drivers and connectors",
+   "jev": 0.34,
+   "cost": 1
+  },
+  {
+   "guess": "jOOQ",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query builders and SQL-first mappers",
+   "jev": 0.19,
+   "cost": 2
+  },
+  {
+   "guess": "object relational mapper",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Judged by the name people say for the tool",
+   "jev": 0.91,
+   "cost": 1
+  },
+  {
+   "guess": "object-relational mapping",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "A library or framework that maps database rows",
+   "jev": 0.44,
+   "cost": 1
+  }
+ ]
+}

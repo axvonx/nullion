@@ -1,0 +1,182 @@
+{
+ "id": "code-smell",
+ "prompt": "Name a code smell",
+ "subtitle": "A code-level smell, not a bug, a refactoring or a metric",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Copy paste": "accepted:copy-paste programming",
+  "Data clumps": "accepted:data clumps",
+  "Dead code": "accepted:dead code",
+  "Divergent change": "accepted:divergent change",
+  "Duplicated code": "accepted:duplicated code",
+  "Feature envy": "accepted:feature envy",
+  "God class": "accepted:large class",
+  "Large class": "accepted:large class",
+  "Lazy class": "accepted:lazy class",
+  "Long method": "accepted:long method",
+  "Long parameter list": "accepted:long parameter list",
+  "Magic numbers": "accepted:magic number",
+  "Message chains": "accepted:message chains",
+  "Middle man": "accepted:middle man",
+  "Primitive obsession": "accepted:primitive obsession",
+  "Shotgun surgery": "accepted:shotgun surgery",
+  "Spaghetti code": "accepted:spaghetti code",
+  "Speculative generality": "accepted:speculative generality",
+  "boolean blindness": "accepted:Boolean blindness",
+  "comments": "accepted:comments as deodorant",
+  "data clump": "accepted:data clumps",
+  "god object": "accepted:large class",
+  "inappropriate intimacy": "accepted:inappropriate intimacy",
+  "refused bequest": "accepted:refused bequest",
+  "yo-yo problem": "accepted:yo-yo problem"
+ },
+ "rows": [
+  {
+   "guess": "Comments explaining bad code",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Comments as Deodorant",
+   "jev": 0.97,
+   "cost": 1
+  },
+  {
+   "guess": "Deep nesting",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "a named folk smell that experts use in talk or writing",
+   "jev": 1.77,
+   "cost": 2
+  },
+  {
+   "guess": "Global variables",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a named folk smell that experts use in talk or writing",
+   "jev": 1.58,
+   "cost": 1
+  },
+  {
+   "guess": "Gold plating",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "principles (SOLID, DRY, YAGNI, KISS)",
+   "jev": 0.84,
+   "cost": 1
+  },
+  {
+   "guess": "Goto",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Gotchas that experts do not call smells",
+   "jev": 1.34,
+   "cost": 1
+  },
+  {
+   "guess": "Hardcoded values",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "a named folk smell that experts use in talk or writing",
+   "jev": 1.35,
+   "cost": 1
+  },
+  {
+   "guess": "Tight coupling",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "coupling counts",
+   "jev": 1.53,
+   "cost": 2
+  },
+  {
+   "guess": "global state",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a named folk smell that experts use in talk or writing",
+   "jev": 1.66,
+   "cost": 1
+  }
+ ]
+}

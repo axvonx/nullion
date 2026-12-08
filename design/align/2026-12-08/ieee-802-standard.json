@@ -1,0 +1,104 @@
+{
+ "id": "ieee-802-standard",
+ "prompt": "Name an IEEE 802 standard",
+ "subtitle": "Standards and working groups by 802 number, not products or brands",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "802.11": "accepted:802.11",
+  "802.11a": "accepted:802.11a",
+  "802.11ac": "accepted:802.11ac",
+  "802.11ax": "accepted:802.11ax",
+  "802.11b": "accepted:802.11b",
+  "802.11be": "accepted:802.11be",
+  "802.11g": "accepted:802.11g",
+  "802.11i": "accepted:802.11i",
+  "802.11n": "accepted:802.11n",
+  "802.15": "accepted:802.15",
+  "802.15.1": "accepted:Bluetooth",
+  "802.15.4": "accepted:802.15.4",
+  "802.16": "accepted:802.16",
+  "802.18": "accepted:802.18",
+  "802.1AB": "accepted:802.1AB",
+  "802.1D": "accepted:802.1D",
+  "802.1Q": "accepted:802.1Q",
+  "802.1X": "accepted:802.1X",
+  "802.1s": "accepted:Multiple Spanning Tree Protocol",
+  "802.1w": "accepted:802.1w",
+  "802.2": "accepted:802.2",
+  "802.3": "accepted:802.3",
+  "802.3ab": "accepted:802.3ab",
+  "802.3af": "accepted:802.3af",
+  "802.3at": "accepted:802.3at",
+  "802.3bt": "accepted:802.3bt",
+  "802.3u": "accepted:Fast Ethernet",
+  "802.3z": "accepted:802.3z",
+  "802.4": "accepted:802.4",
+  "802.5": "accepted:Token Ring",
+  "Bluetooth": "accepted:Bluetooth",
+  "Ethernet": "accepted:802.3",
+  "LLC": "accepted:802.2",
+  "Spanning Tree": "accepted:802.1D",
+  "Token Ring": "accepted:Token Ring",
+  "Wi-Fi": "accepted:802.11",
+  "WiFi": "accepted:802.11",
+  "WiMAX": "accepted:802.16",
+  "Zigbee": "accepted:802.15.4"
+ },
+ "rows": [
+  {
+   "guess": "paj",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named IEEE 802 LAN/MAN standard",
+   "jev": 0.42,
+   "cost": 1
+  },
+  {
+   "guess": "pan",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Wireless personal area: 802.15.1",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "wireless pan",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "or the family it defines",
+   "jev": 0.79,
+   "cost": 1
+  }
+ ]
+}

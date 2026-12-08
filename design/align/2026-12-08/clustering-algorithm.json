@@ -1,0 +1,129 @@
+{
+ "id": "clustering-algorithm",
+ "prompt": "Name a clustering algorithm",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Agglomerative": "accepted:agglomerative clustering",
+  "BIRCH": "accepted:BIRCH",
+  "CLARANS": "accepted:CLARANS",
+  "CURE": "accepted:CURE",
+  "Canopy clustering": "accepted:canopy clustering",
+  "DBSCAN": "accepted:DBSCAN",
+  "Expectation-Maximization": "accepted:Gaussian mixture model",
+  "Fuzzy c-means": "accepted:fuzzy c-means",
+  "GMM": "accepted:Gaussian mixture model",
+  "Gaussian mixture model": "accepted:Gaussian mixture model",
+  "HDBSCAN": "accepted:HDBSCAN",
+  "K means": "accepted:k-means",
+  "K-means": "accepted:k-means",
+  "KMeans": "accepted:k-means",
+  "OPTICS": "accepted:OPTICS",
+  "PAM": "accepted:k-medoids",
+  "SOM": "accepted:self-organizing map",
+  "Self-organizing map": "accepted:self-organizing map",
+  "Ward's method": "accepted:Ward's method",
+  "affinity propagation": "accepted:affinity propagation",
+  "agglomerative clustering": "accepted:agglomerative clustering",
+  "complete linkage": "accepted:complete-linkage clustering",
+  "hierarchical clustering": "accepted:hierarchical clustering",
+  "k-medoids": "accepted:k-medoids",
+  "kmeans++": "accepted:k-means++",
+  "mean shift": "accepted:mean shift",
+  "single linkage": "accepted:single-linkage clustering",
+  "spectral clustering": "accepted:spectral clustering"
+ },
+ "rows": [
+  {
+   "guess": "Divisive",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Hierarchical: ... build a tree of nested groups",
+   "jev": 0.98,
+   "cost": 1
+  },
+  {
+   "guess": "KNN",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "nearest-neighbour methods (k-NN, SVM, decision trees)",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "Leiden",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Graph community detection (Louvain, Leiden, Infomap)",
+   "jev": 1.82,
+   "cost": 1
+  },
+  {
+   "guess": "Louvain",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Graph community detection (Louvain, Leiden, Infomap)",
+   "jev": 1.91,
+   "cost": 1
+  },
+  {
+   "guess": "k-nearest neighbors",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "nearest-neighbour methods (k-NN, SVM, decision trees)",
+   "jev": 0.19,
+   "cost": 1
+  }
+ ]
+}

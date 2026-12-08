@@ -1,0 +1,185 @@
+{
+ "id": "process-vm",
+ "prompt": "Name a bytecode virtual machine",
+ "subtitle": "Bytecode runtimes by name, not VirtualBox-style VMs or languages",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  ".NET CLR": "accepted:CLR",
+  "ART": "accepted:Android Runtime",
+  "Android Runtime": "accepted:Android Runtime",
+  "BEAM": "accepted:BEAM",
+  "CLR": "accepted:CLR",
+  "CPython": "accepted:CPython",
+  "Common Language Runtime": "accepted:CLR",
+  "Dalvik": "accepted:Dalvik",
+  "Duktape": "accepted:Duktape",
+  "EVM": "accepted:EVM",
+  "Erlang VM": "accepted:BEAM",
+  "GraalVM": "accepted:GraalVM",
+  "JVM": "accepted:JVM",
+  "Java Virtual Machine": "accepted:JVM",
+  "Lua VM": "accepted:Lua",
+  "LuaJIT": "accepted:LuaJIT",
+  "Mono": "accepted:Mono",
+  "P-machine": "accepted:p-code machine",
+  "Parrot": "accepted:Parrot virtual machine",
+  "PyPy": "accepted:PyPy",
+  "Ruby VM": "accepted:YARV",
+  "SpiderMonkey": "accepted:SpiderMonkey",
+  "V8": "accepted:V8",
+  "Wasm": "accepted:WebAssembly",
+  "WebAssembly": "accepted:WebAssembly",
+  "YARV": "accepted:YARV",
+  "Zend Engine": "accepted:Zend Engine",
+  "eBPF": "accepted:eBPF"
+ },
+ "rows": [
+  {
+   "guess": "CPython and PyPy",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Players name the VM by its implementation or project name",
+   "jev": 1.61,
+   "cost": 0
+  },
+  {
+   "guess": "LLVM IR",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IRs and shader ISAs that are not run by a VM",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "Node.js",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named program, runtime",
+   "jev": 0.47,
+   "cost": 0
+  },
+  {
+   "guess": "Python VM",
+   "from": [
+    "haiku",
+    "gemini",
+    "playtest"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not the language alone",
+   "jev": 1.16,
+   "cost": 3
+  },
+  {
+   "guess": "Smalltalk VM",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Smalltalk-80",
+   "jev": 1.64,
+   "cost": 1
+  },
+  {
+   "guess": "Tcl VM",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Tcl",
+   "jev": 1.39,
+   "cost": 1
+  },
+  {
+   "guess": "llvm",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IRs and shader ISAs that are not run by a VM",
+   "jev": 0.57,
+   "cost": 1
+  },
+  {
+   "guess": "scala vm",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Languages, compilers and file formats instead of the VM",
+   "jev": 0.95,
+   "cost": 1
+  }
+ ]
+}

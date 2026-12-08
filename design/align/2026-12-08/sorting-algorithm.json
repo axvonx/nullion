@@ -1,0 +1,94 @@
+{
+ "id": "sorting-algorithm",
+ "prompt": "Name a sorting algorithm",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Bogo sort": "accepted:bogosort",
+  "Bubble sort": "accepted:bubble sort",
+  "Bucket sort": "accepted:bucket sort",
+  "Cocktail sort": "accepted:cocktail shaker sort",
+  "Comb sort": "accepted:comb sort",
+  "Counting sort": "accepted:counting sort",
+  "Gnome sort": "accepted:gnome sort",
+  "Heap sort": "accepted:heapsort",
+  "Heapsort": "accepted:heapsort",
+  "Insertion sort": "accepted:insertion sort",
+  "Introsort": "accepted:introsort",
+  "Merge sort": "accepted:merge sort",
+  "Mergesort": "accepted:merge sort",
+  "Pancake sort": "accepted:pancake sorting",
+  "Quick sort": "accepted:quicksort",
+  "Quicksort": "accepted:quicksort",
+  "Radix sort": "accepted:radix sort",
+  "Selection sort": "accepted:selection sort",
+  "Shell sort": "accepted:shell sort",
+  "Stooge sort": "accepted:stooge sort",
+  "Tim sort": "accepted:timsort",
+  "Timsort": "accepted:timsort",
+  "Tree sort": "accepted:tree sort",
+  "bitonic sort": "accepted:bitonic sort",
+  "bogosort": "accepted:bogosort",
+  "bubblesort": "accepted:bubble sort",
+  "cycle sort": "accepted:cycle sort",
+  "patience sort": "accepted:patience sorting",
+  "sleep sort": "accepted:sleep sort"
+ },
+ "rows": [
+  {
+   "guess": "Bubble",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "bubble sort",
+   "jev": 1.77,
+   "cost": 1
+  },
+  {
+   "guess": "QS",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "quicksort",
+   "jev": 1.32,
+   "cost": 1
+  },
+  {
+   "guess": "std::sort",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sort calls and library functions",
+   "jev": 1.05,
+   "cost": 0
+  }
+ ]
+}

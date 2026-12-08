@@ -1,0 +1,147 @@
+{
+ "id": "static-analysis-tool",
+ "prompt": "Name a static analysis tool",
+ "subtitle": "Bug-finding code checkers, not disassemblers or compilers",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Bandit": "accepted:Bandit",
+  "Checkstyle": "accepted:Checkstyle",
+  "Clippy": "accepted:Clippy",
+  "CodeQL": "accepted:CodeQL",
+  "Coverity": "accepted:Coverity",
+  "ESLint": "accepted:ESLint",
+  "FindBugs": "accepted:FindBugs",
+  "Flake8": "accepted:flake8",
+  "Infer": "accepted:Infer",
+  "PHPStan": "accepted:PHPStan",
+  "PMD": "accepted:PMD",
+  "Psalm": "accepted:Psalm",
+  "Pylint": "accepted:Pylint",
+  "Pyright": "accepted:Pyright",
+  "RuboCop": "accepted:RuboCop",
+  "Ruff": "accepted:Ruff",
+  "Semgrep": "accepted:Semgrep",
+  "SonarQube": "accepted:SonarQube",
+  "SpotBugs": "accepted:FindBugs",
+  "Stylelint": "accepted:Stylelint",
+  "TSLint": "accepted:TSLint",
+  "clang-tidy": "accepted:Clang-Tidy",
+  "cppcheck": "accepted:Cppcheck",
+  "go vet": "accepted:go vet",
+  "golangci-lint": "accepted:golangci-lint",
+  "mypy": "accepted:mypy"
+ },
+ "rows": [
+  {
+   "guess": "IntelliJ IDEA",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDE inspections",
+   "jev": 0.7,
+   "cost": 0
+  },
+  {
+   "guess": "Prettier",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formatters and style-only tools: clang-format, black, prettier, gofmt",
+   "jev": 0.39,
+   "cost": 2
+  },
+  {
+   "guess": "Sonar",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A tool by its project name when that is how people say it",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "SonarLint",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "IDE inspections",
+   "jev": 1.94,
+   "cost": 1
+  },
+  {
+   "guess": "TypeScript",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Compilers and interpreters (gcc, javac, rustc)",
+   "jev": 0.71,
+   "cost": 0
+  },
+  {
+   "guess": "gofmt",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formatters and style-only tools: clang-format, black, prettier, gofmt",
+   "jev": 0.32,
+   "cost": 0
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "id": "chatbot",
+ "prompt": "Name a chatbot or AI assistant",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "Alexa": "accepted:Alexa",
+  "Bard": "accepted:Google Gemini",
+  "Bing Chat": "accepted:Microsoft Copilot",
+  "Bixby": "accepted:Bixby",
+  "Character.AI": "accepted:Character.ai",
+  "ChatGPT": "accepted:ChatGPT",
+  "Claude": "accepted:Claude",
+  "Cleverbot": "accepted:Cleverbot",
+  "Copilot": "accepted:Microsoft Copilot",
+  "Cortana": "accepted:Cortana",
+  "DeepSeek": "accepted:DeepSeek",
+  "Eliza": "accepted:ELIZA",
+  "GPT": "accepted:ChatGPT",
+  "GPT-4": "accepted:ChatGPT",
+  "Gemini": "accepted:Google Gemini",
+  "Google Assistant": "accepted:Google Assistant",
+  "Grok": "accepted:Grok",
+  "HuggingChat": "accepted:HuggingChat",
+  "Meta AI": "accepted:Meta AI",
+  "Perplexity": "accepted:Perplexity",
+  "Pi": "accepted:Pi",
+  "Poe": "accepted:Poe",
+  "Qwen": "accepted:Qwen",
+  "Replika": "accepted:Replika",
+  "Siri": "accepted:Siri",
+  "SmarterChild": "accepted:SmarterChild",
+  "Watson": "accepted:IBM Watson Assistant"
+ },
+ "rows": [
+  {
+   "guess": "Alexa+",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Products count by their product name",
+   "jev": 1.02,
+   "cost": 1
+  },
+  {
+   "guess": "Clippy",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-conversational help or search features, such as Clippy",
+   "jev": 1.51,
+   "cost": 1
+  },
+  {
+   "guess": "Generative pre-trained transformer",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model names on their own",
+   "jev": 0.48,
+   "cost": 0
+  },
+  {
+   "guess": "Llama",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model names on their own, such as GPT-4, LLaMA",
+   "jev": 1.14,
+   "cost": 2
+  },
+  {
+   "guess": "Microsoft Office Assistant",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-conversational help or search features",
+   "jev": 1.34,
+   "cost": 0
+  },
+  {
+   "guess": "Mistral",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Model names on their own",
+   "jev": 1.38,
+   "cost": 2
+  },
+  {
+   "guess": "Ollama",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "presented as a bot, assistant or agent",
+   "jev": 0.67,
+   "cost": 1
+  }
+ ]
+}

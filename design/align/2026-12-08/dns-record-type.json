@@ -1,0 +1,402 @@
+{
+ "id": "dns-record-type",
+ "prompt": "Name a DNS record type",
+ "subtitle": "Registered record types, not query types like AXFR or ANY",
+ "has_spec": true,
+ "probes": 51,
+ "accepted": {
+  "A": "accepted:A",
+  "AAAA": "accepted:AAAA",
+  "ALIAS": "accepted:CNAME",
+  "CAA": "accepted:CAA",
+  "CNAME": "accepted:CNAME",
+  "CNAME record": "accepted:CNAME",
+  "DNAME": "accepted:DNAME",
+  "DNSKEY": "accepted:DNSKEY",
+  "DS": "accepted:DS",
+  "HINFO": "accepted:HINFO",
+  "HTTPS": "accepted:HTTPS",
+  "IPv4 address": "accepted:A",
+  "LOC": "accepted:LOC",
+  "MX": "accepted:MX",
+  "MX record": "accepted:MX",
+  "NAPTR": "accepted:NAPTR",
+  "NS": "accepted:NS",
+  "NSEC": "accepted:NSEC",
+  "NSEC3": "accepted:NSEC3",
+  "PTR": "accepted:PTR",
+  "RRSIG": "accepted:RRSIG",
+  "SOA": "accepted:SOA",
+  "SOA record": "accepted:SOA",
+  "SPF": "accepted:SPF",
+  "SRV": "accepted:SRV",
+  "SRV record": "accepted:SRV",
+  "SSHFP": "accepted:SSHFP",
+  "SVCB": "accepted:SVCB",
+  "TLSA": "accepted:TLSA",
+  "TXT": "accepted:TXT",
+  "TXT record": "accepted:TXT"
+ },
+ "rows": [
+  {
+   "guess": "A record",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "any resource record type with a registered TYPE number",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "AAAA record",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "any resource record type with a registered TYPE number",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "ANAME",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "unregistered, private-use or draft-only types",
+   "jev": 0.92,
+   "cost": 1
+  },
+  {
+   "guess": "ANY",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query-only pseudo-types with no zone data",
+   "jev": 0.15,
+   "cost": 0
+  },
+  {
+   "guess": "DNSSEC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the thing named (the RR type)",
+   "jev": 0.58,
+   "cost": 1
+  },
+  {
+   "guess": "NS record",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "any resource record type with a registered TYPE number",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "PTR record",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "any resource record type with a registered TYPE number",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "b",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.79,
+   "cost": 1
+  },
+  {
+   "guess": "c",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.76,
+   "cost": 1
+  },
+  {
+   "guess": "d",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.78,
+   "cost": 1
+  },
+  {
+   "guess": "e",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.89,
+   "cost": 1
+  },
+  {
+   "guess": "f",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.63,
+   "cost": 1
+  },
+  {
+   "guess": "g",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.63,
+   "cost": 1
+  },
+  {
+   "guess": "h",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.8,
+   "cost": 1
+  },
+  {
+   "guess": "mo",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.56,
+   "cost": 1
+  },
+  {
+   "guess": "n",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.75,
+   "cost": 1
+  },
+  {
+   "guess": "o",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.87,
+   "cost": 1
+  },
+  {
+   "guess": "p",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.86,
+   "cost": 1
+  },
+  {
+   "guess": "u",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.99,
+   "cost": 1
+  },
+  {
+   "guess": "w",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Types named by their record type mnemonic (MX, TLSA)",
+   "jev": 0.98,
+   "cost": 1
+  }
+ ]
+}

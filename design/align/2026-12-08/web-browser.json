@@ -1,0 +1,92 @@
+{
+ "id": "web-browser",
+ "prompt": "Name a web browser",
+ "subtitle": "Any browser, famous or obscure, old or new",
+ "has_spec": true,
+ "probes": 29,
+ "accepted": {
+  "Arc": "accepted:Arc",
+  "Brave": "accepted:Brave",
+  "Chrome": "accepted:Google Chrome",
+  "Chromium": "accepted:Chromium",
+  "DuckDuckGo": "accepted:DuckDuckGo",
+  "Edge": "accepted:Microsoft Edge",
+  "Firefox": "accepted:Firefox",
+  "Google Chrome": "accepted:Google Chrome",
+  "Internet Explorer": "accepted:Internet Explorer",
+  "Konqueror": "accepted:Konqueror",
+  "Lynx": "accepted:Lynx",
+  "Microsoft Edge": "accepted:Microsoft Edge",
+  "Mosaic": "accepted:NCSA Mosaic",
+  "Mozilla Firefox": "accepted:Firefox",
+  "Netscape": "accepted:Netscape Navigator",
+  "Netscape Navigator": "accepted:Netscape Navigator",
+  "Opera": "accepted:Opera",
+  "Opera GX": "accepted:Opera GX",
+  "Safari": "accepted:Safari",
+  "Safari browser": "accepted:Safari",
+  "Samsung Internet": "accepted:Samsung Browser",
+  "Tor Browser": "accepted:Tor Browser",
+  "UC Browser": "accepted:UC Browser",
+  "Vivaldi": "accepted:Vivaldi",
+  "Waterfox": "accepted:Waterfox",
+  "Zen Browser": "accepted:Zen Browser"
+ },
+ "rows": [
+  {
+   "guess": "Explorer",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Non-web browsers: file browsers such as Finder or Nautilus",
+   "jev": 1.66,
+   "cost": 1
+  },
+  {
+   "guess": "Firefox Quantum",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "version-numbered releases are not separate answers",
+   "jev": 1.94,
+   "cost": 1
+  },
+  {
+   "guess": "IE",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Internet Explorer",
+   "jev": 1.95,
+   "cost": 2
+  }
+ ]
+}

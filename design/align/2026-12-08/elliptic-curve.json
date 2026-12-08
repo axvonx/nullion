@@ -1,0 +1,252 @@
+{
+ "id": "elliptic-curve",
+ "prompt": "Name an elliptic curve",
+ "subtitle": "The curve itself, not signature or key-exchange schemes built on it",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "BLS12-381": "accepted:BLS12-381",
+  "BN254": "accepted:BN254",
+  "Baby Jubjub": "accepted:Baby Jubjub",
+  "Curve25519": "accepted:Curve25519",
+  "Curve448": "accepted:Curve448",
+  "Ed448": "accepted:Ed448",
+  "Jubjub": "accepted:Jubjub",
+  "NIST P-256": "accepted:P-256",
+  "P-256": "accepted:P-256",
+  "P-384": "accepted:P-384",
+  "P-521": "accepted:P-521",
+  "Pallas": "accepted:Pallas",
+  "SM2": "accepted:SM2",
+  "Vesta": "accepted:Vesta",
+  "X25519": "accepted:Curve25519",
+  "brainpoolP256r1": "accepted:brainpoolP256r1",
+  "prime256v1": "accepted:P-256",
+  "secp224r1": "accepted:P-224",
+  "secp256k1": "accepted:secp256k1",
+  "secp256r1": "accepted:P-256",
+  "secp384r1": "accepted:P-384",
+  "secp521r1": "accepted:P-521",
+  "sect163k1": "accepted:sect163k1"
+ },
+ "rows": [
+  {
+   "guess": "B-283",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any curve named in a standard, library, RFC or paper",
+   "jev": 1.79,
+   "cost": 1
+  },
+  {
+   "guess": "Bitcoin curve",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Common aliases of one curve",
+   "jev": 1.12,
+   "cost": 1
+  },
+  {
+   "guess": "Ed25519",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ed25519 and X25519 as signature or key-exchange functions",
+   "jev": 0.34,
+   "cost": 2
+  },
+  {
+   "guess": "Edwards curve",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Coordinate or model forms with no specific curve",
+   "jev": 1.1,
+   "cost": 1
+  },
+  {
+   "guess": "Edwards25519",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "the name a standard, library or paper gives the curve",
+   "jev": 1.58,
+   "cost": 1
+  },
+  {
+   "guess": "Goldilocks",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Curve448 (Goldilocks)",
+   "jev": 1.02,
+   "cost": 1
+  },
+  {
+   "guess": "Koblitz curve",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Curve families named by their family name",
+   "jev": 1.06,
+   "cost": 2
+  },
+  {
+   "guess": "MNT curve",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Curve families named by their family name",
+   "jev": 1.24,
+   "cost": 1
+  },
+  {
+   "guess": "Montgomery curve",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Coordinate or model forms with no specific curve",
+   "jev": 1.31,
+   "cost": 1
+  },
+  {
+   "guess": "Twisted Edwards",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Coordinate or model forms with no specific curve",
+   "jev": 0.99,
+   "cost": 1
+  },
+  {
+   "guess": "Weierstrass curve",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Weierstrass",
+   "jev": 0.94,
+   "cost": 1
+  },
+  {
+   "guess": "y^2 = x^3 + 7",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "One-off or textbook instances",
+   "jev": 1.85,
+   "cost": 1
+  }
+ ]
+}

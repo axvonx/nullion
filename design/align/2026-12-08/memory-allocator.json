@@ -1,0 +1,184 @@
+{
+ "id": "memory-allocator",
+ "prompt": "Name a memory allocator",
+ "subtitle": "Heap allocators for C-style programs, not garbage collectors",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "Doug Lea's malloc": "accepted:dlmalloc",
+  "Hoard": "accepted:Hoard",
+  "TLSF": "accepted:TLSF",
+  "arena": "accepted:arena allocator",
+  "arena allocator": "accepted:arena allocator",
+  "buddy allocator": "accepted:buddy allocator",
+  "bump allocator": "accepted:BumpPtrAllocator",
+  "dlmalloc": "accepted:dlmalloc",
+  "free list": "accepted:free list allocator",
+  "jemalloc": "accepted:jemalloc",
+  "jemaloc": "corrected:jemalloc",
+  "kmalloc": "accepted:kmalloc",
+  "libc malloc": "corrected:ptmalloc",
+  "malloc": "accepted:malloc",
+  "mimalloc": "accepted:mimalloc",
+  "nedmalloc": "accepted:nedmalloc",
+  "obstack": "accepted:obstack",
+  "pool allocator": "accepted:pool allocator",
+  "ptmalloc": "accepted:ptmalloc",
+  "rpmalloc": "accepted:rpmalloc",
+  "scudo": "accepted:Scudo",
+  "slab allocator": "accepted:slab allocator",
+  "slob": "accepted:SLOB allocator",
+  "slub": "accepted:SLUB allocator",
+  "snmalloc": "accepted:snmalloc",
+  "stack allocator": "accepted:stack allocator",
+  "talloc": "accepted:talloc",
+  "tcmalloc": "accepted:tcmalloc"
+ },
+ "rows": [
+  {
+   "guess": "Windows HeapAlloc",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "HeapAlloc",
+   "jev": 1.59,
+   "cost": 1
+  },
+  {
+   "guess": "calloc",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "malloc, free, calloc, realloc",
+   "jev": 1.84,
+   "cost": 1
+  },
+  {
+   "guess": "free",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "malloc, free, calloc, realloc",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "glibc",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a program or library that hands out and reclaims blocks of memory",
+   "jev": 0.9,
+   "cost": 1
+  },
+  {
+   "guess": "mmap",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "mmap, munmap, brk, sbrk",
+   "jev": 1.33,
+   "cost": 1
+  },
+  {
+   "guess": "new",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "operator new",
+   "jev": 0.51,
+   "cost": 2
+  },
+  {
+   "guess": "sbrk",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "mmap, munmap, brk, sbrk",
+   "jev": 1.37,
+   "cost": 1
+  },
+  {
+   "guess": "tcmalloc (google)",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "general-purpose: dlmalloc (Doug Lea's), ptmalloc (glibc's), jemalloc, tcmalloc",
+   "jev": 1.95,
+   "cost": 1
+  }
+ ]
+}

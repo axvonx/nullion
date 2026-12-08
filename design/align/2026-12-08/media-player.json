@@ -1,0 +1,187 @@
+{
+ "id": "media-player",
+ "prompt": "Name a media player",
+ "subtitle": "Player apps, not streaming services, servers or devices",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Amarok": "accepted:Amarok",
+  "Audacious": "accepted:Audacious",
+  "Banshee": "accepted:Banshee",
+  "Clementine": "accepted:Clementine",
+  "Elmedia": "accepted:Elmedia Player",
+  "Foobar2000": "accepted:foobar2000",
+  "GOM Player": "accepted:GOM Player",
+  "KMPlayer": "accepted:KMPlayer",
+  "Kodi": "accepted:Kodi",
+  "MPC-HC": "accepted:Media Player Classic",
+  "MPlayer": "accepted:MPlayer",
+  "Media Player Classic": "accepted:Media Player Classic",
+  "Musicbee": "accepted:MusicBee",
+  "Plex": "accepted:Plex Media Player",
+  "PotPlayer": "accepted:PotPlayer",
+  "QuickTime": "accepted:QuickTime Player",
+  "RealPlayer": "accepted:RealPlayer",
+  "Rhythmbox": "accepted:Rhythmbox",
+  "Totem": "accepted:Totem",
+  "VLC": "accepted:VLC",
+  "VLC media player": "accepted:VLC",
+  "WMP": "accepted:Windows Media Player",
+  "Winamp": "accepted:Winamp",
+  "Windows Media Player": "accepted:Windows Media Player",
+  "XBMC": "accepted:Kodi",
+  "foobar": "accepted:foobar2000",
+  "iTunes": "accepted:iTunes",
+  "iina": "accepted:IINA",
+  "mpv": "accepted:mpv"
+ },
+ "rows": [
+  {
+   "guess": "Apple Music",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "iTunes and the macOS Music app",
+   "jev": 0.66,
+   "cost": 2
+  },
+  {
+   "guess": "Audacity",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Encoders, rippers, converters and editors (HandBrake, Audacity, ffmpeg)",
+   "jev": 0.43,
+   "cost": 2
+  },
+  {
+   "guess": "Jellyfin",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Media servers and playback servers (Plex server, Jellyfin, Navidrome, MPD)",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "Jellyfin Media Player",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Client front-ends for servers",
+   "jev": 0.74,
+   "cost": 0
+  },
+  {
+   "guess": "Spotify",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Streaming services and websites (Spotify, Netflix, YouTube)",
+   "jev": 0.44,
+   "cost": 2
+  },
+  {
+   "guess": "Video.js",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Libraries and engines a player is built on",
+   "jev": 1.29,
+   "cost": 0
+  },
+  {
+   "guess": "Windows Media Player Classic",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "An audio or video player application",
+   "jev": 1.97,
+   "cost": 1
+  },
+  {
+   "guess": "YouTube",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Streaming services and websites (Spotify, Netflix, YouTube)",
+   "jev": 0.23,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "id": "design-principle",
+ "prompt": "Name a software design principle",
+ "subtitle": "A named principle or law, not bare concepts like abstraction",
+ "has_spec": true,
+ "probes": 49,
+ "accepted": {
+  "Convention over Configuration": "accepted:Convention over configuration",
+  "DRY": "accepted:DRY",
+  "Dependency Inversion Principle": "accepted:Dependency inversion principle",
+  "Interface Segregation Principle": "accepted:SOLID",
+  "KISS": "accepted:KISS",
+  "Liskov Substitution Principle": "accepted:Liskov substitution principle",
+  "Liskov substitution": "accepted:Liskov substitution principle",
+  "Open-Closed Principle": "accepted:SOLID",
+  "POLA": "accepted:Principle of least astonishment",
+  "Principle of Least Astonishment": "accepted:Principle of least astonishment",
+  "S.O.L.I.D.": "accepted:SOLID",
+  "SOC": "accepted:Separation of concerns",
+  "SOLID": "accepted:SOLID",
+  "Single Responsibility Principle": "accepted:SOLID",
+  "YAGNI": "accepted:YAGNI",
+  "abstraction": "accepted:Abstraction principle",
+  "cohesion": "accepted:High cohesion",
+  "composition over inheritance": "accepted:Composition over inheritance",
+  "dependency inversion": "accepted:Dependency inversion principle",
+  "design by contract": "accepted:Design by contract",
+  "don't repeat yourself": "accepted:DRY",
+  "fail fast": "accepted:Fail-fast",
+  "high cohesion": "accepted:High cohesion",
+  "information hiding": "accepted:Information hiding",
+  "interface segregation": "accepted:SOLID",
+  "inversion of control": "accepted:Inversion of control",
+  "keep it simple stupid": "accepted:KISS",
+  "law of demeter": "accepted:Law of Demeter",
+  "least privilege": "accepted:Principle of least privilege",
+  "open closed principle": "accepted:SOLID",
+  "robustness": "accepted:Postel's law",
+  "separation of concerns": "accepted:Separation of concerns",
+  "single responsibility": "accepted:SOLID",
+  "you aren't gonna need it": "accepted:YAGNI"
+ },
+ "rows": [
+  {
+   "guess": "Coupling and Cohesion",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Concepts with no principle name",
+   "jev": 0.98,
+   "cost": 0
+  },
+  {
+   "guess": "Dependency Injection",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "a specific technique, pattern or concept",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "Domain-Driven Design",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns and architectures",
+   "jev": 0.7,
+   "cost": 0
+  },
+  {
+   "guess": "Factory pattern",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns and architectures",
+   "jev": 0.59,
+   "cost": 0
+  },
+  {
+   "guess": "MVC",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns and architectures",
+   "jev": 1.1,
+   "cost": 1
+  },
+  {
+   "guess": "Modular programming",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Concepts with no principle name",
+   "jev": 0.53,
+   "cost": 0
+  },
+  {
+   "guess": "Strategy pattern",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns and architectures",
+   "jev": 0.71,
+   "cost": 0
+  },
+  {
+   "guess": "clean code",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Book titles, essays and manifestos",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "encapsulation",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Concepts with no principle name",
+   "jev": 0.45,
+   "cost": 2
+  },
+  {
+   "guess": "idempotence",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Concepts with no principle name",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "loose coupling",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Concepts with no principle name",
+   "jev": 0.63,
+   "cost": 2
+  },
+  {
+   "guess": "modularity",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Concepts with no principle name",
+   "jev": 0.4,
+   "cost": 2
+  },
+  {
+   "guess": "pure functions",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "a specific technique, pattern or concept",
+   "jev": 0.54,
+   "cost": 1
+  },
+  {
+   "guess": "reusability",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Concepts with no principle name",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "tight coupling",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Concepts with no principle name",
+   "jev": 0.33,
+   "cost": 1
+  }
+ ]
+}

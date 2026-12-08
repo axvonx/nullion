@@ -1,0 +1,328 @@
+{
+ "id": "software-license",
+ "prompt": "Name a software license",
+ "subtitle": "Published licenses, code or content; not single-company EULAs",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "AGPL": "accepted:AGPL",
+  "Apache": "accepted:Apache License",
+  "Apache 2.0": "accepted:Apache License",
+  "BSD": "accepted:BSD",
+  "BSD 2-Clause": "accepted:BSD 2-Clause",
+  "BSD 3-clause": "accepted:BSD 3-Clause",
+  "BSD licenses": "accepted:BSD",
+  "Boost": "accepted:Boost Software License",
+  "CC BY": "accepted:CC BY",
+  "CC0": "accepted:CC0",
+  "GNU GPL": "accepted:GPL",
+  "GPL": "accepted:GPL",
+  "GPL v3": "accepted:GPL",
+  "GPLv2": "accepted:GPL",
+  "GPLv3": "accepted:GPL",
+  "ISC": "accepted:ISC",
+  "LGPL": "accepted:LGPL",
+  "MIT": "accepted:MIT",
+  "MIT License": "accepted:MIT",
+  "MPL": "accepted:MPL",
+  "Mozilla Public License": "accepted:MPL",
+  "Unlicense": "accepted:Unlicense",
+  "WTFPL": "accepted:WTFPL",
+  "Zlib": "accepted:zlib"
+ },
+ "rows": [
+  {
+   "guess": "ABRMS",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "taken from the SPDX license list or an established published license",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "Copyleft",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Legal concepts and practices: copyleft",
+   "jev": 0.73,
+   "cost": 2
+  },
+  {
+   "guess": "Creative Commons",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Creative Commons as an entity",
+   "jev": 1.32,
+   "cost": 2
+  },
+  {
+   "guess": "Creative Commons license",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Each entry names one license family or one standalone license",
+   "jev": 1.49,
+   "cost": 0
+  },
+  {
+   "guess": "EULA",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Proprietary end-user license agreements from a single company",
+   "jev": 0.29,
+   "cost": 2
+  },
+  {
+   "guess": "Freeware",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Legal concepts and practices",
+   "jev": 0.93,
+   "cost": 1
+  },
+  {
+   "guess": "Open Source",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Legal concepts and practices",
+   "jev": 0.4,
+   "cost": 2
+  },
+  {
+   "guess": "Proprietary",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Legal concepts and practices",
+   "jev": 0.72,
+   "cost": 2
+  },
+  {
+   "guess": "Public Domain",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Legal concepts and practices: ... public domain",
+   "jev": 0.96,
+   "cost": 1
+  },
+  {
+   "guess": "Shareware",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Legal concepts and practices",
+   "jev": 1.12,
+   "cost": 1
+  },
+  {
+   "guess": "apl",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "its SPDX identifier counts",
+   "jev": 0.77,
+   "cost": 1
+  },
+  {
+   "guess": "bgpl",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "taken from the SPDX license list or an established published license",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "cgpl",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "taken from the SPDX license list or an established published license",
+   "jev": 1.37,
+   "cost": 1
+  },
+  {
+   "guess": "dgpl",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "taken from the SPDX license list or an established published license",
+   "jev": 1.24,
+   "cost": 1
+  },
+  {
+   "guess": "egpl",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "taken from the SPDX license list or an established published license",
+   "jev": 1.51,
+   "cost": 1
+  },
+  {
+   "guess": "wftpls",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "its SPDX identifier counts",
+   "jev": 0.47,
+   "cost": 1
+  }
+ ]
+}

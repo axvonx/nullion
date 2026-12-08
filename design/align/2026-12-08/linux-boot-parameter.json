@@ -1,0 +1,608 @@
+{
+ "id": "linux-boot-parameter",
+ "prompt": "Name a Linux kernel boot parameter",
+ "subtitle": "Kernel's own options, not GRUB or bootloader settings like splash",
+ "has_spec": true,
+ "probes": 48,
+ "accepted": {
+  "acpi=off": "accepted:acpi",
+  "debug": "accepted:debug",
+  "init=": "accepted:init",
+  "irqpoll": "accepted:irqpoll",
+  "maxcpus=": "accepted:maxcpus",
+  "mem=": "accepted:mem",
+  "noapic": "accepted:noapic",
+  "nokaslr": "accepted:nokaslr",
+  "nolapic": "corrected:noapic",
+  "nomodeset": "accepted:nomodeset",
+  "nosmt": "accepted:nosmt",
+  "panic=": "accepted:panic",
+  "quiet": "accepted:quiet",
+  "ro": "accepted:ro",
+  "root=": "accepted:root",
+  "rw": "accepted:rw"
+ },
+ "rows": [
+  {
+   "guess": "1",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "A keyword on the Linux kernel's command line",
+   "jev": 1.18,
+   "cost": 1
+  },
+  {
+   "guess": "3",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the keyword itself",
+   "jev": 1.21,
+   "cost": 1
+  },
+  {
+   "guess": "apparmor=0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with `=value`",
+   "jev": 1.62,
+   "cost": 2
+  },
+  {
+   "guess": "audit=0",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with `=value`",
+   "jev": 1.81,
+   "cost": 1
+  },
+  {
+   "guess": "console=tty0",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.78,
+   "cost": 1
+  },
+  {
+   "guess": "console=ttyS0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.85,
+   "cost": 2
+  },
+  {
+   "guess": "emergency",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "systemd's systemd.unit=",
+   "jev": 1.61,
+   "cost": 1
+  },
+  {
+   "guess": "hugepages=512",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "in"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "init=/bin/bash",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.9,
+   "cost": 1
+  },
+  {
+   "guess": "init=/sbin/init",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.84,
+   "cost": 1
+  },
+  {
+   "guess": "intel_iommu=on",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with `=value`",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "isolcpus=1-3",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.94,
+   "cost": 1
+  },
+  {
+   "guess": "loglevel=7",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "in"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.93,
+   "cost": 1
+  },
+  {
+   "guess": "maxcpus=1",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "in"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "mem=2G",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "in"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.76,
+   "cost": 1
+  },
+  {
+   "guess": "net.ifnames=0",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "read by userspace, not the kernel",
+   "jev": 1.9,
+   "cost": 1
+  },
+  {
+   "guess": "nohz_full=1-7",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.82,
+   "cost": 1
+  },
+  {
+   "guess": "nosmp",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any parameter the kernel's own documentation names",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "panic=10",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "in"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.94,
+   "cost": 1
+  },
+  {
+   "guess": "pci=noacpi",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with `=value`",
+   "jev": 1.76,
+   "cost": 1
+  },
+  {
+   "guess": "quiet splash",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "quiet",
+   "jev": 0.99,
+   "cost": 1
+  },
+  {
+   "guess": "rd.break",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "dracut's rd.lvm.vg",
+   "jev": 0.89,
+   "cost": 1
+  },
+  {
+   "guess": "rescue",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "systemd's systemd.unit=",
+   "jev": 1.53,
+   "cost": 1
+  },
+  {
+   "guess": "root=/dev/sda1",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.85,
+   "cost": 1
+  },
+  {
+   "guess": "root=UUID=",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Values and instances",
+   "jev": 1.64,
+   "cost": 1
+  },
+  {
+   "guess": "selinux=0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with `=value`",
+   "jev": 1.83,
+   "cost": 2
+  },
+  {
+   "guess": "single",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Any parameter the kernel's own documentation names",
+   "jev": 1.71,
+   "cost": 2
+  },
+  {
+   "guess": "single user",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the keyword itself",
+   "jev": 1.4,
+   "cost": 1
+  },
+  {
+   "guess": "splash",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Bootloader, initramfs and userspace options",
+   "jev": 0.28,
+   "cost": 2
+  },
+  {
+   "guess": "systemd.unit=rescue.target",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "systemd's systemd.unit=",
+   "jev": 1.1,
+   "cost": 1
+  },
+  {
+   "guess": "transparent_hugepage=never",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with `=value`",
+   "jev": 1.68,
+   "cost": 1
+  },
+  {
+   "guess": "vga=",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any parameter the kernel's own documentation names",
+   "jev": 1.16,
+   "cost": 1
+  }
+ ]
+}

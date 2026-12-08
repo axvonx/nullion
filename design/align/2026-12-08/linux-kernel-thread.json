@@ -1,0 +1,324 @@
+{
+ "id": "linux-kernel-thread",
+ "prompt": "Name a Linux kernel thread",
+ "subtitle": "Kernel threads only, not user-space daemons like systemd",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "cpuhp": "accepted:cpuhp",
+  "jbd2": "accepted:jbd2",
+  "kauditd": "accepted:kauditd",
+  "kblockd": "accepted:kblockd",
+  "kcompactd": "accepted:kcompactd",
+  "kcryptd": "accepted:kcryptd",
+  "kdevtmpfs": "accepted:kdevtmpfs",
+  "khugepaged": "accepted:khugepaged",
+  "khungtaskd": "accepted:khungtaskd",
+  "kintegrityd": "accepted:kintegrityd",
+  "kjournald": "accepted:kjournald",
+  "ksmd": "accepted:ksmd",
+  "ksoftirqd": "accepted:ksoftirqd",
+  "kswapd": "accepted:kswapd",
+  "kthreadd": "accepted:kthreadd",
+  "kthrotld": "accepted:kthrotld",
+  "kworker": "accepted:kworker",
+  "migration": "accepted:migration",
+  "oom_reaper": "accepted:oom_reaper",
+  "rcu_gp": "corrected:rcuop",
+  "rcu_preempt": "accepted:rcu_preempt",
+  "rcu_sched": "accepted:rcu_sched",
+  "watchdog": "accepted:watchdog"
+ },
+ "rows": [
+  {
+   "guess": "acpi_thermal_pm",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms that do not name a thread",
+   "jev": 1.58,
+   "cost": 1
+  },
+  {
+   "guess": "cpuhp/0",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance names",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "crypto",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms that do not name a thread",
+   "jev": 1.13,
+   "cost": 1
+  },
+  {
+   "guess": "idle",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "which the kernel's source, docs or papers name by its family",
+   "jev": 1.8,
+   "cost": 1
+  },
+  {
+   "guess": "irq/9-acpi",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance names",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "irqbalance",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "User-space daemons on Linux",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "jbd2/sda1-8",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance names",
+   "jev": 1.87,
+   "cost": 1
+  },
+  {
+   "guess": "kcompactd0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance names",
+   "jev": 1.98,
+   "cost": 2
+  },
+  {
+   "guess": "kdmflush",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "kthread-based workers by their family name",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "ksoftirqd/0",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Named by family, not by its per-CPU or per-node copy",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "kswapd0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance names",
+   "jev": 1.97,
+   "cost": 2
+  },
+  {
+   "guess": "kworker/0:1",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance names",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "migration/0",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance names",
+   "jev": 1.97,
+   "cost": 1
+  },
+  {
+   "guess": "swapper",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "which the kernel's source, docs or papers name by its family",
+   "jev": 1.81,
+   "cost": 1
+  },
+  {
+   "guess": "watchdog/0",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Named by family, not by its per-CPU or per-node copy",
+   "jev": 1.94,
+   "cost": 1
+  },
+  {
+   "guess": "writeback",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Mechanisms that do not name a thread",
+   "jev": 1.78,
+   "cost": 1
+  }
+ ]
+}

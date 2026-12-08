@@ -1,0 +1,165 @@
+{
+ "id": "gpu-microarchitecture",
+ "prompt": "Name a GPU microarchitecture",
+ "subtitle": "GPU design generations, not card models or chip codes like GA102",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Ada Lovelace": "accepted:Ada Lovelace",
+  "Adreno": "accepted:Adreno",
+  "Ampere": "accepted:Ampere",
+  "Blackwell": "accepted:Blackwell",
+  "CDNA": "accepted:CDNA",
+  "Fermi": "accepted:Fermi",
+  "GCN": "accepted:Graphics Core Next",
+  "GCN 5": "accepted:Graphics Core Next",
+  "Hopper": "accepted:Hopper",
+  "Kepler": "accepted:Kepler",
+  "Lovelace": "accepted:Ada Lovelace",
+  "Mali": "accepted:Mali",
+  "Maxwell": "accepted:Maxwell",
+  "Navi": "accepted:Navi",
+  "Pascal": "accepted:Pascal",
+  "Polaris": "accepted:Polaris",
+  "PowerVR": "accepted:PowerVR",
+  "RDNA": "accepted:RDNA",
+  "RDNA 2": "accepted:RDNA 2",
+  "RDNA 3": "accepted:RDNA 3",
+  "RDNA 4": "accepted:RDNA 4",
+  "Rubin": "accepted:Rubin",
+  "TeraScale": "accepted:TeraScale",
+  "Tesla": "accepted:Tesla",
+  "Turing": "accepted:Turing",
+  "Vega": "accepted:Vega",
+  "Volta": "accepted:Volta",
+  "Xe": "accepted:Xe"
+ },
+ "rows": [
+  {
+   "guess": "Ada",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Ada Lovelace",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "Alchemist",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Alchemist and Battlemage are product lines",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "Arc",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product and SKU names",
+   "jev": 1.57,
+   "cost": 1
+  },
+  {
+   "guess": "Battlemage",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Alchemist and Battlemage are product lines",
+   "jev": 0.9,
+   "cost": 1
+  },
+  {
+   "guess": "GeForce 7 series",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product and SKU names",
+   "jev": 0.17,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Arc",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product and SKU names",
+   "jev": 0.62,
+   "cost": 0
+  },
+  {
+   "guess": "Kepler GK110",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Chip die or silicon codenames used only for a single chip",
+   "jev": 0.97,
+   "cost": 1
+  }
+ ]
+}

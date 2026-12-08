@@ -1,0 +1,238 @@
+{
+ "id": "linux-device-node",
+ "prompt": "Name a Linux device node",
+ "subtitle": "A fixed path under /dev, not numbered instances like /dev/sda1",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "/dev/console": "accepted:/dev/console",
+  "/dev/fb0": "accepted:/dev/fb0",
+  "/dev/full": "accepted:/dev/full",
+  "/dev/fuse": "accepted:/dev/fuse",
+  "/dev/input/event0": "accepted:/dev/input/event0",
+  "/dev/input/mice": "accepted:/dev/input/mice",
+  "/dev/kmem": "accepted:/dev/kmem",
+  "/dev/kmsg": "accepted:/dev/kmsg",
+  "/dev/kvm": "accepted:/dev/kvm",
+  "/dev/loop0": "accepted:/dev/loop0",
+  "/dev/mem": "accepted:/dev/mem",
+  "/dev/null": "accepted:/dev/null",
+  "/dev/nvme0n1": "accepted:/dev/nvme0n1",
+  "/dev/pts/0": "accepted:/dev/pts/0",
+  "/dev/random": "accepted:/dev/random",
+  "/dev/rtc0": "accepted:/dev/rtc0",
+  "/dev/sda": "accepted:/dev/sda",
+  "/dev/sdb": "accepted:/dev/sda",
+  "/dev/sr0": "accepted:/dev/sr0",
+  "/dev/tty": "accepted:/dev/tty",
+  "/dev/tty0": "accepted:/dev/tty0",
+  "/dev/ttyS0": "accepted:/dev/ttyS0",
+  "/dev/urandom": "accepted:/dev/urandom",
+  "/dev/video0": "accepted:/dev/video0",
+  "/dev/zero": "accepted:/dev/zero"
+ },
+ "rows": [
+  {
+   "guess": "/dev/cdrom",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sockets, FIFOs and symlinks under /dev",
+   "jev": 1.85,
+   "cost": 0
+  },
+  {
+   "guess": "/dev/fd",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sockets, FIFOs and symlinks under /dev",
+   "jev": 1.5,
+   "cost": 1
+  },
+  {
+   "guess": "/dev/fly",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Nodes are judged by the names the kernel documents",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "/dev/modem",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sockets, FIFOs and symlinks under /dev",
+   "jev": 1.69,
+   "cost": 0
+  },
+  {
+   "guess": "/dev/mouse",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Nodes are judged by the names the kernel documents",
+   "jev": 1.49,
+   "cost": 0
+  },
+  {
+   "guess": "/dev/sda1",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance numbered nodes: /dev/sda1",
+   "jev": 0.07,
+   "cost": 2
+  },
+  {
+   "guess": "/dev/shm",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Directories under /dev: /dev/shm",
+   "jev": 1.36,
+   "cost": 1
+  },
+  {
+   "guess": "/dev/stderr",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sockets, FIFOs and symlinks under /dev",
+   "jev": 1.73,
+   "cost": 2
+  },
+  {
+   "guess": "/dev/stdin",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sockets, FIFOs and symlinks under /dev",
+   "jev": 1.74,
+   "cost": 2
+  },
+  {
+   "guess": "/dev/stdout",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sockets, FIFOs and symlinks under /dev",
+   "jev": 1.7,
+   "cost": 2
+  },
+  {
+   "guess": "/devundo",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A character or block device node under /dev",
+   "jev": 0.89,
+   "cost": 1
+  }
+ ]
+}

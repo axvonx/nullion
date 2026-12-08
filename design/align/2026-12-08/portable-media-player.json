@@ -1,0 +1,328 @@
+{
+ "id": "portable-media-player",
+ "prompt": "Name a portable media player",
+ "subtitle": "Product lines or firmware, not single models, phones or consoles",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "Archos": "accepted:Archos",
+  "Astell&Kern": "accepted:Astell&Kern",
+  "Cowon": "accepted:Cowon iAudio",
+  "Creative Zen": "accepted:Creative Zen",
+  "Discman": "accepted:Discman",
+  "Diskman": "corrected:Discman",
+  "Fiio": "accepted:FiiO",
+  "MP3 player": "accepted:MP3 player",
+  "Nomad Jukebox": "accepted:Creative Nomad",
+  "Pono": "accepted:PonoPlayer",
+  "Portable CD player": "accepted:Discman",
+  "Rio PMP300": "accepted:Diamond Rio",
+  "Rockbox": "accepted:Rockbox",
+  "SanDisk Sansa": "accepted:Sansa",
+  "Sansa Clip": "accepted:Sansa Clip",
+  "Sony Discman": "accepted:Discman",
+  "Sony Walkman": "accepted:Walkman",
+  "Walkman": "accepted:Walkman",
+  "Zune": "accepted:Zune",
+  "Zune HD": "accepted:Zune HD",
+  "iPod": "accepted:iPod",
+  "iPod Classic": "accepted:iPod Classic",
+  "iPod Nano": "accepted:iPod Nano",
+  "iPod Shuffle": "accepted:iPod Shuffle",
+  "iPod Touch": "accepted:iPod Touch",
+  "iRiver": "accepted:iRiver"
+ },
+ "rows": [
+  {
+   "guess": "Atari Lynx",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Handheld game consoles that play media as a side feature",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "CD player",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product lines and families by name ONLY",
+   "jev": 1.05,
+   "cost": 1
+  },
+  {
+   "guess": "Game Boy",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Handheld game consoles that play media as a side feature",
+   "jev": 0.25,
+   "cost": 2
+  },
+  {
+   "guess": "Hi-Res player",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product lines and families by name ONLY",
+   "jev": 0.58,
+   "cost": 1
+  },
+  {
+   "guess": "MiniDisc",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "bare codecs or file formats",
+   "jev": 1.49,
+   "cost": 2
+  },
+  {
+   "guess": "Minidisc player",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product lines and families by name ONLY",
+   "jev": 1.37,
+   "cost": 1
+  },
+  {
+   "guess": "Nintendo DS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Handheld game consoles that play media as a side feature (Nintendo DS",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "PSP",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the PSP's UMD Video does not make it a media player",
+   "jev": 0.26,
+   "cost": 2
+  },
+  {
+   "guess": "Sony MZ-R",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model numbers (Sony MZ-R900, NW-A306, Zen Xtreme) are never answers",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "Sony NW-A",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model numbers (Sony MZ-R900, NW-A306, Zen Xtreme) are never answers",
+   "jev": 1.3,
+   "cost": 1
+  },
+  {
+   "guess": "Tape player",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product lines and families by name ONLY",
+   "jev": 0.77,
+   "cost": 1
+  },
+  {
+   "guess": "Walkman Cassette",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "a sub-line counts when it is sold as its own line",
+   "jev": 1.47,
+   "cost": 1
+  },
+  {
+   "guess": "Zen Stone",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a sub-line counts when it is sold as its own line",
+   "jev": 0.69,
+   "cost": 1
+  },
+  {
+   "guess": "boombox",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product lines and families by name ONLY",
+   "jev": 0.57,
+   "cost": 1
+  },
+  {
+   "guess": "cassette player",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product lines and families by name ONLY",
+   "jev": 1.03,
+   "cost": 1
+  },
+  {
+   "guess": "iPhone",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Smartphones as a category, and phone media apps (iPhone",
+   "jev": 0.11,
+   "cost": 1
+  }
+ ]
+}

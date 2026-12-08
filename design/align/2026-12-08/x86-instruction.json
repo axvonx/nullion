@@ -1,0 +1,76 @@
+{
+ "id": "x86-instruction",
+ "prompt": "Name an x86 instruction",
+ "subtitle": "A single mnemonic, not an extension name like SSE or AVX",
+ "has_spec": false,
+ "probes": 31,
+ "accepted": {
+  "ADD": "accepted:ADD",
+  "CALL": "accepted:CALL",
+  "CMP": "accepted:CMP",
+  "CPUID": "accepted:CPUID",
+  "HLT": "accepted:HLT",
+  "IMUL": "accepted:IMUL",
+  "JE": "accepted:Jcc",
+  "JMP": "accepted:JMP",
+  "LEA": "accepted:LEA",
+  "LOOP": "accepted:LOOP",
+  "MOV": "accepted:MOV",
+  "MOVSB": "accepted:MOVS",
+  "NOP": "accepted:NOP",
+  "POP": "accepted:POP",
+  "PUSH": "accepted:PUSH",
+  "RET": "accepted:RET",
+  "SHL": "accepted:SAL",
+  "SYSCALL": "accepted:SYSCALL",
+  "and": "accepted:AND",
+  "dec": "accepted:DEC",
+  "div": "accepted:DIV",
+  "inc": "accepted:INC",
+  "int": "accepted:INT n",
+  "jne": "accepted:Jcc",
+  "mul": "accepted:MUL",
+  "or": "accepted:OR",
+  "sub": "accepted:SUB",
+  "test": "accepted:TEST",
+  "xor": "accepted:XOR"
+ },
+ "rows": [
+  {
+   "guess": "INT 0x80",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a mnemonic for an x86 or x86-64 machine instruction",
+   "jev": 1.3,
+   "cost": 1
+  },
+  {
+   "guess": "XOR eax, eax",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a mnemonic for an x86 or x86-64 machine instruction",
+   "jev": 1.01,
+   "cost": 1
+  }
+ ]
+}

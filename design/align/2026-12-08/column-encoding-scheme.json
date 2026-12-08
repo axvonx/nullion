@@ -1,0 +1,816 @@
+{
+ "id": "column-encoding-scheme",
+ "prompt": "Name a column encoding scheme",
+ "subtitle": "Column-store data encodings, not text charsets or row layouts",
+ "has_spec": true,
+ "probes": 56,
+ "accepted": {
+  "ALP": "accepted:ALP",
+  "Chimp": "accepted:Chimp",
+  "FOR": "accepted:frame of reference",
+  "FSST": "accepted:FSST",
+  "Gorilla": "accepted:Gorilla",
+  "RLE": "accepted:run-length encoding",
+  "bit-packing": "accepted:bit packing",
+  "byte stream split": "accepted:Byte stream split",
+  "delta encoding": "accepted:delta encoding",
+  "dictionary encoding": "accepted:dictionary encoding",
+  "frame of reference": "accepted:frame of reference",
+  "run-length encoding": "accepted:run-length encoding"
+ },
+ "rows": [
+  {
+   "guess": "ANSI",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "ASCII",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "BCD",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data types and physical types",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "BOM",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Base32",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "Base64",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "CP437",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "EBCDIC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Gray code",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "bit packing: fixed-width or shuffled bit layouts",
+   "jev": 1.24,
+   "cost": 1
+  },
+  {
+   "guess": "Huffman",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "General-purpose compressors and codecs",
+   "jev": 1.24,
+   "cost": 1
+  },
+  {
+   "guess": "Huffman coding",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "General-purpose compressors and codecs",
+   "jev": 1.08,
+   "cost": 1
+  },
+  {
+   "guess": "ISO-8859-1",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "JSON",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "LZ4",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose compressors and codecs (gzip, zstd, snappy, lz4, brotli)",
+   "jev": 1.0,
+   "cost": 1
+  },
+  {
+   "guess": "LZW",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose compressors and codecs",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "Latin-1",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Morse code",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "ORC",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A scheme counts by its own name",
+   "jev": 0.84,
+   "cost": 0
+  },
+  {
+   "guess": "Parquet",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A scheme counts by its own name",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "Punycode",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Roaring bitmap",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "index structures (B-tree, bitmap index, Roaring bitmap)",
+   "jev": 1.91,
+   "cost": 1
+  },
+  {
+   "guess": "Shift-JIS",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Snappy",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose compressors and codecs (gzip, zstd, snappy, lz4, brotli)",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "Two's complement",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data types and physical types",
+   "jev": 0.73,
+   "cost": 1
+  },
+  {
+   "guess": "URL encoding",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "UTF-16",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "UTF-32",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "UTF-8",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "UTF-8 with BOM",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Unicode",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Windows-1252",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "ZIP",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose compressors and codecs",
+   "jev": 0.91,
+   "cost": 1
+  },
+  {
+   "guess": "Zstandard",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose compressors and codecs (gzip, zstd, snappy, lz4, brotli)",
+   "jev": 0.7,
+   "cost": 1
+  },
+  {
+   "guess": "bitmap",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "bitmap index",
+   "jev": 1.92,
+   "cost": 1
+  },
+  {
+   "guess": "column-major",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named way of storing one column's values",
+   "jev": 0.53,
+   "cost": 1
+  },
+  {
+   "guess": "delta-of-delta",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "delta: each value stored as the difference from its predecessor",
+   "jev": 1.9,
+   "cost": 1
+  },
+  {
+   "guess": "gzip",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose compressors and codecs (gzip, zstd, snappy, lz4, brotli)",
+   "jev": 0.76,
+   "cost": 1
+  },
+  {
+   "guess": "hex",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialisation formats (protobuf, base64, UTF-8)",
+   "jev": 0.33,
+   "cost": 1
+  },
+  {
+   "guess": "null bitmap",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "index structures (B-tree, bitmap index, Roaring bitmap)",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "one-hot",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named way of storing one column's values so they take less space",
+   "jev": 1.18,
+   "cost": 1
+  },
+  {
+   "guess": "plain encoding",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Any named encoding a column store or file format defines",
+   "jev": 1.57,
+   "cost": 1
+  },
+  {
+   "guess": "prefix encoding",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "prefix or symbol-table schemes for text",
+   "jev": 1.75,
+   "cost": 1
+  },
+  {
+   "guess": "row major",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Row-store page layouts",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "zstd",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose compressors and codecs (gzip, zstd, snappy, lz4, brotli)",
+   "jev": 0.75,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "cpu-socket",
+ "prompt": "Name a CPU socket",
+ "subtitle": "Any vendor or era, servers included; not chipsets or CPU models",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "AM2": "accepted:AM2",
+  "AM2+": "accepted:AM2+",
+  "AM3": "accepted:AM3",
+  "AM3+": "accepted:AM3+",
+  "AM4": "accepted:AM4",
+  "AM5": "accepted:AM5",
+  "FM2": "accepted:FM2",
+  "FM2+": "accepted:FM2+",
+  "LGA 1150": "accepted:LGA 1150",
+  "LGA 1151": "accepted:LGA 1151",
+  "LGA 1155": "accepted:LGA 1155",
+  "LGA 1200": "accepted:LGA 1200",
+  "LGA 1366": "accepted:LGA 1366",
+  "LGA 1700": "accepted:LGA 1700",
+  "LGA 1851": "accepted:LGA 1851",
+  "LGA 2011": "accepted:LGA 2011",
+  "LGA 2011-3": "accepted:LGA 2011-3",
+  "LGA 2066": "accepted:LGA 2066",
+  "LGA 3647": "accepted:LGA 3647",
+  "LGA 775": "accepted:LGA 775",
+  "LGA1151": "accepted:LGA 1151",
+  "LGA1700": "accepted:LGA 1700",
+  "PGA 478": "corrected:Socket 478",
+  "SP3": "accepted:SP3",
+  "SP5": "accepted:SP5",
+  "Socket 1366": "accepted:LGA 1366",
+  "Socket 370": "accepted:Socket 370",
+  "Socket 478": "accepted:Socket 478",
+  "Socket 7": "accepted:Socket 7",
+  "Socket 939": "accepted:Socket 939",
+  "Socket A": "accepted:Socket A",
+  "TR4": "accepted:TR4",
+  "sTR5": "accepted:sTR5",
+  "sTRX4": "accepted:sTRX4"
+ },
+ "rows": [
+  {
+   "guess": "AMD AM4",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "platform name (\"AM4\")",
+   "jev": 1.99,
+   "cost": 1
+  },
+  {
+   "guess": "BGA",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Package-type names alone: PGA, LGA, BGA",
+   "jev": 0.79,
+   "cost": 1
+  },
+  {
+   "guess": "Intel LGA1700",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the letter-number form (\"LGA 1700\")",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "PGA988",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Package-type names alone: PGA",
+   "jev": 1.65,
+   "cost": 1
+  }
+ ]
+}

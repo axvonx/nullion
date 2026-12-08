@@ -1,0 +1,239 @@
+{
+ "id": "database",
+ "prompt": "Name a database",
+ "subtitle": "A database system, not a debugger, query language or tool",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "Access": "accepted:Microsoft Access",
+  "BigQuery": "accepted:Google BigQuery",
+  "Cassandra": "accepted:Apache Cassandra",
+  "CockroachDB": "accepted:CockroachDB",
+  "CouchDB": "accepted:CouchDB",
+  "DB2": "accepted:IBM Db2",
+  "DuckDB": "accepted:DuckDB",
+  "DynamoDB": "accepted:Amazon DynamoDB",
+  "Elasticsearch": "accepted:Elasticsearch",
+  "Excel": "accepted:Microsoft Excel",
+  "InfluxDB": "accepted:InfluxDB",
+  "Informix": "accepted:Informix",
+  "MariaDB": "accepted:MariaDB",
+  "Microsoft Access": "accepted:Microsoft Access",
+  "Mongo": "accepted:MongoDB",
+  "MongoDB": "accepted:MongoDB",
+  "MySQL": "accepted:MySQL",
+  "Neo4j": "accepted:Neo4j",
+  "Oracle": "accepted:Oracle Database",
+  "PostgreSQL": "accepted:PostgreSQL",
+  "Postgres": "accepted:PostgreSQL",
+  "Realm": "accepted:Realm",
+  "Redis": "accepted:Redis",
+  "SQL Server": "accepted:Microsoft SQL Server",
+  "SQLite": "accepted:SQLite",
+  "Snowflake": "accepted:Snowflake",
+  "Supabase": "accepted:Supabase",
+  "Sybase": "accepted:Sybase",
+  "firestore": "accepted:Firestore"
+ },
+ "rows": [
+  {
+   "guess": "Couch",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named DBMS products",
+   "jev": 1.22,
+   "cost": 1
+  },
+  {
+   "guess": "Firebase",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Hosted or cloud database services sold under their own product name",
+   "jev": 1.65,
+   "cost": 2
+  },
+  {
+   "guess": "SQL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query languages and data models: SQL",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "apache",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Named DBMS products",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "edb",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named DBMS products",
+   "jev": 0.74,
+   "cost": 1
+  },
+  {
+   "guess": "g",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "gdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "mdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data file formats",
+   "jev": 1.45,
+   "cost": 1
+  },
+  {
+   "guess": "pdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "qdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named DBMS products",
+   "jev": 0.4,
+   "cost": 1
+  },
+  {
+   "guess": "wdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.32,
+   "cost": 1
+  }
+ ]
+}

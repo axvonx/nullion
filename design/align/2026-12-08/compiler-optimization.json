@@ -1,0 +1,111 @@
+{
+ "id": "compiler-optimization",
+ "prompt": "Name a compiler optimization",
+ "subtitle": "Named transformations, not flags or levels like -O2",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Auto-vectorization": "accepted:loop vectorization",
+  "CSE": "accepted:common subexpression elimination",
+  "Common subexpression elimination": "accepted:common subexpression elimination",
+  "Constant folding": "accepted:constant folding",
+  "Constant propagation": "accepted:constant propagation",
+  "Copy propagation": "accepted:copy propagation",
+  "Dead code elimination": "accepted:dead code elimination",
+  "Dead store elimination": "accepted:dead store elimination",
+  "Escape analysis": "accepted:escape analysis",
+  "Function inlining": "accepted:inlining",
+  "Inlining": "accepted:inlining",
+  "LICM": "accepted:loop-invariant code motion",
+  "Loop fusion": "accepted:loop fusion",
+  "Loop invariant code motion": "accepted:loop-invariant code motion",
+  "Loop unrolling": "accepted:loop unrolling",
+  "Peephole optimization": "accepted:peephole optimization",
+  "Register allocation": "accepted:register allocation",
+  "Strength reduction": "accepted:strength reduction",
+  "TCO": "accepted:tail call optimization",
+  "Tail call optimization": "accepted:tail call optimization",
+  "Vectorization": "accepted:loop vectorization",
+  "bounds check elimination": "accepted:bounds check elimination",
+  "devirtualization": "accepted:whole-program devirtualization",
+  "instruction scheduling": "accepted:instruction scheduling",
+  "link time optimization": "accepted:link-time optimization",
+  "lto": "accepted:link-time optimization",
+  "pgo": "accepted:profile-guided optimization",
+  "profile guided optimization": "accepted:profile-guided optimization"
+ },
+ "rows": [
+  {
+   "guess": "Branch prediction",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named code transformation that a compiler applies",
+   "jev": 0.56,
+   "cost": 1
+  },
+  {
+   "guess": "Inline caching",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Transformations applied at any stage",
+   "jev": 1.42,
+   "cost": 1
+  },
+  {
+   "guess": "SIMD",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named code transformation",
+   "jev": 0.66,
+   "cost": 1
+  },
+  {
+   "guess": "Short circuit evaluation",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "to improve the code it generates",
+   "jev": 1.81,
+   "cost": 1
+  }
+ ]
+}

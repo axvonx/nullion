@@ -1,0 +1,62 @@
+{
+ "id": "static-site-generator",
+ "prompt": "Name a static site generator",
+ "subtitle": "Tools that can build static HTML sites, including app frameworks",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "11ty": "accepted:Eleventy",
+  "Astro": "accepted:Astro",
+  "Bridgetown": "accepted:Bridgetown",
+  "Cobalt": "accepted:Cobalt",
+  "Docusaurus": "accepted:Docusaurus",
+  "Eleventy": "accepted:Eleventy",
+  "Eleventy 11ty": "accepted:Eleventy",
+  "Gatsby": "accepted:Gatsby",
+  "Gohugo": "accepted:Hugo",
+  "Gridsome": "accepted:Gridsome",
+  "Hakyll": "accepted:Hakyll",
+  "Hexo": "accepted:Hexo",
+  "Hugo": "accepted:Hugo",
+  "Hugo SSG": "accepted:Hugo",
+  "Jekyl": "corrected:Jekyll",
+  "Jekyll": "accepted:Jekyll",
+  "Jekyll ruby": "corrected:Jekyll",
+  "Lume": "accepted:Lume",
+  "Metalsmith": "accepted:Metalsmith",
+  "Middleman": "accepted:Middleman",
+  "MkDocs": "accepted:MkDocs",
+  "Next": "accepted:Next.js",
+  "Next.js": "accepted:Next.js",
+  "Nikola": "accepted:Nikola",
+  "Nuxt": "accepted:Nuxt",
+  "Nuxt.js": "accepted:Nuxt",
+  "Pelican": "accepted:Pelican",
+  "Publii": "accepted:Publii",
+  "Scully": "accepted:Scully",
+  "Sphinx": "accepted:Sphinx",
+  "VitePress": "accepted:VitePress",
+  "VuePress": "accepted:VuePress",
+  "Zola": "accepted:Zola"
+ },
+ "rows": [
+  {
+   "guess": "Remix",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Server-rendered modes of app frameworks",
+   "jev": 0.8,
+   "cost": 0
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "social-network",
+ "prompt": "Name a social network, current or dead",
+ "subtitle": "Profiles and connections, not forums or chat apps (Reddit, Discord)",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "BeReal": "accepted:BeReal",
+  "Bebo": "accepted:Bebo",
+  "Bluesky": "accepted:Bluesky",
+  "Clubhouse": "accepted:Clubhouse",
+  "Diaspora": "accepted:Diaspora",
+  "Ello": "accepted:Ello",
+  "Facebook": "accepted:Facebook",
+  "Friendster": "accepted:Friendster",
+  "Google Buzz": "accepted:Google Buzz",
+  "Google Plus": "accepted:Google+",
+  "Google+": "accepted:Google+",
+  "Hi5": "accepted:Hi5",
+  "Instagram": "accepted:Instagram",
+  "LinkedIn": "accepted:LinkedIn",
+  "LiveJournal": "accepted:LiveJournal",
+  "Mastodon": "accepted:Mastodon",
+  "MySpace": "accepted:Myspace",
+  "Orkut": "accepted:Orkut",
+  "Path": "accepted:Path",
+  "Pinterest": "accepted:Pinterest",
+  "Snapchat": "accepted:Snapchat",
+  "Threads": "accepted:Threads",
+  "TikTok": "accepted:TikTok",
+  "Tumblr": "accepted:Tumblr",
+  "Twitter": "accepted:X",
+  "Vine": "accepted:Vine",
+  "X": "accepted:X",
+  "Xanga": "accepted:Xanga"
+ },
+ "rows": [
+  {
+   "guess": "Digg",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose core is a user graph of profiles and connections",
+   "jev": 1.04,
+   "cost": 1
+  },
+  {
+   "guess": "Discord",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Any service whose core is a user graph of profiles and connections",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "FB",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Judged by the service's name as people say it",
+   "jev": 1.82,
+   "cost": 1
+  },
+  {
+   "guess": "Myspace Tom",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual accounts, pages or groups inside a network",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "Reddit",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Reddit as a forum engine",
+   "jev": 0.05,
+   "cost": 2
+  }
+ ]
+}

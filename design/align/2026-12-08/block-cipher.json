@@ -1,0 +1,219 @@
+{
+ "id": "block-cipher",
+ "prompt": "Name a block cipher",
+ "subtitle": "The cipher itself, not modes, stream ciphers or key sizes",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "3DES": "accepted:Triple DES",
+  "AES": "accepted:AES",
+  "ARIA": "accepted:ARIA",
+  "Blowfish": "accepted:Blowfish",
+  "CAST-128": "accepted:CAST-128",
+  "Camellia": "accepted:Camellia",
+  "DES": "accepted:DES",
+  "GOST": "accepted:GOST 28147-89",
+  "IDEA": "accepted:IDEA",
+  "Kuznyechik": "accepted:Kuznyechik",
+  "Lucifer": "accepted:Lucifer",
+  "MARS": "accepted:MARS",
+  "Present": "accepted:PRESENT",
+  "RC2": "accepted:RC2",
+  "RC5": "accepted:RC5",
+  "RC6": "accepted:RC6",
+  "Rijndael": "accepted:AES",
+  "SIMON": "accepted:Simon",
+  "SM4": "accepted:SM4",
+  "Serpent": "accepted:Serpent",
+  "Skipjack": "accepted:Skipjack",
+  "Speck": "accepted:Speck",
+  "TDEA": "accepted:Triple DES",
+  "TEA": "accepted:TEA",
+  "Threefish": "accepted:Threefish",
+  "Triple DES": "accepted:Triple DES",
+  "Twofish": "accepted:Twofish",
+  "XTEA": "accepted:XTEA"
+ },
+ "rows": [
+  {
+   "guess": "AES-128",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Key sizes and round counts as separate answers",
+   "jev": 0.65,
+   "cost": 1
+  },
+  {
+   "guess": "AES-256",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Key sizes and round counts as separate answers",
+   "jev": 0.77,
+   "cost": 1
+  },
+  {
+   "guess": "ChaCha",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Stream ciphers: RC4, ChaCha20",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Feistel",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "a named algorithm that encrypts",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "Salsa20",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Stream ciphers: RC4, ChaCha20, Salsa20",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "cbc",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Modes of operation and padding: CBC",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "crc",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "encrypts fixed-size blocks of data under a secret key",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "dsa",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "encrypts fixed-size blocks of data under a secret key",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "gcm",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Modes of operation and padding: CBC, CTR, GCM",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "siphash",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hash functions and MACs",
+   "jev": 0.36,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "arm-core",
+ "prompt": "Name an ARM core",
+ "subtitle": "CPU core designs, not chips like Snapdragon; licensee cores count",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "A53": "accepted:Cortex-A53",
+  "A72": "accepted:Cortex-A72",
+  "ARM7": "accepted:ARM7TDMI",
+  "ARM7TDMI": "accepted:ARM7TDMI",
+  "ARM9": "accepted:ARM9TDMI",
+  "Cortex A15": "accepted:Cortex-A15",
+  "Cortex-A15": "accepted:Cortex-A15",
+  "Cortex-A53": "accepted:Cortex-A53",
+  "Cortex-A55": "accepted:Cortex-A55",
+  "Cortex-A57": "accepted:Cortex-A57",
+  "Cortex-A7": "accepted:Cortex-A7",
+  "Cortex-A72": "accepted:Cortex-A72",
+  "Cortex-A76": "accepted:Cortex-A76",
+  "Cortex-A78": "accepted:Cortex-A78",
+  "Cortex-A9": "accepted:Cortex-A9",
+  "Cortex-M0": "accepted:Cortex-M0",
+  "Cortex-M3": "accepted:Cortex-M3",
+  "Cortex-M33": "accepted:Cortex-M33",
+  "Cortex-M4": "accepted:Cortex-M4",
+  "Cortex-M7": "accepted:Cortex-M7",
+  "Cortex-R5": "accepted:Cortex-R5",
+  "Cortex-R52": "accepted:Cortex-R52",
+  "Cortex-X1": "accepted:Cortex-X1",
+  "Cortex-X4": "accepted:Cortex-X4",
+  "M4": "accepted:Cortex-M4",
+  "Neoverse N1": "accepted:Neoverse N1",
+  "Neoverse V1": "accepted:Neoverse V1",
+  "StrongARM": "accepted:StrongARM",
+  "XScale": "accepted:XScale"
+ },
+ "rows": [
+  {
+   "guess": "ARM Cortex-M",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Family names with no model number",
+   "jev": 1.89,
+   "cost": 0
+  },
+  {
+   "guess": "ARM11",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "ARM11 as a family",
+   "jev": 1.94,
+   "cost": 2
+  },
+  {
+   "guess": "Apple M1",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Chips and SoCs built around cores: Snapdragon, Exynos, Apple M1",
+   "jev": 0.51,
+   "cost": 1
+  },
+  {
+   "guess": "Snapdragon",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Chips and SoCs built around cores: Snapdragon",
+   "jev": 0.02,
+   "cost": 1
+  }
+ ]
+}

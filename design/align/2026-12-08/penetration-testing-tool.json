@@ -1,0 +1,494 @@
+{
+ "id": "penetration-testing-tool",
+ "prompt": "Name a penetration testing tool",
+ "subtitle": "A named software tool, not a distro (Kali) or hardware gadget",
+ "has_spec": true,
+ "probes": 56,
+ "accepted": {
+  "Aircrack-ng": "accepted:Aircrack-ng",
+  "Armitage": "accepted:Armitage",
+  "BeEF": "accepted:BeEF",
+  "BloodHound": "accepted:BloodHound",
+  "Burp": "accepted:Burp Suite",
+  "Burp Suite": "accepted:Burp Suite",
+  "Cobalt Strike": "accepted:Cobalt Strike",
+  "CrackMapExec": "accepted:CrackMapExec",
+  "Dirb": "accepted:DIRB",
+  "Enum4linux": "accepted:enum4linux",
+  "Ettercap": "accepted:Ettercap",
+  "Gobuster": "accepted:gobuster",
+  "Hashcat": "accepted:Hashcat",
+  "Hydra": "accepted:Hydra",
+  "John the Ripper": "accepted:John the Ripper",
+  "Maltego": "accepted:Maltego",
+  "Masscan": "accepted:masscan",
+  "Metasploit": "accepted:Metasploit",
+  "Mimikatz": "accepted:Mimikatz",
+  "Nessus": "accepted:Nessus",
+  "Netcat": "accepted:Netcat",
+  "Nikto": "accepted:Nikto",
+  "Nmap": "accepted:Nmap",
+  "OWASP ZAP": "accepted:OWASP ZAP",
+  "Recon-ng": "accepted:Recon-ng",
+  "Responder": "accepted:Responder",
+  "Social-Engineer Toolkit": "accepted:Social-Engineer Toolkit",
+  "Wireshark": "accepted:Wireshark",
+  "Wpscan": "accepted:WPScan",
+  "ffuf": "accepted:ffuf",
+  "sqlmap": "accepted:sqlmap"
+ },
+ "rows": [
+  {
+   "guess": "$ bloodhound-setup",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Command names and flags",
+   "jev": 1.31,
+   "cost": 0
+  },
+  {
+   "guess": "$ bloodhound-start",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Command names and flags",
+   "jev": 1.08,
+   "cost": 0
+  },
+  {
+   "guess": "$ bloodhound-stop",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Command names and flags",
+   "jev": 0.59,
+   "cost": 0
+  },
+  {
+   "guess": "$ hcitool",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Command names and flags",
+   "jev": 1.56,
+   "cost": 0
+  },
+  {
+   "guess": "Artillery",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "used to find, probe or exploit weaknesses",
+   "jev": 0.84,
+   "cost": 0
+  },
+  {
+   "guess": "Hackers Next Door",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named program or framework",
+   "jev": 0.12,
+   "cost": 0
+  },
+  {
+   "guess": "IDA Free",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Immunity Debugger (as a debugger used in exploit work)",
+   "jev": 1.07,
+   "cost": 0
+  },
+  {
+   "guess": "Kali Linux",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Distributions and collections: Kali Linux",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "OpenSSL",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named program or framework that security testers use",
+   "jev": 0.88,
+   "cost": 0
+  },
+  {
+   "guess": "PowerShell",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named program or framework that security testers use",
+   "jev": 0.87,
+   "cost": 0
+  },
+  {
+   "guess": "Snort",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "security testers use to find, probe",
+   "jev": 0.98,
+   "cost": 0
+  },
+  {
+   "guess": "Suricata",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "security testers use to find, probe",
+   "jev": 0.87,
+   "cost": 0
+  },
+  {
+   "guess": "Traceroute",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Command names and flags",
+   "jev": 1.06,
+   "cost": 0
+  },
+  {
+   "guess": "VirusTotal",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named program or framework that security testers use",
+   "jev": 0.81,
+   "cost": 0
+  },
+  {
+   "guess": "airodump-ng",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not a single command or module inside a tool",
+   "jev": 1.94,
+   "cost": 0
+  },
+  {
+   "guess": "arpwatch",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "security testers use to find, probe",
+   "jev": 1.15,
+   "cost": 0
+  },
+  {
+   "guess": "curl",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A named program or framework that security testers use",
+   "jev": 1.07,
+   "cost": 0
+  },
+  {
+   "guess": "impacket-psexec",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Modules, plugins, scripts and extensions of a tool",
+   "jev": 1.72,
+   "cost": 0
+  },
+  {
+   "guess": "impacket-secretsdump",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Modules, plugins, scripts and extensions of a tool",
+   "jev": 1.61,
+   "cost": 0
+  },
+  {
+   "guess": "kafl",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A tool by its program name or project name",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "net",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Command names and flags",
+   "jev": 0.35,
+   "cost": 0
+  },
+  {
+   "guess": "nslookup",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Command names and flags",
+   "jev": 0.84,
+   "cost": 0
+  },
+  {
+   "guess": "nyx",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A tool by its program name or project name",
+   "jev": 1.13,
+   "cost": 1
+  },
+  {
+   "guess": "trinity",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named program or framework",
+   "jev": 1.23,
+   "cost": 1
+  },
+  {
+   "guess": "whois",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Command names and flags",
+   "jev": 1.27,
+   "cost": 0
+  }
+ ]
+}

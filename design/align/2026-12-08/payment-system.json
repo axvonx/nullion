@@ -1,0 +1,165 @@
+{
+ "id": "payment-system",
+ "prompt": "Name a payment system",
+ "subtitle": "A payment network or platform, not a bank or cryptocurrency",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "ACH": "accepted:ACH",
+  "Adyen": "accepted:Adyen",
+  "Afterpay": "accepted:Afterpay",
+  "Alipay": "accepted:Alipay",
+  "Amazon Pay": "accepted:Amazon Pay",
+  "Amex": "accepted:American Express",
+  "Apple Pay": "accepted:Apple Pay",
+  "Braintree": "accepted:Braintree",
+  "Cash App": "accepted:Cash App",
+  "Discover": "accepted:Discover",
+  "Google Pay": "accepted:Google Pay",
+  "Klarna": "accepted:Klarna",
+  "Mastercard": "accepted:Mastercard",
+  "PayPal": "accepted:PayPal",
+  "Paytm": "accepted:Paytm",
+  "Razorpay": "accepted:Razorpay",
+  "SEPA": "accepted:SEPA",
+  "SWIFT": "accepted:SWIFT",
+  "Samsung Pay": "accepted:Samsung Pay",
+  "Shop Pay": "accepted:Shop Pay",
+  "Square": "accepted:Square",
+  "Stripe": "accepted:Stripe",
+  "Venmo": "accepted:Venmo",
+  "Visa": "accepted:Visa",
+  "WeChat Pay": "accepted:WeChat Pay",
+  "Wise": "accepted:Wise",
+  "Zelle": "accepted:Zelle"
+ },
+ "rows": [
+  {
+   "guess": "Bitcoin",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptocurrencies and blockchain networks",
+   "jev": 0.06,
+   "cost": 2
+  },
+  {
+   "guess": "Ethereum",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptocurrencies and blockchain networks",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "Revolut",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Individual merchants, banks and issuers as such",
+   "jev": 0.87,
+   "cost": 0
+  },
+  {
+   "guess": "Ripple",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Cryptocurrencies and blockchain networks",
+   "jev": 0.72,
+   "cost": 1
+  },
+  {
+   "guess": "Stellar",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptocurrencies and blockchain networks",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "cash",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Payment methods as generic categories",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "credit",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Payment methods as generic categories",
+   "jev": 0.6,
+   "cost": 1
+  }
+ ]
+}

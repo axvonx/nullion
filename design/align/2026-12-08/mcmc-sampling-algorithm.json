@@ -1,0 +1,327 @@
+{
+ "id": "mcmc-sampling-algorithm",
+ "prompt": "Name an MCMC sampling algorithm",
+ "subtitle": "Not plain Monte Carlo like importance sampling, nor tree search",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "Adaptive Metropolis": "accepted:adaptive Metropolis",
+  "Affine invariant ensemble sampler": "accepted:stretch move",
+  "Gibbs": "accepted:Gibbs sampling",
+  "Gibbs sampling": "accepted:Gibbs sampling",
+  "HMC": "accepted:Hamiltonian Monte Carlo",
+  "Hamiltonian Monte Carlo": "accepted:Hamiltonian Monte Carlo",
+  "Hybrid Monte Carlo": "accepted:Hamiltonian Monte Carlo",
+  "MALA": "accepted:Metropolis-adjusted Langevin algorithm",
+  "MH": "accepted:Metropolis-Hastings",
+  "Metropolis": "accepted:Metropolis",
+  "Metropolis Hastings": "accepted:Metropolis-Hastings",
+  "Metropolis-Hastings": "accepted:Metropolis-Hastings",
+  "NUTS": "accepted:No-U-Turn Sampler",
+  "No U-Turn": "accepted:No-U-Turn Sampler",
+  "No-U-Turn Sampler": "accepted:No-U-Turn Sampler",
+  "PMMH": "accepted:pseudo-marginal Metropolis-Hastings",
+  "RJMCMC": "accepted:reversible-jump MCMC",
+  "RWM": "accepted:random-walk Metropolis",
+  "Random walk Metropolis": "accepted:random-walk Metropolis",
+  "Reversible jump MCMC": "accepted:reversible-jump MCMC",
+  "SGLD": "accepted:stochastic gradient Langevin dynamics",
+  "Slice sampling": "accepted:slice sampling",
+  "Wang-Landau": "accepted:Wang-Landau algorithm",
+  "parallel tempering": "accepted:parallel tempering",
+  "simulated tempering": "accepted:simulated tempering"
+ },
+ "rows": [
+  {
+   "guess": "Emcee",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software tools, libraries, and API calls: Stan, PyMC, emcee",
+   "jev": 1.24,
+   "cost": 2
+  },
+  {
+   "guess": "Ensemble sampler",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Software tools, libraries, and API calls: ... EnsembleSampler",
+   "jev": 1.85,
+   "cost": 1
+  },
+  {
+   "guess": "Hit and run",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named algorithm, family, or variant",
+   "jev": 1.85,
+   "cost": 1
+  },
+  {
+   "guess": "Importance sampling",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "importance sampling",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "Langevin",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "unadjusted Langevin algorithm (ULA)",
+   "jev": 1.73,
+   "cost": 2
+  },
+  {
+   "guess": "Particle MCMC",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "particle Gibbs",
+   "jev": 1.85,
+   "cost": 1
+  },
+  {
+   "guess": "Riemann manifold HMC",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Riemannian HMC",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "Sequential Monte Carlo",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sequential Monte Carlo without an MCMC move",
+   "jev": 0.38,
+   "cost": 0
+  },
+  {
+   "guess": "Slice",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "slice sampling",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "Stan",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software tools, libraries, and API calls: Stan",
+   "jev": 0.63,
+   "cost": 1
+  },
+  {
+   "guess": "Stan NUTS",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "NUTS, a variant of HMC; Stan is a software tool",
+   "jev": 1.74,
+   "cost": 1
+  },
+  {
+   "guess": "ensemble sampling",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Software tools, libraries, and API calls: ... EnsembleSampler",
+   "jev": 0.97,
+   "cost": 1
+  },
+  {
+   "guess": "hit-and-run",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named algorithm, family, or variant",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "rejection sampling",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic Monte Carlo methods that are not Markov chains: ... rejection sampling",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "reversible jump",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "reversible-jump MCMC (RJMCMC)",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "umbrella sampling",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Names used in statistics, ML, physics, or software documentation, as long as the name is a sampling method",
+   "jev": 0.15,
+   "cost": 1
+  }
+ ]
+}

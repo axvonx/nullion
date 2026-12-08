@@ -1,0 +1,198 @@
+{
+ "id": "documentation-generator",
+ "prompt": "Name a documentation generator",
+ "subtitle": "Tools that build docs, not hosting sites or wikis",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "DocFX": "accepted:DocFX",
+  "Docusaurus": "accepted:Docusaurus",
+  "Doxy": "accepted:Doxygen",
+  "Doxygen": "accepted:Doxygen",
+  "Godoc": "accepted:godoc",
+  "Haddock": "accepted:Haddock",
+  "JSDoc": "accepted:JSDoc",
+  "Javadoc": "accepted:Javadoc",
+  "MkDocs": "accepted:MkDocs",
+  "Natural Docs": "accepted:Natural Docs",
+  "Pydoc": "accepted:pydoc",
+  "RDoc": "accepted:RDoc",
+  "Redoc": "accepted:Redoc",
+  "Sandcastle": "accepted:Sandcastle",
+  "Slate": "accepted:Slate",
+  "Sphinx": "accepted:Sphinx",
+  "Swagger": "accepted:Swagger",
+  "Swagger UI": "accepted:Swagger",
+  "TypeDoc": "accepted:TypeDoc",
+  "YARD": "accepted:YARD",
+  "pdoc": "accepted:pdoc",
+  "pdoc3": "accepted:pdoc",
+  "rustdoc": "accepted:rustdoc"
+ },
+ "rows": [
+  {
+   "guess": "AsciiDoc",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formats and markup languages",
+   "jev": 0.8,
+   "cost": 1
+  },
+  {
+   "guess": "Doxygen (C++)",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Doxygen",
+   "jev": 1.99,
+   "cost": 1
+  },
+  {
+   "guess": "GitBook",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosts and sites",
+   "jev": 0.66,
+   "cost": 1
+  },
+  {
+   "guess": "Hugo",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic static site generators",
+   "jev": 0.5,
+   "cost": 2
+  },
+  {
+   "guess": "Jekyll",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic static site generators",
+   "jev": 0.56,
+   "cost": 1
+  },
+  {
+   "guess": "OpenAPI",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formats and markup languages",
+   "jev": 0.47,
+   "cost": 1
+  },
+  {
+   "guess": "Pandoc",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Converters that only change format",
+   "jev": 1.36,
+   "cost": 1
+  },
+  {
+   "guess": "Read the Docs",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosts and sites",
+   "jev": 0.08,
+   "cost": 2
+  },
+  {
+   "guess": "Stoplight",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A program or project that builds documentation",
+   "jev": 0.82,
+   "cost": 1
+  }
+ ]
+}

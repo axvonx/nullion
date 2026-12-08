@@ -1,0 +1,308 @@
+{
+ "id": "distributed-hash-table",
+ "prompt": "Name a distributed hash table",
+ "subtitle": "A key-lookup protocol or overlay design, not a P2P app",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "Amazon Dynamo": "accepted:Dynamo",
+  "BitTorrent DHT": "accepted:BitTorrent Mainline DHT",
+  "CAN": "accepted:Content-addressable network",
+  "Chord": "accepted:Chord",
+  "Chord DHT": "accepted:Chord",
+  "Consistent hashing": "accepted:consistent hashing",
+  "Coral": "accepted:Coral",
+  "Cycloid": "accepted:Cycloid",
+  "Dynamo": "accepted:Dynamo",
+  "Ethereum Discv4": "accepted:Ethereum discv4",
+  "Kademlia": "accepted:Kademlia",
+  "Kademlia DHT": "accepted:Kademlia",
+  "Kelips": "accepted:Kelips",
+  "Koorde": "accepted:Koorde",
+  "Mainline DHT": "accepted:BitTorrent Mainline DHT",
+  "OpenDHT": "accepted:OpenDHT",
+  "Pastry": "accepted:Pastry",
+  "Riak": "accepted:Riak",
+  "SkipNet": "accepted:SkipNet",
+  "Symphony": "accepted:Symphony",
+  "Tapestry": "accepted:Tapestry",
+  "Tox DHT": "accepted:Tox DHT",
+  "Viceroy": "accepted:Viceroy",
+  "Voldemort": "accepted:Voldemort"
+ },
+ "rows": [
+  {
+   "guess": "Apache Cassandra",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Cassandra's token ring",
+   "jev": 0.68,
+   "cost": 1
+  },
+  {
+   "guess": "Bamboo",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named DHT protocols, routing geometries",
+   "jev": 0.87,
+   "cost": 1
+  },
+  {
+   "guess": "BitTorrent",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Program or project names when people name them as the DHT",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "Bitcoin",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are named DHT designs",
+   "jev": 0.33,
+   "cost": 1
+  },
+  {
+   "guess": "Cassandra",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Cassandra's token ring",
+   "jev": 0.35,
+   "cost": 2
+  },
+  {
+   "guess": "Ceph",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Accepted answers are named DHT designs",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "DynamoDB",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Dynamo-style stores",
+   "jev": 0.7,
+   "cost": 1
+  },
+  {
+   "guess": "Ethereum",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Program or project names when people name them as the DHT",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "Freenet",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Freenet's key routing",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "Hash ring",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Consistent-hashing schemes that are named",
+   "jev": 1.23,
+   "cost": 1
+  },
+  {
+   "guess": "IPFS",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Program or project names when people name them as the DHT",
+   "jev": 0.74,
+   "cost": 2
+  },
+  {
+   "guess": "Memcached",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain key-value stores",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "Redis Cluster",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain key-value stores with a central index or single-leader design (Redis, etcd, ZooKeeper)",
+   "jev": 0.81,
+   "cost": 1
+  },
+  {
+   "guess": "Tornado",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are named DHT designs",
+   "jev": 0.34,
+   "cost": 1
+  },
+  {
+   "guess": "Vuze DHT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Program or project names when people name them as the DHT",
+   "jev": 1.02,
+   "cost": 2
+  }
+ ]
+}

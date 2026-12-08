@@ -1,0 +1,641 @@
+{
+ "id": "proof-system",
+ "prompt": "Name a proof system",
+ "subtitle": "A formal logic calculus or proof method, not crypto consensus",
+ "has_spec": true,
+ "probes": 48,
+ "accepted": {
+  "Agda": "accepted:Agda",
+  "Bulletproofs": "accepted:Bulletproofs",
+  "Coq": "accepted:Calculus of Inductive Constructions",
+  "HOL": "accepted:Isabelle/HOL",
+  "Hilbert system": "accepted:Hilbert system",
+  "Hoare logic": "accepted:Hoare logic",
+  "Isabelle": "accepted:Isabelle/HOL",
+  "Lean": "accepted:Lean kernel",
+  "Natural deduction": "accepted:Natural deduction",
+  "Resolution": "accepted:resolution",
+  "STARK": "accepted:STARK",
+  "Sequent calculus": "accepted:Sequent calculus",
+  "zk-SNARK": "accepted:zk-SNARK",
+  "zk-STARK": "corrected:zk-SNARK"
+ },
+ "rows": [
+  {
+   "guess": "AES",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.0,
+   "cost": 1
+  },
+  {
+   "guess": "Curry-Howard",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "type theory",
+   "jev": 0.91,
+   "cost": 2
+  },
+  {
+   "guess": "Fiat-Shamir",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "Fitch",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the Fitch-style variant used in teaching",
+   "jev": 1.79,
+   "cost": 1
+  },
+  {
+   "guess": "Groth16",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named formal proof system",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "Halo 2",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named formal proof system",
+   "jev": 0.18,
+   "cost": 1
+  },
+  {
+   "guess": "Hashcash",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Idris",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Proof-assistant tools, editors, and libraries",
+   "jev": 0.91,
+   "cost": 1
+  },
+  {
+   "guess": "Induction",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Individual axioms or rules taken alone",
+   "jev": 1.32,
+   "cost": 1
+  },
+  {
+   "guess": "Kerberos",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Lambda calculus",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "proof calculus",
+   "jev": 0.99,
+   "cost": 1
+  },
+  {
+   "guess": "Merkle tree",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "PCP",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 1.22,
+   "cost": 2
+  },
+  {
+   "guess": "PLONK",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named formal proof system",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "Pedersen commitment",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Proof by contradiction",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Individual axioms or rules taken alone",
+   "jev": 1.16,
+   "cost": 1
+  },
+  {
+   "guess": "Proof of Stake",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Proof of Work",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "RSA",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "SAT solver",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formal verification methods that are not proof systems",
+   "jev": 0.68,
+   "cost": 1
+  },
+  {
+   "guess": "SHA-256",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "SNARK",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named formal proof system",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "Schnorr proof",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.56,
+   "cost": 1
+  },
+  {
+   "guess": "Sudoku proof",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual proofs, theorems, or lemmas",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "TLS handshake",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Tableaux",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "analytic tableaux (Beth, Smullyan), and semantic tableaux",
+   "jev": 1.93,
+   "cost": 1
+  },
+  {
+   "guess": "Truth table",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model-theoretic or semantic frameworks without a proof calculus",
+   "jev": 0.91,
+   "cost": 1
+  },
+  {
+   "guess": "Z3",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formal verification methods that are not proof systems",
+   "jev": 0.89,
+   "cost": 1
+  },
+  {
+   "guess": "ZK",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "bitcoin mining",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "interactive proof",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named formal proof system",
+   "jev": 1.64,
+   "cost": 2
+  },
+  {
+   "guess": "mathematical induction",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Individual axioms or rules taken alone",
+   "jev": 1.51,
+   "cost": 1
+  },
+  {
+   "guess": "sigma protocol",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.9,
+   "cost": 1
+  },
+  {
+   "guess": "zero-knowledge proof",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named formal proof system or proof calculus",
+   "jev": 0.53,
+   "cost": 2
+  }
+ ]
+}

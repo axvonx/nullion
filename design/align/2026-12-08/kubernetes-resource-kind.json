@@ -1,0 +1,73 @@
+{
+ "id": "kubernetes-resource-kind",
+ "prompt": "Name a Kubernetes resource kind",
+ "subtitle": "Built-in API kinds, not custom ones from add-ons or operators",
+ "has_spec": true,
+ "probes": 28,
+ "accepted": {
+  "CRD": "accepted:CustomResourceDefinition",
+  "ClusterRole": "accepted:ClusterRole",
+  "ClusterRoleBinding": "accepted:ClusterRoleBinding",
+  "ConfigMap": "accepted:ConfigMap",
+  "CronJob": "accepted:CronJob",
+  "CustomResourceDefinition": "accepted:CustomResourceDefinition",
+  "DaemonSet": "accepted:DaemonSet",
+  "Deployment": "accepted:Deployment",
+  "Endpoints": "accepted:Endpoints",
+  "HorizontalPodAutoscaler": "accepted:HorizontalPodAutoscaler",
+  "Ingress": "accepted:Ingress",
+  "Job": "accepted:Job",
+  "Namespace": "accepted:Namespace",
+  "NetworkPolicy": "accepted:NetworkPolicy",
+  "Node": "accepted:Node",
+  "PersistentVolume": "accepted:PersistentVolume",
+  "PersistentVolumeClaim": "accepted:PersistentVolumeClaim",
+  "Pod": "accepted:Pod",
+  "ReplicaSet": "accepted:ReplicaSet",
+  "Role": "accepted:Role",
+  "RoleBinding": "accepted:RoleBinding",
+  "Secret": "accepted:Secret",
+  "Service": "accepted:Service",
+  "ServiceAccount": "accepted:ServiceAccount",
+  "StatefulSet": "accepted:StatefulSet",
+  "StorageClass": "accepted:StorageClass"
+ },
+ "rows": [
+  {
+   "guess": "Job, CronJob",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "workloads: Deployment, StatefulSet, DaemonSet, ReplicaSet, Job, CronJob (apps, batch)",
+   "jev": 1.82,
+   "cost": 0
+  },
+  {
+   "guess": "thread",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Linux and container-runtime concepts such as cgroup, container",
+   "jev": 0.1,
+   "cost": 1
+  }
+ ]
+}

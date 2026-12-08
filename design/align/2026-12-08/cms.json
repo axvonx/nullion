@@ -1,0 +1,111 @@
+{
+ "id": "cms",
+ "prompt": "Name a CMS or website builder",
+ "subtitle": "Site and content platforms, not static site generators or wikis",
+ "has_spec": true,
+ "probes": 30,
+ "accepted": {
+  "Blogger": "accepted:Blogger",
+  "Carrd": "accepted:Carrd",
+  "Concrete5": "accepted:Concrete CMS",
+  "Contentful": "accepted:Contentful",
+  "Craft CMS": "accepted:Craft CMS",
+  "Drupal": "accepted:Drupal",
+  "Framer": "accepted:Framer",
+  "Ghost": "accepted:Ghost",
+  "Joomla": "accepted:Joomla",
+  "Kentico": "accepted:Kentico",
+  "Magento": "accepted:Magento",
+  "Medium": "accepted:Medium",
+  "PrestaShop": "accepted:PrestaShop",
+  "Sanity": "accepted:Sanity",
+  "Shopify": "accepted:Shopify",
+  "Sitecore": "accepted:Sitecore",
+  "Squarespace": "accepted:Squarespace",
+  "Strapi": "accepted:Strapi",
+  "TYPO3": "accepted:TYPO3",
+  "Tumblr": "accepted:Tumblr",
+  "Umbraco": "accepted:Umbraco",
+  "WP": "accepted:WordPress",
+  "Webflow": "accepted:Webflow",
+  "Weebly": "accepted:Weebly",
+  "Wix": "accepted:Wix",
+  "WordPress": "accepted:WordPress"
+ },
+ "rows": [
+  {
+   "guess": "GoDaddy",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "A product by its project name or common short name",
+   "jev": 1.0,
+   "cost": 1
+  },
+  {
+   "guess": "GoDaddy Website Builder",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "hosted website builders",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "Hugo",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Static site generators (Jekyll, Hugo, Eleventy)",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "Jekyll",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Static site generators (Jekyll, Hugo, Eleventy)",
+   "jev": 0.1,
+   "cost": 2
+  }
+ ]
+}

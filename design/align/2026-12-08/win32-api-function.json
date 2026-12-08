@@ -1,0 +1,794 @@
+{
+ "id": "win32-api-function",
+ "prompt": "Name a Windows API function",
+ "subtitle": "Documented Win32 or driver functions; not Nt* calls, types or macros",
+ "has_spec": true,
+ "probes": 68,
+ "accepted": {
+  "CloseHandle": "accepted:CloseHandle",
+  "CreateFile": "accepted:CreateFile",
+  "CreateFileW": "accepted:CreateFile",
+  "CreateProcess": "accepted:CreateProcess",
+  "CreateProcessA": "accepted:CreateProcess",
+  "CreateThread": "accepted:CreateThread",
+  "CreateWindowEx": "accepted:CreateWindowEx",
+  "ExitProcess": "accepted:ExitProcess",
+  "GetLastError": "accepted:GetLastError",
+  "GetMessage": "accepted:GetMessage",
+  "GetProcAddress": "accepted:GetProcAddress",
+  "HeapAlloc": "accepted:HeapAlloc",
+  "LoadLibrary": "accepted:LoadLibrary",
+  "MessageBox": "accepted:MessageBox",
+  "MessageBoxA": "accepted:MessageBox",
+  "MessageBoxW": "accepted:MessageBox",
+  "OpenProcess": "accepted:OpenProcess",
+  "ReadFile": "accepted:ReadFile",
+  "RegOpenKeyEx": "accepted:RegOpenKeyEx",
+  "RegSetValueEx": "accepted:RegSetValueEx",
+  "SendMessage": "accepted:SendMessage",
+  "Sleep": "accepted:Sleep",
+  "VirtualAlloc": "accepted:VirtualAlloc",
+  "VirtualFree": "accepted:VirtualFree",
+  "WaitForSingleObject": "accepted:WaitForSingleObject",
+  "WriteFile": "accepted:WriteFile"
+ },
+ "rows": [
+  {
+   "guess": "CreateWindow",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "with or without its A or W suffix",
+   "jev": 1.84,
+   "cost": 1
+  },
+  {
+   "guess": "DispatchMessage",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "with or without its A or W suffix",
+   "jev": 1.94,
+   "cost": 1
+  },
+  {
+   "guess": "GetModuleHandle",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "with or without its A or W suffix",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "NtAccessCheck",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtAddAtom",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtAllocateVirtualMemory",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtClose",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtCreateJobObject",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "NtCreateProcess",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtCreateThread",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtCreateThreadEx",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtDelayExecution",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "NtProtectVirtualMemory",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "NtQueryDirectoryFile",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "NtQueryInformationFile",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "NtQuerySystemTime",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "NtRaiseException",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtReleaseSemaphore",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "NtSetSystemTime",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtSetTimer",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtShutdownSystem",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "NtWaitForSingleObject",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "NtWriteVirtualMemory",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "PostMessage",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "with or without its A or W suffix",
+   "jev": 1.98,
+   "cost": 2
+  },
+  {
+   "guess": "RtlInitializeSRWLock",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Undocumented or internal exports",
+   "jev": 0.17,
+   "cost": 0
+  },
+  {
+   "guess": "RtlLeaveCriticalSection",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Undocumented or internal exports",
+   "jev": 0.26,
+   "cost": 0
+  },
+  {
+   "guess": "TpPostWork",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Native ntdll exports that Microsoft does not document",
+   "jev": 1.13,
+   "cost": 0
+  },
+  {
+   "guess": "VirtualProtect",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the Win32 functions exported by kernel32",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "ZwCreateProcess",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Documented WDK kernel-mode routines, including the Zw* ones",
+   "jev": 0.05,
+   "cost": 0
+  },
+  {
+   "guess": "ZwCreateThread",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Documented WDK kernel-mode routines, including the Zw* ones",
+   "jev": 0.05,
+   "cost": 0
+  },
+  {
+   "guess": "_strcmpi",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.55,
+   "cost": 0
+  },
+  {
+   "guess": "_stricmp",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.63,
+   "cost": 0
+  },
+  {
+   "guess": "cos",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.48,
+   "cost": 0
+  },
+  {
+   "guess": "floor",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.39,
+   "cost": 0
+  },
+  {
+   "guess": "isalpha",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.33,
+   "cost": 0
+  },
+  {
+   "guess": "isdigit",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.23,
+   "cost": 0
+  },
+  {
+   "guess": "memcpy",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.36,
+   "cost": 0
+  },
+  {
+   "guess": "sprintf",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.63,
+   "cost": 0
+  },
+  {
+   "guess": "strcmp",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.41,
+   "cost": 0
+  },
+  {
+   "guess": "strcpy",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Win32 functions exported by kernel32, user32",
+   "jev": 0.9,
+   "cost": 0
+  },
+  {
+   "guess": "strlen",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A function that Microsoft documents as part of the Windows API",
+   "jev": 0.18,
+   "cost": 0
+  },
+  {
+   "guess": "wcslen",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A function that Microsoft documents as part of the Windows API",
+   "jev": 0.75,
+   "cost": 0
+  }
+ ]
+}

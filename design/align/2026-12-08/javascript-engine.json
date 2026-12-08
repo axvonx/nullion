@@ -1,0 +1,342 @@
+{
+ "id": "javascript-engine",
+ "prompt": "Name a JavaScript engine",
+ "subtitle": "The engine that runs JS, not a browser or runtime like Node or Deno",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Boa": "accepted:Boa",
+  "Carakan": "accepted:Carakan",
+  "Chakra": "accepted:Chakra",
+  "ChakraCore": "accepted:ChakraCore",
+  "Duktape": "accepted:Duktape",
+  "Futhark": "accepted:Futhark",
+  "Google V8": "accepted:V8",
+  "GraalJS": "accepted:GraalJS",
+  "Hermes": "accepted:Hermes",
+  "JSC": "accepted:JavaScriptCore",
+  "JavaScriptCore": "accepted:JavaScriptCore",
+  "JerryScript": "accepted:JerryScript",
+  "KJS": "accepted:KJS",
+  "Mozilla SpiderMonkey": "accepted:SpiderMonkey",
+  "MuJS": "accepted:MuJS",
+  "Nashorn": "accepted:Nashorn",
+  "QuickJS": "accepted:QuickJS",
+  "Rhino": "accepted:Rhino",
+  "SpiderMonkey": "accepted:SpiderMonkey",
+  "V8": "accepted:V8",
+  "V8 engine": "accepted:V8"
+ },
+ "rows": [
+  {
+   "guess": "Blink",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "parses and runs JavaScript",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "Bun",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Runtimes built on an engine: Node.js, Deno, Bun",
+   "jev": 0.51,
+   "cost": 2
+  },
+  {
+   "guess": "Chrome V8",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "V8 (Chrome, Edge, Node.js)",
+   "jev": 1.82,
+   "cost": 1
+  },
+  {
+   "guess": "Dart VM",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "parses and runs JavaScript",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Deno",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Runtimes built on an engine: Node.js, Deno, Bun",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "Firefox SpiderMonkey",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "SpiderMonkey (Firefox)",
+   "jev": 1.73,
+   "cost": 1
+  },
+  {
+   "guess": "Gecko",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "parses and runs JavaScript",
+   "jev": 1.72,
+   "cost": 1
+  },
+  {
+   "guess": "IonMonkey",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Engine internals: tiers and compilers such as Ignition, TurboFan, Sparkplug, IonMonkey",
+   "jev": 1.07,
+   "cost": 1
+  },
+  {
+   "guess": "JaegerMonkey",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Engine internals: tiers and compilers",
+   "jev": 1.77,
+   "cost": 1
+  },
+  {
+   "guess": "Linear B",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A JavaScript engine is the program that parses and runs JavaScript",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Nitro",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "the engine's internal parts are not engines",
+   "jev": 1.68,
+   "cost": 2
+  },
+  {
+   "guess": "Node",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Runtimes built on an engine: Node.js",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Node.js",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Runtimes built on an engine: Node.js",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "Presto",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "parses and runs JavaScript",
+   "jev": 1.48,
+   "cost": 1
+  },
+  {
+   "guess": "Safari JSC",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "JavaScriptCore (Safari, WebKit)",
+   "jev": 1.85,
+   "cost": 1
+  },
+  {
+   "guess": "SquirrelFish",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "or a historical one",
+   "jev": 1.84,
+   "cost": 1
+  },
+  {
+   "guess": "TraceMonkey",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Engine internals: tiers and compilers",
+   "jev": 1.91,
+   "cost": 1
+  }
+ ]
+}

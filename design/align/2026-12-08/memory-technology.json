@@ -1,0 +1,530 @@
+{
+ "id": "memory-technology",
+ "prompt": "Name a computer memory technology",
+ "subtitle": "The storage technology itself, not a product, disc or tape format",
+ "has_spec": true,
+ "probes": 57,
+ "accepted": {
+  "3D XPoint": "accepted:3D XPoint",
+  "Bubble memory": "accepted:bubble memory",
+  "Cache": "accepted:cache memory",
+  "DDR": "accepted:DDR",
+  "DDR4": "accepted:DDR4",
+  "DDR5": "accepted:DDR5",
+  "DRAM": "accepted:DRAM",
+  "EEPROM": "accepted:EEPROM",
+  "EPROM": "accepted:EPROM",
+  "Flash": "accepted:flash memory",
+  "Floppy disk": "accepted:floppy disk",
+  "GDDR6": "accepted:GDDR",
+  "HBM": "accepted:High Bandwidth Memory",
+  "Hard drive": "accepted:hard disk drive",
+  "MRAM": "accepted:MRAM",
+  "Magnetic core": "accepted:core memory",
+  "NAND Flash": "accepted:NAND flash",
+  "NOR Flash": "accepted:NOR flash",
+  "Optane": "accepted:3D XPoint",
+  "PROM": "accepted:PROM",
+  "RAM": "accepted:RAM",
+  "RDRAM": "accepted:RDRAM",
+  "ROM": "accepted:read-only memory",
+  "RRAM": "accepted:ReRAM",
+  "SDRAM": "accepted:SDRAM",
+  "SRAM": "accepted:SRAM",
+  "SSD": "accepted:solid-state drive",
+  "Tape": "accepted:magnetic tape",
+  "memristor": "accepted:memristor",
+  "memristors": "accepted:memristor"
+ },
+ "rows": [
+  {
+   "guess": "BD-R",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.18,
+   "cost": 0
+  },
+  {
+   "guess": "BD-RE",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.18,
+   "cost": 0
+  },
+  {
+   "guess": "Blu-ray",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.24,
+   "cost": 0
+  },
+  {
+   "guess": "CD",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.2,
+   "cost": 0
+  },
+  {
+   "guess": "CD-R",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.15,
+   "cost": 0
+  },
+  {
+   "guess": "CD-RW",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.19,
+   "cost": 0
+  },
+  {
+   "guess": "CMOS",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named way of storing bits",
+   "jev": 1.66,
+   "cost": 0
+  },
+  {
+   "guess": "Flash memory card",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "memory cards (xD-Picture Card, Memory Stick, CFexpress)",
+   "jev": 0.79,
+   "cost": 0
+  },
+  {
+   "guess": "HD DVD",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.15,
+   "cost": 0
+  },
+  {
+   "guess": "L1 cache",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "CPU cache",
+   "jev": 1.32,
+   "cost": 1
+  },
+  {
+   "guess": "L2 cache",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "CPU cache",
+   "jev": 1.47,
+   "cost": 1
+  },
+  {
+   "guess": "Magnetic disk",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "hard disk drive",
+   "jev": 1.58,
+   "cost": 0
+  },
+  {
+   "guess": "Magnetic recording",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Hard-disk recording techniques",
+   "jev": 1.41,
+   "cost": 0
+  },
+  {
+   "guess": "Magnetic-tape data storage",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "magnetic tape",
+   "jev": 1.36,
+   "cost": 0
+  },
+  {
+   "guess": "Memory Stick",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "memory cards (xD-Picture Card, Memory Stick, CFexpress)",
+   "jev": 0.26,
+   "cost": 0
+  },
+  {
+   "guess": "MiniDisc",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.12,
+   "cost": 0
+  },
+  {
+   "guess": "NVMe",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named way of storing bits",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "Optical disc",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.53,
+   "cost": 0
+  },
+  {
+   "guess": "PROM/EPROM",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "PROM, EPROM",
+   "jev": 1.91,
+   "cost": 0
+  },
+  {
+   "guess": "PS/2 port",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named way of storing bits",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "Punched card",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "punched cards",
+   "jev": 1.13,
+   "cost": 0
+  },
+  {
+   "guess": "RAID",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named way of storing bits",
+   "jev": 0.32,
+   "cost": 0
+  },
+  {
+   "guess": "ROM cartridge",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Single chip or unit products",
+   "jev": 0.74,
+   "cost": 0
+  },
+  {
+   "guess": "Random access",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "RAM families and cells",
+   "jev": 0.53,
+   "cost": 0
+  },
+  {
+   "guess": "Registers",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named on-chip memories",
+   "jev": 1.83,
+   "cost": 1
+  },
+  {
+   "guess": "Ultra HD Blu-ray",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "optical discs (CD-R, M-DISC, Blu-ray, HVD)",
+   "jev": 0.1,
+   "cost": 0
+  },
+  {
+   "guess": "Virtual memory",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "virtual memory",
+   "jev": 1.33,
+   "cost": 2
+  }
+ ]
+}

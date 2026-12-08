@@ -1,0 +1,166 @@
+{
+ "id": "riscv-extension",
+ "prompt": "Name a RISC-V extension",
+ "subtitle": "Single letters and Z or S names count; not profiles or vendor ones",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "A": "accepted:A",
+  "Atomic": "accepted:A",
+  "B": "accepted:B",
+  "C": "accepted:C",
+  "D": "accepted:D",
+  "F": "accepted:F",
+  "G": "accepted:G",
+  "H": "accepted:H",
+  "I": "accepted:I",
+  "M": "accepted:M",
+  "Q": "accepted:Q",
+  "RVV": "accepted:V extension",
+  "V": "accepted:V extension",
+  "Zawrs": "accepted:Zawrs",
+  "Zba": "accepted:Zba",
+  "Zbb": "accepted:Zbb",
+  "Zbc": "accepted:Zbc",
+  "Zbs": "accepted:Zbs",
+  "Zfh": "accepted:Zfh",
+  "Zicond": "accepted:Zicond",
+  "Zicsr": "accepted:Zicsr",
+  "Zifencei": "accepted:Zifencei",
+  "Zkn": "accepted:Zkn",
+  "Zmmul": "accepted:Zmmul",
+  "Zvbb": "accepted:Zvbb",
+  "atomics": "accepted:A",
+  "bitmanip": "accepted:B",
+  "compressed": "accepted:C",
+  "vector": "accepted:V extension"
+ },
+ "rows": [
+  {
+   "guess": "E",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "the lettered standard extensions of the unprivileged ISA",
+   "jev": 1.52,
+   "cost": 1
+  },
+  {
+   "guess": "RV32I",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Base ISAs and combined names: RV32I",
+   "jev": 0.73,
+   "cost": 1
+  },
+  {
+   "guess": "RV64I",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Base ISAs and combined names",
+   "jev": 0.58,
+   "cost": 1
+  },
+  {
+   "guess": "S",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "S-prefixed (privileged) extensions",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "U",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sm, Ss, Sv, Sh and Su families",
+   "jev": 1.4,
+   "cost": 1
+  },
+  {
+   "guess": "p",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "a ratified RISC-V specification",
+   "jev": 0.79,
+   "cost": 1
+  },
+  {
+   "guess": "r",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named extension of the RISC-V instruction set architecture",
+   "jev": 0.98,
+   "cost": 1
+  }
+ ]
+}

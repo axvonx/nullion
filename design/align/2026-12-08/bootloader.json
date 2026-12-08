@@ -1,0 +1,234 @@
+{
+ "id": "bootloader",
+ "prompt": "Name a bootloader",
+ "subtitle": "Programs that load an OS, any platform; not firmware or USB tools",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Chameleon": "accepted:Chameleon",
+  "Clover": "accepted:Clover",
+  "Das U-Boot": "accepted:U-Boot",
+  "GRUB": "accepted:GRUB",
+  "GRUB 2": "accepted:GRUB",
+  "GRUB legacy": "accepted:GRUB Legacy",
+  "GRUB2": "accepted:GRUB",
+  "ISOLINUX": "accepted:SYSLINUX",
+  "LILO": "accepted:LILO",
+  "Limine": "accepted:Limine",
+  "NTLDR": "accepted:NTLDR",
+  "OpenCore": "accepted:OpenCore",
+  "RedBoot": "accepted:RedBoot",
+  "U-Boot": "accepted:U-Boot",
+  "Windows Boot Manager": "accepted:Windows Boot Manager",
+  "Yaboot": "accepted:Yaboot",
+  "barebox": "accepted:barebox",
+  "bootmgr": "accepted:Windows Boot Manager",
+  "iBoot": "accepted:iBoot",
+  "iPXE": "accepted:iPXE",
+  "petitboot": "accepted:Petitboot",
+  "rEFInd": "accepted:rEFInd",
+  "syslinux": "accepted:SYSLINUX",
+  "systemd-boot": "accepted:systemd-boot"
+ },
+ "rows": [
+  {
+   "guess": "BIOS",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Firmware: BIOS",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "Bootloader",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A program that runs after firmware and loads and starts an operating system",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "Chainloader",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "the next boot stage",
+   "jev": 1.33,
+   "cost": 1
+  },
+  {
+   "guess": "Fastboot",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tools and commands that install, edit or chain to a loader",
+   "jev": 0.48,
+   "cost": 1
+  },
+  {
+   "guess": "MBR",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "loads and starts an operating system, a kernel, or the next boot stage",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "SeaBIOS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Firmware: BIOS",
+   "jev": 0.64,
+   "cost": 1
+  },
+  {
+   "guess": "TWRP",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Installers, live images and rescue discs",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "UEFI",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Firmware: BIOS, UEFI firmware",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "boot loader",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A program that runs after firmware and loads and starts an operating system",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "coreboot",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Firmware: BIOS, UEFI firmware, coreboot",
+   "jev": 0.55,
+   "cost": 2
+  },
+  {
+   "guess": "efi boot",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "A program that runs after firmware",
+   "jev": 0.74,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "string-matching-algorithm",
+ "prompt": "Name a string matching algorithm",
+ "subtitle": "Named search methods, not regex, edit distance or grep",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Aho-Corasick": "accepted:Aho-Corasick",
+  "Bitap": "accepted:Bitap",
+  "Boyer Moore": "accepted:Boyer-Moore",
+  "Boyer-Moore": "accepted:Boyer-Moore",
+  "Boyer-Moore-Horspool": "accepted:Boyer-Moore-Horspool",
+  "Commentz-Walter": "accepted:Commentz-Walter",
+  "Horspool": "accepted:Boyer-Moore-Horspool",
+  "KMP": "accepted:Knuth-Morris-Pratt",
+  "Knuth-Morris-Pratt": "accepted:Knuth-Morris-Pratt",
+  "Rabin Karp": "accepted:Rabin-Karp",
+  "Rabin-Karp": "accepted:Rabin-Karp",
+  "Shift-And": "accepted:Shift-And",
+  "Shift-Or": "accepted:Shift-Or",
+  "Sunday": "accepted:Quick Search",
+  "Sunday algorithm": "accepted:Quick Search",
+  "Two-way": "accepted:two-way string-matching",
+  "Wu-Manber": "accepted:Wu-Manber",
+  "Z algorithm": "accepted:Z-algorithm",
+  "Z-algorithm": "accepted:Z-algorithm"
+ },
+ "rows": [
+  {
+   "guess": "Brute force algorithm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"brute force\"",
+   "jev": 1.61,
+   "cost": 0
+  },
+  {
+   "guess": "Edit distance",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Distance and alignment methods\"",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Exact match",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Generic descriptions with no proper name\"",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "Fuzzy match",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Generic descriptions with no proper name\"",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "Gusfield",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "\"Z-algorithm (Gusfield)\"",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "Levenshtein",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Distance and alignment methods\"",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "Manacher",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"A named method for finding where one or more patterns occur\"",
+   "jev": 1.33,
+   "cost": 1
+  },
+  {
+   "guess": "Naive",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"naive search\"",
+   "jev": 1.76,
+   "cost": 1
+  },
+  {
+   "guess": "Naive algorithm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"naive search\"",
+   "jev": 1.79,
+   "cost": 0
+  },
+  {
+   "guess": "Needleman-Wunsch",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Needleman-Wunsch\"",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Rolling hash",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "\"It counts the method itself\"",
+   "jev": 1.42,
+   "cost": 1
+  },
+  {
+   "guess": "Smith-Waterman",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Smith-Waterman\"",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "Suffix array",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Data structures named alone: trie, suffix tree, suffix array\"",
+   "jev": 1.03,
+   "cost": 2
+  },
+  {
+   "guess": "Suffix tree",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Data structures named alone: trie, suffix tree, suffix array\"",
+   "jev": 1.43,
+   "cost": 2
+  },
+  {
+   "guess": "Trie",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Data structures named alone: trie\"",
+   "jev": 1.09,
+   "cost": 2
+  },
+  {
+   "guess": "Wagner-Fischer",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Distance and alignment methods\"",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "brute force",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"brute force\"",
+   "jev": 1.6,
+   "cost": 2
+  },
+  {
+   "guess": "naive search",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"naive search\"",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "regex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "\"Regular-expression matching and its engines\"",
+   "jev": 0.02,
+   "cost": 2
+  }
+ ]
+}

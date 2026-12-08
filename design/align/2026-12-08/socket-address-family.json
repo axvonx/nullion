@@ -1,0 +1,148 @@
+{
+ "id": "socket-address-family",
+ "prompt": "Name a socket address family",
+ "subtitle": "An AF_ constant from the socket headers, not a socket type or protocol",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "AF_ALG": "accepted:AF_ALG",
+  "AF_APPLETALK": "accepted:AF_APPLETALK",
+  "AF_AX25": "accepted:AF_AX25",
+  "AF_BLUETOOTH": "accepted:AF_BLUETOOTH",
+  "AF_BRIDGE": "accepted:AF_BRIDGE",
+  "AF_CAN": "accepted:AF_CAN",
+  "AF_INET": "accepted:AF_INET",
+  "AF_INET6": "accepted:AF_INET6",
+  "AF_IPX": "accepted:AF_IPX",
+  "AF_IRDA": "accepted:AF_IRDA",
+  "AF_KEY": "accepted:AF_KEY",
+  "AF_LOCAL": "accepted:AF_UNIX",
+  "AF_NETLINK": "accepted:AF_NETLINK",
+  "AF_PACKET": "accepted:AF_PACKET",
+  "AF_ROUTE": "accepted:AF_ROUTE",
+  "AF_TIPC": "accepted:AF_TIPC",
+  "AF_UNIX": "accepted:AF_UNIX",
+  "AF_VSOCK": "accepted:AF_VSOCK",
+  "AF_X25": "accepted:AF_X25",
+  "AF_XDP": "accepted:AF_XDP",
+  "IPv4": "accepted:AF_INET",
+  "IPv6": "accepted:AF_INET6",
+  "PF_INET": "accepted:AF_INET",
+  "PF_INET6": "accepted:AF_INET6",
+  "PF_UNIX": "accepted:AF_UNIX",
+  "Unix domain": "accepted:AF_UNIX",
+  "inet": "accepted:AF_INET",
+  "inet6": "accepted:AF_INET6",
+  "unix": "accepted:AF_UNIX"
+ },
+ "rows": [
+  {
+   "guess": "AF_INET6 (IPv6)",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "AF_INET (IPv4) and AF_INET6 (IPv6)",
+   "jev": 1.99,
+   "cost": 1
+  },
+  {
+   "guess": "AF_UNSPEC",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sentinels that are not families: AF_UNSPEC, AF_MAX",
+   "jev": 1.85,
+   "cost": 1
+  },
+  {
+   "guess": "IP",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic address words",
+   "jev": 0.37,
+   "cost": 1
+  },
+  {
+   "guess": "TCP/IP",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "transport protocols: SOCK_STREAM, SOCK_DGRAM, IPPROTO_TCP, TCP",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "ipv4 socket",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "does not accept the socket types ... individual interfaces or sockets",
+   "jev": 0.5,
+   "cost": 1
+  },
+  {
+   "guess": "local",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "local: AF_UNIX (also AF_LOCAL)",
+   "jev": 1.19,
+   "cost": 1
+  }
+ ]
+}

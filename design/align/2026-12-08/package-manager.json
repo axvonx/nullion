@@ -1,0 +1,150 @@
+{
+ "id": "package-manager",
+ "prompt": "Name a package manager",
+ "subtitle": "Installs packages; build tools like Maven or Gradle don't count",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Bundler": "accepted:Bundler",
+  "Cargo": "accepted:Cargo",
+  "Chocolatey": "accepted:Chocolatey",
+  "Composer": "accepted:Composer",
+  "Conda": "accepted:Conda",
+  "Flatpak": "accepted:Flatpak",
+  "Homebrew": "accepted:Homebrew",
+  "Nix": "accepted:nix",
+  "NuGet": "accepted:NuGet",
+  "Portage": "accepted:Portage",
+  "RubyGems": "accepted:RubyGems",
+  "Snap": "accepted:Snap",
+  "apk": "accepted:apk",
+  "apt": "accepted:apt",
+  "apt-get": "accepted:apt",
+  "brew": "accepted:Homebrew",
+  "choco": "accepted:Chocolatey",
+  "dnf": "accepted:dnf",
+  "gem": "accepted:RubyGems",
+  "npm": "accepted:npm",
+  "pacman": "accepted:pacman",
+  "pip": "accepted:pip",
+  "pip3": "accepted:pip",
+  "pnpm": "accepted:pnpm",
+  "poetry": "accepted:Poetry",
+  "scoop": "accepted:Scoop",
+  "winget": "accepted:winget",
+  "yarn": "accepted:Yarn",
+  "yum": "accepted:yum"
+ },
+ "rows": [
+  {
+   "guess": "Go modules",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "in a language ecosystem",
+   "jev": 0.92,
+   "cost": 1
+  },
+  {
+   "guess": "Gradle",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Build systems and task runners, even when they fetch dependencies: make, CMake, Bazel, Gradle",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "Maven",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Build systems and task runners, even when they fetch dependencies: make, CMake, Bazel, Gradle, Maven",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "Yarn / npm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Language ecosystems: npm, Yarn",
+   "jev": 1.97,
+   "cost": 0
+  },
+  {
+   "guess": "pipx",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "installs, upgrades, removes and tracks software packages",
+   "jev": 1.64,
+   "cost": 1
+  },
+  {
+   "guess": "uv",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Managers that resolve dependencies and install into a shared or per-project location",
+   "jev": 1.79,
+   "cost": 1
+  }
+ ]
+}

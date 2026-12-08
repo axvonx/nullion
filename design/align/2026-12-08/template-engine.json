@@ -1,0 +1,96 @@
+{
+ "id": "template-engine",
+ "prompt": "Name a template engine",
+ "subtitle": "Text-templating libraries, not CMSs, site builders or macro tools",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Askama": "accepted:Askama",
+  "Blade": "accepted:Blade",
+  "Chameleon": "accepted:Chameleon",
+  "Cheetah": "accepted:Cheetah",
+  "Django templates": "accepted:Django templates",
+  "Dust.js": "accepted:Dust",
+  "EJS": "accepted:EJS",
+  "ERB": "accepted:eRuby",
+  "Eta": "accepted:Eta",
+  "FreeMarker": "accepted:FreeMarker",
+  "Genshi": "accepted:Genshi",
+  "Go templates": "accepted:Go templates",
+  "Groovy templates": "accepted:Groovy templates",
+  "Haml": "accepted:Haml",
+  "Handlebars": "accepted:Handlebars",
+  "Jinja": "accepted:Jinja",
+  "Jinja2": "accepted:Jinja",
+  "Liquid": "accepted:Liquid",
+  "Mako": "accepted:Mako",
+  "Mustache": "accepted:Mustache",
+  "Nunjucks": "accepted:Nunjucks",
+  "Pug": "accepted:Pug",
+  "Razor": "accepted:Razor",
+  "Slim": "accepted:Slim",
+  "Smarty": "accepted:Smarty",
+  "Tera": "accepted:Tera",
+  "Thymeleaf": "accepted:Thymeleaf",
+  "Twig": "accepted:Twig",
+  "Velocity": "accepted:Velocity",
+  "html/template": "accepted:HTML::Template"
+ },
+ "rows": [
+  {
+   "guess": "Hugo templates",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Static site generators ... (Jekyll, Hugo, Eleventy, ...): the engine they use counts, the tool does not",
+   "jev": 1.18,
+   "cost": 1
+  },
+  {
+   "guess": "Jade",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Pug (formerly Jade)",
+   "jev": 1.85,
+   "cost": 2
+  },
+  {
+   "guess": "Kotlin DSL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "fills placeholders in text with data",
+   "jev": 0.17,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "id": "time-series-database",
+ "prompt": "Name a time-series database",
+ "subtitle": "A named store for timestamped data, not a dashboard or agent",
+ "has_spec": true,
+ "probes": 50,
+ "accepted": {
+  "Amazon Timestream": "accepted:Amazon Timestream",
+  "Atlas": "accepted:Atlas",
+  "Beringei": "accepted:Beringei",
+  "ClickHouse": "accepted:ClickHouse",
+  "Cortex": "accepted:Cortex",
+  "DolphinDB": "accepted:DolphinDB",
+  "Druid": "accepted:Druid",
+  "Gorilla": "accepted:Gorilla",
+  "Graphite": "accepted:Graphite",
+  "GreptimeDB": "accepted:GreptimeDB",
+  "Heroic": "accepted:Heroic",
+  "Influx": "accepted:InfluxDB",
+  "Influx DB": "accepted:InfluxDB",
+  "InfluxDB": "accepted:InfluxDB",
+  "IoTDB": "accepted:Apache IoTDB",
+  "Kairos DB": "accepted:KairosDB",
+  "KairosDB": "accepted:KairosDB",
+  "M3DB": "accepted:M3DB",
+  "Mimir": "accepted:Grafana Mimir",
+  "OpenTSDB": "accepted:OpenTSDB",
+  "Prometheus": "accepted:Prometheus",
+  "QuestDB": "accepted:QuestDB",
+  "RRD": "accepted:RRDtool",
+  "RRDtool": "accepted:RRDtool",
+  "Redis TimeSeries": "accepted:RedisTimeSeries",
+  "Riak TS": "accepted:Riak TS",
+  "TDengine": "accepted:TDengine",
+  "Timescale": "accepted:TimescaleDB",
+  "Timescale DB": "accepted:TimescaleDB",
+  "TimescaleDB": "accepted:TimescaleDB",
+  "Timestream": "accepted:Amazon Timestream",
+  "VictoriaMetrics": "accepted:VictoriaMetrics",
+  "Warp 10": "accepted:Warp 10",
+  "Warp10": "accepted:Warp 10",
+  "Whisper": "accepted:Whisper",
+  "kdb+": "accepted:kdb+"
+ },
+ "rows": [
+  {
+   "guess": "Cassandra",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cassandra as such",
+   "jev": 0.62,
+   "cost": 1
+  },
+  {
+   "guess": "Chronograf",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Dashboards and visualizers: Grafana, Chronograf",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "CrateDB",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "General-purpose databases with a timestamp feature",
+   "jev": 0.95,
+   "cost": 1
+  },
+  {
+   "guess": "Elasticsearch",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose databases with a timestamp feature",
+   "jev": 0.86,
+   "cost": 1
+  },
+  {
+   "guess": "Excel",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "built to ingest, compress and query timestamped measurement data",
+   "jev": 0.3,
+   "cost": 1
+  },
+  {
+   "guess": "Grafana",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Dashboards and visualizers: Grafana",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "MongoDB",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "MongoDB",
+   "jev": 0.72,
+   "cost": 1
+  },
+  {
+   "guess": "MySQL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "MySQL",
+   "jev": 0.42,
+   "cost": 1
+  },
+  {
+   "guess": "Pinot",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "columnar and analytic",
+   "jev": 1.17,
+   "cost": 1
+  },
+  {
+   "guess": "Postgres with Timescale",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "relational extensions: TimescaleDB (a PostgreSQL extension)",
+   "jev": 1.63,
+   "cost": 1
+  },
+  {
+   "guess": "SQLite",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose databases with a timestamp feature",
+   "jev": 0.33,
+   "cost": 1
+  },
+  {
+   "guess": "TSDB",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Generic terms: \"time-series database\" itself",
+   "jev": 0.29,
+   "cost": 0
+  },
+  {
+   "guess": "Thanos",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Project names for a store that ships under a broader stack",
+   "jev": 0.42,
+   "cost": 1
+  },
+  {
+   "guess": "kdb",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "columnar and analytic: kdb+",
+   "jev": 1.93,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "character-encoding",
+ "prompt": "Name a character encoding",
+ "subtitle": "Text-to-bytes mapping; not Base64 or other armoring schemes",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "ASCII": "accepted:ASCII",
+  "Base64": "accepted:Base64",
+  "Baudot": "accepted:Baudot code",
+  "Big5": "accepted:Big5",
+  "CP1252": "accepted:Windows-1252",
+  "CP437": "accepted:CP437",
+  "Code page 437": "accepted:CP437",
+  "EBCDIC": "accepted:EBCDIC",
+  "EUC-JP": "accepted:EUC-JP",
+  "GB18030": "accepted:GB 18030",
+  "GB2312": "accepted:EUC-CN",
+  "GBK": "accepted:GBK",
+  "ISO 8859-1": "accepted:ISO 8859-1",
+  "ISO-8859-1": "accepted:ISO 8859-1",
+  "KOI8-R": "accepted:KOI8-R",
+  "Latin-1": "accepted:ISO 8859-1",
+  "MacRoman": "accepted:Mac OS Roman",
+  "Morse code": "accepted:Morse code",
+  "SJIS": "accepted:Shift JIS",
+  "Shift JIS": "accepted:Shift JIS",
+  "Shift-JIS": "accepted:Shift JIS",
+  "UCS-2": "accepted:UCS-2",
+  "UTF-16": "accepted:UTF-16",
+  "UTF-32": "accepted:UTF-32",
+  "UTF-8": "accepted:UTF-8",
+  "UTF8": "accepted:UTF-8",
+  "Unicode": "accepted:Unicode",
+  "Windows-1252": "accepted:Windows-1252",
+  "utf-16le": "accepted:UTF-16LE"
+ },
+ "rows": [
+  {
+   "guess": "ANSI",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a common name",
+   "jev": 1.43,
+   "cost": 2
+  },
+  {
+   "guess": "ASCII art",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named scheme that maps characters to numbers or byte sequences",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Binary",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named scheme that maps characters to numbers",
+   "jev": 0.32,
+   "cost": 1
+  },
+  {
+   "guess": "Braille",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "maps characters to numbers or byte sequences",
+   "jev": 0.77,
+   "cost": 1
+  },
+  {
+   "guess": "Hex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Binary-to-text schemes not about character data",
+   "jev": 0.26,
+   "cost": 2
+  },
+  {
+   "guess": "index-windows-1252.txt",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-document declarations or one-off private mappings",
+   "jev": 0.99,
+   "cost": 0
+  },
+  {
+   "guess": "utf-64",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named scheme that maps characters to numbers or byte sequences",
+   "jev": 1.42,
+   "cost": 1
+  }
+ ]
+}

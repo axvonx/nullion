@@ -1,0 +1,276 @@
+{
+ "id": "css-framework",
+ "prompt": "Name a CSS framework",
+ "subtitle": "Stylesheet kits, not React component libraries or build tools",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "Basscss": "accepted:Basscss",
+  "Blueprint": "accepted:Blueprint",
+  "Bootstrap": "accepted:Bootstrap",
+  "Bootstrap 5": "accepted:Bootstrap",
+  "Bulma": "accepted:Bulma",
+  "DaisyUI": "accepted:daisyUI",
+  "Foundation": "accepted:Foundation",
+  "Materialize": "accepted:Materialize",
+  "Metro UI": "accepted:Metro UI CSS",
+  "Milligram": "accepted:Milligram",
+  "Neat": "accepted:Neat",
+  "Pico CSS": "accepted:Pico CSS",
+  "Primer": "accepted:Primer CSS",
+  "Pure": "accepted:Pure",
+  "Pure CSS": "accepted:Pure",
+  "Semantic": "accepted:Semantic UI",
+  "Semantic UI": "accepted:Semantic UI",
+  "Skeleton": "accepted:Skeleton",
+  "Spectre": "accepted:Spectre.css",
+  "Spectre.css": "accepted:Spectre.css",
+  "Susy": "accepted:Susy",
+  "Tachyons": "accepted:Tachyons",
+  "Tailwind": "accepted:Tailwind CSS",
+  "Tailwind CSS": "accepted:Tailwind CSS",
+  "UIkit": "accepted:UIkit",
+  "Water.css": "accepted:Water.css"
+ },
+ "rows": [
+  {
+   "guess": "Ant Design",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.31,
+   "cost": 2
+  },
+  {
+   "guess": "Bootstrap4",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "its major versions as aliases of that name",
+   "jev": 1.92,
+   "cost": 1
+  },
+  {
+   "guess": "Bourbon",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Preprocessors and build tools",
+   "jev": 0.73,
+   "cost": 1
+  },
+  {
+   "guess": "Chakra UI",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.19,
+   "cost": 2
+  },
+  {
+   "guess": "Fluent UI",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.61,
+   "cost": 0
+  },
+  {
+   "guess": "MUI",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "Material UI",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.24,
+   "cost": 2
+  },
+  {
+   "guess": "Normalize.css",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Resets and normalizers",
+   "jev": 0.88,
+   "cost": 1
+  },
+  {
+   "guess": "Tailwind UI",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a named stylesheet or toolkit",
+   "jev": 0.69,
+   "cost": 1
+  },
+  {
+   "guess": "deno",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named stylesheet or toolkit that styles and lays out web pages",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "jQuery UI",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "any CSS framework or toolkit with its own name",
+   "jev": 0.52,
+   "cost": 0
+  },
+  {
+   "guess": "shadcn/ui",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.14,
+   "cost": 0
+  },
+  {
+   "guess": "vite",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Preprocessors and build tools",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

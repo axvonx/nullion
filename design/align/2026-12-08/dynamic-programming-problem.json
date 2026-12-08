@@ -1,0 +1,289 @@
+{
+ "id": "dynamic-programming-problem",
+ "prompt": "Name a dynamic programming problem",
+ "subtitle": "Not a technique like memoization, nor plain Fibonacci",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "0/1 knapsack": "accepted:knapsack problem",
+  "Bellman-Ford": "accepted:Bellman–Ford",
+  "Coin change": "accepted:coin change",
+  "Coin change problem": "accepted:coin change",
+  "Edit distance": "accepted:edit distance",
+  "Egg drop": "accepted:egg dropping problem",
+  "Floyd-Warshall": "accepted:Floyd–Warshall",
+  "Knapsack": "accepted:knapsack problem",
+  "LCS": "accepted:longest common subsequence",
+  "LIS": "accepted:longest increasing subsequence",
+  "Levenshtein distance": "accepted:edit distance",
+  "Longest common subsequence": "accepted:longest common subsequence",
+  "Longest increasing subsequence": "accepted:longest increasing subsequence",
+  "Longest palindromic subsequence": "accepted:longest palindromic subsequence",
+  "Matrix chain multiplication": "accepted:matrix chain multiplication",
+  "Maximum subarray": "accepted:maximum subarray problem",
+  "Palindrome partitioning": "accepted:palindrome partitioning",
+  "Rod cutting": "accepted:rod cutting",
+  "Subset sum": "accepted:subset sum",
+  "TSP": "accepted:traveling salesman problem",
+  "Traveling salesman": "accepted:traveling salesman problem",
+  "Word break": "accepted:word break"
+ },
+ "rows": [
+  {
+   "guess": "Climbing stairs",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a puzzle with specific numbers",
+   "jev": 1.73,
+   "cost": 2
+  },
+  {
+   "guess": "Exchange",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A named problem or algorithm",
+   "jev": 1.16,
+   "cost": 0
+  },
+  {
+   "guess": "Fib with memo",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Techniques and principles: memoization",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Fibonacci",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose standard solution is dynamic programming",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "House robber",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose standard solution is dynamic programming",
+   "jev": 1.96,
+   "cost": 2
+  },
+  {
+   "guess": "Min path sum grid",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a puzzle with specific numbers",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "Partition equal subset sum",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "partition problem",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "Shortest path",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Other paradigms: greedy algorithms",
+   "jev": 1.68,
+   "cost": 0
+  },
+  {
+   "guess": "Shortest path Floyd-Warshall",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Floyd–Warshall",
+   "jev": 1.94,
+   "cost": 1
+  },
+  {
+   "guess": "Shortest path problem",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Other paradigms: greedy algorithms",
+   "jev": 1.72,
+   "cost": 0
+  },
+  {
+   "guess": "TSP bitmask DP",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Held–Karp (bitmask DP for the travelling salesman problem)",
+   "jev": 1.84,
+   "cost": 1
+  },
+  {
+   "guess": "Unique paths",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a puzzle with specific numbers",
+   "jev": 1.97,
+   "cost": 2
+  },
+  {
+   "guess": "coin",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named problem or algorithm",
+   "jev": 1.48,
+   "cost": 1
+  },
+  {
+   "guess": "coin bag",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named problem or algorithm",
+   "jev": 1.12,
+   "cost": 1
+  }
+ ]
+}

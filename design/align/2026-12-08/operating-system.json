@@ -1,0 +1,157 @@
+{
+ "id": "operating-system",
+ "prompt": "Name an operating system",
+ "subtitle": "The OS family or kernel, not a specific release",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "Alpine Linux": "accepted:Alpine Linux",
+  "Android": "accepted:Android",
+  "Arch": "accepted:Arch Linux",
+  "Arch Linux": "accepted:Arch Linux",
+  "BeOS": "accepted:Haiku",
+  "CentOS": "accepted:CentOS",
+  "Chrome OS": "accepted:ChromeOS",
+  "ChromeOS": "accepted:ChromeOS",
+  "DOS": "accepted:MS-DOS",
+  "Debian": "accepted:Debian GNU/Hurd",
+  "Fedora": "accepted:Russian Fedora Remix",
+  "FreeBSD": "accepted:FreeBSD",
+  "Haiku": "accepted:Haiku",
+  "Kali": "accepted:Kali Linux",
+  "Linux": "accepted:Linux",
+  "Linux Mint": "accepted:Linux Mint",
+  "MS-DOS": "accepted:MS-DOS",
+  "Mac": "accepted:macOS",
+  "Mint": "accepted:MiNT",
+  "NixOS": "accepted:NixOS",
+  "OS X": "accepted:macOS",
+  "OpenBSD": "accepted:OpenBSD",
+  "ReactOS": "accepted:ReactOS",
+  "Solaris": "accepted:Solaris",
+  "TempleOS": "accepted:TempleOS",
+  "Ubuntu": "accepted:Ubuntu",
+  "Unix": "accepted:Unix",
+  "Win11": "accepted:Windows 11",
+  "Windows": "accepted:Windows",
+  "Windows 10": "accepted:Windows 10",
+  "Windows 11": "accepted:Windows 11",
+  "Windows 7": "accepted:Windows 7",
+  "Windows 95": "accepted:Windows 95",
+  "Windows Vista": "accepted:Windows",
+  "Windows XP": "accepted:Windows XP",
+  "iOS": "accepted:iOS",
+  "macOS": "accepted:macOS"
+ },
+ "rows": [
+  {
+   "guess": "4.2BSD",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "name the family, not the release",
+   "jev": 0.62,
+   "cost": 0
+  },
+  {
+   "guess": "Embedded Linux",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named by its product or project name",
+   "jev": 1.35,
+   "cost": 0
+  },
+  {
+   "guess": "Red Hat",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named by its product or project name",
+   "jev": 0.97,
+   "cost": 2
+  },
+  {
+   "guess": "Win10",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "name the family, not the release",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "atlas",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Atlas Supervisor",
+   "jev": 0.63,
+   "cost": 1
+  },
+  {
+   "guess": "beis",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named by its product or project name",
+   "jev": 0.56,
+   "cost": 1
+  }
+ ]
+}

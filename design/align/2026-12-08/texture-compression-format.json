@@ -1,0 +1,235 @@
+{
+ "id": "texture-compression-format",
+ "prompt": "Name a texture compression format",
+ "subtitle": "GPU block formats, not file types like PNG or DDS",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "3Dc": "accepted:3Dc",
+  "ASTC": "accepted:ASTC",
+  "ATC": "accepted:ATC",
+  "BC1": "accepted:DXT1",
+  "BC3": "accepted:BC3",
+  "BC4": "accepted:BC4",
+  "BC5": "accepted:BC5",
+  "BC6H": "accepted:BC6H",
+  "BC7": "accepted:BC7",
+  "BPTC": "accepted:BC7",
+  "Basis Universal": "accepted:Basis Universal",
+  "Crunch": "accepted:Crunch",
+  "DXT": "accepted:DXT1",
+  "DXT1": "accepted:DXT1",
+  "DXT3": "accepted:DXT3",
+  "DXT5": "accepted:DXT5",
+  "EAC": "accepted:EAC",
+  "ETC": "accepted:ETC1",
+  "ETC1": "accepted:ETC1",
+  "ETC2": "accepted:ETC2",
+  "FXT1": "accepted:FXT1",
+  "PVRTC": "accepted:PVRTC",
+  "RGTC": "accepted:RGTC",
+  "S3 texture compression": "accepted:S3TC",
+  "S3TC": "accepted:S3TC",
+  "UASTC": "accepted:UASTC"
+ },
+ "rows": [
+  {
+   "guess": "ASTC 4x4",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-block-size variants named by size alone: ASTC 6x6",
+   "jev": 1.8,
+   "cost": 1
+  },
+  {
+   "guess": "BC/DXT",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Common shorthand that names a single format",
+   "jev": 1.86,
+   "cost": 0
+  },
+  {
+   "guess": "BCn",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "ASTC for its family",
+   "jev": 1.76,
+   "cost": 1
+  },
+  {
+   "guess": "DDS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "KTX2 and DDS name containers",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "KTX",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "KTX and DDS as containers",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "PVR",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "PowerVR and Adreno/Mali legacy: PVRTC",
+   "jev": 1.22,
+   "cost": 1
+  },
+  {
+   "guess": "VK_FORMAT_BC1_RGBA_SRGB_BLOCK",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Enum values, API constants and extension strings",
+   "jev": 1.63,
+   "cost": 0
+  },
+  {
+   "guess": "VK_FORMAT_BC1_RGBA_UNORM_BLOCK",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Enum values, API constants and extension strings",
+   "jev": 1.59,
+   "cost": 0
+  },
+  {
+   "guess": "VK_FORMAT_BC1_RGB_SRGB_BLOCK",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Enum values, API constants and extension strings",
+   "jev": 1.67,
+   "cost": 0
+  },
+  {
+   "guess": "VK_FORMAT_BC1_RGB_UNORM_BLOCK",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Enum values, API constants and extension strings",
+   "jev": 1.63,
+   "cost": 0
+  },
+  {
+   "guess": "VTC",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Formats that appear in a paper or spec with a name, even if obscure.",
+   "jev": 1.69,
+   "cost": 1
+  }
+ ]
+}
