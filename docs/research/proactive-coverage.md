@@ -210,3 +210,19 @@ says the head is covered, not the tail.
   in the sample are noise.
 - **Full-run cost (inferred from the sample):** the router over the universe ≈ 2,550 Haiku calls (≈ 39M in, 14M out
   tokens), then the judge on ~8,600 routed pairs. Per-category Jev routing has better recall at ≈ $190 and ~37 h.
+
+### Full run (2026-12-07, owner's yes)
+
+- **Routing** (`route.py --all`): all 254,582 depth-≤4 articles, 0 failed calls. 6,948 pairs the files lacked, in
+  198 categories, after capping the people categories (woman-in-computing, the four pioneer lists,
+  lgbtq-person-in-computing, language-designer) at ≥ 1,000 monthly views: that cap dropped 1,114 pairs, 917 of
+  them woman-in-computing. Views are the October 2026 clickstream totals, the same stand-in `headrecall.py` uses.
+- **Judged** (`route-finds.py`, the missed-answer judge with each category's scope spec): 6,945 judged, **4,725
+  sent to Inboxes** (1,483 of them marked judge-unsure). The projection's ~4,600 ± 700 held.
+- **Triaged** (`inbox-triage.py` on the 173 categories with finds, so it judged their older Inbox lines too):
+  of 11,633 Inbox lines, 4,284 went into play as `(auto)`, 194 became aliases, 848 were rejected
+  (`design/inbox-rejected/`) and 6,307 wait for the owner. Tier answers 86,424 → 90,708.
+- **Nothing accepted in six categories**, whose spot-check fell below 90%: display-technology, cad-software,
+  media-player, text-editor (3/10: LaTeX editors), ode-solver and game-engine. The flagged lines show a scope edge
+  to decide, not a judge fault; they are in `REVIEW.md` §0.
+

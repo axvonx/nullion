@@ -83,6 +83,19 @@ round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `
 
 ## 0. Open decisions from the bank work
 
+- **Six categories' Inbox finds wait on a scope edge (2026-12-07).** Inbox triage after the full routing pass
+  (`docs/research/proactive-coverage.md` §5) accepted nothing in these, because its spot-check judged too many
+  accepted lines out of scope. Say where each edge is and the lines go in (or out) on the next triage:
+  - **text-editor** (3/10): are LaTeX editors text editors? Gummi, Texmaker, Kile, Enter TeX; also editor
+    components (Ace, Skywriter).
+  - **media-player** (6/10): podcast apps (AntennaPod), Flash players (Gnash), TV-tuner viewers (Xawtv), codec
+    packs (QuickTime Alternative), streaming front-ends (Style Jukebox).
+  - **cad-software** (8/10, then 6/10): circuit simulators (Qucs-S, TINA-TI), garment design (CLO3D), procedural
+    cities (CityEngine), beginner voxel modelling (3D Slash).
+  - **ode-solver** (7/10): library solver symbols (GIRK416) and family members (Kutta method, Runge's method),
+    molecular-dynamics integrators (RESPA).
+  - **display-technology** (8/10): products and layouts, not technologies (Quattron, LCD rear-projection, 9-segment).
+  - **game-engine** (8/10 twice): engine versions (IW 7.0), fantasy computers (Mini Micro), retro libraries (Pyxel).
 - **memory-technology's narrowed scope (drafted 2026-12-06, on your yes): veto any line.**
   `scripts/bank/scopes/memory-technology.md` narrows the prompt to memory technologies: storage media and products
   (tape and disc formats, memory cards, drives) are out and belong to removable-storage, except the household names
