@@ -249,9 +249,8 @@ I added this section after a follow-up question. It uses the same labels (VERIFI
 - **The tier definition** is in bundle `14_ryj267zgto.js`, module 86062:
   `tooclever:{id:"tooclever",name:"Too Clever",score:15,emoji:"🤡",blurb:"A famously “obscure” pick. Everyone reaches for it.",depth:.18,color:"var(--tier-tooclever)"}`
 - Taken together, it is **the answer people give when they are trying to be obscure, which so many people give that it no longer is.** It is a "trying-to-be-clever cliché", and it is penalised for that.
-  - It is not a pedantic answer.
-  - It is not a technically-correct joke answer. The "sneaky / technically correct" idea is Algillion's tier, not krillion's.
   - It is not the plain obvious answer. That is Plankton: "The answer everyone blurts out."
+  - **Correction (2026-12-08):** this section first said it "is not a pedantic answer" and "not a technically-correct joke answer". The real picks in §7.4 show otherwise: two of three are a gotcha and a pun, and one (Dr Pepper) is not even a member of the category. The FAQ wording describes only one of the three.
 
 ### 7.2 How the UI presents it (VERIFIED)
 - **Label and blurb:** "Too Clever" and "A famously “obscure” pick. Everyone reaches for it." The result card shows the blurb unless the answer has its own `quip`: `function M(e,t){return e.quip??(…t?.blurbs?.[e.tier]??a.TIERS[e.tier].blurb…)}`. Themed packs override the blurbs only for `schooler` and `krillion`, never for `tooclever`.
@@ -268,18 +267,22 @@ I added this section after a follow-up question. It uses the same labels (VERIFI
 - **INFERRED:** in meaning it is a side category ("you tried to be obscure and failed"), placed in the order with a score just above Plankton. The 5-point gap above Plankton reads as a consolation, not a rarity measurement.
 
 ### 7.4 Which answers get it, and how many per prompt
-- **VERIFIED:** today's sheet (`/api/reveal?date=2026-11-26`, 7 prompts) has **0 Too Clever answers on all 7 prompts**. Tier counts are in §1.4.
-- **I have no real examples.** krillion serves only the current day's sheet; past dates return 403.
-  - I tried to read past sheets from krillion's archive and unlimited reveal endpoints (`/api/archive/<n>/reveal`, `/api/unlimited/<n>/reveal`). Those modes are paid. Both requests were blocked by the session's permission classifier as unauthorized access.
-  - I also tried the fan mirror krillionanswerkey.com, whose MIT-licensed fetch script ([fancydirty/krillion-answer-key `fetch.mjs`](https://github.com/fancydirty/krillion-answer-key)) saves the full `tooclever` list for every day. That fetch was blocked too.
-  - I did not try to work around either block. If the user wants examples, they need to approve one of those sources, most simply the fan site's archive pages.
-- **INFERRED from that third-party script:** the script stores Too Clever answers as `{answer, quip}`. That suggests Too Clever answers sometimes carry their own quip, as the Krillion gem does. This is weak evidence: it may just be defensive coding.
+- **VERIFIED (2026-12-08):** the fan archive krillionanswerkey.com (`/question/<slug>` pages, Nov 14–30, 2026; it starts Nov 14 and lags krillion) lists every prompt's Too Clever answers with their quips. Of its **119 prompts, 2 have a Too Clever answer**; the owner saw a third on Dec 8. Each has exactly one, and each has its own quip:
+
+  | Prompt | Too Clever | Quip |
+  |---|---|---|
+  | Name a billionaire (Nov 14) | Jensen Huang | "Too much unsupervised learning" |
+  | Name an animal that eats fish as a documented, regular part of its diet (Nov 23) | Human | "yeah your tuna sandwich counts as documentation" |
+  | Name a pepper (Dec 8, seen by the owner) | Dr Pepper | "not a pepper dude" |
+
+- So the tier is rare (about 2.5% of prompts), always one answer, and always a quip aimed at the player. Jensen Huang fits the FAQ ("go-to obscure pick"); Human is a technically-correct gotcha; Dr Pepper is a pun on a non-member, accepted for the joke.
+- The day sheet on 2026-11-26 (`/api/reveal`) had none on all 7 prompts, consistent with this rate. krillion's own archive and unlimited endpoints are paid and were not used.
 
 ### 7.5 Hand-picked or rule-based?
 - **No rule appears anywhere client-side** (VERIFIED): no threshold or formula for `tooclever` exists in the bundles. The tier arrives precomputed in `/api/reveal` and `/api/submit` responses.
 - **INFERRED: hand-picked, or LLM-assisted with a manual pass**, not a metric threshold. Three reasons:
   1. A familiarity or frequency metric would rate a "go-to obscure pick" as fairly rare, because the word itself is uncommon. Spotting that it is a cliché needs judgement about what players reach for. The FAQ says prompts that "can't be reduced to a number" get "a combination of LLM assistance and a manual pass".
-  2. A mechanical cutoff would normally put something in the tier on most prompts. Today it is empty on all seven.
+  2. A mechanical cutoff would normally put something in the tier on most prompts. It appears on 2 of 119 archived prompts, and a membership rule would never admit Dr Pepper.
   3. Tiers do not track live player counts (§1.5), so it is not "assigned after players over-picked it" either.
 - **Whether player data from earlier days informs these picks is UNKNOWN.**
 
@@ -288,4 +291,4 @@ I added this section after a follow-up question. It uses the same labels (VERIFI
 
 ### 7.7 What this suggests for nullion (opinion)
 - The CS version of the tier writes itself. Examples are Brainfuck for "name a programming language", the Y combinator for "name a lambda-calculus term", and Plan 9 for "name an operating system": answers people give to sound obscure that everyone gives.
-- The tier must be hand-curated per prompt, and it is cheap to do so: one to five entries per prompt.
+- The tier must be hand-curated per prompt: at most one entry, on few prompts, each with a quip (the archive shows krillion does exactly this).
