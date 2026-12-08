@@ -73,6 +73,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 
 - `docs/research/krillion-internals.md`: how krillion and algillion validate and score answers, plus a survey of clones.
 - `docs/research/data-sources-and-hosting.md`: knowledge-base coverage of deep terms, rarity signals, GitHub Pages and Actions constraints.
+- `docs/research/category-definition.md`: formal category definitions (genus–differentia, N/S conditions, disagreement as a measure, ambiguity, metonymy); basis of `docs/category-card.md`.
 
 ## Where things live (read the doc before working in that area)
 

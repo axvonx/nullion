@@ -1,7 +1,7 @@
 ---
 kind: work
 pinned: 2026-12-07
-reviewed: 2026-12-07
+reviewed: 2026-12-08
 size: session
 wake: when: the other session's bank work (pre-web-online-service, Inbox triage) is committed and no bank run is active
 ---
@@ -12,7 +12,11 @@ wake: when: the other session's bank work (pre-web-online-service, Inbox triage)
 Decided from the blind-spot issues (index: GitHub #12). Each is a `bank/` edit or run, held because another session was
 modifying the bank. In order:
 
-1. **Fix #3 first** (found answers never reach play): the first pipeline item once the bank is free. Start with the
+0. **Category cards and the align stage first** (owner, 2026-12-08: "(3) yes"; `docs/category-card.md`). Phase 0
+   (read-only align over every approved category) can run before the bank is free; Phases 1–2 (cards, stages reading
+   them) wait for it. Items 3, 4 and 6 below then land as card Rulings, and #3's routing (item 1) is align's `gap`
+   route plus the tripwires. Also: `llm.py`'s agy path runs from an empty directory (the doc's cost section).
+1. **Fix #3** (found answers never reach play): the first pipeline item once the bank is free. Start with the
    precision check: a failed sample flags its own lines instead of blocking the whole category's Inbox
    (display-technology, cad-software, media-player, text-editor, ode-solver, game-engine were blocked in 8f00d00e).
    Pipeline edits go in a worktree.

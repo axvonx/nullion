@@ -1,0 +1,194 @@
+# Category cards and the alignment check (draft spec, 2026-12-08)
+
+Owner, 2026-12-07: "what is truly beneath all of this is that we have no formal method of defining a category." This
+doc proposes a small formal definition (the **card**), a pipeline stage that checks the card against the text the
+player sees (**align**), a pass over the live bank, and the gates. Background research:
+`docs/research/category-definition.md`. Index of the failures this answers: GitHub #12.
+
+## The principle: the text the player sees is the contract
+
+Today the hidden scope is the contract and the prompt approximates it. A model writes the scope in an ontologist's
+register (problem vs algorithm, format vs algorithm, mechanism vs protocol, brand vs codename), and every later
+stage enforces lines the player never saw. Measured (2026-12-07): 346 names the pipeline itself rated as obvious
+answers were later rejected on scope grounds, and 323 of them are rejected in play (Proof of Work, PNG, ZIP, Valgrind,
+Kali Linux, Minimum spanning tree).
+
+So the rule is: **an out-rule that a fair player can't infer from prompt + subtitle is a bug.** It is fixed by
+saying it in the subtitle, or by widening the card. Silently enforcing it is not an option.
+
+Not the goal: removing fuzziness. Borderline items stay borderline for people and models alike (research §3, §7).
+The card's job is that a decision, once made, **stays made** and every stage reads it, and that we can **measure**
+where a definition is weak.
+
+## The card: `scripts/bank/scopes/<id>.md`, extended (kept small)
+
+The scope spec already exists for every category (Sub-kinds / Main sources / In / Out / Examples). The card keeps
+that file and adds four things. **Only the first three are mandatory**; the optional sections are written only
+where the align check finds a gap. An illustration (not applied to the bank; the consensus-protocol lines echo the
+spike below):
+
+```md
+# Scope: Name a consensus protocol
+id: consensus-protocol · by: claude (draft: the owner may veto any line)
+subtitle: A named protocol for agreeing on a value, including blockchain ones like proof of stake
+
+## Clauses
+- N1 a named method by which distributed parties agree on one value or log order
+- N2 named as a protocol or algorithm in a paper, spec or the system that introduced it
+- S1 the consensus mechanism of a major blockchain (proof of work, proof of stake, PBFT variants)
+
+## Boundary
++ Raft [N1 N2]
++ Proof of Stake [S1]                   align 2026-12-08: both reader families named it; card widened
+- Two-phase commit [N1]                 near-miss: atomic commit, not agreement on a value; subtitle must say so
+- ZooKeeper [level: product]            alias of Zab? no: ZooKeeper is not only Zab (fails the one-member test)
+
+## Rulings
+- 2026-12-08 · S1 added: blockchain mechanisms count · by: align (cross-family) · owner may veto
+
+## Levels            (optional: only when align finds level-shifted guesses)
+| level   | example | policy |
+| program | gzip    | alias of DEFLATE (maps to exactly one member) |
+| format  | PNG     | alias of DEFLATE |
+| problem | TSP     | redirect (no guess spent): "a problem; name an algorithm for it" |
+
+## Readings          (optional: only when align finds a second reading players take)
+```
+
+What each part does:
+
+- **`subtitle:`** the one player-facing line lives on the card, so the card and subtitle are always written and
+  checked together. It ships to the game from here (where it lands in `writing/` or the bank file is part of the
+  subtitles change). The bank file's `>` line is checked against the card's clauses, so it can't drift (it has for
+  proof-system).
+- **Clauses** replace the prose paragraph + In + Out. Each is **N** (necessary: every member meets it) or **S**
+  (sufficient: meeting it alone qualifies). A judge must name the clause that decided its verdict. That makes
+  "cited OWASP and rejected anyway" a mechanical contradiction: an S clause held, so the answer is in, unless a
+  ruling says otherwise. Existing Out lines become N-clause near-misses in Boundary, or Levels rows.
+- **Boundary** examples, each tied to one clause: every N clause has a near-miss (`-`), every S clause a positive (`+`)
+  that passes only through it. They run as tests (see Gates), so a ruling sticks.
+- **Rulings**: the ledger. Every decision on an edge case, with its date, who made it (align, a judge, the owner) and
+  its source. Every membership stage reads it. Owner rulings recorded today in GitHub issues (crypto: complexity
+  conjectures are out) move here.
+- **Levels** (optional) carry the metonymy policy decided 2026-12-07 (`docs/decisions.md`): a level-shifted guess is an
+  alias when it maps to exactly one member; otherwise a redirect that costs no guess (not built yet), or a reject the
+  subtitle covers.
+
+Not proposed: OWL, ShEx or any logic encoding. The judges are LLMs reading text anyway (research §1 limits).
+
+## The align stage (`scripts/bank/align.py`, to build)
+
+Run per category, before approval and after any card or subtitle change.
+
+1. **Readers.** Two model families, given *only the prompt*, list 25 answers players would type; the same with
+   prompt + subtitle. Add the category's real misses (`design/misses/`), its boundary examples, and level probes (for
+   each sampled member: its program, format, problem, brand, platform).
+2. **Matcher.** Every name goes through the game's own matcher (a node entry point like `bank:near`'s).
+3. **Judges**, on every name the bank does not accept:
+   - **J_text** (Haiku, prompt + subtitle only), twice;
+   - **J_card** (Haiku, the card), twice, citing a clause;
+   - **a second family on the player's view** (Jev, cheap and API-based; Gemini only for readers, see the cost section).
+4. **Classify and route:**
+
+| Class | Meaning | Route |
+|---|---|---|
+| **gap** | the card says in, the bank rejects it | Card-in twice plus a cross-family text-in: added as an `(auto)` tier line, scored by `score.py` like any harvest. A name form of an existing line (Halstead complexity vs Halstead complexity measures) goes to the alias pass instead. |
+| **misaligned** | the player's text says in, the card says out | **Blocks the gate.** If readers named it unprompted, or a real player missed it, the default is to widen the card (a ruling by align). Otherwise a model rewrites the subtitle, and align runs again. |
+| **excluded** | both say out | Fine, but the **exclusion cost** is reported: how many reader families named it unprompted, plus real misses. A high-cost exclusion (both families named it) gets the Levels test: an alias if it maps to one member, otherwise it must be in the subtitle. |
+| **split** | a judge flips between its own calls, or the families disagree | A stronger judge (Sonnet, then Opus) decides with the card. The decision is written to Rulings, so no later stage decides it again. |
+
+5. **Report** to `design/align/<date>/<id>.md`, and one digest for the owner listing only the rulings align made, to
+   veto blatant errors. The owner is not asked to judge items (owner, 2026-12-07: "I do not want my biases and reads
+   to skew the game").
+
+## The pass over the live bank
+
+- **Phase 0, read-only, can run now** (no bank edits): align's steps 1–3 over every approved category, on today's
+  scope specs as a stand-in card. Output: per category the gap / misaligned / excluded / split counts and the
+  exclusion cost. This ranks the bank by how badly each definition fits its prompt, and measures the whole problem
+  before any rewrite.
+- **Phase 1, when the bank is free:** convert scope specs to cards, worst-ranked first. Sonnet drafts the clauses and
+  boundary examples from the spec, the vet notes and the 346 contradictions, and align then validates the draft.
+  Owner rulings already made (pin `bank-free-queue` items 3, 4 and 6) go in as Rulings.
+- **Phase 2:** every membership stage reads the card: filter, triage, inbox-triage, the precision check, sweeps and
+  the vet. Their prompts get the clauses, the rulings and the boundary examples. Each judge returns the clause that
+  decided it. Tripwires go to the align digest, never to a silent reject:
+  - a name the pipeline rated obvious and a later stage rejects on scope;
+  - a rejection whose reason cites a source that lists the item;
+  - an "unsure" rejection;
+  - a name accepted in a sibling category this card plausibly covers.
+
+## Gates
+
+| Gate | Where | Blocks |
+|---|---|---|
+| Card grammar: N/S clauses, a near-miss per N, a positive per S, a `subtitle:` | `npm test` (a data test, like `bank.test.ts`) | any commit with a malformed card |
+| Boundary examples: every `+` accepted and every `-` rejected by the game's matcher | `npm test` | a bank edit that breaks a settled ruling |
+| Subtitle has no giveaway: no 1–5 word phrase of it is an exact accept | `npm test` | a subtitle that names an answer |
+| Align: zero **misaligned**; card self-agreement ≥ 0.9 on the boundary set | `build.py` approve step | approving or re-approving a category |
+| Stage consistency: a membership stage run on the boundary set contradicts none of it | align, after any change to a stage's prompt | merging a prompt change to that stage |
+
+Live categories are not pulled while they fail. Phase 0 ranks them, and they are fixed in that order. New approvals
+pass the gate from the start.
+
+## Spike (2026-12-08): six categories
+
+Scratchpad: `/private/tmp/claude-501/s/380635049907/scratchpad/align/` (`readers.py`, `judges.py`, `judged.json`).
+The categories were consensus-protocol, cryptographic-hardness-assumption, debugger, lossless-compression-algorithm,
+software-metric and web-attack. The subtitles came from the `REVIEW-subtitles.md` drafts.
+
+Readers: Haiku and Gemini (agy, `gemini-4-hydrogen-low`). They produced 241 names; the matcher turned away 101.
+
+**Classes** (checked):
+
+| Class | Count | Examples |
+|---|---|---|
+| gap | 5 | Halstead complexity (a name form: the line is "Halstead complexity measures"), change failure rate (a DORA metric the card names), bugs per KLOC, JPEG XL lossless (only in the Inbox), OllyDebugger |
+| misaligned | 10 | Proof of Stake, PoS, Delegated PoS, Proof of Authority (the subtitle rules out only PoW and 2PC); lattice problems and collision resistance (crypto); cookie theft (web attack); node inspect (debugger); bug count (software metric) |
+| excluded | 53 | gzip, PNG, Phishing, DDoS, MITM, strace, Ghidra, Visual Studio, P vs NP |
+| split | 33 | Byzantine fault tolerance, Valgrind, Chrome DevTools, the IDE debuggers, latency, knapsack problem |
+
+**High exclusion cost:** both reader families named Proof of Work, Two-Phase Commit, gzip, zip, Phishing, DDoS,
+Brute force, Ransomware, Buffer overflow, strace, Ghidra and Chrome DevTools unprompted. Each is a first thought that
+the category forbids. Under the Levels rule, gzip → DEFLATE would become an alias.
+
+**Stability** (checked: the same judge on the same input, twice):
+- J_text agreed with itself on 85 of 101 items (84%);
+- J_card agreed with itself on 95 of 101 (94%).
+
+So the written definition made the judge more consistent. That's one model and 101 items: a signal, not a result.
+
+**Cross-family agreement** on the player's view: Haiku–Gemini 80%, Haiku–Jev 75%, Gemini–Jev 74%.
+
+**Model diversity helps readers more than judges:**
+- 44 of the rejected names came from Haiku alone, and 35 from Gemini alone.
+- Each family found gaps and misalignments the other missed. Gemini alone found Halstead complexity, DPoS, PoA,
+  collision resistance and cookie theft. Haiku alone found bugs per KLOC, JPEG XL lossless, lattice problems and
+  OllyDebugger.
+- Gemini also fuzzes the loose readings (memory usage, CPU usage, console.log, rubber duck), which is exactly what
+  probes a subtitle's edges.
+
+## Cost and model choice (checked 2026-12-08)
+
+| Call | Input tokens | Notes |
+|---|---|---|
+| Lean Claude (`llm.claude_text`), one-word reply | 1,828 | No CLAUDE.md, no tools: the lean flags work. Every scripted Claude call goes through `llm.py`, except `discover-authorities.py`, which builds its own command with the same lean flags plus WebSearch. |
+| agy from an empty folder | 11,919 | agy's own agent prompt, before any of ours |
+| agy from the repo (how `llm.py` runs it today) | 14,930 | +3,011: `AGENTS.md` is a symlink to `CLAUDE.md`, so every Gemini call also reads the project instructions |
+| Jev (TypeSafe API) | n/a | $0.042 per million input tokens (`docs/answer-bank.md`); no CLI wrapper at all |
+
+- **Spike totals:** Haiku 137k input over 30 calls; Gemini 144k over 12 calls. Gemini's weekly quota went from 69% to
+  67% for about 14 calls.
+- **A full Phase 0 pass** (about 222 categories) at the spike's rate is about 5.1M Haiku input tokens and, with Gemini
+  as reader only (two calls per category), about 30% of a week's Gemini quota (inferred from the 2% per 14 calls).
+- **So:** Gemini as a reader (its fuzzing is the value), Jev as the cross-family judge (cheap, API), and Haiku for
+  J_text and J_card. Batch several categories into one agy call to spread its 12k fixed overhead.
+- **Fix for `llm.py`'s agy path** (a pipeline edit, so in a worktree):
+  - run agy from an empty directory with files pasted inline, the way the Claude lean path already works;
+  - this saves 3k tokens per call (20%);
+  - it also stops a text-processing call from running with repo tools and `--dangerously-skip-permissions`.
+- **Lead, not measured:** every lean Claude call writes its 1.8k-token prefix to a one-hour cache
+  (`cache_creation.ephemeral_1h_input_tokens`). The single test call read nothing from that cache. Whether parallel
+  calls reuse the cache, and what a cache write costs against the subscription allowance, is unchecked.
+- **Not tested:** Gemini with Google Search grounding as a web fuzzer (the owner's observation that Google's search AI
+  finds odd readings). agy has no flag for grounding, so this needs a check of what agy exposes before any spike.

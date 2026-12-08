@@ -243,3 +243,10 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     fault). The draft split is section A of `REVIEW-layers.md`.
   - **Layer names:** one noun phrase a practitioner would say, three words at most, no `&` or `/`, sentence case;
     what falls off goes to the blurb or the boundary label. Ids don't change in a rename.
+
+- **Level-shifted answers (owner, 2026-12-07: "I agree").** A player who names an answer through something related to
+  it (the file format for its compression: PNG; the program for its algorithm: gzip; the problem for an algorithm:
+  TSP; the distribution for its tools: Kali) gets: an **alias** when the guess maps to exactly one member (PNG and
+  gzip → DEFLATE); otherwise a **redirect** that costs no guess ("TSP is a problem; name an algorithm for it"). The
+  redirect is a new game feature, so a minor bump; designed separately, with the owner, before it is built. Recorded
+  per category in the card's Levels section (`docs/category-card.md`).
