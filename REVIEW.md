@@ -8,7 +8,13 @@ queue current").
 
 ## Review sheets, most important first
 
-1. **`REVIEW-picks.md`: 91 built drafts from rounds 2 and 4 (2026-12-06), 83 ticked to approve, 8 need you.** Each
+1. **`REVIEW-womm.md`: Works on my machine re-picked krillion-style across all 222 approved categories (2026-12-08).**
+   From krillion's real Too Clever picks (Jensen Huang, Human, Dr Pepper; `docs/research/krillion-internals.md` §7.4):
+   a pick is what players type to be cute, always with a quip at the player. 114 have a pick (26 keep today's with a
+   quip, 9 promote a bank answer, 79 not in the bank: puns and gotchas such as HTML, Clippy, hash browns); 108 have
+   none on purpose, 32 of them dropping today's pick (listed at the end). Untick what isn't clever, then tell Claude:
+   it rewrites `WOMM_RULE`, applies the ticked picks and specs how non-member picks enter the bank.
+2. **`REVIEW-picks.md`: 91 built drafts from rounds 2 and 4 (2026-12-06), 83 ticked to approve, 8 need you.** Each
    item is one draft with its pinned Bit Flip (Opus judge) and Works on my machine (none by default). Ticked = approve
    as it stands; a swap goes in the item's owner line (`owner: Bit Flip <contender>`). The 8 that need you: 7 whose
    pick record a plan redraft cleared (the bank's picks stand, no runners-up shown) and computer-pre-1960, whose bank
@@ -17,7 +23,7 @@ queue current").
    borderlines fair (`design/bitflip/membership-drafts-2026-12-06.json`). Tell Claude when done: it applies swaps and
    flips the ticked ones to approved. **Not on it:** 15 drafts below the head-recall bar and 10 with plan or
    obvious-list failures (stopped drafts; Claude's question in the session).
-2. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 75 ticked, 25 held.** Aimed at the repeat
+3. **`REVIEW-categories.md`: round 4, 166 new category proposals (2026-12-05), 75 ticked, 25 held.** Aimed at the repeat
    target (a 100-day gap, about 700 approved), the everyday-computing lane (52 of the 100) and the platform peers the
    Linux/x86 trenches lack. Tick, then tell Claude: it builds the ticked ones. Round 2's 45 and the 77 unheld
    round-4 drafts are built or stopped (2026-12-06: their picks are sheet 1). **Prompt vet (2026-12-05):** 25 of the 100 ticked prompts read differently
@@ -25,7 +31,7 @@ queue current").
    risks with the suggested prompt, and a `held` line; re-tick to build (Claude releases it from
    `scripts/bank/held.json`, which `build.py drafts` respects). `system-sound`, `tech-law` and
    `software-company` are the worst. The scope draft takes the vet's rulings either way.
-3. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
+4. **`REVIEW-prompts.md`: how players read the 222 approved prompts (2026-12-05).** A read-only pass
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
    each with a recommended fix from Opus (32 rewords, 6 trims, 2 widens), topped by 3 your playtest misread
@@ -33,7 +39,7 @@ queue current").
    includes but the scope turns away: `microprocessor` rejects Ryzen and M1, `file-sharing` rejects Dropbox,
    `image-filter` rejects blur. Section 3 lists near-repeats and topic clusters (the clusters now space the schedule:
    `bank/clusters.md`, edit freely). Tick the fixes you accept; nothing is applied yet.
-4. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 200 ticked, 22
+5. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 200 ticked, 22
    need you.** Your call: spending two guesses to unlock the hint is a toll, so the scope goes up front (GitHub #6,
    #12 through-line 6). Sonnet drafted them from each scope, the vet's turned-away guesses and your playtest misses,
    with a sample of accepted answers it may not name or contradict. 8 prompts got none (judged clear). The 22 that
@@ -41,7 +47,7 @@ queue current").
    PowerShell" while PowerShell is a Unix shell answer, "not Base64", "not network filesystems" while NFS is
    accepted. Read it beside sheet 3: where you take a reword, say whether the subtitle still applies. Tick, then tell
    Claude: it moves the ticked ones into the game (a player-visible change, so a version line).
-5. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
+6. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
    a bank note only on a Bit Flip or Works on my machine answer; these sit on other tiers, mostly old picks a re-pick
    moved down with their note (ZGC). Untick to keep one (`owner: womm` makes that answer the pick, `owner: keep`
    leaves it), then tell Claude: it drops the ticked notes and makes a note outside the picks a load-time error.
