@@ -33,7 +33,15 @@ queue current").
    includes but the scope turns away: `microprocessor` rejects Ryzen and M1, `file-sharing` rejects Dropbox,
    `image-filter` rejects blur. Section 3 lists near-repeats and topic clusters (the clusters now space the schedule:
    `bank/clusters.md`, edit freely). Tick the fixes you accept; nothing is applied yet.
-4. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
+4. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 200 ticked, 22
+   need you.** Your call: spending two guesses to unlock the hint is a toll, so the scope goes up front (GitHub #6,
+   #12 through-line 6). Sonnet drafted them from each scope, the vet's turned-away guesses and your playtest misses,
+   with a sample of accepted answers it may not name or contradict. 8 prompts got none (judged clear). The 22 that
+   need you contain a phrase the game's matcher accepts. Most of those are contradictions, not giveaways: "not
+   PowerShell" while PowerShell is a Unix shell answer, "not Base64", "not network filesystems" while NFS is
+   accepted. Read it beside sheet 3: where you take a reword, say whether the subtitle still applies. Tick, then tell
+   Claude: it moves the ticked ones into the game (a player-visible change, so a version line).
+5. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
    a bank note only on a Bit Flip or Works on my machine answer; these sit on other tiers, mostly old picks a re-pick
    moved down with their note (ZGC). Untick to keep one (`owner: womm` makes that answer the pick, `owner: keep`
    leaves it), then tell Claude: it drops the ticked notes and makes a note outside the picks a load-time error.
