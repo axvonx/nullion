@@ -1,0 +1,422 @@
+{
+ "id": "process-vm",
+ "prompt": "Name a bytecode virtual machine",
+ "subtitle": "Bytecode runtimes by name, not VirtualBox-style VMs or languages",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  ".NET": "accepted:CLR",
+  ".NET CLR": "accepted:CLR",
+  "ART": "accepted:Android Runtime",
+  "Android Runtime": "accepted:Android Runtime",
+  "BEAM": "accepted:BEAM",
+  "CLR": "accepted:CLR",
+  "CPython": "accepted:CPython",
+  "Common Language Runtime": "accepted:CLR",
+  "Dalvik": "accepted:Dalvik",
+  "EVM": "accepted:EVM",
+  "Erlang VM": "accepted:BEAM",
+  "Ethereum VM": "accepted:EVM",
+  "GraalVM": "accepted:GraalVM",
+  "JVM": "accepted:JVM",
+  "Java VM": "accepted:JVM",
+  "Java Virtual Machine": "accepted:JVM",
+  "Lua": "accepted:Lua",
+  "Lua VM": "accepted:Lua",
+  "LuaJIT": "accepted:LuaJIT",
+  "P-machine": "accepted:p-code machine",
+  "Parrot": "accepted:Parrot virtual machine",
+  "PyPy": "accepted:PyPy",
+  "Ruby VM": "accepted:YARV",
+  "Squeak": "accepted:Squeak",
+  "V8": "accepted:V8",
+  "WASM": "accepted:WebAssembly",
+  "WebAssembly": "accepted:WebAssembly",
+  "YARV": "accepted:YARV",
+  "Zend Engine": "accepted:Zend Engine",
+  "eBPF": "accepted:eBPF"
+ },
+ "origin": {
+  "JVM": [
+   "haiku",
+   "gemini"
+  ],
+  "Java Virtual Machine": [
+   "haiku",
+   "gemini"
+  ],
+  "Java VM": [
+   "haiku"
+  ],
+  "JVM bytecode": [
+   "haiku"
+  ],
+  "CPython": [
+   "haiku",
+   "gemini"
+  ],
+  "Python": [
+   "haiku"
+  ],
+  "Python VM": [
+   "haiku",
+   "gemini",
+   "playtest"
+  ],
+  "Lua": [
+   "haiku"
+  ],
+  "LuaJIT": [
+   "haiku",
+   "gemini"
+  ],
+  "Dalvik": [
+   "haiku",
+   "gemini"
+  ],
+  "ART": [
+   "haiku",
+   "gemini"
+  ],
+  "Android Runtime": [
+   "haiku",
+   "gemini"
+  ],
+  "CLR": [
+   "haiku",
+   "gemini"
+  ],
+  "Common Language Runtime": [
+   "haiku"
+  ],
+  ".NET CLR": [
+   "haiku"
+  ],
+  "WebAssembly": [
+   "haiku",
+   "gemini"
+  ],
+  "WASM": [
+   "haiku",
+   "gemini"
+  ],
+  "Erlang VM": [
+   "haiku",
+   "gemini"
+  ],
+  "BEAM": [
+   "haiku",
+   "gemini"
+  ],
+  "Ethereum VM": [
+   "haiku"
+  ],
+  "EVM": [
+   "haiku"
+  ],
+  "Parrot": [
+   "haiku",
+   "gemini"
+  ],
+  "Smalltalk VM": [
+   "haiku",
+   "gemini"
+  ],
+  "Squeak": [
+   "haiku"
+  ],
+  "Pascal P-code": [
+   "haiku"
+  ],
+  "P-machine": [
+   "haiku"
+  ],
+  "Perl": [
+   "haiku"
+  ],
+  "Ruby YARV": [
+   "haiku"
+  ],
+  "YARV": [
+   "haiku",
+   "gemini"
+  ],
+  "Lua VM": [
+   "haiku",
+   "gemini"
+  ],
+  "Zend Engine": [
+   "haiku",
+   "gemini"
+  ],
+  "V8": [
+   "gemini"
+  ],
+  ".NET": [
+   "gemini"
+  ],
+  "PyPy": [
+   "gemini"
+  ],
+  "Ruby VM": [
+   "gemini"
+  ],
+  "LLVM": [
+   "gemini",
+   "playtest"
+  ],
+  "GraalVM": [
+   "gemini"
+  ],
+  "eBPF": [
+   "gemini"
+  ],
+  "scala vm": [
+   "playtest"
+  ],
+  "CPython and PyPy": [
+   "obvious-rejected"
+  ],
+  "Node.js": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "CPython and PyPy",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "scripting-language VMs: CPython, PyPy",
+   "jev": 1.58,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Players name the VM by its implementation or project name"
+   ]
+  },
+  {
+   "guess": "JVM bytecode",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "the specified machine when that is how people say it (JVM...)",
+   "jev": 1.23,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Not the VM itself: bytecode is the instruction set, but the JVM is accepted"
+   ]
+  },
+  {
+   "guess": "LLVM",
+   "from": [
+    "gemini",
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IRs and shader ISAs that are not run by a VM (LLVM IR",
+   "jev": 0.52,
+   "cost": 2
+  },
+  {
+   "guess": "Node.js",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "VMs embedded in a larger program or kernel",
+   "jev": 0.46,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Languages, compilers and file formats instead of the VM"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Pascal P-code",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "UCSD p-machine",
+   "jev": 1.69,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "UCSD p-machine"
+   ]
+  },
+  {
+   "guess": "Perl",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Languages, compilers and file formats instead of the VM",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "Python",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "CPython, not \"Python\"",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "Python VM",
+   "from": [
+    "haiku",
+    "gemini",
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not the language alone",
+   "jev": 1.14,
+   "cost": 3,
+   "sonnet": [
+    "borderline",
+    "out",
+    "The VM by the name people use, not the language alone: CPython, not \"Python\""
+   ]
+  },
+  {
+   "guess": "Ruby YARV",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "scripting-language VMs: ... YARV",
+   "jev": 1.85,
+   "cost": 1,
+   "form_of": "YARV"
+  },
+  {
+   "guess": "Smalltalk VM",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Smalltalk-80",
+   "jev": 1.65,
+   "cost": 2,
+   "form_of": "Smalltalk-80"
+  },
+  {
+   "guess": "scala vm",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Languages, compilers and file formats instead of the VM",
+   "jev": 0.82,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "One-off or tutorial VMs with no project name"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

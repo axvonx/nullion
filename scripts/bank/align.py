@@ -152,7 +152,8 @@ def _verdict(v) -> str:
     return v
 
 
-def judge(kind: str, prompt: str, guesses: list[str], log: pathlib.Path, *, sub: str = "", card: str = "") -> dict:
+def judge(kind: str, prompt: str, guesses: list[str], log: pathlib.Path, *, sub: str = "", card: str = "",
+          model: str = "haiku") -> dict:
     out: dict = {}
     for i in range(0, len(guesses), CHUNK):
         chunk = guesses[i:i + CHUNK]
@@ -168,7 +169,7 @@ def judge(kind: str, prompt: str, guesses: list[str], log: pathlib.Path, *, sub:
                 return {k: _verdict(v) for k, v in o.items()}
             return {k: [_verdict(v[0]), str(v[1])] if isinstance(v, list) and len(v) == 2 else _verdict(v)
                     for k, v in o.items()}
-        got = llm.call("haiku", ask, ok, log=log)
+        got = llm.call(model, ask, ok, log=log)
         if kind == "card" and any(not isinstance(v, list) for v in got.values()):
             raise llm.LLMError("card judge must cite a clause for every guess")
         out |= got
@@ -195,6 +196,82 @@ def jev(prompt: str, sub: str, guesses: list[str]) -> dict[str, float]:
 
 
 # ---- classification -----------------------------------------------------------------------------------------------
+
+def prompt_noun(prompt: str) -> str:
+    """What the prompt asks for: "Name a type of lock (like MCS)" -> "lock"."""
+    p = re.sub(r"\s*\(.*?\)\s*", " ", prompt).strip().casefold()
+    p = re.sub(r"^name (?:a|an|the|one)\s+", "", p)
+    return re.sub(r"^(?:type|kind|form) of\s+", "", p).strip()
+
+
+def junk(guess: str, prompt: str) -> str | None:
+    """A probe no judge should see, and why: the prompt's own noun ("fuzzer" for "Name a fuzzer"), or two names
+    joined into one ("Dennis Ritchie / Ken Thompson"). Phase 0 judges made both gaps or misaligned (2026-12-08)."""
+    g = " ".join(guess.casefold().split()).rstrip("s")
+    noun = prompt_noun(prompt)
+    words = noun.split()
+    squash = lambda s: re.sub(r"[\s-]", "", s)  # noqa: E731  "boot loader" is "bootloader"
+    if squash(g) in {squash(noun.rstrip("s")), squash(words[-1].rstrip("s")), squash(" ".join(words[-2:]).rstrip("s"))}:
+        return "the prompt's own noun"
+    gw = re.findall(r"[a-z0-9]+", g)
+    stems = {stem(w) for w in re.findall(r"[a-z0-9]+", noun)}
+    if gw and all(w in GENERIC or stem(w) in stems for w in gw):  # "fuzzing tool", "fuzz tester" for "Name a fuzzer"
+        return "the prompt's own noun"
+    if re.search(r" / |, |; | & ", guess) or re.fullmatch(r"[A-Z]\S* \S+.* and [A-Z]\S* \S+.*", guess):
+        return "two names joined"  # "Vint Cerf and Bob Kahn"
+    return None
+
+
+GENERIC = {"tool", "tools", "program", "software", "system", "tester", "engine", "app", "application", "utility",
+           "technique", "method", "algorithm", "type", "kind", "thing", "device"}
+
+
+def stem(w: str) -> str:
+    return re.sub(r"(?:ing|ers|er|ed|ion|s)$", "", w)
+
+
+STOP = {"the", "and", "for", "with", "from", "of", "a", "an", "in", "on", "to", "by"}
+FORM = """A trivia game's prompt is "{p}". For each guess below, the answer bank has the candidate entries listed after
+it. Does the guess name the SAME thing as one of them (another spelling, a short form, a loose wording a quizmaster
+would accept as that entry)? Reply with ONLY a JSON object mapping each guess, exactly as written, to the matching
+entry's first name exactly as listed, or null when it names something else.
+{items}"""
+
+
+def tokens(s: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", s.casefold()) if (len(w) >= 3 or w.isdigit()) and w not in STOP}
+
+
+def form_candidates(guess: str, entries: list[list[str]], noun: str, k: int = 6) -> list[list[str]]:
+    """Bank entries sharing a distinctive word with the guess (not one of the prompt noun's words), most shared first."""
+    g = tokens(guess) - tokens(noun)
+    scored = []
+    for names in entries:
+        shared = len(g & set().union(*(tokens(n) for n in names)))
+        if shared:
+            scored.append((-shared, names))
+    return [n for _, n in sorted(scored, key=lambda s: s[0])[:k]]
+
+
+def forms(prompt: str, gaps: list[str], entries: list[list[str]], log: pathlib.Path) -> dict[str, str]:
+    """{gap guess: the bank entry it is a form of}: such a gap is a missing alias (the alias pass), not a missing answer."""
+    noun = prompt_noun(prompt)
+    cands = {g: form_candidates(g, entries, noun) for g in gaps}
+    cands = {g: c for g, c in cands.items() if c}
+    if not cands:
+        return {}
+    items = "\n".join(f"- {json.dumps(g, ensure_ascii=False)}: " + " ; ".join(" | ".join(n) for n in c)
+                      for g, c in cands.items())
+
+    def ok(o):
+        if not isinstance(o, dict) or set(o) != set(cands):
+            raise ValueError(f"reply must map exactly these guesses: {sorted(cands)[:5]}")
+        for g, v in o.items():
+            if v is not None and v not in {n[0] for n in cands[g]}:
+                raise ValueError(f"{g!r}: {v!r} is not the first name of one of its candidates")
+        return {g: v for g, v in o.items() if v}
+    return llm.call("haiku", FORM.format(p=prompt, items=items), ok, log=log)
+
 
 def classify(text: tuple[str, str], card: tuple[str, str]) -> str:
     """gap / misaligned / excluded / split, from two J_text and two J_card verdicts."""
@@ -236,6 +313,8 @@ def main() -> None:
     also_path = opt("--also")
     also = json.loads(pathlib.Path(also_path).read_text()) if also_path else {}
     jobs = int(opt("--jobs", "8"))
+    probes_from = opt("--probes-from")  # reuse a run's probes: a rerun then measures our changes, not the readers
+    compare = opt("--compare")  # a previous run dir: the report lists every probe whose class changed
     force = "--force" in args
     args = [a for a in args if a != "--force"]
 
@@ -260,26 +339,38 @@ def main() -> None:
     todo = [c for c in ids if force or not (out / f"{c}.json").exists()]
     print(f"align: {len(ids)} categories, {len(todo)} to run, out {out}", flush=True)
 
-    # 1. readers
+    # 1. readers (or a previous run's probes)
     readers: dict[str, dict[str, list[str]]] = {c: {} for c in todo}
+    prior: dict[str, dict[str, list[str]]] = {}
+    if probes_from:
+        for c in todo:
+            f = pathlib.Path(probes_from) / f"{c}.json"
+            if not f.exists():
+                continue  # new to the panel: fresh readers (counted in the line printed below)
+            old = json.loads(f.read_text())
+            prior[c] = old.get("origin") or ({g: ["prior"] for g in old["accepted"]} | {x["guess"]: x["from"] for x in old["rows"]})
     with concurrent.futures.ThreadPoolExecutor(jobs) as ex:
-        hf = {ex.submit(read_haiku, approved[c][0], logs / f"{c}.log"): c for c in todo}
-        batches = [todo[i:i + GEMINI_BATCH] for i in range(0, len(todo), GEMINI_BATCH)]
+        fresh = [c for c in todo if c not in prior]
+        hf = {ex.submit(read_haiku, approved[c][0], logs / f"{c}.log"): c for c in fresh}
+        batches = [fresh[i:i + GEMINI_BATCH] for i in range(0, len(fresh), GEMINI_BATCH)]
         gf = [ex.submit(read_gemini, {c: approved[c][0] for c in b}, logs / "gemini-readers.log") for b in batches]
         for f, c in hf.items():
             readers[c]["haiku"] = f.result()
         for f in gf:
             for c, names in f.result().items():
                 readers[c]["gemini"] = names
-    print("  readers done", flush=True)
+    print(f"  readers done ({len(prior)} categories reuse {probes_from}'s probes, {len(todo) - len(prior)} fresh)", flush=True)
 
     # 2. matcher
     probes, origin = {}, {}
     for c in todo:
         o: dict[str, list[str]] = {}
-        first: dict[str, str] = {}  # casefolded -> the first spelling seen ("Bug count" and "bug count" are one probe)
-        sources = [*readers[c].items(), ("playtest", playtest_misses(c)), ("obvious-rejected", obvious_rejections(c)),
-                   ("also", also.get(c, []))]
+        first: dict[str, str] = {}
+        for g, w in prior.get(c, {}).items():  # a run before 2026-12-08's dedupe kept "Spyware" and "spyware" apart
+            k = first.setdefault(" ".join(g.casefold().split()), g)
+            o.setdefault(k, []).extend(x for x in w if x not in o.get(k, []))  # casefolded -> the first spelling seen ("Bug count" and "bug count" are one probe)
+        sources = [*readers[c].items(), ("also", also.get(c, []))] + ([] if c in prior else [
+            ("playtest", playtest_misses(c)), ("obvious-rejected", obvious_rejections(c))])
         for src, names in sources:
             for n in names:
                 k = first.setdefault(" ".join(n.casefold().split()), n)
@@ -296,7 +387,9 @@ def main() -> None:
         prompt, line = approved[c]
         sub = subs.get(c, "")
         card, has_spec = card_text(c, line)
-        rej = [g for g in probes[c] if matched[c][g] == "rejected"]
+        rejected = [g for g in probes[c] if matched[c][g] == "rejected"]
+        why_junk = {g: w for g in rejected if (w := junk(g, prompt))}
+        rej = [g for g in rejected if g not in why_junk]
         log = logs / f"{c}.log"
         with concurrent.futures.ThreadPoolExecutor(5) as ex:
             t1, t2 = (ex.submit(judge, "text", prompt, rej, log, sub=sub) for _ in range(2))
@@ -304,7 +397,7 @@ def main() -> None:
             jv = ex.submit(jev, prompt, sub, rej) if rej else None
             t1, t2, k1, k2 = t1.result(), t2.result(), k1.result(), k2.result()
             jscores = jv.result() if jv else {}
-        rows = []
+        rows = [{"guess": g, "from": origin[c][g], "class": "junk", "clause": w, "cost": 0} for g, w in why_junk.items()]
         for g in rej:
             text = (t1[g], t2[g])
             cardv = (k1[g][0], k2[g][0])
@@ -312,24 +405,46 @@ def main() -> None:
             rows.append({"guess": g, "from": origin[c][g], "class": classify(text, cardv), "text": list(text),
                          "card": list(cardv), "clause": k1[g][1], "jev": jscores.get(g),
                          "cost": len(readers_named) + (1 if "playtest" in origin[c][g] else 0)})
+        # Splits go to Sonnet, once on each view; its verdicts replace the split when they agree with themselves.
+        split = [x["guess"] for x in rows if x["class"] == "split"]
+        if split:
+            with concurrent.futures.ThreadPoolExecutor(2) as ex:
+                st = ex.submit(judge, "text", prompt, split, log, sub=sub, model="sonnet")
+                sk = ex.submit(judge, "card", prompt, split, log, card=card, model="sonnet")
+                st, sk = st.result(), sk.result()
+            for x in rows:
+                if x["guess"] in st:
+                    g = x["guess"]
+                    x["sonnet"] = [st[g], sk[g][0], sk[g][1]]
+                    x["class"] = classify((st[g], st[g]), (sk[g][0], sk[g][0]))
+                    if x["class"] != "split":
+                        x["by"] = "sonnet"
+        # A gap that is another wording of an existing line is a missing alias, not a missing answer.
+        gaps = [x["guess"] for x in rows if x["class"] == "gap"]
+        if gaps:
+            entries = [e.names for _, e in BE.Bank(BE.bank_files()[c]).tiered()]
+            fm = forms(prompt, gaps, entries, log)
+            for x in rows:
+                if x["guess"] in fm:
+                    x["class"], x["form_of"] = "form", fm[x["guess"]]
         res = {"id": c, "prompt": prompt, "subtitle": sub, "has_spec": has_spec, "probes": len(probes[c]),
-               "accepted": {g: r for g, r in matched[c].items() if r != "rejected"}, "rows": rows}
+               "accepted": {g: r for g, r in matched[c].items() if r != "rejected"}, "origin": origin[c], "rows": rows}
         (out / f"{c}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
         return c
 
     with concurrent.futures.ThreadPoolExecutor(max(1, jobs // 4)) as ex:
         for n, c in enumerate(ex.map(one, todo), 1):
             print(f"  {n}/{len(todo)} {c}", flush=True)
-    report(out, ids)
+    report(out, ids, pathlib.Path(compare) if compare else None)
 
 
-def report(out: pathlib.Path, ids: list[str]) -> None:
+def report(out: pathlib.Path, ids: list[str], compare: pathlib.Path | None = None) -> None:
     res = [json.loads((out / f"{c}.json").read_text()) for c in ids]
 
     def n(r, k):
         return sum(1 for x in r["rows"] if x["class"] == k)
     res.sort(key=lambda r: (-n(r, "misaligned"), -n(r, "gap"), -n(r, "split"), r["id"]))
-    tot = {k: sum(n(r, k) for r in res) for k in ("gap", "misaligned", "excluded", "split")}
+    tot = {k: sum(n(r, k) for r in res) for k in ("gap", "form", "misaligned", "excluded", "split", "junk")}
     md = [f"# Align, Phase 0 ({out.name}): does each definition match what the player sees?", "",
           "Read-only (`scripts/bank/align.py`, `docs/category-card.md`). Per category: the probes the matcher rejects, "
           "classed by two J_text calls (prompt + subtitle) and two J_card calls (the scope spec). **gap**: the "
@@ -349,10 +464,28 @@ def report(out: pathlib.Path, ids: list[str]) -> None:
             xs = [x for x in r["rows"] if x["class"] == k]
             if xs:
                 md.append(f"- **{k}**: " + "; ".join(f"{x['guess']} («{x['clause'][:60]}»)" for x in xs))
+        xs = [x for x in r["rows"] if x["class"] == "form"]
+        if xs:
+            md.append("- form of an existing line (alias pass): " + "; ".join(f"{x['guess']} → {x['form_of']}" for x in xs))
         xs = [x["guess"] for x in r["rows"] if x["class"] == "excluded" and x["cost"] >= 2]
         if xs:
             md.append("- excluded, cost 2+: " + ", ".join(xs))
         md.append("")
+    if compare:
+        md += [f"## Changes since {compare.name}", "", "Probes whose class moved, on the same probes (`--probes-from`).", ""]
+        moved = 0
+        for r in res:
+            f = compare / f"{r['id']}.json"
+            if not f.exists():
+                continue
+            old = {x["guess"]: x["class"] for x in json.loads(f.read_text())["rows"]}
+            old |= {g: "accepted" for g in json.loads(f.read_text())["accepted"]}
+            new = {x["guess"]: x["class"] for x in r["rows"]} | {g: "accepted" for g in r["accepted"]}
+            ch = [f"{g}: {old.get(g, 'new')} → {k}" for g, k in sorted(new.items()) if old.get(g) != k]
+            moved += len(ch)
+            if ch:
+                md.append(f"- **{r['id']}**: " + "; ".join(ch))
+        md.insert(md.index(f"## Changes since {compare.name}") + 3, f"{moved} probes moved.\n")
     (out / "README.md").write_text("\n".join(md))
     print(f"report: {out / 'README.md'}; totals {tot}")
 

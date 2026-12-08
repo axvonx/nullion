@@ -1,0 +1,762 @@
+{
+ "id": "display-technology",
+ "prompt": "Name a display technology",
+ "subtitle": "How the image is made, not resolution, size or connector",
+ "has_spec": true,
+ "probes": 49,
+ "accepted": {
+  "7-segment": "accepted:7-segment",
+  "AMOLED": "accepted:OLED",
+  "CRT": "accepted:cathode ray tube",
+  "DLP": "accepted:Digital light processing",
+  "E Ink": "accepted:E Ink",
+  "IPS": "accepted:in-plane switching",
+  "LCD": "accepted:liquid-crystal display",
+  "LCOS": "accepted:liquid crystal on silicon",
+  "LED": "accepted:LED",
+  "Mini-LED": "accepted:Mini-LED",
+  "Nixie tube": "accepted:Nixie tube",
+  "OLED": "accepted:OLED",
+  "QD-OLED": "accepted:QD-OLED",
+  "QLED": "accepted:QLED",
+  "TFT": "accepted:TFT LCD",
+  "TN": "accepted:twisted nematic field effect",
+  "VA": "accepted:VA",
+  "VFD": "accepted:vacuum fluorescent display",
+  "e-ink": "accepted:E Ink",
+  "laser": "accepted:Laser projection",
+  "microLED": "accepted:MicroLED",
+  "plasma": "accepted:plasma display"
+ },
+ "origin": {
+  "LCD": [
+   "haiku",
+   "gemini"
+  ],
+  "LED": [
+   "haiku",
+   "gemini"
+  ],
+  "OLED": [
+   "haiku",
+   "gemini"
+  ],
+  "plasma": [
+   "haiku",
+   "gemini"
+  ],
+  "CRT": [
+   "haiku",
+   "gemini"
+  ],
+  "monitor": [
+   "haiku"
+  ],
+  "TV": [
+   "haiku"
+  ],
+  "screen": [
+   "haiku"
+  ],
+  "QLED": [
+   "haiku",
+   "gemini"
+  ],
+  "AMOLED": [
+   "haiku",
+   "gemini"
+  ],
+  "IPS": [
+   "haiku",
+   "gemini"
+  ],
+  "TFT": [
+   "haiku",
+   "gemini"
+  ],
+  "e-ink": [
+   "haiku"
+  ],
+  "projector": [
+   "haiku"
+  ],
+  "DLP": [
+   "haiku",
+   "gemini"
+  ],
+  "LCD monitor": [
+   "haiku"
+  ],
+  "Retina display": [
+   "haiku"
+  ],
+  "microLED": [
+   "haiku",
+   "gemini"
+  ],
+  "HDMI display": [
+   "haiku"
+  ],
+  "VGA monitor": [
+   "haiku"
+  ],
+  "touchscreen": [
+   "haiku",
+   "gemini"
+  ],
+  "Nixie tube": [
+   "haiku"
+  ],
+  "VFD": [
+   "haiku",
+   "gemini"
+  ],
+  "7-segment display": [
+   "haiku"
+  ],
+  "bitmap display": [
+   "haiku"
+  ],
+  "4K TV": [
+   "haiku"
+  ],
+  "HDR display": [
+   "haiku"
+  ],
+  "144Hz monitor": [
+   "haiku"
+  ],
+  "CRT monitor": [
+   "haiku"
+  ],
+  "LED screen": [
+   "haiku"
+  ],
+  "Mini-LED": [
+   "haiku",
+   "gemini"
+  ],
+  "E Ink": [
+   "haiku",
+   "gemini"
+  ],
+  "LCOS": [
+   "haiku"
+  ],
+  "DisplayPort monitor": [
+   "haiku"
+  ],
+  "plasma TV": [
+   "haiku"
+  ],
+  "OLED TV": [
+   "haiku"
+  ],
+  "raster display": [
+   "haiku"
+  ],
+  "TN": [
+   "gemini"
+  ],
+  "VA": [
+   "gemini"
+  ],
+  "projection": [
+   "gemini"
+  ],
+  "7-segment": [
+   "gemini"
+  ],
+  "Retina": [
+   "gemini"
+  ],
+  "holographic": [
+   "gemini"
+  ],
+  "laser": [
+   "gemini"
+  ],
+  "QD-OLED": [
+   "gemini"
+  ],
+  "monochrome": [
+   "gemini"
+  ],
+  "vector display": [
+   "gemini"
+  ],
+  "Thin-film transistor": [
+   "obvious-rejected"
+  ],
+  "Video projector": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "144Hz monitor",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sync, refresh and colour features",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "4K TV",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Resolutions and pixel densities",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "7-segment display",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Character-only displays such as Nixie",
+   "jev": 1.81,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "neon segment displays"
+   ],
+   "by": "sonnet",
+   "form_of": "7-segment"
+  },
+  {
+   "guess": "CRT monitor",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not the products built with them",
+   "jev": 1.9,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Finished products: monitors"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "DisplayPort monitor",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "HDMI display",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "HDR display",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sync, refresh and colour features",
+   "jev": 0.4,
+   "cost": 1
+  },
+  {
+   "guess": "LCD monitor",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not the products built with them",
+   "jev": 1.77,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Finished products: monitors"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "LED screen",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "LED video walls",
+   "jev": 1.56,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "LED video walls"
+   ]
+  },
+  {
+   "guess": "OLED TV",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not the products built with them",
+   "jev": 1.74,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Finished products: monitors, TVs"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Retina",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Resolutions and pixel densities",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "Retina display",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Resolutions and pixel densities",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "TV",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "Thin-film transistor",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Drivers, controllers",
+   "jev": 0.9,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "TFT-LCD"
+   ]
+  },
+  {
+   "guess": "VGA monitor",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "Video projector",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products",
+   "jev": 1.6,
+   "cost": 0,
+   "sonnet": [
+    "in",
+    "out",
+    "Finished products: monitors, TVs, projectors"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "bitmap display",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Named technologies of any era",
+   "jev": 0.86,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Drivers, controllers, GPUs, framebuffers"
+   ]
+  },
+  {
+   "guess": "holographic",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Any technology a screen, panel or projector uses",
+   "jev": 1.77,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Any technology a screen, panel or projector uses"
+   ]
+  },
+  {
+   "guess": "monitor",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "monochrome",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sync, refresh and colour features",
+   "jev": 0.53,
+   "cost": 1
+  },
+  {
+   "guess": "plasma TV",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not the products built with them",
+   "jev": 1.9,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Finished products: monitors, TVs"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "projection",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "projection",
+   "jev": 1.35,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "projection: DLP, LCoS, 3LCD, D-ILA"
+   ]
+  },
+  {
+   "guess": "projector",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products",
+   "jev": 1.45,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Finished products: monitors, TVs, projectors"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "raster display",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Named technologies of any era",
+   "jev": 1.74,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Any technology a screen, panel or projector uses"
+   ]
+  },
+  {
+   "guess": "screen",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are the technologies themselves",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "touchscreen",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Touch sensing",
+   "jev": 0.56,
+   "cost": 2
+  },
+  {
+   "guess": "vector display",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named technologies of any era",
+   "jev": 1.97,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Any technology a screen, panel or projector uses"
+   ]
+  }
+ ]
+}

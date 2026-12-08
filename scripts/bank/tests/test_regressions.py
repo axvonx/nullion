@@ -3113,3 +3113,27 @@ class Align(unittest.TestCase):
         self.assertEqual(align.classify(("in", "borderline"), ("out", "out")), "split")
         self.assertEqual(align.classify(("in", "in"), ("in", "out")), "split")
 
+    def test_junk(self):
+        import align  # pyright: ignore[reportMissingImports]
+        self.assertEqual(align.prompt_noun("Name a type of lock (like MCS)"), "lock")
+        self.assertEqual(align.junk("fuzzer", "Name a fuzzer"), "the prompt's own noun")  # Phase 0: misaligned
+        self.assertEqual(align.junk("Bootloader", "Name a bootloader"), "the prompt's own noun")  # Phase 0: a gap
+        self.assertEqual(align.junk("Dennis Ritchie / Ken Thompson", "Name a Turing Award winner"), "two names joined")
+        self.assertIsNone(align.junk("TCP/IP", "Name a network protocol"))
+        self.assertIsNone(align.junk("kswapd0", "Name a Linux kernel thread"))
+        # Panel round 2's misreads:
+        self.assertEqual(align.junk("boot loader", "Name a bootloader"), "the prompt's own noun")
+        self.assertEqual(align.junk("fuzzing tool", "Name a fuzzer"), "the prompt's own noun")
+        self.assertEqual(align.junk("fuzz tester", "Name a fuzzer"), "the prompt's own noun")
+        self.assertEqual(align.junk("Vint Cerf and Bob Kahn", "Name a Turing Award winner"), "two names joined")
+        self.assertIsNone(align.junk("lockdep", "Name a type of lock"))
+        self.assertIsNone(align.junk("Heap corruption", "Name a type of bug"))
+        self.assertIsNone(align.junk("Search and replace", "Name a text editor feature"))
+
+    def test_form_candidates(self):
+        import align  # pyright: ignore[reportMissingImports]
+        entries = [["2017 British Airways outage", "British Airways 2017"], ["Log4Shell"], ["GitHub 2018 outage"]]
+        # Round 1: "British Airways" was a gap, but it names an existing line: a missing alias, not a missing answer.
+        self.assertEqual(align.form_candidates("British Airways", entries, "it outage"), [entries[0]])
+        self.assertEqual(align.form_candidates("Cloudflare outage", entries, "it outage"), [])  # "outage" is the noun
+

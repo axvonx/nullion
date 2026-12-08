@@ -1,0 +1,394 @@
+{
+ "id": "home-computer-1980s",
+ "prompt": "Name a home computer from the 1980s",
+ "subtitle": "Home micros first sold 1980-89, not consoles or the IBM PC",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "Acorn Electron": "accepted:Acorn Electron",
+  "Amiga": "accepted:Amiga",
+  "Amiga 500": "accepted:Amiga 500",
+  "Amstrad CPC": "accepted:Amstrad CPC",
+  "Amstrad CPC 464": "accepted:Amstrad CPC",
+  "Apple II": "accepted:Apple II",
+  "Apple IIe": "accepted:Apple II",
+  "Atari 800": "accepted:Atari 800",
+  "Atari ST": "accepted:Atari ST",
+  "BBC Micro": "accepted:BBC Micro",
+  "C64": "accepted:Commodore 64",
+  "Coleco Adam": "accepted:Coleco Adam",
+  "Commodore 128": "accepted:Commodore 128",
+  "Commodore 64": "accepted:Commodore 64",
+  "Commodore Amiga": "accepted:Amiga",
+  "Commodore VIC-20": "accepted:VIC-20",
+  "Dragon 32": "accepted:Dragon 32",
+  "MSX": "accepted:MSX",
+  "Macintosh": "accepted:Apple Macintosh 128K",
+  "Macintosh 128K": "accepted:Apple Macintosh 128K",
+  "Oric-1": "accepted:Oric-1",
+  "Sinclair QL": "accepted:Sinclair QL",
+  "Sinclair ZX81": "accepted:Sinclair ZX81",
+  "TI-99/4A": "accepted:TI-99/4A",
+  "Tandy 1000": "accepted:Tandy 1000",
+  "VIC-20": "accepted:VIC-20",
+  "ZX Spectrum": "accepted:ZX Spectrum",
+  "ZX81": "accepted:Sinclair ZX81"
+ },
+ "origin": {
+  "Commodore 64": [
+   "haiku",
+   "gemini"
+  ],
+  "C64": [
+   "haiku",
+   "gemini"
+  ],
+  "Amiga 500": [
+   "haiku"
+  ],
+  "ZX Spectrum": [
+   "haiku",
+   "gemini"
+  ],
+  "Apple II": [
+   "haiku",
+   "gemini"
+  ],
+  "Atari 800": [
+   "haiku",
+   "gemini"
+  ],
+  "BBC Micro": [
+   "haiku",
+   "gemini"
+  ],
+  "Commodore VIC-20": [
+   "haiku"
+  ],
+  "Amstrad CPC 464": [
+   "haiku"
+  ],
+  "TRS-80": [
+   "haiku",
+   "gemini"
+  ],
+  "IBM PC": [
+   "haiku",
+   "gemini"
+  ],
+  "Atari ST": [
+   "haiku",
+   "gemini"
+  ],
+  "MSX": [
+   "haiku",
+   "gemini"
+  ],
+  "Apple IIe": [
+   "haiku",
+   "gemini"
+  ],
+  "Sinclair ZX81": [
+   "haiku"
+  ],
+  "Commodore Amiga": [
+   "haiku"
+  ],
+  "Tandy 1000": [
+   "haiku",
+   "gemini"
+  ],
+  "Acorn Electron": [
+   "haiku",
+   "gemini"
+  ],
+  "Atari 2600": [
+   "haiku"
+  ],
+  "Amstrad CPC": [
+   "haiku",
+   "gemini"
+  ],
+  "Macintosh 128K": [
+   "haiku"
+  ],
+  "Spectrum 48K": [
+   "haiku"
+  ],
+  "PC-XT": [
+   "haiku"
+  ],
+  "Commodore 128": [
+   "haiku",
+   "gemini"
+  ],
+  "Oric-1": [
+   "haiku",
+   "gemini"
+  ],
+  "Amiga": [
+   "gemini"
+  ],
+  "VIC-20": [
+   "gemini"
+  ],
+  "Macintosh": [
+   "gemini"
+  ],
+  "Sinclair QL": [
+   "gemini"
+  ],
+  "ZX81": [
+   "gemini"
+  ],
+  "Coleco Adam": [
+   "gemini"
+  ],
+  "TI-99/4A": [
+   "gemini"
+  ],
+  "Dragon 32": [
+   "gemini"
+  ],
+  "NeXTcube": [
+   "gemini"
+  ],
+  "apple se": [
+   "playtest"
+  ],
+  "mac se": [
+   "playtest"
+  ],
+  "apple mac se": [
+   "playtest"
+  ],
+  "Timex Sinclair": [
+   "obvious-rejected"
+  ],
+  "Commodore 8-bit computers": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Atari 2600",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "game consoles, not computers",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Commodore 8-bit computers",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Brand names and companies (Commodore, Sinclair, Atari)",
+   "jev": 1.22,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Brand names and companies"
+   ]
+  },
+  {
+   "guess": "IBM PC",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Home-oriented business machines",
+   "jev": 0.01,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Home-oriented business machines"
+   ]
+  },
+  {
+   "guess": "NeXTcube",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Post-1989 machines",
+   "jev": 0.18,
+   "cost": 1
+  },
+  {
+   "guess": "PC-XT",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Home-oriented business machines",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Spectrum 48K",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Spectrum, BBC Micro",
+   "jev": 1.93,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Per-variant revision names"
+   ]
+  },
+  {
+   "guess": "TRS-80",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "TRS-80 Color Computer",
+   "jev": 1.54,
+   "cost": 2
+  },
+  {
+   "guess": "Timex Sinclair",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Timex Sinclair 1000",
+   "jev": 1.87,
+   "cost": 0
+  },
+  {
+   "guess": "apple mac se",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Apple Macintosh 128K",
+   "jev": 1.05,
+   "cost": 1
+  },
+  {
+   "guess": "apple se",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Family names when that is how the market said it",
+   "jev": 1.57,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Home-oriented business machines"
+   ]
+  },
+  {
+   "guess": "mac se",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Apple Macintosh 128K",
+   "jev": 1.21,
+   "cost": 1
+  }
+ ]
+}

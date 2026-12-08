@@ -1,0 +1,295 @@
+{
+ "id": "language-feature",
+ "prompt": "Name a programming language feature",
+ "subtitle": "Language-level constructs, not everyday basics like if or for loops",
+ "has_spec": false,
+ "probes": 38,
+ "accepted": {
+  "async/await": "accepted:async await",
+  "closures": "accepted:closure",
+  "coroutines": "accepted:coroutine",
+  "decorators": "accepted:decorators",
+  "enums": "accepted:enum",
+  "exception handling": "accepted:exception handling",
+  "exceptions": "accepted:exception handling",
+  "first-class functions": "accepted:first-class functions",
+  "garbage collection": "accepted:garbage collection",
+  "generators": "accepted:generator",
+  "generics": "accepted:generics",
+  "higher-order functions": "accepted:first-class functions",
+  "inheritance": "accepted:inheritance",
+  "interfaces": "accepted:interface",
+  "iterators": "accepted:iterator",
+  "lambdas": "accepted:lambda",
+  "list comprehension": "accepted:list comprehension",
+  "list comprehensions": "accepted:list comprehension",
+  "macros": "accepted:preprocessor macro",
+  "modules": "accepted:modules",
+  "multithreading": "accepted:multithreading",
+  "operator overloading": "accepted:operator overloading",
+  "pattern matching": "accepted:pattern matching",
+  "pointers": "accepted:pointers",
+  "polymorphism": "accepted:polymorphism",
+  "recursion": "accepted:Recursion",
+  "reflection": "accepted:reflection",
+  "threads": "accepted:multithreading",
+  "traits": "accepted:Trait",
+  "try/catch": "accepted:exception handling",
+  "tuples": "accepted:tuple",
+  "type inference": "accepted:type inference"
+ },
+ "origin": {
+  "lambdas": [
+   "haiku",
+   "gemini"
+  ],
+  "closures": [
+   "haiku",
+   "gemini"
+  ],
+  "generics": [
+   "haiku",
+   "gemini"
+  ],
+  "garbage collection": [
+   "haiku",
+   "gemini"
+  ],
+  "async/await": [
+   "haiku",
+   "gemini"
+  ],
+  "pattern matching": [
+   "haiku",
+   "gemini"
+  ],
+  "type inference": [
+   "haiku",
+   "gemini"
+  ],
+  "recursion": [
+   "haiku",
+   "gemini"
+  ],
+  "list comprehensions": [
+   "haiku"
+  ],
+  "decorators": [
+   "haiku"
+  ],
+  "higher-order functions": [
+   "haiku"
+  ],
+  "polymorphism": [
+   "haiku",
+   "gemini"
+  ],
+  "inheritance": [
+   "haiku",
+   "gemini"
+  ],
+  "operator overloading": [
+   "haiku",
+   "gemini"
+  ],
+  "coroutines": [
+   "haiku",
+   "gemini"
+  ],
+  "exception handling": [
+   "haiku"
+  ],
+  "try/catch": [
+   "haiku"
+  ],
+  "threads": [
+   "haiku"
+  ],
+  "macros": [
+   "haiku",
+   "gemini"
+  ],
+  "optional typing": [
+   "haiku"
+  ],
+  "iterators": [
+   "haiku"
+  ],
+  "generators": [
+   "haiku"
+  ],
+  "tuples": [
+   "haiku",
+   "gemini"
+  ],
+  "null safety": [
+   "haiku"
+  ],
+  "reflection": [
+   "haiku",
+   "gemini"
+  ],
+  "first-class functions": [
+   "haiku",
+   "gemini"
+  ],
+  "pointers": [
+   "gemini"
+  ],
+  "interfaces": [
+   "gemini"
+  ],
+  "traits": [
+   "gemini"
+  ],
+  "exceptions": [
+   "gemini"
+  ],
+  "list comprehension": [
+   "gemini"
+  ],
+  "enums": [
+   "gemini"
+  ],
+  "algebraic data types": [
+   "gemini"
+  ],
+  "multithreading": [
+   "gemini"
+  ],
+  "modules": [
+   "gemini"
+  ],
+  "MMIO": [
+   "playtest"
+  ],
+  "Extend": [
+   "obvious-rejected"
+  ],
+  "Index notation": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Extend",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named construct",
+   "jev": 1.4,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "named construct or capability"
+   ]
+  },
+  {
+   "guess": "Index notation",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named construct or capability",
+   "jev": 1.36,
+   "cost": 0
+  },
+  {
+   "guess": "MMIO",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "capability of a programming language",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "algebraic data types",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named construct or capability",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "null safety",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named construct or capability",
+   "jev": 1.83,
+   "cost": 1,
+   "form_of": "Void safety"
+  },
+  {
+   "guess": "optional typing",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "named construct or capability",
+   "jev": 1.89,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "named construct or capability"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

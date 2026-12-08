@@ -1,0 +1,1483 @@
+{
+ "id": "microprocessor",
+ "prompt": "Name a microprocessor",
+ "subtitle": "A specific chip, not a brand like Ryzen or an architecture like x86",
+ "has_spec": true,
+ "probes": 78,
+ "accepted": {
+  "386": "accepted:80386",
+  "486": "accepted:80486",
+  "4004": "accepted:4004",
+  "6502": "accepted:6502",
+  "8080": "accepted:8080",
+  "8086": "accepted:8086",
+  "68000": "accepted:68000",
+  "ARM Cortex-A53": "accepted:Cortex-A53",
+  "Intel 4004": "accepted:4004",
+  "Intel 8086": "accepted:8086",
+  "MOS 6502": "accepted:6502",
+  "Motorola 68000": "accepted:68000",
+  "Opteron": "accepted:Opteron",
+  "Z80": "accepted:Z80",
+  "Zilog Z80": "accepted:Z80"
+ },
+ "origin": {
+  "386": [
+   "prior"
+  ],
+  "486": [
+   "prior"
+  ],
+  "4004": [
+   "prior"
+  ],
+  "6502": [
+   "prior"
+  ],
+  "8080": [
+   "prior"
+  ],
+  "8086": [
+   "prior"
+  ],
+  "68000": [
+   "prior"
+  ],
+  "ARM Cortex-A53": [
+   "prior"
+  ],
+  "Intel 4004": [
+   "prior"
+  ],
+  "Intel 8086": [
+   "prior"
+  ],
+  "MOS 6502": [
+   "prior"
+  ],
+  "Motorola 68000": [
+   "prior"
+  ],
+  "Opteron": [
+   "prior"
+  ],
+  "Z80": [
+   "prior"
+  ],
+  "Zilog Z80": [
+   "prior"
+  ],
+  "AMD Athlon": [
+   "obvious-rejected"
+  ],
+  "AMD Athlon 64": [
+   "obvious-rejected"
+  ],
+  "AMD Ryzen": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "AMD Ryzen 1000 series": [
+   "obvious-rejected"
+  ],
+  "AMD Ryzen 2000 series": [
+   "obvious-rejected"
+  ],
+  "AMD Ryzen 3000 series": [
+   "obvious-rejected"
+  ],
+  "AMD Ryzen 5000 series": [
+   "obvious-rejected"
+  ],
+  "AMD Ryzen 7000 series": [
+   "obvious-rejected"
+  ],
+  "ARM": [
+   "haiku"
+  ],
+  "ARM Cortex-A72": [
+   "gemini"
+  ],
+  "ATmega328": [
+   "haiku"
+  ],
+  "AVR": [
+   "obvious-rejected"
+  ],
+  "Apple M1": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Apple M2": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Athlon": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Atmel AVR": [
+   "haiku"
+  ],
+  "Celeron": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Core i7": [
+   "gemini"
+  ],
+  "Core i9": [
+   "gemini"
+  ],
+  "Duron": [
+   "obvious-rejected"
+  ],
+  "EPYC": [
+   "obvious-rejected"
+  ],
+  "Intel 8051": [
+   "obvious-rejected"
+  ],
+  "Intel Atom": [
+   "obvious-rejected"
+  ],
+  "Intel Core": [
+   "obvious-rejected"
+  ],
+  "Intel Core i3": [
+   "obvious-rejected"
+  ],
+  "Intel Core i5": [
+   "obvious-rejected"
+  ],
+  "Intel Core i5-11600K": [
+   "obvious-rejected"
+  ],
+  "Intel Core i5-13600K": [
+   "obvious-rejected"
+  ],
+  "Intel Core i5-7600K": [
+   "obvious-rejected"
+  ],
+  "Intel Core i7": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Intel Core i7-11700K": [
+   "obvious-rejected"
+  ],
+  "Intel Core i7-12700K": [
+   "obvious-rejected"
+  ],
+  "Intel Core i7-13700K": [
+   "obvious-rejected"
+  ],
+  "Intel Core i7-7700K": [
+   "obvious-rejected"
+  ],
+  "Intel Core i9-11900K": [
+   "obvious-rejected"
+  ],
+  "Intel Core i9-13900K": [
+   "obvious-rejected"
+  ],
+  "Intel Pentium": [
+   "obvious-rejected"
+  ],
+  "Intel Pentium Dual-Core": [
+   "obvious-rejected"
+  ],
+  "Intel i9": [
+   "haiku"
+  ],
+  "M1": [
+   "haiku"
+  ],
+  "MCS-51": [
+   "obvious-rejected"
+  ],
+  "MIPS": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "PA-RISC": [
+   "playtest"
+  ],
+  "Pentium": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "PowerPC": [
+   "haiku",
+   "gemini"
+  ],
+  "RISC-V": [
+   "haiku",
+   "gemini"
+  ],
+  "Raspberry Pi RP2040": [
+   "haiku"
+  ],
+  "Ryzen": [
+   "gemini"
+  ],
+  "Ryzen 7": [
+   "gemini"
+  ],
+  "SPARC": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Snapdragon": [
+   "gemini"
+  ],
+  "Tegra": [
+   "obvious-rejected"
+  ],
+  "Xeon": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "hppa": [
+   "playtest"
+  ],
+  "intel roc": [
+   "playtest"
+  ],
+  "pdp-11": [
+   "playtest"
+  ],
+  "ppc": [
+   "playtest"
+  ],
+  "vax 7800": [
+   "playtest"
+  ],
+  "vax 8600": [
+   "playtest"
+  ],
+  "vax 8700": [
+   "playtest"
+  ],
+  "vax-11": [
+   "playtest"
+  ],
+  "x86": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "x86-64": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "AMD Athlon",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named processor families and brands used as chip names",
+   "jev": 1.38,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Brands, companies and product lines"
+   ]
+  },
+  {
+   "guess": "AMD Athlon 64",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "A chip or design by its model name or family name",
+   "jev": 1.66,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "in",
+    "named design behind it"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "AMD Ryzen",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "AMD Ryzen 1000 series",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 0.13,
+   "cost": 0
+  },
+  {
+   "guess": "AMD Ryzen 2000 series",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 0.1,
+   "cost": 0
+  },
+  {
+   "guess": "AMD Ryzen 3000 series",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 0.12,
+   "cost": 0
+  },
+  {
+   "guess": "AMD Ryzen 5000 series",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 0.1,
+   "cost": 0
+  },
+  {
+   "guess": "AMD Ryzen 7000 series",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 0.1,
+   "cost": 0
+  },
+  {
+   "guess": "ARM",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "ARM Cortex-A72",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Modern named designs and microarchitectures",
+   "jev": 1.4,
+   "cost": 1
+  },
+  {
+   "guess": "ATmega328",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Microcontrollers, single-board computers and SoC marketing names",
+   "jev": 1.72,
+   "cost": 1
+  },
+  {
+   "guess": "AVR",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Microcontrollers, single-board computers and SoC marketing names",
+   "jev": 0.5,
+   "cost": 0
+  },
+  {
+   "guess": "Apple M1",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SoC marketing names",
+   "jev": 1.7,
+   "cost": 2
+  },
+  {
+   "guess": "Apple M2",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SoC marketing names",
+   "jev": 1.71,
+   "cost": 1
+  },
+  {
+   "guess": "Athlon",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named processor families and brands used as chip names",
+   "jev": 1.62,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Brands, companies and product lines"
+   ]
+  },
+  {
+   "guess": "Atmel AVR",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Microcontrollers, single-board computers and SoC marketing names",
+   "jev": 0.72,
+   "cost": 1
+  },
+  {
+   "guess": "Celeron",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines",
+   "jev": 1.13,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Brands, companies and product lines"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Core i7",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 1.0,
+   "cost": 1
+  },
+  {
+   "guess": "Core i9",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 0.72,
+   "cost": 1
+  },
+  {
+   "guess": "Duron",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Named processor families and brands used as chip names",
+   "jev": 1.84,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Brands, companies and product lines"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "EPYC",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines",
+   "jev": 0.66,
+   "cost": 0
+  },
+  {
+   "guess": "Intel 8051",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Microcontrollers, single-board computers and SoC marketing names",
+   "jev": 1.9,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Microcontrollers"
+   ]
+  },
+  {
+   "guess": "Intel Atom",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines",
+   "jev": 1.59,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 0.33,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i3",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 1.02,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i5",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 0.69,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i5-11600K",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 1.83,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i5-13600K",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 1.82,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i5-7600K",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 1.86,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i7",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 0.72,
+   "cost": 1
+  },
+  {
+   "guess": "Intel Core i7-11700K",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 1.72,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i7-12700K",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 1.75,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i7-13700K",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 1.82,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i7-7700K",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 1.85,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i9-11900K",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 1.76,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Core i9-13900K",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings",
+   "jev": 1.75,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Pentium",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 1.41,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Brands, companies and product lines"
+   ]
+  },
+  {
+   "guess": "Intel Pentium Dual-Core",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 1.25,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Brands, companies and product lines"
+   ]
+  },
+  {
+   "guess": "Intel i9",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines",
+   "jev": 0.46,
+   "cost": 1
+  },
+  {
+   "guess": "M1",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SoC marketing names",
+   "jev": 1.48,
+   "cost": 1
+  },
+  {
+   "guess": "MCS-51",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Microcontrollers, single-board computers and SoC marketing names",
+   "jev": 1.56,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Microcontrollers"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "MIPS",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "PA-RISC",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "Pentium",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium",
+   "jev": 1.26,
+   "cost": 2
+  },
+  {
+   "guess": "PowerPC",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names",
+   "jev": 0.23,
+   "cost": 2
+  },
+  {
+   "guess": "RISC-V",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "Raspberry Pi RP2040",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Microcontrollers, single-board computers and SoC marketing names",
+   "jev": 1.81,
+   "cost": 1
+  },
+  {
+   "guess": "Ryzen",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines: Intel, Motorola, Pentium, Core, Ryzen",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Ryzen 7",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Part numbers, SKUs and steppings: i7-8700K, Ryzen 7 5800X",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "SPARC",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names",
+   "jev": 0.29,
+   "cost": 1
+  },
+  {
+   "guess": "Snapdragon",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SoC marketing names",
+   "jev": 0.76,
+   "cost": 1
+  },
+  {
+   "guess": "Tegra",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SoC marketing names",
+   "jev": 0.96,
+   "cost": 0
+  },
+  {
+   "guess": "Xeon",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines",
+   "jev": 0.68,
+   "cost": 1
+  },
+  {
+   "guess": "hppa",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "intel roc",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands, companies and product lines",
+   "jev": 0.94,
+   "cost": 1
+  },
+  {
+   "guess": "pdp-11",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computers built around a processor: PDP-11",
+   "jev": 0.19,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Computers built around a processor"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "ppc",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names",
+   "jev": 0.18,
+   "cost": 1
+  },
+  {
+   "guess": "vax 7800",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computers built around a processor",
+   "jev": 0.67,
+   "cost": 1
+  },
+  {
+   "guess": "vax 8600",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computers built around a processor",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "vax 8700",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computers built around a processor",
+   "jev": 1.25,
+   "cost": 1
+  },
+  {
+   "guess": "vax-11",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computers built around a processor",
+   "jev": 0.37,
+   "cost": 1
+  },
+  {
+   "guess": "x86",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names: x86, ARM",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "x86-64",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare instruction-set names",
+   "jev": 0.01,
+   "cost": 0
+  }
+ ]
+}

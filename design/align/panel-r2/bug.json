@@ -1,0 +1,281 @@
+{
+ "id": "bug",
+ "prompt": "Name a type of bug",
+ "subtitle": "A kind of code defect, not a symptom like a crash or lag",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "Buffer overflow": "accepted:buffer overflow",
+  "Dangling pointer": "accepted:Dangling pointer",
+  "Deadlock": "accepted:deadlock",
+  "Heisenbug": "accepted:heisenbug",
+  "Infinite loop": "accepted:infinite loop",
+  "Integer overflow": "accepted:integer overflow",
+  "Logic error": "accepted:Logic error",
+  "Mandelbug": "accepted:Mandelbug",
+  "Memory leak": "accepted:memory leak",
+  "NPE": "accepted:null pointer dereference",
+  "Null pointer": "accepted:null pointer dereference",
+  "Null pointer exception": "accepted:null pointer dereference",
+  "Off by one error": "accepted:off-by-one",
+  "Off-by-one": "accepted:off-by-one",
+  "Race condition": "accepted:race condition",
+  "SQL injection": "accepted:SQL injection",
+  "Segfault": "accepted:segfault",
+  "Segmentation fault": "accepted:segfault",
+  "Stack overflow": "accepted:stack overflow",
+  "Syntax error": "accepted:Syntax error",
+  "Use after free": "accepted:use-after-free",
+  "XSS": "accepted:Cross-site scripting",
+  "bohrbug": "accepted:Bohrbug",
+  "division by zero": "accepted:Divide by zero",
+  "floating point error": "accepted:Floating-point precision error",
+  "livelock": "accepted:Livelock",
+  "resource leak": "accepted:Resource leak",
+  "type error": "accepted:Type error"
+ },
+ "origin": {
+  "Null pointer": [
+   "haiku",
+   "gemini"
+  ],
+  "Null pointer exception": [
+   "haiku"
+  ],
+  "NPE": [
+   "haiku"
+  ],
+  "Off-by-one": [
+   "haiku",
+   "gemini"
+  ],
+  "Off by one error": [
+   "haiku"
+  ],
+  "Race condition": [
+   "haiku",
+   "gemini"
+  ],
+  "Memory leak": [
+   "haiku",
+   "gemini"
+  ],
+  "Segfault": [
+   "haiku",
+   "gemini"
+  ],
+  "Segmentation fault": [
+   "haiku"
+  ],
+  "Buffer overflow": [
+   "haiku",
+   "gemini"
+  ],
+  "Stack overflow": [
+   "haiku",
+   "gemini"
+  ],
+  "Heisenbug": [
+   "haiku",
+   "gemini"
+  ],
+  "Mandelbug": [
+   "haiku"
+  ],
+  "Logic error": [
+   "haiku",
+   "gemini"
+  ],
+  "Syntax error": [
+   "haiku",
+   "gemini"
+  ],
+  "Infinite loop": [
+   "haiku",
+   "gemini"
+  ],
+  "Deadlock": [
+   "haiku",
+   "gemini"
+  ],
+  "Integer overflow": [
+   "haiku",
+   "gemini"
+  ],
+  "Use after free": [
+   "haiku",
+   "gemini"
+  ],
+  "Dangling pointer": [
+   "haiku"
+  ],
+  "Heap corruption": [
+   "haiku"
+  ],
+  "Typo": [
+   "haiku",
+   "gemini"
+  ],
+  "Regression": [
+   "haiku",
+   "gemini"
+  ],
+  "Unhandled exception": [
+   "haiku",
+   "gemini"
+  ],
+  "type error": [
+   "gemini"
+  ],
+  "division by zero": [
+   "gemini"
+  ],
+  "SQL injection": [
+   "gemini"
+  ],
+  "XSS": [
+   "gemini"
+  ],
+  "floating point error": [
+   "gemini"
+  ],
+  "resource leak": [
+   "gemini"
+  ],
+  "livelock": [
+   "gemini"
+  ],
+  "bohrbug": [
+   "gemini"
+  ],
+  "correct behavior": [
+   "playtest"
+  ],
+  "goto fail": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Heap corruption",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "memory errors",
+   "jev": 1.54,
+   "cost": 1
+  },
+  {
+   "guess": "Regression",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "regression",
+   "jev": 1.69,
+   "cost": 2
+  },
+  {
+   "guess": "Typo",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a class of programming error",
+   "jev": 1.06,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "a class of programming error"
+   ]
+  },
+  {
+   "guess": "Unhandled exception",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a runtime or concurrency failure",
+   "jev": 1.18,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "runtime or concurrency failure"
+   ]
+  },
+  {
+   "guess": "correct behavior",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named kind of software bug or defect",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "goto fail",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "never one specific instance of a bug",
+   "jev": 0.91,
+   "cost": 0
+  }
+ ]
+}

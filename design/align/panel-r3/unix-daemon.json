@@ -1,0 +1,271 @@
+{
+ "id": "unix-daemon",
+ "prompt": "Name a Unix daemon",
+ "subtitle": "Any Unix-like system, kernel threads too; not ssh or instances",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "NFS": "accepted:nfsd",
+  "anacron": "accepted:anacron",
+  "apache2": "accepted:httpd",
+  "atd": "accepted:atd",
+  "avahi-daemon": "accepted:avahi-daemon",
+  "bind": "accepted:named",
+  "chronyd": "accepted:chronyd",
+  "cron": "accepted:cron",
+  "cron daemon": "accepted:cron",
+  "crond": "accepted:cron",
+  "cupsd": "accepted:cupsd",
+  "dbus-daemon": "accepted:dbus-daemon",
+  "dhcpd": "accepted:dhcpd",
+  "dockerd": "accepted:dockerd",
+  "ftpd": "accepted:ftpd",
+  "getty": "accepted:getty",
+  "httpd": "accepted:httpd",
+  "inetd": "accepted:inetd",
+  "init": "accepted:init",
+  "kthreadd": "accepted:kthreadd",
+  "lpd": "accepted:lpd",
+  "mysqld": "accepted:mysqld",
+  "named": "accepted:named",
+  "nfsd": "accepted:nfsd",
+  "nginx": "accepted:nginx",
+  "ntpd": "accepted:ntpd",
+  "postgres": "accepted:postgres",
+  "rsyslogd": "accepted:rsyslogd",
+  "smbd": "accepted:smbd",
+  "sshd": "accepted:sshd",
+  "syslogd": "accepted:syslogd",
+  "systemd": "accepted:systemd",
+  "telnetd": "accepted:telnetd",
+  "udevd": "accepted:udevd",
+  "xinetd": "accepted:xinetd"
+ },
+ "origin": {
+  "cron": [
+   "haiku",
+   "gemini"
+  ],
+  "crond": [
+   "haiku",
+   "gemini"
+  ],
+  "httpd": [
+   "haiku",
+   "gemini"
+  ],
+  "sshd": [
+   "haiku",
+   "gemini"
+  ],
+  "syslogd": [
+   "haiku",
+   "gemini"
+  ],
+  "rsyslogd": [
+   "haiku",
+   "gemini"
+  ],
+  "systemd": [
+   "haiku",
+   "gemini"
+  ],
+  "init": [
+   "haiku",
+   "gemini"
+  ],
+  "inetd": [
+   "haiku",
+   "gemini"
+  ],
+  "xinetd": [
+   "haiku",
+   "gemini"
+  ],
+  "cupsd": [
+   "haiku",
+   "gemini"
+  ],
+  "nginx": [
+   "haiku"
+  ],
+  "apache2": [
+   "haiku"
+  ],
+  "mysqld": [
+   "haiku",
+   "gemini"
+  ],
+  "postgres": [
+   "haiku",
+   "gemini"
+  ],
+  "named": [
+   "haiku",
+   "gemini"
+  ],
+  "bind": [
+   "haiku"
+  ],
+  "lpd": [
+   "haiku"
+  ],
+  "atd": [
+   "haiku"
+  ],
+  "anacron": [
+   "haiku"
+  ],
+  "dhcpd": [
+   "haiku",
+   "gemini"
+  ],
+  "ntpd": [
+   "haiku",
+   "gemini"
+  ],
+  "chronyd": [
+   "haiku"
+  ],
+  "udevd": [
+   "haiku",
+   "gemini"
+  ],
+  "kthreadd": [
+   "haiku"
+  ],
+  "getty": [
+   "haiku"
+  ],
+  "cron daemon": [
+   "haiku"
+  ],
+  "smbd": [
+   "gemini"
+  ],
+  "nfsd": [
+   "gemini"
+  ],
+  "ftpd": [
+   "gemini"
+  ],
+  "telnetd": [
+   "gemini"
+  ],
+  "dockerd": [
+   "gemini"
+  ],
+  "dbus-daemon": [
+   "gemini"
+  ],
+  "avahi-daemon": [
+   "gemini"
+  ],
+  "journald": [
+   "gemini"
+  ],
+  "FTP": [
+   "obvious-rejected"
+  ],
+  "NFS": [
+   "obvious-rejected"
+  ],
+  "NIS": [
+   "obvious-rejected"
+  ],
+  "Network Time Protocol": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "FTP",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A daemon by its program name or its project name",
+   "jev": 0.83,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Client programs and one-shot commands (ssh, ls, crontab): the daemon is sshd, crond"
+   ]
+  },
+  {
+   "guess": "NIS",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A daemon by its program name or its project name when that is how people say it",
+   "jev": 1.1,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "name the daemon, not an instance"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Network Time Protocol",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A daemon by its program name or its project name when that is how people say it",
+   "jev": 0.88,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "A daemon by its program name or its project name when that is how people say it"
+   ]
+  },
+  {
+   "guess": "journald",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "systemd-journald",
+   "jev": 1.61,
+   "cost": 1,
+   "form_of": "systemd-journald"
+  }
+ ]
+}

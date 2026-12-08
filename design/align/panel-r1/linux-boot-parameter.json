@@ -1,0 +1,849 @@
+{
+ "id": "linux-boot-parameter",
+ "prompt": "Name a Linux kernel boot parameter",
+ "subtitle": "Kernel's own options, not GRUB or bootloader settings like splash",
+ "has_spec": true,
+ "probes": 48,
+ "accepted": {
+  "acpi=off": "accepted:acpi",
+  "debug": "accepted:debug",
+  "init=": "accepted:init",
+  "irqpoll": "accepted:irqpoll",
+  "maxcpus=": "accepted:maxcpus",
+  "mem=": "accepted:mem",
+  "noapic": "accepted:noapic",
+  "nokaslr": "accepted:nokaslr",
+  "nolapic": "corrected:noapic",
+  "nomodeset": "accepted:nomodeset",
+  "nosmt": "accepted:nosmt",
+  "panic=": "accepted:panic",
+  "quiet": "accepted:quiet",
+  "ro": "accepted:ro",
+  "root=": "accepted:root",
+  "rw": "accepted:rw"
+ },
+ "origin": {
+  "acpi=off": [
+   "prior"
+  ],
+  "debug": [
+   "prior"
+  ],
+  "init=": [
+   "prior"
+  ],
+  "irqpoll": [
+   "prior"
+  ],
+  "maxcpus=": [
+   "prior"
+  ],
+  "mem=": [
+   "prior"
+  ],
+  "noapic": [
+   "prior"
+  ],
+  "nokaslr": [
+   "prior"
+  ],
+  "nolapic": [
+   "prior"
+  ],
+  "nomodeset": [
+   "prior"
+  ],
+  "nosmt": [
+   "prior"
+  ],
+  "panic=": [
+   "prior"
+  ],
+  "quiet": [
+   "prior"
+  ],
+  "ro": [
+   "prior"
+  ],
+  "root=": [
+   "prior"
+  ],
+  "rw": [
+   "prior"
+  ],
+  "1": [
+   "gemini"
+  ],
+  "3": [
+   "gemini"
+  ],
+  "apparmor=0": [
+   "haiku",
+   "gemini"
+  ],
+  "audit=0": [
+   "haiku"
+  ],
+  "console=tty0": [
+   "haiku"
+  ],
+  "console=ttyS0": [
+   "haiku",
+   "gemini"
+  ],
+  "emergency": [
+   "gemini"
+  ],
+  "hugepages=512": [
+   "haiku"
+  ],
+  "init=/bin/bash": [
+   "haiku"
+  ],
+  "init=/sbin/init": [
+   "haiku"
+  ],
+  "intel_iommu=on": [
+   "haiku"
+  ],
+  "isolcpus=1-3": [
+   "haiku"
+  ],
+  "loglevel=7": [
+   "haiku"
+  ],
+  "maxcpus=1": [
+   "haiku"
+  ],
+  "mem=2G": [
+   "haiku"
+  ],
+  "net.ifnames=0": [
+   "haiku"
+  ],
+  "nohz_full=1-7": [
+   "haiku"
+  ],
+  "nosmp": [
+   "gemini"
+  ],
+  "panic=10": [
+   "haiku"
+  ],
+  "pci=noacpi": [
+   "gemini"
+  ],
+  "quiet splash": [
+   "haiku"
+  ],
+  "rd.break": [
+   "haiku"
+  ],
+  "rescue": [
+   "gemini"
+  ],
+  "root=/dev/sda1": [
+   "haiku"
+  ],
+  "root=UUID=": [
+   "haiku"
+  ],
+  "selinux=0": [
+   "haiku",
+   "gemini"
+  ],
+  "single": [
+   "haiku",
+   "gemini"
+  ],
+  "single user": [
+   "haiku"
+  ],
+  "splash": [
+   "haiku",
+   "gemini"
+  ],
+  "systemd.unit=rescue.target": [
+   "haiku"
+  ],
+  "transparent_hugepage=never": [
+   "haiku"
+  ],
+  "vga=": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "1",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A keyword on the Linux kernel's command line",
+   "jev": 1.29,
+   "cost": 1
+  },
+  {
+   "guess": "3",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A keyword on the Linux kernel's command line",
+   "jev": 1.03,
+   "cost": 1
+  },
+  {
+   "guess": "apparmor=0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with =value",
+   "jev": 1.67,
+   "cost": 2
+  },
+  {
+   "guess": "audit=0",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "security modules and audit: ... audit",
+   "jev": 1.8,
+   "cost": 1
+  },
+  {
+   "guess": "console=tty0",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "out"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with =value",
+   "jev": 1.75,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Values and instances"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "console=ttyS0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "out"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with =value",
+   "jev": 1.85,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "out",
+    "Values and instances"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "emergency",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bootloader, initramfs and userspace options",
+   "jev": 1.53,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Bootloader, initramfs and userspace options"
+   ]
+  },
+  {
+   "guess": "hugepages=512",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with =value",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "init=/bin/bash",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "root and init: ... init",
+   "jev": 1.88,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Values and instances"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "init=/sbin/init",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "root and init: ... init",
+   "jev": 1.89,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Values and instances"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "intel_iommu=on",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "devices and buses: intel_iommu",
+   "jev": 1.87,
+   "cost": 1
+  },
+  {
+   "guess": "isolcpus=1-3",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "out"
+   ],
+   "clause": "CPUs and scheduling: ... isolcpus",
+   "jev": 1.95,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Values and instances"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "loglevel=7",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "console and early output: ... loglevel",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "maxcpus=1",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "CPUs and scheduling: maxcpus",
+   "jev": 1.9,
+   "cost": 1
+  },
+  {
+   "guess": "mem=2G",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "memory: mem",
+   "jev": 1.78,
+   "cost": 1
+  },
+  {
+   "guess": "net.ifnames=0",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bootloader, initramfs and userspace options",
+   "jev": 1.91,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "read by userspace, not the kernel"
+   ]
+  },
+  {
+   "guess": "nohz_full=1-7",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "out"
+   ],
+   "clause": "CPUs and scheduling: ... nohz_full",
+   "jev": 1.79,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Values and instances"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "nosmp",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any parameter the kernel's own documentation names",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "panic=10",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any parameter the kernel's own documentation names",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "pci=noacpi",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "devices and buses: ... pci",
+   "jev": 1.79,
+   "cost": 1
+  },
+  {
+   "guess": "quiet splash",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "console and early output: ... quiet",
+   "jev": 0.86,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Name the keyword, not the value"
+   ]
+  },
+  {
+   "guess": "rd.break",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "dracut's rd.lvm.vg",
+   "jev": 0.78,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "dracut's rd.lvm.vg"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "rescue",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bootloader, initramfs and userspace options",
+   "jev": 1.59,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "read by userspace, not the kernel"
+   ]
+  },
+  {
+   "guess": "root=/dev/sda1",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "out"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with =value",
+   "jev": 1.84,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "`root=/dev/sda1`"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "root=UUID=",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "out"
+   ],
+   "clause": "The bare keyword counts even when the docs give it only with =value",
+   "jev": 1.6,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Values and instances"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "selinux=0",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "security modules and audit: selinux",
+   "jev": 1.86,
+   "cost": 2
+  },
+  {
+   "guess": "single",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any parameter the kernel's own documentation names",
+   "jev": 1.76,
+   "cost": 2
+  },
+  {
+   "guess": "single user",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "root and init: ... single",
+   "jev": 1.39,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "read by userspace, not the kernel"
+   ]
+  },
+  {
+   "guess": "splash",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Bootloader, initramfs and userspace options",
+   "jev": 0.33,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "read by userspace, not the kernel"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "systemd.unit=rescue.target",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "systemd's systemd.unit=",
+   "jev": 1.15,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "systemd's systemd.unit="
+   ]
+  },
+  {
+   "guess": "transparent_hugepage=never",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "security modules ... transparent_hugepage",
+   "jev": 1.69,
+   "cost": 1
+  },
+  {
+   "guess": "vga=",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any parameter the kernel's own documentation names",
+   "jev": 1.25,
+   "cost": 1
+  }
+ ]
+}

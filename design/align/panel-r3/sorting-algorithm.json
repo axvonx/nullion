@@ -1,0 +1,204 @@
+{
+ "id": "sorting-algorithm",
+ "prompt": "Name a sorting algorithm",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Bogo sort": "accepted:bogosort",
+  "Bubble sort": "accepted:bubble sort",
+  "Bucket sort": "accepted:bucket sort",
+  "Cocktail sort": "accepted:cocktail shaker sort",
+  "Comb sort": "accepted:comb sort",
+  "Counting sort": "accepted:counting sort",
+  "Gnome sort": "accepted:gnome sort",
+  "Heap sort": "accepted:heapsort",
+  "Heapsort": "accepted:heapsort",
+  "Insertion sort": "accepted:insertion sort",
+  "Intro sort": "accepted:introsort",
+  "Introsort": "accepted:introsort",
+  "Merge sort": "accepted:merge sort",
+  "Mergesort": "accepted:merge sort",
+  "Pancake sort": "accepted:pancake sorting",
+  "Quick sort": "accepted:quicksort",
+  "Quicksort": "accepted:quicksort",
+  "Radix sort": "accepted:radix sort",
+  "Selection sort": "accepted:selection sort",
+  "Shell sort": "accepted:shell sort",
+  "Shellsort": "accepted:shell sort",
+  "Stooge sort": "accepted:stooge sort",
+  "Tim sort": "accepted:timsort",
+  "Timsort": "accepted:timsort",
+  "bitonic sort": "accepted:bitonic sort",
+  "bogosort": "accepted:bogosort",
+  "cycle sort": "accepted:cycle sort",
+  "patience sort": "accepted:patience sorting",
+  "pigeonhole sort": "accepted:pigeonhole sort",
+  "sleep sort": "accepted:sleep sort",
+  "tree sort": "accepted:tree sort"
+ },
+ "origin": {
+  "Bubble sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Bubble": [
+   "haiku"
+  ],
+  "Quicksort": [
+   "haiku",
+   "gemini"
+  ],
+  "Quick sort": [
+   "haiku"
+  ],
+  "Merge sort": [
+   "haiku"
+  ],
+  "Mergesort": [
+   "haiku",
+   "gemini"
+  ],
+  "Heap sort": [
+   "haiku"
+  ],
+  "Heapsort": [
+   "haiku",
+   "gemini"
+  ],
+  "Insertion sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Selection sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Radix sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Counting sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Bucket sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Shell sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Shellsort": [
+   "haiku"
+  ],
+  "Tim sort": [
+   "haiku"
+  ],
+  "Timsort": [
+   "haiku",
+   "gemini"
+  ],
+  "Intro sort": [
+   "haiku"
+  ],
+  "Introsort": [
+   "haiku",
+   "gemini"
+  ],
+  "Cocktail sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Comb sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Gnome sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Pancake sort": [
+   "haiku",
+   "gemini"
+  ],
+  "Bogo sort": [
+   "haiku"
+  ],
+  "Stooge sort": [
+   "haiku",
+   "gemini"
+  ],
+  "bogosort": [
+   "gemini"
+  ],
+  "pigeonhole sort": [
+   "gemini"
+  ],
+  "tree sort": [
+   "gemini"
+  ],
+  "cycle sort": [
+   "gemini"
+  ],
+  "bitonic sort": [
+   "gemini"
+  ],
+  "patience sort": [
+   "gemini"
+  ],
+  "sleep sort": [
+   "gemini"
+  ],
+  "std::sort": [
+   "gemini",
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bubble",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "exchange and selection sorts: bubble sort",
+   "jev": 1.72,
+   "cost": 1,
+   "form_of": "bubble sort"
+  },
+  {
+   "guess": "std::sort",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sort calls and library functions",
+   "jev": 1.1,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Sort calls and library functions: qsort(3), Array.prototype.sort, Python's sorted(), sort(1)"
+   ]
+  }
+ ]
+}

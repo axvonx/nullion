@@ -1,0 +1,397 @@
+{
+ "id": "elliptic-curve",
+ "prompt": "Name an elliptic curve",
+ "subtitle": "The curve itself, not signature or key-exchange schemes built on it",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "BLS12-381": "accepted:BLS12-381",
+  "BN254": "accepted:BN254",
+  "Baby Jubjub": "accepted:Baby Jubjub",
+  "Brainpool P-256r1": "accepted:brainpoolP256r1",
+  "BrainpoolP256r1": "accepted:brainpoolP256r1",
+  "Curve25519": "accepted:Curve25519",
+  "Curve448": "accepted:Curve448",
+  "Ed448": "accepted:Ed448",
+  "Jubjub": "accepted:Jubjub",
+  "NIST P-256": "accepted:P-256",
+  "NIST P-384": "accepted:P-384",
+  "P-256": "accepted:P-256",
+  "P-384": "accepted:P-384",
+  "P-521": "accepted:P-521",
+  "Pallas": "accepted:Pallas",
+  "SM2": "accepted:SM2",
+  "Vesta": "accepted:Vesta",
+  "X25519": "accepted:Curve25519",
+  "X448": "accepted:Curve448",
+  "prime256v1": "accepted:P-256",
+  "secp224r1": "accepted:P-224",
+  "secp256k1": "accepted:secp256k1",
+  "secp256r1": "accepted:P-256",
+  "secp384r1": "accepted:P-384",
+  "secp521r1": "accepted:P-521"
+ },
+ "origin": {
+  "secp256k1": [
+   "haiku",
+   "gemini"
+  ],
+  "P-256": [
+   "haiku",
+   "gemini"
+  ],
+  "Curve25519": [
+   "haiku",
+   "gemini"
+  ],
+  "Ed25519": [
+   "haiku",
+   "gemini"
+  ],
+  "NIST P-384": [
+   "haiku"
+  ],
+  "P-521": [
+   "haiku",
+   "gemini"
+  ],
+  "secp256r1": [
+   "haiku",
+   "gemini"
+  ],
+  "Curve448": [
+   "haiku",
+   "gemini"
+  ],
+  "Ed448": [
+   "haiku",
+   "gemini"
+  ],
+  "Bitcoin curve": [
+   "haiku"
+  ],
+  "Edwards curve": [
+   "haiku"
+  ],
+  "Montgomery curve": [
+   "haiku"
+  ],
+  "X25519": [
+   "haiku",
+   "gemini"
+  ],
+  "Weierstrass curve": [
+   "haiku"
+  ],
+  "Jubjub": [
+   "haiku",
+   "gemini"
+  ],
+  "BLS12-381": [
+   "haiku",
+   "gemini"
+  ],
+  "Brainpool P-256r1": [
+   "haiku"
+  ],
+  "secp384r1": [
+   "haiku",
+   "gemini"
+  ],
+  "y^2 = x^3 + ax + b": [
+   "haiku"
+  ],
+  "Elliptic curve cryptography": [
+   "haiku"
+  ],
+  "ECC": [
+   "haiku"
+  ],
+  "ECDSA curve": [
+   "haiku"
+  ],
+  "Curve P-256": [
+   "haiku"
+  ],
+  "Koblitz curve": [
+   "haiku"
+  ],
+  "Ristretto255": [
+   "haiku",
+   "gemini"
+  ],
+  "NIST P-256": [
+   "gemini"
+  ],
+  "P-384": [
+   "gemini"
+  ],
+  "secp521r1": [
+   "gemini"
+  ],
+  "X448": [
+   "gemini"
+  ],
+  "BrainpoolP256r1": [
+   "gemini"
+  ],
+  "BN254": [
+   "gemini"
+  ],
+  "Pallas": [
+   "gemini"
+  ],
+  "Vesta": [
+   "gemini"
+  ],
+  "Baby Jubjub": [
+   "gemini"
+  ],
+  "SM2": [
+   "gemini"
+  ],
+  "secp224r1": [
+   "gemini"
+  ],
+  "prime256v1": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bitcoin curve",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "secp256k1 (Bitcoin, Ethereum)",
+   "jev": 1.12,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "including its common alias"
+   ]
+  },
+  {
+   "guess": "Curve P-256",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "P-256 (secp256r1)",
+   "jev": 1.73,
+   "cost": 1,
+   "form_of": "P-256"
+  },
+  {
+   "guess": "ECC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms: \"elliptic curve\", \"ECC\"",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "ECDSA curve",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Schemes and functions built on curves: ECDSA",
+   "jev": 0.14,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic terms"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Ed25519",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ed25519 and X25519 as signature or key-exchange functions",
+   "jev": 0.32,
+   "cost": 2
+  },
+  {
+   "guess": "Edwards curve",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Edwards form",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "Elliptic curve cryptography",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Koblitz curve",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Koblitz curves: secp256k1",
+   "jev": 1.18,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic terms"
+   ]
+  },
+  {
+   "guess": "Montgomery curve",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Montgomery form",
+   "jev": 1.29,
+   "cost": 1
+  },
+  {
+   "guess": "Ristretto255",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the curve itself, not a scheme",
+   "jev": 0.76,
+   "cost": 2
+  },
+  {
+   "guess": "Weierstrass curve",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Weierstrass",
+   "jev": 0.9,
+   "cost": 1
+  },
+  {
+   "guess": "y^2 = x^3 + ax + b",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Coordinate or model forms with no specific curve",
+   "jev": 0.75,
+   "cost": 1
+  }
+ ]
+}

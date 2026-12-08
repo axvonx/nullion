@@ -1,0 +1,328 @@
+{
+ "id": "turing-award-winner",
+ "prompt": "Name a Turing Award winner",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 47,
+ "accepted": {
+  "Adi Shamir": "accepted:Adi Shamir",
+  "Barbara Liskov": "accepted:Barbara Liskov",
+  "Berners-Lee": "accepted:Tim Berners-Lee",
+  "Bob Kahn": "accepted:Robert Kahn",
+  "Butler Lampson": "accepted:Butler Lampson",
+  "Cerf": "accepted:Vint Cerf",
+  "Dennis Ritchie": "accepted:Dennis Ritchie",
+  "Dijkstra": "accepted:Edsger Dijkstra",
+  "Don Knuth": "accepted:Donald Knuth",
+  "Donald Knuth": "accepted:Donald Knuth",
+  "Edgar Codd": "accepted:Edgar Codd",
+  "Edsger Dijkstra": "accepted:Edsger Dijkstra",
+  "Fred Brooks": "accepted:Fred Brooks",
+  "Geoffrey Hinton": "accepted:Geoffrey Hinton",
+  "Hoare": "accepted:Tony Hoare",
+  "John Backus": "accepted:John Backus",
+  "John McCarthy": "accepted:John McCarthy",
+  "Judea Pearl": "accepted:Judea Pearl",
+  "Ken Thompson": "accepted:Ken Thompson",
+  "Knuth": "accepted:Donald Knuth",
+  "Lamport": "accepted:Leslie Lamport",
+  "Lampson": "accepted:Butler Lampson",
+  "Leonard Adleman": "accepted:Leonard Adleman",
+  "Leslie Lamport": "accepted:Leslie Lamport",
+  "Liskov": "accepted:Barbara Liskov",
+  "Martin Hellman": "accepted:Martin Hellman",
+  "Marvin Minsky": "accepted:Marvin Minsky",
+  "Niklaus Wirth": "accepted:Niklaus Wirth",
+  "Ritchie": "accepted:Dennis Ritchie",
+  "Ron Rivest": "accepted:Ron Rivest",
+  "Thompson": "accepted:Ken Thompson",
+  "Tim Berners-Lee": "accepted:Tim Berners-Lee",
+  "Tony Hoare": "accepted:Tony Hoare",
+  "Vint Cerf": "accepted:Vint Cerf",
+  "Whitfield Diffie": "accepted:Whitfield Diffie",
+  "Yann LeCun": "accepted:Yann LeCun",
+  "Yoshua Bengio": "accepted:Yoshua Bengio"
+ },
+ "origin": {
+  "Adi Shamir": [
+   "prior"
+  ],
+  "Barbara Liskov": [
+   "prior"
+  ],
+  "Berners-Lee": [
+   "prior"
+  ],
+  "Bob Kahn": [
+   "prior"
+  ],
+  "Butler Lampson": [
+   "prior"
+  ],
+  "Cerf": [
+   "prior"
+  ],
+  "Dennis Ritchie": [
+   "prior"
+  ],
+  "Dijkstra": [
+   "prior"
+  ],
+  "Don Knuth": [
+   "prior"
+  ],
+  "Donald Knuth": [
+   "prior"
+  ],
+  "Edgar Codd": [
+   "prior"
+  ],
+  "Edsger Dijkstra": [
+   "prior"
+  ],
+  "Fred Brooks": [
+   "prior"
+  ],
+  "Geoffrey Hinton": [
+   "prior"
+  ],
+  "Hoare": [
+   "prior"
+  ],
+  "John Backus": [
+   "prior"
+  ],
+  "John McCarthy": [
+   "prior"
+  ],
+  "Judea Pearl": [
+   "prior"
+  ],
+  "Ken Thompson": [
+   "prior"
+  ],
+  "Knuth": [
+   "prior"
+  ],
+  "Lamport": [
+   "prior"
+  ],
+  "Lampson": [
+   "prior"
+  ],
+  "Leonard Adleman": [
+   "prior"
+  ],
+  "Leslie Lamport": [
+   "prior"
+  ],
+  "Liskov": [
+   "prior"
+  ],
+  "Martin Hellman": [
+   "prior"
+  ],
+  "Marvin Minsky": [
+   "prior"
+  ],
+  "Niklaus Wirth": [
+   "prior"
+  ],
+  "Ritchie": [
+   "prior"
+  ],
+  "Ron Rivest": [
+   "prior"
+  ],
+  "Thompson": [
+   "prior"
+  ],
+  "Tim Berners-Lee": [
+   "prior"
+  ],
+  "Tony Hoare": [
+   "prior"
+  ],
+  "Vint Cerf": [
+   "prior"
+  ],
+  "Whitfield Diffie": [
+   "prior"
+  ],
+  "Yann LeCun": [
+   "prior"
+  ],
+  "Yoshua Bengio": [
+   "prior"
+  ],
+  "Alan Turing": [
+   "haiku",
+   "gemini"
+  ],
+  "Alan Turing Award": [
+   "haiku"
+  ],
+  "Alfred Aho / Jeffrey Ullman": [
+   "obvious-rejected"
+  ],
+  "Allen Newell / Herbert A. Simon": [
+   "obvious-rejected"
+  ],
+  "Dennis Ritchie / Ken Thompson": [
+   "obvious-rejected"
+  ],
+  "Grace Hopper": [
+   "gemini"
+  ],
+  "Leonard Adleman / Ron Rivest / Adi Shamir": [
+   "obvious-rejected"
+  ],
+  "Turing": [
+   "haiku"
+  ],
+  "Vint Cerf and Bob Kahn": [
+   "obvious-rejected"
+  ],
+  "Yoshua Bengio / Geoffrey Hinton / Yann LeCun": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Alfred Aho / Jeffrey Ullman",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "Allen Newell / Herbert A. Simon",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "Dennis Ritchie / Ken Thompson",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "Leonard Adleman / Ron Rivest / Adi Shamir",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "Yoshua Bengio / Geoffrey Hinton / Yann LeCun",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "Alan Turing",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Alan Turing himself. He is the namesake and never won the award.",
+   "jev": 0.58,
+   "cost": 2
+  },
+  {
+   "guess": "Alan Turing Award",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the award, its lecture or ceremony",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Grace Hopper",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Famous non-recipients: Gödel, Church, von Neumann, Shannon, Hopper.",
+   "jev": 1.4,
+   "cost": 1
+  },
+  {
+   "guess": "Turing",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Alan Turing himself. He is the namesake and never won the award.",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "Vint Cerf and Bob Kahn",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Joint winners each count as a separate answer.",
+   "jev": 1.55,
+   "cost": 0
+  }
+ ]
+}

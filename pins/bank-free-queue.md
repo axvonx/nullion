@@ -34,4 +34,8 @@ modifying the bank. In order:
    approved category gets its known-name refusals (GitHub #10, 2aaaabed). Until then, rerun it by hand after
    approvals; a category without a list just has no refusals.
 
+8. **`video-game-console-1990s`:** a console counts if it launched in some major market during the 1990s (owner,
+   2026-12-08: "(2) yes"), so the Genesis/Mega Drive (Europe 1990) and Game Boy (Europe 1990) count. Write it as a
+   ruling in the card and say it in the subtitle (align Phase 0 had them misaligned).
+
 `proof-system` needs no item: its reword is `REVIEW-prompts.md` item 5, waiting for the owner's tick.

@@ -1,0 +1,468 @@
+{
+ "id": "cryptographic-hardness-assumption",
+ "prompt": "Name a cryptographic hardness assumption",
+ "subtitle": "A hard problem a proof relies on, not P≠NP or one-way functions",
+ "has_spec": true,
+ "probes": 46,
+ "accepted": {
+  "CDH": "accepted:Diffie-Hellman problem",
+  "CVP": "accepted:closest vector problem",
+  "DDH": "accepted:decisional Diffie-Hellman",
+  "DLP": "accepted:discrete logarithm",
+  "Diffie-Hellman": "accepted:Diffie-Hellman problem",
+  "ECDLP": "accepted:ECDLP",
+  "LWE": "accepted:learning with errors",
+  "Learning parity with noise": "accepted:learning parity with noise",
+  "NTRU": "accepted:NTRU",
+  "RSA": "accepted:RSA problem",
+  "RSA assumption": "accepted:RSA problem",
+  "RSA problem": "accepted:RSA problem",
+  "SIS": "accepted:short integer solution",
+  "SVP": "accepted:shortest vector problem",
+  "bilinear Diffie-Hellman": "accepted:bilinear Diffie-Hellman",
+  "closest vector problem": "accepted:closest vector problem",
+  "computational Diffie-Hellman": "accepted:Diffie-Hellman problem",
+  "decisional Diffie-Hellman": "accepted:decisional Diffie-Hellman",
+  "discrete log": "accepted:discrete logarithm",
+  "discrete logarithm": "accepted:discrete logarithm",
+  "elliptic curve discrete log": "accepted:ECDLP",
+  "factoring": "accepted:integer factorization",
+  "integer factorization": "accepted:integer factorization",
+  "learning with errors": "accepted:learning with errors",
+  "module-LWE": "accepted:module learning with errors",
+  "q-SDH": "accepted:q-strong Diffie-Hellman",
+  "quadratic residuosity": "accepted:quadratic residuosity problem",
+  "ring-LWE": "accepted:ring-LWE",
+  "short integer solution": "accepted:short integer solution",
+  "shortest vector problem": "accepted:shortest vector problem",
+  "subset sum": "accepted:subset sum problem",
+  "syndrome decoding": "accepted:syndrome decoding problem"
+ },
+ "origin": {
+  "CDH": [
+   "prior"
+  ],
+  "CVP": [
+   "prior"
+  ],
+  "DDH": [
+   "prior"
+  ],
+  "DLP": [
+   "prior"
+  ],
+  "Diffie-Hellman": [
+   "prior"
+  ],
+  "ECDLP": [
+   "prior"
+  ],
+  "LWE": [
+   "prior"
+  ],
+  "Learning parity with noise": [
+   "prior"
+  ],
+  "NTRU": [
+   "prior"
+  ],
+  "RSA": [
+   "prior"
+  ],
+  "RSA assumption": [
+   "prior"
+  ],
+  "RSA problem": [
+   "prior"
+  ],
+  "SIS": [
+   "prior"
+  ],
+  "SVP": [
+   "prior"
+  ],
+  "bilinear Diffie-Hellman": [
+   "prior"
+  ],
+  "closest vector problem": [
+   "prior"
+  ],
+  "computational Diffie-Hellman": [
+   "prior"
+  ],
+  "decisional Diffie-Hellman": [
+   "prior"
+  ],
+  "discrete log": [
+   "prior"
+  ],
+  "discrete logarithm": [
+   "prior"
+  ],
+  "elliptic curve discrete log": [
+   "prior"
+  ],
+  "factoring": [
+   "prior"
+  ],
+  "integer factorization": [
+   "prior"
+  ],
+  "learning with errors": [
+   "prior"
+  ],
+  "module-LWE": [
+   "prior"
+  ],
+  "q-SDH": [
+   "prior"
+  ],
+  "quadratic residuosity": [
+   "prior"
+  ],
+  "ring-LWE": [
+   "prior"
+  ],
+  "short integer solution": [
+   "prior"
+  ],
+  "shortest vector problem": [
+   "prior"
+  ],
+  "subset sum": [
+   "prior"
+  ],
+  "syndrome decoding": [
+   "prior"
+  ],
+  "AES security": [
+   "haiku"
+  ],
+  "P vs NP": [
+   "haiku"
+  ],
+  "SHA-256 collision": [
+   "haiku"
+  ],
+  "collision resistance": [
+   "haiku"
+  ],
+  "hash preimage": [
+   "haiku"
+  ],
+  "knapsack": [
+   "gemini"
+  ],
+  "knapsack problem": [
+   "haiku"
+  ],
+  "lattice problems": [
+   "haiku"
+  ],
+  "one-way function": [
+   "gemini"
+  ],
+  "one-way functions": [
+   "haiku"
+  ],
+  "pairing-based assumptions": [
+   "haiku"
+  ],
+  "quantum resistance": [
+   "haiku"
+  ],
+  "random oracle model": [
+   "haiku"
+  ],
+  "trapdoor function": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "AES security",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Scheme, protocol, or product names on their own (RSA cryptosystem, Kyber, ECDSA, AES",
+   "jev": 0.99,
+   "cost": 1
+  },
+  {
+   "guess": "P vs NP",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "that a cryptographic construction's security proof or documentation relies on",
+   "jev": 0.01,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "generic phrases with no name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "SHA-256 collision",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Security goals and notions (IND-CPA, forward secrecy, zero-knowledge, collision resistance as a goal",
+   "jev": 1.01,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Named parameter sets, key sizes, and curves"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "collision resistance",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "collision resistance as a goal",
+   "jev": 1.63,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "collision resistance as a goal"
+   ]
+  },
+  {
+   "guess": "hash preimage",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "generic phrases with no name",
+   "jev": 0.84,
+   "cost": 1
+  },
+  {
+   "guess": "knapsack",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "knapsack and subset-sum: subset sum",
+   "jev": 1.7,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "subset sum, Merkle–Hellman knapsack (broken)"
+   ]
+  },
+  {
+   "guess": "knapsack problem",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "knapsack and subset-sum: subset sum",
+   "jev": 1.55,
+   "cost": 1
+  },
+  {
+   "guess": "lattice problems",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "lattice: shortest vector problem (SVP)",
+   "jev": 1.65,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "generic phrases with no name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "one-way function",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mathematical objects that are not assumptions",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "one-way functions",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mathematical objects that are not assumptions",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "pairing-based assumptions",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "pairing-based: bilinear DH (BDH)",
+   "jev": 1.11,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "generic phrases with no name"
+   ]
+  },
+  {
+   "guess": "quantum resistance",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Security goals and notions",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "random oracle model",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Idealised models (random oracle model",
+   "jev": 0.34,
+   "cost": 1
+  },
+  {
+   "guess": "trapdoor function",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mathematical objects that are not assumptions",
+   "jev": 0.57,
+   "cost": 1
+  }
+ ]
+}

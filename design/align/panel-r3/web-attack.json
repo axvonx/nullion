@@ -1,0 +1,567 @@
+{
+ "id": "web-attack",
+ "prompt": "Name a web attack",
+ "subtitle": "Specific to web apps or HTTP, not general ones like DDoS or phishing",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "CSRF": "accepted:cross-site request forgery",
+  "SQL injection": "accepted:SQL injection",
+  "SQLi": "accepted:SQL injection",
+  "SSRF": "accepted:server-side request forgery",
+  "XSS": "accepted:cross-site scripting",
+  "XXE": "accepted:XML external entity injection",
+  "clickjacking": "accepted:clickjacking",
+  "command injection": "accepted:command injection",
+  "credential stuffing": "accepted:credential stuffing",
+  "cross-site request forgery": "accepted:cross-site request forgery",
+  "cross-site scripting": "accepted:cross-site scripting",
+  "directory traversal": "accepted:path traversal",
+  "drive-by download": "accepted:Drive-by download",
+  "path traversal": "accepted:path traversal",
+  "server-side request forgery": "accepted:server-side request forgery",
+  "session hijacking": "accepted:session hijacking"
+ },
+ "origin": {
+  "CSRF": [
+   "prior"
+  ],
+  "SQL injection": [
+   "prior"
+  ],
+  "SQLi": [
+   "prior"
+  ],
+  "SSRF": [
+   "prior"
+  ],
+  "XSS": [
+   "prior"
+  ],
+  "XXE": [
+   "prior"
+  ],
+  "clickjacking": [
+   "prior"
+  ],
+  "command injection": [
+   "prior"
+  ],
+  "credential stuffing": [
+   "prior"
+  ],
+  "cross-site request forgery": [
+   "prior"
+  ],
+  "cross-site scripting": [
+   "prior"
+  ],
+  "directory traversal": [
+   "prior"
+  ],
+  "drive-by download": [
+   "prior"
+  ],
+  "path traversal": [
+   "prior"
+  ],
+  "server-side request forgery": [
+   "prior"
+  ],
+  "session hijacking": [
+   "prior"
+  ],
+  "Brute force attack": [
+   "obvious-rejected"
+  ],
+  "DDoS": [
+   "haiku",
+   "gemini",
+   "playtest"
+  ],
+  "DNS spoofing": [
+   "haiku",
+   "gemini"
+  ],
+  "Denial of Service": [
+   "obvious-rejected"
+  ],
+  "DoS": [
+   "haiku",
+   "gemini"
+  ],
+  "Injection": [
+   "obvious-rejected"
+  ],
+  "Log4Shell": [
+   "obvious-rejected"
+  ],
+  "MITM": [
+   "haiku",
+   "gemini"
+  ],
+  "RCE": [
+   "gemini"
+  ],
+  "Shellshock": [
+   "obvious-rejected"
+  ],
+  "brute force": [
+   "haiku",
+   "gemini"
+  ],
+  "buffer overflow": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "malware": [
+   "haiku"
+  ],
+  "man-in-the-middle": [
+   "haiku",
+   "gemini"
+  ],
+  "phishing": [
+   "haiku",
+   "gemini"
+  ],
+  "prompt injection": [
+   "playtest",
+   "obvious-rejected"
+  ],
+  "ransomware": [
+   "haiku"
+  ],
+  "remote code execution": [
+   "gemini"
+  ],
+  "watering hole": [
+   "haiku"
+  ],
+  "zero-day": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Brute force attack",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "brute force",
+   "jev": 0.64,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic attacks that are not web-specific (buffer overflow, man-in-the-middle, brute force, ransomware)"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "DDoS",
+   "from": [
+    "haiku",
+    "gemini",
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic attacks that are not web-specific",
+   "jev": 0.02,
+   "cost": 3
+  },
+  {
+   "guess": "DNS spoofing",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic attacks that are not web-specific",
+   "jev": 0.17,
+   "cost": 2
+  },
+  {
+   "guess": "Denial of Service",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic attacks that are not web-specific",
+   "jev": 0.06,
+   "cost": 0
+  },
+  {
+   "guess": "DoS",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic attacks that are not web-specific",
+   "jev": 0.11,
+   "cost": 2
+  },
+  {
+   "guess": "Injection",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Kinds that OWASP, PortSwigger, CWE or an RFC name",
+   "jev": 1.65,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named attack classes and their named variants"
+   ]
+  },
+  {
+   "guess": "Log4Shell",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Named bugs and CVEs",
+   "jev": 0.8,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Named bugs and CVEs (Heartbleed, Log4Shell, Shellshock)"
+   ]
+  },
+  {
+   "guess": "MITM",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "man-in-the-middle",
+   "jev": 0.45,
+   "cost": 2
+  },
+  {
+   "guess": "RCE",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic attacks that are not web-specific",
+   "jev": 0.9,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic attacks that are not web-specific"
+   ]
+  },
+  {
+   "guess": "Shellshock",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Named bugs and CVEs",
+   "jev": 1.12,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Named bugs and CVEs (Heartbleed, Log4Shell, Shellshock)"
+   ]
+  },
+  {
+   "guess": "brute force",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "brute force",
+   "jev": 0.63,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic attacks that are not web-specific (buffer overflow, man-in-the-middle, brute force, ransomware)"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "buffer overflow",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "buffer overflow",
+   "jev": 0.49,
+   "cost": 2
+  },
+  {
+   "guess": "malware",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic attacks that are not web-specific",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "man-in-the-middle",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "man-in-the-middle",
+   "jev": 0.38,
+   "cost": 2
+  },
+  {
+   "guess": "phishing",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Phishing and other social engineering",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "prompt injection",
+   "from": [
+    "playtest",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Kinds that OWASP, PortSwigger, CWE or an RFC name",
+   "jev": 0.72,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named attack classes and their named variants"
+   ]
+  },
+  {
+   "guess": "ransomware",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "ransomware",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "remote code execution",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic attacks that are not web-specific",
+   "jev": 0.67,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic attacks that are not web-specific"
+   ]
+  },
+  {
+   "guess": "watering hole",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "the user between them",
+   "jev": 0.84,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Phishing and other social engineering: an attack on people, not on the web"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "zero-day",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "a single vulnerability, not a kind of attack",
+   "jev": 0.24,
+   "cost": 1
+  }
+ ]
+}

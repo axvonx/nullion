@@ -1,0 +1,297 @@
+{
+ "id": "operating-system",
+ "prompt": "Name an operating system",
+ "subtitle": "The OS family or kernel, not a specific release",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Android": "accepted:Android",
+  "Arch": "accepted:Arch Linux",
+  "BlackBerry OS": "accepted:BlackBerry OS",
+  "Chrome OS": "accepted:ChromeOS",
+  "ChromeOS": "accepted:ChromeOS",
+  "DOS": "accepted:MS-DOS",
+  "Debian": "accepted:Debian GNU/Hurd",
+  "Fedora": "accepted:Russian Fedora Remix",
+  "FreeBSD": "accepted:FreeBSD",
+  "Haiku": "accepted:Haiku",
+  "Kali": "accepted:Kali Linux",
+  "Kali Linux": "accepted:Kali Linux",
+  "Linux": "accepted:Linux",
+  "Linux Mint": "accepted:Linux Mint",
+  "MS-DOS": "accepted:MS-DOS",
+  "Mac": "accepted:macOS",
+  "Mint": "accepted:MiNT",
+  "OS X": "accepted:macOS",
+  "Raspberry Pi OS": "accepted:Raspberry Pi OS",
+  "Solaris": "accepted:Solaris",
+  "Symbian": "accepted:Symbian",
+  "TempleOS": "accepted:TempleOS",
+  "Ubuntu": "accepted:Ubuntu",
+  "Unix": "accepted:Unix",
+  "Win 11": "accepted:Windows 11",
+  "Windows": "accepted:Windows",
+  "Windows 10": "accepted:Windows 10",
+  "Windows 11": "accepted:Windows 11",
+  "Windows 7": "accepted:Windows 7",
+  "Windows XP": "accepted:Windows XP",
+  "iOS": "accepted:iOS",
+  "macOS": "accepted:macOS"
+ },
+ "origin": {
+  "Windows": [
+   "haiku",
+   "gemini"
+  ],
+  "Windows 10": [
+   "haiku",
+   "gemini"
+  ],
+  "Windows 11": [
+   "haiku",
+   "gemini"
+  ],
+  "Win10": [
+   "haiku"
+  ],
+  "Win 11": [
+   "haiku"
+  ],
+  "Linux": [
+   "haiku",
+   "gemini"
+  ],
+  "Ubuntu": [
+   "haiku",
+   "gemini"
+  ],
+  "Mac": [
+   "haiku"
+  ],
+  "macOS": [
+   "haiku",
+   "gemini"
+  ],
+  "iOS": [
+   "haiku",
+   "gemini"
+  ],
+  "Android": [
+   "haiku",
+   "gemini"
+  ],
+  "Debian": [
+   "haiku",
+   "gemini"
+  ],
+  "Fedora": [
+   "haiku",
+   "gemini"
+  ],
+  "Arch": [
+   "haiku",
+   "gemini"
+  ],
+  "Mint": [
+   "haiku",
+   "gemini"
+  ],
+  "Chrome OS": [
+   "haiku"
+  ],
+  "Windows XP": [
+   "haiku",
+   "gemini"
+  ],
+  "DOS": [
+   "haiku",
+   "gemini"
+  ],
+  "MS-DOS": [
+   "haiku",
+   "gemini"
+  ],
+  "FreeBSD": [
+   "haiku",
+   "gemini"
+  ],
+  "Unix": [
+   "haiku",
+   "gemini"
+  ],
+  "Solaris": [
+   "haiku",
+   "gemini"
+  ],
+  "Kali": [
+   "haiku"
+  ],
+  "Red Hat": [
+   "haiku",
+   "gemini"
+  ],
+  "OS X": [
+   "haiku"
+  ],
+  "Windows 7": [
+   "haiku"
+  ],
+  "Raspberry Pi OS": [
+   "haiku"
+  ],
+  "Linux Mint": [
+   "haiku"
+  ],
+  "ChromeOS": [
+   "gemini"
+  ],
+  "Kali Linux": [
+   "gemini"
+  ],
+  "Symbian": [
+   "gemini"
+  ],
+  "BlackBerry OS": [
+   "gemini"
+  ],
+  "TempleOS": [
+   "gemini"
+  ],
+  "Haiku": [
+   "gemini"
+  ],
+  "atlas": [
+   "playtest"
+  ],
+  "beis": [
+   "playtest"
+  ],
+  "4.2BSD": [
+   "obvious-rejected"
+  ],
+  "Embedded Linux": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "4.2BSD",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "name the family, not the release",
+   "jev": 0.62,
+   "cost": 0
+  },
+  {
+   "guess": "Embedded Linux",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named by its product or project name as people say it",
+   "jev": 1.34,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "name the family, not the release"
+   ]
+  },
+  {
+   "guess": "Red Hat",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual distributions and builds",
+   "jev": 0.94,
+   "cost": 2
+  },
+  {
+   "guess": "Win10",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "name the family, not the release",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "atlas",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Atlas Supervisor",
+   "jev": 0.63,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Atlas Supervisor"
+   ]
+  },
+  {
+   "guess": "beis",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "An operating system or OS kernel",
+   "jev": 0.53,
+   "cost": 1
+  }
+ ]
+}

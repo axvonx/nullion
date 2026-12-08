@@ -1,0 +1,318 @@
+{
+ "id": "language-designer",
+ "prompt": "Name a programming language designer",
+ "subtitle": "Who designed the language, not who only implemented it",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "Alan Kay": "accepted:Alan Kay",
+  "Anders Hejlsberg": "accepted:Anders Hejlsberg",
+  "Bjarne": "accepted:Bjarne Stroustrup",
+  "Bjarne Stroustrup": "accepted:Bjarne Stroustrup",
+  "Brendan Eich": "accepted:Brendan Eich",
+  "Chris Lattner": "accepted:Chris Lattner",
+  "Dennis Ritchie": "accepted:Dennis Ritchie",
+  "Dennis Ritchie C": "corrected:Dennis Ritchie",
+  "Eich": "accepted:Brendan Eich",
+  "Gosling": "accepted:James Gosling",
+  "Grace Hopper": "accepted:Grace Hopper",
+  "Graydon Hoare": "accepted:Graydon Hoare",
+  "Guido": "accepted:Guido van Rossum",
+  "Guido van Rossum": "accepted:Guido van Rossum",
+  "Hejlsberg": "accepted:Anders Hejlsberg",
+  "James Gosling": "accepted:James Gosling",
+  "Jean Ichbiah": "accepted:Jean Ichbiah",
+  "Joe Armstrong": "accepted:Joe Armstrong",
+  "John Backus": "accepted:John Backus",
+  "John McCarthy": "accepted:John McCarthy",
+  "Ken Thompson": "accepted:Ken Thompson",
+  "Larry Wall": "accepted:Larry Wall",
+  "Martin Odersky": "accepted:Martin Odersky",
+  "Matz": "accepted:Yukihiro Matsumoto",
+  "Niklaus Wirth": "accepted:Niklaus Wirth",
+  "Rasmus Lerdorf": "accepted:Rasmus Lerdorf",
+  "Rich Hickey": "accepted:Rich Hickey",
+  "Ritchie": "accepted:Dennis Ritchie",
+  "Rob Pike": "accepted:Rob Pike",
+  "Roberto Ierusalimschy": "accepted:Roberto Ierusalimschy",
+  "Stroustrup": "accepted:Bjarne Stroustrup",
+  "Van Rossum": "accepted:Guido van Rossum",
+  "Wirth": "accepted:Niklaus Wirth",
+  "Yukihiro Matsumoto": "accepted:Yukihiro Matsumoto"
+ },
+ "origin": {
+  "Guido van Rossum": [
+   "haiku",
+   "gemini"
+  ],
+  "Guido": [
+   "haiku",
+   "gemini"
+  ],
+  "Van Rossum": [
+   "haiku"
+  ],
+  "Bjarne Stroustrup": [
+   "haiku",
+   "gemini"
+  ],
+  "Stroustrup": [
+   "haiku"
+  ],
+  "Dennis Ritchie": [
+   "haiku",
+   "gemini"
+  ],
+  "Ritchie": [
+   "haiku"
+  ],
+  "Ken Thompson": [
+   "haiku",
+   "gemini"
+  ],
+  "James Gosling": [
+   "haiku",
+   "gemini"
+  ],
+  "Gosling": [
+   "haiku"
+  ],
+  "Larry Wall": [
+   "haiku",
+   "gemini"
+  ],
+  "Yukihiro Matsumoto": [
+   "haiku",
+   "gemini"
+  ],
+  "Matz": [
+   "haiku",
+   "gemini"
+  ],
+  "Brendan Eich": [
+   "haiku",
+   "gemini"
+  ],
+  "Eich": [
+   "haiku"
+  ],
+  "Rich Hickey": [
+   "haiku",
+   "gemini"
+  ],
+  "Anders Hejlsberg": [
+   "haiku",
+   "gemini"
+  ],
+  "Hejlsberg": [
+   "haiku"
+  ],
+  "Niklaus Wirth": [
+   "haiku",
+   "gemini"
+  ],
+  "Wirth": [
+   "haiku"
+  ],
+  "John McCarthy": [
+   "haiku",
+   "gemini"
+  ],
+  "Alan Kay": [
+   "haiku",
+   "gemini"
+  ],
+  "Bjarne": [
+   "haiku"
+  ],
+  "Dennis Ritchie C": [
+   "haiku"
+  ],
+  "Guido van Rossum Python": [
+   "haiku"
+  ],
+  "Graydon Hoare": [
+   "haiku",
+   "gemini"
+  ],
+  "Grace Hopper": [
+   "gemini"
+  ],
+  "Joe Armstrong": [
+   "gemini"
+  ],
+  "Rob Pike": [
+   "gemini"
+  ],
+  "Martin Odersky": [
+   "gemini"
+  ],
+  "Rasmus Lerdorf": [
+   "gemini"
+  ],
+  "Chris Lattner": [
+   "gemini"
+  ],
+  "Roberto Ierusalimschy": [
+   "gemini"
+  ],
+  "John Backus": [
+   "gemini"
+  ],
+  "Jean Ichbiah": [
+   "gemini"
+  ],
+  "IBM": [
+   "obvious-rejected"
+  ],
+  "JetBrains": [
+   "obvious-rejected"
+  ],
+  "COBOL": [
+   "obvious-rejected"
+  ],
+  "Google": [
+   "obvious-rejected"
+  ],
+  "Microsoft": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "COBOL",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "in"
+   ],
+   "clause": "Language names, paradigms or books",
+   "jev": 0.06,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Language names, paradigms or books (Python, \"object-oriented\", K&R) given instead of a person"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Google",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.1,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "companies or products (Sun Microsystems, Mozilla, JetBrains)"
+   ]
+  },
+  {
+   "guess": "Guido van Rossum Python",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the designer by name (Guido van Rossum)",
+   "jev": 1.93,
+   "cost": 1,
+   "form_of": "Guido van Rossum"
+  },
+  {
+   "guess": "IBM",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.17,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "companies or products (Sun Microsystems, Mozilla, JetBrains)"
+   ]
+  },
+  {
+   "guess": "JetBrains",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.15,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "companies or products (Sun Microsystems, Mozilla, JetBrains)"
+   ]
+  },
+  {
+   "guess": "Microsoft",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.1,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "companies or products (Sun Microsystems, Mozilla, JetBrains)"
+   ]
+  }
+ ]
+}

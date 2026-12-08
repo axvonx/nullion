@@ -1,0 +1,487 @@
+{
+ "id": "frontend-ui-library",
+ "prompt": "Name a front-end UI library",
+ "subtitle": "Browser JavaScript only; not desktop, mobile or game toolkits",
+ "has_spec": true,
+ "probes": 51,
+ "accepted": {
+  "Alpine.js": "accepted:Alpine.js",
+  "Angular": "accepted:AngularJS",
+  "AngularJS": "accepted:AngularJS",
+  "Ant Design": "accepted:Ant Design",
+  "Backbone": "accepted:Backbone",
+  "Bootstrap": "accepted:Bootstrap",
+  "Bulma": "accepted:Bulma",
+  "Chakra UI": "accepted:Chakra UI",
+  "Dojo": "accepted:Dojo Toolkit",
+  "Ember": "accepted:Ember",
+  "Ext JS": "accepted:ExtJS",
+  "Foundation": "accepted:Foundation",
+  "Knockout": "accepted:Knockout",
+  "Lit": "accepted:Lit",
+  "MUI": "accepted:Material UI",
+  "Material UI": "accepted:Material UI",
+  "Mithril": "accepted:Mithril",
+  "Next.js": "accepted:Next.js",
+  "Polymer": "accepted:Polymer",
+  "Preact": "accepted:Preact",
+  "Radix UI": "accepted:Radix UI",
+  "React": "accepted:React",
+  "React.js": "accepted:React",
+  "ReactJS": "accepted:React",
+  "Redux": "accepted:Redux",
+  "Remix": "accepted:Remix",
+  "Semantic UI": "accepted:Semantic UI",
+  "Solid": "accepted:SolidJS",
+  "SolidJS": "accepted:SolidJS",
+  "Stimulus": "accepted:Stimulus",
+  "Svelte": "accepted:Svelte",
+  "Tailwind": "accepted:Tailwind CSS",
+  "Vue": "accepted:Vue",
+  "Vue.js": "accepted:Vue",
+  "jQuery": "accepted:jQuery",
+  "shadcn/ui": "accepted:shadcn/ui"
+ },
+ "origin": {
+  "React": [
+   "haiku",
+   "gemini"
+  ],
+  "ReactJS": [
+   "haiku"
+  ],
+  "React.js": [
+   "haiku"
+  ],
+  "Vue": [
+   "haiku",
+   "gemini"
+  ],
+  "Vue.js": [
+   "haiku"
+  ],
+  "Angular": [
+   "haiku",
+   "gemini"
+  ],
+  "AngularJS": [
+   "haiku"
+  ],
+  "Svelte": [
+   "haiku",
+   "gemini"
+  ],
+  "Ember": [
+   "haiku",
+   "gemini"
+  ],
+  "Backbone": [
+   "haiku",
+   "gemini"
+  ],
+  "jQuery": [
+   "haiku",
+   "gemini"
+  ],
+  "Preact": [
+   "haiku",
+   "gemini"
+  ],
+  "Solid": [
+   "haiku"
+  ],
+  "SolidJS": [
+   "haiku",
+   "gemini"
+  ],
+  "Alpine.js": [
+   "haiku",
+   "gemini"
+  ],
+  "Lit": [
+   "haiku",
+   "gemini"
+  ],
+  "Mithril": [
+   "haiku"
+  ],
+  "Knockout": [
+   "haiku"
+  ],
+  "Dojo": [
+   "haiku"
+  ],
+  "Polymer": [
+   "haiku"
+  ],
+  "Stimulus": [
+   "haiku"
+  ],
+  "Next.js": [
+   "haiku",
+   "gemini"
+  ],
+  "Bootstrap": [
+   "haiku",
+   "gemini"
+  ],
+  "Tailwind": [
+   "haiku",
+   "gemini"
+  ],
+  "Material UI": [
+   "haiku",
+   "gemini"
+  ],
+  "Redux": [
+   "haiku"
+  ],
+  "MUI": [
+   "gemini"
+  ],
+  "Ant Design": [
+   "gemini"
+  ],
+  "Chakra UI": [
+   "gemini"
+  ],
+  "Remix": [
+   "gemini"
+  ],
+  "Radix UI": [
+   "gemini"
+  ],
+  "shadcn/ui": [
+   "gemini"
+  ],
+  "Semantic UI": [
+   "gemini"
+  ],
+  "Foundation": [
+   "gemini"
+  ],
+  "Bulma": [
+   "gemini"
+  ],
+  "Ext JS": [
+   "gemini"
+  ],
+  "3js": [
+   "playtest"
+  ],
+  "bango": [
+   "playtest"
+  ],
+  "bingo": [
+   "playtest"
+  ],
+  "booom": [
+   "playtest"
+  ],
+  "goof": [
+   "playtest"
+  ],
+  "npm": [
+   "playtest"
+  ],
+  "obs": [
+   "playtest"
+  ],
+  "opbs": [
+   "playtest"
+  ],
+  "rep": [
+   "playtest"
+  ],
+  "rip": [
+   "playtest"
+  ],
+  "threejs": [
+   "playtest"
+  ],
+  "vite": [
+   "playtest"
+  ],
+  "zig": [
+   "playtest"
+  ],
+  "zog": [
+   "playtest"
+  ],
+  "zola": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "3js",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to build interfaces",
+   "jev": 0.65,
+   "cost": 1
+  },
+  {
+   "guess": "bango",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "bingo",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "booom",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "goof",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.81,
+   "cost": 1
+  },
+  {
+   "guess": "npm",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Config files, build tools, and bundlers",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "obs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.82,
+   "cost": 1
+  },
+  {
+   "guess": "opbs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.56,
+   "cost": 1
+  },
+  {
+   "guess": "rep",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.96,
+   "cost": 1
+  },
+  {
+   "guess": "rip",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.48,
+   "cost": 1
+  },
+  {
+   "guess": "threejs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to build interfaces",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "vite",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Config files, build tools, and bundlers",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "zig",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Language or runtime names",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "zog",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "zola",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named JavaScript, TypeScript, or browser framework, library",
+   "jev": 0.21,
+   "cost": 1
+  }
+ ]
+}

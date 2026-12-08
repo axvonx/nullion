@@ -1,0 +1,399 @@
+{
+ "id": "database",
+ "prompt": "Name a database",
+ "subtitle": "A database system, not a debugger, query language or tool",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "Access": "accepted:Microsoft Access",
+  "Cassandra": "accepted:Apache Cassandra",
+  "ClickHouse": "accepted:ClickHouse",
+  "CockroachDB": "accepted:CockroachDB",
+  "CouchDB": "accepted:CouchDB",
+  "Db2": "accepted:IBM Db2",
+  "DuckDB": "accepted:DuckDB",
+  "DynamoDB": "accepted:Amazon DynamoDB",
+  "Elasticsearch": "accepted:Elasticsearch",
+  "Excel": "accepted:Microsoft Excel",
+  "Firestore": "accepted:Firestore",
+  "InfluxDB": "accepted:InfluxDB",
+  "MSSQL": "accepted:Microsoft SQL Server",
+  "MariaDB": "accepted:MariaDB",
+  "Microsoft Access": "accepted:Microsoft Access",
+  "Mongo": "accepted:MongoDB",
+  "MongoDB": "accepted:MongoDB",
+  "MySQL": "accepted:MySQL",
+  "Neo4j": "accepted:Neo4j",
+  "Oracle": "accepted:Oracle Database",
+  "PostgreSQL": "accepted:PostgreSQL",
+  "Postgres": "accepted:PostgreSQL",
+  "Redis": "accepted:Redis",
+  "SQL Server": "accepted:Microsoft SQL Server",
+  "SQLite": "accepted:SQLite",
+  "Snowflake": "accepted:Snowflake",
+  "Supabase": "accepted:Supabase",
+  "Sybase": "accepted:Sybase"
+ },
+ "origin": {
+  "MySQL": [
+   "haiku",
+   "gemini"
+  ],
+  "Postgres": [
+   "haiku",
+   "gemini"
+  ],
+  "PostgreSQL": [
+   "haiku",
+   "gemini"
+  ],
+  "SQL": [
+   "haiku"
+  ],
+  "SQLite": [
+   "haiku",
+   "gemini"
+  ],
+  "MongoDB": [
+   "haiku",
+   "gemini"
+  ],
+  "Mongo": [
+   "haiku"
+  ],
+  "Oracle": [
+   "haiku",
+   "gemini"
+  ],
+  "Access": [
+   "haiku"
+  ],
+  "MariaDB": [
+   "haiku",
+   "gemini"
+  ],
+  "Redis": [
+   "haiku",
+   "gemini"
+  ],
+  "Excel": [
+   "haiku"
+  ],
+  "DynamoDB": [
+   "haiku",
+   "gemini"
+  ],
+  "Firebase": [
+   "haiku",
+   "gemini"
+  ],
+  "Cassandra": [
+   "haiku",
+   "gemini"
+  ],
+  "Neo4j": [
+   "haiku",
+   "gemini"
+  ],
+  "Elasticsearch": [
+   "haiku",
+   "gemini"
+  ],
+  "Snowflake": [
+   "haiku",
+   "gemini"
+  ],
+  "Db2": [
+   "haiku",
+   "gemini"
+  ],
+  "SQL Server": [
+   "haiku",
+   "gemini"
+  ],
+  "Google Sheets": [
+   "haiku"
+  ],
+  "Sybase": [
+   "haiku"
+  ],
+  "MSSQL": [
+   "gemini"
+  ],
+  "Firestore": [
+   "gemini"
+  ],
+  "CockroachDB": [
+   "gemini"
+  ],
+  "DuckDB": [
+   "gemini"
+  ],
+  "ClickHouse": [
+   "gemini"
+  ],
+  "CouchDB": [
+   "gemini"
+  ],
+  "InfluxDB": [
+   "gemini"
+  ],
+  "Supabase": [
+   "gemini"
+  ],
+  "Microsoft Access": [
+   "gemini"
+  ],
+  "gdb": [
+   "playtest"
+  ],
+  "pdb": [
+   "playtest"
+  ],
+  "apache": [
+   "playtest"
+  ],
+  "edb": [
+   "playtest"
+  ],
+  "g": [
+   "playtest"
+  ],
+  "mdb": [
+   "playtest"
+  ],
+  "qdb": [
+   "playtest"
+  ],
+  "wdb": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Firebase",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Hosted or cloud database services sold under their own product name",
+   "jev": 1.66,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Hosted or cloud database services sold under their own product name"
+   ]
+  },
+  {
+   "guess": "Google Sheets",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "desktop and spreadsheet data tools",
+   "jev": 0.71,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "desktop and spreadsheet data tools"
+   ]
+  },
+  {
+   "guess": "SQL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query languages and data models",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "apache",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "edb",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.53,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Named DBMS products, current or historical"
+   ]
+  },
+  {
+   "guess": "g",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "gdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "mdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data file formats",
+   "jev": 1.4,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Data file formats"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "pdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "qdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.38,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named DBMS products, current or historical"
+   ]
+  },
+  {
+   "guess": "wdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.36,
+   "cost": 1
+  }
+ ]
+}

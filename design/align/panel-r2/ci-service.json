@@ -1,0 +1,228 @@
+{
+ "id": "ci-service",
+ "prompt": "Name a continuous integration service",
+ "subtitle": "A named CI product, not the code host it runs on",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "AWS CodeBuild": "accepted:AWS CodeBuild",
+  "AppVeyor": "accepted:AppVeyor",
+  "Argo Workflows": "accepted:Argo Workflows",
+  "Azure DevOps": "accepted:Azure DevOps",
+  "Azure Pipelines": "accepted:Azure Pipelines",
+  "Bamboo": "accepted:Bamboo",
+  "Bitbucket Pipelines": "accepted:Bitbucket Pipelines",
+  "Buddy": "accepted:Buddy",
+  "Buildkite": "accepted:Buildkite",
+  "CircleCI": "accepted:CircleCI",
+  "Cloud Build": "accepted:Google Cloud Build",
+  "Codeship": "accepted:Codeship",
+  "Concourse": "accepted:Concourse",
+  "Drone": "accepted:Drone",
+  "GitHub Actions": "accepted:GitHub Actions",
+  "GitLab CI": "accepted:GitLab CI",
+  "Gitea Actions": "accepted:Gitea Actions",
+  "GoCD": "accepted:GoCD",
+  "Google Cloud Build": "accepted:Google Cloud Build",
+  "Harness": "accepted:Harness",
+  "Hudson": "accepted:Hudson",
+  "Jenkins": "accepted:Jenkins",
+  "Jenkins X": "corrected:Jenkins",
+  "Semaphore": "accepted:Semaphore CI",
+  "TeamCity": "accepted:TeamCity",
+  "Tekton": "accepted:Tekton",
+  "Travis": "accepted:Travis CI",
+  "Travis CI": "accepted:Travis CI",
+  "Wercker": "accepted:Wercker",
+  "Woodpecker CI": "accepted:Woodpecker CI"
+ },
+ "origin": {
+  "GitHub Actions": [
+   "haiku",
+   "gemini"
+  ],
+  "Jenkins": [
+   "haiku",
+   "gemini"
+  ],
+  "Travis CI": [
+   "haiku",
+   "gemini"
+  ],
+  "CircleCI": [
+   "haiku",
+   "gemini"
+  ],
+  "GitLab CI": [
+   "haiku",
+   "gemini"
+  ],
+  "Azure Pipelines": [
+   "haiku",
+   "gemini"
+  ],
+  "Bamboo": [
+   "haiku",
+   "gemini"
+  ],
+  "TeamCity": [
+   "haiku",
+   "gemini"
+  ],
+  "Buildkite": [
+   "haiku",
+   "gemini"
+  ],
+  "Drone": [
+   "haiku",
+   "gemini"
+  ],
+  "Concourse": [
+   "haiku",
+   "gemini"
+  ],
+  "AppVeyor": [
+   "haiku",
+   "gemini"
+  ],
+  "Semaphore": [
+   "haiku",
+   "gemini"
+  ],
+  "Bitbucket Pipelines": [
+   "haiku",
+   "gemini"
+  ],
+  "Cloud Build": [
+   "haiku"
+  ],
+  "AWS CodeBuild": [
+   "haiku",
+   "gemini"
+  ],
+  "GoCD": [
+   "haiku",
+   "gemini"
+  ],
+  "Codeship": [
+   "haiku",
+   "gemini"
+  ],
+  "Wercker": [
+   "haiku"
+  ],
+  "Gitea Actions": [
+   "haiku"
+  ],
+  "Woodpecker CI": [
+   "haiku",
+   "gemini"
+  ],
+  "Jenkins X": [
+   "haiku"
+  ],
+  "Travis": [
+   "haiku"
+  ],
+  "Gitlab": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Azure DevOps": [
+   "gemini"
+  ],
+  "Argo Workflows": [
+   "gemini"
+  ],
+  "Google Cloud Build": [
+   "gemini"
+  ],
+  "Tekton": [
+   "gemini"
+  ],
+  "Hudson": [
+   "gemini"
+  ],
+  "Buddy": [
+   "gemini"
+  ],
+  "Harness": [
+   "gemini"
+  ],
+  "kernelCI": [
+   "playtest"
+  ],
+  "github": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Gitlab",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Code hosts and forges (GitHub, GitLab, Bitbucket) as platforms",
+   "jev": 0.61,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Code hosts and forges (GitLab) as platforms: their CI feature counts only under its own name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "github",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Code hosts and forges (GitHub, GitLab, Bitbucket) as platforms",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "kernelCI",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Any named CI service or server, current or historical",
+   "jev": 1.66,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Any named CI service or server, current or historical"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

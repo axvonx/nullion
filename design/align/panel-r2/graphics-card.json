@@ -1,0 +1,581 @@
+{
+ "id": "graphics-card",
+ "prompt": "Name a graphics card",
+ "subtitle": "Product or series name, not a chip design or a company",
+ "has_spec": true,
+ "probes": 45,
+ "accepted": {
+  "4090": "accepted:GeForce RTX 40",
+  "A100": "accepted:A100",
+  "AMD Radeon": "accepted:Radeon",
+  "Arc": "accepted:Intel Arc",
+  "Arc A770": "accepted:Arc A770",
+  "GTX 1080": "accepted:GeForce 10",
+  "GTX 1080 Ti": "accepted:GeForce 10",
+  "GTX 970": "accepted:GeForce 900",
+  "GeForce 256": "accepted:GeForce 256",
+  "H100": "accepted:H100",
+  "Intel Arc A770": "accepted:Arc A770",
+  "Quadro": "accepted:Quadro",
+  "RTX 3080": "accepted:GeForce RTX 30",
+  "RTX 4090": "accepted:GeForce RTX 40",
+  "RTX 5090": "accepted:GeForce RTX 50",
+  "RX 580": "accepted:Radeon 500",
+  "RX 6800 XT": "accepted:RX 6800 XT",
+  "RX 7900 XTX": "accepted:RX 7900 XTX",
+  "Radeon 9700 Pro": "accepted:Radeon 9000",
+  "Radeon RX 580": "accepted:Radeon 500",
+  "Riva TNT": "accepted:RIVA TNT",
+  "Titan X": "accepted:Titan X",
+  "Voodoo 2": "accepted:Voodoo2",
+  "Voodoo 3": "accepted:Voodoo3"
+ },
+ "origin": {
+  "4090": [
+   "prior"
+  ],
+  "A100": [
+   "prior"
+  ],
+  "AMD Radeon": [
+   "prior"
+  ],
+  "Arc": [
+   "prior"
+  ],
+  "Arc A770": [
+   "prior"
+  ],
+  "GTX 1080": [
+   "prior"
+  ],
+  "GTX 1080 Ti": [
+   "prior"
+  ],
+  "GTX 970": [
+   "prior"
+  ],
+  "GeForce 256": [
+   "prior"
+  ],
+  "H100": [
+   "prior"
+  ],
+  "Intel Arc A770": [
+   "prior"
+  ],
+  "Quadro": [
+   "prior"
+  ],
+  "RTX 3080": [
+   "prior"
+  ],
+  "RTX 4090": [
+   "prior"
+  ],
+  "RTX 5090": [
+   "prior"
+  ],
+  "RX 580": [
+   "prior"
+  ],
+  "RX 6800 XT": [
+   "prior"
+  ],
+  "RX 7900 XTX": [
+   "prior"
+  ],
+  "Radeon 9700 Pro": [
+   "prior"
+  ],
+  "Radeon RX 580": [
+   "prior"
+  ],
+  "Riva TNT": [
+   "prior"
+  ],
+  "Titan X": [
+   "prior"
+  ],
+  "Voodoo 2": [
+   "prior"
+  ],
+  "Voodoo 3": [
+   "prior"
+  ],
+  "Ampere": [
+   "obvious-rejected"
+  ],
+  "GT 710": [
+   "gemini"
+  ],
+  "GTX 1060": [
+   "haiku",
+   "gemini"
+  ],
+  "GTX 1660": [
+   "haiku"
+  ],
+  "GTX 750 Ti": [
+   "haiku"
+  ],
+  "GeForce 3080": [
+   "haiku"
+  ],
+  "HD 7970": [
+   "gemini"
+  ],
+  "NVIDIA GeForce RTX 4090": [
+   "haiku"
+  ],
+  "NVIDIA RTX": [
+   "obvious-rejected"
+  ],
+  "Nvidia": [
+   "haiku"
+  ],
+  "Nvidia 1080": [
+   "haiku"
+  ],
+  "RTX 2060": [
+   "haiku"
+  ],
+  "RTX 2080 Ti": [
+   "gemini"
+  ],
+  "RTX 3060": [
+   "gemini"
+  ],
+  "RTX 3090": [
+   "haiku"
+  ],
+  "RTX 4070": [
+   "gemini"
+  ],
+  "RX 480": [
+   "haiku"
+  ],
+  "RX 7800 XT": [
+   "gemini"
+  ],
+  "RX 7900 XT": [
+   "haiku"
+  ],
+  "Radeon 7900 XTX": [
+   "haiku"
+  ],
+  "Radeon HD 7970": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Ampere",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "GPU microarchitectures (Pascal, Fermi, Ada Lovelace, RDNA, Xe)",
+   "jev": 0.17,
+   "cost": 0
+  },
+  {
+   "guess": "GT 710",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.52,
+   "cost": 1,
+   "form_of": "GeForce GT 710"
+  },
+  {
+   "guess": "GTX 1060",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.61,
+   "cost": 2,
+   "form_of": "GeForce 10"
+  },
+  {
+   "guess": "GTX 1660",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.31,
+   "cost": 1,
+   "form_of": "GeForce GTX 16"
+  },
+  {
+   "guess": "GTX 750 Ti",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.84,
+   "cost": 1,
+   "form_of": "GeForce 700"
+  },
+  {
+   "guess": "GeForce 3080",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.58,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "A specific model when it is a named product people refer to (RTX 3080)"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "HD 7970",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.14,
+   "cost": 1
+  },
+  {
+   "guess": "NVIDIA GeForce RTX 4090",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.58,
+   "cost": 1,
+   "form_of": "GeForce RTX 40"
+  },
+  {
+   "guess": "NVIDIA RTX",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A product line, family or series by its common name",
+   "jev": 0.85,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "in",
+    "A product line, family or series by its common name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Nvidia",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Vendors alone (NVIDIA, AMD, Intel)",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Nvidia 1080",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.02,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "A specific model when it is a named product people refer to (GTX 1080 Ti)"
+   ]
+  },
+  {
+   "guess": "RTX 2060",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.79,
+   "cost": 1,
+   "form_of": "GeForce RTX 20"
+  },
+  {
+   "guess": "RTX 2080 Ti",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.63,
+   "cost": 1,
+   "form_of": "GeForce RTX 20"
+  },
+  {
+   "guess": "RTX 3060",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.68,
+   "cost": 1,
+   "form_of": "GeForce RTX 30"
+  },
+  {
+   "guess": "RTX 3090",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.66,
+   "cost": 1,
+   "form_of": "GeForce RTX 30"
+  },
+  {
+   "guess": "RTX 4070",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.55,
+   "cost": 1,
+   "form_of": "GeForce RTX 40"
+  },
+  {
+   "guess": "RX 480",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 0.76,
+   "cost": 1,
+   "form_of": "Radeon 400"
+  },
+  {
+   "guess": "RX 7800 XT",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.17,
+   "cost": 1
+  },
+  {
+   "guess": "RX 7900 XT",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.16,
+   "cost": 1
+  },
+  {
+   "guess": "Radeon 7900 XTX",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.68,
+   "cost": 1,
+   "form_of": "RX 7900 XTX"
+  },
+  {
+   "guess": "Radeon HD 7970",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A specific model when it is a named product people refer to",
+   "jev": 1.61,
+   "cost": 1
+  }
+ ]
+}
