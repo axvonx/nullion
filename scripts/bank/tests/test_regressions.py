@@ -3090,3 +3090,26 @@ class AgyRunsLean(unittest.TestCase):
         self.assertNotIn("--dangerously-skip-permissions", seen["cmd"])
         self.assertIn("===== FILE bank/index.md =====", seen["cmd"][seen["cmd"].index("-p") + 1])
 
+
+class Align(unittest.TestCase):
+    """scripts/bank/align.py (docs/category-card.md): the subtitle sheet parser and the four classes."""
+
+    def test_subtitles(self):
+        import align  # pyright: ignore[reportMissingImports]
+        sheet = ("- [ ] **1. Name a web attack: Specific to web apps** · `web-attack` · vet risk 9\n"
+                 "  - fixes: x\n"
+                 "- [x] **2. Name a debugger: A debugger by name** · `debugger`\n"
+                 "  - owner: Any debugger, by its own name\n"
+                 "- [ ] **3. Name a shading technique: (no subtitle)** · `shading-technique` · vet risk 9\n")
+        got = align.parse_subtitles(sheet, {"web-attack": "Name a web attack", "debugger": "Name a debugger",
+                                            "shading-technique": "Name a shading technique"})
+        self.assertEqual(got, {"web-attack": "Specific to web apps", "debugger": "Any debugger, by its own name"})
+
+    def test_classes(self):
+        import align  # pyright: ignore[reportMissingImports]
+        self.assertEqual(align.classify(("out", "out"), ("in", "in")), "gap")  # Halstead complexity (spike)
+        self.assertEqual(align.classify(("in", "in"), ("out", "out")), "misaligned")  # Proof of Stake (spike)
+        self.assertEqual(align.classify(("out", "out"), ("out", "out")), "excluded")
+        self.assertEqual(align.classify(("in", "borderline"), ("out", "out")), "split")
+        self.assertEqual(align.classify(("in", "in"), ("in", "out")), "split")
+

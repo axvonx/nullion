@@ -76,7 +76,12 @@ What each part does:
 
 Not proposed: OWL, ShEx or any logic encoding. The judges are LLMs reading text anyway (research §1 limits).
 
-## The align stage (`scripts/bank/align.py`, to build)
+## The align stage (`scripts/bank/align.py`)
+
+Built 2026-12-08 for Phase 0: `python3 -I scripts/bank/align.py <id>... | --all [--also probes.json]`, writing
+`design/align/<date>/` (one JSON per category, `README.md` ranked). Phase 0 reads the probes from prompt-only readers
+(players see no subtitle yet), playtest misses, and the obvious names inbox-triage rejected; the routes in step 4 are
+Phase 1 work. Measured on the six spike categories: 31 calls, 83k input and 41k output tokens, 44 s.
 
 Run per category, before approval and after any card or subtitle change.
 
@@ -183,7 +188,7 @@ So the written definition made the judge more consistent. That's one model and 1
   as reader only (two calls per category), about 30% of a week's Gemini quota (inferred from the 2% per 14 calls).
 - **So:** Gemini as a reader (its fuzzing is the value), Jev as the cross-family judge (cheap, API), and Haiku for
   J_text and J_card. Batch several categories into one agy call to spread its 12k fixed overhead.
-- **Fix for `llm.py`'s agy path** (a pipeline edit, so in a worktree):
+- **Fixed 2026-12-08 (`llm.agy_text`): `llm.py`'s agy path** (now 11,948 input tokens on a one-word reply):
   - run agy from an empty directory with files pasted inline, the way the Claude lean path already works;
   - this saves 3k tokens per call (20%);
   - it also stops a text-processing call from running with repo tools and `--dangerously-skip-permissions`.
