@@ -271,6 +271,67 @@ describe('matching', () => {
       expect(oses.check('Intel 4040').kind).toBe('rejected');
     });
 
+    it('the same words in another order are a correction, unless order tells two answers apart', () => {
+      // Owner, 2026-12-08: "prime fibonacci" was rejected for "Fibonacci primes" (integer-sequence).
+      const seqs = new CategoryIndex(
+        [{ name: 'Fibonacci primes', tier: 'npe', keys: ['fibonacciprimes', 'fibonacciprime'], forms: ['Fibonacci primes', 'Fibonacci prime'] }],
+        'Name an integer sequence',
+      );
+      expect(seqs.check('prime fibonacci')).toMatchObject({ kind: 'accepted', corrected: true });
+      expect(seqs.check('primes fibonacci')).toMatchObject({ kind: 'accepted', corrected: true });
+      expect(seqs.check('Fibonacci primes')).toMatchObject({ kind: 'accepted', corrected: false });
+      // combinatorial-optimization-heuristic: two algorithms whose names differ only in order.
+      const heur = new CategoryIndex(
+        [
+          { name: 'Kernighan–Lin algorithm', tier: 'leak', keys: ['kernighanlinalgorithm'], forms: ['Kernighan–Lin algorithm'] },
+          { name: 'Lin-Kernighan heuristic', tier: 'leak', keys: ['linkernighanheuristic'], forms: ['Lin-Kernighan heuristic'] },
+        ],
+        'Name a combinatorial optimization heuristic',
+      );
+      // Each order lands on its own answer (the short-form step), never on the other by reordering.
+      expect(heur.check('Lin Kernighan algorithm')).toMatchObject({ kind: 'accepted', entry: { name: 'Lin-Kernighan heuristic' } });
+      expect(heur.check('Kernighan Lin heuristic')).toMatchObject({ kind: 'accepted', entry: { name: 'Kernighan–Lin algorithm' } });
+      // Nested word sets are ambiguous: "Kernighan–Lin algorithm" and "Lin-Kernighan graph partitioning heuristic"
+      // both claim "kernighan lin", so a reordered guess goes nowhere.
+      const nested = new CategoryIndex(
+        [
+          { name: 'Kernighan–Lin algorithm', tier: 'leak', keys: ['kernighanlinalgorithm'], forms: ['Kernighan–Lin algorithm'] },
+          { name: 'Lin-Kernighan heuristic', tier: 'leak', keys: ['linkernighantsp'], forms: ['Lin-Kernighan TSP'] },
+        ],
+        'Name a graph partitioning method',
+      );
+      expect(nested.check('Lin Kernighan').kind).toBe('rejected');
+      // A refused name (bank/near.json) stays refused: the refusal comes before the word-order step.
+      const joins = new CategoryIndex(
+        [{ name: 'sort-merge join', tier: 'off-by-one', keys: ['sortmergejoin', 'mergejoin'], forms: ['sort-merge join', 'merge join'] }],
+        'Name a join algorithm',
+        [],
+        ['mergesort'],
+      );
+      expect(joins.check('merge sort').kind).toBe('rejected');
+      // Only order, nothing dropped: "B*-tree" is not Btrfs ("B-tree file system") by losing "file system".
+      const fss = new CategoryIndex(
+        [{ name: 'Btrfs', tier: 'off-by-one', keys: ['btrfs', 'btreefilesystem'], forms: ['Btrfs', 'B-tree file system'] }],
+        'Name a filesystem',
+      );
+      expect(fss.check('B*-tree').kind).toBe('rejected');
+    });
+
+    it('a multi-word plural name answers to its singular, which the known-name refusal no longer blocks', () => {
+      // 0.17.0 refused 203 singulars: Wikipedia titles are singular, and the typo step had corrected them.
+      const seqs = new CategoryIndex(
+        [
+          { name: 'Wieferich primes', tier: 'heisenbug', keys: ['wieferichprimes'], forms: ['Wieferich primes'] },
+          { name: 'Stacks', tier: 'race', keys: ['stacks'], forms: ['Stacks'] },
+        ],
+        'Name an integer sequence',
+        [],
+        ['wieferichprime', 'stack'],
+      );
+      expect(seqs.check('Wieferich prime')).toMatchObject({ kind: 'accepted', corrected: false });
+      expect(seqs.check('stack').kind).toBe('rejected'); // one-word names keep their plural: not the Stacks framework
+    });
+
     it('one typo on a long name is a sure correction; short names and two typos are not', () => {
       expect(locks.check('spinlcok')).toMatchObject({ kind: 'accepted', corrected: true, sure: true });
       expect(locks.check('mutx')).toMatchObject({ kind: 'rejected' });

@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Words in another order are a correction:** "prime fibonacci" now offers Fibonacci primes, when the words are one answer's and no other's; and a plural answer of two or more words accepts its singular ("Wieferich prime"), which the known-name check had been rejecting.
+
 ## 0.17.0-alpha — 2026-12-07
 
 - **A real name is never "corrected" into another answer:** a guess that is itself a known name (any bank answer, or a Wikipedia computing title) near one of the prompt's answers is rejected instead of corrected, so "StreamOS" no longer scores as SteamOS or "Memcached" as MemcacheDB; and the four-letter swap no longer moves digits ("4040" is not the 4004) (GitHub #10).

@@ -198,6 +198,25 @@ const GENERIC_TAILS = [
   'method', 'test', 'rule', 'problem', 'engine',
 ];
 
+/**
+ * Words a word-order match ignores: function words only. Dropping more (the prompt's noun, generic tails) made it a
+ * loose word-subset match: "B*-tree" scored as Btrfs and "bloom filter" as the Bloom join (measured 2026-12-08).
+ */
+// Not "a": it is a word in names (A*, PDP-8/A); a leading article is the phrasings step's job.
+const BAG_STOP: ReadonlySet<string> = new Set(['the', 'of', 'and', 'for', 'with']);
+
+/**
+ * A name's words as a sorted multiset, for word-order matching ("prime fibonacci" and "Fibonacci primes" share
+ * "fibonacci prime"): lower case, split on anything but letters and digits, a plural "s" dropped from words over 3
+ * letters, the `drop` words left out. Undefined under two words: one word has no order to get wrong.
+ */
+function wordBag(s: string, drop: ReadonlySet<string> = BAG_STOP): string | undefined {
+  const ws = (s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [])
+    .map((w) => (w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w))
+    .filter((w) => !drop.has(w));
+  return ws.length >= 2 ? ws.sort().join(' ') : undefined;
+}
+
 /** Singular forms of a plural word ("mutexes" → "mutex", "queries" → "query", "trees" → "tree"); none for others. */
 function singular(word: string): string[] {
   const out: string[] = [];
@@ -274,6 +293,8 @@ export class CategoryIndex {
   private guards = new Map<string, Uint8Array>();
   /** Known names a typo may never be corrected from (constructor's `refuse`). */
   private readonly refuse: ReadonlySet<string>;
+  /** Each name's word multiset (wordBag) -> the one entry that has it (null: two entries do, so order matters). */
+  private byBag = new Map<string, CategoryEntry | null>();
 
   constructor(
     readonly entries: readonly CategoryEntry[],
@@ -303,13 +324,35 @@ export class CategoryIndex {
     }
     for (const e of entries) {
       for (const form of e.forms ?? []) {
-        for (const k of phrasings(form, this.tails)[1]) {
+        // A multi-word name ending in a plural also answers to its singular ("Wieferich prime" for "Wieferich primes",
+        // "natural number"): the mirror of a plural guess made singular. Not one-word names: "stack" is not the
+        // Stacks framework. Before this, the known-name refusal (bank/near.json) rejected 203 such singulars, since
+        // Wikipedia titles are singular and the typo step had corrected them (2026-12-08).
+        const ws = form.toLowerCase().trim().split(/\s+/);
+        const singulars = ws.length > 1 ? singular(ws[ws.length - 1]!).map((s) => normalize([...ws.slice(0, -1), s].join(' '))) : [];
+        for (const k of [...phrasings(form, this.tails)[1], ...singulars]) {
           if (k.length < 3 || this.byKey.has(k)) continue;
           const prior = this.byShort.get(k);
           this.byShort.set(k, prior === undefined || prior === e ? e : null);
         }
       }
     }
+    // An entry claims its words and every set one word smaller, so names nested in another entry's words are
+    // ambiguous too ("Kernighan–Lin" beside "Lin–Kernighan TSP": both claim "kernighan lin").
+    const claims = new Map<string, Set<CategoryEntry>>();
+    const claim = (b: string, e: CategoryEntry) => (claims.get(b) ?? claims.set(b, new Set()).get(b)!).add(e);
+    const full = new Map<string, CategoryEntry>();
+    for (const e of entries) {
+      for (const form of e.forms ?? []) {
+        const b = wordBag(form);
+        if (!b) continue;
+        full.set(b, e);
+        claim(b, e);
+        const ws = b.split(' ');
+        if (ws.length > 2) for (let i = 0; i < ws.length; i++) claim(ws.filter((_, j) => j !== i).join(' '), e);
+      }
+    }
+    for (const [b, e] of full) this.byBag.set(b, claims.get(b)!.size === 1 ? e : null);
     for (const [k, e] of this.candidates()) {
       for (const form of e.forms ?? []) {
         const g = keyGuards(form, k);
@@ -374,6 +417,15 @@ export class CategoryIndex {
 
     // A known name is never a typo of another one (GitHub #10): rejected, so it reaches the misses log.
     if (this.refuse.has(n)) return { kind: 'rejected', normalized: n };
+
+    // The same words in another order ("prime fibonacci" for Fibonacci primes, owner 2026-12-08), when they are one
+    // entry's words and no other entry's: Kernighan–Lin and Lin–Kernighan are two algorithms, so neither reorders.
+    // Shown corrected, so the player confirms it, and logged as "scored as". No known-name refusals here: a known
+    // name in another order is mostly the same thing ("Publish and Subscribe", "Windows NT 3.5 Server"), so refusing
+    // them blocked right answers (measured 2026-12-08); about 165 known names now reorder into an answer.
+    const bag = wordBag(guess);
+    const reordered = bag === undefined ? undefined : this.byBag.get(bag);
+    if (reordered) return { kind: 'accepted', entry: reordered, corrected: true };
 
     if (n.length === 4) {
       // Four letters: only an adjacent swap, and only if it names one entry. Digits are part of the name (#7):
