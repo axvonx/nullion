@@ -254,7 +254,7 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 - Cooper Black (auto)
 - Sudo (auto)
 - Dante | Dante (typeface) (auto)
-- San Francisco Compact | San Francisco | San Francisco Arabic | San Francisco Armenian | San Francisco Georgian | San Francisco Hebrew | San Francisco Mono | San Francisco Pro (auto)
+- San Francisco Compact | San Francisco | San Francisco Arabic | San Francisco Armenian | San Francisco Georgian | San Francisco Hebrew | San Francisco Mono | San Francisco Pro | SF Pro (auto)
 - Commit Mono (auto)
 - Public Sans (auto)
 - GNU Unifont | Unifont (auto)

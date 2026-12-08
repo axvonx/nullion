@@ -59,6 +59,89 @@ export function namesAnotherModel(guess: string, key: string): boolean {
   return long.length - short.length >= 2 && (long.startsWith(short) || long.endsWith(short));
 }
 
+/**
+ * How a typo may touch each character of a key, by the word it falls in (GitHub #10: "RPS algorithm" had scored as
+ * "EPA algorithm", both edits inside the acronym, paid for by the length of "algorithm"). In a name of two or more
+ * words, a short word (4 characters or fewer, normalized) is a name in its own right, not a slip of the fingers:
+ * - FREE (a longer word): edits count only against the whole name's typo budget;
+ * - SHORT: all the short words together take at most one edit, so two can't both be rewritten ("Max mono" for
+ *   "Mac mini");
+ * - LOCKED (a short word written in capitals in the bank, 2+ letters: EPA, OS): only two adjacent letters swapped
+ *   ("EAP"), as four-letter guesses are in step 3; a changed, added or dropped letter is another acronym. The swap
+ *   counts as the one short-word edit.
+ * A one-word name has no guards: its own length sets the budget, as before. An edit between two words (a letter
+ * added at the seam) counts against the looser of the two, and an "s" on the end is a plural, never charged.
+ */
+const FREE = 0;
+const SHORT = 1;
+const LOCKED = 2;
+
+/** The words of a written name as [normalized word, guard], or the empty list for a one-word name. */
+export function nameWords(form: string): [string, number][] {
+  const words: [string, number][] = [];
+  for (const w of form.normalize('NFKD').replace(/\p{M}/gu, '').split(/[^\p{L}\p{N}+#*]+/u)) {
+    const n = normalize(w);
+    if (!n) continue;
+    const acronym = (w.match(/\p{L}/gu) ?? []).length >= 2 && w === w.toUpperCase() && w !== w.toLowerCase();
+    words.push([n, n.length > 4 ? FREE : acronym ? LOCKED : SHORT]);
+  }
+  return words.length >= 2 ? words : [];
+}
+
+/**
+ * Per-character guards for `key` read off `form`'s words, when `key` is the form or a leading run of its words (a
+ * short form). Undefined when the form doesn't spell the key that way or the key covers fewer than two words.
+ */
+export function keyGuards(form: string, key: string): Uint8Array | undefined {
+  const g = new Uint8Array(key.length);
+  let at = 0;
+  let count = 0;
+  for (const [w, guard] of nameWords(form)) {
+    if (at === key.length) break;
+    if (!key.startsWith(w, at)) return undefined;
+    g.fill(guard, at, at + w.length);
+    at += w.length;
+    count++;
+  }
+  return at === key.length && count >= 2 ? g : undefined;
+}
+
+/**
+ * editDistance(guess, key) under the key's word guards (see FREE/SHORT/LOCKED): the fewest edits that change no
+ * locked character (bar one swap) and spend at most one edit on short words, or Infinity. With no guards it is plain editDistance.
+ */
+export function guardedEditDistance(a: string, b: string, g: Uint8Array | undefined): number {
+  if (!g) return editDistance(a, b);
+  enforce(g.length === b.length, `guards for "${b}" have length ${g.length}`);
+  const w = b.length + 1;
+  // d[s]: the fewest edits so far, having spent s (0 or 1) edits on short words.
+  const d = [new Array<number>((a.length + 1) * w).fill(Infinity), new Array<number>((a.length + 1) * w).fill(Infinity)];
+  d[0]![0] = 0;
+  // A letter inserted before key position j falls in the looser of its neighbours.
+  const seam = (j: number) => Math.min(j > 0 ? g[j - 1]! : LOCKED, j < b.length ? g[j]! : LOCKED);
+  for (let i = 0; i <= a.length; i++) {
+    for (let j = 0; j <= b.length; j++) {
+      if (i === 0 && j === 0) continue;
+      for (const s of [0, 1] as const) {
+        const step = (from: number, guard: number) =>
+          guard === FREE ? d[s]![from]! + 1 : guard === SHORT && s === 1 ? d[0]![from]! + 1 : Infinity;
+        let v = Infinity;
+        if (i > 0 && j > 0) {
+          if (a[i - 1] === b[j - 1]) v = d[s]![(i - 1) * w + j - 1]!;
+          v = Math.min(v, step((i - 1) * w + j - 1, g[j - 1]!));
+        }
+        if (j > 0) v = Math.min(v, step(i * w + j - 1, g[j - 1]!));
+        // An "s" after the last word is a plural ("Windows XPs"), not a typo in it.
+        if (i > 0) v = Math.min(v, step((i - 1) * w + j, j === b.length && a[i - 1] === 's' ? FREE : seam(j)));
+        // Two letters swapped, even in an acronym ("EAP" for EPA), are a slip like step 3's "etx4": a short-word edit.
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, step((i - 2) * w + j - 2, Math.min(Math.max(g[j - 1]!, g[j - 2]!), SHORT)));
+        d[s]![i * w + j] = v;
+      }
+    }
+  }
+  return Math.min(d[0]![a.length * w + b.length]!, d[1]![a.length * w + b.length]!);
+}
+
 /** A one-typo correction of a name this long is accepted without asking, even when the player asked to confirm. */
 export const SURE_CORRECTION_LEN = 7;
 
@@ -187,6 +270,8 @@ export class CategoryIndex {
   private byShort = new Map<string, CategoryEntry | null>();
   /** Nouns stripped off the end of a guess: the prompt's subject ("lock", "memory allocator") and generic ones. */
   private readonly tails: readonly string[];
+  /** Word guards for each typo candidate key that spans two or more written words (see keyGuards). */
+  private guards = new Map<string, Uint8Array>();
 
   constructor(
     readonly entries: readonly CategoryEntry[],
@@ -213,6 +298,15 @@ export class CategoryIndex {
           if (k.length < 3 || this.byKey.has(k)) continue;
           const prior = this.byShort.get(k);
           this.byShort.set(k, prior === undefined || prior === e ? e : null);
+        }
+      }
+    }
+    for (const [k, e] of this.candidates()) {
+      for (const form of e.forms ?? []) {
+        const g = keyGuards(form, k);
+        if (g) {
+          this.guards.set(k, g);
+          break;
         }
       }
     }
@@ -278,7 +372,7 @@ export class CategoryIndex {
     for (const [k, e] of this.candidates()) {
       if (Math.abs(k.length - n.length) > budget) continue;
       if (namesAnotherModel(n, k)) continue;
-      const d = editDistance(n, k);
+      const d = guardedEditDistance(n, k, this.guards.get(k));
       if (d > budget) continue;
       if (!best || d < best.d) {
         best = { entry: e, d };

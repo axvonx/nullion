@@ -6,6 +6,8 @@ import { snapColor } from '../render/palettes';
 import { TIERS } from './tiers';
 import { CategoryIndex, isNonCanonical, isSignificantFuzzyMatch, normalize } from './match';
 import { bankTestSet } from '../test-support/bank-set';
+import { buildAnswerSet } from './answers';
+import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from '../data/bank';
 import { puzzleNumber, parseLocalDate, msUntilNextDay, formatCountdown } from './day';
 
 /** The real answer bank's test categories (src/test-support/bank-set.ts). */
@@ -211,6 +213,44 @@ describe('matching', () => {
         if (name === undefined) expect(r.kind, typo).toBe('rejected');
         else expect(r.kind === 'accepted' && r.entry.name, typo).toBe(name);
       }
+    });
+
+    it('a typo never turns one short word into another: short words take one edit, acronyms only a swap', async () => {
+      // Owner playtest 2026-12-07 (GitHub #10): "RPS algorithm" scored as the expanding polytope algorithm ("EPA
+      // algorithm"): both typo edits landed in the acronym, paid for by the length of "algorithm".
+      const id = 'computational-geometry-algorithm';
+      const geometry = buildAnswerSet('bank', 'Answer bank', await loadBankTerms([id]), withBankStrip(BANK_QUESTIONS.filter((q) => q.id === id)));
+      const named = (guess: string) => {
+        const r = geometry.check(id, guess);
+        return r.kind === 'accepted' ? r.entry.name : undefined;
+      };
+      for (const other of ['RPS algorithm', 'EPS algorithm', 'ERA algorithm']) expect(named(other), other).toBeUndefined();
+      // Real typos of the long words still land, and two swapped letters in the acronym.
+      for (const typo of ['expandng polytope algorithm', 'expanding polytop algorithm', 'EPA algorthm', 'EPA algoritm', 'EAP algorithm']) {
+        expect(named(typo), typo).toBe('expanding polytope algorithm');
+      }
+      // #7's real typos still land when the entries carry their written forms (as bank entries do).
+      const computers = new CategoryIndex(
+        [
+          { name: 'Apple Macintosh 128K', tier: 'off-by-one', keys: ['applemacintosh128k', 'macintosh128k', 'macintosh'], forms: ['Apple Macintosh 128K', 'Macintosh 128K', 'Macintosh'] },
+          { name: 'Amiga 500', tier: 'off-by-one', keys: ['amiga500', 'a500'], forms: ['Amiga 500', 'A500'] },
+          { name: 'Commodore 64', tier: 'off-by-one', keys: ['commodore64', 'c64'], forms: ['Commodore 64', 'C64'] },
+          { name: 'Mac mini Server', tier: 'off-by-one', keys: ['macminiserver'], forms: ['Mac mini Server'] },
+        ],
+        'Name a home computer from the 1980s',
+      );
+      for (const [typo, name] of [
+        ['Macintosch', 'Apple Macintosh 128K'],
+        ['Comodore 64', 'Commodore 64'],
+        ['Amigaa 500', 'Amiga 500'],
+        ['Mac mini Servr', 'Mac mini Server'],
+        ['Mac minni Server', 'Mac mini Server'],
+      ] as const) {
+        const r = computers.check(typo);
+        expect(r.kind === 'accepted' && r.entry.name, typo).toBe(name);
+      }
+      // Two short words may not both be rewritten ("Max" and "mono" are each one edit from "Mac" and "mini").
+      expect(computers.check('Max mono Server').kind).toBe('rejected');
     });
 
     it('one typo on a long name is a sure correction; short names and two typos are not', () => {
