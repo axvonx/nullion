@@ -149,9 +149,18 @@ export function withBankStrip(qs: readonly Question[]): Question[] {
   return qs.map((q) => {
     const strip = STRIP_BY_ID.get(q.id);
     enforce(strip, `bank: ${q.id} is not loaded (call loadBankTerms first)`);
-    return strip.length ? { ...q, strip } : q;
+    const refuse = NEAR?.[q.id];
+    return { ...q, ...(strip.length ? { strip } : {}), ...(refuse ? { refuse } : {}) };
   });
 }
+
+/**
+ * bank/near.json (`npm run bank:near`, src/data/near-names.test.ts): per category, the known names the matcher must
+ * reject instead of correcting into one of its answers (GitHub #10). A category the last run predates has none: that
+ * only means fewer refusals, never a wrong answer. Loaded once, by loadBankTerms.
+ */
+const NEAR_FILE = import.meta.glob('../../bank/near.json', { import: 'default' }) as Record<string, () => Promise<Record<string, string[]>>>;
+let NEAR: Record<string, string[]> | undefined;
 /** The Accepts line as a hint: deeper examples dropped (src/data/hint.ts). */
 const HINT_BY_ID = new Map<string, string>();
 
@@ -209,6 +218,11 @@ export function registerSearchQueries(id: string, queries: Record<string, string
 
 export async function loadBankTerms(ids: readonly string[]): Promise<Term[]> {
   const unique = [...new Set(ids)];
+  if (!NEAR) {
+    const load = NEAR_FILE['../../bank/near.json'];
+    enforce(load, 'bank/near.json missing (run npm run bank:near)');
+    NEAR = await load();
+  }
   const cats = await Promise.all(unique.map(loadBankCategory));
   for (const c of cats) {
     enforce(c.status === 'approved', `bank: ${c.id} is ${c.status}, not approved`);

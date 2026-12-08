@@ -40,7 +40,7 @@ export type Phase =
 export type SubmitResult =
   | { kind: 'accepted'; entry: CategoryEntry; corrected: boolean; pushed: number }
   /** Confirm mode: the guess is a typo of `entry`. Nothing is locked; the player re-submits the corrected name. */
-  | { kind: 'suggestion'; entry: CategoryEntry; guess: string }
+  | { kind: 'suggestion'; entry: CategoryEntry; guess: string; corrected: boolean }
   | { kind: 'duplicate'; entry: CategoryEntry }
   | { kind: 'rejected'; guess: string }
   | { kind: 'ignored' };
@@ -308,7 +308,7 @@ export class Game {
     if (hasAnswer(r, res.entry)) return { kind: 'duplicate', entry: res.entry };
     // Anything but the canonical name as written (case-insensitive; aliases, other spellings, leading spaces, or typos)
     // is shown corrected and waits for Enter, whatever the preference.
-    if (isNonCanonical(guess, res)) return { kind: 'suggestion', entry: res.entry, guess: trimmed };
+    if (isNonCanonical(guess, res)) return { kind: 'suggestion', entry: res.entry, guess: trimmed, corrected: res.corrected };
     if (!r.locked) {
       const pushed = this.lock(r, res.entry, res.corrected, trimmed);
       if (!this.opts.unlimited) this.toBetween(p.round, now);

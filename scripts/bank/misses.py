@@ -46,7 +46,9 @@ norm = _dupes.norm
 
 TIERS = [t for t in BE.TIER_IDS if t != "bitflip"]  # a miss may land anywhere but Bit Flip (one hand-picked answer)
 SECTION_RE = re.compile(r"^## (\S+) · (.+)$")
-GUESS_RE = re.compile(r"^- (.+?) · ×(\d+)$")
+# A typo correction carries " · scored as <answer>" (src/game/misses.ts): the guess is judged like any miss, since a
+# wrong correction (StreamOS scored as SteamOS) is exactly a missing answer (GitHub #10).
+GUESS_RE = re.compile(r"^- (.+?) · ×(\d+)(?: · scored as .+)?$")
 GAME_HEADER = re.compile(r"^# nullion missed guesses \(copied \d{4}-\d{2}-\d{2}\)$")  # src/game/misses.ts
 
 

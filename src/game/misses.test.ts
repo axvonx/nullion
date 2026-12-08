@@ -34,6 +34,23 @@ describe('missed-guesses log', () => {
     expect(loadMisses(s)).toEqual({ kind: 'ok', misses: [] });
   });
 
+  it('logs a typo correction with what it was scored as, so a wrong correction reaches the pipeline (#10)', () => {
+    const s = openStore(new MemStorage(), true);
+    recordMiss(s, { q: 'operating-system', prompt: 'Name an operating system', guess: 'StreamOS', at: 1, as: 'SteamOS' });
+    recordMiss(s, { q: 'operating-system', prompt: 'Name an operating system', guess: 'Plan 10', at: 2 });
+    const l = loadMisses(s);
+    expect(missesMarkdown(l.kind === 'ok' ? l.misses : [], new Date('2026-12-07T12:00:00Z')).split('\n').slice(2, 5)).toEqual([
+      '## operating-system · Name an operating system',
+      '- Plan 10 · ×1',
+      '- StreamOS · ×1 · scored as SteamOS',
+    ]);
+    // Rejected later (a matcher or bank change): the latest outcome is the one the export shows.
+    recordMiss(s, { q: 'operating-system', prompt: 'Name an operating system', guess: 'streamos', at: 3 });
+    const again = loadMisses(s);
+    expect(again.kind === 'ok' && again.misses.find((m) => m.guess === 'StreamOS')).toMatchObject({ n: 2 });
+    expect(again.kind === 'ok' && again.misses.find((m) => m.guess === 'StreamOS')?.as).toBeUndefined();
+  });
+
   it('drops the oldest past the cap, and reports (and quarantines) a log it cannot read', () => {
     const mem = new MemStorage();
     const s = openStore(mem, true);

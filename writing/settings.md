@@ -237,7 +237,7 @@ Missed guesses
 
 ## settings.misses.count
 where: under the missed-guesses row's name
-when: rejected guesses are stored on this device
+when: rejected or corrected guesses are stored on this device
 max: 70
 vars: {distinct}, {total}
 status: draft
@@ -246,11 +246,11 @@ status: draft
 
 ## settings.misses.none
 where: under the missed-guesses row's name
-when: no rejected guesses are stored yet
+when: no rejected or corrected guesses are stored yet
 max: 70
 status: draft
 
-None yet: rejected guesses stay on this device only.
+None yet: rejected and corrected guesses stay on this device only.
 
 ## settings.misses.copy
 where: the missed-guesses row's copy button

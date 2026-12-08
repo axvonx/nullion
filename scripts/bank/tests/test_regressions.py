@@ -3053,3 +3053,13 @@ class TriageUnkeyable(unittest.TestCase):
         tiers, inbox = text.split("## Inbox", 1)
         self.assertIn("- ::", inbox)
         self.assertIn("Zeta", tiers, inbox)
+
+
+class MissesScoredAs(unittest.TestCase):
+    """GitHub #10 (2026-12-07): the game now logs typo corrections as `- <guess> · ×<n> · scored as <answer>`, so a
+    wrong correction (StreamOS scored as SteamOS) reaches the pipeline. The parser used to refuse the whole paste."""
+
+    def test_scored_as_line_parses_to_its_guess(self):
+        cats = MS.parse_paste("# nullion missed guesses (copied 2026-12-07)\n\n## operating-system · Name an operating system\n"
+                              "- StreamOS · ×2 · scored as SteamOS\n- Plan 10 · ×1\n")
+        self.assertEqual(cats["operating-system"]["guesses"], [("StreamOS", 2), ("Plan 10", 1)])

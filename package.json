@@ -11,6 +11,7 @@
     "test": "vitest run",
     "hooks": "git config core.hooksPath scripts/hooks",
     "bank:index": "UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts",
+    "bank:near": "NEAR=1 vitest run src/data/near-names.test.ts",
     "bank:schedule": "UPDATE_SCHEDULE=1 vitest run src/data/schedule.test.ts",
     "typecheck": "tsc --noEmit",
     "naming": "node scripts/naming-desk.mjs",

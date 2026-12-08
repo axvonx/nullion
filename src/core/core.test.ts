@@ -253,6 +253,24 @@ describe('matching', () => {
       expect(computers.check('Max mono Server').kind).toBe('rejected');
     });
 
+    it('a known name is never corrected into another answer, and four-letter swaps keep their digits', () => {
+      // GitHub #10: StreamOS is a real OS, not a typo of SteamOS; corrected, it was scored and never logged as a miss.
+      const oses = new CategoryIndex(
+        [
+          { name: 'SteamOS', tier: 'off-by-one', keys: ['steamos'], forms: ['SteamOS'] },
+          { name: 'Intel 4004', tier: 'off-by-one', keys: ['intel4004', '4004'], forms: ['Intel 4004', '4004'] },
+        ],
+        'Name an operating system',
+        [],
+        ['streamos'],
+      );
+      expect(oses.check('StreamOS').kind).toBe('rejected');
+      expect(oses.check('Steamos')).toMatchObject({ kind: 'accepted', corrected: false });
+      expect(oses.check('StaemOS')).toMatchObject({ kind: 'accepted', corrected: true }); // a real typo still lands
+      expect(oses.check('4040').kind).toBe('rejected'); // was corrected to 4004 by the four-letter swap step
+      expect(oses.check('Intel 4040').kind).toBe('rejected');
+    });
+
     it('one typo on a long name is a sure correction; short names and two typos are not', () => {
       expect(locks.check('spinlcok')).toMatchObject({ kind: 'accepted', corrected: true, sure: true });
       expect(locks.check('mutx')).toMatchObject({ kind: 'rejected' });

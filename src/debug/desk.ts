@@ -151,8 +151,9 @@ export function mountDesk(source: AnswerSetSource, copy: (text: string, what: st
     const v = await desk.judge(q, g);
     if (current !== q) return; // the prompt changed while the bank loaded: this verdict belongs to the old one
     results.prepend(verdictRow(g, v));
-    if (v.kind === 'rejected') {
-      recordMiss(store, { q: q.id, prompt: q.prompt, guess: g, at: Date.now() }, 'desk.misses');
+    // Rejections and typo corrections both go in the log, as play's do (a correction as "scored as", GitHub #10).
+    if (v.kind === 'rejected' || v.corrected) {
+      recordMiss(store, { q: q.id, prompt: q.prompt, guess: g, at: Date.now(), ...(v.kind === 'accepted' ? { as: v.name } : {}) }, 'desk.misses');
       showLog();
     }
   }

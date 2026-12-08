@@ -272,13 +272,22 @@ export class CategoryIndex {
   private readonly tails: readonly string[];
   /** Word guards for each typo candidate key that spans two or more written words (see keyGuards). */
   private guards = new Map<string, Uint8Array>();
+  /** Known names a typo may never be corrected from (constructor's `refuse`). */
+  private readonly refuse: ReadonlySet<string>;
 
   constructor(
     readonly entries: readonly CategoryEntry[],
     prompt?: string,
     /** The category's own extra nouns (the bank file's `strip:` line). */
     strip: readonly string[] = [],
+    /**
+     * Normalized guesses that are themselves known names (another bank answer, an Inbox line, a Wikipedia computing
+     * title) that the typo steps would otherwise correct into one of this category's entries: StreamOS is not a typo
+     * of SteamOS. Such a guess is rejected, never corrected, so it is logged as a miss (bank/near/<id>.json, GitHub #10).
+     */
+    refuse: readonly string[] = [],
   ) {
+    this.refuse = new Set(refuse);
     const subject = prompt ? promptSubject(prompt).toLowerCase() : undefined;
     const head = subject?.split(/\s+/).at(-1);
     // Longest first, so "memory allocator" is tried before "allocator".
@@ -315,6 +324,11 @@ export class CategoryIndex {
   /** The short-form entry for a normalized key, or undefined when there is none or it is ambiguous. */
   private short(k: string): CategoryEntry | undefined {
     return this.byShort.get(k) ?? undefined;
+  }
+
+  /** The keys a typo is measured against, for scripts/bank near-name generation (bank/near, near-names.test.ts). */
+  correctionKeys(): string[] {
+    return [...this.candidates()].map(([k]) => k);
   }
 
   /** Every key a typo may be measured against: the entries' own keys, then their unambiguous short forms. */
@@ -358,10 +372,14 @@ export class CategoryIndex {
       if (hits.size === 1) return { kind: 'accepted', entry: [...hits][0]!, corrected: false };
     }
 
+    // A known name is never a typo of another one (GitHub #10): rejected, so it reaches the misses log.
+    if (this.refuse.has(n)) return { kind: 'rejected', normalized: n };
+
     if (n.length === 4) {
-      // Four letters: only an adjacent swap, and only if it names one entry.
+      // Four letters: only an adjacent swap, and only if it names one entry. Digits are part of the name (#7):
+      // "4040" is not a typo of the 4004.
       const swaps = new Set<CategoryEntry>();
-      for (const [k, e] of this.candidates()) if (isAdjacentSwap(n, k)) swaps.add(e);
+      for (const [k, e] of this.candidates()) if (isAdjacentSwap(n, k) && !namesAnotherModel(n, k)) swaps.add(e);
       return swaps.size === 1 ? { kind: 'accepted', entry: [...swaps][0]!, corrected: true } : { kind: 'rejected', normalized: n };
     }
 

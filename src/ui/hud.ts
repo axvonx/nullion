@@ -1110,6 +1110,7 @@ ${REVEAL_HTML}`;
         this.input.classList.remove('corrected');
         const lk = r!.locked;
         if (!r!.buzzer.accepted) recordMiss(store, { q: r!.question.id, prompt: r!.question.prompt, guess: r!.buzzer.guess, at: this.clock() });
+        else if (lk?.corrected) recordMiss(store, { q: r!.question.id, prompt: r!.question.prompt, guess: lk.guess, at: this.clock(), as: lk.entry.name });
         if (r!.buzzer.accepted && lk && this.scene) {
           this.els.feedback.className = 'feedback ok';
           this.els.feedback.textContent = lk.corrected ? text('console.corrected', { name: lk.entry.name }) : '';
@@ -1376,6 +1377,13 @@ ${REVEAL_HTML}`;
         replay(fb, 'settle-in');
         return;
       case 'suggestion':
+        // A typo correction goes in the misses log as "typed X, scored as Y": if X is a different, missing answer, this
+        // is the only way it reaches the pipeline (GitHub #10). Aliases and other spellings are not logged.
+        if (res.corrected) {
+          const cur = g.current();
+          enforce(cur, 'a suggestion with no current round');
+          recordMiss(store, { q: cur.question.id, prompt: cur.question.prompt, guess: res.guess, at: this.clock(), as: res.entry.name });
+        }
         // Ask first: the typo is corrected in place and marked; Enter submits the correction, editing makes a new guess.
         this.input.value = res.entry.name;
         this.saveDraft();
