@@ -78,13 +78,15 @@ tests.
 - [x] **N. Name a web browser** · `web-browser` · everyday-computing · entry 1 · ~150 answers
   - head: Chrome, Firefox, Safari
   - tail: Opera Presto → Konqueror → Mosaic → Lynx → Ladybird
-  - Bit Flip: <one> (why) · Works on my machine: <one or none> (why)
+  - Bit Flip: <one> (why) · Works on my machine: <one or none> (why) · Works on my machine: <another> (why)
   - source: <what the pipeline would harvest>
   - why: <what makes it fun>
   - risks: <scope fuzz, overlap, thin head>
   - calendar: <pin or boost, or —>
   - mined: <Wikipedia category> · <members> members · head <n> · covered <pct>
 ```
+
+Several Works on my machine picks each get their own ` · Works on my machine: ` label; the review surface shows one row per pick (`parsePicks`), and `none` for the Bit Flip shows only the picks.
 
 **entry** is how easy the head is for a general player (1 anyone … 5 deep internals). The examples are drafts from
 memory or a quick check, not harvested: the pipeline replaces them.

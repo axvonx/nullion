@@ -104,9 +104,14 @@ describe('parsePicks', () => {
   it('splits the Bit Flip line into its two picks', () => {
     expect(parsePicks('Dancing Baby (why: a sample file) · Works on my machine: Loss (why: the comic)')).toEqual({
       bitflip: ['Dancing Baby', 'a sample file'],
-      womm: ['Loss', 'the comic'],
+      womm: [['Loss', 'the comic']],
     });
-    expect(parsePicks('.scr (why: x) · Works on my machine: none').womm).toBeNull();
+    expect(parsePicks('.scr (why: x) · Works on my machine: none').womm).toEqual([]);
+  });
+  it('takes several Works on my machine picks, each after its own label', () => {
+    expect(
+      parsePicks('none · Works on my machine: bogosort (why: “O(n!)”) · Works on my machine: sleep sort (why: “zzz”)'),
+    ).toEqual({ bitflip: null, womm: [['bogosort', '“O(n!)”'], ['sleep sort', '“zzz”']] });
   });
 });
 

@@ -10,9 +10,11 @@ queue current").
 
 1. **`REVIEW-womm.md`: Works on my machine re-picked krillion-style across all 222 approved categories (2026-12-08).**
    From krillion's real Too Clever picks (Jensen Huang, Human, Dr Pepper; `docs/research/krillion-internals.md` §7.4):
-   a pick is what players type to be cute, always with a quip at the player. 114 have a pick (26 keep today's with a
-   quip, 9 promote a bank answer, 79 not in the bank: puns and gotchas such as HTML, Clippy, hash browns); 108 have
-   none on purpose, 32 of them dropping today's pick (listed at the end). Untick what isn't clever, then tell Claude:
+   a pick is what players type to be cute, always with a quip at the player, as many as are equally good (bogosort
+   and sleep sort). 115 categories have picks, 12 of them several (128 picks: 30 keep today's with a quip, 13 promote
+   a bank answer, 84 not in the bank: puns and gotchas such as HTML, Clippy, hash browns); 107 have none on purpose,
+   31 of them dropping today's pick (listed at the end). Untick what isn't clever (drop one of several in the owner
+   line), then tell Claude:
    it rewrites `WOMM_RULE`, applies the ticked picks and specs how non-member picks enter the bank.
 2. **`REVIEW-picks.md`: 91 built drafts from rounds 2 and 4 (2026-12-06), 83 ticked to approve, 8 need you.** Each
    item is one draft with its pinned Bit Flip (Opus judge) and Works on my machine (none by default). Ticked = approve

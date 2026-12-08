@@ -225,13 +225,16 @@ export function applyEdit(text: string, edit: Edit): string {
   throw new SheetError(`unknown edit ${JSON.stringify(edit)}`);
 }
 
-/** The Bit Flip / Works on my machine pair of a category item's `Bit Flip:` line, each as [answer, why]. */
-export function parsePicks(text: string): { bitflip: [string, string] | null; womm: [string, string] | null } {
-  const [a, b] = text.split(' · Works on my machine: ');
+/**
+ * The picks of a category item's `Bit Flip:` line, each as [answer, why]: the Bit Flip, then every Works on my
+ * machine, each after its own ` · Works on my machine: ` label (a category may have several).
+ */
+export function parsePicks(text: string): { bitflip: [string, string] | null; womm: [string, string][] } {
+  const [a, ...ws] = text.split(' · Works on my machine: ');
   const one = (s: string | undefined): [string, string] | null => {
     if (!s || /^none\b/i.test(s.trim())) return null;
     const m = /^(.*?) \(why: (.*)\)\s*$/s.exec(s.trim());
     return m ? [m[1]!, m[2]!] : [s.trim(), ''];
   };
-  return { bitflip: one(a), womm: one(b) };
+  return { bitflip: one(a), womm: ws.map(one).filter((w): w is [string, string] => w !== null) };
 }

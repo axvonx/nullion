@@ -225,8 +225,10 @@ function reasonBox(fs: Field[]) {
 function picks(text: string) {
   const { bitflip, womm } = parsePicks(text);
   const wrap = el('div', 'picks');
-  for (const [tier, title, pk] of [['bitflip', 'BIT FLIP', bitflip], ['womm', 'WORKS ON MY MACHINE', womm]] as const) {
-    if (!pk) continue;
+  const rows: ['bitflip' | 'womm', string, [string, string]][] = [];
+  if (bitflip) rows.push(['bitflip', 'BIT FLIP', bitflip]);
+  for (const w of womm) rows.push(['womm', 'WORKS ON MY MACHINE', w]);
+  for (const [tier, title, pk] of rows) {
     const row = el('div', 'pick');
     const ic = tierIcon(tier, 1);
     row.append(ic);
