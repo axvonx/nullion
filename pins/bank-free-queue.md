@@ -1,0 +1,29 @@
+---
+kind: work
+pinned: 2026-12-07
+reviewed: 2026-12-07
+size: session
+wake: when: the other session's bank work (pre-web-online-service, Inbox triage) is committed and no bank run is active
+---
+# Bank edits decided in playtest, waiting for the bank to be free
+
+> owner, 2026-12-07: "(1) wait" (retire refactoring) · "(3) yes, then, and state so directly in the prompt" · "(4) reword, yes, (5) yes, (6) yes" · "(2) yes" (#3 first)
+
+Decided from the blind-spot issues (index: GitHub #12). Each is a `bank/` edit or run, held because another session was
+modifying the bank. In order:
+
+1. **Fix #3 first** (found answers never reach play): the first pipeline item once the bank is free. Start with the
+   precision check: a failed sample flags its own lines instead of blocking the whole category's Inbox
+   (display-technology, cad-software, media-player, text-editor, ode-solver, game-engine were blocked in 8f00d00e).
+   Pipeline edits go in a worktree.
+2. **Retire `refactoring`** (status line), and check that retired categories really stop being served
+   (map-projection was seen in play while retired; noted on #6).
+3. **`cryptographic-hardness-assumption`:** complexity conjectures (ETH, UGC, P ≠ NP) stay out, and the prompt says
+   so directly. Re-check planted clique against that rule (#6).
+4. **`software-metric`:** reword to "Name a code metric (like cyclomatic complexity)" (#6).
+5. **`operating-system`:** add Eylenburg's OS family tree as a source (CC BY-SA 4.0, credit it in
+   `bank/sources/operating-system.json`); its 983 rejected names go through ordinary triage (#8).
+6. **`system-on-chip`:** widen to the historical sense (a whole system on one die), so the Intel 5810 (CHM's first
+   SoC) counts; it's a Bit Flip candidate for the owner (#8).
+
+`proof-system` needs no item: its reword is `REVIEW-prompts.md` item 5, waiting for the owner's tick.
