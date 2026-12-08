@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.16.0-alpha — 2026-12-07
+
 - **Typos no longer turn one acronym into another:** in a name of two or more words, the short words (4 characters or fewer) take at most one typo between them and a capitalised acronym only a swap of two letters, so "RPS algorithm" no longer scores as the expanding polytope algorithm ("EPA algorithm") (GitHub #10).
 
 ## 0.15.0-alpha — 2026-12-07
