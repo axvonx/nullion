@@ -1,0 +1,488 @@
+{
+ "id": "mcmc-sampling-algorithm",
+ "prompt": "Name an MCMC sampling algorithm",
+ "subtitle": "Not plain Monte Carlo like importance sampling, nor tree search",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "Adaptive Metropolis": "accepted:adaptive Metropolis",
+  "Affine invariant ensemble sampler": "accepted:stretch move",
+  "Gibbs": "accepted:Gibbs sampling",
+  "Gibbs sampling": "accepted:Gibbs sampling",
+  "HMC": "accepted:Hamiltonian Monte Carlo",
+  "Hamiltonian Monte Carlo": "accepted:Hamiltonian Monte Carlo",
+  "Hybrid Monte Carlo": "accepted:Hamiltonian Monte Carlo",
+  "MALA": "accepted:Metropolis-adjusted Langevin algorithm",
+  "MH": "accepted:Metropolis-Hastings",
+  "Metropolis": "accepted:Metropolis",
+  "Metropolis Hastings": "accepted:Metropolis-Hastings",
+  "Metropolis-Hastings": "accepted:Metropolis-Hastings",
+  "NUTS": "accepted:No-U-Turn Sampler",
+  "No U-Turn": "accepted:No-U-Turn Sampler",
+  "No-U-Turn Sampler": "accepted:No-U-Turn Sampler",
+  "PMMH": "accepted:pseudo-marginal Metropolis-Hastings",
+  "RJMCMC": "accepted:reversible-jump MCMC",
+  "RWM": "accepted:random-walk Metropolis",
+  "Random walk Metropolis": "accepted:random-walk Metropolis",
+  "Reversible jump MCMC": "accepted:reversible-jump MCMC",
+  "SGLD": "accepted:stochastic gradient Langevin dynamics",
+  "Slice sampling": "accepted:slice sampling",
+  "Wang-Landau": "accepted:Wang-Landau algorithm",
+  "parallel tempering": "accepted:parallel tempering",
+  "simulated tempering": "accepted:simulated tempering"
+ },
+ "origin": {
+  "Adaptive Metropolis": [
+   "prior"
+  ],
+  "Affine invariant ensemble sampler": [
+   "prior"
+  ],
+  "Gibbs": [
+   "prior"
+  ],
+  "Gibbs sampling": [
+   "prior"
+  ],
+  "HMC": [
+   "prior"
+  ],
+  "Hamiltonian Monte Carlo": [
+   "prior"
+  ],
+  "Hybrid Monte Carlo": [
+   "prior"
+  ],
+  "MALA": [
+   "prior"
+  ],
+  "MH": [
+   "prior"
+  ],
+  "Metropolis": [
+   "prior"
+  ],
+  "Metropolis Hastings": [
+   "prior"
+  ],
+  "Metropolis-Hastings": [
+   "prior"
+  ],
+  "NUTS": [
+   "prior"
+  ],
+  "No U-Turn": [
+   "prior"
+  ],
+  "No-U-Turn Sampler": [
+   "prior"
+  ],
+  "PMMH": [
+   "prior"
+  ],
+  "RJMCMC": [
+   "prior"
+  ],
+  "RWM": [
+   "prior"
+  ],
+  "Random walk Metropolis": [
+   "prior"
+  ],
+  "Reversible jump MCMC": [
+   "prior"
+  ],
+  "SGLD": [
+   "prior"
+  ],
+  "Slice sampling": [
+   "prior"
+  ],
+  "Wang-Landau": [
+   "prior"
+  ],
+  "parallel tempering": [
+   "prior"
+  ],
+  "simulated tempering": [
+   "prior"
+  ],
+  "Emcee": [
+   "haiku",
+   "gemini"
+  ],
+  "Ensemble sampler": [
+   "haiku"
+  ],
+  "Hit and run": [
+   "haiku"
+  ],
+  "Importance sampling": [
+   "haiku",
+   "gemini"
+  ],
+  "Langevin": [
+   "haiku",
+   "gemini"
+  ],
+  "Particle MCMC": [
+   "haiku"
+  ],
+  "Riemann manifold HMC": [
+   "haiku"
+  ],
+  "Sequential Monte Carlo": [
+   "obvious-rejected"
+  ],
+  "Slice": [
+   "haiku"
+  ],
+  "Stan": [
+   "gemini"
+  ],
+  "Stan NUTS": [
+   "haiku"
+  ],
+  "ensemble sampling": [
+   "gemini"
+  ],
+  "hit-and-run": [
+   "gemini"
+  ],
+  "rejection sampling": [
+   "gemini"
+  ],
+  "reversible jump": [
+   "gemini"
+  ],
+  "umbrella sampling": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Emcee",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Software tools, libraries, and API calls: Stan, PyMC, emcee",
+   "jev": 1.59,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Software tools, libraries, and API calls: Stan, PyMC, emcee"
+   ]
+  },
+  {
+   "guess": "Ensemble sampler",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named families and variants of a known MCMC method",
+   "jev": 1.87,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Population and tempering: emcee's stretch move"
+   ]
+  },
+  {
+   "guess": "Hit and run",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named algorithms, methods, and designs",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "Importance sampling",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "importance sampling",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "Langevin",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "unadjusted Langevin algorithm (ULA)",
+   "jev": 1.75,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "MALA, unadjusted Langevin algorithm (ULA), SGLD"
+   ]
+  },
+  {
+   "guess": "Particle MCMC",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named algorithms, methods, and designs",
+   "jev": 1.84,
+   "cost": 1
+  },
+  {
+   "guess": "Riemann manifold HMC",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Riemannian HMC",
+   "jev": 1.96,
+   "cost": 1,
+   "form_of": "Riemannian manifold Hamiltonian Monte Carlo"
+  },
+  {
+   "guess": "Sequential Monte Carlo",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sequential Monte Carlo without an MCMC move",
+   "jev": 0.35,
+   "cost": 0
+  },
+  {
+   "guess": "Slice",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "slice sampling",
+   "jev": 1.84,
+   "cost": 1,
+   "form_of": "slice sampling"
+  },
+  {
+   "guess": "Stan",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Stan",
+   "jev": 0.56,
+   "cost": 1
+  },
+  {
+   "guess": "Stan NUTS",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "NUTS as a variant of HMC",
+   "jev": 1.71,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "NUTS as a variant of HMC"
+   ]
+  },
+  {
+   "guess": "ensemble sampling",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named families and variants of a known MCMC method",
+   "jev": 0.93,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Population and tempering: emcee's stretch move"
+   ]
+  },
+  {
+   "guess": "hit-and-run",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named algorithms, methods, and designs",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "rejection sampling",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "rejection sampling",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "reversible jump",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "reversible-jump MCMC (RJMCMC)",
+   "jev": 1.95,
+   "cost": 1,
+   "form_of": "reversible-jump MCMC"
+  },
+  {
+   "guess": "umbrella sampling",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Names used in statistics, ML, physics, or software documentation",
+   "jev": 0.17,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Physics concepts that are not sampling methods"
+   ]
+  }
+ ]
+}

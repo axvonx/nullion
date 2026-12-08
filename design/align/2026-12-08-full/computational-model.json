@@ -1,0 +1,443 @@
+{
+ "id": "computational-model",
+ "prompt": "Name a computational model",
+ "subtitle": "Formal models of computing, not architectures or AI models",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "Boolean circuit": "accepted:Boolean circuit",
+  "Cellular automaton": "accepted:cellular automaton",
+  "Conway's Game of Life": "accepted:Game of Life",
+  "DFA": "accepted:finite automaton",
+  "FSM": "accepted:finite automaton",
+  "Finite automaton": "accepted:finite automaton",
+  "Game of Life": "accepted:Game of Life",
+  "Lambda calculus": "accepted:lambda calculus",
+  "MapReduce": "accepted:MapReduce",
+  "Markov chain": "accepted:Markov chain",
+  "NFA": "accepted:nondeterministic finite automaton",
+  "PDA": "accepted:pushdown automaton",
+  "PRAM": "accepted:parallel random-access machine",
+  "Perceptron": "accepted:perceptron",
+  "Petri net": "accepted:Petri net",
+  "Pushdown automaton": "accepted:pushdown automaton",
+  "RAM model": "accepted:random-access machine",
+  "Random access machine": "accepted:random-access machine",
+  "Register machine": "accepted:register machine",
+  "SKI calculus": "accepted:SKI combinator calculus",
+  "Stack machine": "accepted:stack machine",
+  "Turing machine": "accepted:Turing machine",
+  "actor model": "accepted:actor model",
+  "counter machine": "accepted:counter machine",
+  "finite state machine": "accepted:finite automaton",
+  "universal Turing machine": "accepted:universal Turing machine"
+ },
+ "origin": {
+  "Boolean circuit": [
+   "prior"
+  ],
+  "Cellular automaton": [
+   "prior"
+  ],
+  "Conway's Game of Life": [
+   "prior"
+  ],
+  "DFA": [
+   "prior"
+  ],
+  "FSM": [
+   "prior"
+  ],
+  "Finite automaton": [
+   "prior"
+  ],
+  "Game of Life": [
+   "prior"
+  ],
+  "Lambda calculus": [
+   "prior"
+  ],
+  "MapReduce": [
+   "prior"
+  ],
+  "Markov chain": [
+   "prior"
+  ],
+  "NFA": [
+   "prior"
+  ],
+  "PDA": [
+   "prior"
+  ],
+  "PRAM": [
+   "prior"
+  ],
+  "Perceptron": [
+   "prior"
+  ],
+  "Petri net": [
+   "prior"
+  ],
+  "Pushdown automaton": [
+   "prior"
+  ],
+  "RAM model": [
+   "prior"
+  ],
+  "Random access machine": [
+   "prior"
+  ],
+  "Register machine": [
+   "prior"
+  ],
+  "SKI calculus": [
+   "prior"
+  ],
+  "Stack machine": [
+   "prior"
+  ],
+  "Turing machine": [
+   "prior"
+  ],
+  "actor model": [
+   "prior"
+  ],
+  "counter machine": [
+   "prior"
+  ],
+  "finite state machine": [
+   "prior"
+  ],
+  "universal Turing machine": [
+   "prior"
+  ],
+  "Chomsky hierarchy": [
+   "obvious-rejected"
+  ],
+  "Church-Turing thesis": [
+   "haiku"
+  ],
+  "Combinator": [
+   "haiku"
+  ],
+  "Context-free grammar": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Harvard architecture": [
+   "gemini"
+  ],
+  "Lambda": [
+   "haiku"
+  ],
+  "Logic gates": [
+   "haiku"
+  ],
+  "Neural network": [
+   "haiku",
+   "gemini"
+  ],
+  "Quantum computer": [
+   "haiku",
+   "gemini"
+  ],
+  "Regular expression": [
+   "haiku"
+  ],
+  "TM": [
+   "haiku"
+  ],
+  "Turing": [
+   "haiku"
+  ],
+  "Von Neumann architecture": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Chomsky hierarchy",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A formal or named abstraction of how computation happens",
+   "jev": 0.67,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Complexity classes and results"
+   ]
+  },
+  {
+   "guess": "Church-Turing thesis",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Complexity classes and results (P, NP, PSPACE, the halting problem, Church–Turing thesis)",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "Combinator",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "calculi: lambda calculus, combinatory logic",
+   "jev": 1.62,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "combinatory logic"
+   ]
+  },
+  {
+   "guess": "Context-free grammar",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a system of rules that defines what can be computed and how",
+   "jev": 1.46,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "system of rules that defines what can be computed"
+   ]
+  },
+  {
+   "guess": "Harvard architecture",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Specific chips, ISAs and architectures (x86, ARM, RISC-V, Harvard architecture)",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Lambda",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "calculi: lambda calculus",
+   "jev": 1.76,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "lambda calculus"
+   ]
+  },
+  {
+   "guess": "Logic gates",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "circuit models: Boolean circuit",
+   "jev": 0.34,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Boolean circuit"
+   ]
+  },
+  {
+   "guess": "Neural network",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "neural models: perceptron, Hopfield network, spiking neural network",
+   "jev": 0.17,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Generic words (model, system, machine) without a named formal definition"
+   ]
+  },
+  {
+   "guess": "Quantum computer",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "quantum circuit model",
+   "jev": 0.59,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Specific chips, ISAs and architectures"
+   ]
+  },
+  {
+   "guess": "Regular expression",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a system of rules that defines what can be computed and how",
+   "jev": 0.96,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "system of rules that defines what can be computed"
+   ]
+  },
+  {
+   "guess": "TM",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "automata: ... Turing machine",
+   "jev": 1.84,
+   "cost": 1
+  },
+  {
+   "guess": "Turing",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "automata: ... Turing machine",
+   "jev": 1.17,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Turing machine"
+   ]
+  },
+  {
+   "guess": "Von Neumann architecture",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Specific chips, ISAs and architectures",
+   "jev": 0.03,
+   "cost": 2
+  }
+ ]
+}

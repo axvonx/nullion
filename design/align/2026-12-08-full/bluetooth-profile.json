@@ -1,0 +1,358 @@
+{
+ "id": "bluetooth-profile",
+ "prompt": "Name a Bluetooth profile",
+ "subtitle": "Official SIG profiles, not protocols like GATT or SDP",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "A2DP": "accepted:A2DP",
+  "A2DP profile": "accepted:A2DP",
+  "AVRCP": "accepted:AVRCP",
+  "Advanced Audio Distribution Profile": "accepted:A2DP",
+  "BAP": "accepted:BAP",
+  "DUN": "accepted:DUN",
+  "FTP": "accepted:FTP",
+  "GAP": "accepted:GAP",
+  "HFP": "accepted:HFP",
+  "HID": "accepted:HID",
+  "HOGP": "accepted:HOGP",
+  "HSP": "accepted:HSP",
+  "Hands-Free": "accepted:HFP",
+  "Hands-Free Profile": "accepted:HFP",
+  "Headset": "accepted:HSP",
+  "Headset Profile": "accepted:HSP",
+  "Human Interface Device": "accepted:HID",
+  "MAP": "accepted:MAP",
+  "OPP": "accepted:OPP",
+  "PAN": "accepted:PAN",
+  "PBAP": "accepted:PBAP",
+  "Phone Book Access Profile": "accepted:PBAP",
+  "SPP": "accepted:SPP",
+  "Serial Port Profile": "accepted:SPP"
+ },
+ "origin": {
+  "A2DP": [
+   "prior"
+  ],
+  "A2DP profile": [
+   "prior"
+  ],
+  "AVRCP": [
+   "prior"
+  ],
+  "Advanced Audio Distribution Profile": [
+   "prior"
+  ],
+  "BAP": [
+   "prior"
+  ],
+  "DUN": [
+   "prior"
+  ],
+  "FTP": [
+   "prior"
+  ],
+  "GAP": [
+   "prior"
+  ],
+  "HFP": [
+   "prior"
+  ],
+  "HID": [
+   "prior"
+  ],
+  "HOGP": [
+   "prior"
+  ],
+  "HSP": [
+   "prior"
+  ],
+  "Hands-Free": [
+   "prior"
+  ],
+  "Hands-Free Profile": [
+   "prior"
+  ],
+  "Headset": [
+   "prior"
+  ],
+  "Headset Profile": [
+   "prior"
+  ],
+  "Human Interface Device": [
+   "prior"
+  ],
+  "MAP": [
+   "prior"
+  ],
+  "OPP": [
+   "prior"
+  ],
+  "PAN": [
+   "prior"
+  ],
+  "PBAP": [
+   "prior"
+  ],
+  "Phone Book Access Profile": [
+   "prior"
+  ],
+  "SPP": [
+   "prior"
+  ],
+  "Serial Port Profile": [
+   "prior"
+  ],
+  "A2DP sink": [
+   "haiku"
+  ],
+  "BNEP": [
+   "haiku",
+   "gemini"
+  ],
+  "GATT": [
+   "haiku",
+   "gemini"
+  ],
+  "LDAC": [
+   "gemini"
+  ],
+  "LE Audio": [
+   "haiku",
+   "gemini"
+  ],
+  "OBEX": [
+   "haiku",
+   "gemini"
+  ],
+  "RFCOMM": [
+   "haiku"
+  ],
+  "SDP": [
+   "haiku"
+  ],
+  "aptX": [
+   "gemini"
+  ],
+  "ble": [
+   "playtest"
+  ],
+  "bluetooth low energy": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "A2DP sink",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Roles and device types: source, sink",
+   "jev": 1.68,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Roles and device types: source, sink"
+   ]
+  },
+  {
+   "guess": "BNEP",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and layers: L2CAP, RFCOMM, SDP, AVDTP, AVCTP, GATT, ATT, BNEP",
+   "jev": 0.7,
+   "cost": 2
+  },
+  {
+   "guess": "GATT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and layers: L2CAP, RFCOMM, SDP, AVDTP, AVCTP, GATT",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "LDAC",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Codecs: SBC, AAC, aptX, LC3",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "LE Audio",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Feature and brand names: LE Audio",
+   "jev": 0.53,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Feature and brand names: LE Audio"
+   ]
+  },
+  {
+   "guess": "OBEX",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Players name the profile, not the protocol",
+   "jev": 0.41,
+   "cost": 2
+  },
+  {
+   "guess": "RFCOMM",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and layers: L2CAP, RFCOMM, SDP",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "SDP",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and layers: L2CAP, RFCOMM, SDP",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "aptX",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Codecs: SBC, AAC, aptX, LC3",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "ble",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Covers Classic (BR/EDR) and Low Energy profiles",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "bluetooth low energy",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Covers Classic (BR/EDR) and Low Energy profiles",
+   "jev": 0.05,
+   "cost": 1
+  }
+ ]
+}

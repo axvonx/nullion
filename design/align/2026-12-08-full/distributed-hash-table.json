@@ -1,0 +1,477 @@
+{
+ "id": "distributed-hash-table",
+ "prompt": "Name a distributed hash table",
+ "subtitle": "A key-lookup protocol or overlay design, not a P2P app",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "Amazon Dynamo": "accepted:Dynamo",
+  "BitTorrent DHT": "accepted:BitTorrent Mainline DHT",
+  "CAN": "accepted:Content-addressable network",
+  "Chord": "accepted:Chord",
+  "Chord DHT": "accepted:Chord",
+  "Consistent hashing": "accepted:consistent hashing",
+  "Coral": "accepted:Coral",
+  "Cycloid": "accepted:Cycloid",
+  "Dynamo": "accepted:Dynamo",
+  "Ethereum Discv4": "accepted:Ethereum discv4",
+  "Kademlia": "accepted:Kademlia",
+  "Kademlia DHT": "accepted:Kademlia",
+  "Kelips": "accepted:Kelips",
+  "Koorde": "accepted:Koorde",
+  "Mainline DHT": "accepted:BitTorrent Mainline DHT",
+  "OpenDHT": "accepted:OpenDHT",
+  "Pastry": "accepted:Pastry",
+  "Riak": "accepted:Riak",
+  "SkipNet": "accepted:SkipNet",
+  "Symphony": "accepted:Symphony",
+  "Tapestry": "accepted:Tapestry",
+  "Tox DHT": "accepted:Tox DHT",
+  "Viceroy": "accepted:Viceroy",
+  "Voldemort": "accepted:Voldemort"
+ },
+ "origin": {
+  "Amazon Dynamo": [
+   "prior"
+  ],
+  "BitTorrent DHT": [
+   "prior"
+  ],
+  "CAN": [
+   "prior"
+  ],
+  "Chord": [
+   "prior"
+  ],
+  "Chord DHT": [
+   "prior"
+  ],
+  "Consistent hashing": [
+   "prior"
+  ],
+  "Coral": [
+   "prior"
+  ],
+  "Cycloid": [
+   "prior"
+  ],
+  "Dynamo": [
+   "prior"
+  ],
+  "Ethereum Discv4": [
+   "prior"
+  ],
+  "Kademlia": [
+   "prior"
+  ],
+  "Kademlia DHT": [
+   "prior"
+  ],
+  "Kelips": [
+   "prior"
+  ],
+  "Koorde": [
+   "prior"
+  ],
+  "Mainline DHT": [
+   "prior"
+  ],
+  "OpenDHT": [
+   "prior"
+  ],
+  "Pastry": [
+   "prior"
+  ],
+  "Riak": [
+   "prior"
+  ],
+  "SkipNet": [
+   "prior"
+  ],
+  "Symphony": [
+   "prior"
+  ],
+  "Tapestry": [
+   "prior"
+  ],
+  "Tox DHT": [
+   "prior"
+  ],
+  "Viceroy": [
+   "prior"
+  ],
+  "Voldemort": [
+   "prior"
+  ],
+  "Apache Cassandra": [
+   "haiku"
+  ],
+  "Bamboo": [
+   "gemini"
+  ],
+  "BitTorrent": [
+   "haiku"
+  ],
+  "Bitcoin": [
+   "haiku"
+  ],
+  "Cassandra": [
+   "haiku",
+   "gemini"
+  ],
+  "Ceph": [
+   "haiku"
+  ],
+  "DynamoDB": [
+   "haiku"
+  ],
+  "Ethereum": [
+   "haiku"
+  ],
+  "Freenet": [
+   "haiku"
+  ],
+  "Hash ring": [
+   "haiku"
+  ],
+  "IPFS": [
+   "haiku",
+   "gemini"
+  ],
+  "Memcached": [
+   "haiku"
+  ],
+  "Redis Cluster": [
+   "haiku"
+  ],
+  "Tornado": [
+   "gemini"
+  ],
+  "Vuze DHT": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Apache Cassandra",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Cassandra's token ring",
+   "jev": 0.69,
+   "cost": 1,
+   "form_of": "Cassandra token ring"
+  },
+  {
+   "guess": "Bamboo",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named DHT protocols",
+   "jev": 0.93,
+   "cost": 1,
+   "form_of": "Bamboo DHT"
+  },
+  {
+   "guess": "BitTorrent",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Program or project names when people name them as the DHT",
+   "jev": 0.23,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Program or project names when people name them as the DHT (IPFS DHT, Mainline DHT)"
+   ]
+  },
+  {
+   "guess": "Bitcoin",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are named DHT designs",
+   "jev": 0.33,
+   "cost": 1
+  },
+  {
+   "guess": "Cassandra",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Cassandra's token ring",
+   "jev": 0.3,
+   "cost": 2,
+   "form_of": "Cassandra token ring"
+  },
+  {
+   "guess": "Ceph",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "keys are mapped to nodes by a hashing scheme",
+   "jev": 0.39,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Distributed databases that do not use hash-based key placement"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "DynamoDB",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Dynamo-style stores",
+   "jev": 0.68,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Production systems named by their DHT design, including Dynamo-style stores"
+   ]
+  },
+  {
+   "guess": "Ethereum",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Program or project names when people name them as the DHT",
+   "jev": 0.23,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Ethereum discv5/Kademlia-style node discovery"
+   ]
+  },
+  {
+   "guess": "Freenet",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Freenet's key routing",
+   "jev": 0.3,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "in",
+    "Freenet's key routing"
+   ],
+   "by": "sonnet",
+   "form_of": "Freenet key routing"
+  },
+  {
+   "guess": "Hash ring",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Consistent-hashing schemes that are named",
+   "jev": 1.26,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Consistent-hashing schemes that are named and used to locate keys across nodes"
+   ]
+  },
+  {
+   "guess": "IPFS",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Program or project names when people name them as the DHT",
+   "jev": 0.79,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Program or project names when people name them as the DHT (IPFS DHT, Mainline DHT)"
+   ]
+  },
+  {
+   "guess": "Memcached",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain key-value stores with a central index or single-leader design",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "Redis Cluster",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain key-value stores with a central index or single-leader design",
+   "jev": 0.81,
+   "cost": 1
+  },
+  {
+   "guess": "Tornado",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers are named DHT designs",
+   "jev": 0.34,
+   "cost": 1
+  },
+  {
+   "guess": "Vuze DHT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Program or project names when people name them as the DHT",
+   "jev": 1.1,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "in",
+    "BitTorrent Mainline DHT (Kademlia-based)"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

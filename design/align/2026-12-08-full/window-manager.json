@@ -1,0 +1,124 @@
+{
+ "id": "window-manager",
+ "prompt": "Name a window manager",
+ "subtitle": "Not whole desktops like GNOME, nor display servers or compositors",
+ "has_spec": true,
+ "probes": 28,
+ "accepted": {
+  "AwesomeWM": "accepted:awesome",
+  "Compiz": "accepted:Compiz",
+  "Enlightenment": "accepted:Enlightenment",
+  "Fluxbox": "accepted:Fluxbox",
+  "Fvwm": "accepted:FVWM",
+  "Hyprland": "accepted:Hyprland",
+  "IceWM": "accepted:IceWM",
+  "KWin": "accepted:KWin",
+  "Metacity": "accepted:Metacity",
+  "Mutter": "accepted:Mutter",
+  "Openbox": "accepted:Openbox",
+  "awesome": "accepted:awesome",
+  "bspwm": "accepted:bspwm",
+  "dwm": "accepted:dwm",
+  "herbstluftwm": "accepted:herbstluftwm",
+  "i3": "accepted:i3",
+  "i3 window manager": "accepted:i3",
+  "i3wm": "accepted:i3",
+  "labwc": "accepted:labwc",
+  "qtile": "accepted:Qtile",
+  "ratpoison": "accepted:ratpoison",
+  "river": "accepted:river",
+  "sway": "accepted:Sway",
+  "twm": "accepted:twm",
+  "wayfire": "accepted:Wayfire",
+  "windowmaker": "accepted:Window Maker",
+  "xfwm4": "accepted:Xfwm4",
+  "xmonad": "accepted:xmonad"
+ },
+ "origin": {
+  "AwesomeWM": [
+   "prior"
+  ],
+  "Compiz": [
+   "prior"
+  ],
+  "Enlightenment": [
+   "prior"
+  ],
+  "Fluxbox": [
+   "prior"
+  ],
+  "Fvwm": [
+   "prior"
+  ],
+  "Hyprland": [
+   "prior"
+  ],
+  "IceWM": [
+   "prior"
+  ],
+  "KWin": [
+   "prior"
+  ],
+  "Metacity": [
+   "prior"
+  ],
+  "Mutter": [
+   "prior"
+  ],
+  "Openbox": [
+   "prior"
+  ],
+  "awesome": [
+   "prior"
+  ],
+  "bspwm": [
+   "prior"
+  ],
+  "dwm": [
+   "prior"
+  ],
+  "herbstluftwm": [
+   "prior"
+  ],
+  "i3": [
+   "prior"
+  ],
+  "i3 window manager": [
+   "prior"
+  ],
+  "i3wm": [
+   "prior"
+  ],
+  "labwc": [
+   "prior"
+  ],
+  "qtile": [
+   "prior"
+  ],
+  "ratpoison": [
+   "prior"
+  ],
+  "river": [
+   "prior"
+  ],
+  "sway": [
+   "prior"
+  ],
+  "twm": [
+   "prior"
+  ],
+  "wayfire": [
+   "prior"
+  ],
+  "windowmaker": [
+   "prior"
+  ],
+  "xfwm4": [
+   "prior"
+  ],
+  "xmonad": [
+   "prior"
+  ]
+ },
+ "rows": []
+}

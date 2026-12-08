@@ -1,0 +1,361 @@
+{
+ "id": "bug-tracker",
+ "prompt": "Name a bug tracker",
+ "subtitle": "Issue-tracking systems, not crash reporters or task boards",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "Azure DevOps": "accepted:Azure Boards",
+  "Bitbucket": "accepted:Bitbucket Issues",
+  "Bugzilla": "accepted:Bugzilla",
+  "FogBugz": "accepted:FogBugz",
+  "GitHub": "accepted:GitHub Issues",
+  "GitHub Issues": "accepted:GitHub Issues",
+  "GitLab": "accepted:GitLab Issues",
+  "GitLab Issues": "accepted:GitLab Issues",
+  "Gitea": "accepted:Gitea Issues",
+  "Jira": "accepted:Jira",
+  "Launchpad": "accepted:Launchpad Bugs",
+  "Linear": "accepted:Linear",
+  "Mantis": "accepted:Mantis Bug Tracker",
+  "MantisBT": "accepted:Mantis Bug Tracker",
+  "Phabricator": "accepted:Phabricator",
+  "Pivotal Tracker": "accepted:Pivotal Tracker",
+  "Rally": "accepted:Rally",
+  "Redmine": "accepted:Redmine",
+  "Shortcut": "accepted:Shortcut",
+  "SourceForge": "accepted:SourceForge",
+  "Trac": "accepted:Trac",
+  "YouTrack": "accepted:YouTrack"
+ },
+ "origin": {
+  "Azure DevOps": [
+   "prior"
+  ],
+  "Bitbucket": [
+   "prior"
+  ],
+  "Bugzilla": [
+   "prior"
+  ],
+  "FogBugz": [
+   "prior"
+  ],
+  "GitHub": [
+   "prior"
+  ],
+  "GitHub Issues": [
+   "prior"
+  ],
+  "GitLab": [
+   "prior"
+  ],
+  "GitLab Issues": [
+   "prior"
+  ],
+  "Gitea": [
+   "prior"
+  ],
+  "Jira": [
+   "prior"
+  ],
+  "Launchpad": [
+   "prior"
+  ],
+  "Linear": [
+   "prior"
+  ],
+  "Mantis": [
+   "prior"
+  ],
+  "MantisBT": [
+   "prior"
+  ],
+  "Phabricator": [
+   "prior"
+  ],
+  "Pivotal Tracker": [
+   "prior"
+  ],
+  "Rally": [
+   "prior"
+  ],
+  "Redmine": [
+   "prior"
+  ],
+  "Shortcut": [
+   "prior"
+  ],
+  "SourceForge": [
+   "prior"
+  ],
+  "Trac": [
+   "prior"
+  ],
+  "YouTrack": [
+   "prior"
+  ],
+  "Asana": [
+   "haiku",
+   "gemini"
+  ],
+  "Basecamp": [
+   "gemini"
+  ],
+  "Bugs": [
+   "haiku"
+  ],
+  "Bugzilla Mozilla": [
+   "haiku"
+  ],
+  "ClickUp": [
+   "gemini"
+  ],
+  "Excel": [
+   "gemini"
+  ],
+  "Git": [
+   "haiku"
+  ],
+  "Issue tracker": [
+   "haiku"
+  ],
+  "Monday.com": [
+   "gemini"
+  ],
+  "Notion": [
+   "gemini"
+  ],
+  "Sentry": [
+   "haiku",
+   "gemini"
+  ],
+  "Trello": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bugs",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "Asana",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic to-do, kanban and task boards",
+   "jev": 0.1,
+   "cost": 2
+  },
+  {
+   "guess": "Basecamp",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A software system that records, prioritises and follows defect reports",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "Bugzilla Mozilla",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "one instance of a tracker",
+   "jev": 1.9,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "one instance of a tracker"
+   ]
+  },
+  {
+   "guess": "ClickUp",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic to-do, kanban and task boards",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "Excel",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A software system that records, prioritises and follows defect reports",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "Git",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A software system that records, prioritises and follows defect reports",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "Issue tracker",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Named bug trackers and defect-tracking systems",
+   "jev": 0.57,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Named bug trackers and defect-tracking systems"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Monday.com",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic to-do, kanban and task boards",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "Notion",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic to-do, kanban and task boards",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "Sentry",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Error and crash reporters that collect telemetry rather than tracking defects",
+   "jev": 0.16,
+   "cost": 2
+  },
+  {
+   "guess": "Trello",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic to-do, kanban and task boards",
+   "jev": 0.08,
+   "cost": 2
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "id": "refactoring",
+ "prompt": "Name a refactoring",
+ "subtitle": "A named behaviour-preserving change, not a smell, pattern or tool",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Change Signature": "accepted:rename method",
+  "Consolidate Duplicate Conditional Fragments": "accepted:slide statements",
+  "Decompose Conditional": "accepted:decompose conditional",
+  "Encapsulate Field": "accepted:encapsulate field",
+  "Extract Class": "accepted:extract class",
+  "Extract Function": "accepted:extract method",
+  "Extract Method": "accepted:extract method",
+  "Extract Variable": "accepted:extract variable",
+  "Extract interface": "accepted:extract interface",
+  "Guard clause": "accepted:replace nested conditional with guard clauses",
+  "Inline Method": "accepted:inline method",
+  "Inline Variable": "accepted:inline variable",
+  "Inline class": "accepted:inline class",
+  "Introduce Null Object": "accepted:introduce null object",
+  "Introduce Parameter Object": "accepted:introduce parameter object",
+  "Move Function": "accepted:move method",
+  "Move Method": "accepted:move method",
+  "Pull Up Method": "accepted:pull up method",
+  "Push Down Method": "accepted:push down method",
+  "Remove Dead Code": "accepted:remove dead code",
+  "Rename": "accepted:rename method",
+  "Rename Variable": "accepted:rename variable",
+  "Replace Conditional with Polymorphism": "accepted:replace conditional with polymorphism",
+  "Replace Nested Conditional with Guard Clauses": "accepted:replace nested conditional with guard clauses",
+  "Replace Temp with Query": "accepted:replace temp with query",
+  "Split Loop": "accepted:split loop"
+ },
+ "origin": {
+  "Change Signature": [
+   "prior"
+  ],
+  "Consolidate Duplicate Conditional Fragments": [
+   "prior"
+  ],
+  "Decompose Conditional": [
+   "prior"
+  ],
+  "Encapsulate Field": [
+   "prior"
+  ],
+  "Extract Class": [
+   "prior"
+  ],
+  "Extract Function": [
+   "prior"
+  ],
+  "Extract Method": [
+   "prior"
+  ],
+  "Extract Variable": [
+   "prior"
+  ],
+  "Extract interface": [
+   "prior"
+  ],
+  "Guard clause": [
+   "prior"
+  ],
+  "Inline Method": [
+   "prior"
+  ],
+  "Inline Variable": [
+   "prior"
+  ],
+  "Inline class": [
+   "prior"
+  ],
+  "Introduce Null Object": [
+   "prior"
+  ],
+  "Introduce Parameter Object": [
+   "prior"
+  ],
+  "Move Function": [
+   "prior"
+  ],
+  "Move Method": [
+   "prior"
+  ],
+  "Pull Up Method": [
+   "prior"
+  ],
+  "Push Down Method": [
+   "prior"
+  ],
+  "Remove Dead Code": [
+   "prior"
+  ],
+  "Rename": [
+   "prior"
+  ],
+  "Rename Variable": [
+   "prior"
+  ],
+  "Replace Conditional with Polymorphism": [
+   "prior"
+  ],
+  "Replace Nested Conditional with Guard Clauses": [
+   "prior"
+  ],
+  "Replace Temp with Query": [
+   "prior"
+  ],
+  "Split Loop": [
+   "prior"
+  ],
+  "DRY": [
+   "gemini"
+  ],
+  "Dead code elimination": [
+   "gemini"
+  ],
+  "Dependency injection": [
+   "gemini"
+  ],
+  "Replace Magic Number with Constant": [
+   "haiku",
+   "gemini"
+  ],
+  "Simplify Conditional": [
+   "haiku",
+   "gemini"
+  ],
+  "Wrap method": [
+   "gemini"
+  ],
+  "beep": [
+   "playtest"
+  ],
+  "f": [
+   "playtest"
+  ],
+  "modular": [
+   "playtest"
+  ],
+  "modularization": [
+   "playtest"
+  ],
+  "rope": [
+   "playtest"
+  ],
+  "unspaghetti": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "DRY",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the name people use for the change",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Dead code elimination",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Refactoring names that are established terms",
+   "jev": 1.45,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "behaviour-preserving change"
+   ]
+  },
+  {
+   "guess": "Dependency injection",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns: Factory Method, Visitor, Strategy.",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "Replace Magic Number with Constant",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Named refactorings from Fowler's catalogue and its editions",
+   "jev": 1.87,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "in",
+    "Fowler's catalogue and its editions"
+   ],
+   "by": "sonnet",
+   "form_of": "replace magic literal"
+  },
+  {
+   "guess": "Simplify Conditional",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 1.68,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Decompose Conditional"
+   ]
+  },
+  {
+   "guess": "Wrap method",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Refactoring names that are established terms, including those shown in IDE menus",
+   "jev": 1.44,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "has a name in a catalogue, book, paper or tool"
+   ]
+  },
+  {
+   "guess": "beep",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "f",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "modular",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the name people use for the change",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "modularization",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the name people use for the change",
+   "jev": 0.92,
+   "cost": 1
+  },
+  {
+   "guess": "rope",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tools and products: ReSharper, Rope, IntelliJ.",
+   "jev": 1.28,
+   "cost": 1
+  },
+  {
+   "guess": "unspaghetti",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ad-hoc edits no one names",
+   "jev": 0.39,
+   "cost": 1
+  }
+ ]
+}

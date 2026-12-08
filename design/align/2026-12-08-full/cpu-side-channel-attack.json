@@ -1,0 +1,219 @@
+{
+ "id": "cpu-side-channel-attack",
+ "prompt": "Name a CPU side-channel attack",
+ "subtitle": "A specific named attack, not a general technique or a fix",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "BranchScope": "accepted:BranchScope",
+  "Collide+Power": "accepted:Collide+Power",
+  "DPA": "accepted:power analysis",
+  "Downfall": "accepted:Gather Data Sampling",
+  "Evict+Time": "accepted:Evict+Time",
+  "Fallout": "accepted:Fallout",
+  "Flush+Reload": "accepted:Flush+Reload",
+  "Foreshadow": "accepted:L1 Terminal Fault",
+  "Hertzbleed": "accepted:Hertzbleed",
+  "Inception": "accepted:Speculative Return Stack Overflow",
+  "L1TF": "accepted:L1 Terminal Fault",
+  "LVI": "accepted:Load Value Injection",
+  "MDS": "accepted:Microarchitectural Data Sampling",
+  "Meltdown": "accepted:Meltdown",
+  "NetSpectre": "accepted:NetSpectre",
+  "PLATYPUS": "accepted:PLATYPUS",
+  "Plundervolt": "accepted:Plundervolt",
+  "Prime+Probe": "accepted:Prime+Probe",
+  "RIDL": "accepted:RIDL",
+  "Retbleed": "accepted:Retbleed",
+  "Rowhammer": "accepted:Rowhammer",
+  "Spectre": "accepted:Spectre",
+  "Spectre v1": "accepted:Spectre v1",
+  "Spectre v2": "accepted:Spectre v2",
+  "SpectreRSB": "accepted:SpectreRSB",
+  "TLBleed": "accepted:TLBleed",
+  "Zenbleed": "accepted:Zenbleed",
+  "ZombieLoad": "accepted:ZombieLoad",
+  "acoustic cryptanalysis": "accepted:acoustic cryptanalysis",
+  "cache timing attack": "accepted:timing attack",
+  "differential power analysis": "accepted:power analysis",
+  "electromagnetic attack": "accepted:electromagnetic attack",
+  "power analysis": "accepted:power analysis",
+  "timing attack": "accepted:timing attack"
+ },
+ "origin": {
+  "BranchScope": [
+   "prior"
+  ],
+  "Collide+Power": [
+   "prior"
+  ],
+  "DPA": [
+   "prior"
+  ],
+  "Downfall": [
+   "prior"
+  ],
+  "Evict+Time": [
+   "prior"
+  ],
+  "Fallout": [
+   "prior"
+  ],
+  "Flush+Reload": [
+   "prior"
+  ],
+  "Foreshadow": [
+   "prior"
+  ],
+  "Hertzbleed": [
+   "prior"
+  ],
+  "Inception": [
+   "prior"
+  ],
+  "L1TF": [
+   "prior"
+  ],
+  "LVI": [
+   "prior"
+  ],
+  "MDS": [
+   "prior"
+  ],
+  "Meltdown": [
+   "prior"
+  ],
+  "NetSpectre": [
+   "prior"
+  ],
+  "PLATYPUS": [
+   "prior"
+  ],
+  "Plundervolt": [
+   "prior"
+  ],
+  "Prime+Probe": [
+   "prior"
+  ],
+  "RIDL": [
+   "prior"
+  ],
+  "Retbleed": [
+   "prior"
+  ],
+  "Rowhammer": [
+   "prior"
+  ],
+  "Spectre": [
+   "prior"
+  ],
+  "Spectre v1": [
+   "prior"
+  ],
+  "Spectre v2": [
+   "prior"
+  ],
+  "SpectreRSB": [
+   "prior"
+  ],
+  "TLBleed": [
+   "prior"
+  ],
+  "Zenbleed": [
+   "prior"
+  ],
+  "ZombieLoad": [
+   "prior"
+  ],
+  "acoustic cryptanalysis": [
+   "prior"
+  ],
+  "cache timing attack": [
+   "prior"
+  ],
+  "differential power analysis": [
+   "prior"
+  ],
+  "electromagnetic attack": [
+   "prior"
+  ],
+  "power analysis": [
+   "prior"
+  ],
+  "timing attack": [
+   "prior"
+  ],
+  "Meltdown and Spectre": [
+   "obvious-rejected"
+  ],
+  "Meltdown v3": [
+   "haiku"
+  ],
+  "cold boot attack": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Meltdown and Spectre",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named attacks on CPUs ... Transient-execution attacks count",
+   "jev": 1.29,
+   "cost": 0
+  },
+  {
+   "guess": "Meltdown v3",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Meltdown",
+   "jev": 0.66,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Transient-execution attacks count"
+   ],
+   "by": "sonnet",
+   "form_of": "Meltdown"
+  },
+  {
+   "guess": "cold boot attack",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Side channels outside the CPU",
+   "jev": 0.46,
+   "cost": 1
+  }
+ ]
+}

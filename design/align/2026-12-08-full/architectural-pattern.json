@@ -1,0 +1,359 @@
+{
+ "id": "architectural-pattern",
+ "prompt": "Name an architectural pattern",
+ "subtitle": "System-level styles, not class-level patterns like Singleton",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "Blackboard": "accepted:blackboard",
+  "Broker": "accepted:Broker",
+  "CQRS": "accepted:CQRS",
+  "Clean architecture": "accepted:Clean architecture",
+  "Client-server": "accepted:client-server",
+  "Event Sourcing": "accepted:event sourcing",
+  "Event-driven": "accepted:event-driven architecture",
+  "Hexagonal": "accepted:hexagonal architecture",
+  "Layered": "accepted:layered architecture",
+  "MVC": "accepted:MVC",
+  "MVP": "accepted:model–view–presenter",
+  "MVVM": "accepted:model–view–viewmodel",
+  "Microservices": "accepted:microservices",
+  "Model-view-controller": "accepted:MVC",
+  "Monolith": "accepted:monolith",
+  "Onion Architecture": "accepted:onion architecture",
+  "P2P": "accepted:peer-to-peer",
+  "Peer-to-peer": "accepted:peer-to-peer",
+  "Pipe and Filter": "accepted:pipe and filter",
+  "Pipes and filters": "accepted:pipe and filter",
+  "Ports and Adapters": "accepted:hexagonal architecture",
+  "SOA": "accepted:service-oriented architecture",
+  "Service-Oriented Architecture": "accepted:service-oriented architecture"
+ },
+ "origin": {
+  "Blackboard": [
+   "prior"
+  ],
+  "Broker": [
+   "prior"
+  ],
+  "CQRS": [
+   "prior"
+  ],
+  "Clean architecture": [
+   "prior"
+  ],
+  "Client-server": [
+   "prior"
+  ],
+  "Event Sourcing": [
+   "prior"
+  ],
+  "Event-driven": [
+   "prior"
+  ],
+  "Hexagonal": [
+   "prior"
+  ],
+  "Layered": [
+   "prior"
+  ],
+  "MVC": [
+   "prior"
+  ],
+  "MVP": [
+   "prior"
+  ],
+  "MVVM": [
+   "prior"
+  ],
+  "Microservices": [
+   "prior"
+  ],
+  "Model-view-controller": [
+   "prior"
+  ],
+  "Monolith": [
+   "prior"
+  ],
+  "Onion Architecture": [
+   "prior"
+  ],
+  "P2P": [
+   "prior"
+  ],
+  "Peer-to-peer": [
+   "prior"
+  ],
+  "Pipe and Filter": [
+   "prior"
+  ],
+  "Pipes and filters": [
+   "prior"
+  ],
+  "Ports and Adapters": [
+   "prior"
+  ],
+  "SOA": [
+   "prior"
+  ],
+  "Service-Oriented Architecture": [
+   "prior"
+  ],
+  "Factory": [
+   "haiku"
+  ],
+  "Microkernel": [
+   "haiku"
+  ],
+  "N-tier": [
+   "gemini"
+  ],
+  "Observer": [
+   "haiku"
+  ],
+  "Onion": [
+   "haiku"
+  ],
+  "Pub-Sub": [
+   "gemini"
+  ],
+  "Repository": [
+   "haiku"
+  ],
+  "Serverless": [
+   "haiku",
+   "gemini"
+  ],
+  "Singleton": [
+   "haiku"
+  ],
+  "Space-based": [
+   "haiku"
+  ],
+  "Throttling": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Factory",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns of the class or object level",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Microkernel",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "microkernel (plug-in architecture)",
+   "jev": 1.95,
+   "cost": 1,
+   "form_of": "microkernel architecture"
+  },
+  {
+   "guess": "N-tier",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "layered (n-tier, three-tier)",
+   "jev": 1.87,
+   "cost": 1,
+   "form_of": "layered architecture"
+  },
+  {
+   "guess": "Observer",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns of the class or object level",
+   "jev": 0.29,
+   "cost": 1
+  },
+  {
+   "guess": "Onion",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "onion",
+   "jev": 1.65,
+   "cost": 1,
+   "form_of": "onion architecture"
+  },
+  {
+   "guess": "Pub-Sub",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "publish-subscribe",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "Repository",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "not the code inside one class",
+   "jev": 0.54,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "the code inside one class"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Serverless",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "cloud and distributed-systems references",
+   "jev": 1.73,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Products, frameworks and platforms"
+   ]
+  },
+  {
+   "guess": "Singleton",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Design patterns of the class or object level",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Space-based",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "space-based architecture",
+   "jev": 1.76,
+   "cost": 1,
+   "form_of": "space-based architecture"
+  },
+  {
+   "guess": "Throttling",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Idioms and coding techniques",
+   "jev": 0.23,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Principles and qualities"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

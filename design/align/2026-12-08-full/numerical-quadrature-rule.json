@@ -1,0 +1,313 @@
+{
+ "id": "numerical-quadrature-rule",
+ "prompt": "Name a numerical quadrature rule",
+ "subtitle": "A named rule for estimating an integral, not plain Monte Carlo",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "Adaptive Simpson": "accepted:Adaptive Simpson's method",
+  "Boole's rule": "accepted:Boole's rule",
+  "Clenshaw-Curtis": "accepted:Clenshaw-Curtis",
+  "Fejér quadrature": "accepted:Fejér quadrature",
+  "Filon quadrature": "accepted:Filon quadrature",
+  "Gauss quadrature": "accepted:Gaussian quadrature",
+  "Gauss-Hermite": "accepted:Gauss–Hermite quadrature",
+  "Gauss-Kronrod": "accepted:Gauss–Kronrod",
+  "Gauss-Laguerre": "accepted:Gauss–Laguerre quadrature",
+  "Gauss-Legendre": "accepted:Gauss–Legendre quadrature",
+  "Gauss-Legendre quadrature": "accepted:Gauss–Legendre quadrature",
+  "Gaussian quadrature": "accepted:Gaussian quadrature",
+  "Lebedev quadrature": "accepted:Lebedev quadrature",
+  "Newton-Cotes": "accepted:Newton–Cotes formulas",
+  "Romberg": "accepted:Romberg integration",
+  "Romberg integration": "accepted:Romberg integration",
+  "Simpson": "accepted:Simpson's rule",
+  "Simpson's 3/8 rule": "accepted:Simpson's 3/8 rule",
+  "Simpson's rule": "accepted:Simpson's rule",
+  "Simpsons rule": "accepted:Simpson's rule",
+  "Weddle's rule": "accepted:Weddle's rule",
+  "adaptive Simpson's": "accepted:Adaptive Simpson's method",
+  "midpoint rule": "accepted:midpoint rule",
+  "rectangle rule": "accepted:Rectangle rule",
+  "tanh-sinh quadrature": "accepted:tanh–sinh quadrature",
+  "trapezium rule": "accepted:trapezoidal rule",
+  "trapezoid rule": "accepted:trapezoidal rule",
+  "trapezoidal rule": "accepted:trapezoidal rule"
+ },
+ "origin": {
+  "Adaptive Simpson": [
+   "prior"
+  ],
+  "Boole's rule": [
+   "prior"
+  ],
+  "Clenshaw-Curtis": [
+   "prior"
+  ],
+  "Fejér quadrature": [
+   "prior"
+  ],
+  "Filon quadrature": [
+   "prior"
+  ],
+  "Gauss quadrature": [
+   "prior"
+  ],
+  "Gauss-Hermite": [
+   "prior"
+  ],
+  "Gauss-Kronrod": [
+   "prior"
+  ],
+  "Gauss-Laguerre": [
+   "prior"
+  ],
+  "Gauss-Legendre": [
+   "prior"
+  ],
+  "Gauss-Legendre quadrature": [
+   "prior"
+  ],
+  "Gaussian quadrature": [
+   "prior"
+  ],
+  "Lebedev quadrature": [
+   "prior"
+  ],
+  "Newton-Cotes": [
+   "prior"
+  ],
+  "Romberg": [
+   "prior"
+  ],
+  "Romberg integration": [
+   "prior"
+  ],
+  "Simpson": [
+   "prior"
+  ],
+  "Simpson's 3/8 rule": [
+   "prior"
+  ],
+  "Simpson's rule": [
+   "prior"
+  ],
+  "Simpsons rule": [
+   "prior"
+  ],
+  "Weddle's rule": [
+   "prior"
+  ],
+  "adaptive Simpson's": [
+   "prior"
+  ],
+  "midpoint rule": [
+   "prior"
+  ],
+  "rectangle rule": [
+   "prior"
+  ],
+  "tanh-sinh quadrature": [
+   "prior"
+  ],
+  "trapezium rule": [
+   "prior"
+  ],
+  "trapezoid rule": [
+   "prior"
+  ],
+  "trapezoidal rule": [
+   "prior"
+  ],
+  "Gauss": [
+   "obvious-rejected"
+  ],
+  "Gauss-Chebyshev": [
+   "gemini"
+  ],
+  "Gauss-Lobatto": [
+   "gemini"
+  ],
+  "Monte Carlo integration": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Riemann sum": [
+   "haiku",
+   "gemini"
+  ],
+  "left Riemann sum": [
+   "haiku",
+   "gemini"
+  ],
+  "quasi-Monte Carlo": [
+   "gemini"
+  ],
+  "right Riemann sum": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Gauss",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Gauss-named results that are not quadrature rules",
+   "jev": 1.69,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Gauss–Legendre, Gauss–Hermite"
+   ]
+  },
+  {
+   "guess": "Gauss-Chebyshev",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Gauss–Chebyshev",
+   "jev": 1.94,
+   "cost": 1,
+   "form_of": "Gauss–Chebyshev quadrature"
+  },
+  {
+   "guess": "Gauss-Lobatto",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Gauss–Radau, Gauss–Lobatto",
+   "jev": 1.97,
+   "cost": 1,
+   "form_of": "Gauss–Lobatto quadrature"
+  },
+  {
+   "guess": "Monte Carlo integration",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Monte Carlo integration as a general method",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "Riemann sum",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Rules named after a person, a method family",
+   "jev": 1.2,
+   "cost": 2
+  },
+  {
+   "guess": "left Riemann sum",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named rule that gives nodes and weights",
+   "jev": 1.47,
+   "cost": 2
+  },
+  {
+   "guess": "quasi-Monte Carlo",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "quasi-Monte Carlo rules: rank-1 lattice rules",
+   "jev": 0.46,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "point sets such as Halton, Sobol' and Niederreiter sequences used as quadrature nodes"
+   ]
+  },
+  {
+   "guess": "right Riemann sum",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named rule that gives nodes and weights",
+   "jev": 1.39,
+   "cost": 1
+  }
+ ]
+}

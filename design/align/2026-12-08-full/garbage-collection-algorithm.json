@@ -1,0 +1,458 @@
+{
+ "id": "garbage-collection-algorithm",
+ "prompt": "Name a garbage collection algorithm",
+ "subtitle": "A GC scheme or collector, not tuning flags or allocators",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "Baker's algorithm": "accepted:Baker's algorithm",
+  "Boehm GC": "accepted:Boehm GC",
+  "CMS": "accepted:Concurrent Mark Sweep",
+  "Cheney": "accepted:Cheney's algorithm",
+  "Cheney's algorithm": "accepted:Cheney's algorithm",
+  "Concurrent mark sweep": "accepted:Concurrent Mark Sweep",
+  "Copying GC": "accepted:copying garbage collection",
+  "Copying collector": "accepted:copying garbage collection",
+  "Epsilon": "accepted:Epsilon GC",
+  "G1": "accepted:G1",
+  "G1GC": "accepted:G1",
+  "Garbage first": "accepted:G1",
+  "Generational": "accepted:generational garbage collection",
+  "Generational GC": "accepted:generational garbage collection",
+  "Immix": "accepted:Immix",
+  "Incremental GC": "accepted:incremental garbage collection",
+  "LXR": "accepted:LXR",
+  "Mark and compact": "accepted:mark-compact",
+  "Mark and sweep": "accepted:mark-sweep",
+  "Mark sweep": "accepted:mark-sweep",
+  "Mark-and-sweep": "accepted:mark-sweep",
+  "Mark-compact": "accepted:mark-compact",
+  "Parallel GC": "accepted:Parallel GC",
+  "Ref counting": "accepted:reference counting",
+  "Reference counting": "accepted:reference counting",
+  "Semi-space": "accepted:copying garbage collection",
+  "Shenandoah": "accepted:Shenandoah",
+  "Tri-color marking": "accepted:tri-color marking",
+  "ZGC": "accepted:ZGC",
+  "stop and copy": "accepted:copying garbage collection"
+ },
+ "origin": {
+  "Baker's algorithm": [
+   "prior"
+  ],
+  "Boehm GC": [
+   "prior"
+  ],
+  "CMS": [
+   "prior"
+  ],
+  "Cheney": [
+   "prior"
+  ],
+  "Cheney's algorithm": [
+   "prior"
+  ],
+  "Concurrent mark sweep": [
+   "prior"
+  ],
+  "Copying GC": [
+   "prior"
+  ],
+  "Copying collector": [
+   "prior"
+  ],
+  "Epsilon": [
+   "prior"
+  ],
+  "G1": [
+   "prior"
+  ],
+  "G1GC": [
+   "prior"
+  ],
+  "Garbage first": [
+   "prior"
+  ],
+  "Generational": [
+   "prior"
+  ],
+  "Generational GC": [
+   "prior"
+  ],
+  "Immix": [
+   "prior"
+  ],
+  "Incremental GC": [
+   "prior"
+  ],
+  "LXR": [
+   "prior"
+  ],
+  "Mark and compact": [
+   "prior"
+  ],
+  "Mark and sweep": [
+   "prior"
+  ],
+  "Mark sweep": [
+   "prior"
+  ],
+  "Mark-and-sweep": [
+   "prior"
+  ],
+  "Mark-compact": [
+   "prior"
+  ],
+  "Parallel GC": [
+   "prior"
+  ],
+  "Ref counting": [
+   "prior"
+  ],
+  "Reference counting": [
+   "prior"
+  ],
+  "Semi-space": [
+   "prior"
+  ],
+  "Shenandoah": [
+   "prior"
+  ],
+  "Tri-color marking": [
+   "prior"
+  ],
+  "ZGC": [
+   "prior"
+  ],
+  "stop and copy": [
+   "prior"
+  ],
+  "ARC": [
+   "gemini"
+  ],
+  "Boehm": [
+   "gemini"
+  ],
+  "Java GC": [
+   "haiku"
+  ],
+  "Python GC": [
+   "haiku"
+  ],
+  "Refcount": [
+   "haiku"
+  ],
+  "Stop-the-world": [
+   "haiku"
+  ],
+  "Tracing GC": [
+   "haiku"
+  ],
+  "compaction": [
+   "gemini"
+  ],
+  "concurrent": [
+   "gemini"
+  ],
+  "copying": [
+   "gemini"
+  ],
+  "incremental": [
+   "gemini"
+  ],
+  "regional": [
+   "gemini"
+  ],
+  "tracing": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ARC",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "reference counting",
+   "jev": 1.74,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "reference counting"
+   ]
+  },
+  {
+   "guess": "Boehm",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a named algorithm or collector design",
+   "jev": 1.59,
+   "cost": 1,
+   "form_of": "Boehm GC"
+  },
+  {
+   "guess": "Java GC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "named algorithm or collector design",
+   "jev": 0.33,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic events and phases"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Python GC",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "CPython's refcount plus cycle collector",
+   "jev": 0.71,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "CPython's refcount with cycle collector"
+   ]
+  },
+  {
+   "guess": "Refcount",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "reference counting",
+   "jev": 1.62,
+   "cost": 1
+  },
+  {
+   "guess": "Stop-the-world",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic events and phases (minor GC, full GC, pause)",
+   "jev": 0.41,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic events and phases (minor GC, full GC, pause)"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Tracing GC",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "by tracing, copying, counting",
+   "jev": 1.76,
+   "cost": 1
+  },
+  {
+   "guess": "compaction",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Lisp 2 mark-compact, Morris sliding compaction",
+   "jev": 1.1,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic events and phases"
+   ]
+  },
+  {
+   "guess": "concurrent",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "concurrent or incremental variants",
+   "jev": 0.54,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic events and phases"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "copying",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "copying collectors",
+   "jev": 1.87,
+   "cost": 1,
+   "form_of": "copying garbage collection"
+  },
+  {
+   "guess": "incremental",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "incremental collectors",
+   "jev": 1.15,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic events and phases"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "regional",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "region-based collectors",
+   "jev": 0.65,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic events and phases"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "tracing",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "tracing collectors",
+   "jev": 1.07,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "tracing, copying, counting or a hybrid"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "id": "neural-network-architecture",
+ "prompt": "Name a neural network architecture",
+ "subtitle": "A design, not a trained model like GPT-4 or a training method",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "AlexNet": "accepted:AlexNet",
+  "Autoencoder": "accepted:autoencoder",
+  "BERT": "accepted:BERT",
+  "Boltzmann machine": "accepted:Boltzmann machine",
+  "CNN": "accepted:convolutional neural network",
+  "DenseNet": "accepted:DenseNet",
+  "EfficientNet": "accepted:EfficientNet",
+  "GAN": "accepted:generative adversarial network",
+  "GNN": "accepted:graph neural network",
+  "GRU": "accepted:gated recurrent unit",
+  "GraphSAGE": "accepted:GraphSAGE",
+  "Hopfield network": "accepted:Hopfield network",
+  "Inception": "accepted:Inception",
+  "LSTM": "accepted:long short-term memory",
+  "LeNet": "accepted:LeNet",
+  "MLP": "accepted:multilayer perceptron",
+  "MobileNet": "accepted:MobileNet",
+  "Perceptron": "accepted:perceptron",
+  "RNN": "accepted:recurrent neural network",
+  "ResNet": "accepted:residual neural network",
+  "Seq2Seq": "accepted:Seq2seq",
+  "Transformer": "accepted:Transformer",
+  "U-Net": "accepted:U-Net",
+  "VAE": "accepted:variational autoencoder",
+  "VGG": "accepted:VGGNet",
+  "ViT": "accepted:vision transformer",
+  "YOLO": "accepted:YOLO"
+ },
+ "origin": {
+  "AlexNet": [
+   "prior"
+  ],
+  "Autoencoder": [
+   "prior"
+  ],
+  "BERT": [
+   "prior"
+  ],
+  "Boltzmann machine": [
+   "prior"
+  ],
+  "CNN": [
+   "prior"
+  ],
+  "DenseNet": [
+   "prior"
+  ],
+  "EfficientNet": [
+   "prior"
+  ],
+  "GAN": [
+   "prior"
+  ],
+  "GNN": [
+   "prior"
+  ],
+  "GRU": [
+   "prior"
+  ],
+  "GraphSAGE": [
+   "prior"
+  ],
+  "Hopfield network": [
+   "prior"
+  ],
+  "Inception": [
+   "prior"
+  ],
+  "LSTM": [
+   "prior"
+  ],
+  "LeNet": [
+   "prior"
+  ],
+  "MLP": [
+   "prior"
+  ],
+  "MobileNet": [
+   "prior"
+  ],
+  "Perceptron": [
+   "prior"
+  ],
+  "RNN": [
+   "prior"
+  ],
+  "ResNet": [
+   "prior"
+  ],
+  "Seq2Seq": [
+   "prior"
+  ],
+  "Transformer": [
+   "prior"
+  ],
+  "U-Net": [
+   "prior"
+  ],
+  "VAE": [
+   "prior"
+  ],
+  "VGG": [
+   "prior"
+  ],
+  "ViT": [
+   "prior"
+  ],
+  "YOLO": [
+   "prior"
+  ],
+  "Attention": [
+   "haiku"
+  ],
+  "Diffusion": [
+   "haiku",
+   "gemini"
+  ],
+  "GPT": [
+   "haiku",
+   "gemini"
+  ],
+  "hopkin": [
+   "playtest"
+  ],
+  "hopkin neural network": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Attention",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "attention and transformer networks",
+   "jev": 0.57,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "layer or block parts: attention head"
+   ]
+  },
+  {
+   "guess": "Diffusion",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "generative and energy-based models",
+   "jev": 0.95,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "generative and energy-based models"
+   ]
+  },
+  {
+   "guess": "GPT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Individual trained models and checkpoints: GPT-4",
+   "jev": 0.98,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Individual trained models and checkpoints"
+   ]
+  },
+  {
+   "guess": "hopkin",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named design or family of artificial neural network",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "hopkin neural network",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named design or family of artificial neural network",
+   "jev": 1.39,
+   "cost": 1
+  }
+ ]
+}

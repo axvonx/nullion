@@ -1,0 +1,220 @@
+{
+ "id": "design-pattern",
+ "prompt": "Name a design pattern",
+ "subtitle": "Any published pattern, not OOP concepts like inheritance",
+ "has_spec": false,
+ "probes": 32,
+ "accepted": {
+  "Abstract Factory": "accepted:abstract factory",
+  "Adapter": "accepted:adapter",
+  "Bridge": "accepted:bridge",
+  "Builder": "accepted:builder",
+  "Chain of Responsibility": "accepted:chain of responsibility",
+  "Command": "accepted:command",
+  "Composite": "accepted:composite",
+  "Decorator": "accepted:decorator",
+  "Dependency Injection": "accepted:dependency injection",
+  "Facade": "accepted:facade",
+  "Factory": "accepted:factory",
+  "Factory Method": "accepted:factory method",
+  "Flyweight": "accepted:flyweight",
+  "Iterator": "accepted:iterator",
+  "MVC": "accepted:model-view-controller",
+  "Mediator": "accepted:mediator",
+  "Memento": "accepted:memento",
+  "Model-View-Controller": "accepted:model-view-controller",
+  "Observer": "accepted:observer",
+  "Prototype": "accepted:prototype",
+  "Proxy": "accepted:proxy",
+  "Pub/Sub": "accepted:publish-subscribe",
+  "Repository": "accepted:repository",
+  "Singleton": "accepted:singleton",
+  "State": "accepted:state",
+  "Strategy": "accepted:strategy",
+  "Template Method": "accepted:template method",
+  "Visitor": "accepted:visitor"
+ },
+ "origin": {
+  "Abstract Factory": [
+   "prior"
+  ],
+  "Adapter": [
+   "prior"
+  ],
+  "Bridge": [
+   "prior"
+  ],
+  "Builder": [
+   "prior"
+  ],
+  "Chain of Responsibility": [
+   "prior"
+  ],
+  "Command": [
+   "prior"
+  ],
+  "Composite": [
+   "prior"
+  ],
+  "Decorator": [
+   "prior"
+  ],
+  "Dependency Injection": [
+   "prior"
+  ],
+  "Facade": [
+   "prior"
+  ],
+  "Factory": [
+   "prior"
+  ],
+  "Factory Method": [
+   "prior"
+  ],
+  "Flyweight": [
+   "prior"
+  ],
+  "Iterator": [
+   "prior"
+  ],
+  "MVC": [
+   "prior"
+  ],
+  "Mediator": [
+   "prior"
+  ],
+  "Memento": [
+   "prior"
+  ],
+  "Model-View-Controller": [
+   "prior"
+  ],
+  "Observer": [
+   "prior"
+  ],
+  "Prototype": [
+   "prior"
+  ],
+  "Proxy": [
+   "prior"
+  ],
+  "Pub/Sub": [
+   "prior"
+  ],
+  "Repository": [
+   "prior"
+  ],
+  "Singleton": [
+   "prior"
+  ],
+  "State": [
+   "prior"
+  ],
+  "Strategy": [
+   "prior"
+  ],
+  "Template Method": [
+   "prior"
+  ],
+  "Visitor": [
+   "prior"
+  ],
+  "DI": [
+   "haiku"
+  ],
+  "composition": [
+   "playtest"
+  ],
+  "encapsulation": [
+   "playtest"
+  ],
+  "inheritance": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "DI",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "published pattern language",
+   "jev": 1.07,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "published pattern language"
+   ]
+  },
+  {
+   "guess": "composition",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named reusable object-oriented design solution",
+   "jev": 0.48,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "named reusable object-oriented design solution"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "encapsulation",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "object-oriented design solution",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "inheritance",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named reusable object-oriented design solution",
+   "jev": 0.02,
+   "cost": 1
+  }
+ ]
+}

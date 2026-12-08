@@ -1,0 +1,326 @@
+{
+ "id": "bug",
+ "prompt": "Name a type of bug",
+ "subtitle": "A kind of code defect, not a symptom like a crash or lag",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Buffer overflow": "accepted:buffer overflow",
+  "Dangling pointer": "accepted:Dangling pointer",
+  "Deadlock": "accepted:deadlock",
+  "Division by zero": "accepted:Divide by zero",
+  "Heisenbug": "accepted:heisenbug",
+  "Infinite loop": "accepted:infinite loop",
+  "Integer overflow": "accepted:integer overflow",
+  "Logic error": "accepted:Logic error",
+  "Memory corruption": "accepted:Out-of-bounds write",
+  "Memory leak": "accepted:memory leak",
+  "NPE": "accepted:null pointer dereference",
+  "Null pointer": "accepted:null pointer dereference",
+  "Null pointer exception": "accepted:null pointer dereference",
+  "Off by one error": "accepted:off-by-one",
+  "Off-by-one": "accepted:off-by-one",
+  "Race condition": "accepted:race condition",
+  "Segfault": "accepted:segfault",
+  "Segmentation fault": "accepted:segfault",
+  "Stack overflow": "accepted:stack overflow",
+  "Syntax error": "accepted:Syntax error",
+  "Use after free": "accepted:use-after-free",
+  "floating point error": "accepted:Floating-point precision error",
+  "resource leak": "accepted:Resource leak",
+  "type error": "accepted:Type error"
+ },
+ "origin": {
+  "Buffer overflow": [
+   "prior"
+  ],
+  "Dangling pointer": [
+   "prior"
+  ],
+  "Deadlock": [
+   "prior"
+  ],
+  "Division by zero": [
+   "prior"
+  ],
+  "Heisenbug": [
+   "prior"
+  ],
+  "Infinite loop": [
+   "prior"
+  ],
+  "Integer overflow": [
+   "prior"
+  ],
+  "Logic error": [
+   "prior"
+  ],
+  "Memory corruption": [
+   "prior"
+  ],
+  "Memory leak": [
+   "prior"
+  ],
+  "NPE": [
+   "prior"
+  ],
+  "Null pointer": [
+   "prior"
+  ],
+  "Null pointer exception": [
+   "prior"
+  ],
+  "Off by one error": [
+   "prior"
+  ],
+  "Off-by-one": [
+   "prior"
+  ],
+  "Race condition": [
+   "prior"
+  ],
+  "Segfault": [
+   "prior"
+  ],
+  "Segmentation fault": [
+   "prior"
+  ],
+  "Stack overflow": [
+   "prior"
+  ],
+  "Syntax error": [
+   "prior"
+  ],
+  "Use after free": [
+   "prior"
+  ],
+  "floating point error": [
+   "prior"
+  ],
+  "resource leak": [
+   "prior"
+  ],
+  "type error": [
+   "prior"
+  ],
+  "Floating point bug": [
+   "haiku"
+  ],
+  "Typo": [
+   "haiku",
+   "gemini"
+  ],
+  "concurrency bug": [
+   "gemini"
+  ],
+  "correct behavior": [
+   "playtest"
+  ],
+  "edge case": [
+   "gemini"
+  ],
+  "goto fail": [
+   "obvious-rejected"
+  ],
+  "regression": [
+   "gemini"
+  ],
+  "runtime error": [
+   "gemini"
+  ],
+  "unhandled exception": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Floating point bug",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "arithmetic and numeric defects",
+   "jev": 1.75,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "a timing or data-representation defect"
+   ]
+  },
+  {
+   "guess": "Typo",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named kind of software bug",
+   "jev": 1.12,
+   "cost": 2
+  },
+  {
+   "guess": "concurrency bug",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "concurrency defects",
+   "jev": 1.9,
+   "cost": 1
+  },
+  {
+   "guess": "correct behavior",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "bug or defect",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "edge case",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any named kind of software bug or defect",
+   "jev": 0.65,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "never one specific instance of a bug"
+   ]
+  },
+  {
+   "guess": "goto fail",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "never one specific instance of a bug",
+   "jev": 0.75,
+   "cost": 0,
+   "sonnet": [
+    "in",
+    "out",
+    "never one specific instance of a bug"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "regression",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "regression",
+   "jev": 1.55,
+   "cost": 1
+  },
+  {
+   "guess": "runtime error",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a runtime or concurrency failure",
+   "jev": 0.8,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "a runtime or concurrency failure"
+   ]
+  },
+  {
+   "guess": "unhandled exception",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "exception names",
+   "jev": 1.27,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Error messages, exception names and error codes"
+   ]
+  }
+ ]
+}

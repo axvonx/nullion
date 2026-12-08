@@ -1,0 +1,612 @@
+{
+ "id": "join-algorithm",
+ "prompt": "Name a join algorithm",
+ "subtitle": "How rows get matched, not join types like inner or left",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Block nested loop join": "accepted:block nested-loop join",
+  "Broadcast hash join": "accepted:broadcast hash join",
+  "Grace hash join": "accepted:Grace hash join",
+  "Hash join": "accepted:hash join",
+  "Hash join algorithm": "accepted:hash join",
+  "Hybrid hash join": "accepted:hybrid hash join",
+  "Index nested loop join": "accepted:index nested-loop join",
+  "Map-side join": "accepted:map-side join",
+  "Merge join": "accepted:sort-merge join",
+  "NLJ": "accepted:nested-loop join",
+  "Nested loop join": "accepted:nested-loop join",
+  "Reduce-side join": "accepted:reduce-side join",
+  "Ripple join": "accepted:ripple join",
+  "Sort-merge join": "accepted:sort-merge join",
+  "Symmetric hash join": "accepted:symmetric hash join",
+  "Zigzag join": "accepted:zig-zag join"
+ },
+ "origin": {
+  "Block nested loop join": [
+   "prior"
+  ],
+  "Broadcast hash join": [
+   "prior"
+  ],
+  "Grace hash join": [
+   "prior"
+  ],
+  "Hash join": [
+   "prior"
+  ],
+  "Hash join algorithm": [
+   "prior"
+  ],
+  "Hybrid hash join": [
+   "prior"
+  ],
+  "Index nested loop join": [
+   "prior"
+  ],
+  "Map-side join": [
+   "prior"
+  ],
+  "Merge join": [
+   "prior"
+  ],
+  "NLJ": [
+   "prior"
+  ],
+  "Nested loop join": [
+   "prior"
+  ],
+  "Reduce-side join": [
+   "prior"
+  ],
+  "Ripple join": [
+   "prior"
+  ],
+  "Sort-merge join": [
+   "prior"
+  ],
+  "Symmetric hash join": [
+   "prior"
+  ],
+  "Zigzag join": [
+   "prior"
+  ],
+  "Anti-join": [
+   "gemini"
+  ],
+  "Batched key access": [
+   "gemini"
+  ],
+  "Bitmap join": [
+   "haiku"
+  ],
+  "Block nested loop": [
+   "gemini"
+  ],
+  "Broadcast join": [
+   "gemini"
+  ],
+  "Cross join": [
+   "haiku",
+   "gemini"
+  ],
+  "Equi-join": [
+   "haiku",
+   "gemini"
+  ],
+  "Hash": [
+   "haiku"
+  ],
+  "In-memory hash join": [
+   "gemini"
+  ],
+  "Index nested loop": [
+   "gemini"
+  ],
+  "Inner join": [
+   "haiku",
+   "gemini"
+  ],
+  "Left join": [
+   "haiku",
+   "gemini"
+  ],
+  "Merge": [
+   "haiku"
+  ],
+  "Natural join": [
+   "haiku",
+   "gemini"
+  ],
+  "Nested loops": [
+   "haiku"
+  ],
+  "Outer join": [
+   "gemini"
+  ],
+  "SQL join": [
+   "haiku"
+  ],
+  "Semi-join": [
+   "gemini"
+  ],
+  "Shuffle join": [
+   "gemini"
+  ],
+  "Sort merge": [
+   "haiku"
+  ],
+  "Sort-merge": [
+   "haiku",
+   "playtest"
+  ],
+  "Theta join": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Anti-join",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "anti-join",
+   "jev": 0.18,
+   "cost": 1
+  },
+  {
+   "guess": "Batched key access",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "MySQL's batched key access",
+   "jev": 0.51,
+   "cost": 1,
+   "form_of": "batched key access join"
+  },
+  {
+   "guess": "Bitmap join",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "index",
+   "jev": 1.52,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "A method a database... names for combining rows"
+   ]
+  },
+  {
+   "guess": "Block nested loop",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "block nested-loop join",
+   "jev": 1.89,
+   "cost": 1,
+   "form_of": "block nested-loop join"
+  },
+  {
+   "guess": "Broadcast join",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "broadcast hash join (Spark)",
+   "jev": 1.71,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "broadcast hash join (Spark)"
+   ],
+   "by": "sonnet",
+   "form_of": "broadcast hash join"
+  },
+  {
+   "guess": "Cross join",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "cross",
+   "jev": 0.23,
+   "cost": 2
+  },
+  {
+   "guess": "Equi-join",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "equi-join",
+   "jev": 0.37,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Join types and semantics"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Hash",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Hash family: hash join",
+   "jev": 1.97,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Building blocks: hash table"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "In-memory hash join",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "not just \"hash join with partitioning\"",
+   "jev": 1.95,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Named variants of a family when experts name them separately"
+   ]
+  },
+  {
+   "guess": "Index nested loop",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "index nested-loop join",
+   "jev": 1.93,
+   "cost": 1,
+   "form_of": "index nested-loop join"
+  },
+  {
+   "guess": "Inner join",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "inner",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "Left join",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "left",
+   "jev": 0.07,
+   "cost": 2
+  },
+  {
+   "guess": "Merge",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "sort-merge join",
+   "jev": 1.82,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Generic concepts"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Natural join",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "natural",
+   "jev": 0.27,
+   "cost": 2
+  },
+  {
+   "guess": "Nested loops",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "nested-loop join",
+   "jev": 1.98,
+   "cost": 1,
+   "form_of": "nested-loop join"
+  },
+  {
+   "guess": "Outer join",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "outer",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "SQL join",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SQL syntax and API calls",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "Semi-join",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "semi-join",
+   "jev": 0.7,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Join types and semantics"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Shuffle join",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "a query plan node that only names a generic method",
+   "jev": 1.82,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Distributed and streaming join methods that have a name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Sort merge",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "sort-merge join",
+   "jev": 1.97,
+   "cost": 1,
+   "form_of": "sort-merge join"
+  },
+  {
+   "guess": "Sort-merge",
+   "from": [
+    "haiku",
+    "playtest"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "sort-merge join",
+   "jev": 1.98,
+   "cost": 2,
+   "form_of": "sort-merge join"
+  },
+  {
+   "guess": "Theta join",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "theta join",
+   "jev": 0.39,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Join types and semantics"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

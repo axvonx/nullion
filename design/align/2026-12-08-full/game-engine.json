@@ -1,0 +1,508 @@
+{
+ "id": "game-engine",
+ "prompt": "Name a game engine",
+ "subtitle": "An engine you can name, not a library, framework or API",
+ "has_spec": true,
+ "probes": 60,
+ "accepted": {
+  "Anvil": "accepted:Anvil",
+  "Bevy": "accepted:Bevy",
+  "Cocos2d": "accepted:Cocos2d",
+  "Construct": "accepted:Construct",
+  "Construct 3": "accepted:Construct",
+  "Creation Engine": "accepted:Creation Engine",
+  "CryEngine": "accepted:CryEngine",
+  "Decima": "accepted:Decima",
+  "Defold": "accepted:Defold",
+  "Doom engine": "accepted:Doom engine",
+  "Dunia": "accepted:Dunia",
+  "Flax": "accepted:Flax Engine",
+  "Frostbite": "accepted:Frostbite",
+  "GameMaker": "accepted:GameMaker",
+  "Gamebryo": "accepted:Gamebryo",
+  "Godot": "accepted:Godot",
+  "Godot 4": "accepted:Godot",
+  "Godot Engine": "accepted:Godot",
+  "GoldSrc": "accepted:GoldSrc",
+  "Irrlicht": "accepted:Irrlicht Engine",
+  "Love2D": "accepted:LÖVE",
+  "Lumberyard": "accepted:Amazon Lumberyard",
+  "Monogame": "accepted:MonoGame",
+  "O3DE": "accepted:O3DE",
+  "Open 3D Engine": "accepted:O3DE",
+  "Panda3D": "accepted:Panda3D",
+  "Quake": "accepted:Quake engine",
+  "Quake engine": "accepted:Quake engine",
+  "RAGE": "accepted:RAGE",
+  "RPG Maker": "accepted:RPG Maker",
+  "Ren'Py": "accepted:Ren'Py",
+  "Snowdrop": "accepted:Snowdrop",
+  "Solar2D": "accepted:Solar2D",
+  "Source": "accepted:Source",
+  "Source 2": "accepted:Source",
+  "Source engine": "accepted:Source",
+  "Stingray": "accepted:Stingray",
+  "Stride": "accepted:Stride",
+  "Torque": "accepted:Torque",
+  "UE4": "accepted:Unreal Engine",
+  "UE5": "accepted:Unreal Engine",
+  "Unity": "accepted:Unity",
+  "Unity 3D": "accepted:Unity",
+  "Unity engine": "accepted:Unity",
+  "Unreal": "accepted:Unreal Engine",
+  "Unreal Engine": "accepted:Unreal Engine",
+  "id Tech": "accepted:id Tech",
+  "idTech": "accepted:id Tech"
+ },
+ "origin": {
+  "Anvil": [
+   "prior"
+  ],
+  "Bevy": [
+   "prior"
+  ],
+  "Cocos2d": [
+   "prior"
+  ],
+  "Construct": [
+   "prior"
+  ],
+  "Construct 3": [
+   "prior"
+  ],
+  "Creation Engine": [
+   "prior"
+  ],
+  "CryEngine": [
+   "prior"
+  ],
+  "Decima": [
+   "prior"
+  ],
+  "Defold": [
+   "prior"
+  ],
+  "Doom engine": [
+   "prior"
+  ],
+  "Dunia": [
+   "prior"
+  ],
+  "Flax": [
+   "prior"
+  ],
+  "Frostbite": [
+   "prior"
+  ],
+  "GameMaker": [
+   "prior"
+  ],
+  "Gamebryo": [
+   "prior"
+  ],
+  "Godot": [
+   "prior"
+  ],
+  "Godot 4": [
+   "prior"
+  ],
+  "Godot Engine": [
+   "prior"
+  ],
+  "GoldSrc": [
+   "prior"
+  ],
+  "Irrlicht": [
+   "prior"
+  ],
+  "Love2D": [
+   "prior"
+  ],
+  "Lumberyard": [
+   "prior"
+  ],
+  "Monogame": [
+   "prior"
+  ],
+  "O3DE": [
+   "prior"
+  ],
+  "Open 3D Engine": [
+   "prior"
+  ],
+  "Panda3D": [
+   "prior"
+  ],
+  "Quake": [
+   "prior"
+  ],
+  "Quake engine": [
+   "prior"
+  ],
+  "RAGE": [
+   "prior"
+  ],
+  "RPG Maker": [
+   "prior"
+  ],
+  "Ren'Py": [
+   "prior"
+  ],
+  "Snowdrop": [
+   "prior"
+  ],
+  "Solar2D": [
+   "prior"
+  ],
+  "Source": [
+   "prior"
+  ],
+  "Source 2": [
+   "prior"
+  ],
+  "Source engine": [
+   "prior"
+  ],
+  "Stingray": [
+   "prior"
+  ],
+  "Stride": [
+   "prior"
+  ],
+  "Torque": [
+   "prior"
+  ],
+  "UE4": [
+   "prior"
+  ],
+  "UE5": [
+   "prior"
+  ],
+  "Unity": [
+   "prior"
+  ],
+  "Unity 3D": [
+   "prior"
+  ],
+  "Unity engine": [
+   "prior"
+  ],
+  "Unreal": [
+   "prior"
+  ],
+  "Unreal Engine": [
+   "prior"
+  ],
+  "id Tech": [
+   "prior"
+  ],
+  "idTech": [
+   "prior"
+  ],
+  "Cocos": [
+   "haiku"
+  ],
+  "Corona": [
+   "haiku"
+  ],
+  "Havok": [
+   "haiku"
+  ],
+  "Ogre": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Ogre3D": [
+   "haiku"
+  ],
+  "Phaser": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Pygame": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Three.js": [
+   "obvious-rejected"
+  ],
+  "Unreal 5": [
+   "haiku"
+  ],
+  "XNA": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "XNA Game Studio": [
+   "obvious-rejected"
+  ],
+  "red": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Cocos",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Public engines that anyone can license or download",
+   "jev": 1.55,
+   "cost": 1,
+   "form_of": "Cocos2d"
+  },
+  {
+   "guess": "Corona",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Libraries and frameworks",
+   "jev": 1.59,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "public engines that anyone can license or download"
+   ]
+  },
+  {
+   "guess": "Havok",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Physics and middleware",
+   "jev": 0.42,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Physics and middleware"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Ogre",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Libraries and frameworks",
+   "jev": 0.82,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Libraries and frameworks"
+   ]
+  },
+  {
+   "guess": "Ogre3D",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Libraries and frameworks",
+   "jev": 0.66,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Libraries and frameworks"
+   ]
+  },
+  {
+   "guess": "Phaser",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Libraries and frameworks",
+   "jev": 0.52,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Public engines that anyone can license or download"
+   ]
+  },
+  {
+   "guess": "Pygame",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Libraries and frameworks",
+   "jev": 0.43,
+   "cost": 2
+  },
+  {
+   "guess": "Three.js",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Libraries and frameworks",
+   "jev": 0.08,
+   "cost": 0
+  },
+  {
+   "guess": "Unreal 5",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "engine versions",
+   "jev": 1.93,
+   "cost": 1
+  },
+  {
+   "guess": "XNA",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Libraries and frameworks",
+   "jev": 0.33,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Libraries and frameworks"
+   ]
+  },
+  {
+   "guess": "XNA Game Studio",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Libraries and frameworks",
+   "jev": 0.62,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Libraries and frameworks"
+   ]
+  },
+  {
+   "guess": "red",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named software engine that runs a video game",
+   "jev": 0.35,
+   "cost": 1
+  }
+ ]
+}

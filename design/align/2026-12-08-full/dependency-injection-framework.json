@@ -1,0 +1,243 @@
+{
+ "id": "dependency-injection-framework",
+ "prompt": "Name a dependency injection framework",
+ "subtitle": "Any DI library or container, big or small, for any language",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Angular": "accepted:Angular",
+  "Autofac": "accepted:Autofac",
+  "Awilix": "accepted:Awilix",
+  "Castle Windsor": "accepted:Castle Windsor",
+  "Dagger": "accepted:Dagger",
+  "Dagger 2": "accepted:Dagger",
+  "DryIoc": "accepted:DryIoc",
+  "Google Guice": "accepted:Guice",
+  "Guice": "accepted:Guice",
+  "Hilt": "accepted:Hilt",
+  "InversifyJS": "accepted:InversifyJS",
+  "Koin": "accepted:Koin",
+  "NestJS": "accepted:NestJS",
+  "Ninject": "accepted:Ninject",
+  "PicoContainer": "accepted:Pico Container",
+  "Simple Injector": "accepted:Simple Injector",
+  "Spring": "accepted:Spring Framework",
+  "Spring Framework": "accepted:Spring Framework",
+  "StructureMap": "accepted:StructureMap",
+  "Swinject": "accepted:Swinject",
+  "Symfony": "accepted:Symfony DI",
+  "Unity": "accepted:Unity",
+  "Weld": "accepted:Weld",
+  "Wire": "accepted:Google Wire",
+  "Zenject": "accepted:Zenject",
+  "fx": "accepted:Fx",
+  "tsyringe": "accepted:tsyringe"
+ },
+ "origin": {
+  "Angular": [
+   "prior"
+  ],
+  "Autofac": [
+   "prior"
+  ],
+  "Awilix": [
+   "prior"
+  ],
+  "Castle Windsor": [
+   "prior"
+  ],
+  "Dagger": [
+   "prior"
+  ],
+  "Dagger 2": [
+   "prior"
+  ],
+  "DryIoc": [
+   "prior"
+  ],
+  "Google Guice": [
+   "prior"
+  ],
+  "Guice": [
+   "prior"
+  ],
+  "Hilt": [
+   "prior"
+  ],
+  "InversifyJS": [
+   "prior"
+  ],
+  "Koin": [
+   "prior"
+  ],
+  "NestJS": [
+   "prior"
+  ],
+  "Ninject": [
+   "prior"
+  ],
+  "PicoContainer": [
+   "prior"
+  ],
+  "Simple Injector": [
+   "prior"
+  ],
+  "Spring": [
+   "prior"
+  ],
+  "Spring Framework": [
+   "prior"
+  ],
+  "StructureMap": [
+   "prior"
+  ],
+  "Swinject": [
+   "prior"
+  ],
+  "Symfony": [
+   "prior"
+  ],
+  "Unity": [
+   "prior"
+  ],
+  "Weld": [
+   "prior"
+  ],
+  "Wire": [
+   "prior"
+  ],
+  "Zenject": [
+   "prior"
+  ],
+  "fx": [
+   "prior"
+  ],
+  "tsyringe": [
+   "prior"
+  ],
+  "ASP.NET Core": [
+   "obvious-rejected"
+  ],
+  "CDI": [
+   "haiku",
+   "gemini"
+  ],
+  "FastAPI": [
+   "gemini"
+  ],
+  "Kodein": [
+   "gemini"
+  ],
+  "Laravel": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ASP.NET Core",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Dependency injection built into a web framework with no separate name",
+   "jev": 0.81,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "built into a web framework with no separate name"
+   ]
+  },
+  {
+   "guess": "CDI",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Standards-based containers named by their spec",
+   "jev": 1.85,
+   "cost": 2
+  },
+  {
+   "guess": "FastAPI",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Dependency injection built into a web framework with no separate name",
+   "jev": 0.69,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "FastAPI's Depends"
+   ]
+  },
+  {
+   "guess": "Kodein",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Containers and frameworks named by project or package name",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "Laravel",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Dependency injection built into a web framework with no separate name",
+   "jev": 1.03,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "built into a web framework with no separate name"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,327 @@
+{
+ "id": "combinatorial-optimization-heuristic",
+ "prompt": "Name a combinatorial optimization heuristic",
+ "subtitle": "Discrete search heuristics, not exact solvers or the problems",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "2-opt": "accepted:2-opt",
+  "3-opt": "accepted:3-opt",
+  "ACO": "accepted:ant colony optimization",
+  "Ant colony optimization": "accepted:ant colony optimization",
+  "Beam search": "accepted:beam search",
+  "Clarke-Wright savings": "accepted:Clarke-Wright savings algorithm",
+  "GRASP": "accepted:greedy randomized adaptive search procedure",
+  "Genetic": "accepted:genetic algorithm",
+  "Genetic algorithm": "accepted:genetic algorithm",
+  "Greedy": "accepted:greedy algorithm",
+  "Greedy algorithm": "accepted:greedy algorithm",
+  "Hill climbing": "accepted:hill climbing",
+  "Kernighan-Lin": "accepted:Kernighan–Lin algorithm",
+  "Lin-Kernighan": "accepted:Lin-Kernighan heuristic",
+  "Local search": "accepted:local search",
+  "Memetic algorithm": "accepted:memetic algorithm",
+  "Nearest neighbor": "accepted:nearest neighbour algorithm",
+  "PSO": "accepted:particle swarm optimization",
+  "Particle swarm optimization": "accepted:particle swarm optimization",
+  "Random restart hill climbing": "accepted:random-restart hill climbing",
+  "Simulated annealing": "accepted:simulated annealing",
+  "Tabu search": "accepted:tabu search",
+  "Variable neighborhood search": "accepted:variable neighborhood search",
+  "differential evolution": "accepted:Differential Evolution",
+  "iterated local search": "accepted:iterated local search"
+ },
+ "origin": {
+  "2-opt": [
+   "prior"
+  ],
+  "3-opt": [
+   "prior"
+  ],
+  "ACO": [
+   "prior"
+  ],
+  "Ant colony optimization": [
+   "prior"
+  ],
+  "Beam search": [
+   "prior"
+  ],
+  "Clarke-Wright savings": [
+   "prior"
+  ],
+  "GRASP": [
+   "prior"
+  ],
+  "Genetic": [
+   "prior"
+  ],
+  "Genetic algorithm": [
+   "prior"
+  ],
+  "Greedy": [
+   "prior"
+  ],
+  "Greedy algorithm": [
+   "prior"
+  ],
+  "Hill climbing": [
+   "prior"
+  ],
+  "Kernighan-Lin": [
+   "prior"
+  ],
+  "Lin-Kernighan": [
+   "prior"
+  ],
+  "Local search": [
+   "prior"
+  ],
+  "Memetic algorithm": [
+   "prior"
+  ],
+  "Nearest neighbor": [
+   "prior"
+  ],
+  "PSO": [
+   "prior"
+  ],
+  "Particle swarm optimization": [
+   "prior"
+  ],
+  "Random restart hill climbing": [
+   "prior"
+  ],
+  "Simulated annealing": [
+   "prior"
+  ],
+  "Tabu search": [
+   "prior"
+  ],
+  "Variable neighborhood search": [
+   "prior"
+  ],
+  "differential evolution": [
+   "prior"
+  ],
+  "iterated local search": [
+   "prior"
+  ],
+  "A*": [
+   "gemini"
+  ],
+  "Branch and bound": [
+   "haiku",
+   "gemini"
+  ],
+  "Christofides": [
+   "haiku",
+   "gemini"
+  ],
+  "Dijkstra": [
+   "haiku"
+  ],
+  "Kruskal's algorithm": [
+   "haiku"
+  ],
+  "MCTS": [
+   "gemini"
+  ],
+  "Monte Carlo tree search": [
+   "gemini"
+  ],
+  "Prim's algorithm": [
+   "haiku"
+  ],
+  "evolutionary algorithm": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "A*",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Exact methods",
+   "jev": 0.41,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Exact methods"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Branch and bound",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Exact methods: branch and bound",
+   "jev": 0.14,
+   "cost": 2
+  },
+  {
+   "guess": "Christofides",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Approximation algorithms with a proven ratio (Christofides",
+   "jev": 0.9,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Approximation algorithms with a proven ratio"
+   ]
+  },
+  {
+   "guess": "Dijkstra",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "good, but not provably optimal",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Kruskal's algorithm",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "good, but not provably optimal",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "MCTS",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named methods any real codebase, textbook or paper calls a heuristic or metaheuristic",
+   "jev": 1.51,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named methods any real codebase, textbook or paper calls a heuristic or metaheuristic"
+   ]
+  },
+  {
+   "guess": "Monte Carlo tree search",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named methods any real codebase, textbook or paper calls a heuristic or metaheuristic",
+   "jev": 1.25,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named methods any real codebase, textbook or paper calls a heuristic or metaheuristic"
+   ]
+  },
+  {
+   "guess": "Prim's algorithm",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "good, but not provably optimal",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "evolutionary algorithm",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Covers the general procedures and their named variants",
+   "jev": 1.89,
+   "cost": 1
+  }
+ ]
+}

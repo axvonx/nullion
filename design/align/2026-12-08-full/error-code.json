@@ -1,0 +1,399 @@
+{
+ "id": "error-code",
+ "prompt": "Name an error-detecting or error-correcting code",
+ "subtitle": "Named codes only; not cryptographic hashes like MD5",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "Adler-32": "accepted:Adler-32",
+  "BCH": "accepted:BCH code",
+  "BCH code": "accepted:BCH code",
+  "Berger code": "accepted:Berger code",
+  "CRC": "accepted:cyclic redundancy check",
+  "CRC-32": "accepted:CRC-32",
+  "CRC32": "accepted:CRC-32",
+  "Fletcher checksum": "accepted:Fletcher's checksum",
+  "Fletcher's checksum": "accepted:Fletcher's checksum",
+  "Golay code": "accepted:binary Golay code",
+  "Hamming": "accepted:Hamming code",
+  "Hamming code": "accepted:Hamming code",
+  "Hamming(7,4)": "accepted:Hamming code",
+  "ISBN check digit": "accepted:ISBN check digit",
+  "LDPC": "accepted:low-density parity-check code",
+  "Luhn": "accepted:Luhn algorithm",
+  "Luhn algorithm": "accepted:Luhn algorithm",
+  "Polar code": "accepted:polar code",
+  "RS code": "accepted:Reed–Solomon error correction",
+  "Reed Solomon": "accepted:Reed–Solomon error correction",
+  "Reed-Solomon": "accepted:Reed–Solomon error correction",
+  "SECDED": "accepted:SECDED Hamming",
+  "Trellis-coded modulation": "accepted:trellis-coded modulation",
+  "convolutional code": "accepted:convolutional code",
+  "even parity": "accepted:parity bit",
+  "parity": "accepted:parity bit",
+  "parity bit": "accepted:parity bit",
+  "repetition code": "accepted:Repetition code",
+  "turbo code": "accepted:turbo code"
+ },
+ "origin": {
+  "Adler-32": [
+   "prior"
+  ],
+  "BCH": [
+   "prior"
+  ],
+  "BCH code": [
+   "prior"
+  ],
+  "Berger code": [
+   "prior"
+  ],
+  "CRC": [
+   "prior"
+  ],
+  "CRC-32": [
+   "prior"
+  ],
+  "CRC32": [
+   "prior"
+  ],
+  "Fletcher checksum": [
+   "prior"
+  ],
+  "Fletcher's checksum": [
+   "prior"
+  ],
+  "Golay code": [
+   "prior"
+  ],
+  "Hamming": [
+   "prior"
+  ],
+  "Hamming code": [
+   "prior"
+  ],
+  "Hamming(7,4)": [
+   "prior"
+  ],
+  "ISBN check digit": [
+   "prior"
+  ],
+  "LDPC": [
+   "prior"
+  ],
+  "Luhn": [
+   "prior"
+  ],
+  "Luhn algorithm": [
+   "prior"
+  ],
+  "Polar code": [
+   "prior"
+  ],
+  "RS code": [
+   "prior"
+  ],
+  "Reed Solomon": [
+   "prior"
+  ],
+  "Reed-Solomon": [
+   "prior"
+  ],
+  "SECDED": [
+   "prior"
+  ],
+  "Trellis-coded modulation": [
+   "prior"
+  ],
+  "convolutional code": [
+   "prior"
+  ],
+  "even parity": [
+   "prior"
+  ],
+  "parity": [
+   "prior"
+  ],
+  "parity bit": [
+   "prior"
+  ],
+  "repetition code": [
+   "prior"
+  ],
+  "turbo code": [
+   "prior"
+  ],
+  "Check digit": [
+   "obvious-rejected"
+  ],
+  "ECC": [
+   "gemini"
+  ],
+  "ECC memory": [
+   "haiku"
+  ],
+  "Gray code": [
+   "gemini"
+  ],
+  "MD5": [
+   "gemini"
+  ],
+  "MD5 checksum": [
+   "haiku"
+  ],
+  "SHA-256": [
+   "gemini"
+  ],
+  "Stop-and-wait ARQ": [
+   "obvious-rejected"
+  ],
+  "Viterbi": [
+   "haiku",
+   "gemini"
+  ],
+  "Viterbi algorithm": [
+   "obvious-rejected"
+  ],
+  "checksum": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Check digit",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named scheme",
+   "jev": 0.8,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic words with no named scheme"
+   ]
+  },
+  {
+   "guess": "ECC",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named scheme",
+   "jev": 1.53,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic words with no named scheme: \"error correction\""
+   ]
+  },
+  {
+   "guess": "ECC memory",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "a field that carries it",
+   "jev": 1.27,
+   "cost": 1
+  },
+  {
+   "guess": "Gray code",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Gray code as an ordering",
+   "jev": 0.84,
+   "cost": 1
+  },
+  {
+   "guess": "MD5",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and MACs used as integrity checks (MD5",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "MD5 checksum",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and MACs used as integrity checks",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "SHA-256",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and MACs used as integrity checks (MD5, SHA-256",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Stop-and-wait ARQ",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "The name is a code's own name",
+   "jev": 0.23,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Standards and file formats that carry a code"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Viterbi",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Decoding algorithms, not codes",
+   "jev": 0.7,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Decoding algorithms, not codes: Viterbi"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Viterbi algorithm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Decoding algorithms, not codes",
+   "jev": 0.34,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Decoding algorithms, not codes: Viterbi"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "checksum",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named scheme: \"checksum\"",
+   "jev": 0.59,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic words with no named scheme: \"checksum\""
+   ]
+  }
+ ]
+}

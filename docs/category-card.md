@@ -209,6 +209,38 @@ Totals: **391 gap, 132 misaligned, 1,099 excluded (161 of them named by both rea
   - Split (1,037) is the biggest class. Most of it is one J_text flip or borderline, so Phase 1 needs the
     stronger-judge pass before splits become rulings.
 
+## Full run after the panel settled (2026-12-08, `design/align/2026-12-08-full/README.md`)
+
+The same probes as Phase 0, judged by the settled `align.py` (the panel loop is in `design/align/panel.md`): 1,429
+calls, 3.52M input and 1.29M output tokens.
+
+| Class | Phase 0 | Full run |
+|---|---|---|
+| gap | 391 | 196 |
+| form | n/a | 263 |
+| misaligned | 132 | 164 |
+| excluded (both readers named it) | 1,099 (161) | 1,384 (191) |
+| split | 1,037 | 611 |
+| junk | n/a | 41 |
+
+- **The biggest finding is name forms.** 263 names players type are another wording of an answer the bank already has,
+  where Phase 0 had called them missing answers. Examples: Therac for Therac-25, "the 2038 problem", "2-phase
+  locking", `loglevel=7` for `loglevel`, Android 14 for Android, CONFIG_SECURITY_SELINUX for SELinux.
+  - A read sample of 25 was about 23 right (Vive Cosmos → HTC Vive was wrong).
+  - The top categories are linux-kernel-config-option 18, software-failure 17, it-outage 13 and graphics-card 13.
+  - This is #5 at bank scale: it is the matcher and alias pass's job, not the definition's.
+- **About half of misaligned is level** (81 of 164 cite a level word). Examples:
+  - **invocation for program:** `ls -l`, `rm -rf`, `chmod 777`;
+  - **variant for format:** ASTC 4x4, `VK_FORMAT_BC1_*`;
+  - **SKU for chip:** Intel Core i7-7700K;
+  - **instance for thread:** `kswapd0`;
+  - **shape for method:** AABB and OBB for collision detection.
+
+  The one-member alias rule settles the first four. The rest are scope choices the subtitle doesn't state, for
+  example general search algorithms (BFS, DFS) in game AI.
+- **Gaps are now mostly true missing answers.** Top categories: win32-api-function, language-feature and
+  frontend-ui-library 7 each, timekeeping-bug and hispanic-latino-computing-pioneer 6.
+
 ## Cost and model choice (checked 2026-12-08)
 
 | Call | Input tokens | Notes |

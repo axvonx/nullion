@@ -1,0 +1,184 @@
+{
+ "id": "ode-solver",
+ "prompt": "Name an ODE solver",
+ "subtitle": "A numerical integration method or code, not a math app",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Adams-Bashforth": "accepted:Adams-Bashforth",
+  "Adams-Moulton": "accepted:Adams-Moulton",
+  "BDF": "accepted:BDF",
+  "Backward Euler": "accepted:Backward Euler method",
+  "Bulirsch-Stoer": "accepted:Bulirsch-Stoer",
+  "CVODE": "accepted:CVODE",
+  "Cash-Karp": "accepted:Cash-Karp",
+  "Crank-Nicolson": "accepted:Crank–Nicolson",
+  "Dormand-Prince": "accepted:Dormand-Prince",
+  "Euler": "accepted:Euler's method",
+  "Euler's method": "accepted:Euler's method",
+  "Fehlberg": "accepted:RKF45",
+  "Forward Euler": "accepted:Euler's method",
+  "Gear": "accepted:Gear",
+  "Gear's method": "accepted:Gear",
+  "Heun": "accepted:Heun's method",
+  "Heun's method": "accepted:Heun's method",
+  "LSODA": "accepted:LSODA",
+  "Leapfrog": "accepted:Störmer-Verlet",
+  "Midpoint method": "accepted:midpoint method",
+  "RK4": "accepted:Runge-Kutta 4",
+  "RK45": "accepted:RK45",
+  "Radau": "accepted:RADAU",
+  "Rosenbrock": "accepted:Rosenbrock",
+  "Runge Kutta": "accepted:Runge-Kutta 4",
+  "Runge-Kutta": "accepted:Runge-Kutta 4",
+  "SUNDIALS": "accepted:SUNDIALS",
+  "SciPy solve_ivp": "accepted:solve_ivp",
+  "Taylor series": "accepted:Taylor series method",
+  "Verlet": "accepted:Störmer-Verlet",
+  "Verlet integration": "accepted:Verlet integration",
+  "implicit Euler": "accepted:implicit Euler",
+  "ode15s": "accepted:ode15s",
+  "ode45": "accepted:ode45",
+  "odeint": "accepted:odeint",
+  "solve_ivp": "accepted:solve_ivp"
+ },
+ "origin": {
+  "Adams-Bashforth": [
+   "prior"
+  ],
+  "Adams-Moulton": [
+   "prior"
+  ],
+  "BDF": [
+   "prior"
+  ],
+  "Backward Euler": [
+   "prior"
+  ],
+  "Bulirsch-Stoer": [
+   "prior"
+  ],
+  "CVODE": [
+   "prior"
+  ],
+  "Cash-Karp": [
+   "prior"
+  ],
+  "Crank-Nicolson": [
+   "prior"
+  ],
+  "Dormand-Prince": [
+   "prior"
+  ],
+  "Euler": [
+   "prior"
+  ],
+  "Euler's method": [
+   "prior"
+  ],
+  "Fehlberg": [
+   "prior"
+  ],
+  "Forward Euler": [
+   "prior"
+  ],
+  "Gear": [
+   "prior"
+  ],
+  "Gear's method": [
+   "prior"
+  ],
+  "Heun": [
+   "prior"
+  ],
+  "Heun's method": [
+   "prior"
+  ],
+  "LSODA": [
+   "prior"
+  ],
+  "Leapfrog": [
+   "prior"
+  ],
+  "Midpoint method": [
+   "prior"
+  ],
+  "RK4": [
+   "prior"
+  ],
+  "RK45": [
+   "prior"
+  ],
+  "Radau": [
+   "prior"
+  ],
+  "Rosenbrock": [
+   "prior"
+  ],
+  "Runge Kutta": [
+   "prior"
+  ],
+  "Runge-Kutta": [
+   "prior"
+  ],
+  "SUNDIALS": [
+   "prior"
+  ],
+  "SciPy solve_ivp": [
+   "prior"
+  ],
+  "Taylor series": [
+   "prior"
+  ],
+  "Verlet": [
+   "prior"
+  ],
+  "Verlet integration": [
+   "prior"
+  ],
+  "implicit Euler": [
+   "prior"
+  ],
+  "ode15s": [
+   "prior"
+  ],
+  "ode45": [
+   "prior"
+  ],
+  "odeint": [
+   "prior"
+  ],
+  "solve_ivp": [
+   "prior"
+  ],
+  "Newton": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Newton",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Algebraic root-finders and quadrature rules",
+   "jev": 0.26,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Algebraic root-finders and quadrature rules (Newton-Raphson, Simpson's rule, Gauss-Legendre) unless used as ODE solvers by name"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

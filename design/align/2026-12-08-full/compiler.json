@@ -1,0 +1,332 @@
+{
+ "id": "compiler",
+ "prompt": "Name a compiler",
+ "subtitle": "Any language, any target; interpreters and linkers don't count",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Babel": "accepted:Babel",
+  "Clang": "accepted:Clang",
+  "Delphi": "accepted:Delphi",
+  "Emscripten": "accepted:Emscripten",
+  "GCC": "accepted:GCC",
+  "GHC": "accepted:GHC",
+  "Go": "accepted:Go",
+  "ICC": "accepted:ICC",
+  "Intel C++": "accepted:ICC",
+  "Java compiler": "accepted:javac",
+  "LLVM": "accepted:LLVM",
+  "MSVC": "accepted:MSVC",
+  "Roslyn": "accepted:Roslyn",
+  "Swift": "accepted:Swift",
+  "TCC": "accepted:TCC",
+  "Turbo C": "accepted:Turbo C",
+  "Visual C++": "accepted:MSVC",
+  "g++": "accepted:g++",
+  "javac": "accepted:javac",
+  "kotlin": "accepted:kotlinc",
+  "mingw": "accepted:MinGW",
+  "ocaml": "accepted:OCaml",
+  "ocamlopt": "accepted:ocamlc",
+  "pypy": "accepted:PyPy",
+  "rustc": "accepted:Rust",
+  "tinycc": "accepted:TCC",
+  "tsc": "accepted:tsc",
+  "zig": "accepted:Zig"
+ },
+ "origin": {
+  "Babel": [
+   "prior"
+  ],
+  "Clang": [
+   "prior"
+  ],
+  "Delphi": [
+   "prior"
+  ],
+  "Emscripten": [
+   "prior"
+  ],
+  "GCC": [
+   "prior"
+  ],
+  "GHC": [
+   "prior"
+  ],
+  "Go": [
+   "prior"
+  ],
+  "ICC": [
+   "prior"
+  ],
+  "Intel C++": [
+   "prior"
+  ],
+  "Java compiler": [
+   "prior"
+  ],
+  "LLVM": [
+   "prior"
+  ],
+  "MSVC": [
+   "prior"
+  ],
+  "Roslyn": [
+   "prior"
+  ],
+  "Swift": [
+   "prior"
+  ],
+  "TCC": [
+   "prior"
+  ],
+  "Turbo C": [
+   "prior"
+  ],
+  "Visual C++": [
+   "prior"
+  ],
+  "g++": [
+   "prior"
+  ],
+  "javac": [
+   "prior"
+  ],
+  "kotlin": [
+   "prior"
+  ],
+  "mingw": [
+   "prior"
+  ],
+  "ocaml": [
+   "prior"
+  ],
+  "ocamlopt": [
+   "prior"
+  ],
+  "pypy": [
+   "prior"
+  ],
+  "rustc": [
+   "prior"
+  ],
+  "tinycc": [
+   "prior"
+  ],
+  "tsc": [
+   "prior"
+  ],
+  "zig": [
+   "prior"
+  ],
+  "Borland": [
+   "haiku",
+   "gemini"
+  ],
+  "GNU Assembler": [
+   "obvious-rejected"
+  ],
+  "Python": [
+   "haiku"
+  ],
+  "cc": [
+   "haiku"
+  ],
+  "esbuild": [
+   "gemini"
+  ],
+  "nasm": [
+   "gemini"
+  ],
+  "swc": [
+   "gemini"
+  ],
+  "v8": [
+   "gemini"
+  ],
+  "yasm": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Borland",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Answers are the compiler's program or project name",
+   "jev": 0.81,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "named by program or project name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "GNU Assembler",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Assemblers as a class: as, nasm, yasm",
+   "jev": 0.13,
+   "cost": 0
+  },
+  {
+   "guess": "Python",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Interpreters and REPLs that run code without translating it: python",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "cc",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "not its invocations",
+   "jev": 1.71,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "named by program or project name"
+   ]
+  },
+  {
+   "guess": "esbuild",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "source-to-source translators",
+   "jev": 1.48,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "source-to-source translators"
+   ]
+  },
+  {
+   "guess": "nasm",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Assemblers as a class: as, nasm, yasm",
+   "jev": 0.74,
+   "cost": 1
+  },
+  {
+   "guess": "swc",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "source-to-source translators",
+   "jev": 1.42,
+   "cost": 1
+  },
+  {
+   "guess": "v8",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "JIT tiers inside runtimes: HotSpot's C2, V8's TurboFan",
+   "jev": 0.72,
+   "cost": 1
+  },
+  {
+   "guess": "yasm",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Assemblers as a class: as, nasm, yasm",
+   "jev": 1.26,
+   "cost": 1
+  }
+ ]
+}

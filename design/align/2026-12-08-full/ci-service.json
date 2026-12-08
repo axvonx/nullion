@@ -1,0 +1,273 @@
+{
+ "id": "ci-service",
+ "prompt": "Name a continuous integration service",
+ "subtitle": "A named CI product, not the code host it runs on",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "AWS CodeBuild": "accepted:AWS CodeBuild",
+  "AppVeyor": "accepted:AppVeyor",
+  "Azure Pipelines": "accepted:Azure Pipelines",
+  "Bamboo": "accepted:Bamboo",
+  "Bitbucket Pipelines": "accepted:Bitbucket Pipelines",
+  "Buildkite": "accepted:Buildkite",
+  "CircleCI": "accepted:CircleCI",
+  "Cloud Build": "accepted:Google Cloud Build",
+  "CodeShip": "accepted:Codeship",
+  "Codefresh": "accepted:Codefresh",
+  "Concourse": "accepted:Concourse",
+  "Drone": "accepted:Drone",
+  "GitHub Actions": "accepted:GitHub Actions",
+  "GitLab CI": "accepted:GitLab CI",
+  "Gitea Actions": "accepted:Gitea Actions",
+  "GoCD": "accepted:GoCD",
+  "Google Cloud Build": "accepted:Google Cloud Build",
+  "Harness": "accepted:Harness",
+  "Hudson": "accepted:Hudson",
+  "Jenkins": "accepted:Jenkins",
+  "Jenkins CI": "accepted:Jenkins",
+  "Semaphore": "accepted:Semaphore CI",
+  "TeamCity": "accepted:TeamCity",
+  "Tekton": "accepted:Tekton",
+  "Travis": "accepted:Travis CI",
+  "Travis CI": "accepted:Travis CI",
+  "Wercker": "accepted:Wercker"
+ },
+ "origin": {
+  "AWS CodeBuild": [
+   "prior"
+  ],
+  "AppVeyor": [
+   "prior"
+  ],
+  "Azure Pipelines": [
+   "prior"
+  ],
+  "Bamboo": [
+   "prior"
+  ],
+  "Bitbucket Pipelines": [
+   "prior"
+  ],
+  "Buildkite": [
+   "prior"
+  ],
+  "CircleCI": [
+   "prior"
+  ],
+  "Cloud Build": [
+   "prior"
+  ],
+  "CodeShip": [
+   "prior"
+  ],
+  "Codefresh": [
+   "prior"
+  ],
+  "Concourse": [
+   "prior"
+  ],
+  "Drone": [
+   "prior"
+  ],
+  "GitHub Actions": [
+   "prior"
+  ],
+  "GitLab CI": [
+   "prior"
+  ],
+  "Gitea Actions": [
+   "prior"
+  ],
+  "GoCD": [
+   "prior"
+  ],
+  "Google Cloud Build": [
+   "prior"
+  ],
+  "Harness": [
+   "prior"
+  ],
+  "Hudson": [
+   "prior"
+  ],
+  "Jenkins": [
+   "prior"
+  ],
+  "Jenkins CI": [
+   "prior"
+  ],
+  "Semaphore": [
+   "prior"
+  ],
+  "TeamCity": [
+   "prior"
+  ],
+  "Tekton": [
+   "prior"
+  ],
+  "Travis": [
+   "prior"
+  ],
+  "Travis CI": [
+   "prior"
+  ],
+  "Wercker": [
+   "prior"
+  ],
+  "Argo CD": [
+   "gemini"
+  ],
+  "GitLab": [
+   "obvious-rejected"
+  ],
+  "Spinnaker": [
+   "gemini"
+  ],
+  "Woodpecker": [
+   "haiku",
+   "gemini"
+  ],
+  "github": [
+   "playtest"
+  ],
+  "kernelCI": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Argo CD",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Deployment and continuous delivery tools (Argo CD, Spinnaker, Octopus Deploy, Flux)",
+   "jev": 0.39,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Deployment and continuous delivery tools (Argo CD"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "GitLab",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Code hosts and forges (GitHub, GitLab, Bitbucket) as platforms",
+   "jev": 0.62,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Code hosts and forges (GitHub, GitLab, Bitbucket) as platforms"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Spinnaker",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Deployment and continuous delivery tools (Argo CD, Spinnaker, Octopus Deploy, Flux)",
+   "jev": 1.27,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Deployment and continuous delivery tools (Argo CD, Spinnaker"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Woodpecker",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Woodpecker CI",
+   "jev": 1.77,
+   "cost": 2,
+   "form_of": "Woodpecker CI"
+  },
+  {
+   "guess": "github",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Code hosts and forges (GitHub, GitLab, Bitbucket) as platforms",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "kernelCI",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "builds and tests a project's code automatically whenever it changes",
+   "jev": 1.66,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Any named CI service or server, current or historical"
+   ]
+  }
+ ]
+}

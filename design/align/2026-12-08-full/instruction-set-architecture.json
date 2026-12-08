@@ -1,0 +1,304 @@
+{
+ "id": "instruction-set-architecture",
+ "prompt": "Name an instruction set architecture",
+ "subtitle": "The instruction set itself, not a chip brand or one CPU model",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "6502": "accepted:6502",
+  "8086": "accepted:8086",
+  "68000": "accepted:Motorola 68000",
+  "AArch64": "accepted:AArch64",
+  "ARM": "accepted:ARM",
+  "ARM64": "accepted:AArch64",
+  "ARMv7": "accepted:ARM",
+  "ARMv8": "accepted:AArch64",
+  "AVR": "accepted:AVR",
+  "Alpha": "accepted:DEC Alpha",
+  "IA-32": "accepted:x86",
+  "IA-64": "accepted:IA-64",
+  "Itanium": "accepted:IA-64",
+  "JVM": "accepted:JVM bytecode",
+  "LoongArch": "accepted:LoongArch",
+  "MIPS": "accepted:MIPS",
+  "MIPS64": "accepted:MIPS",
+  "PDP-11": "accepted:PDP-11",
+  "PIC": "accepted:PIC",
+  "PPC": "accepted:PowerPC",
+  "PowerPC": "accepted:PowerPC",
+  "RISC-V": "accepted:RISC-V",
+  "SPARC": "accepted:SPARC",
+  "SuperH": "accepted:SuperH",
+  "VAX": "accepted:VAX",
+  "WebAssembly": "accepted:WebAssembly",
+  "Xtensa": "accepted:Xtensa",
+  "Z/Architecture": "accepted:z/Architecture",
+  "Z80": "accepted:Z80",
+  "amd64": "accepted:x86",
+  "m68k": "accepted:Motorola 68000",
+  "s390x": "accepted:z/Architecture",
+  "x64": "accepted:x86",
+  "x86": "accepted:x86",
+  "x86-64": "accepted:x86",
+  "x86_64": "accepted:x86"
+ },
+ "origin": {
+  "6502": [
+   "prior"
+  ],
+  "8086": [
+   "prior"
+  ],
+  "68000": [
+   "prior"
+  ],
+  "AArch64": [
+   "prior"
+  ],
+  "ARM": [
+   "prior"
+  ],
+  "ARM64": [
+   "prior"
+  ],
+  "ARMv7": [
+   "prior"
+  ],
+  "ARMv8": [
+   "prior"
+  ],
+  "AVR": [
+   "prior"
+  ],
+  "Alpha": [
+   "prior"
+  ],
+  "IA-32": [
+   "prior"
+  ],
+  "IA-64": [
+   "prior"
+  ],
+  "Itanium": [
+   "prior"
+  ],
+  "JVM": [
+   "prior"
+  ],
+  "LoongArch": [
+   "prior"
+  ],
+  "MIPS": [
+   "prior"
+  ],
+  "MIPS64": [
+   "prior"
+  ],
+  "PDP-11": [
+   "prior"
+  ],
+  "PIC": [
+   "prior"
+  ],
+  "PPC": [
+   "prior"
+  ],
+  "PowerPC": [
+   "prior"
+  ],
+  "RISC-V": [
+   "prior"
+  ],
+  "SPARC": [
+   "prior"
+  ],
+  "SuperH": [
+   "prior"
+  ],
+  "VAX": [
+   "prior"
+  ],
+  "WebAssembly": [
+   "prior"
+  ],
+  "Xtensa": [
+   "prior"
+  ],
+  "Z/Architecture": [
+   "prior"
+  ],
+  "Z80": [
+   "prior"
+  ],
+  "amd64": [
+   "prior"
+  ],
+  "m68k": [
+   "prior"
+  ],
+  "s390x": [
+   "prior"
+  ],
+  "x64": [
+   "prior"
+  ],
+  "x86": [
+   "prior"
+  ],
+  "x86-64": [
+   "prior"
+  ],
+  "x86_64": [
+   "prior"
+  ],
+  "CISC": [
+   "haiku"
+  ],
+  "Intel 8088": [
+   "obvious-rejected"
+  ],
+  "RISC": [
+   "haiku"
+  ],
+  "Thumb": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "motorola": [
+   "playtest"
+  ],
+  "motorola 68k": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "CISC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named programmer-visible instruction set architecture",
+   "jev": 0.75,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "A named programmer-visible instruction set architecture"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Intel 8088",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Chips, cores and microarchitectures named for one implementation",
+   "jev": 0.28,
+   "cost": 0
+  },
+  {
+   "guess": "RISC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named programmer-visible instruction set architecture",
+   "jev": 0.88,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "A named programmer-visible instruction set architecture"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Thumb",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "ISA extensions and modes: SSE, AVX, MMX, NEON, Thumb, VFP",
+   "jev": 1.51,
+   "cost": 1
+  },
+  {
+   "guess": "motorola",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "A named programmer-visible instruction set architecture",
+   "jev": 0.28,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Any named processor ISA"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "motorola 68k",
+   "from": [
+    "playtest"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "general-purpose CPU ISAs: x86, x86-64 (AMD64), AArch64, MIPS, SPARC, Power ISA, RISC-V, Alpha, PA-RISC, 68000",
+   "jev": 1.83,
+   "cost": 1,
+   "form_of": "Motorola 68000"
+  }
+ ]
+}

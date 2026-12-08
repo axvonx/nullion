@@ -1,0 +1,180 @@
+{
+ "id": "http-status-code",
+ "prompt": "Name an HTTP status code",
+ "subtitle": "Any registered code, not just errors; vendor codes don't count",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "100": "accepted:100 Continue",
+  "101": "accepted:101 Switching Protocols",
+  "200": "accepted:200 OK",
+  "201": "accepted:201 Created",
+  "204": "accepted:204 No Content",
+  "206": "accepted:206 Partial Content",
+  "301": "accepted:301 Moved Permanently",
+  "302": "accepted:302 Found",
+  "304": "accepted:304 Not Modified",
+  "307": "accepted:307 Temporary Redirect",
+  "308": "accepted:308 Permanent Redirect",
+  "400": "accepted:400 Bad Request",
+  "401": "accepted:401 Unauthorized",
+  "403": "accepted:403 Forbidden",
+  "404": "accepted:404 Not Found",
+  "405": "accepted:405 Method Not Allowed",
+  "409": "accepted:409 Conflict",
+  "410": "accepted:410 Gone",
+  "413": "accepted:413 Content Too Large",
+  "418": "accepted:418 I'm a teapot",
+  "422": "accepted:422 Unprocessable Content",
+  "429": "accepted:429 Too Many Requests",
+  "500": "accepted:500 Internal Server Error",
+  "502": "accepted:502 Bad Gateway",
+  "503": "accepted:503 Service Unavailable",
+  "504": "accepted:504 Gateway Timeout",
+  "200 OK": "accepted:200 OK",
+  "301 Moved Permanently": "accepted:301 Moved Permanently",
+  "404 Not Found": "accepted:404 Not Found",
+  "500 Internal Server Error": "accepted:500 Internal Server Error"
+ },
+ "origin": {
+  "100": [
+   "prior"
+  ],
+  "101": [
+   "prior"
+  ],
+  "200": [
+   "prior"
+  ],
+  "201": [
+   "prior"
+  ],
+  "204": [
+   "prior"
+  ],
+  "206": [
+   "prior"
+  ],
+  "301": [
+   "prior"
+  ],
+  "302": [
+   "prior"
+  ],
+  "304": [
+   "prior"
+  ],
+  "307": [
+   "prior"
+  ],
+  "308": [
+   "prior"
+  ],
+  "400": [
+   "prior"
+  ],
+  "401": [
+   "prior"
+  ],
+  "403": [
+   "prior"
+  ],
+  "404": [
+   "prior"
+  ],
+  "405": [
+   "prior"
+  ],
+  "409": [
+   "prior"
+  ],
+  "410": [
+   "prior"
+  ],
+  "413": [
+   "prior"
+  ],
+  "418": [
+   "prior"
+  ],
+  "422": [
+   "prior"
+  ],
+  "429": [
+   "prior"
+  ],
+  "500": [
+   "prior"
+  ],
+  "502": [
+   "prior"
+  ],
+  "503": [
+   "prior"
+  ],
+  "504": [
+   "prior"
+  ],
+  "200 OK": [
+   "prior"
+  ],
+  "301 Moved Permanently": [
+   "prior"
+  ],
+  "404 Not Found": [
+   "prior"
+  ],
+  "500 Internal Server Error": [
+   "prior"
+  ],
+  "222": [
+   "playtest"
+  ],
+  "teapot": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "222",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "registered in the IANA HTTP Status Code Registry",
+   "jev": 1.04,
+   "cost": 1
+  },
+  {
+   "guess": "teapot",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "by reason phrase (\"I'm a teapot\")",
+   "jev": 1.37,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "named by its number or its reason phrase"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "id": "filesystem",
+ "prompt": "Name a filesystem",
+ "subtitle": "Disk or in-memory filesystems, not network or distributed ones",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "APFS": "accepted:APFS",
+  "Btrfs": "accepted:Btrfs",
+  "CIFS": "accepted:CIFS",
+  "F2FS": "accepted:F2FS",
+  "FAT": "accepted:FAT32",
+  "FAT16": "accepted:FAT16",
+  "FAT32": "accepted:FAT32",
+  "FFS": "accepted:UFS",
+  "HFS": "accepted:HFS",
+  "HFS+": "accepted:HFS+",
+  "ISO 9660": "accepted:ISO 9660",
+  "JFS": "accepted:JFS",
+  "Lustre": "accepted:Lustre",
+  "NFS": "accepted:NFS",
+  "NTFS": "accepted:NTFS",
+  "ReFS": "accepted:ReFS",
+  "ReiserFS": "accepted:ReiserFS",
+  "SMB": "accepted:CIFS",
+  "UDF": "accepted:UDF",
+  "UFS": "accepted:UFS",
+  "XFS": "accepted:XFS",
+  "ZFS": "accepted:ZFS",
+  "exFAT": "accepted:exFAT",
+  "ext2": "accepted:ext2",
+  "ext3": "accepted:ext3",
+  "ext4": "accepted:ext4",
+  "procfs": "accepted:procfs",
+  "sysfs": "accepted:sysfs",
+  "tmpfs": "accepted:tmpfs"
+ },
+ "origin": {
+  "APFS": [
+   "prior"
+  ],
+  "Btrfs": [
+   "prior"
+  ],
+  "CIFS": [
+   "prior"
+  ],
+  "F2FS": [
+   "prior"
+  ],
+  "FAT": [
+   "prior"
+  ],
+  "FAT16": [
+   "prior"
+  ],
+  "FAT32": [
+   "prior"
+  ],
+  "FFS": [
+   "prior"
+  ],
+  "HFS": [
+   "prior"
+  ],
+  "HFS+": [
+   "prior"
+  ],
+  "ISO 9660": [
+   "prior"
+  ],
+  "JFS": [
+   "prior"
+  ],
+  "Lustre": [
+   "prior"
+  ],
+  "NFS": [
+   "prior"
+  ],
+  "NTFS": [
+   "prior"
+  ],
+  "ReFS": [
+   "prior"
+  ],
+  "ReiserFS": [
+   "prior"
+  ],
+  "SMB": [
+   "prior"
+  ],
+  "UDF": [
+   "prior"
+  ],
+  "UFS": [
+   "prior"
+  ],
+  "XFS": [
+   "prior"
+  ],
+  "ZFS": [
+   "prior"
+  ],
+  "exFAT": [
+   "prior"
+  ],
+  "ext2": [
+   "prior"
+  ],
+  "ext3": [
+   "prior"
+  ],
+  "ext4": [
+   "prior"
+  ],
+  "procfs": [
+   "prior"
+  ],
+  "sysfs": [
+   "prior"
+  ],
+  "tmpfs": [
+   "prior"
+  ],
+  "FAT12 / FAT16 / FAT32": [
+   "obvious-rejected"
+  ],
+  "Google File System": [
+   "obvious-rejected"
+  ],
+  "HDFS": [
+   "obvious-rejected"
+  ],
+  "Hadoop Distributed File System": [
+   "obvious-rejected"
+  ],
+  "ReiserFS / Reiser4": [
+   "obvious-rejected"
+  ],
+  "ext ext2": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "FAT12 / FAT16 / FAT32",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "ReiserFS / Reiser4",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "Google File System",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Network and distributed filesystems",
+   "jev": 0.06,
+   "cost": 0
+  },
+  {
+   "guess": "HDFS",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Network and distributed filesystems",
+   "jev": 0.03,
+   "cost": 0
+  },
+  {
+   "guess": "Hadoop Distributed File System",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Network and distributed filesystems",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "ext ext2",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Filesystems by their implementation name, as people say them (ext4, NTFS, ZFS)",
+   "jev": 1.79,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "The name is the implementation"
+   ]
+  }
+ ]
+}

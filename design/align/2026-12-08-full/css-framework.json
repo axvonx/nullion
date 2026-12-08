@@ -1,0 +1,428 @@
+{
+ "id": "css-framework",
+ "prompt": "Name a CSS framework",
+ "subtitle": "Stylesheet kits, not React component libraries or build tools",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "Basscss": "accepted:Basscss",
+  "Blueprint": "accepted:Blueprint",
+  "Bootstrap": "accepted:Bootstrap",
+  "Bootstrap 5": "accepted:Bootstrap",
+  "Bulma": "accepted:Bulma",
+  "DaisyUI": "accepted:daisyUI",
+  "Foundation": "accepted:Foundation",
+  "Materialize": "accepted:Materialize",
+  "Metro UI": "accepted:Metro UI CSS",
+  "Milligram": "accepted:Milligram",
+  "Neat": "accepted:Neat",
+  "Pico CSS": "accepted:Pico CSS",
+  "Primer": "accepted:Primer CSS",
+  "Pure": "accepted:Pure",
+  "Pure CSS": "accepted:Pure",
+  "Semantic": "accepted:Semantic UI",
+  "Semantic UI": "accepted:Semantic UI",
+  "Skeleton": "accepted:Skeleton",
+  "Spectre": "accepted:Spectre.css",
+  "Spectre.css": "accepted:Spectre.css",
+  "Susy": "accepted:Susy",
+  "Tachyons": "accepted:Tachyons",
+  "Tailwind": "accepted:Tailwind CSS",
+  "Tailwind CSS": "accepted:Tailwind CSS",
+  "UIkit": "accepted:UIkit",
+  "Water.css": "accepted:Water.css"
+ },
+ "origin": {
+  "Basscss": [
+   "prior"
+  ],
+  "Blueprint": [
+   "prior"
+  ],
+  "Bootstrap": [
+   "prior"
+  ],
+  "Bootstrap 5": [
+   "prior"
+  ],
+  "Bulma": [
+   "prior"
+  ],
+  "DaisyUI": [
+   "prior"
+  ],
+  "Foundation": [
+   "prior"
+  ],
+  "Materialize": [
+   "prior"
+  ],
+  "Metro UI": [
+   "prior"
+  ],
+  "Milligram": [
+   "prior"
+  ],
+  "Neat": [
+   "prior"
+  ],
+  "Pico CSS": [
+   "prior"
+  ],
+  "Primer": [
+   "prior"
+  ],
+  "Pure": [
+   "prior"
+  ],
+  "Pure CSS": [
+   "prior"
+  ],
+  "Semantic": [
+   "prior"
+  ],
+  "Semantic UI": [
+   "prior"
+  ],
+  "Skeleton": [
+   "prior"
+  ],
+  "Spectre": [
+   "prior"
+  ],
+  "Spectre.css": [
+   "prior"
+  ],
+  "Susy": [
+   "prior"
+  ],
+  "Tachyons": [
+   "prior"
+  ],
+  "Tailwind": [
+   "prior"
+  ],
+  "Tailwind CSS": [
+   "prior"
+  ],
+  "UIkit": [
+   "prior"
+  ],
+  "Water.css": [
+   "prior"
+  ],
+  "Ant Design": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Bootstrap4": [
+   "haiku"
+  ],
+  "Bourbon": [
+   "haiku"
+  ],
+  "Chakra UI": [
+   "haiku",
+   "gemini"
+  ],
+  "Fluent UI": [
+   "obvious-rejected"
+  ],
+  "MUI": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Material UI": [
+   "haiku",
+   "gemini"
+  ],
+  "Normalize.css": [
+   "gemini"
+  ],
+  "Tailwind UI": [
+   "haiku"
+  ],
+  "deno": [
+   "playtest"
+  ],
+  "jQuery UI": [
+   "obvious-rejected"
+  ],
+  "shadcn/ui": [
+   "obvious-rejected"
+  ],
+  "vite": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Ant Design",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.26,
+   "cost": 2
+  },
+  {
+   "guess": "Bootstrap4",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "its major versions as aliases",
+   "jev": 1.93,
+   "cost": 1
+  },
+  {
+   "guess": "Bourbon",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Preprocessors and build tools",
+   "jev": 0.69,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Compass (as a Sass-based kit)"
+   ]
+  },
+  {
+   "guess": "Chakra UI",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.19,
+   "cost": 2
+  },
+  {
+   "guess": "Fluent UI",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Design-system CSS that ships as a usable stylesheet",
+   "jev": 0.63,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "they are JavaScript component sets"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "MUI",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "Material UI",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.22,
+   "cost": 2
+  },
+  {
+   "guess": "Normalize.css",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Resets and normalizers",
+   "jev": 0.91,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Resets and normalizers"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Tailwind UI",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "component kits",
+   "jev": 0.7,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Class names, config files and plugins"
+   ]
+  },
+  {
+   "guess": "deno",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "styles and lays out web pages",
+   "jev": 0.0,
+   "cost": 1
+  },
+  {
+   "guess": "jQuery UI",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "JavaScript component sets, not stylesheets",
+   "jev": 0.48,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "they are JavaScript component sets"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "shadcn/ui",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "React, Vue and Angular component libraries",
+   "jev": 0.16,
+   "cost": 0
+  },
+  {
+   "guess": "vite",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Preprocessors and build tools",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

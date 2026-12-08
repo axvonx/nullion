@@ -1,0 +1,350 @@
+{
+ "id": "x86-cpu-feature-flag",
+ "prompt": "Name an x86 CPU feature flag",
+ "subtitle": "Flags from CPUID or /proc/cpuinfo, not instructions or CPU models",
+ "has_spec": true,
+ "probes": 45,
+ "accepted": {
+  "3DNow!": "accepted:3DNow!",
+  "ABM": "accepted:ABM",
+  "ADX": "accepted:ADX",
+  "AES": "accepted:AES-NI",
+  "AES-NI": "accepted:AES-NI",
+  "AVX": "accepted:AVX",
+  "AVX-512": "accepted:AVX-512",
+  "AVX-VNNI": "accepted:avx_vnni",
+  "AVX2": "accepted:AVX2",
+  "BMI1": "accepted:BMI1",
+  "BMI2": "accepted:BMI2",
+  "F16C": "accepted:F16C",
+  "FMA": "accepted:FMA",
+  "LZCNT": "accepted:LZCNT",
+  "MMX": "accepted:MMX",
+  "PAE": "accepted:PAE",
+  "PCLMULQDQ": "accepted:PCLMULQDQ",
+  "POPCNT": "accepted:POPCNT",
+  "RDRAND": "accepted:RDRAND",
+  "RDSEED": "accepted:RDSEED",
+  "SHA": "accepted:SHA",
+  "SMAP": "accepted:SMAP",
+  "SMEP": "accepted:SMEP",
+  "SSE": "accepted:SSE",
+  "SSE2": "accepted:SSE2",
+  "SSE3": "accepted:SSE3",
+  "SSE4.1": "accepted:SSE4.1",
+  "SSE4.2": "accepted:SSE4.2",
+  "SSSE3": "accepted:SSSE3",
+  "SVM": "accepted:SVM",
+  "TSX": "accepted:TSX",
+  "VT-x": "accepted:VMX",
+  "XSAVE": "accepted:XSAVE",
+  "avx512f": "accepted:AVX512F",
+  "fpu": "accepted:x87",
+  "vmx": "accepted:VMX",
+  "x2APIC": "accepted:x2APIC"
+ },
+ "origin": {
+  "3DNow!": [
+   "prior"
+  ],
+  "ABM": [
+   "prior"
+  ],
+  "ADX": [
+   "prior"
+  ],
+  "AES": [
+   "prior"
+  ],
+  "AES-NI": [
+   "prior"
+  ],
+  "AVX": [
+   "prior"
+  ],
+  "AVX-512": [
+   "prior"
+  ],
+  "AVX-VNNI": [
+   "prior"
+  ],
+  "AVX2": [
+   "prior"
+  ],
+  "BMI1": [
+   "prior"
+  ],
+  "BMI2": [
+   "prior"
+  ],
+  "F16C": [
+   "prior"
+  ],
+  "FMA": [
+   "prior"
+  ],
+  "LZCNT": [
+   "prior"
+  ],
+  "MMX": [
+   "prior"
+  ],
+  "PAE": [
+   "prior"
+  ],
+  "PCLMULQDQ": [
+   "prior"
+  ],
+  "POPCNT": [
+   "prior"
+  ],
+  "RDRAND": [
+   "prior"
+  ],
+  "RDSEED": [
+   "prior"
+  ],
+  "SHA": [
+   "prior"
+  ],
+  "SMAP": [
+   "prior"
+  ],
+  "SMEP": [
+   "prior"
+  ],
+  "SSE": [
+   "prior"
+  ],
+  "SSE2": [
+   "prior"
+  ],
+  "SSE3": [
+   "prior"
+  ],
+  "SSE4.1": [
+   "prior"
+  ],
+  "SSE4.2": [
+   "prior"
+  ],
+  "SSSE3": [
+   "prior"
+  ],
+  "SVM": [
+   "prior"
+  ],
+  "TSX": [
+   "prior"
+  ],
+  "VT-x": [
+   "prior"
+  ],
+  "XSAVE": [
+   "prior"
+  ],
+  "avx512f": [
+   "prior"
+  ],
+  "fpu": [
+   "prior"
+  ],
+  "vmx": [
+   "prior"
+  ],
+  "x2APIC": [
+   "prior"
+  ],
+  "CLMUL": [
+   "haiku"
+  ],
+  "HT": [
+   "haiku",
+   "gemini"
+  ],
+  "NX": [
+   "haiku",
+   "gemini"
+  ],
+  "lm": [
+   "gemini"
+  ],
+  "mpsadbw": [
+   "playtest"
+  ],
+  "pclmul": [
+   "playtest"
+  ],
+  "pshufd": [
+   "playtest"
+  ],
+  "vmpsadbw": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "CLMUL",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A flag by its manual name or its kernel name",
+   "jev": 1.91,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Family names experts use for a set of flags"
+   ],
+   "by": "sonnet",
+   "form_of": "PCLMULQDQ"
+  },
+  {
+   "guess": "HT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the short names Linux prints in /proc/cpuinfo",
+   "jev": 1.76,
+   "cost": 2
+  },
+  {
+   "guess": "NX",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the feature list a kernel or vendor publishes",
+   "jev": 1.87,
+   "cost": 2
+  },
+  {
+   "guess": "lm",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Architecture and mode names: x86-64, AMD64, long mode",
+   "jev": 1.97,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "short names Linux prints in /proc/cpuinfo"
+   ]
+  },
+  {
+   "guess": "mpsadbw",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual instruction mnemonics that are not a feature's name",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "pclmul",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "A flag by its manual name or its kernel name",
+   "jev": 1.61,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "The answer is the feature's own name as its manual or kernel gives it"
+   ]
+  },
+  {
+   "guess": "pshufd",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual instruction mnemonics that are not a feature's name",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "vmpsadbw",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual instruction mnemonics that are not a feature's name",
+   "jev": 0.11,
+   "cost": 1
+  }
+ ]
+}

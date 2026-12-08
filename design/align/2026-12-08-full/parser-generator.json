@@ -1,0 +1,415 @@
+{
+ "id": "parser-generator",
+ "prompt": "Name a parser generator",
+ "subtitle": "Makes parsers from a grammar; lex and flex only make tokenisers",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "ANTLR": "accepted:ANTLR",
+  "ANTLR4": "accepted:ANTLR",
+  "Boost.Spirit": "accepted:Spirit Parser Framework",
+  "Byacc": "accepted:yacc",
+  "CUP": "accepted:CUP",
+  "Coco/R": "accepted:Coco/R",
+  "GNU Bison": "accepted:Bison",
+  "Happy": "accepted:Happy",
+  "JavaCC": "accepted:JavaCC",
+  "LALRPOP": "accepted:LALRPOP",
+  "Lemon": "accepted:Lemon",
+  "Menhir": "accepted:Menhir",
+  "Nearley": "accepted:Nearley",
+  "PEG.js": "accepted:PEG.js",
+  "PLY": "accepted:PLY",
+  "Peggy": "accepted:Peggy",
+  "Tree-sitter": "accepted:tree-sitter",
+  "bison": "accepted:Bison",
+  "lark": "accepted:Lark",
+  "lemon parser generator": "accepted:Lemon",
+  "ocamlyacc": "accepted:ocamlyacc",
+  "pegjs": "accepted:PEG.js",
+  "pest": "accepted:Pest",
+  "yacc": "accepted:yacc"
+ },
+ "origin": {
+  "ANTLR": [
+   "prior"
+  ],
+  "ANTLR4": [
+   "prior"
+  ],
+  "Boost.Spirit": [
+   "prior"
+  ],
+  "Byacc": [
+   "prior"
+  ],
+  "CUP": [
+   "prior"
+  ],
+  "Coco/R": [
+   "prior"
+  ],
+  "GNU Bison": [
+   "prior"
+  ],
+  "Happy": [
+   "prior"
+  ],
+  "JavaCC": [
+   "prior"
+  ],
+  "LALRPOP": [
+   "prior"
+  ],
+  "Lemon": [
+   "prior"
+  ],
+  "Menhir": [
+   "prior"
+  ],
+  "Nearley": [
+   "prior"
+  ],
+  "PEG.js": [
+   "prior"
+  ],
+  "PLY": [
+   "prior"
+  ],
+  "Peggy": [
+   "prior"
+  ],
+  "Tree-sitter": [
+   "prior"
+  ],
+  "bison": [
+   "prior"
+  ],
+  "lark": [
+   "prior"
+  ],
+  "lemon parser generator": [
+   "prior"
+  ],
+  "ocamlyacc": [
+   "prior"
+  ],
+  "pegjs": [
+   "prior"
+  ],
+  "pest": [
+   "prior"
+  ],
+  "yacc": [
+   "prior"
+  ],
+  "Alex": [
+   "gemini"
+  ],
+  "Chevrotain": [
+   "gemini"
+  ],
+  "LALR parser generator": [
+   "haiku"
+  ],
+  "Ohm": [
+   "gemini"
+  ],
+  "Parsec": [
+   "haiku",
+   "gemini"
+  ],
+  "Pyparsing": [
+   "haiku"
+  ],
+  "Ragel": [
+   "haiku",
+   "gemini"
+  ],
+  "flex": [
+   "haiku",
+   "gemini"
+  ],
+  "lex": [
+   "haiku",
+   "gemini"
+  ],
+  "nom": [
+   "gemini"
+  ],
+  "peg": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "yacc/bison": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Alex",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Lexer generators",
+   "jev": 0.91,
+   "cost": 1
+  },
+  {
+   "guess": "Chevrotain",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "build a parser at runtime and do not generate one from a grammar",
+   "jev": 1.81,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Parser libraries written by hand: Parsec, nom, pyparsing, and parser combinators. They build a parser at runtime and do not generate one from a grammar."
+   ]
+  },
+  {
+   "guess": "LALR parser generator",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Parsing algorithms (LALR, Earley, GLR)",
+   "jev": 0.46,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Parsing algorithms (LALR, Earley, GLR), grammar formalisms and lexer generators are not separate answers"
+   ]
+  },
+  {
+   "guess": "Ohm",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "build a parser at runtime and do not generate one from a grammar",
+   "jev": 1.37,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "takes a grammar, written in a notation such as BNF, EBNF, PEG or a dialect of one, and produces a parser for it"
+   ]
+  },
+  {
+   "guess": "Parsec",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Parser libraries written by hand: Parsec",
+   "jev": 1.51,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Parser libraries written by hand: Parsec, nom, pyparsing"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Pyparsing",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Parser libraries written by hand",
+   "jev": 1.32,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Parser libraries written by hand: Parsec, nom, pyparsing"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Ragel",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Ragel as a state-machine tool",
+   "jev": 1.06,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Ragel as a state-machine tool. They make tokenisers, not parsers."
+   ]
+  },
+  {
+   "guess": "flex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Lexer generators: lex, flex",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "lex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Lexer generators: lex",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "nom",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Parser libraries written by hand: ... nom",
+   "jev": 1.37,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Parser libraries written by hand: Parsec, nom, pyparsing"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "peg",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "PEG and EBNF as ideas or notations",
+   "jev": 1.7,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "PEG and EBNF as ideas or notations"
+   ]
+  },
+  {
+   "guess": "yacc/bison",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "LR and LALR generators: yacc, Bison",
+   "jev": 1.99,
+   "cost": 1,
+   "form_of": "yacc"
+  }
+ ]
+}

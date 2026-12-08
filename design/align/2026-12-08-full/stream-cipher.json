@@ -1,0 +1,359 @@
+{
+ "id": "stream-cipher",
+ "prompt": "Name a stream cipher",
+ "subtitle": "A named keystream cipher, not a block cipher or mode like AES-CTR",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "A5/1": "accepted:A5/1",
+  "A5/2": "accepted:A5/2",
+  "ChaCha": "accepted:ChaCha20",
+  "ChaCha20": "accepted:ChaCha20",
+  "ChaCha20-Poly1305": "accepted:ChaCha20",
+  "E0": "accepted:E0",
+  "Grain": "accepted:Grain",
+  "HC-128": "accepted:HC-128",
+  "ISAAC": "accepted:ISAAC",
+  "OTP": "accepted:one-time pad",
+  "One-time pad": "accepted:one-time pad",
+  "Panama": "accepted:Panama",
+  "RC4": "accepted:RC4",
+  "RC4 cipher": "accepted:RC4",
+  "RC4A": "accepted:RC4A",
+  "Rabbit": "accepted:Rabbit",
+  "SEAL": "accepted:SEAL",
+  "SOSEMANUK": "accepted:SOSEMANUK",
+  "Salsa": "accepted:Salsa20",
+  "Salsa20": "accepted:Salsa20",
+  "Snow 3G": "accepted:SNOW 3G",
+  "Spritz": "accepted:Spritz",
+  "Trivium": "accepted:Trivium",
+  "Vernam": "accepted:one-time pad",
+  "Wake": "accepted:WAKE",
+  "XSalsa20": "accepted:XSalsa20",
+  "ZUC": "accepted:ZUC",
+  "one time pad": "accepted:one-time pad"
+ },
+ "origin": {
+  "A5/1": [
+   "prior"
+  ],
+  "A5/2": [
+   "prior"
+  ],
+  "ChaCha": [
+   "prior"
+  ],
+  "ChaCha20": [
+   "prior"
+  ],
+  "ChaCha20-Poly1305": [
+   "prior"
+  ],
+  "E0": [
+   "prior"
+  ],
+  "Grain": [
+   "prior"
+  ],
+  "HC-128": [
+   "prior"
+  ],
+  "ISAAC": [
+   "prior"
+  ],
+  "OTP": [
+   "prior"
+  ],
+  "One-time pad": [
+   "prior"
+  ],
+  "Panama": [
+   "prior"
+  ],
+  "RC4": [
+   "prior"
+  ],
+  "RC4 cipher": [
+   "prior"
+  ],
+  "RC4A": [
+   "prior"
+  ],
+  "Rabbit": [
+   "prior"
+  ],
+  "SEAL": [
+   "prior"
+  ],
+  "SOSEMANUK": [
+   "prior"
+  ],
+  "Salsa": [
+   "prior"
+  ],
+  "Salsa20": [
+   "prior"
+  ],
+  "Snow 3G": [
+   "prior"
+  ],
+  "Spritz": [
+   "prior"
+  ],
+  "Trivium": [
+   "prior"
+  ],
+  "Vernam": [
+   "prior"
+  ],
+  "Wake": [
+   "prior"
+  ],
+  "XSalsa20": [
+   "prior"
+  ],
+  "ZUC": [
+   "prior"
+  ],
+  "one time pad": [
+   "prior"
+  ],
+  "A5": [
+   "haiku"
+  ],
+  "AES in CTR mode": [
+   "haiku"
+  ],
+  "AES-CTR": [
+   "haiku",
+   "gemini"
+  ],
+  "AES-CTR mode": [
+   "haiku"
+  ],
+  "AES-GCM": [
+   "gemini"
+  ],
+  "WEP RC4": [
+   "haiku"
+  ],
+  "XOR": [
+   "gemini"
+  ],
+  "XOR cipher": [
+   "haiku"
+  ],
+  "crc": [
+   "playtest"
+  ],
+  "des": [
+   "playtest"
+  ],
+  "stream cipher": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "stream cipher",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "A5",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "LFSR-based telecom and radio ciphers: A5/1, A5/2",
+   "jev": 1.27,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "A5/1, A5/2"
+   ]
+  },
+  {
+   "guess": "AES in CTR mode",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Block ciphers and their modes: AES",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "AES-CTR",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Block ciphers and their modes: AES",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "AES-CTR mode",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Block ciphers and their modes: AES",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "AES-GCM",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "MACs, AEAD constructions and hash functions",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "WEP RC4",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "synchronous software stream ciphers: RC4",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "XOR",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Methods rather than named ciphers",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "XOR cipher",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Methods rather than named ciphers",
+   "jev": 0.41,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Methods rather than named ciphers"
+   ]
+  },
+  {
+   "guess": "crc",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named symmetric cipher",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "des",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Block ciphers and their modes: AES, DES",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

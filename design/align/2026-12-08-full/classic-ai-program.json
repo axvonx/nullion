@@ -1,0 +1,333 @@
+{
+ "id": "classic-ai-program",
+ "prompt": "Name an AI program from before 2012",
+ "subtitle": "Named systems and toolkits, not techniques or assistant characters",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "A.L.I.C.E.": "accepted:ALICE",
+  "Akinator": "accepted:Akinator",
+  "Alice": "accepted:ALICE",
+  "Chinook": "accepted:Chinook",
+  "Cleverbot": "accepted:Cleverbot",
+  "Cyc": "accepted:Cyc",
+  "Deep Blue": "accepted:Deep Blue",
+  "Deep Fritz": "accepted:Fritz",
+  "Dendral": "accepted:DENDRAL",
+  "Dr. Sbaitso": "accepted:Dr. Sbaitso",
+  "Eliza": "accepted:ELIZA",
+  "Eugene Goostman": "accepted:Eugene Goostman",
+  "General Problem Solver": "accepted:General Problem Solver",
+  "IBM Deep Blue": "accepted:Deep Blue",
+  "IBM Watson": "accepted:Watson",
+  "Jabberwacky": "accepted:Jabberwacky",
+  "Logic Theorist": "accepted:Logic Theorist",
+  "Mycin": "accepted:MYCIN",
+  "NETtalk": "accepted:NETtalk",
+  "PARRY": "accepted:PARRY",
+  "Perceptron": "accepted:perceptron",
+  "SHRDLU": "accepted:SHRDLU",
+  "Shakey": "accepted:Shakey",
+  "Shakey the robot": "accepted:Shakey",
+  "Siri": "accepted:Siri",
+  "SmarterChild": "accepted:SmarterChild",
+  "Stockfish": "accepted:Stockfish",
+  "TD-Gammon": "accepted:TD-Gammon",
+  "Watson": "accepted:Watson"
+ },
+ "origin": {
+  "A.L.I.C.E.": [
+   "prior"
+  ],
+  "Akinator": [
+   "prior"
+  ],
+  "Alice": [
+   "prior"
+  ],
+  "Chinook": [
+   "prior"
+  ],
+  "Cleverbot": [
+   "prior"
+  ],
+  "Cyc": [
+   "prior"
+  ],
+  "Deep Blue": [
+   "prior"
+  ],
+  "Deep Fritz": [
+   "prior"
+  ],
+  "Dendral": [
+   "prior"
+  ],
+  "Dr. Sbaitso": [
+   "prior"
+  ],
+  "Eliza": [
+   "prior"
+  ],
+  "Eugene Goostman": [
+   "prior"
+  ],
+  "General Problem Solver": [
+   "prior"
+  ],
+  "IBM Deep Blue": [
+   "prior"
+  ],
+  "IBM Watson": [
+   "prior"
+  ],
+  "Jabberwacky": [
+   "prior"
+  ],
+  "Logic Theorist": [
+   "prior"
+  ],
+  "Mycin": [
+   "prior"
+  ],
+  "NETtalk": [
+   "prior"
+  ],
+  "PARRY": [
+   "prior"
+  ],
+  "Perceptron": [
+   "prior"
+  ],
+  "SHRDLU": [
+   "prior"
+  ],
+  "Shakey": [
+   "prior"
+  ],
+  "Shakey the robot": [
+   "prior"
+  ],
+  "Siri": [
+   "prior"
+  ],
+  "SmarterChild": [
+   "prior"
+  ],
+  "Stockfish": [
+   "prior"
+  ],
+  "TD-Gammon": [
+   "prior"
+  ],
+  "Watson": [
+   "prior"
+  ],
+  "ALICE chatbot": [
+   "haiku"
+  ],
+  "BonziBuddy": [
+   "gemini"
+  ],
+  "Chatterbot": [
+   "haiku"
+  ],
+  "Clippy": [
+   "haiku",
+   "gemini"
+  ],
+  "Deep Blue chess": [
+   "haiku"
+  ],
+  "Expert system": [
+   "haiku"
+  ],
+  "Furby": [
+   "haiku"
+  ],
+  "Tamagotchi": [
+   "haiku"
+  ],
+  "Tay": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ALICE chatbot",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "ALICE",
+   "jev": 1.05,
+   "cost": 1,
+   "form_of": "ALICE"
+  },
+  {
+   "guess": "BonziBuddy",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "built to exhibit or study artificial intelligence",
+   "jev": 0.91,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "general-purpose software (Excel, Photoshop), plus AI features inside them"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Chatterbot",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare techniques, algorithms, and model types with no named system",
+   "jev": 0.74,
+   "cost": 1
+  },
+  {
+   "guess": "Clippy",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "AI features inside them",
+   "jev": 0.43,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "AI features inside them"
+   ]
+  },
+  {
+   "guess": "Deep Blue chess",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Deep Blue",
+   "jev": 1.85,
+   "cost": 1,
+   "form_of": "Deep Blue"
+  },
+  {
+   "guess": "Expert system",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bare techniques, algorithms, and model types with no named system",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "Furby",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "built to exhibit or study artificial intelligence",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "Tamagotchi",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "built to exhibit or study artificial intelligence",
+   "jev": 0.33,
+   "cost": 1
+  },
+  {
+   "guess": "Tay",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Systems first released in 2012 or later",
+   "jev": 0.03,
+   "cost": 1
+  }
+ ]
+}

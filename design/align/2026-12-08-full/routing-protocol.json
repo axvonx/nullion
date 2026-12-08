@@ -1,0 +1,631 @@
+{
+ "id": "routing-protocol",
+ "prompt": "Name a routing protocol",
+ "subtitle": "Protocols that share routes between routers, not TCP, IP or HTTP",
+ "has_spec": true,
+ "probes": 48,
+ "accepted": {
+  "AODV": "accepted:AODV",
+  "BATMAN": "accepted:B.A.T.M.A.N.",
+  "BGP": "accepted:BGP",
+  "BGP-4": "accepted:BGP",
+  "BGP4": "accepted:BGP",
+  "Babel": "accepted:Babel",
+  "Border Gateway Protocol": "accepted:BGP",
+  "DSDV": "accepted:DSDV",
+  "DSR": "accepted:DSR",
+  "DVMRP": "accepted:DVMRP",
+  "EGP": "accepted:EGP",
+  "EIGRP": "accepted:EIGRP",
+  "IGRP": "accepted:IGRP",
+  "IS-IS": "accepted:IS-IS",
+  "ISIS": "accepted:IS-IS",
+  "OLSR": "accepted:OLSR",
+  "OSPF": "accepted:OSPF",
+  "OSPF protocol": "accepted:OSPF",
+  "OSPFv3": "accepted:OSPFv3",
+  "PIM": "accepted:PIM",
+  "RIP": "accepted:RIP",
+  "RIP v2": "accepted:RIP",
+  "RIPng": "accepted:RIPng",
+  "RPL": "accepted:RPL",
+  "open shortest path first": "accepted:OSPF"
+ },
+ "origin": {
+  "AODV": [
+   "prior"
+  ],
+  "BATMAN": [
+   "prior"
+  ],
+  "BGP": [
+   "prior"
+  ],
+  "BGP-4": [
+   "prior"
+  ],
+  "BGP4": [
+   "prior"
+  ],
+  "Babel": [
+   "prior"
+  ],
+  "Border Gateway Protocol": [
+   "prior"
+  ],
+  "DSDV": [
+   "prior"
+  ],
+  "DSR": [
+   "prior"
+  ],
+  "DVMRP": [
+   "prior"
+  ],
+  "EGP": [
+   "prior"
+  ],
+  "EIGRP": [
+   "prior"
+  ],
+  "IGRP": [
+   "prior"
+  ],
+  "IS-IS": [
+   "prior"
+  ],
+  "ISIS": [
+   "prior"
+  ],
+  "OLSR": [
+   "prior"
+  ],
+  "OSPF": [
+   "prior"
+  ],
+  "OSPF protocol": [
+   "prior"
+  ],
+  "OSPFv3": [
+   "prior"
+  ],
+  "PIM": [
+   "prior"
+  ],
+  "RIP": [
+   "prior"
+  ],
+  "RIP v2": [
+   "prior"
+  ],
+  "RIPng": [
+   "prior"
+  ],
+  "RPL": [
+   "prior"
+  ],
+  "open shortest path first": [
+   "prior"
+  ],
+  "CARP": [
+   "gemini"
+  ],
+  "Dijkstra": [
+   "haiku"
+  ],
+  "EIGRP routing": [
+   "haiku"
+  ],
+  "HSRP": [
+   "gemini"
+  ],
+  "Hello protocol": [
+   "haiku"
+  ],
+  "IP": [
+   "gemini",
+   "playtest"
+  ],
+  "LISP": [
+   "gemini"
+  ],
+  "MPLS": [
+   "haiku",
+   "gemini"
+  ],
+  "OSPF area 0": [
+   "haiku"
+  ],
+  "OSPF routing": [
+   "haiku"
+  ],
+  "RIPv1": [
+   "haiku"
+  ],
+  "VRRP": [
+   "gemini"
+  ],
+  "default route": [
+   "gemini"
+  ],
+  "distance vector": [
+   "haiku"
+  ],
+  "http": [
+   "playtest"
+  ],
+  "ipoac": [
+   "playtest"
+  ],
+  "itp": [
+   "playtest"
+  ],
+  "link state": [
+   "haiku"
+  ],
+  "routing info protocol": [
+   "haiku"
+  ],
+  "spanning tree": [
+   "haiku"
+  ],
+  "static": [
+   "gemini"
+  ],
+  "static routing": [
+   "haiku"
+  ],
+  "tcp": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "CARP",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "First-hop redundancy, which is not routing",
+   "jev": 0.46,
+   "cost": 1
+  },
+  {
+   "guess": "Dijkstra",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Algorithms and families, not protocols: Dijkstra",
+   "jev": 0.33,
+   "cost": 1
+  },
+  {
+   "guess": "EIGRP routing",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Protocols known by an acronym",
+   "jev": 1.85,
+   "cost": 1,
+   "form_of": "EIGRP"
+  },
+  {
+   "guess": "HSRP",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "First-hop redundancy, which is not routing",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "Hello protocol",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Standardised, proprietary, historical and vendor-era protocols alike, if experts name them as routing protocols",
+   "jev": 0.33,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "message types"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "IP",
+   "from": [
+    "gemini",
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "by which routers or other network nodes exchange reachability or path information",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "LISP",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "if experts name them as routing protocols",
+   "jev": 1.56,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "exchange reachability or path information"
+   ]
+  },
+  {
+   "guess": "MPLS",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "MPLS as a forwarding plane",
+   "jev": 0.49,
+   "cost": 2
+  },
+  {
+   "guess": "OSPF area 0",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-deployment instances",
+   "jev": 0.88,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Per-deployment instances"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "OSPF routing",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Protocols known by an acronym",
+   "jev": 1.87,
+   "cost": 1,
+   "form_of": "OSPF"
+  },
+  {
+   "guess": "RIPv1",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named variants that are protocols in their own right",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "VRRP",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "First-hop redundancy, which is not routing",
+   "jev": 0.54,
+   "cost": 1
+  },
+  {
+   "guess": "default route",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Configuration statements",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "distance vector",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Algorithms and families, not protocols: ... distance-vector",
+   "jev": 0.58,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Algorithms and families, not protocols"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "http",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "by which routers or other network nodes exchange reachability or path information",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "ipoac",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "by which routers or other network nodes exchange reachability or path information",
+   "jev": 0.71,
+   "cost": 1
+  },
+  {
+   "guess": "itp",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "by which routers or other network nodes exchange reachability or path information",
+   "jev": 0.81,
+   "cost": 1
+  },
+  {
+   "guess": "link state",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Algorithms and families, not protocols: link-state",
+   "jev": 0.81,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Algorithms and families, not protocols"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "routing info protocol",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Routing Information Protocol",
+   "jev": 1.74,
+   "cost": 1
+  },
+  {
+   "guess": "spanning tree",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Layer-2 loop prevention and bridging: spanning tree",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "static",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Configuration statements, CLI keywords",
+   "jev": 1.17,
+   "cost": 1
+  },
+  {
+   "guess": "static routing",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Configuration statements, CLI keywords",
+   "jev": 0.81,
+   "cost": 1
+  },
+  {
+   "guess": "tcp",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "by which routers or other network nodes exchange reachability or path information",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

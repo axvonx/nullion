@@ -1,0 +1,538 @@
+{
+ "id": "debugger",
+ "prompt": "Name a debugger",
+ "subtitle": "A debugger by its own name; not IDEs, tracers or disassemblers",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "Delve": "accepted:Delve",
+  "Firebug": "accepted:Firebug",
+  "OllyDbg": "accepted:OllyDbg",
+  "Radare2": "accepted:radare2",
+  "SoftICE": "accepted:SoftICE",
+  "WinDbg": "accepted:WinDbg",
+  "Xdebug": "accepted:Xdebug",
+  "dbx": "accepted:dbx",
+  "ddd": "accepted:DDD",
+  "debug.exe": "accepted:DEBUG",
+  "dlv": "accepted:Delve",
+  "gdb": "accepted:gdb",
+  "jdb": "accepted:jdb",
+  "lldb": "accepted:lldb",
+  "pdb": "accepted:pdb",
+  "x64dbg": "accepted:x64dbg"
+ },
+ "origin": {
+  "Delve": [
+   "prior"
+  ],
+  "Firebug": [
+   "prior"
+  ],
+  "OllyDbg": [
+   "prior"
+  ],
+  "Radare2": [
+   "prior"
+  ],
+  "SoftICE": [
+   "prior"
+  ],
+  "WinDbg": [
+   "prior"
+  ],
+  "Xdebug": [
+   "prior"
+  ],
+  "dbx": [
+   "prior"
+  ],
+  "ddd": [
+   "prior"
+  ],
+  "debug.exe": [
+   "prior"
+  ],
+  "dlv": [
+   "prior"
+  ],
+  "gdb": [
+   "prior"
+  ],
+  "jdb": [
+   "prior"
+  ],
+  "lldb": [
+   "prior"
+  ],
+  "pdb": [
+   "prior"
+  ],
+  "x64dbg": [
+   "prior"
+  ],
+  "Chrome DevTools": [
+   "haiku",
+   "gemini"
+  ],
+  "Code::Blocks": [
+   "obvious-rejected"
+  ],
+  "DevTools": [
+   "gemini"
+  ],
+  "Eclipse": [
+   "obvious-rejected"
+  ],
+  "Eclipse debugger": [
+   "haiku"
+  ],
+  "Firefox Developer Tools": [
+   "haiku"
+  ],
+  "Ghidra": [
+   "gemini"
+  ],
+  "IDA Pro": [
+   "gemini"
+  ],
+  "IntelliJ debugger": [
+   "haiku"
+  ],
+  "Microsoft Visual Studio": [
+   "obvious-rejected"
+  ],
+  "PyCharm debugger": [
+   "haiku"
+  ],
+  "VS Code debugger": [
+   "haiku",
+   "gemini"
+  ],
+  "Valgrind": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Visual Studio": [
+   "haiku"
+  ],
+  "Visual Studio debugger": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Xcode": [
+   "obvious-rejected"
+  ],
+  "Xcode Debugger": [
+   "gemini"
+  ],
+  "ltrace": [
+   "haiku"
+  ],
+  "r2": [
+   "gemini"
+  ],
+  "strace": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Chrome DevTools",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "browsers and scripting runtimes",
+   "jev": 0.48,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "in",
+    "browsers and scripting runtimes"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Code::Blocks",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDEs and editors as a whole",
+   "jev": 0.05,
+   "cost": 0
+  },
+  {
+   "guess": "DevTools",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Counts the debugger by its own name",
+   "jev": 0.32,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Generic phrases"
+   ]
+  },
+  {
+   "guess": "Eclipse",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDEs and editors as a whole",
+   "jev": 0.07,
+   "cost": 0
+  },
+  {
+   "guess": "Eclipse debugger",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Their debuggers count only under their own name",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "Firefox Developer Tools",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "browsers and scripting runtimes",
+   "jev": 0.28,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "browsers and scripting runtimes"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Ghidra",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Disassemblers and decompilers that do not run code",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "IDA Pro",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Disassemblers and decompilers that do not run code",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "IntelliJ debugger",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Their debuggers count only under their own name",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "Microsoft Visual Studio",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDEs and editors as a whole",
+   "jev": 0.08,
+   "cost": 0
+  },
+  {
+   "guess": "PyCharm debugger",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Their debuggers count only under their own name",
+   "jev": 0.3,
+   "cost": 1
+  },
+  {
+   "guess": "VS Code debugger",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Their debuggers count only under their own name",
+   "jev": 0.35,
+   "cost": 2
+  },
+  {
+   "guess": "Valgrind",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sanitizers, memory checkers and profilers",
+   "jev": 0.29,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Sanitizers, memory checkers and profilers"
+   ]
+  },
+  {
+   "guess": "Visual Studio",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDEs and editors as a whole",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Visual Studio debugger",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Visual Studio's debugger is not a name",
+   "jev": 0.5,
+   "cost": 2
+  },
+  {
+   "guess": "Xcode",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDEs and editors as a whole",
+   "jev": 0.09,
+   "cost": 0
+  },
+  {
+   "guess": "Xcode Debugger",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Their debuggers count only under their own name",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "ltrace",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tracers and system-call monitors",
+   "jev": 0.4,
+   "cost": 1
+  },
+  {
+   "guess": "r2",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Commands, keystrokes and API calls",
+   "jev": 1.2,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Disassemblers and decompilers that do not run code"
+   ]
+  },
+  {
+   "guess": "strace",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tracers and system-call monitors",
+   "jev": 0.17,
+   "cost": 2
+  }
+ ]
+}

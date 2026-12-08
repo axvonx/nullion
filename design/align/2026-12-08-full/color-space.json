@@ -1,0 +1,257 @@
+{
+ "id": "color-space",
+ "prompt": "Name a color space",
+ "subtitle": "Named color spaces or gamuts, not hex codes or pixel layouts",
+ "has_spec": false,
+ "probes": 34,
+ "accepted": {
+  "Adobe RGB": "accepted:Adobe RGB (1998)",
+  "CIE XYZ": "accepted:CIE XYZ",
+  "CIELAB": "accepted:CIELAB",
+  "CMY": "accepted:CMY",
+  "CMYK": "accepted:CMYK",
+  "DCI-P3": "accepted:DCI-P3",
+  "Display P3": "accepted:Display P3",
+  "HSB": "accepted:HSV",
+  "HSL": "accepted:HSL",
+  "HSV": "accepted:HSV",
+  "HWB": "accepted:HWB",
+  "LUV": "accepted:CIELUV",
+  "Lab": "accepted:CIELAB",
+  "Oklab": "accepted:Oklab",
+  "Pantone": "accepted:Pantone Matching System",
+  "ProPhoto RGB": "accepted:ProPhoto RGB",
+  "RGB": "accepted:RGB",
+  "RGBA": "accepted:RGB",
+  "RYB": "accepted:RYB",
+  "Rec. 2020": "accepted:Rec. 2020",
+  "Rec. 709": "accepted:Rec. 709",
+  "Standard RGB color spaces": "accepted:sRGB",
+  "XYZ": "accepted:CIE XYZ",
+  "YCbCr": "accepted:YCbCr",
+  "YIQ": "accepted:YIQ",
+  "YUV": "accepted:YUV",
+  "grayscale": "accepted:grayscale",
+  "sRGB": "accepted:sRGB"
+ },
+ "origin": {
+  "Adobe RGB": [
+   "prior"
+  ],
+  "CIE XYZ": [
+   "prior"
+  ],
+  "CIELAB": [
+   "prior"
+  ],
+  "CMY": [
+   "prior"
+  ],
+  "CMYK": [
+   "prior"
+  ],
+  "DCI-P3": [
+   "prior"
+  ],
+  "Display P3": [
+   "prior"
+  ],
+  "HSB": [
+   "prior"
+  ],
+  "HSL": [
+   "prior"
+  ],
+  "HSV": [
+   "prior"
+  ],
+  "HWB": [
+   "prior"
+  ],
+  "LUV": [
+   "prior"
+  ],
+  "Lab": [
+   "prior"
+  ],
+  "Oklab": [
+   "prior"
+  ],
+  "Pantone": [
+   "prior"
+  ],
+  "ProPhoto RGB": [
+   "prior"
+  ],
+  "RGB": [
+   "prior"
+  ],
+  "RGBA": [
+   "prior"
+  ],
+  "RYB": [
+   "prior"
+  ],
+  "Rec. 2020": [
+   "prior"
+  ],
+  "Rec. 709": [
+   "prior"
+  ],
+  "Standard RGB color spaces": [
+   "prior"
+  ],
+  "XYZ": [
+   "prior"
+  ],
+  "YCbCr": [
+   "prior"
+  ],
+  "YIQ": [
+   "prior"
+  ],
+  "YUV": [
+   "prior"
+  ],
+  "grayscale": [
+   "prior"
+  ],
+  "sRGB": [
+   "prior"
+  ],
+  "BT.709 OETF": [
+   "obvious-rejected"
+  ],
+  "HDR": [
+   "haiku"
+  ],
+  "ICC profile": [
+   "obvious-rejected"
+  ],
+  "Inverse BT.709 OETF": [
+   "obvious-rejected"
+  ],
+  "LCH": [
+   "gemini"
+  ],
+  "OKLCH": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "BT.709 OETF",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named color space or encoding",
+   "jev": 0.54,
+   "cost": 0
+  },
+  {
+   "guess": "HDR",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named color space or encoding",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "ICC profile",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "defining how color values map to displayed color",
+   "jev": 0.5,
+   "cost": 0
+  },
+  {
+   "guess": "Inverse BT.709 OETF",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named color space or encoding",
+   "jev": 0.3,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "named color space or encoding"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "LCH",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named color space or encoding",
+   "jev": 1.72,
+   "cost": 1
+  },
+  {
+   "guess": "OKLCH",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named color space or encoding",
+   "jev": 1.89,
+   "cost": 1
+  }
+ ]
+}

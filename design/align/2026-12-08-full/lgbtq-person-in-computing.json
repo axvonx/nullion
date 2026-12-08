@@ -1,0 +1,1005 @@
+{
+ "id": "lgbtq-person-in-computing",
+ "prompt": "Name an LGBTQ+ person in computing",
+ "subtitle": "Must be notable in computing and publicly out, not just rumoured",
+ "has_spec": true,
+ "probes": 57,
+ "accepted": {
+  "Alan Turing": "accepted:Alan Turing",
+  "Audrey Tang": "accepted:Audrey Tang",
+  "Danielle Bunten Berry": "accepted:Danielle Bunten Berry",
+  "Edith Windsor": "accepted:Edith Windsor",
+  "Liz Fong-Jones": "accepted:Liz Fong-Jones",
+  "Lynn Conway": "accepted:Lynn Conway",
+  "Mary Ann Horton": "accepted:Mary Ann Horton",
+  "Peter Thiel": "accepted:Peter Thiel",
+  "Rebecca Heineman": "accepted:Rebecca Heineman",
+  "Sage Sharp": "accepted:Sage Sharp",
+  "Sam Altman": "accepted:Sam Altman",
+  "Sophie Wilson": "accepted:Sophie Wilson",
+  "Tim Cook": "accepted:Tim Cook",
+  "Tim Gill": "accepted:Tim Gill",
+  "Turing": "accepted:Alan Turing"
+ },
+ "origin": {
+  "Alan Turing": [
+   "prior"
+  ],
+  "Audrey Tang": [
+   "prior"
+  ],
+  "Danielle Bunten Berry": [
+   "prior"
+  ],
+  "Edith Windsor": [
+   "prior"
+  ],
+  "Liz Fong-Jones": [
+   "prior"
+  ],
+  "Lynn Conway": [
+   "prior"
+  ],
+  "Mary Ann Horton": [
+   "prior"
+  ],
+  "Peter Thiel": [
+   "prior"
+  ],
+  "Rebecca Heineman": [
+   "prior"
+  ],
+  "Sage Sharp": [
+   "prior"
+  ],
+  "Sam Altman": [
+   "prior"
+  ],
+  "Sophie Wilson": [
+   "prior"
+  ],
+  "Tim Cook": [
+   "prior"
+  ],
+  "Tim Gill": [
+   "prior"
+  ],
+  "Turing": [
+   "prior"
+  ],
+  "Ada Lovelace": [
+   "haiku"
+  ],
+  "Ada Lovelace queer": [
+   "haiku"
+  ],
+  "Alan Kay": [
+   "haiku"
+  ],
+  "Alan Turing gay": [
+   "haiku"
+  ],
+  "Alexis Ohanian": [
+   "haiku"
+  ],
+  "Amelia Mulhern": [
+   "haiku"
+  ],
+  "Angelica Ross": [
+   "gemini"
+  ],
+  "Arlan Hamilton": [
+   "gemini"
+  ],
+  "Brendan Eich": [
+   "haiku"
+  ],
+  "Brianna Wu": [
+   "gemini"
+  ],
+  "Chelsea Manning": [
+   "haiku"
+  ],
+  "Chris Hughes": [
+   "gemini"
+  ],
+  "Christopher Strachey": [
+   "gemini"
+  ],
+  "Coraline Ada Ehmke": [
+   "gemini"
+  ],
+  "Daniel Hooper": [
+   "haiku"
+  ],
+  "Dijkstra": [
+   "haiku"
+  ],
+  "Dorothy Vaughan": [
+   "haiku"
+  ],
+  "Edsger Dijkstra": [
+   "haiku"
+  ],
+  "Eich": [
+   "haiku"
+  ],
+  "Ellen Ullman": [
+   "haiku"
+  ],
+  "Grace Hopper": [
+   "haiku"
+  ],
+  "Hedy Lamarr": [
+   "haiku"
+  ],
+  "Ian Hickson": [
+   "haiku"
+  ],
+  "Jon \"maddog\" Hall": [
+   "gemini"
+  ],
+  "Kara Swisher": [
+   "gemini"
+  ],
+  "Kate Ayers": [
+   "haiku"
+  ],
+  "Laverne Cox": [
+   "haiku"
+  ],
+  "Linus Torvalds": [
+   "haiku"
+  ],
+  "Lynn Conway trans": [
+   "haiku"
+  ],
+  "Margaret Hamilton": [
+   "haiku"
+  ],
+  "Marsha P. Johnson": [
+   "haiku"
+  ],
+  "Martine Rothblatt": [
+   "gemini"
+  ],
+  "Megan Smith": [
+   "gemini"
+  ],
+  "Mozilla Brendan Eich": [
+   "haiku"
+  ],
+  "Peter Landin": [
+   "gemini"
+  ],
+  "Rudy Gordon": [
+   "haiku"
+  ],
+  "Ruth Hilton": [
+   "haiku"
+  ],
+  "Stephanie Hurlburt": [
+   "haiku"
+  ],
+  "Stephen Fry": [
+   "haiku"
+  ],
+  "Susan Kare": [
+   "haiku"
+  ],
+  "Sylvia Rivera": [
+   "haiku"
+  ],
+  "Tim Cook CEO": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Ada Lovelace",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "Ada Lovelace queer",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "Alan Kay",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.42,
+   "cost": 1
+  },
+  {
+   "guess": "Alan Turing gay",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.23,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "The answer is the person's name"
+   ]
+  },
+  {
+   "guess": "Alexis Ohanian",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.48,
+   "cost": 1
+  },
+  {
+   "guess": "Amelia Mulhern",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "Angelica Ross",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Persons not notable in computing, even if LGBTQ+",
+   "jev": 1.28,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "notable in computing"
+   ]
+  },
+  {
+   "guess": "Arlan Hamilton",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "technology executives and founders",
+   "jev": 1.32,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Persons not notable in computing"
+   ]
+  },
+  {
+   "guess": "Brendan Eich",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.98,
+   "cost": 1
+  },
+  {
+   "guess": "Brianna Wu",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "Chelsea Manning",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing, even if LGBTQ+",
+   "jev": 0.99,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Persons not notable in computing"
+   ]
+  },
+  {
+   "guess": "Chris Hughes",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "technology executives and founders",
+   "jev": 1.49,
+   "cost": 1
+  },
+  {
+   "guess": "Christopher Strachey",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons whose LGBTQ+ status is only speculated by others",
+   "jev": 0.24,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "The person's own public identification is the test"
+   ]
+  },
+  {
+   "guess": "Coraline Ada Ehmke",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "software developers and engineers",
+   "jev": 1.75,
+   "cost": 1
+  },
+  {
+   "guess": "Daniel Hooper",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing",
+   "jev": 0.49,
+   "cost": 1
+  },
+  {
+   "guess": "Dijkstra",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "Dorothy Vaughan",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "Edsger Dijkstra",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Eich",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.53,
+   "cost": 1
+  },
+  {
+   "guess": "Ellen Ullman",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Persons not notable in computing, even if LGBTQ+",
+   "jev": 1.17,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Anyone Wikipedia classifies as LGBTQ+"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Grace Hopper",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "Hedy Lamarr",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "Ian Hickson",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Persons whose LGBTQ+ status is only speculated by others",
+   "jev": 0.99,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Persons whose LGBTQ+ status is only speculated by others"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Jon \"maddog\" Hall",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 1.13,
+   "cost": 1
+  },
+  {
+   "guess": "Kara Swisher",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 1.3,
+   "cost": 1
+  },
+  {
+   "guess": "Kate Ayers",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing",
+   "jev": 0.61,
+   "cost": 1
+  },
+  {
+   "guess": "Laverne Cox",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing, even if LGBTQ+",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Linus Torvalds",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "Lynn Conway trans",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "computer scientists and mathematicians",
+   "jev": 1.63,
+   "cost": 1,
+   "form_of": "Lynn Conway"
+  },
+  {
+   "guess": "Margaret Hamilton",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Marsha P. Johnson",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Martine Rothblatt",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "technology executives and founders",
+   "jev": 1.6,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Persons not notable in computing"
+   ]
+  },
+  {
+   "guess": "Megan Smith",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.94,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "technology executives and founders"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Mozilla Brendan Eich",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "Peter Landin",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "Rudy Gordon",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing",
+   "jev": 0.79,
+   "cost": 1
+  },
+  {
+   "guess": "Ruth Hilton",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing",
+   "jev": 0.75,
+   "cost": 1
+  },
+  {
+   "guess": "Stephanie Hurlburt",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing",
+   "jev": 0.62,
+   "cost": 1
+  },
+  {
+   "guess": "Stephen Fry",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing, even if LGBTQ+",
+   "jev": 0.57,
+   "cost": 1
+  },
+  {
+   "guess": "Susan Kare",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The person's own public identification is the test",
+   "jev": 0.88,
+   "cost": 1
+  },
+  {
+   "guess": "Sylvia Rivera",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Persons not notable in computing, even if LGBTQ+",
+   "jev": 0.18,
+   "cost": 1
+  },
+  {
+   "guess": "Tim Cook CEO",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A real person notable in computing who has publicly identified as LGBTQ+",
+   "jev": 1.64,
+   "cost": 1,
+   "form_of": "Tim Cook"
+  }
+ ]
+}

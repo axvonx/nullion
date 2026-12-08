@@ -1,0 +1,284 @@
+{
+ "id": "unix-daemon",
+ "prompt": "Name a Unix daemon",
+ "subtitle": "Any Unix-like system, kernel threads too; not ssh or instances",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "NFS": "accepted:nfsd",
+  "apache2": "accepted:httpd",
+  "atd": "accepted:atd",
+  "avahi-daemon": "accepted:avahi-daemon",
+  "bind": "accepted:named",
+  "bluetoothd": "accepted:bluetoothd",
+  "chronyd": "accepted:chronyd",
+  "cron": "accepted:cron",
+  "cron daemon": "accepted:cron",
+  "crond": "accepted:cron",
+  "cupsd": "accepted:cupsd",
+  "dbus-daemon": "accepted:dbus-daemon",
+  "dockerd": "accepted:dockerd",
+  "ftpd": "accepted:ftpd",
+  "httpd": "accepted:httpd",
+  "inetd": "accepted:inetd",
+  "init": "accepted:init",
+  "kswapd": "accepted:kswapd",
+  "lpd": "accepted:lpd",
+  "mysqld": "accepted:mysqld",
+  "named": "accepted:named",
+  "nfsd": "accepted:nfsd",
+  "nginx": "accepted:nginx",
+  "ntpd": "accepted:ntpd",
+  "postfix": "accepted:Postfix",
+  "postgres": "accepted:postgres",
+  "rsyncd": "corrected:lsyncd",
+  "rsyslogd": "accepted:rsyslogd",
+  "sendmail": "accepted:sendmail",
+  "smbd": "accepted:smbd",
+  "sshd": "accepted:sshd",
+  "syslogd": "accepted:syslogd",
+  "systemd": "accepted:systemd",
+  "telnetd": "accepted:telnetd",
+  "udevd": "accepted:udevd",
+  "xinetd": "accepted:xinetd"
+ },
+ "origin": {
+  "NFS": [
+   "prior"
+  ],
+  "apache2": [
+   "prior"
+  ],
+  "atd": [
+   "prior"
+  ],
+  "avahi-daemon": [
+   "prior"
+  ],
+  "bind": [
+   "prior"
+  ],
+  "bluetoothd": [
+   "prior"
+  ],
+  "chronyd": [
+   "prior"
+  ],
+  "cron": [
+   "prior"
+  ],
+  "cron daemon": [
+   "prior"
+  ],
+  "crond": [
+   "prior"
+  ],
+  "cupsd": [
+   "prior"
+  ],
+  "dbus-daemon": [
+   "prior"
+  ],
+  "dockerd": [
+   "prior"
+  ],
+  "ftpd": [
+   "prior"
+  ],
+  "httpd": [
+   "prior"
+  ],
+  "inetd": [
+   "prior"
+  ],
+  "init": [
+   "prior"
+  ],
+  "kswapd": [
+   "prior"
+  ],
+  "lpd": [
+   "prior"
+  ],
+  "mysqld": [
+   "prior"
+  ],
+  "named": [
+   "prior"
+  ],
+  "nfsd": [
+   "prior"
+  ],
+  "nginx": [
+   "prior"
+  ],
+  "ntpd": [
+   "prior"
+  ],
+  "postfix": [
+   "prior"
+  ],
+  "postgres": [
+   "prior"
+  ],
+  "rsyncd": [
+   "prior"
+  ],
+  "rsyslogd": [
+   "prior"
+  ],
+  "sendmail": [
+   "prior"
+  ],
+  "smbd": [
+   "prior"
+  ],
+  "sshd": [
+   "prior"
+  ],
+  "syslogd": [
+   "prior"
+  ],
+  "systemd": [
+   "prior"
+  ],
+  "telnetd": [
+   "prior"
+  ],
+  "udevd": [
+   "prior"
+  ],
+  "xinetd": [
+   "prior"
+  ],
+  "FTP": [
+   "obvious-rejected"
+  ],
+  "NIS": [
+   "obvious-rejected"
+  ],
+  "Network Time Protocol": [
+   "obvious-rejected"
+  ],
+  "dhclient": [
+   "haiku"
+  ],
+  "journald": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "FTP",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "by its program name or its project name",
+   "jev": 0.76,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Client programs and one-shot commands: the daemon is sshd, crond"
+   ]
+  },
+  {
+   "guess": "NIS",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "by its program name or its project name",
+   "jev": 1.11,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "A daemon by its program name or its project name"
+   ]
+  },
+  {
+   "guess": "Network Time Protocol",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "by its program name or its project name",
+   "jev": 0.8,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "A daemon by its program name or its project name when that is how people say it"
+   ]
+  },
+  {
+   "guess": "dhclient",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Client programs and one-shot commands",
+   "jev": 1.65,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "A long-running background program"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "journald",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "by its program name or its project name when that is how people say it",
+   "jev": 1.48,
+   "cost": 1,
+   "form_of": "systemd-journald"
+  }
+ ]
+}

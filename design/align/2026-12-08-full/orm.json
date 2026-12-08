@@ -1,0 +1,365 @@
+{
+ "id": "orm",
+ "prompt": "Name an ORM",
+ "subtitle": "Document-database mappers count; query builders and drivers don't",
+ "has_spec": true,
+ "probes": 45,
+ "accepted": {
+  "ActiveRecord": "accepted:ActiveRecord",
+  "Beego ORM": "accepted:Beego ORM",
+  "Core Data": "accepted:Core Data",
+  "Dapper": "accepted:Dapper",
+  "Diesel": "accepted:Diesel",
+  "Django ORM": "accepted:Django ORM",
+  "Doctrine": "accepted:Doctrine",
+  "Drizzle": "accepted:Drizzle ORM",
+  "EF Core": "accepted:Entity Framework",
+  "Ecto": "accepted:Ecto",
+  "Eloquent": "accepted:Eloquent",
+  "Ent": "accepted:Ent",
+  "Entity Framework": "accepted:Entity Framework",
+  "GORM": "accepted:GORM",
+  "Hibernate": "accepted:Hibernate",
+  "Hibernate ORM": "accepted:Hibernate",
+  "LINQ to SQL": "accepted:LINQ to SQL",
+  "Laravel Eloquent": "accepted:Eloquent",
+  "MikroORM": "accepted:MikroORM",
+  "Mongoose": "accepted:Mongoose",
+  "NHibernate": "accepted:NHibernate",
+  "Objection.js": "accepted:Objection.js",
+  "Peewee": "accepted:Peewee",
+  "Pony ORM": "accepted:Pony ORM",
+  "Prisma": "accepted:Prisma",
+  "Propel": "accepted:Propel",
+  "Realm": "accepted:Realm",
+  "Room": "accepted:Room",
+  "SQLAlchemy": "accepted:SQLAlchemy",
+  "SQLAlchemy ORM": "accepted:SQLAlchemy",
+  "SQLObject": "accepted:SQLObject",
+  "Sea-ORM": "accepted:SeaORM",
+  "SeaORM": "accepted:SeaORM",
+  "Sequelize": "accepted:Sequelize",
+  "Tortoise ORM": "accepted:Tortoise ORM",
+  "TypeORM": "accepted:TypeORM"
+ },
+ "origin": {
+  "ActiveRecord": [
+   "prior"
+  ],
+  "Beego ORM": [
+   "prior"
+  ],
+  "Core Data": [
+   "prior"
+  ],
+  "Dapper": [
+   "prior"
+  ],
+  "Diesel": [
+   "prior"
+  ],
+  "Django ORM": [
+   "prior"
+  ],
+  "Doctrine": [
+   "prior"
+  ],
+  "Drizzle": [
+   "prior"
+  ],
+  "EF Core": [
+   "prior"
+  ],
+  "Ecto": [
+   "prior"
+  ],
+  "Eloquent": [
+   "prior"
+  ],
+  "Ent": [
+   "prior"
+  ],
+  "Entity Framework": [
+   "prior"
+  ],
+  "GORM": [
+   "prior"
+  ],
+  "Hibernate": [
+   "prior"
+  ],
+  "Hibernate ORM": [
+   "prior"
+  ],
+  "LINQ to SQL": [
+   "prior"
+  ],
+  "Laravel Eloquent": [
+   "prior"
+  ],
+  "MikroORM": [
+   "prior"
+  ],
+  "Mongoose": [
+   "prior"
+  ],
+  "NHibernate": [
+   "prior"
+  ],
+  "Objection.js": [
+   "prior"
+  ],
+  "Peewee": [
+   "prior"
+  ],
+  "Pony ORM": [
+   "prior"
+  ],
+  "Prisma": [
+   "prior"
+  ],
+  "Propel": [
+   "prior"
+  ],
+  "Realm": [
+   "prior"
+  ],
+  "Room": [
+   "prior"
+  ],
+  "SQLAlchemy": [
+   "prior"
+  ],
+  "SQLAlchemy ORM": [
+   "prior"
+  ],
+  "SQLObject": [
+   "prior"
+  ],
+  "Sea-ORM": [
+   "prior"
+  ],
+  "SeaORM": [
+   "prior"
+  ],
+  "Sequelize": [
+   "prior"
+  ],
+  "Tortoise ORM": [
+   "prior"
+  ],
+  "TypeORM": [
+   "prior"
+  ],
+  "Knex": [
+   "haiku",
+   "gemini"
+  ],
+  "Kysely": [
+   "haiku"
+  ],
+  "MyBatis": [
+   "haiku",
+   "gemini"
+  ],
+  "ORM": [
+   "haiku"
+  ],
+  "Rails ORM": [
+   "haiku"
+  ],
+  "SQLx": [
+   "haiku"
+  ],
+  "jOOQ": [
+   "haiku",
+   "gemini"
+  ],
+  "object relational mapper": [
+   "haiku"
+  ],
+  "object-relational mapping": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ORM",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "Knex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query builders and SQL-first mappers",
+   "jev": 0.1,
+   "cost": 2
+  },
+  {
+   "guess": "Kysely",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query builders and SQL-first mappers",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "MyBatis",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SQL-first mappers: jOOQ, Knex, Kysely, Squirrel, MyBatis",
+   "jev": 0.76,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Query builders and SQL-first mappers: jOOQ, Knex, Kysely, Squirrel, MyBatis"
+   ]
+  },
+  {
+   "guess": "Rails ORM",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A pattern or framework named as the ORM design",
+   "jev": 1.61,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "the named patterns and frameworks people use as ORMs"
+   ]
+  },
+  {
+   "guess": "SQLx",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SQL-first mappers",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "jOOQ",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query builders and SQL-first mappers: jOOQ",
+   "jev": 0.3,
+   "cost": 2
+  },
+  {
+   "guess": "object relational mapper",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Judged by the name people say for the tool",
+   "jev": 0.74,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "The generic term \"model\" or \"entity\" with no library named"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "object-relational mapping",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A library or framework that maps database rows",
+   "jev": 0.38,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "The generic term \"model\" or \"entity\" with no library named"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

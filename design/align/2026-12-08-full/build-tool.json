@@ -1,0 +1,236 @@
+{
+ "id": "build-tool",
+ "prompt": "Name a build tool",
+ "subtitle": "Drives builds from dependencies; not compilers, IDEs or npm",
+ "has_spec": true,
+ "probes": 31,
+ "accepted": {
+  "Ant": "accepted:Ant",
+  "Apache Ant": "accepted:Ant",
+  "Autotools": "accepted:Autotools",
+  "Bazel": "accepted:Bazel",
+  "Buck": "accepted:Buck",
+  "CMake": "accepted:CMake",
+  "Cargo": "accepted:Cargo",
+  "GNU Make": "accepted:make",
+  "Gradle": "accepted:Gradle",
+  "Grunt": "accepted:Grunt",
+  "Gulp": "accepted:Gulp",
+  "MSBuild": "accepted:MSBuild",
+  "Maven": "accepted:Maven",
+  "Meson": "accepted:Meson",
+  "Ninja": "accepted:Ninja",
+  "Pants": "accepted:Pants",
+  "Parcel": "accepted:Parcel",
+  "Rake": "accepted:Rake",
+  "Rollup": "accepted:Rollup",
+  "SCons": "accepted:SCons",
+  "Vite": "accepted:Vite",
+  "esbuild": "accepted:esbuild",
+  "make": "accepted:make",
+  "mvn": "accepted:Maven",
+  "sbt": "accepted:sbt",
+  "webpack": "accepted:webpack"
+ },
+ "origin": {
+  "Ant": [
+   "prior"
+  ],
+  "Apache Ant": [
+   "prior"
+  ],
+  "Autotools": [
+   "prior"
+  ],
+  "Bazel": [
+   "prior"
+  ],
+  "Buck": [
+   "prior"
+  ],
+  "CMake": [
+   "prior"
+  ],
+  "Cargo": [
+   "prior"
+  ],
+  "GNU Make": [
+   "prior"
+  ],
+  "Gradle": [
+   "prior"
+  ],
+  "Grunt": [
+   "prior"
+  ],
+  "Gulp": [
+   "prior"
+  ],
+  "MSBuild": [
+   "prior"
+  ],
+  "Maven": [
+   "prior"
+  ],
+  "Meson": [
+   "prior"
+  ],
+  "Ninja": [
+   "prior"
+  ],
+  "Pants": [
+   "prior"
+  ],
+  "Parcel": [
+   "prior"
+  ],
+  "Rake": [
+   "prior"
+  ],
+  "Rollup": [
+   "prior"
+  ],
+  "SCons": [
+   "prior"
+  ],
+  "Vite": [
+   "prior"
+  ],
+  "esbuild": [
+   "prior"
+  ],
+  "make": [
+   "prior"
+  ],
+  "mvn": [
+   "prior"
+  ],
+  "sbt": [
+   "prior"
+  ],
+  "webpack": [
+   "prior"
+  ],
+  "Make it": [
+   "haiku"
+  ],
+  "Turbo": [
+   "gemini"
+  ],
+  "gcc": [
+   "gemini"
+  ],
+  "make.exe": [
+   "haiku"
+  ],
+  "npm": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Make it",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "make family: make",
+   "jev": 1.1,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Flags, targets and commands"
+   ]
+  },
+  {
+   "guess": "Turbo",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "hermetic and monorepo builders",
+   "jev": 1.46,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "build-oriented task runners"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "gcc",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Compilers, assemblers, linkers and interpreters (gcc, clang, ld, rustc, javac, tsc).",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "make.exe",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "make family: make",
+   "jev": 1.82,
+   "cost": 1,
+   "form_of": "make"
+  },
+  {
+   "guess": "npm",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Package managers and dependency installers (apt, pip, npm, yarn, pnpm, Homebrew, Composer)",
+   "jev": 0.03,
+   "cost": 2
+  }
+ ]
+}

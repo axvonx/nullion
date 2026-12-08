@@ -1,0 +1,398 @@
+{
+ "id": "copy-protection",
+ "prompt": "Name a DRM or copy-protection scheme",
+ "subtitle": "A named scheme, not a store like Steam or a license key",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "AACS": "accepted:Advanced Access Content System",
+  "BD+": "accepted:BD+",
+  "CSS": "accepted:Content Scramble System",
+  "Content Scramble System": "accepted:Content Scramble System",
+  "Denuvo": "accepted:Denuvo",
+  "Denuvo Anti-Tamper": "accepted:Denuvo",
+  "Dongle": "accepted:software protection dongle",
+  "FairPlay": "accepted:FairPlay",
+  "HDCP": "accepted:High-bandwidth Digital Content Protection",
+  "Hardware dongle": "accepted:software protection dongle",
+  "Macrovision": "accepted:Analog Protection System",
+  "PlayReady": "accepted:PlayReady",
+  "Safedisc": "accepted:SafeDisc",
+  "SecuROM": "accepted:SecuROM",
+  "StarForce": "accepted:StarForce",
+  "Steam": "accepted:Steam",
+  "Steam DRM": "accepted:Steam CEG",
+  "Widevine": "accepted:Widevine",
+  "code wheel": "accepted:code wheel",
+  "regional lockout": "accepted:region lock"
+ },
+ "origin": {
+  "AACS": [
+   "prior"
+  ],
+  "BD+": [
+   "prior"
+  ],
+  "CSS": [
+   "prior"
+  ],
+  "Content Scramble System": [
+   "prior"
+  ],
+  "Denuvo": [
+   "prior"
+  ],
+  "Denuvo Anti-Tamper": [
+   "prior"
+  ],
+  "Dongle": [
+   "prior"
+  ],
+  "FairPlay": [
+   "prior"
+  ],
+  "HDCP": [
+   "prior"
+  ],
+  "Hardware dongle": [
+   "prior"
+  ],
+  "Macrovision": [
+   "prior"
+  ],
+  "PlayReady": [
+   "prior"
+  ],
+  "Safedisc": [
+   "prior"
+  ],
+  "SecuROM": [
+   "prior"
+  ],
+  "StarForce": [
+   "prior"
+  ],
+  "Steam": [
+   "prior"
+  ],
+  "Steam DRM": [
+   "prior"
+  ],
+  "Widevine": [
+   "prior"
+  ],
+  "code wheel": [
+   "prior"
+  ],
+  "regional lockout": [
+   "prior"
+  ],
+  "Activation": [
+   "haiku"
+  ],
+  "Adobe DRM": [
+   "gemini"
+  ],
+  "Always-online DRM": [
+   "haiku",
+   "gemini"
+  ],
+  "CD key": [
+   "haiku",
+   "gemini"
+  ],
+  "DRM": [
+   "haiku"
+  ],
+  "DeCSS": [
+   "gemini"
+  ],
+  "Online check": [
+   "haiku"
+  ],
+  "Product key": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Serial key": [
+   "haiku"
+  ],
+  "Steamworks": [
+   "haiku",
+   "gemini"
+  ],
+  "Watermark": [
+   "gemini"
+  ],
+  "Watermarking": [
+   "haiku"
+  ],
+  "manual lookup": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "DRM",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "Activation",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "activation schemes when they are described as copy-protection or DRM",
+   "jev": 0.92,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Individual licence keys, serial numbers, or one game's protection with no scheme name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Adobe DRM",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Family or product names that people use as the scheme name",
+   "jev": 1.87,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Adobe Adept"
+   ]
+  },
+  {
+   "guess": "Always-online DRM",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms for techniques",
+   "jev": 1.41,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic terms for techniques"
+   ]
+  },
+  {
+   "guess": "CD key",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual licence keys, serial numbers",
+   "jev": 0.42,
+   "cost": 2
+  },
+  {
+   "guess": "DeCSS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cracks, keygens, rippers, and circumvention tools",
+   "jev": 0.93,
+   "cost": 1
+  },
+  {
+   "guess": "Online check",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms for techniques",
+   "jev": 1.03,
+   "cost": 1
+  },
+  {
+   "guess": "Product key",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual licence keys, serial numbers",
+   "jev": 0.39,
+   "cost": 2
+  },
+  {
+   "guess": "Serial key",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual licence keys, serial numbers",
+   "jev": 0.76,
+   "cost": 1
+  },
+  {
+   "guess": "Steamworks",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Family or product names that people use as the scheme name",
+   "jev": 1.15,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Steam CEG"
+   ]
+  },
+  {
+   "guess": "Watermark",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms for techniques (obfuscation, tamper-proofing, watermarking) with no named system",
+   "jev": 1.61,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic terms for techniques (obfuscation, tamper-proofing, watermarking) with no named system"
+   ]
+  },
+  {
+   "guess": "Watermarking",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms for techniques (obfuscation, tamper-proofing, watermarking) with no named system",
+   "jev": 1.64,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic terms for techniques (obfuscation, tamper-proofing, watermarking) with no named system"
+   ]
+  },
+  {
+   "guess": "manual lookup",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms for techniques",
+   "jev": 0.8,
+   "cost": 1
+  }
+ ]
+}

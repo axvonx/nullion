@@ -1,0 +1,266 @@
+{
+ "id": "3d-model-file-format",
+ "prompt": "Name a 3D model file format",
+ "subtitle": "File formats for 3D data, not programs like Blender",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "3DS": "accepted:3DS",
+  "3ds Max": "accepted:MAX",
+  "3mf": "accepted:3MF",
+  "BLEND": "accepted:BLEND",
+  "C4D": "accepted:C4D",
+  "COLLADA": "accepted:COLLADA",
+  "DAE": "accepted:COLLADA",
+  "DXF": "accepted:DXF",
+  "FBX": "accepted:FBX",
+  "GLB": "accepted:glTF",
+  "IFC": "accepted:IFC",
+  "LWO": "accepted:LWO",
+  "MA": "accepted:MA",
+  "MAX": "accepted:MAX",
+  "MB": "accepted:MB",
+  "OBJ": "accepted:OBJ",
+  "PLY": "accepted:PLY",
+  "STL": "accepted:STL",
+  "STP": "accepted:STEP",
+  "USD": "accepted:USD",
+  "USDZ": "accepted:USD",
+  "VRML": "accepted:VRML",
+  "WRL": "accepted:VRML",
+  "X3D": "accepted:X3D",
+  "abc": "accepted:Alembic",
+  "alembic": "accepted:Alembic",
+  "glTF": "accepted:glTF",
+  "iges": "accepted:IGES",
+  "igs": "accepted:IGES",
+  "object file": "accepted:OFF",
+  "off": "accepted:OFF",
+  "step": "accepted:STEP",
+  "usda": "accepted:USD",
+  "usdc": "accepted:USD"
+ },
+ "origin": {
+  "3DS": [
+   "prior"
+  ],
+  "3ds Max": [
+   "prior"
+  ],
+  "3mf": [
+   "prior"
+  ],
+  "BLEND": [
+   "prior"
+  ],
+  "C4D": [
+   "prior"
+  ],
+  "COLLADA": [
+   "prior"
+  ],
+  "DAE": [
+   "prior"
+  ],
+  "DXF": [
+   "prior"
+  ],
+  "FBX": [
+   "prior"
+  ],
+  "GLB": [
+   "prior"
+  ],
+  "IFC": [
+   "prior"
+  ],
+  "LWO": [
+   "prior"
+  ],
+  "MA": [
+   "prior"
+  ],
+  "MAX": [
+   "prior"
+  ],
+  "MB": [
+   "prior"
+  ],
+  "OBJ": [
+   "prior"
+  ],
+  "PLY": [
+   "prior"
+  ],
+  "STL": [
+   "prior"
+  ],
+  "STP": [
+   "prior"
+  ],
+  "USD": [
+   "prior"
+  ],
+  "USDZ": [
+   "prior"
+  ],
+  "VRML": [
+   "prior"
+  ],
+  "WRL": [
+   "prior"
+  ],
+  "X3D": [
+   "prior"
+  ],
+  "abc": [
+   "prior"
+  ],
+  "alembic": [
+   "prior"
+  ],
+  "glTF": [
+   "prior"
+  ],
+  "iges": [
+   "prior"
+  ],
+  "igs": [
+   "prior"
+  ],
+  "object file": [
+   "prior"
+  ],
+  "off": [
+   "prior"
+  ],
+  "step": [
+   "prior"
+  ],
+  "usda": [
+   "prior"
+  ],
+  "usdc": [
+   "prior"
+  ],
+  "FBX file": [
+   "haiku"
+  ],
+  "MTL": [
+   "obvious-rejected"
+  ],
+  "OBJ file": [
+   "haiku"
+  ],
+  "SketchUp": [
+   "obvious-rejected"
+  ],
+  "Wavefront": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "FBX file",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "proprietary exchange: FBX",
+   "jev": 1.96,
+   "cost": 1,
+   "form_of": "FBX"
+  },
+  {
+   "guess": "MTL",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "whose main purpose is storing geometry, scenes or animation",
+   "jev": 1.35,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "main purpose is storing geometry, scenes or animation"
+   ]
+  },
+  {
+   "guess": "OBJ file",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "known by file extension",
+   "jev": 1.98,
+   "cost": 1,
+   "form_of": "OBJ"
+  },
+  {
+   "guess": "SketchUp",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SketchUp",
+   "jev": 0.58,
+   "cost": 0
+  },
+  {
+   "guess": "Wavefront",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "tied to a single vendor or tool",
+   "jev": 1.22,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "asks for the format itself, not the software"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,316 @@
+{
+ "id": "state-management-library",
+ "prompt": "Name a state management library",
+ "subtitle": "Front-end app state libraries, not built-in hooks or state machines",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Akita": "accepted:Akita",
+  "Apollo Client": "accepted:Apollo Client",
+  "Bloc": "accepted:BLoC",
+  "Easy Peasy": "accepted:Easy Peasy",
+  "Effector": "accepted:Effector",
+  "Flux": "accepted:Flux",
+  "Hookstate": "accepted:Hookstate",
+  "Jotai": "accepted:Jotai",
+  "MobX": "accepted:MobX",
+  "MobX-State-Tree": "accepted:MobX State Tree",
+  "Nanostores": "accepted:Nanostores",
+  "NgRx": "accepted:NgRx",
+  "Overmind": "accepted:Overmind",
+  "Pinia": "accepted:Pinia",
+  "RTK": "accepted:Redux Toolkit",
+  "React Context": "corrected:react-recontext",
+  "React Query": "accepted:TanStack Query",
+  "React Redux": "accepted:Redux",
+  "Recoil": "accepted:Recoil",
+  "Redux": "accepted:Redux",
+  "Redux Toolkit": "accepted:Redux Toolkit",
+  "Relay": "accepted:Relay",
+  "SWR": "accepted:SWR",
+  "Svelte stores": "accepted:Svelte stores",
+  "TanStack Query": "accepted:TanStack Query",
+  "Valtio": "accepted:Valtio",
+  "Vuex": "accepted:Vuex",
+  "XState": "accepted:XState",
+  "Zustand": "accepted:Zustand"
+ },
+ "origin": {
+  "Akita": [
+   "prior"
+  ],
+  "Apollo Client": [
+   "prior"
+  ],
+  "Bloc": [
+   "prior"
+  ],
+  "Easy Peasy": [
+   "prior"
+  ],
+  "Effector": [
+   "prior"
+  ],
+  "Flux": [
+   "prior"
+  ],
+  "Hookstate": [
+   "prior"
+  ],
+  "Jotai": [
+   "prior"
+  ],
+  "MobX": [
+   "prior"
+  ],
+  "MobX-State-Tree": [
+   "prior"
+  ],
+  "Nanostores": [
+   "prior"
+  ],
+  "NgRx": [
+   "prior"
+  ],
+  "Overmind": [
+   "prior"
+  ],
+  "Pinia": [
+   "prior"
+  ],
+  "RTK": [
+   "prior"
+  ],
+  "React Context": [
+   "prior"
+  ],
+  "React Query": [
+   "prior"
+  ],
+  "React Redux": [
+   "prior"
+  ],
+  "Recoil": [
+   "prior"
+  ],
+  "Redux": [
+   "prior"
+  ],
+  "Redux Toolkit": [
+   "prior"
+  ],
+  "Relay": [
+   "prior"
+  ],
+  "SWR": [
+   "prior"
+  ],
+  "Svelte stores": [
+   "prior"
+  ],
+  "TanStack Query": [
+   "prior"
+  ],
+  "Valtio": [
+   "prior"
+  ],
+  "Vuex": [
+   "prior"
+  ],
+  "XState": [
+   "prior"
+  ],
+  "Zustand": [
+   "prior"
+  ],
+  "Context API": [
+   "haiku",
+   "gemini"
+  ],
+  "Elf": [
+   "gemini"
+  ],
+  "Provider": [
+   "gemini"
+  ],
+  "Riverpod": [
+   "gemini"
+  ],
+  "Signals": [
+   "gemini"
+  ],
+  "Vue Pinia": [
+   "haiku"
+  ],
+  "f": [
+   "playtest"
+  ],
+  "threeJS": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Context API",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Built-in framework APIs and their calls",
+   "jev": 0.33,
+   "cost": 2
+  },
+  {
+   "guess": "Elf",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Minimal hook stores",
+   "jev": 1.2,
+   "cost": 1
+  },
+  {
+   "guess": "Provider",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Built-in framework APIs and their calls",
+   "jev": 1.28,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Built-in framework APIs"
+   ]
+  },
+  {
+   "guess": "Riverpod",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Libraries and named architectures from any frontend or client-side ecosystem",
+   "jev": 1.17,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "any frontend or client-side ecosystem"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Signals",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Atomic and signal stores",
+   "jev": 0.9,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Preact Signals"
+   ]
+  },
+  {
+   "guess": "Vue Pinia",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A library by its package or project name when that is how people say it",
+   "jev": 1.92,
+   "cost": 1,
+   "form_of": "Pinia"
+  },
+  {
+   "guess": "f",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Single API calls and helpers",
+   "jev": 0.51,
+   "cost": 1
+  },
+  {
+   "guess": "threeJS",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic patterns with no library behind them",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

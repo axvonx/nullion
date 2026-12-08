@@ -1,0 +1,324 @@
+{
+ "id": "documentation-generator",
+ "prompt": "Name a documentation generator",
+ "subtitle": "Tools that build docs, not hosting sites or wikis",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "DocFX": "accepted:DocFX",
+  "Docusaurus": "accepted:Docusaurus",
+  "Doxy": "accepted:Doxygen",
+  "Doxygen": "accepted:Doxygen",
+  "Godoc": "accepted:godoc",
+  "Haddock": "accepted:Haddock",
+  "JSDoc": "accepted:JSDoc",
+  "Javadoc": "accepted:Javadoc",
+  "MkDocs": "accepted:MkDocs",
+  "Natural Docs": "accepted:Natural Docs",
+  "Pydoc": "accepted:pydoc",
+  "RDoc": "accepted:RDoc",
+  "Redoc": "accepted:Redoc",
+  "Sandcastle": "accepted:Sandcastle",
+  "Slate": "accepted:Slate",
+  "Sphinx": "accepted:Sphinx",
+  "Swagger": "accepted:Swagger",
+  "Swagger UI": "accepted:Swagger",
+  "TypeDoc": "accepted:TypeDoc",
+  "YARD": "accepted:YARD",
+  "pdoc": "accepted:pdoc",
+  "pdoc3": "accepted:pdoc",
+  "rustdoc": "accepted:rustdoc"
+ },
+ "origin": {
+  "DocFX": [
+   "prior"
+  ],
+  "Docusaurus": [
+   "prior"
+  ],
+  "Doxy": [
+   "prior"
+  ],
+  "Doxygen": [
+   "prior"
+  ],
+  "Godoc": [
+   "prior"
+  ],
+  "Haddock": [
+   "prior"
+  ],
+  "JSDoc": [
+   "prior"
+  ],
+  "Javadoc": [
+   "prior"
+  ],
+  "MkDocs": [
+   "prior"
+  ],
+  "Natural Docs": [
+   "prior"
+  ],
+  "Pydoc": [
+   "prior"
+  ],
+  "RDoc": [
+   "prior"
+  ],
+  "Redoc": [
+   "prior"
+  ],
+  "Sandcastle": [
+   "prior"
+  ],
+  "Slate": [
+   "prior"
+  ],
+  "Sphinx": [
+   "prior"
+  ],
+  "Swagger": [
+   "prior"
+  ],
+  "Swagger UI": [
+   "prior"
+  ],
+  "TypeDoc": [
+   "prior"
+  ],
+  "YARD": [
+   "prior"
+  ],
+  "pdoc": [
+   "prior"
+  ],
+  "pdoc3": [
+   "prior"
+  ],
+  "rustdoc": [
+   "prior"
+  ],
+  "AsciiDoc": [
+   "gemini"
+  ],
+  "Doxygen (C++)": [
+   "haiku"
+  ],
+  "GitBook": [
+   "gemini"
+  ],
+  "Hugo": [
+   "haiku",
+   "gemini"
+  ],
+  "Jekyll": [
+   "gemini"
+  ],
+  "OpenAPI": [
+   "gemini"
+  ],
+  "Pandoc": [
+   "gemini"
+  ],
+  "Read the Docs": [
+   "haiku",
+   "gemini"
+  ],
+  "Stoplight": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "AsciiDoc",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formats and markup languages: reStructuredText, Markdown, AsciiDoc",
+   "jev": 0.77,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Formats and markup languages"
+   ]
+  },
+  {
+   "guess": "Doxygen (C++)",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "source-comment API references: Doxygen",
+   "jev": 1.99,
+   "cost": 1,
+   "form_of": "Doxygen"
+  },
+  {
+   "guess": "GitBook",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosts and sites: Read the Docs, GitHub Pages, GitBook",
+   "jev": 0.6,
+   "cost": 1
+  },
+  {
+   "guess": "Hugo",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out",
+   "jev": 0.5,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic static site generators"
+   ]
+  },
+  {
+   "guess": "Jekyll",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out",
+   "jev": 0.6,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic static site generators"
+   ]
+  },
+  {
+   "guess": "OpenAPI",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A program or project that builds documentation",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "Pandoc",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Converters that only change format: Pandoc",
+   "jev": 1.29,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Converters that only change format"
+   ]
+  },
+  {
+   "guess": "Read the Docs",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosts and sites: Read the Docs",
+   "jev": 0.09,
+   "cost": 2
+  },
+  {
+   "guess": "Stoplight",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "API-spec renderers: Redoc, Widdershins",
+   "jev": 0.81,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "machine-readable spec (Redoc)"
+   ]
+  }
+ ]
+}

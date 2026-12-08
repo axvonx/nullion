@@ -1,0 +1,269 @@
+{
+ "id": "named-graph",
+ "prompt": "Name a named graph or graph family",
+ "subtitle": "Nodes and edges, not charts or algorithms like Dijkstra",
+ "has_spec": true,
+ "probes": 51,
+ "accepted": {
+  "Barabasi-Albert graph": "accepted:Barabási–Albert graph",
+  "Bipartite graph": "accepted:bipartite graph",
+  "Bull graph": "accepted:bull graph",
+  "C5": "accepted:cycle graph",
+  "Cayley graph": "accepted:Cayley graph",
+  "Circulant graph": "accepted:circulant graph",
+  "Clebsch graph": "accepted:Clebsch graph",
+  "Cube graph": "accepted:hypercube graph",
+  "Cycle graph": "accepted:cycle graph",
+  "DAG": "accepted:directed acyclic graph",
+  "Dodecahedral graph": "accepted:dodecahedral graph",
+  "Dyck graph": "accepted:Dyck graph",
+  "Erdos-Renyi graph": "accepted:Erdős–Rényi graph",
+  "Frucht graph": "accepted:Frucht graph",
+  "Grid graph": "accepted:grid graph",
+  "Hamming graph": "accepted:Hamming graph",
+  "Heawood graph": "accepted:Heawood graph",
+  "Hoffman-Singleton graph": "accepted:Hoffman–Singleton graph",
+  "Icosahedral graph": "accepted:icosahedral graph",
+  "K3,3": "accepted:complete bipartite graph",
+  "K5": "accepted:complete graph",
+  "K_5": "accepted:complete graph",
+  "K_n": "accepted:complete graph",
+  "Kn": "accepted:complete graph",
+  "Kneser graph": "accepted:Kneser graph",
+  "Kuratowski graph": "corrected:Kuratowski Graphs",
+  "Lattice graph": "accepted:grid graph",
+  "Line graph": "accepted:line graph",
+  "Möbius–Kantor graph": "accepted:Möbius–Kantor graph",
+  "Paley graph": "accepted:Paley graph",
+  "Path graph": "accepted:path graph",
+  "Petersen": "accepted:Petersen graph",
+  "Petersen graph": "accepted:Petersen graph",
+  "Peterson graph": "corrected:Petersen graph",
+  "Star graph": "accepted:star graph",
+  "Triangular graph": "accepted:Triangular Graph",
+  "Turan graph": "accepted:Turán graph",
+  "Turán graph": "accepted:Turán graph",
+  "Tutte graph": "accepted:Tutte graph",
+  "Watts-Strogatz graph": "accepted:Watts–Strogatz graph",
+  "Wheel graph": "accepted:wheel graph",
+  "Zachary's karate club": "accepted:Zachary's karate club",
+  "binary tree": "accepted:binary tree",
+  "complete graph": "accepted:complete graph",
+  "hypercube": "accepted:hypercube graph",
+  "planar graph": "accepted:planar graph",
+  "platonic graph": "accepted:Platonic graph",
+  "tree": "accepted:tree"
+ },
+ "origin": {
+  "Barabasi-Albert graph": [
+   "prior"
+  ],
+  "Bipartite graph": [
+   "prior"
+  ],
+  "Bull graph": [
+   "prior"
+  ],
+  "C5": [
+   "prior"
+  ],
+  "Cayley graph": [
+   "prior"
+  ],
+  "Circulant graph": [
+   "prior"
+  ],
+  "Clebsch graph": [
+   "prior"
+  ],
+  "Cube graph": [
+   "prior"
+  ],
+  "Cycle graph": [
+   "prior"
+  ],
+  "DAG": [
+   "prior"
+  ],
+  "Dodecahedral graph": [
+   "prior"
+  ],
+  "Dyck graph": [
+   "prior"
+  ],
+  "Erdos-Renyi graph": [
+   "prior"
+  ],
+  "Frucht graph": [
+   "prior"
+  ],
+  "Grid graph": [
+   "prior"
+  ],
+  "Hamming graph": [
+   "prior"
+  ],
+  "Heawood graph": [
+   "prior"
+  ],
+  "Hoffman-Singleton graph": [
+   "prior"
+  ],
+  "Icosahedral graph": [
+   "prior"
+  ],
+  "K3,3": [
+   "prior"
+  ],
+  "K5": [
+   "prior"
+  ],
+  "K_5": [
+   "prior"
+  ],
+  "K_n": [
+   "prior"
+  ],
+  "Kn": [
+   "prior"
+  ],
+  "Kneser graph": [
+   "prior"
+  ],
+  "Kuratowski graph": [
+   "prior"
+  ],
+  "Lattice graph": [
+   "prior"
+  ],
+  "Line graph": [
+   "prior"
+  ],
+  "Möbius–Kantor graph": [
+   "prior"
+  ],
+  "Paley graph": [
+   "prior"
+  ],
+  "Path graph": [
+   "prior"
+  ],
+  "Petersen": [
+   "prior"
+  ],
+  "Petersen graph": [
+   "prior"
+  ],
+  "Peterson graph": [
+   "prior"
+  ],
+  "Star graph": [
+   "prior"
+  ],
+  "Triangular graph": [
+   "prior"
+  ],
+  "Turan graph": [
+   "prior"
+  ],
+  "Turán graph": [
+   "prior"
+  ],
+  "Tutte graph": [
+   "prior"
+  ],
+  "Watts-Strogatz graph": [
+   "prior"
+  ],
+  "Wheel graph": [
+   "prior"
+  ],
+  "Zachary's karate club": [
+   "prior"
+  ],
+  "binary tree": [
+   "prior"
+  ],
+  "complete graph": [
+   "prior"
+  ],
+  "hypercube": [
+   "prior"
+  ],
+  "planar graph": [
+   "prior"
+  ],
+  "platonic graph": [
+   "prior"
+  ],
+  "tree": [
+   "prior"
+  ],
+  "Complete bipartite": [
+   "haiku"
+  ],
+  "Q3": [
+   "haiku"
+  ],
+  "W5": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Complete bipartite",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "complete bipartite Kmn",
+   "jev": 1.86,
+   "cost": 1,
+   "form_of": "complete bipartite graph"
+  },
+  {
+   "guess": "Q3",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "hypercube Qn",
+   "jev": 1.66,
+   "cost": 1
+  },
+  {
+   "guess": "W5",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "wheel",
+   "jev": 1.69,
+   "cost": 1
+  }
+ ]
+}

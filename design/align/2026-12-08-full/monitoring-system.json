@@ -1,0 +1,596 @@
+{
+ "id": "monitoring-system",
+ "prompt": "Name a monitoring system",
+ "subtitle": "Server and service monitoring with alerts, not PC or process viewers",
+ "has_spec": true,
+ "probes": 46,
+ "accepted": {
+  "AppDynamics": "accepted:AppDynamics",
+  "Cacti": "accepted:Cacti",
+  "Checkmk": "accepted:Checkmk",
+  "CloudWatch": "accepted:CloudWatch",
+  "Collectd": "accepted:collectd",
+  "Datadog": "accepted:Datadog",
+  "Dynatrace": "accepted:Dynatrace",
+  "ELK": "accepted:ELK stack",
+  "Elastic Stack": "accepted:ELK stack",
+  "Ganglia": "accepted:Ganglia",
+  "Grafana": "accepted:Grafana",
+  "Icinga": "accepted:Icinga",
+  "Kibana": "accepted:Kibana",
+  "Munin": "accepted:Munin",
+  "Nagios": "accepted:Nagios",
+  "Netdata": "accepted:Netdata",
+  "New Relic": "accepted:New Relic",
+  "OpenTelemetry": "accepted:OpenTelemetry",
+  "Prometheus": "accepted:Prometheus",
+  "Sensu": "accepted:Sensu",
+  "Sentry": "accepted:Sentry",
+  "SolarWinds": "accepted:SolarWinds",
+  "Splunk": "accepted:Splunk",
+  "Uptime Kuma": "accepted:Uptime Kuma",
+  "Zabbix": "accepted:Zabbix",
+  "Zenoss": "accepted:Zenoss"
+ },
+ "origin": {
+  "AppDynamics": [
+   "prior"
+  ],
+  "Cacti": [
+   "prior"
+  ],
+  "Checkmk": [
+   "prior"
+  ],
+  "CloudWatch": [
+   "prior"
+  ],
+  "Collectd": [
+   "prior"
+  ],
+  "Datadog": [
+   "prior"
+  ],
+  "Dynatrace": [
+   "prior"
+  ],
+  "ELK": [
+   "prior"
+  ],
+  "Elastic Stack": [
+   "prior"
+  ],
+  "Ganglia": [
+   "prior"
+  ],
+  "Grafana": [
+   "prior"
+  ],
+  "Icinga": [
+   "prior"
+  ],
+  "Kibana": [
+   "prior"
+  ],
+  "Munin": [
+   "prior"
+  ],
+  "Nagios": [
+   "prior"
+  ],
+  "Netdata": [
+   "prior"
+  ],
+  "New Relic": [
+   "prior"
+  ],
+  "OpenTelemetry": [
+   "prior"
+  ],
+  "Prometheus": [
+   "prior"
+  ],
+  "Sensu": [
+   "prior"
+  ],
+  "Sentry": [
+   "prior"
+  ],
+  "SolarWinds": [
+   "prior"
+  ],
+  "Splunk": [
+   "prior"
+  ],
+  "Uptime Kuma": [
+   "prior"
+  ],
+  "Zabbix": [
+   "prior"
+  ],
+  "Zenoss": [
+   "prior"
+  ],
+  "Azure Monitor": [
+   "gemini"
+  ],
+  "Conky": [
+   "obvious-rejected"
+  ],
+  "InfluxDB": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "M23 software distribution system": [
+   "obvious-rejected"
+  ],
+  "MTD Netwiork Monioring Software": [
+   "obvious-rejected"
+  ],
+  "MTD Network Monitring Software": [
+   "obvious-rejected"
+  ],
+  "Microsoft Configuration Manager": [
+   "obvious-rejected"
+  ],
+  "Microsoft Intune": [
+   "obvious-rejected"
+  ],
+  "PRTG": [
+   "haiku",
+   "gemini"
+  ],
+  "PagerDuty": [
+   "gemini"
+  ],
+  "Sysmon": [
+   "haiku"
+  ],
+  "Telegraf": [
+   "haiku",
+   "gemini"
+  ],
+  "Wireshark": [
+   "haiku"
+  ],
+  "apple health": [
+   "playtest"
+  ],
+  "asdf": [
+   "playtest"
+  ],
+  "auvik": [
+   "playtest"
+  ],
+  "google helath": [
+   "playtest"
+  ],
+  "scom": [
+   "playtest"
+  ],
+  "sfd": [
+   "playtest"
+  ],
+  "snmp": [
+   "playtest",
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Azure Monitor",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Products under their product names",
+   "jev": 1.68,
+   "cost": 1
+  },
+  {
+   "guess": "Conky",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "watch the local machine",
+   "jev": 0.24,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Process viewers: top and htop, which watch the local machine interactively"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "InfluxDB",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "InfluxDB as a database",
+   "jev": 0.84,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Storage engines on their own: RRDtool, Whisper, InfluxDB as a database"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "M23 software distribution system",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named system that watches computers",
+   "jev": 0.05,
+   "cost": 0
+  },
+  {
+   "guess": "MTD Netwiork Monioring Software",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Products under their product names",
+   "jev": 0.97,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Products under their product names"
+   ]
+  },
+  {
+   "guess": "MTD Network Monitring Software",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Products under their product names",
+   "jev": 1.05,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Products under their product names"
+   ]
+  },
+  {
+   "guess": "Microsoft Configuration Manager",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named system that watches computers",
+   "jev": 0.49,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "watches computers, services, networks or applications and reports on them"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Microsoft Intune",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named system that watches computers",
+   "jev": 0.22,
+   "cost": 0
+  },
+  {
+   "guess": "PRTG",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Products under their product names",
+   "jev": 1.85,
+   "cost": 2
+  },
+  {
+   "guess": "PagerDuty",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "raises alerts",
+   "jev": 1.15,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "raises alerts or shows dashboards"
+   ]
+  },
+  {
+   "guess": "Sysmon",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Individual checks, plugins, exporters and agents",
+   "jev": 0.46,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Intrusion detection and security monitors"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Telegraf",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual checks, plugins, exporters and agents",
+   "jev": 1.07,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Individual checks, plugins, exporters and agents"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Wireshark",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named system that watches computers",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "apple health",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The things being measured",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "asdf",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named system that watches computers",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "auvik",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Products under their product names",
+   "jev": 1.28,
+   "cost": 1
+  },
+  {
+   "guess": "google helath",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named system that watches computers",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "scom",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Products under their product names",
+   "jev": 1.07,
+   "cost": 1
+  },
+  {
+   "guess": "sfd",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named system that watches computers",
+   "jev": 0.7,
+   "cost": 1
+  },
+  {
+   "guess": "snmp",
+   "from": [
+    "playtest",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Protocols and specifications: SNMP",
+   "jev": 0.94,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Protocols and specifications: SNMP"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

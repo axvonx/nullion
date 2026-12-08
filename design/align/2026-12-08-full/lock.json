@@ -1,0 +1,690 @@
+{
+ "id": "lock",
+ "prompt": "Name a type of lock",
+ "subtitle": "Software locking schemes, not Caps Lock or screen locks",
+ "has_spec": true,
+ "probes": 47,
+ "accepted": {
+  "Rim lock": "corrected:rmlock",
+  "advisory lock": "accepted:advisory lock",
+  "distributed lock": "accepted:distributed lock",
+  "fair lock": "accepted:fair lock",
+  "futex": "accepted:futex",
+  "mandatory lock": "accepted:mandatory lock",
+  "mutex": "accepted:mutex",
+  "optimistic lock": "accepted:optimistic lock",
+  "pessimistic lock": "accepted:pessimistic lock",
+  "rcu": "accepted:RCU",
+  "read-write lock": "accepted:read-write lock",
+  "recursive lock": "accepted:recursive mutex",
+  "reentrant lock": "accepted:recursive mutex",
+  "row lock": "accepted:row-level lock",
+  "rwlock": "accepted:read-write lock",
+  "semaphore": "accepted:semaphore",
+  "seqlock": "accepted:seqlock",
+  "spinlock": "accepted:spinlock",
+  "table lock": "accepted:table lock",
+  "ticket lock": "accepted:ticket lock"
+ },
+ "origin": {
+  "Rim lock": [
+   "prior"
+  ],
+  "advisory lock": [
+   "prior"
+  ],
+  "distributed lock": [
+   "prior"
+  ],
+  "fair lock": [
+   "prior"
+  ],
+  "futex": [
+   "prior"
+  ],
+  "mandatory lock": [
+   "prior"
+  ],
+  "mutex": [
+   "prior"
+  ],
+  "optimistic lock": [
+   "prior"
+  ],
+  "pessimistic lock": [
+   "prior"
+  ],
+  "rcu": [
+   "prior"
+  ],
+  "read-write lock": [
+   "prior"
+  ],
+  "recursive lock": [
+   "prior"
+  ],
+  "reentrant lock": [
+   "prior"
+  ],
+  "row lock": [
+   "prior"
+  ],
+  "rwlock": [
+   "prior"
+  ],
+  "semaphore": [
+   "prior"
+  ],
+  "seqlock": [
+   "prior"
+  ],
+  "spinlock": [
+   "prior"
+  ],
+  "table lock": [
+   "prior"
+  ],
+  "ticket lock": [
+   "prior"
+  ],
+  "Abloy lock": [
+   "haiku"
+  ],
+  "Biometric lock": [
+   "haiku"
+  ],
+  "Bluetooth lock": [
+   "haiku"
+  ],
+  "Chubb lock": [
+   "haiku"
+  ],
+  "Cipher lock": [
+   "haiku"
+  ],
+  "Combination lock": [
+   "haiku",
+   "gemini"
+  ],
+  "Crypto lock": [
+   "haiku"
+  ],
+  "Dead bolt": [
+   "haiku"
+  ],
+  "Deadbolt": [
+   "haiku",
+   "gemini"
+  ],
+  "Double-checked locking": [
+   "obvious-rejected"
+  ],
+  "Electronic lock": [
+   "haiku"
+  ],
+  "Keyed lock": [
+   "haiku"
+  ],
+  "Keypad lock": [
+   "haiku"
+  ],
+  "Lever lock": [
+   "haiku"
+  ],
+  "Master lock": [
+   "haiku"
+  ],
+  "Mechanical lock": [
+   "haiku"
+  ],
+  "Mortise lock": [
+   "haiku"
+  ],
+  "Padlock": [
+   "haiku",
+   "gemini"
+  ],
+  "Pick-resistant lock": [
+   "haiku"
+  ],
+  "Pin tumbler": [
+   "haiku"
+  ],
+  "RFID lock": [
+   "haiku"
+  ],
+  "Smart lock": [
+   "haiku",
+   "gemini"
+  ],
+  "Time lock": [
+   "haiku"
+  ],
+  "Touchscreen lock": [
+   "haiku"
+  ],
+  "Warded lock": [
+   "haiku"
+  ],
+  "bike lock": [
+   "gemini"
+  ],
+  "livelock": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Abloy lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Biometric lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "Bluetooth lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.29,
+   "cost": 1
+  },
+  {
+   "guess": "Chubb lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "Cipher lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.37,
+   "cost": 1
+  },
+  {
+   "guess": "Combination lock",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.16,
+   "cost": 2
+  },
+  {
+   "guess": "Crypto lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "controls concurrent access to shared state",
+   "jev": 0.77,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Non-computing locks"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Dead bolt",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Deadbolt",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "Double-checked locking",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "lock-based synchronization scheme",
+   "jev": 1.76,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Lock APIs, system calls and commands"
+   ]
+  },
+  {
+   "guess": "Electronic lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "Keyed lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.18,
+   "cost": 1
+  },
+  {
+   "guess": "Keypad lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.46,
+   "cost": 1
+  },
+  {
+   "guess": "Lever lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "Master lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Mechanical lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "Mortise lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Padlock",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks (Caps Lock, screen lock, padlock",
+   "jev": 0.08,
+   "cost": 2
+  },
+  {
+   "guess": "Pick-resistant lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "Pin tumbler",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "RFID lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "Smart lock",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.14,
+   "cost": 2
+  },
+  {
+   "guess": "Time lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 1.56,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "distributed systems"
+   ]
+  },
+  {
+   "guess": "Touchscreen lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "screen lock",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Warded lock",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "bike lock",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-computing locks",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "livelock",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Deadlock problems and handling (deadlock, livelock",
+   "jev": 1.47,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Deadlock problems and handling"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

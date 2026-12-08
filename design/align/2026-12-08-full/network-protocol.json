@@ -1,0 +1,424 @@
+{
+ "id": "network-protocol",
+ "prompt": "Name a network protocol",
+ "subtitle": "Not file formats or ports; any era, wired or wireless",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "ARP": "accepted:ARP",
+  "BGP": "accepted:BGP",
+  "DHCP": "accepted:DHCP",
+  "DNS": "accepted:DNS",
+  "Ethernet": "accepted:Ethernet",
+  "FTP": "accepted:FTP",
+  "HTTP": "accepted:HTTP",
+  "HTTP/2": "accepted:HTTP/2",
+  "HTTPS": "accepted:HTTP",
+  "ICMP": "accepted:ICMP",
+  "IMAP": "accepted:IMAP",
+  "IP": "accepted:IP",
+  "MQTT": "accepted:MQTT",
+  "NTP": "accepted:NTP",
+  "OSPF": "accepted:OSPF",
+  "POP3": "accepted:POP3",
+  "QUIC": "accepted:QUIC",
+  "RS-232": "accepted:RS-232",
+  "RTP": "accepted:RTP",
+  "SIP": "accepted:SIP",
+  "SMTP": "accepted:SMTP",
+  "SNMP": "accepted:SNMP",
+  "SSH": "accepted:SSH",
+  "SSL": "accepted:SSL",
+  "TCP": "accepted:TCP",
+  "TLS": "accepted:TLS",
+  "Telnet": "accepted:Telnet",
+  "UDP": "accepted:UDP",
+  "WebSocket": "accepted:WebSocket"
+ },
+ "origin": {
+  "ARP": [
+   "prior"
+  ],
+  "BGP": [
+   "prior"
+  ],
+  "DHCP": [
+   "prior"
+  ],
+  "DNS": [
+   "prior"
+  ],
+  "Ethernet": [
+   "prior"
+  ],
+  "FTP": [
+   "prior"
+  ],
+  "HTTP": [
+   "prior"
+  ],
+  "HTTP/2": [
+   "prior"
+  ],
+  "HTTPS": [
+   "prior"
+  ],
+  "ICMP": [
+   "prior"
+  ],
+  "IMAP": [
+   "prior"
+  ],
+  "IP": [
+   "prior"
+  ],
+  "MQTT": [
+   "prior"
+  ],
+  "NTP": [
+   "prior"
+  ],
+  "OSPF": [
+   "prior"
+  ],
+  "POP3": [
+   "prior"
+  ],
+  "QUIC": [
+   "prior"
+  ],
+  "RS-232": [
+   "prior"
+  ],
+  "RTP": [
+   "prior"
+  ],
+  "SIP": [
+   "prior"
+  ],
+  "SMTP": [
+   "prior"
+  ],
+  "SNMP": [
+   "prior"
+  ],
+  "SSH": [
+   "prior"
+  ],
+  "SSL": [
+   "prior"
+  ],
+  "TCP": [
+   "prior"
+  ],
+  "TLS": [
+   "prior"
+  ],
+  "Telnet": [
+   "prior"
+  ],
+  "UDP": [
+   "prior"
+  ],
+  "WebSocket": [
+   "prior"
+  ],
+  "3G": [
+   "obvious-rejected"
+  ],
+  "5G": [
+   "obvious-rejected"
+  ],
+  "EIA RS-232": [
+   "obvious-rejected"
+  ],
+  "MIME": [
+   "obvious-rejected"
+  ],
+  "RFC 3588": [
+   "obvious-rejected"
+  ],
+  "SFTP": [
+   "haiku"
+  ],
+  "SMS": [
+   "obvious-rejected"
+  ],
+  "USB": [
+   "obvious-rejected"
+  ],
+  "etp": [
+   "playtest"
+  ],
+  "gpt": [
+   "playtest"
+  ],
+  "itp": [
+   "playtest"
+  ],
+  "otp": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "3G",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the protocol's own name",
+   "jev": 0.98,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "A named set of rules for communication"
+   ]
+  },
+  {
+   "guess": "5G",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the protocol's own name",
+   "jev": 1.0,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "A named set of rules for communication"
+   ]
+  },
+  {
+   "guess": "EIA RS-232",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "specified in an RFC, IEEE, ITU or vendor standard",
+   "jev": 0.8,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "at any layer from link to application"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "MIME",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Message, file and encoding formats",
+   "jev": 0.38,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Message, file and encoding formats"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "RFC 3588",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Standards documents and their numbers",
+   "jev": 0.71,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Standards documents and their numbers"
+   ]
+  },
+  {
+   "guess": "SFTP",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "application protocols",
+   "jev": 1.72,
+   "cost": 1
+  },
+  {
+   "guess": "SMS",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "specified in an RFC, IEEE, ITU or vendor standard",
+   "jev": 1.26,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "A named set of rules for communication between networked endpoints"
+   ]
+  },
+  {
+   "guess": "USB",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "for communication between networked endpoints",
+   "jev": 0.31,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "borderline",
+    "between networked endpoints"
+   ]
+  },
+  {
+   "guess": "etp",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the protocol's own name",
+   "jev": 0.89,
+   "cost": 1
+  },
+  {
+   "guess": "gpt",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named set of rules for communication between networked endpoints",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "itp",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the protocol's own name",
+   "jev": 1.44,
+   "cost": 1
+  },
+  {
+   "guess": "otp",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Algorithms and ciphers",
+   "jev": 0.84,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "A named set of rules for communication"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

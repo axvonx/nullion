@@ -1,0 +1,315 @@
+{
+ "id": "integer-sequence",
+ "prompt": "Name an integer sequence",
+ "subtitle": "A named list of whole numbers, not a counter, ID or digits of pi",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "2^n": "accepted:powers of two",
+  "Bell numbers": "accepted:Bell numbers",
+  "Catalan": "accepted:Catalan numbers",
+  "Catalan numbers": "accepted:Catalan numbers",
+  "Collatz": "accepted:Collatz sequence",
+  "Factorial": "accepted:factorials",
+  "Fibonacci": "accepted:Fibonacci sequence",
+  "Fibonacci sequence": "accepted:Fibonacci sequence",
+  "Golomb": "accepted:Golomb sequence",
+  "Hamming numbers": "accepted:regular numbers",
+  "Happy numbers": "accepted:happy numbers",
+  "Look-and-say": "accepted:look-and-say sequence",
+  "Lucas": "accepted:Lucas sequence",
+  "Lucas numbers": "accepted:Lucas numbers",
+  "Odd numbers": "accepted:odd numbers",
+  "Padovan": "accepted:Padovan sequence",
+  "Pascal's triangle": "accepted:Pascal's triangle",
+  "Pell": "accepted:Pell numbers",
+  "Pell numbers": "accepted:Pell numbers",
+  "Perfect numbers": "accepted:perfect numbers",
+  "Powers of 2": "accepted:powers of two",
+  "Prime numbers": "accepted:prime numbers",
+  "Primes": "accepted:prime numbers",
+  "Recaman": "accepted:Recamán's sequence",
+  "Square numbers": "accepted:square numbers",
+  "Stirling numbers": "accepted:Stirling numbers",
+  "Thue-Morse": "accepted:Thue–Morse sequence",
+  "Triangular numbers": "accepted:triangular numbers",
+  "even numbers": "accepted:even numbers",
+  "factorials": "accepted:factorials",
+  "natural numbers": "accepted:natural numbers"
+ },
+ "origin": {
+  "2^n": [
+   "prior"
+  ],
+  "Bell numbers": [
+   "prior"
+  ],
+  "Catalan": [
+   "prior"
+  ],
+  "Catalan numbers": [
+   "prior"
+  ],
+  "Collatz": [
+   "prior"
+  ],
+  "Factorial": [
+   "prior"
+  ],
+  "Fibonacci": [
+   "prior"
+  ],
+  "Fibonacci sequence": [
+   "prior"
+  ],
+  "Golomb": [
+   "prior"
+  ],
+  "Hamming numbers": [
+   "prior"
+  ],
+  "Happy numbers": [
+   "prior"
+  ],
+  "Look-and-say": [
+   "prior"
+  ],
+  "Lucas": [
+   "prior"
+  ],
+  "Lucas numbers": [
+   "prior"
+  ],
+  "Odd numbers": [
+   "prior"
+  ],
+  "Padovan": [
+   "prior"
+  ],
+  "Pascal's triangle": [
+   "prior"
+  ],
+  "Pell": [
+   "prior"
+  ],
+  "Pell numbers": [
+   "prior"
+  ],
+  "Perfect numbers": [
+   "prior"
+  ],
+  "Powers of 2": [
+   "prior"
+  ],
+  "Prime numbers": [
+   "prior"
+  ],
+  "Primes": [
+   "prior"
+  ],
+  "Recaman": [
+   "prior"
+  ],
+  "Square numbers": [
+   "prior"
+  ],
+  "Stirling numbers": [
+   "prior"
+  ],
+  "Thue-Morse": [
+   "prior"
+  ],
+  "Triangular numbers": [
+   "prior"
+  ],
+  "even numbers": [
+   "prior"
+  ],
+  "factorials": [
+   "prior"
+  ],
+  "natural numbers": [
+   "prior"
+  ],
+  "1, 1, 2, 3, 5, 8": [
+   "haiku"
+  ],
+  "2, 3, 5, 7, 11": [
+   "haiku"
+  ],
+  "3, 1, 4, 1, 5, 9": [
+   "haiku"
+  ],
+  "Busy Beaver": [
+   "gemini"
+  ],
+  "Motzkin": [
+   "gemini"
+  ],
+  "Pascal's triangle row sums": [
+   "haiku"
+  ],
+  "Pi digits": [
+   "haiku"
+  ],
+  "arithmetic progression": [
+   "gemini"
+  ],
+  "n!": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "1, 1, 2, 3, 5, 8",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "2, 3, 5, 7, 11",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "3, 1, 4, 1, 5, 9",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "Busy Beaver",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named, well-defined infinite (or canonically indexed) list of integers",
+   "jev": 1.62,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "named, well-defined infinite (or canonically indexed) list of integers"
+   ]
+  },
+  {
+   "guess": "Motzkin",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "combinatorial counting sequences: Catalan, Bell, Motzkin",
+   "jev": 1.79,
+   "cost": 1,
+   "form_of": "Motzkin numbers"
+  },
+  {
+   "guess": "Pascal's triangle row sums",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Unnamed OEIS entries identified only by ... a description",
+   "jev": 1.78,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Unnamed OEIS entries identified only by an A-number or a description"
+   ]
+  },
+  {
+   "guess": "Pi digits",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Real, rational or complex constants and their digit streams",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "arithmetic progression",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "named progressions like arithmetic progressions are borderline",
+   "jev": 1.11,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "named progressions like arithmetic progressions are borderline: accept only a specific named one"
+   ]
+  },
+  {
+   "guess": "n!",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named sequence of integers with a definite rule",
+   "jev": 1.24,
+   "cost": 1
+  }
+ ]
+}

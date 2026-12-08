@@ -1,0 +1,232 @@
+{
+ "id": "intel-microarchitecture",
+ "prompt": "Name an Intel microarchitecture",
+ "subtitle": "Core design codenames, not brands like Pentium or Core i7",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Alder Lake": "accepted:Alder Lake",
+  "Arrow Lake": "accepted:Arrow Lake",
+  "Broadwell": "accepted:Broadwell",
+  "Coffee Lake": "accepted:Coffee Lake",
+  "Comet Lake": "accepted:Comet Lake",
+  "Conroe": "accepted:Conroe",
+  "Core": "accepted:Core",
+  "Golden Cove": "accepted:Golden Cove",
+  "Gracemont": "accepted:Gracemont",
+  "Haswell": "accepted:Haswell",
+  "Ice Lake": "accepted:Ice Lake",
+  "Ivy Bridge": "accepted:Ivy Bridge",
+  "Kaby Lake": "accepted:Kaby Lake",
+  "Lunar Lake": "accepted:Lunar Lake",
+  "Meteor Lake": "accepted:Meteor Lake",
+  "Nehalem": "accepted:Nehalem",
+  "NetBurst": "accepted:NetBurst",
+  "P6": "accepted:P6",
+  "Pentium Pro": "accepted:Pentium Pro",
+  "Prescott": "accepted:Prescott",
+  "Raptor Lake": "accepted:Raptor Lake",
+  "Rocket Lake": "accepted:Rocket Lake",
+  "Sandy Bridge": "accepted:Sandy Bridge",
+  "Silvermont": "accepted:Silvermont",
+  "Skylake": "accepted:Skylake",
+  "Tiger Lake": "accepted:Tiger Lake",
+  "Westmere": "accepted:Westmere"
+ },
+ "origin": {
+  "Alder Lake": [
+   "prior"
+  ],
+  "Arrow Lake": [
+   "prior"
+  ],
+  "Broadwell": [
+   "prior"
+  ],
+  "Coffee Lake": [
+   "prior"
+  ],
+  "Comet Lake": [
+   "prior"
+  ],
+  "Conroe": [
+   "prior"
+  ],
+  "Core": [
+   "prior"
+  ],
+  "Golden Cove": [
+   "prior"
+  ],
+  "Gracemont": [
+   "prior"
+  ],
+  "Haswell": [
+   "prior"
+  ],
+  "Ice Lake": [
+   "prior"
+  ],
+  "Ivy Bridge": [
+   "prior"
+  ],
+  "Kaby Lake": [
+   "prior"
+  ],
+  "Lunar Lake": [
+   "prior"
+  ],
+  "Meteor Lake": [
+   "prior"
+  ],
+  "Nehalem": [
+   "prior"
+  ],
+  "NetBurst": [
+   "prior"
+  ],
+  "P6": [
+   "prior"
+  ],
+  "Pentium Pro": [
+   "prior"
+  ],
+  "Prescott": [
+   "prior"
+  ],
+  "Raptor Lake": [
+   "prior"
+  ],
+  "Rocket Lake": [
+   "prior"
+  ],
+  "Sandy Bridge": [
+   "prior"
+  ],
+  "Silvermont": [
+   "prior"
+  ],
+  "Skylake": [
+   "prior"
+  ],
+  "Tiger Lake": [
+   "prior"
+  ],
+  "Westmere": [
+   "prior"
+  ],
+  "Core 2": [
+   "haiku"
+  ],
+  "Itanium": [
+   "haiku",
+   "playtest",
+   "obvious-rejected"
+  ],
+  "Pentium 4": [
+   "haiku"
+  ],
+  "Pentium M": [
+   "gemini"
+  ],
+  "atom": [
+   "playtest",
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Core 2",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brand and product names: Pentium, Core, Atom",
+   "jev": 1.02,
+   "cost": 1
+  },
+  {
+   "guess": "Itanium",
+   "from": [
+    "haiku",
+    "playtest",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The prompt asks for the design itself",
+   "jev": 1.39,
+   "cost": 2
+  },
+  {
+   "guess": "Pentium 4",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brand and product names: ... Pentium 4",
+   "jev": 0.18,
+   "cost": 1
+  },
+  {
+   "guess": "Pentium M",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brand and product names: Pentium",
+   "jev": 0.6,
+   "cost": 1
+  },
+  {
+   "guess": "atom",
+   "from": [
+    "playtest",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brand and product names: ... Atom",
+   "jev": 1.76,
+   "cost": 1
+  }
+ ]
+}

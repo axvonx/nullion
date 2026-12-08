@@ -1,0 +1,328 @@
+{
+ "id": "hypervisor",
+ "prompt": "Name a hypervisor",
+ "subtitle": "Virtual machine software, not containers like Docker",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "ACRN": "accepted:ACRN",
+  "Citrix Hypervisor": "accepted:Citrix XenServer",
+  "ESXi": "accepted:VMware ESXi",
+  "Firecracker": "accepted:Firecracker",
+  "Hyper V": "accepted:Hyper-V",
+  "Hyper-V": "accepted:Hyper-V",
+  "Jailhouse": "accepted:Jailhouse",
+  "KVM": "accepted:KVM",
+  "Linux KVM": "accepted:KVM",
+  "Microsoft Hyper-V": "accepted:Hyper-V",
+  "Nutanix AHV": "accepted:Nutanix AHV",
+  "Oracle VM": "accepted:Oracle VM Server",
+  "Parallels": "accepted:Parallels Desktop",
+  "Proxmox": "accepted:Proxmox VE",
+  "QEMU": "accepted:QEMU",
+  "SmartOS": "accepted:SmartOS",
+  "User-Mode Linux": "accepted:User Mode Linux",
+  "VMware ESXi": "accepted:VMware ESXi",
+  "VMware Fusion": "accepted:VMware Fusion",
+  "VMware Workstation": "accepted:VMware Workstation",
+  "Virtual PC": "accepted:Windows Virtual PC",
+  "VirtualBox": "accepted:VirtualBox",
+  "Xen": "accepted:Xen",
+  "XenServer": "accepted:Citrix XenServer",
+  "bhyve": "accepted:bhyve",
+  "z/VM": "accepted:z/VM"
+ },
+ "origin": {
+  "ACRN": [
+   "prior"
+  ],
+  "Citrix Hypervisor": [
+   "prior"
+  ],
+  "ESXi": [
+   "prior"
+  ],
+  "Firecracker": [
+   "prior"
+  ],
+  "Hyper V": [
+   "prior"
+  ],
+  "Hyper-V": [
+   "prior"
+  ],
+  "Jailhouse": [
+   "prior"
+  ],
+  "KVM": [
+   "prior"
+  ],
+  "Linux KVM": [
+   "prior"
+  ],
+  "Microsoft Hyper-V": [
+   "prior"
+  ],
+  "Nutanix AHV": [
+   "prior"
+  ],
+  "Oracle VM": [
+   "prior"
+  ],
+  "Parallels": [
+   "prior"
+  ],
+  "Proxmox": [
+   "prior"
+  ],
+  "QEMU": [
+   "prior"
+  ],
+  "SmartOS": [
+   "prior"
+  ],
+  "User-Mode Linux": [
+   "prior"
+  ],
+  "VMware ESXi": [
+   "prior"
+  ],
+  "VMware Fusion": [
+   "prior"
+  ],
+  "VMware Workstation": [
+   "prior"
+  ],
+  "Virtual PC": [
+   "prior"
+  ],
+  "VirtualBox": [
+   "prior"
+  ],
+  "Xen": [
+   "prior"
+  ],
+  "XenServer": [
+   "prior"
+  ],
+  "bhyve": [
+   "prior"
+  ],
+  "z/VM": [
+   "prior"
+  ],
+  "Bochs": [
+   "gemini"
+  ],
+  "Docker": [
+   "haiku"
+  ],
+  "Multipass": [
+   "gemini"
+  ],
+  "OpenStack": [
+   "haiku"
+  ],
+  "Qemu/KVM": [
+   "haiku"
+  ],
+  "Type 1": [
+   "haiku"
+  ],
+  "Type 2": [
+   "haiku"
+  ],
+  "VMware": [
+   "haiku"
+  ],
+  "Vagrant": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bochs",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Emulators with no virtualisation",
+   "jev": 1.66,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Emulators with no virtualisation: Bochs"
+   ]
+  },
+  {
+   "guess": "Docker",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Containers and OS-level isolation",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Multipass",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Client tools and binaries",
+   "jev": 0.63,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Client tools and binaries"
+   ]
+  },
+  {
+   "guess": "OpenStack",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "software that runs virtual machines by sharing a physical machine",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "Qemu/KVM",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "emulator-hypervisors: QEMU",
+   "jev": 1.78,
+   "cost": 1,
+   "form_of": "KVM"
+  },
+  {
+   "guess": "Type 1",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Classes and labels rather than names",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "Type 2",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Classes and labels rather than names",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "VMware",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "by product or project name",
+   "jev": 1.52,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "A hypervisor by product or project name when that is how people say it"
+   ]
+  },
+  {
+   "guess": "Vagrant",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Client tools and binaries",
+   "jev": 0.15,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Client tools and binaries"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

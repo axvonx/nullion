@@ -1,0 +1,225 @@
+{
+ "id": "acpi-table",
+ "prompt": "Name an ACPI table",
+ "subtitle": "Tables with a four-letter signature, not methods like _OSC",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "BERT": "accepted:BERT",
+  "BGRT": "accepted:BGRT",
+  "DMAR": "accepted:DMAR",
+  "DSDT": "accepted:DSDT",
+  "Differentiated System Description Table": "accepted:DSDT",
+  "EINJ": "accepted:EINJ",
+  "ERST": "accepted:ERST",
+  "FACP": "accepted:FADT",
+  "FACS": "accepted:FACS",
+  "FADT": "accepted:FADT",
+  "FPDT": "accepted:FPDT",
+  "Fixed ACPI Description Table": "accepted:FADT",
+  "GTDT": "accepted:GTDT",
+  "HEST": "accepted:HEST",
+  "HPET": "accepted:HPET",
+  "IVRS": "accepted:IVRS",
+  "MADT": "accepted:MADT",
+  "MCFG": "accepted:MCFG",
+  "Multiple APIC Description Table": "accepted:MADT",
+  "PPTT": "accepted:PPTT",
+  "RSDP": "accepted:RSDP",
+  "RSDT": "accepted:RSDT",
+  "SLIT": "accepted:SLIT",
+  "SPCR": "accepted:SPCR",
+  "SPMI": "accepted:SPMI",
+  "SRAT": "accepted:SRAT",
+  "SSDT": "accepted:SSDT",
+  "TPM2": "accepted:TPM2",
+  "WDAT": "accepted:WDAT",
+  "XSDT": "accepted:XSDT"
+ },
+ "origin": {
+  "BERT": [
+   "prior"
+  ],
+  "BGRT": [
+   "prior"
+  ],
+  "DMAR": [
+   "prior"
+  ],
+  "DSDT": [
+   "prior"
+  ],
+  "Differentiated System Description Table": [
+   "prior"
+  ],
+  "EINJ": [
+   "prior"
+  ],
+  "ERST": [
+   "prior"
+  ],
+  "FACP": [
+   "prior"
+  ],
+  "FACS": [
+   "prior"
+  ],
+  "FADT": [
+   "prior"
+  ],
+  "FPDT": [
+   "prior"
+  ],
+  "Fixed ACPI Description Table": [
+   "prior"
+  ],
+  "GTDT": [
+   "prior"
+  ],
+  "HEST": [
+   "prior"
+  ],
+  "HPET": [
+   "prior"
+  ],
+  "IVRS": [
+   "prior"
+  ],
+  "MADT": [
+   "prior"
+  ],
+  "MCFG": [
+   "prior"
+  ],
+  "Multiple APIC Description Table": [
+   "prior"
+  ],
+  "PPTT": [
+   "prior"
+  ],
+  "RSDP": [
+   "prior"
+  ],
+  "RSDT": [
+   "prior"
+  ],
+  "SLIT": [
+   "prior"
+  ],
+  "SPCR": [
+   "prior"
+  ],
+  "SPMI": [
+   "prior"
+  ],
+  "SRAT": [
+   "prior"
+  ],
+  "SSDT": [
+   "prior"
+  ],
+  "TPM2": [
+   "prior"
+  ],
+  "WDAT": [
+   "prior"
+  ],
+  "XSDT": [
+   "prior"
+  ],
+  "APIC": [
+   "haiku",
+   "gemini"
+  ],
+  "BIOS table": [
+   "haiku"
+  ],
+  "mrat": [
+   "playtest"
+  ],
+  "power table": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "APIC",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "MADT (APIC)",
+   "jev": 1.65,
+   "cost": 2,
+   "form_of": "MADT"
+  },
+  {
+   "guess": "BIOS table",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named table",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "mrat",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Judged by whether the ACPI spec, a kernel doc or a firmware vendor's documentation names it as a table",
+   "jev": 0.97,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Vendor-defined tables that firmware publishes with a signature and a spec or kernel doc entry"
+   ]
+  },
+  {
+   "guess": "power table",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named table",
+   "jev": 0.33,
+   "cost": 1
+  }
+ ]
+}

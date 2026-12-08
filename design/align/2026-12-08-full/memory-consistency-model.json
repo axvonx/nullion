@@ -1,0 +1,438 @@
+{
+ "id": "memory-consistency-model",
+ "prompt": "Name a memory consistency model",
+ "subtitle": "How CPUs and languages order memory, not databases",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "C++11 memory model": "accepted:C++11 memory model",
+  "Causal consistency": "accepted:causal memory",
+  "Entry consistency": "accepted:entry consistency",
+  "JMM": "accepted:Java memory model",
+  "Java memory model": "accepted:Java memory model",
+  "Linearizability": "accepted:linearizability",
+  "PRAM consistency": "accepted:PRAM consistency",
+  "PSO": "accepted:SPARC PSO",
+  "Partial Store Order": "accepted:SPARC PSO",
+  "Processor consistency": "accepted:processor consistency",
+  "RMO": "accepted:SPARC RMO",
+  "Relaxed memory order": "accepted:SPARC RMO",
+  "Release consistency": "accepted:release consistency",
+  "Sequential consistency": "accepted:sequential consistency",
+  "Strict consistency": "accepted:strict consistency",
+  "Total Store Ordering": "accepted:x86-TSO",
+  "Total store order": "accepted:x86-TSO",
+  "Weak consistency": "accepted:weak ordering",
+  "Weak ordering": "accepted:weak ordering",
+  "x86-TSO": "accepted:x86-TSO"
+ },
+ "origin": {
+  "C++11 memory model": [
+   "prior"
+  ],
+  "Causal consistency": [
+   "prior"
+  ],
+  "Entry consistency": [
+   "prior"
+  ],
+  "JMM": [
+   "prior"
+  ],
+  "Java memory model": [
+   "prior"
+  ],
+  "Linearizability": [
+   "prior"
+  ],
+  "PRAM consistency": [
+   "prior"
+  ],
+  "PSO": [
+   "prior"
+  ],
+  "Partial Store Order": [
+   "prior"
+  ],
+  "Processor consistency": [
+   "prior"
+  ],
+  "RMO": [
+   "prior"
+  ],
+  "Relaxed memory order": [
+   "prior"
+  ],
+  "Release consistency": [
+   "prior"
+  ],
+  "Sequential consistency": [
+   "prior"
+  ],
+  "Strict consistency": [
+   "prior"
+  ],
+  "Total Store Ordering": [
+   "prior"
+  ],
+  "Total store order": [
+   "prior"
+  ],
+  "Weak consistency": [
+   "prior"
+  ],
+  "Weak ordering": [
+   "prior"
+  ],
+  "x86-TSO": [
+   "prior"
+  ],
+  "Acquire release": [
+   "haiku"
+  ],
+  "Acquire-release": [
+   "haiku",
+   "gemini"
+  ],
+  "Atomic consistency": [
+   "gemini"
+  ],
+  "Cache coherence": [
+   "haiku"
+  ],
+  "Eventual consistency": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "FIFO consistency": [
+   "gemini"
+  ],
+  "Monotonic reads": [
+   "gemini"
+  ],
+  "Read-your-writes": [
+   "gemini"
+  ],
+  "Relaxed consistency": [
+   "haiku",
+   "gemini"
+  ],
+  "SC": [
+   "haiku",
+   "gemini"
+  ],
+  "Sequential": [
+   "haiku"
+  ],
+  "Serializable": [
+   "obvious-rejected"
+  ],
+  "Strong consistency": [
+   "haiku",
+   "gemini"
+  ],
+  "TSO": [
+   "haiku",
+   "gemini",
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Acquire release",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "weak models with explicit acquire and release",
+   "jev": 1.87,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "memory_order_acquire"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Acquire-release",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "weak models with explicit acquire and release",
+   "jev": 1.92,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "out",
+    "memory_order_acquire"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Atomic consistency",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "atomic operations",
+   "jev": 0.32,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Replicated-database and service consistency levels"
+   ]
+  },
+  {
+   "guess": "Cache coherence",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Coherence protocols",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "Eventual consistency",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Replicated-database and service consistency levels",
+   "jev": 0.36,
+   "cost": 2
+  },
+  {
+   "guess": "FIFO consistency",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "PRAM",
+   "jev": 0.54,
+   "cost": 1
+  },
+  {
+   "guess": "Monotonic reads",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Replicated-database and service consistency levels",
+   "jev": 1.49,
+   "cost": 1
+  },
+  {
+   "guess": "Read-your-writes",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "read-your-writes",
+   "jev": 1.71,
+   "cost": 1
+  },
+  {
+   "guess": "Relaxed consistency",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "weak models",
+   "jev": 1.78,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "weak models with explicit acquire and release"
+   ]
+  },
+  {
+   "guess": "SC",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "sequential consistency (Lamport 1979)",
+   "jev": 1.85,
+   "cost": 2
+  },
+  {
+   "guess": "Sequential",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "sequential consistency (Lamport 1979)",
+   "jev": 1.86,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "sequential consistency (Lamport 1979)"
+   ],
+   "by": "sonnet",
+   "form_of": "sequential consistency"
+  },
+  {
+   "guess": "Serializable",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Transaction isolation levels",
+   "jev": 0.24,
+   "cost": 0
+  },
+  {
+   "guess": "Strong consistency",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "service consistency levels",
+   "jev": 0.82,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Replicated-database and service consistency levels"
+   ]
+  },
+  {
+   "guess": "TSO",
+   "from": [
+    "haiku",
+    "gemini",
+    "playtest"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "SPARC TSO",
+   "jev": 1.98,
+   "cost": 3,
+   "form_of": "x86-TSO"
+  }
+ ]
+}

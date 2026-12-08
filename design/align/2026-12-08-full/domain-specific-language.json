@@ -1,0 +1,650 @@
+{
+ "id": "domain-specific-language",
+ "prompt": "Name a domain-specific language",
+ "subtitle": "One-field language; not general-purpose, not a data format",
+ "has_spec": true,
+ "probes": 56,
+ "accepted": {
+  "AWK": "accepted:AWK",
+  "Ansible": "accepted:Ansible",
+  "CSS": "accepted:CSS",
+  "Cypher": "accepted:Cypher",
+  "DOT": "accepted:DOT",
+  "GLSL": "accepted:GLSL",
+  "Gherkin": "accepted:Gherkin",
+  "GraphQL": "accepted:GraphQL",
+  "Graphviz DOT": "accepted:DOT",
+  "HCL": "accepted:HCL",
+  "HTML": "accepted:HTML",
+  "LaTeX": "accepted:LaTeX",
+  "Lua": "accepted:Lua",
+  "Markdown": "accepted:Markdown",
+  "Mermaid": "accepted:Mermaid",
+  "Nix": "accepted:Nix",
+  "OpenSCAD": "accepted:OpenSCAD",
+  "PostScript": "accepted:PostScript",
+  "PromQL": "accepted:PromQL",
+  "Puppet": "accepted:Puppet",
+  "Regex": "accepted:regular expressions",
+  "Regular expressions": "accepted:regular expressions",
+  "SPARQL": "accepted:SPARQL",
+  "SQL": "accepted:SQL",
+  "Sass": "accepted:SAS language",
+  "Solidity": "accepted:Solidity",
+  "TeX": "accepted:TeX",
+  "Terraform": "accepted:HCL",
+  "VHDL": "accepted:VHDL",
+  "Verilog": "accepted:Verilog",
+  "Verilog HDL": "accepted:Verilog",
+  "XAML": "accepted:XAML",
+  "XPath": "accepted:XPath",
+  "XSLT": "accepted:XSLT",
+  "jq": "accepted:jq",
+  "sed": "accepted:sed"
+ },
+ "origin": {
+  "AWK": [
+   "prior"
+  ],
+  "Ansible": [
+   "prior"
+  ],
+  "CSS": [
+   "prior"
+  ],
+  "Cypher": [
+   "prior"
+  ],
+  "DOT": [
+   "prior"
+  ],
+  "GLSL": [
+   "prior"
+  ],
+  "Gherkin": [
+   "prior"
+  ],
+  "GraphQL": [
+   "prior"
+  ],
+  "Graphviz DOT": [
+   "prior"
+  ],
+  "HCL": [
+   "prior"
+  ],
+  "HTML": [
+   "prior"
+  ],
+  "LaTeX": [
+   "prior"
+  ],
+  "Lua": [
+   "prior"
+  ],
+  "Markdown": [
+   "prior"
+  ],
+  "Mermaid": [
+   "prior"
+  ],
+  "Nix": [
+   "prior"
+  ],
+  "OpenSCAD": [
+   "prior"
+  ],
+  "PostScript": [
+   "prior"
+  ],
+  "PromQL": [
+   "prior"
+  ],
+  "Puppet": [
+   "prior"
+  ],
+  "Regex": [
+   "prior"
+  ],
+  "Regular expressions": [
+   "prior"
+  ],
+  "SPARQL": [
+   "prior"
+  ],
+  "SQL": [
+   "prior"
+  ],
+  "Sass": [
+   "prior"
+  ],
+  "Solidity": [
+   "prior"
+  ],
+  "TeX": [
+   "prior"
+  ],
+  "Terraform": [
+   "prior"
+  ],
+  "VHDL": [
+   "prior"
+  ],
+  "Verilog": [
+   "prior"
+  ],
+  "Verilog HDL": [
+   "prior"
+  ],
+  "XAML": [
+   "prior"
+  ],
+  "XPath": [
+   "prior"
+  ],
+  "XSLT": [
+   "prior"
+  ],
+  "jq": [
+   "prior"
+  ],
+  "sed": [
+   "prior"
+  ],
+  "Bash": [
+   "haiku"
+  ],
+  "CSS preprocessor": [
+   "haiku"
+  ],
+  "Coq": [
+   "haiku"
+  ],
+  "Dockerfile": [
+   "haiku",
+   "gemini"
+  ],
+  "Elm": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Erlang": [
+   "haiku"
+  ],
+  "Gradle": [
+   "haiku"
+  ],
+  "Groovy": [
+   "haiku"
+  ],
+  "Haskell": [
+   "haiku"
+  ],
+  "JSON": [
+   "haiku"
+  ],
+  "Jinja": [
+   "haiku"
+  ],
+  "MATLAB": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Makefile": [
+   "haiku",
+   "gemini"
+  ],
+  "Prolog": [
+   "haiku"
+  ],
+  "Protobuf": [
+   "haiku"
+  ],
+  "R": [
+   "haiku"
+  ],
+  "Ruby on Rails DSL": [
+   "haiku"
+  ],
+  "SQL query language": [
+   "haiku"
+  ],
+  "Thrift": [
+   "haiku"
+  ],
+  "YAML": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bash",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "hardware and scripting embedded in tools",
+   "jev": 0.52,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "General-purpose languages: Python, C, Java"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "CSS preprocessor",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named notations and syntaxes a community calls a language",
+   "jev": 1.17,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Individual programs, scripts or files"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Coq",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose languages",
+   "jev": 1.3,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Academic and research DSLs that experts name as languages"
+   ]
+  },
+  {
+   "guess": "Dockerfile",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "a Dockerfile",
+   "jev": 1.25,
+   "cost": 2
+  },
+  {
+   "guess": "Elm",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose languages",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "Erlang",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose languages",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "Gradle",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Gradle's Groovy DSL",
+   "jev": 1.27,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Gradle's Groovy DSL"
+   ]
+  },
+  {
+   "guess": "Groovy",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose languages",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "Haskell",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General-purpose languages",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "JSON",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "JSON",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Jinja",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a notation a specific field uses to describe",
+   "jev": 1.34,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named DSLs embedded in a host language"
+   ]
+  },
+  {
+   "guess": "MATLAB",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "MATLAB for signal processing",
+   "jev": 1.35,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "even when used for one domain (R for statistics, MATLAB for signal processing)"
+   ]
+  },
+  {
+   "guess": "Makefile",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Makefile syntax",
+   "jev": 1.51,
+   "cost": 2
+  },
+  {
+   "guess": "Prolog",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Prolog-style query notation",
+   "jev": 0.92,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Prolog-style query notation"
+   ]
+  },
+  {
+   "guess": "Protobuf",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "protobuf IDL",
+   "jev": 0.38,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "File formats and serialization schemas that carry data rather than instructions"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "R",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "R for statistics",
+   "jev": 0.92,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "even when used for one domain (R for statistics, MATLAB for signal processing)"
+   ]
+  },
+  {
+   "guess": "Ruby on Rails DSL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named DSLs embedded in a host language",
+   "jev": 1.27,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Libraries, frameworks and APIs that are merely written in a host language"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "SQL query language",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named languages whose main purpose is one domain",
+   "jev": 1.6,
+   "cost": 1,
+   "form_of": "SQL"
+  },
+  {
+   "guess": "Thrift",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "serialization schemas that carry data",
+   "jev": 0.88,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "File formats and serialization schemas that carry data rather than instructions"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "YAML",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "YAML",
+   "jev": 0.14,
+   "cost": 2
+  }
+ ]
+}

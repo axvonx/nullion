@@ -1,0 +1,723 @@
+{
+ "id": "linux-capability",
+ "prompt": "Name a Linux capability",
+ "subtitle": "A kernel privilege constant, not a general Linux feature",
+ "has_spec": true,
+ "probes": 54,
+ "accepted": {
+  "CAP_AUDIT_WRITE": "accepted:CAP_AUDIT_WRITE",
+  "CAP_BPF": "accepted:CAP_BPF",
+  "CAP_CHOWN": "accepted:CAP_CHOWN",
+  "CAP_DAC_OVERRIDE": "accepted:CAP_DAC_OVERRIDE",
+  "CAP_FOWNER": "accepted:CAP_FOWNER",
+  "CAP_IPC_LOCK": "accepted:CAP_IPC_LOCK",
+  "CAP_KILL": "accepted:CAP_KILL",
+  "CAP_LINUX_IMMUTABLE": "accepted:CAP_LINUX_IMMUTABLE",
+  "CAP_MKNOD": "accepted:CAP_MKNOD",
+  "CAP_NET_ADMIN": "accepted:CAP_NET_ADMIN",
+  "CAP_NET_BIND_SERVICE": "accepted:CAP_NET_BIND_SERVICE",
+  "CAP_NET_RAW": "accepted:CAP_NET_RAW",
+  "CAP_PERFMON": "accepted:CAP_PERFMON",
+  "CAP_SETGID": "accepted:CAP_SETGID",
+  "CAP_SETUID": "accepted:CAP_SETUID",
+  "CAP_SYS_ADMIN": "accepted:CAP_SYS_ADMIN",
+  "CAP_SYS_BOOT": "accepted:CAP_SYS_BOOT",
+  "CAP_SYS_CHROOT": "accepted:CAP_SYS_CHROOT",
+  "CAP_SYS_MODULE": "accepted:CAP_SYS_MODULE",
+  "CAP_SYS_PTRACE": "accepted:CAP_SYS_PTRACE",
+  "CAP_SYS_RAWIO": "accepted:CAP_SYS_RAWIO",
+  "CAP_SYS_TIME": "accepted:CAP_SYS_TIME",
+  "chown": "accepted:CAP_CHOWN",
+  "net_admin": "accepted:CAP_NET_ADMIN",
+  "setuid": "accepted:CAP_SETUID",
+  "sys_admin": "accepted:CAP_SYS_ADMIN"
+ },
+ "origin": {
+  "CAP_AUDIT_WRITE": [
+   "prior"
+  ],
+  "CAP_BPF": [
+   "prior"
+  ],
+  "CAP_CHOWN": [
+   "prior"
+  ],
+  "CAP_DAC_OVERRIDE": [
+   "prior"
+  ],
+  "CAP_FOWNER": [
+   "prior"
+  ],
+  "CAP_IPC_LOCK": [
+   "prior"
+  ],
+  "CAP_KILL": [
+   "prior"
+  ],
+  "CAP_LINUX_IMMUTABLE": [
+   "prior"
+  ],
+  "CAP_MKNOD": [
+   "prior"
+  ],
+  "CAP_NET_ADMIN": [
+   "prior"
+  ],
+  "CAP_NET_BIND_SERVICE": [
+   "prior"
+  ],
+  "CAP_NET_RAW": [
+   "prior"
+  ],
+  "CAP_PERFMON": [
+   "prior"
+  ],
+  "CAP_SETGID": [
+   "prior"
+  ],
+  "CAP_SETUID": [
+   "prior"
+  ],
+  "CAP_SYS_ADMIN": [
+   "prior"
+  ],
+  "CAP_SYS_BOOT": [
+   "prior"
+  ],
+  "CAP_SYS_CHROOT": [
+   "prior"
+  ],
+  "CAP_SYS_MODULE": [
+   "prior"
+  ],
+  "CAP_SYS_PTRACE": [
+   "prior"
+  ],
+  "CAP_SYS_RAWIO": [
+   "prior"
+  ],
+  "CAP_SYS_TIME": [
+   "prior"
+  ],
+  "chown": [
+   "prior"
+  ],
+  "net_admin": [
+   "prior"
+  ],
+  "setuid": [
+   "prior"
+  ],
+  "sys_admin": [
+   "prior"
+  ],
+  "ACLs": [
+   "haiku"
+  ],
+  "AppArmor": [
+   "haiku"
+  ],
+  "SELinux": [
+   "haiku"
+  ],
+  "capabilities(7)": [
+   "haiku"
+  ],
+  "capsh": [
+   "haiku"
+  ],
+  "cd": [
+   "haiku"
+  ],
+  "cgroups": [
+   "haiku"
+  ],
+  "chmod": [
+   "haiku"
+  ],
+  "chroot": [
+   "haiku"
+  ],
+  "cron": [
+   "haiku"
+  ],
+  "docker": [
+   "haiku"
+  ],
+  "eBPF": [
+   "haiku"
+  ],
+  "file permissions": [
+   "haiku"
+  ],
+  "firewall": [
+   "haiku"
+  ],
+  "grep": [
+   "haiku"
+  ],
+  "iptables": [
+   "haiku"
+  ],
+  "ls": [
+   "haiku"
+  ],
+  "memory hotplug": [
+   "playtest"
+  ],
+  "memory offlining": [
+   "playtest"
+  ],
+  "namespaces": [
+   "haiku"
+  ],
+  "netfilter": [
+   "haiku"
+  ],
+  "ptrace": [
+   "haiku"
+  ],
+  "root": [
+   "haiku",
+   "gemini"
+  ],
+  "sandboxing": [
+   "haiku"
+  ],
+  "seccomp": [
+   "haiku"
+  ],
+  "ssh": [
+   "haiku"
+  ],
+  "sudo": [
+   "haiku"
+  ],
+  "systemd": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ACLs",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Other mechanisms: seccomp, SELinux, AppArmor",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "AppArmor",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Other mechanisms: seccomp, SELinux, AppArmor",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "SELinux",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Other mechanisms: seccomp, SELinux, AppArmor",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "capabilities(7)",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.15,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Commands, API calls, capability sets, and other security mechanisms"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "capsh",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Commands and tools: setcap, getcap, capsh",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "cd",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "cgroups",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Other mechanisms: seccomp, SELinux, AppArmor, namespaces, cgroups",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "chmod",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "chroot",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "API calls and symbols",
+   "jev": 0.06,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "short form when that is how people say it"
+   ]
+  },
+  {
+   "guess": "cron",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "docker",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Commands and tools: setcap, getcap, capsh, and Docker's --cap-add",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "eBPF",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "file permissions",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms: root, superuser, privilege",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "firewall",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "grep",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "iptables",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Commands and tools: setcap, getcap, capsh",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "ls",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "memory hotplug",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "memory offlining",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.36,
+   "cost": 1
+  },
+  {
+   "guess": "namespaces",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Other mechanisms: seccomp, SELinux, AppArmor, namespaces, cgroups",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "netfilter",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "ptrace",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "API calls and symbols",
+   "jev": 0.83,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "short form when that is how people say it"
+   ]
+  },
+  {
+   "guess": "root",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms: root, superuser, privilege",
+   "jev": 0.19,
+   "cost": 2
+  },
+  {
+   "guess": "sandboxing",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms: root, superuser, privilege",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "seccomp",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Other mechanisms: seccomp, SELinux, AppArmor",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "ssh",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "sudo",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms: root, superuser, privilege, sudo",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "systemd",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Counts when the answer is the CAP_ name itself",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

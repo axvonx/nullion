@@ -1,0 +1,554 @@
+{
+ "id": "keyboard-layout",
+ "prompt": "Name a keyboard layout",
+ "subtitle": "Key arrangements, not sizes like 60% or shapes like ANSI",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "AZERTY": "accepted:AZERTY",
+  "Arabic layout": "accepted:Arabic",
+  "Bépo": "accepted:BÉPO",
+  "Capewell": "accepted:Capewell",
+  "Colemak": "accepted:Colemak",
+  "Colemak-DH": "accepted:Colemak-DH",
+  "DSK": "accepted:Dvorak",
+  "Dvorak": "accepted:Dvorak",
+  "Halmak": "accepted:Halmak",
+  "Hangul 2-set": "accepted:Hangul 2-set",
+  "Hebrew layout": "accepted:Hebrew",
+  "JCUKEN": "accepted:JCUKEN",
+  "Maltron": "accepted:Maltron",
+  "Neo": "accepted:Neo",
+  "Norman": "accepted:Norman",
+  "QWERTY": "accepted:QWERTY",
+  "QWERTZ": "accepted:QWERTZ",
+  "UK QWERTY": "accepted:QWERTY",
+  "US International": "accepted:US International",
+  "Workman": "accepted:Workman"
+ },
+ "origin": {
+  "AZERTY": [
+   "prior"
+  ],
+  "Arabic layout": [
+   "prior"
+  ],
+  "Bépo": [
+   "prior"
+  ],
+  "Capewell": [
+   "prior"
+  ],
+  "Colemak": [
+   "prior"
+  ],
+  "Colemak-DH": [
+   "prior"
+  ],
+  "DSK": [
+   "prior"
+  ],
+  "Dvorak": [
+   "prior"
+  ],
+  "Halmak": [
+   "prior"
+  ],
+  "Hangul 2-set": [
+   "prior"
+  ],
+  "Hebrew layout": [
+   "prior"
+  ],
+  "JCUKEN": [
+   "prior"
+  ],
+  "Maltron": [
+   "prior"
+  ],
+  "Neo": [
+   "prior"
+  ],
+  "Norman": [
+   "prior"
+  ],
+  "QWERTY": [
+   "prior"
+  ],
+  "QWERTZ": [
+   "prior"
+  ],
+  "UK QWERTY": [
+   "prior"
+  ],
+  "US International": [
+   "prior"
+  ],
+  "Workman": [
+   "prior"
+  ],
+  "60%": [
+   "gemini"
+  ],
+  "65%": [
+   "gemini"
+  ],
+  "75%": [
+   "gemini"
+  ],
+  "ANSI": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Asset": [
+   "gemini"
+  ],
+  "Canadian CSA": [
+   "haiku"
+  ],
+  "Carpalx": [
+   "haiku"
+  ],
+  "Dvorak-programmer": [
+   "haiku"
+  ],
+  "Ergonomic": [
+   "gemini"
+  ],
+  "Full-size": [
+   "gemini"
+  ],
+  "ISO": [
+   "gemini"
+  ],
+  "ISO QWERTY": [
+   "haiku"
+  ],
+  "JIS": [
+   "gemini"
+  ],
+  "Kana layout": [
+   "haiku"
+  ],
+  "Kinesis Advantage layout": [
+   "haiku"
+  ],
+  "Malt": [
+   "haiku"
+  ],
+  "Nordic QWERTY": [
+   "haiku"
+  ],
+  "Ortho": [
+   "gemini"
+  ],
+  "Split": [
+   "gemini"
+  ],
+  "TKL": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "60%",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Physical form factors",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "65%",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Physical form factors",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "75%",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Physical form factors",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "ANSI",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "ANSI and ISO key shape",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "Asset",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Alternative and ergonomic layouts",
+   "jev": 0.61,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Layouts from any era or platform, current or historical"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Canadian CSA",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named for their designer, language or standard body",
+   "jev": 0.8,
+   "cost": 1,
+   "form_of": "CSA keyboard"
+  },
+  {
+   "guess": "Carpalx",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "software or hardware that implements it",
+   "jev": 1.39,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Alternative and ergonomic layouts"
+   ]
+  },
+  {
+   "guess": "Dvorak-programmer",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Alternative and ergonomic layouts: Dvorak",
+   "jev": 1.71,
+   "cost": 1,
+   "form_of": "Programmer Dvorak"
+  },
+  {
+   "guess": "Ergonomic",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A named arrangement of keys",
+   "jev": 0.89,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Alternative and ergonomic layouts"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Full-size",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Physical form factors",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "ISO",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "ANSI and ISO key shape",
+   "jev": 0.52,
+   "cost": 1
+  },
+  {
+   "guess": "ISO QWERTY",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "QWERTY and its regional forms",
+   "jev": 1.48,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "ANSI and ISO key shape"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "JIS",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named for their designer, language or standard body",
+   "jev": 1.38,
+   "cost": 1,
+   "form_of": "JIS (JP106)"
+  },
+  {
+   "guess": "Kana layout",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Japanese kana layout",
+   "jev": 1.57,
+   "cost": 1,
+   "form_of": "Japanese kana layout"
+  },
+  {
+   "guess": "Kinesis Advantage layout",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Keyboard models, brands",
+   "jev": 0.96,
+   "cost": 1
+  },
+  {
+   "guess": "Malt",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Alternative and ergonomic layouts",
+   "jev": 1.09,
+   "cost": 1
+  },
+  {
+   "guess": "Nordic QWERTY",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "named regional variants",
+   "jev": 1.35,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "Named regional variants that people call by their own name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Ortho",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "ergonomic layouts",
+   "jev": 0.57,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Physical form factors and key shapes"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Split",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Physical form factors",
+   "jev": 0.81,
+   "cost": 1
+  },
+  {
+   "guess": "TKL",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Physical form factors and key shapes",
+   "jev": 0.11,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "id": "gradient-based-optimizer",
+ "prompt": "Name a gradient-based optimizer",
+ "subtitle": "Named optimizer, not a schedule or a gradient-free method",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "AMSGrad": "accepted:AMSGrad",
+  "Adadelta": "accepted:Adadelta",
+  "Adafactor": "accepted:Adafactor",
+  "Adagrad": "accepted:Adagrad",
+  "Adam": "accepted:Adam",
+  "AdamW": "accepted:AdamW",
+  "Adamax": "accepted:Adamax",
+  "BFGS": "accepted:BFGS",
+  "Conjugate gradient": "accepted:conjugate gradient",
+  "K-FAC": "accepted:K-FAC",
+  "L-BFGS": "accepted:L-BFGS",
+  "LAMB": "accepted:LAMB",
+  "Lion": "accepted:Lion",
+  "Lookahead": "accepted:Lookahead",
+  "Momentum": "accepted:momentum",
+  "Muon": "accepted:Muon",
+  "NAG": "accepted:Nesterov accelerated gradient",
+  "Nadam": "accepted:NAdam",
+  "Newton's method": "accepted:Newton's method",
+  "RAdam": "accepted:RAdam",
+  "RMSprop": "accepted:RMSProp",
+  "Rprop": "accepted:Rprop",
+  "SGD": "accepted:SGD",
+  "Shampoo": "accepted:Shampoo",
+  "Sophia": "accepted:Sophia",
+  "gradient descent": "accepted:SGD",
+  "momentum SGD": "accepted:momentum",
+  "stochastic gradient descent": "accepted:SGD"
+ },
+ "origin": {
+  "AMSGrad": [
+   "prior"
+  ],
+  "Adadelta": [
+   "prior"
+  ],
+  "Adafactor": [
+   "prior"
+  ],
+  "Adagrad": [
+   "prior"
+  ],
+  "Adam": [
+   "prior"
+  ],
+  "AdamW": [
+   "prior"
+  ],
+  "Adamax": [
+   "prior"
+  ],
+  "BFGS": [
+   "prior"
+  ],
+  "Conjugate gradient": [
+   "prior"
+  ],
+  "K-FAC": [
+   "prior"
+  ],
+  "L-BFGS": [
+   "prior"
+  ],
+  "LAMB": [
+   "prior"
+  ],
+  "Lion": [
+   "prior"
+  ],
+  "Lookahead": [
+   "prior"
+  ],
+  "Momentum": [
+   "prior"
+  ],
+  "Muon": [
+   "prior"
+  ],
+  "NAG": [
+   "prior"
+  ],
+  "Nadam": [
+   "prior"
+  ],
+  "Newton's method": [
+   "prior"
+  ],
+  "RAdam": [
+   "prior"
+  ],
+  "RMSprop": [
+   "prior"
+  ],
+  "Rprop": [
+   "prior"
+  ],
+  "SGD": [
+   "prior"
+  ],
+  "Shampoo": [
+   "prior"
+  ],
+  "Sophia": [
+   "prior"
+  ],
+  "gradient descent": [
+   "prior"
+  ],
+  "momentum SGD": [
+   "prior"
+  ],
+  "stochastic gradient descent": [
+   "prior"
+  ],
+  "Nesterov": [
+   "haiku",
+   "gemini"
+  ],
+  "abgs": [
+   "playtest"
+  ],
+  "batch gradient descent": [
+   "haiku"
+  ],
+  "dbgs": [
+   "playtest"
+  ],
+  "ebgs": [
+   "playtest"
+  ],
+  "mini-batch SGD": [
+   "haiku",
+   "gemini"
+  ],
+  "pbgs": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Nesterov",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Nesterov accelerated gradient",
+   "jev": 1.73,
+   "cost": 2,
+   "form_of": "Nesterov accelerated gradient"
+  },
+  {
+   "guess": "abgs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named algorithm that updates model parameters",
+   "jev": 1.01,
+   "cost": 1
+  },
+  {
+   "guess": "batch gradient descent",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "SGD family: SGD",
+   "jev": 1.12,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "SGD family: SGD, heavy-ball momentum"
+   ]
+  },
+  {
+   "guess": "dbgs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named algorithm that updates model parameters",
+   "jev": 1.09,
+   "cost": 1
+  },
+  {
+   "guess": "ebgs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named algorithm that updates model parameters",
+   "jev": 1.36,
+   "cost": 1
+  },
+  {
+   "guess": "mini-batch SGD",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "SGD family: SGD",
+   "jev": 1.13,
+   "cost": 2,
+   "form_of": "SGD"
+  },
+  {
+   "guess": "pbgs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named algorithm that updates model parameters",
+   "jev": 1.28,
+   "cost": 1
+  }
+ ]
+}

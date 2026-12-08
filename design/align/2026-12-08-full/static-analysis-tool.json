@@ -1,0 +1,270 @@
+{
+ "id": "static-analysis-tool",
+ "prompt": "Name a static analysis tool",
+ "subtitle": "Bug-finding code checkers, not disassemblers or compilers",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Bandit": "accepted:Bandit",
+  "Checkstyle": "accepted:Checkstyle",
+  "Clippy": "accepted:Clippy",
+  "CodeQL": "accepted:CodeQL",
+  "Coverity": "accepted:Coverity",
+  "ESLint": "accepted:ESLint",
+  "FindBugs": "accepted:FindBugs",
+  "Flake8": "accepted:flake8",
+  "Infer": "accepted:Infer",
+  "PHPStan": "accepted:PHPStan",
+  "PMD": "accepted:PMD",
+  "Psalm": "accepted:Psalm",
+  "Pylint": "accepted:Pylint",
+  "Pyright": "accepted:Pyright",
+  "RuboCop": "accepted:RuboCop",
+  "Ruff": "accepted:Ruff",
+  "Semgrep": "accepted:Semgrep",
+  "SonarQube": "accepted:SonarQube",
+  "SpotBugs": "accepted:FindBugs",
+  "Stylelint": "accepted:Stylelint",
+  "TSLint": "accepted:TSLint",
+  "clang-tidy": "accepted:Clang-Tidy",
+  "cppcheck": "accepted:Cppcheck",
+  "go vet": "accepted:go vet",
+  "golangci-lint": "accepted:golangci-lint",
+  "mypy": "accepted:mypy"
+ },
+ "origin": {
+  "Bandit": [
+   "prior"
+  ],
+  "Checkstyle": [
+   "prior"
+  ],
+  "Clippy": [
+   "prior"
+  ],
+  "CodeQL": [
+   "prior"
+  ],
+  "Coverity": [
+   "prior"
+  ],
+  "ESLint": [
+   "prior"
+  ],
+  "FindBugs": [
+   "prior"
+  ],
+  "Flake8": [
+   "prior"
+  ],
+  "Infer": [
+   "prior"
+  ],
+  "PHPStan": [
+   "prior"
+  ],
+  "PMD": [
+   "prior"
+  ],
+  "Psalm": [
+   "prior"
+  ],
+  "Pylint": [
+   "prior"
+  ],
+  "Pyright": [
+   "prior"
+  ],
+  "RuboCop": [
+   "prior"
+  ],
+  "Ruff": [
+   "prior"
+  ],
+  "Semgrep": [
+   "prior"
+  ],
+  "SonarQube": [
+   "prior"
+  ],
+  "SpotBugs": [
+   "prior"
+  ],
+  "Stylelint": [
+   "prior"
+  ],
+  "TSLint": [
+   "prior"
+  ],
+  "clang-tidy": [
+   "prior"
+  ],
+  "cppcheck": [
+   "prior"
+  ],
+  "go vet": [
+   "prior"
+  ],
+  "golangci-lint": [
+   "prior"
+  ],
+  "mypy": [
+   "prior"
+  ],
+  "IntelliJ IDEA": [
+   "obvious-rejected"
+  ],
+  "Prettier": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Sonar": [
+   "haiku"
+  ],
+  "SonarLint": [
+   "gemini"
+  ],
+  "TypeScript": [
+   "obvious-rejected"
+  ],
+  "gofmt": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "IntelliJ IDEA",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDE inspections",
+   "jev": 0.63,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "IDE inspections"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Prettier",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formatters and style-only tools",
+   "jev": 0.48,
+   "cost": 2
+  },
+  {
+   "guess": "Sonar",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Counts a tool by its program or project name",
+   "jev": 1.87,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "by its project name when that is how people say it"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "SonarLint",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Tools that analyse code without executing it",
+   "jev": 1.94,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "IDE inspections"
+   ]
+  },
+  {
+   "guess": "TypeScript",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "type checkers used as analysers",
+   "jev": 0.72,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Compilers and interpreters"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "gofmt",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formatters and style-only tools",
+   "jev": 0.34,
+   "cost": 0
+  }
+ ]
+}

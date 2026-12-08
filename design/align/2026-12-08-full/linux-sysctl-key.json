@@ -1,0 +1,385 @@
+{
+ "id": "linux-sysctl-key",
+ "prompt": "Name a Linux sysctl key",
+ "subtitle": "Any /proc/sys tunable, not only performance ones",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "fs.file-max": "accepted:fs.file-max",
+  "fs.inotify.max_user_watches": "accepted:fs.inotify.max_user_watches",
+  "fs.suid_dumpable": "accepted:fs.suid_dumpable",
+  "kernel.core_pattern": "accepted:kernel.core_pattern",
+  "kernel.dmesg_restrict": "accepted:kernel.dmesg_restrict",
+  "kernel.kptr_restrict": "accepted:kernel.kptr_restrict",
+  "kernel.panic": "accepted:kernel.panic",
+  "kernel.pid_max": "accepted:kernel.pid_max",
+  "kernel.randomize_va_space": "accepted:kernel.randomize_va_space",
+  "kernel.shmmax": "accepted:kernel.shmmax",
+  "kernel.sysrq": "accepted:kernel.sysrq",
+  "kernel.threads-max": "accepted:kernel.threads-max",
+  "kernel.unprivileged_bpf_disabled": "accepted:kernel.unprivileged_bpf_disabled",
+  "net.core.rmem_max": "accepted:net.core.rmem_max",
+  "net.core.somaxconn": "accepted:net.core.somaxconn",
+  "net.core.wmem_max": "accepted:net.core.wmem_max",
+  "net.ipv4.ip_forward": "accepted:net.ipv4.ip_forward",
+  "net.ipv4.ip_local_port_range": "accepted:net.ipv4.ip_local_port_range",
+  "net.ipv4.tcp_syncookies": "accepted:net.ipv4.tcp_syncookies",
+  "net.ipv4.tcp_tw_reuse": "accepted:net.ipv4.tcp_tw_reuse",
+  "vm.dirty_ratio": "accepted:vm.dirty_ratio",
+  "vm.max_map_count": "accepted:vm.max_map_count",
+  "vm.min_free_kbytes": "accepted:vm.min_free_kbytes",
+  "vm.overcommit_memory": "accepted:vm.overcommit_memory",
+  "vm.swappiness": "accepted:vm.swappiness"
+ },
+ "origin": {
+  "fs.file-max": [
+   "prior"
+  ],
+  "fs.inotify.max_user_watches": [
+   "prior"
+  ],
+  "fs.suid_dumpable": [
+   "prior"
+  ],
+  "kernel.core_pattern": [
+   "prior"
+  ],
+  "kernel.dmesg_restrict": [
+   "prior"
+  ],
+  "kernel.kptr_restrict": [
+   "prior"
+  ],
+  "kernel.panic": [
+   "prior"
+  ],
+  "kernel.pid_max": [
+   "prior"
+  ],
+  "kernel.randomize_va_space": [
+   "prior"
+  ],
+  "kernel.shmmax": [
+   "prior"
+  ],
+  "kernel.sysrq": [
+   "prior"
+  ],
+  "kernel.threads-max": [
+   "prior"
+  ],
+  "kernel.unprivileged_bpf_disabled": [
+   "prior"
+  ],
+  "net.core.rmem_max": [
+   "prior"
+  ],
+  "net.core.somaxconn": [
+   "prior"
+  ],
+  "net.core.wmem_max": [
+   "prior"
+  ],
+  "net.ipv4.ip_forward": [
+   "prior"
+  ],
+  "net.ipv4.ip_local_port_range": [
+   "prior"
+  ],
+  "net.ipv4.tcp_syncookies": [
+   "prior"
+  ],
+  "net.ipv4.tcp_tw_reuse": [
+   "prior"
+  ],
+  "vm.dirty_ratio": [
+   "prior"
+  ],
+  "vm.max_map_count": [
+   "prior"
+  ],
+  "vm.min_free_kbytes": [
+   "prior"
+  ],
+  "vm.overcommit_memory": [
+   "prior"
+  ],
+  "vm.swappiness": [
+   "prior"
+  ],
+  "abi": [
+   "playtest"
+  ],
+  "crypto": [
+   "playtest"
+  ],
+  "crypto*": [
+   "playtest"
+  ],
+  "fs.protected_hardlinks": [
+   "playtest"
+  ],
+  "kernel.hostname": [
+   "haiku",
+   "gemini"
+  ],
+  "net.ipv4.conf.all.rp_filter": [
+   "haiku",
+   "gemini"
+  ],
+  "net.ipv4.ping_group_range": [
+   "haiku"
+  ],
+  "net.ipv4.tcp_fin_timeout": [
+   "haiku"
+  ],
+  "net.ipv6.conf.all.disable_ipv6": [
+   "haiku",
+   "gemini"
+  ],
+  "sysctl": [
+   "haiku"
+  ],
+  "sysctl -a": [
+   "haiku"
+  ],
+  "vm.drop_caches": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "sysctl",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "abi",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named by its dotted key",
+   "jev": 1.35,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Keys are accepted from every subtree"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "crypto",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Keys that no current kernel defines",
+   "jev": 1.0,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Keys are accepted from every subtree"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "crypto*",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named by its dotted key",
+   "jev": 0.66,
+   "cost": 1
+  },
+  {
+   "guess": "fs.protected_hardlinks",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "any dotted key a kernel defines under /proc/sys/",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "kernel.hostname",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "any dotted key a kernel defines under /proc/sys/",
+   "jev": 1.86,
+   "cost": 2
+  },
+  {
+   "guess": "net.ipv4.conf.all.rp_filter",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Per-instance paths",
+   "jev": 1.98,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Per-instance paths: net.ipv4.conf.eth0.rp_filter"
+   ]
+  },
+  {
+   "guess": "net.ipv4.ping_group_range",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "any dotted key a kernel defines under /proc/sys/",
+   "jev": 1.93,
+   "cost": 1
+  },
+  {
+   "guess": "net.ipv4.tcp_fin_timeout",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "any dotted key a kernel defines under /proc/sys/",
+   "jev": 1.98,
+   "cost": 1
+  },
+  {
+   "guess": "net.ipv6.conf.all.disable_ipv6",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Per-instance paths",
+   "jev": 1.98,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Per-instance paths: net.ipv4.conf.eth0.rp_filter"
+   ]
+  },
+  {
+   "guess": "sysctl -a",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Commands and programs",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "vm.drop_caches",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "any dotted key a kernel defines under /proc/sys/",
+   "jev": 1.92,
+   "cost": 1,
+   "form_of": "drop_caches"
+  }
+ ]
+}

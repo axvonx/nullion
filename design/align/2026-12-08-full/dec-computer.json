@@ -1,0 +1,296 @@
+{
+ "id": "dec-computer",
+ "prompt": "Name a Digital Equipment Corporation computer",
+ "subtitle": "A DEC machine model from any era, not chips, software or terminals",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "AlphaServer": "accepted:AlphaServer",
+  "AlphaStation": "accepted:AlphaStation",
+  "DEC-20": "accepted:DECSYSTEM-20",
+  "DECSYSTEM-20": "accepted:DECSYSTEM-20",
+  "DECmate": "accepted:DECmate",
+  "DECpc": "accepted:DECpc",
+  "DECstation": "accepted:DECstation",
+  "DECsystem-10": "accepted:PDP-10",
+  "LINC-8": "accepted:LINC-8",
+  "MicroVAX": "accepted:MicroVAX",
+  "PDP 8": "accepted:PDP-8",
+  "PDP-1": "accepted:PDP-1",
+  "PDP-10": "accepted:PDP-10",
+  "PDP-11": "accepted:PDP-11",
+  "PDP-11/70": "accepted:PDP-11/70",
+  "PDP-12": "accepted:PDP-12",
+  "PDP-15": "accepted:PDP-15",
+  "PDP-6": "accepted:PDP-6",
+  "PDP-7": "accepted:PDP-7",
+  "PDP-8": "accepted:PDP-8",
+  "Rainbow 100": "accepted:Rainbow 100",
+  "VAX": "accepted:VAX",
+  "VAX 11/780": "accepted:VAX",
+  "VAX 8600": "accepted:VAX 8600",
+  "VAX 9000": "accepted:VAX 9000",
+  "VAX-11/750": "accepted:VAX-11/750",
+  "VAX-11/780": "accepted:VAX",
+  "VAXstation": "accepted:VAXstation",
+  "pdp11": "accepted:PDP-11"
+ },
+ "origin": {
+  "AlphaServer": [
+   "prior"
+  ],
+  "AlphaStation": [
+   "prior"
+  ],
+  "DEC-20": [
+   "prior"
+  ],
+  "DECSYSTEM-20": [
+   "prior"
+  ],
+  "DECmate": [
+   "prior"
+  ],
+  "DECpc": [
+   "prior"
+  ],
+  "DECstation": [
+   "prior"
+  ],
+  "DECsystem-10": [
+   "prior"
+  ],
+  "LINC-8": [
+   "prior"
+  ],
+  "MicroVAX": [
+   "prior"
+  ],
+  "PDP 8": [
+   "prior"
+  ],
+  "PDP-1": [
+   "prior"
+  ],
+  "PDP-10": [
+   "prior"
+  ],
+  "PDP-11": [
+   "prior"
+  ],
+  "PDP-11/70": [
+   "prior"
+  ],
+  "PDP-12": [
+   "prior"
+  ],
+  "PDP-15": [
+   "prior"
+  ],
+  "PDP-6": [
+   "prior"
+  ],
+  "PDP-7": [
+   "prior"
+  ],
+  "PDP-8": [
+   "prior"
+  ],
+  "Rainbow 100": [
+   "prior"
+  ],
+  "VAX": [
+   "prior"
+  ],
+  "VAX 11/780": [
+   "prior"
+  ],
+  "VAX 8600": [
+   "prior"
+  ],
+  "VAX 9000": [
+   "prior"
+  ],
+  "VAX-11/750": [
+   "prior"
+  ],
+  "VAX-11/780": [
+   "prior"
+  ],
+  "VAXstation": [
+   "prior"
+  ],
+  "pdp11": [
+   "prior"
+  ],
+  "Alpha": [
+   "haiku",
+   "gemini"
+  ],
+  "DEC Alpha": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "DEC VAX": [
+   "haiku"
+  ],
+  "GIGI": [
+   "gemini"
+  ],
+  "Micro PDP-11": [
+   "haiku"
+  ],
+  "PDP": [
+   "obvious-rejected"
+  ],
+  "VT100": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Alpha",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "64-bit Alpha systems",
+   "jev": 0.97,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Processor chips and modules (KA10, Alpha 21064, the MicroVAX chip)"
+   ]
+  },
+  {
+   "guess": "DEC Alpha",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Machines named by the DEC or Digital brand",
+   "jev": 1.0,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named families and product lines"
+   ]
+  },
+  {
+   "guess": "DEC VAX",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named families and product lines (PDP-11, VAX",
+   "jev": 1.67,
+   "cost": 1,
+   "form_of": "VAX"
+  },
+  {
+   "guess": "GIGI",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Terminals, printers and peripherals",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "Micro PDP-11",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "16-bit PDP-11 family",
+   "jev": 1.62,
+   "cost": 1
+  },
+  {
+   "guess": "PDP",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Named families and product lines",
+   "jev": 1.07,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named families and product lines"
+   ]
+  },
+  {
+   "guess": "VT100",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Terminals, printers and peripherals (VT100",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

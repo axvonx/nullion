@@ -1,0 +1,210 @@
+{
+ "id": "cms",
+ "prompt": "Name a CMS or website builder",
+ "subtitle": "Site and content platforms, not static site generators or wikis",
+ "has_spec": true,
+ "probes": 30,
+ "accepted": {
+  "Blogger": "accepted:Blogger",
+  "Carrd": "accepted:Carrd",
+  "Concrete5": "accepted:Concrete CMS",
+  "Contentful": "accepted:Contentful",
+  "Craft CMS": "accepted:Craft CMS",
+  "Drupal": "accepted:Drupal",
+  "Framer": "accepted:Framer",
+  "Ghost": "accepted:Ghost",
+  "Joomla": "accepted:Joomla",
+  "Kentico": "accepted:Kentico",
+  "Magento": "accepted:Magento",
+  "Medium": "accepted:Medium",
+  "PrestaShop": "accepted:PrestaShop",
+  "Sanity": "accepted:Sanity",
+  "Shopify": "accepted:Shopify",
+  "Sitecore": "accepted:Sitecore",
+  "Squarespace": "accepted:Squarespace",
+  "Strapi": "accepted:Strapi",
+  "TYPO3": "accepted:TYPO3",
+  "Tumblr": "accepted:Tumblr",
+  "Umbraco": "accepted:Umbraco",
+  "WP": "accepted:WordPress",
+  "Webflow": "accepted:Webflow",
+  "Weebly": "accepted:Weebly",
+  "Wix": "accepted:Wix",
+  "WordPress": "accepted:WordPress"
+ },
+ "origin": {
+  "Blogger": [
+   "prior"
+  ],
+  "Carrd": [
+   "prior"
+  ],
+  "Concrete5": [
+   "prior"
+  ],
+  "Contentful": [
+   "prior"
+  ],
+  "Craft CMS": [
+   "prior"
+  ],
+  "Drupal": [
+   "prior"
+  ],
+  "Framer": [
+   "prior"
+  ],
+  "Ghost": [
+   "prior"
+  ],
+  "Joomla": [
+   "prior"
+  ],
+  "Kentico": [
+   "prior"
+  ],
+  "Magento": [
+   "prior"
+  ],
+  "Medium": [
+   "prior"
+  ],
+  "PrestaShop": [
+   "prior"
+  ],
+  "Sanity": [
+   "prior"
+  ],
+  "Shopify": [
+   "prior"
+  ],
+  "Sitecore": [
+   "prior"
+  ],
+  "Squarespace": [
+   "prior"
+  ],
+  "Strapi": [
+   "prior"
+  ],
+  "TYPO3": [
+   "prior"
+  ],
+  "Tumblr": [
+   "prior"
+  ],
+  "Umbraco": [
+   "prior"
+  ],
+  "WP": [
+   "prior"
+  ],
+  "Webflow": [
+   "prior"
+  ],
+  "Weebly": [
+   "prior"
+  ],
+  "Wix": [
+   "prior"
+  ],
+  "WordPress": [
+   "prior"
+  ],
+  "GoDaddy": [
+   "gemini"
+  ],
+  "GoDaddy Website Builder": [
+   "haiku"
+  ],
+  "Hugo": [
+   "haiku",
+   "gemini"
+  ],
+  "Jekyll": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "GoDaddy",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Hosting and deployment services",
+   "jev": 1.02,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Hosting and deployment services"
+   ]
+  },
+  {
+   "guess": "GoDaddy Website Builder",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "hosted website builders",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "Hugo",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Static site generators",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "Jekyll",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Static site generators",
+   "jev": 0.09,
+   "cost": 2
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "id": "social-network",
+ "prompt": "Name a social network, current or dead",
+ "subtitle": "Profiles and connections, not forums or chat apps (Reddit, Discord)",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "BeReal": "accepted:BeReal",
+  "Bebo": "accepted:Bebo",
+  "Bluesky": "accepted:Bluesky",
+  "Clubhouse": "accepted:Clubhouse",
+  "Diaspora": "accepted:Diaspora",
+  "Ello": "accepted:Ello",
+  "Facebook": "accepted:Facebook",
+  "Friendster": "accepted:Friendster",
+  "Google Buzz": "accepted:Google Buzz",
+  "Google Plus": "accepted:Google+",
+  "Google+": "accepted:Google+",
+  "Hi5": "accepted:Hi5",
+  "Instagram": "accepted:Instagram",
+  "LinkedIn": "accepted:LinkedIn",
+  "LiveJournal": "accepted:LiveJournal",
+  "Mastodon": "accepted:Mastodon",
+  "MySpace": "accepted:Myspace",
+  "Orkut": "accepted:Orkut",
+  "Path": "accepted:Path",
+  "Pinterest": "accepted:Pinterest",
+  "Snapchat": "accepted:Snapchat",
+  "Threads": "accepted:Threads",
+  "TikTok": "accepted:TikTok",
+  "Tumblr": "accepted:Tumblr",
+  "Twitter": "accepted:X",
+  "Vine": "accepted:Vine",
+  "X": "accepted:X",
+  "Xanga": "accepted:Xanga"
+ },
+ "origin": {
+  "BeReal": [
+   "prior"
+  ],
+  "Bebo": [
+   "prior"
+  ],
+  "Bluesky": [
+   "prior"
+  ],
+  "Clubhouse": [
+   "prior"
+  ],
+  "Diaspora": [
+   "prior"
+  ],
+  "Ello": [
+   "prior"
+  ],
+  "Facebook": [
+   "prior"
+  ],
+  "Friendster": [
+   "prior"
+  ],
+  "Google Buzz": [
+   "prior"
+  ],
+  "Google Plus": [
+   "prior"
+  ],
+  "Google+": [
+   "prior"
+  ],
+  "Hi5": [
+   "prior"
+  ],
+  "Instagram": [
+   "prior"
+  ],
+  "LinkedIn": [
+   "prior"
+  ],
+  "LiveJournal": [
+   "prior"
+  ],
+  "Mastodon": [
+   "prior"
+  ],
+  "MySpace": [
+   "prior"
+  ],
+  "Orkut": [
+   "prior"
+  ],
+  "Path": [
+   "prior"
+  ],
+  "Pinterest": [
+   "prior"
+  ],
+  "Snapchat": [
+   "prior"
+  ],
+  "Threads": [
+   "prior"
+  ],
+  "TikTok": [
+   "prior"
+  ],
+  "Tumblr": [
+   "prior"
+  ],
+  "Twitter": [
+   "prior"
+  ],
+  "Vine": [
+   "prior"
+  ],
+  "X": [
+   "prior"
+  ],
+  "Xanga": [
+   "prior"
+  ],
+  "Digg": [
+   "haiku"
+  ],
+  "Discord": [
+   "gemini"
+  ],
+  "FB": [
+   "haiku"
+  ],
+  "Myspace Tom": [
+   "haiku"
+  ],
+  "Reddit": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Digg",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "lets users create profiles, connect with other users through friend, follow or contact links",
+   "jev": 1.06,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "core is a user graph of profiles and connections"
+   ]
+  },
+  {
+   "guess": "Discord",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "Messaging-only apps with no profile graph or feed",
+   "jev": 0.03,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Messaging-only apps with no profile graph or feed"
+   ]
+  },
+  {
+   "guess": "FB",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Judged by the service's name as people say it",
+   "jev": 1.86,
+   "cost": 1
+  },
+  {
+   "guess": "Myspace Tom",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual accounts, pages or groups inside a network",
+   "jev": 0.99,
+   "cost": 1
+  },
+  {
+   "guess": "Reddit",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Reddit as a forum engine",
+   "jev": 0.05,
+   "cost": 2
+  }
+ ]
+}

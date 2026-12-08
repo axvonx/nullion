@@ -1,0 +1,415 @@
+{
+ "id": "conflict-free-replicated-data-type",
+ "prompt": "Name a conflict-free replicated data type",
+ "subtitle": "A specific CRDT design, not a library or a clock mechanism",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "2P-Set": "accepted:2P-Set",
+  "CmRDT": "accepted:CmRDT",
+  "CvRDT": "accepted:CvRDT",
+  "G Counter": "accepted:G-Counter",
+  "G-Counter": "accepted:G-Counter",
+  "G-Set": "accepted:G-Set",
+  "LSEQ": "accepted:LSEQ",
+  "LWW-Element-Set": "accepted:LWW-Element-Set",
+  "LWW-Register": "accepted:LWW-Register",
+  "Logoot": "accepted:Logoot",
+  "MV-Register": "accepted:MV-Register",
+  "OR-Set": "accepted:OR-Set",
+  "PN Counter": "accepted:PN-Counter",
+  "PN-Counter": "accepted:PN-Counter",
+  "RGA": "accepted:RGA",
+  "Replicated Growable Array": "accepted:RGA",
+  "Treedoc": "accepted:Treedoc",
+  "WOOT": "accepted:WOOT",
+  "causal tree": "accepted:Causal Tree",
+  "grow-only counter": "accepted:G-Counter",
+  "last writer wins register": "accepted:LWW-Register",
+  "observed-remove set": "accepted:OR-Set",
+  "operation-based CRDT": "accepted:CmRDT",
+  "state-based CRDT": "accepted:CvRDT"
+ },
+ "origin": {
+  "2P-Set": [
+   "prior"
+  ],
+  "CmRDT": [
+   "prior"
+  ],
+  "CvRDT": [
+   "prior"
+  ],
+  "G Counter": [
+   "prior"
+  ],
+  "G-Counter": [
+   "prior"
+  ],
+  "G-Set": [
+   "prior"
+  ],
+  "LSEQ": [
+   "prior"
+  ],
+  "LWW-Element-Set": [
+   "prior"
+  ],
+  "LWW-Register": [
+   "prior"
+  ],
+  "Logoot": [
+   "prior"
+  ],
+  "MV-Register": [
+   "prior"
+  ],
+  "OR-Set": [
+   "prior"
+  ],
+  "PN Counter": [
+   "prior"
+  ],
+  "PN-Counter": [
+   "prior"
+  ],
+  "RGA": [
+   "prior"
+  ],
+  "Replicated Growable Array": [
+   "prior"
+  ],
+  "Treedoc": [
+   "prior"
+  ],
+  "WOOT": [
+   "prior"
+  ],
+  "causal tree": [
+   "prior"
+  ],
+  "grow-only counter": [
+   "prior"
+  ],
+  "last writer wins register": [
+   "prior"
+  ],
+  "observed-remove set": [
+   "prior"
+  ],
+  "operation-based CRDT": [
+   "prior"
+  ],
+  "state-based CRDT": [
+   "prior"
+  ],
+  "Automerge": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "CRDT counter": [
+   "haiku"
+  ],
+  "Figma": [
+   "obvious-rejected"
+  ],
+  "OR-Map": [
+   "haiku"
+  ],
+  "Yjs": [
+   "haiku",
+   "gemini"
+  ],
+  "add-wins set": [
+   "haiku"
+  ],
+  "counter CRDT": [
+   "gemini"
+  ],
+  "delta-state CRDT": [
+   "gemini"
+  ],
+  "remove-wins set": [
+   "haiku"
+  ],
+  "sequence CRDT": [
+   "haiku",
+   "gemini"
+  ],
+  "set CRDT": [
+   "gemini"
+  ],
+  "text CRDT": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Automerge",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products and libraries: Automerge",
+   "jev": 0.3,
+   "cost": 2
+  },
+  {
+   "guess": "CRDT counter",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "counters",
+   "jev": 1.46,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic names with no CRDT meaning"
+   ]
+  },
+  {
+   "guess": "Figma",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products and libraries",
+   "jev": 0.15,
+   "cost": 0
+  },
+  {
+   "guess": "OR-Map",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "maps and documents",
+   "jev": 1.82,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "named sub-designs that experts treat as their own type"
+   ]
+  },
+  {
+   "guess": "Yjs",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products and libraries: Automerge, Yjs",
+   "jev": 0.18,
+   "cost": 2
+  },
+  {
+   "guess": "add-wins set",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "OR-Set (observed-remove, add wins)",
+   "jev": 1.98,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "OR-Set (observed-remove, add wins)"
+   ]
+  },
+  {
+   "guess": "counter CRDT",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "counters",
+   "jev": 1.66,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic names with no CRDT meaning"
+   ]
+  },
+  {
+   "guess": "delta-state CRDT",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "delta-state dissemination",
+   "jev": 0.51,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "delta-state dissemination"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "remove-wins set",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "2P-Set (two-phase, removal is final)",
+   "jev": 1.93,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "OR-Set (observed-remove, add wins)"
+   ]
+  },
+  {
+   "guess": "sequence CRDT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "sequences and text",
+   "jev": 0.86,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic names with no CRDT meaning"
+   ]
+  },
+  {
+   "guess": "set CRDT",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "sets",
+   "jev": 1.57,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic names with no CRDT meaning"
+   ]
+  },
+  {
+   "guess": "text CRDT",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "sequences and text",
+   "jev": 0.84,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic names with no CRDT meaning"
+   ]
+  }
+ ]
+}

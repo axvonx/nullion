@@ -1,0 +1,300 @@
+{
+ "id": "pseudorandom-number-generator",
+ "prompt": "Name a pseudorandom number generator",
+ "subtitle": "A named generator algorithm, not a function call or /dev/urandom",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "BBS": "accepted:Blum Blum Shub",
+  "Blum Blum Shub": "accepted:Blum Blum Shub",
+  "ChaCha20": "accepted:ChaCha20",
+  "Fortuna": "accepted:Fortuna",
+  "ISAAC": "accepted:ISAAC",
+  "LCG": "accepted:linear congruential generator",
+  "LFSR": "accepted:linear-feedback shift register",
+  "Lagged Fibonacci generator": "accepted:lagged Fibonacci generator",
+  "Lehmer RNG": "accepted:Lehmer generator",
+  "Linear congruential generator": "accepted:linear congruential generator",
+  "MT19937": "accepted:Mersenne Twister",
+  "Mersenne Twister": "accepted:Mersenne Twister",
+  "Mersenne Twister 19937": "corrected:Mersenne Twister",
+  "Middle-square": "accepted:middle-square method",
+  "Middle-square method": "accepted:middle-square method",
+  "PCG": "accepted:PCG",
+  "Park-Miller": "accepted:Park-Miller minimal standard",
+  "Permuted congruential generator": "accepted:PCG",
+  "Philox": "accepted:Philox",
+  "RC4": "accepted:RC4",
+  "Salsa20": "accepted:Salsa20",
+  "SplitMix64": "accepted:SplitMix",
+  "Threefry": "accepted:Threefry",
+  "WELL": "accepted:WELL",
+  "Wichmann-Hill": "accepted:Wichmann-Hill",
+  "Xoroshiro": "accepted:xoroshiro",
+  "Xorshift": "accepted:xorshift",
+  "Xoshiro": "accepted:xoshiro256**",
+  "Yarrow": "accepted:Yarrow",
+  "xorshift128+": "accepted:xorshift128+",
+  "xoshiro256**": "accepted:xoshiro256**"
+ },
+ "origin": {
+  "BBS": [
+   "prior"
+  ],
+  "Blum Blum Shub": [
+   "prior"
+  ],
+  "ChaCha20": [
+   "prior"
+  ],
+  "Fortuna": [
+   "prior"
+  ],
+  "ISAAC": [
+   "prior"
+  ],
+  "LCG": [
+   "prior"
+  ],
+  "LFSR": [
+   "prior"
+  ],
+  "Lagged Fibonacci generator": [
+   "prior"
+  ],
+  "Lehmer RNG": [
+   "prior"
+  ],
+  "Linear congruential generator": [
+   "prior"
+  ],
+  "MT19937": [
+   "prior"
+  ],
+  "Mersenne Twister": [
+   "prior"
+  ],
+  "Mersenne Twister 19937": [
+   "prior"
+  ],
+  "Middle-square": [
+   "prior"
+  ],
+  "Middle-square method": [
+   "prior"
+  ],
+  "PCG": [
+   "prior"
+  ],
+  "Park-Miller": [
+   "prior"
+  ],
+  "Permuted congruential generator": [
+   "prior"
+  ],
+  "Philox": [
+   "prior"
+  ],
+  "RC4": [
+   "prior"
+  ],
+  "Salsa20": [
+   "prior"
+  ],
+  "SplitMix64": [
+   "prior"
+  ],
+  "Threefry": [
+   "prior"
+  ],
+  "WELL": [
+   "prior"
+  ],
+  "Wichmann-Hill": [
+   "prior"
+  ],
+  "Xoroshiro": [
+   "prior"
+  ],
+  "Xorshift": [
+   "prior"
+  ],
+  "Xoshiro": [
+   "prior"
+  ],
+  "Yarrow": [
+   "prior"
+  ],
+  "xorshift128+": [
+   "prior"
+  ],
+  "xoshiro256**": [
+   "prior"
+  ],
+  "/dev/urandom": [
+   "haiku",
+   "gemini"
+  ],
+  "AES-CTR": [
+   "gemini"
+  ],
+  "Mersenne": [
+   "haiku"
+  ],
+  "rand": [
+   "haiku"
+  ],
+  "rand()": [
+   "haiku",
+   "gemini"
+  ],
+  "random()": [
+   "haiku",
+   "gemini"
+  ],
+  "urandom": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "/dev/urandom",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "OS and hardware interfaces: /dev/urandom",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "AES-CTR",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Cryptographic PRNG designs by their own name",
+   "jev": 1.22,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Cryptographic PRNG designs by their own name"
+   ]
+  },
+  {
+   "guess": "Mersenne",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Mersenne Twister (MT19937, MT19937-64)",
+   "jev": 1.17,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Mersenne Twister (MT19937, MT19937-64)"
+   ]
+  },
+  {
+   "guess": "rand",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "API calls and library functions: rand()",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "rand()",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "API calls and library functions: rand()",
+   "jev": 0.06,
+   "cost": 2
+  },
+  {
+   "guess": "random()",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "API calls and library functions: rand(), random()",
+   "jev": 0.07,
+   "cost": 2
+  },
+  {
+   "guess": "urandom",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "OS and hardware interfaces: /dev/urandom",
+   "jev": 0.02,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "id": "git-subcommand",
+ "prompt": "Name a git subcommand",
+ "subtitle": "Any command in git's full list, plumbing too; not flags or hooks",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "add": "accepted:add",
+  "bisect": "accepted:bisect",
+  "blame": "accepted:blame",
+  "branch": "accepted:branch",
+  "checkout": "accepted:checkout",
+  "cherry-pick": "accepted:cherry-pick",
+  "clone": "accepted:clone",
+  "commit": "accepted:commit",
+  "diff": "accepted:diff",
+  "fetch": "accepted:fetch",
+  "git checkout": "accepted:checkout",
+  "git commit": "accepted:commit",
+  "git merge": "accepted:merge",
+  "git pull": "accepted:pull",
+  "git push": "accepted:push",
+  "git rebase": "accepted:rebase",
+  "git status": "accepted:status",
+  "init": "accepted:init",
+  "log": "accepted:log",
+  "merge": "accepted:merge",
+  "pull": "accepted:pull",
+  "push": "accepted:push",
+  "rebase": "accepted:rebase",
+  "remote": "accepted:remote",
+  "reset": "accepted:reset",
+  "restore": "accepted:restore",
+  "revert": "accepted:revert",
+  "rm": "accepted:rm",
+  "show": "accepted:show",
+  "stash": "accepted:stash",
+  "status": "accepted:status",
+  "switch": "accepted:switch",
+  "tag": "accepted:tag"
+ },
+ "origin": {
+  "add": [
+   "prior"
+  ],
+  "bisect": [
+   "prior"
+  ],
+  "blame": [
+   "prior"
+  ],
+  "branch": [
+   "prior"
+  ],
+  "checkout": [
+   "prior"
+  ],
+  "cherry-pick": [
+   "prior"
+  ],
+  "clone": [
+   "prior"
+  ],
+  "commit": [
+   "prior"
+  ],
+  "diff": [
+   "prior"
+  ],
+  "fetch": [
+   "prior"
+  ],
+  "git checkout": [
+   "prior"
+  ],
+  "git commit": [
+   "prior"
+  ],
+  "git merge": [
+   "prior"
+  ],
+  "git pull": [
+   "prior"
+  ],
+  "git push": [
+   "prior"
+  ],
+  "git rebase": [
+   "prior"
+  ],
+  "git status": [
+   "prior"
+  ],
+  "init": [
+   "prior"
+  ],
+  "log": [
+   "prior"
+  ],
+  "merge": [
+   "prior"
+  ],
+  "pull": [
+   "prior"
+  ],
+  "push": [
+   "prior"
+  ],
+  "rebase": [
+   "prior"
+  ],
+  "remote": [
+   "prior"
+  ],
+  "reset": [
+   "prior"
+  ],
+  "restore": [
+   "prior"
+  ],
+  "revert": [
+   "prior"
+  ],
+  "rm": [
+   "prior"
+  ],
+  "show": [
+   "prior"
+  ],
+  "stash": [
+   "prior"
+  ],
+  "status": [
+   "prior"
+  ],
+  "switch": [
+   "prior"
+  ],
+  "tag": [
+   "prior"
+  ]
+ },
+ "rows": []
+}

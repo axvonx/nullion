@@ -1,0 +1,281 @@
+{
+ "id": "text-editor",
+ "prompt": "Name a text editor",
+ "subtitle": "Plain-text editors, not word processors or file viewers",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Atom": "accepted:Atom",
+  "BBEdit": "accepted:BBEdit",
+  "Brackets": "accepted:Brackets",
+  "Geany": "accepted:Geany",
+  "Helix": "accepted:Helix",
+  "Kate": "accepted:Kate",
+  "Neovim": "accepted:neovim",
+  "Notepad++": "accepted:Notepad++",
+  "Sublime Text": "accepted:Sublime Text",
+  "TextEdit": "accepted:TextEdit",
+  "TextMate": "accepted:TextMate",
+  "VS Code": "accepted:VS Code",
+  "Zed": "accepted:Zed",
+  "ed": "accepted:ed",
+  "emacs": "accepted:emacs",
+  "gedit": "accepted:gedit",
+  "joe": "accepted:JOE",
+  "kakoune": "accepted:Kakoune",
+  "micro": "accepted:micro",
+  "nano": "accepted:nano",
+  "notepad": "accepted:Notepad",
+  "nvim": "accepted:neovim",
+  "pico": "accepted:pico",
+  "vi": "accepted:vi",
+  "vim": "accepted:vim",
+  "vscode": "accepted:VS Code"
+ },
+ "origin": {
+  "Atom": [
+   "prior"
+  ],
+  "BBEdit": [
+   "prior"
+  ],
+  "Brackets": [
+   "prior"
+  ],
+  "Geany": [
+   "prior"
+  ],
+  "Helix": [
+   "prior"
+  ],
+  "Kate": [
+   "prior"
+  ],
+  "Neovim": [
+   "prior"
+  ],
+  "Notepad++": [
+   "prior"
+  ],
+  "Sublime Text": [
+   "prior"
+  ],
+  "TextEdit": [
+   "prior"
+  ],
+  "TextMate": [
+   "prior"
+  ],
+  "VS Code": [
+   "prior"
+  ],
+  "Zed": [
+   "prior"
+  ],
+  "ed": [
+   "prior"
+  ],
+  "emacs": [
+   "prior"
+  ],
+  "gedit": [
+   "prior"
+  ],
+  "joe": [
+   "prior"
+  ],
+  "kakoune": [
+   "prior"
+  ],
+  "micro": [
+   "prior"
+  ],
+  "nano": [
+   "prior"
+  ],
+  "notepad": [
+   "prior"
+  ],
+  "nvim": [
+   "prior"
+  ],
+  "pico": [
+   "prior"
+  ],
+  "vi": [
+   "prior"
+  ],
+  "vim": [
+   "prior"
+  ],
+  "vscode": [
+   "prior"
+  ],
+  "IntelliJ": [
+   "haiku"
+  ],
+  "JetBrains": [
+   "haiku"
+  ],
+  "Microsoft Word": [
+   "haiku"
+  ],
+  "WordPad": [
+   "gemini"
+  ],
+  "Xcode": [
+   "haiku"
+  ],
+  "cat": [
+   "playtest"
+  ],
+  "sed": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "IntelliJ",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDEs whose main job is building and debugging projects",
+   "jev": 0.53,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "IDEs whose main job is building and debugging projects: IntelliJ IDEA"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "JetBrains",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A program whose main purpose",
+   "jev": 0.47,
+   "cost": 1
+  },
+  {
+   "guess": "Microsoft Word",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Word processors and rich-text editors: Microsoft Word",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "WordPad",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Word processors and rich-text editors: Microsoft Word, WordStar, LibreOffice Writer, WordPad",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "Xcode",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IDEs whose main job is building and debugging projects: IntelliJ IDEA, Eclipse, Visual Studio, Xcode",
+   "jev": 0.83,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "IDEs whose main job is building and debugging projects: IntelliJ IDEA, Eclipse, Visual Studio, Xcode"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "cat",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A program whose main purpose is editing plain text files",
+   "jev": 0.32,
+   "cost": 1
+  },
+  {
+   "guess": "sed",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A program whose main purpose is editing plain text files",
+   "jev": 0.58,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "A program whose main purpose is editing plain text files"
+   ]
+  }
+ ]
+}

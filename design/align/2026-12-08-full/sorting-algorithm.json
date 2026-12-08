@@ -1,0 +1,198 @@
+{
+ "id": "sorting-algorithm",
+ "prompt": "Name a sorting algorithm",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Bogo sort": "accepted:bogosort",
+  "Bubble sort": "accepted:bubble sort",
+  "Bucket sort": "accepted:bucket sort",
+  "Cocktail sort": "accepted:cocktail shaker sort",
+  "Comb sort": "accepted:comb sort",
+  "Counting sort": "accepted:counting sort",
+  "Gnome sort": "accepted:gnome sort",
+  "Heap sort": "accepted:heapsort",
+  "Heapsort": "accepted:heapsort",
+  "Insertion sort": "accepted:insertion sort",
+  "Introsort": "accepted:introsort",
+  "Merge sort": "accepted:merge sort",
+  "Mergesort": "accepted:merge sort",
+  "Pancake sort": "accepted:pancake sorting",
+  "Quick sort": "accepted:quicksort",
+  "Quicksort": "accepted:quicksort",
+  "Radix sort": "accepted:radix sort",
+  "Selection sort": "accepted:selection sort",
+  "Shell sort": "accepted:shell sort",
+  "Stooge sort": "accepted:stooge sort",
+  "Tim sort": "accepted:timsort",
+  "Timsort": "accepted:timsort",
+  "Tree sort": "accepted:tree sort",
+  "bitonic sort": "accepted:bitonic sort",
+  "bogosort": "accepted:bogosort",
+  "bubblesort": "accepted:bubble sort",
+  "cycle sort": "accepted:cycle sort",
+  "patience sort": "accepted:patience sorting",
+  "sleep sort": "accepted:sleep sort"
+ },
+ "origin": {
+  "Bogo sort": [
+   "prior"
+  ],
+  "Bubble sort": [
+   "prior"
+  ],
+  "Bucket sort": [
+   "prior"
+  ],
+  "Cocktail sort": [
+   "prior"
+  ],
+  "Comb sort": [
+   "prior"
+  ],
+  "Counting sort": [
+   "prior"
+  ],
+  "Gnome sort": [
+   "prior"
+  ],
+  "Heap sort": [
+   "prior"
+  ],
+  "Heapsort": [
+   "prior"
+  ],
+  "Insertion sort": [
+   "prior"
+  ],
+  "Introsort": [
+   "prior"
+  ],
+  "Merge sort": [
+   "prior"
+  ],
+  "Mergesort": [
+   "prior"
+  ],
+  "Pancake sort": [
+   "prior"
+  ],
+  "Quick sort": [
+   "prior"
+  ],
+  "Quicksort": [
+   "prior"
+  ],
+  "Radix sort": [
+   "prior"
+  ],
+  "Selection sort": [
+   "prior"
+  ],
+  "Shell sort": [
+   "prior"
+  ],
+  "Stooge sort": [
+   "prior"
+  ],
+  "Tim sort": [
+   "prior"
+  ],
+  "Timsort": [
+   "prior"
+  ],
+  "Tree sort": [
+   "prior"
+  ],
+  "bitonic sort": [
+   "prior"
+  ],
+  "bogosort": [
+   "prior"
+  ],
+  "bubblesort": [
+   "prior"
+  ],
+  "cycle sort": [
+   "prior"
+  ],
+  "patience sort": [
+   "prior"
+  ],
+  "sleep sort": [
+   "prior"
+  ],
+  "Bubble": [
+   "haiku"
+  ],
+  "QS": [
+   "haiku"
+  ],
+  "std::sort": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bubble",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "exchange and selection sorts: bubble sort",
+   "jev": 1.75,
+   "cost": 1,
+   "form_of": "bubble sort"
+  },
+  {
+   "guess": "QS",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "divide-and-conquer sorts: quicksort",
+   "jev": 1.32,
+   "cost": 1
+  },
+  {
+   "guess": "std::sort",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sort calls and library functions",
+   "jev": 1.08,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Sort calls and library functions: qsort(3), Array.prototype.sort, Python's sorted(), sort(1)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "id": "memory-allocator",
+ "prompt": "Name a memory allocator",
+ "subtitle": "Heap allocators for C-style programs, not garbage collectors",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "Doug Lea's malloc": "accepted:dlmalloc",
+  "Hoard": "accepted:Hoard",
+  "TLSF": "accepted:TLSF",
+  "arena": "accepted:arena allocator",
+  "arena allocator": "accepted:arena allocator",
+  "buddy allocator": "accepted:buddy allocator",
+  "bump allocator": "accepted:BumpPtrAllocator",
+  "dlmalloc": "accepted:dlmalloc",
+  "free list": "accepted:free list allocator",
+  "jemalloc": "accepted:jemalloc",
+  "jemaloc": "corrected:jemalloc",
+  "kmalloc": "accepted:kmalloc",
+  "libc malloc": "corrected:ptmalloc",
+  "malloc": "accepted:malloc",
+  "mimalloc": "accepted:mimalloc",
+  "nedmalloc": "accepted:nedmalloc",
+  "obstack": "accepted:obstack",
+  "pool allocator": "accepted:pool allocator",
+  "ptmalloc": "accepted:ptmalloc",
+  "rpmalloc": "accepted:rpmalloc",
+  "scudo": "accepted:Scudo",
+  "slab allocator": "accepted:slab allocator",
+  "slob": "accepted:SLOB allocator",
+  "slub": "accepted:SLUB allocator",
+  "snmalloc": "accepted:snmalloc",
+  "stack allocator": "accepted:stack allocator",
+  "talloc": "accepted:talloc",
+  "tcmalloc": "accepted:tcmalloc"
+ },
+ "origin": {
+  "Doug Lea's malloc": [
+   "prior"
+  ],
+  "Hoard": [
+   "prior"
+  ],
+  "TLSF": [
+   "prior"
+  ],
+  "arena": [
+   "prior"
+  ],
+  "arena allocator": [
+   "prior"
+  ],
+  "buddy allocator": [
+   "prior"
+  ],
+  "bump allocator": [
+   "prior"
+  ],
+  "dlmalloc": [
+   "prior"
+  ],
+  "free list": [
+   "prior"
+  ],
+  "jemalloc": [
+   "prior"
+  ],
+  "jemaloc": [
+   "prior"
+  ],
+  "kmalloc": [
+   "prior"
+  ],
+  "libc malloc": [
+   "prior"
+  ],
+  "malloc": [
+   "prior"
+  ],
+  "mimalloc": [
+   "prior"
+  ],
+  "nedmalloc": [
+   "prior"
+  ],
+  "obstack": [
+   "prior"
+  ],
+  "pool allocator": [
+   "prior"
+  ],
+  "ptmalloc": [
+   "prior"
+  ],
+  "rpmalloc": [
+   "prior"
+  ],
+  "scudo": [
+   "prior"
+  ],
+  "slab allocator": [
+   "prior"
+  ],
+  "slob": [
+   "prior"
+  ],
+  "slub": [
+   "prior"
+  ],
+  "snmalloc": [
+   "prior"
+  ],
+  "stack allocator": [
+   "prior"
+  ],
+  "talloc": [
+   "prior"
+  ],
+  "tcmalloc": [
+   "prior"
+  ],
+  "Windows HeapAlloc": [
+   "haiku"
+  ],
+  "calloc": [
+   "gemini"
+  ],
+  "free": [
+   "haiku"
+  ],
+  "glibc": [
+   "haiku"
+  ],
+  "mmap": [
+   "gemini"
+  ],
+  "new": [
+   "haiku",
+   "gemini"
+  ],
+  "sbrk": [
+   "gemini"
+  ],
+  "tcmalloc (google)": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Windows HeapAlloc",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "HeapAlloc",
+   "jev": 1.55,
+   "cost": 1
+  },
+  {
+   "guess": "calloc",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Allocation calls and interfaces: malloc, free, calloc",
+   "jev": 1.73,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Allocation calls and interfaces: malloc, free, calloc"
+   ]
+  },
+  {
+   "guess": "free",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Allocation calls and interfaces: malloc, free",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "glibc",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "ptmalloc for glibc",
+   "jev": 0.98,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Variants and forks of a named allocator when people refer to them by name, such as ptmalloc for glibc"
+   ]
+  },
+  {
+   "guess": "mmap",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "System calls that obtain memory from the OS: mmap",
+   "jev": 1.28,
+   "cost": 1
+  },
+  {
+   "guess": "new",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "operator new",
+   "jev": 0.62,
+   "cost": 2
+  },
+  {
+   "guess": "sbrk",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "System calls that obtain memory from the OS: mmap, munmap, brk, sbrk",
+   "jev": 1.4,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "System calls that obtain memory from the OS: mmap, munmap, brk, sbrk"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "tcmalloc (google)",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "general-purpose: dlmalloc (Doug Lea's), ptmalloc (glibc's), jemalloc, tcmalloc",
+   "jev": 1.95,
+   "cost": 1,
+   "form_of": "tcmalloc"
+  }
+ ]
+}

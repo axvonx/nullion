@@ -1,0 +1,340 @@
+{
+ "id": "bootloader",
+ "prompt": "Name a bootloader",
+ "subtitle": "Programs that load an OS, any platform; not firmware or USB tools",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Chameleon": "accepted:Chameleon",
+  "Clover": "accepted:Clover",
+  "Das U-Boot": "accepted:U-Boot",
+  "GRUB": "accepted:GRUB",
+  "GRUB 2": "accepted:GRUB",
+  "GRUB legacy": "accepted:GRUB Legacy",
+  "GRUB2": "accepted:GRUB",
+  "ISOLINUX": "accepted:SYSLINUX",
+  "LILO": "accepted:LILO",
+  "Limine": "accepted:Limine",
+  "NTLDR": "accepted:NTLDR",
+  "OpenCore": "accepted:OpenCore",
+  "RedBoot": "accepted:RedBoot",
+  "U-Boot": "accepted:U-Boot",
+  "Windows Boot Manager": "accepted:Windows Boot Manager",
+  "Yaboot": "accepted:Yaboot",
+  "barebox": "accepted:barebox",
+  "bootmgr": "accepted:Windows Boot Manager",
+  "iBoot": "accepted:iBoot",
+  "iPXE": "accepted:iPXE",
+  "petitboot": "accepted:Petitboot",
+  "rEFInd": "accepted:rEFInd",
+  "syslinux": "accepted:SYSLINUX",
+  "systemd-boot": "accepted:systemd-boot"
+ },
+ "origin": {
+  "Chameleon": [
+   "prior"
+  ],
+  "Clover": [
+   "prior"
+  ],
+  "Das U-Boot": [
+   "prior"
+  ],
+  "GRUB": [
+   "prior"
+  ],
+  "GRUB 2": [
+   "prior"
+  ],
+  "GRUB legacy": [
+   "prior"
+  ],
+  "GRUB2": [
+   "prior"
+  ],
+  "ISOLINUX": [
+   "prior"
+  ],
+  "LILO": [
+   "prior"
+  ],
+  "Limine": [
+   "prior"
+  ],
+  "NTLDR": [
+   "prior"
+  ],
+  "OpenCore": [
+   "prior"
+  ],
+  "RedBoot": [
+   "prior"
+  ],
+  "U-Boot": [
+   "prior"
+  ],
+  "Windows Boot Manager": [
+   "prior"
+  ],
+  "Yaboot": [
+   "prior"
+  ],
+  "barebox": [
+   "prior"
+  ],
+  "bootmgr": [
+   "prior"
+  ],
+  "iBoot": [
+   "prior"
+  ],
+  "iPXE": [
+   "prior"
+  ],
+  "petitboot": [
+   "prior"
+  ],
+  "rEFInd": [
+   "prior"
+  ],
+  "syslinux": [
+   "prior"
+  ],
+  "systemd-boot": [
+   "prior"
+  ],
+  "BIOS": [
+   "haiku"
+  ],
+  "Bootloader": [
+   "haiku"
+  ],
+  "Chainloader": [
+   "haiku"
+  ],
+  "Fastboot": [
+   "gemini"
+  ],
+  "MBR": [
+   "haiku"
+  ],
+  "SeaBIOS": [
+   "gemini"
+  ],
+  "TWRP": [
+   "gemini"
+  ],
+  "UEFI": [
+   "haiku"
+  ],
+  "boot loader": [
+   "haiku"
+  ],
+  "coreboot": [
+   "haiku",
+   "gemini"
+  ],
+  "efi boot": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bootloader",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "boot loader",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "BIOS",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Firmware: BIOS, UEFI firmware",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "Chainloader",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Tools and commands that install, edit or chain to a loader",
+   "jev": 1.31,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Tools and commands that install, edit or chain to a loader"
+   ]
+  },
+  {
+   "guess": "Fastboot",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tools and commands that install, edit or chain to a loader",
+   "jev": 0.51,
+   "cost": 1
+  },
+  {
+   "guess": "MBR",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A named stage of a boot chain that its project calls a loader",
+   "jev": 0.36,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Config files, menu files and paths"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "SeaBIOS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Firmware: BIOS, UEFI firmware, coreboot",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "TWRP",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Installers, live images and rescue discs",
+   "jev": 0.37,
+   "cost": 1
+  },
+  {
+   "guess": "UEFI",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "UEFI firmware",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "coreboot",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Firmware: BIOS, UEFI firmware, coreboot",
+   "jev": 0.59,
+   "cost": 2
+  },
+  {
+   "guess": "efi boot",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Firmware: BIOS, UEFI firmware",
+   "jev": 0.69,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "EFI/BOOT/BOOTX64.EFI"
+   ]
+  }
+ ]
+}

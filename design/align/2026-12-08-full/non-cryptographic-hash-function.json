@@ -1,0 +1,372 @@
+{
+ "id": "non-cryptographic-hash-function",
+ "prompt": "Name a non-cryptographic hash function",
+ "subtitle": "A specific named function, not a scheme like the division method",
+ "has_spec": true,
+ "probes": 44,
+ "accepted": {
+  "Adler-32": "accepted:Adler-32",
+  "Adler32": "accepted:Adler-32",
+  "Buzhash": "accepted:Buzhash",
+  "CRC": "accepted:CRC32",
+  "CRC-32": "accepted:CRC32",
+  "CRC32": "accepted:CRC32",
+  "CityHash": "accepted:CityHash",
+  "FNV": "accepted:FNV-1a",
+  "FNV-1": "accepted:FNV-1",
+  "FNV-1a": "accepted:FNV-1a",
+  "FarmHash": "accepted:FarmHash",
+  "HighwayHash": "accepted:HighwayHash",
+  "Jenkins hash": "accepted:lookup3",
+  "Lookup3": "accepted:lookup3",
+  "MD5": "accepted:MD5",
+  "MetroHash": "accepted:MetroHash",
+  "Murmur": "accepted:MurmurHash",
+  "Murmur3": "accepted:MurmurHash",
+  "MurmurHash": "accepted:MurmurHash",
+  "MurmurHash3": "accepted:MurmurHash",
+  "Pearson hash": "accepted:Pearson hashing",
+  "Pearson hashing": "accepted:Pearson hashing",
+  "Rabin fingerprint": "accepted:Rabin fingerprint",
+  "Rabin-Karp rolling hash": "accepted:Rabin-Karp rolling hash",
+  "SHA-1": "accepted:SHA-1",
+  "SipHash": "accepted:SipHash",
+  "SpookyHash": "accepted:SpookyHash",
+  "Tabulation hashing": "accepted:tabulation hashing",
+  "Wyhash": "accepted:wyhash",
+  "Zobrist hashing": "accepted:Zobrist hashing",
+  "djb2": "accepted:djb2",
+  "one-at-a-time": "accepted:lookup3",
+  "sdbm": "accepted:sdbm",
+  "xxHash": "accepted:xxHash"
+ },
+ "origin": {
+  "Adler-32": [
+   "prior"
+  ],
+  "Adler32": [
+   "prior"
+  ],
+  "Buzhash": [
+   "prior"
+  ],
+  "CRC": [
+   "prior"
+  ],
+  "CRC-32": [
+   "prior"
+  ],
+  "CRC32": [
+   "prior"
+  ],
+  "CityHash": [
+   "prior"
+  ],
+  "FNV": [
+   "prior"
+  ],
+  "FNV-1": [
+   "prior"
+  ],
+  "FNV-1a": [
+   "prior"
+  ],
+  "FarmHash": [
+   "prior"
+  ],
+  "HighwayHash": [
+   "prior"
+  ],
+  "Jenkins hash": [
+   "prior"
+  ],
+  "Lookup3": [
+   "prior"
+  ],
+  "MD5": [
+   "prior"
+  ],
+  "MetroHash": [
+   "prior"
+  ],
+  "Murmur": [
+   "prior"
+  ],
+  "Murmur3": [
+   "prior"
+  ],
+  "MurmurHash": [
+   "prior"
+  ],
+  "MurmurHash3": [
+   "prior"
+  ],
+  "Pearson hash": [
+   "prior"
+  ],
+  "Pearson hashing": [
+   "prior"
+  ],
+  "Rabin fingerprint": [
+   "prior"
+  ],
+  "Rabin-Karp rolling hash": [
+   "prior"
+  ],
+  "SHA-1": [
+   "prior"
+  ],
+  "SipHash": [
+   "prior"
+  ],
+  "SpookyHash": [
+   "prior"
+  ],
+  "Tabulation hashing": [
+   "prior"
+  ],
+  "Wyhash": [
+   "prior"
+  ],
+  "Zobrist hashing": [
+   "prior"
+  ],
+  "djb2": [
+   "prior"
+  ],
+  "one-at-a-time": [
+   "prior"
+  ],
+  "sdbm": [
+   "prior"
+  ],
+  "xxHash": [
+   "prior"
+  ],
+  "BLAKE3": [
+   "obvious-rejected"
+  ],
+  "Fletcher checksum": [
+   "haiku"
+  ],
+  "Knuth multiplicative hash": [
+   "haiku"
+  ],
+  "SHA": [
+   "obvious-rejected"
+  ],
+  "SHA-2": [
+   "obvious-rejected"
+  ],
+  "SHA-512": [
+   "obvious-rejected"
+  ],
+  "djb2 hash": [
+   "haiku"
+  ],
+  "modulo hash": [
+   "haiku"
+  ],
+  "multiplicative hash": [
+   "haiku"
+  ],
+  "xxHash3": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "BLAKE3",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and digests (SHA-2, SHA-3, BLAKE2, BLAKE3, MD5)",
+   "jev": 0.11,
+   "cost": 0
+  },
+  {
+   "guess": "Fletcher checksum",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "checksum codes (CRC, Adler, Fletcher)",
+   "jev": 1.65,
+   "cost": 1,
+   "form_of": "Fletcher's checksum"
+  },
+  {
+   "guess": "Knuth multiplicative hash",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Any named function that maps arbitrary byte input",
+   "jev": 1.22,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named designs and their published variants"
+   ]
+  },
+  {
+   "guess": "SHA",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and digests",
+   "jev": 0.03,
+   "cost": 0
+  },
+  {
+   "guess": "SHA-2",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and digests (SHA-2",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "SHA-512",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cryptographic hashes and digests (SHA-2",
+   "jev": 0.01,
+   "cost": 0
+  },
+  {
+   "guess": "djb2 hash",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "byte-at-a-time table hashes: djb2",
+   "jev": 1.89,
+   "cost": 1,
+   "form_of": "djb2"
+  },
+  {
+   "guess": "modulo hash",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A name counts when people say it",
+   "jev": 0.32,
+   "cost": 1
+  },
+  {
+   "guess": "multiplicative hash",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Hash-table data structures and bucket schemes",
+   "jev": 0.63,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Any named function"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "xxHash3",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the MurmurHash and xxHash families",
+   "jev": 1.77,
+   "cost": 1
+  }
+ ]
+}

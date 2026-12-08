@@ -1,0 +1,369 @@
+{
+ "id": "language-designer",
+ "prompt": "Name a programming language designer",
+ "subtitle": "Who designed the language, not who only implemented it",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "Alan Kay": "accepted:Alan Kay",
+  "Anders Hejlsberg": "accepted:Anders Hejlsberg",
+  "Bjarne": "accepted:Bjarne Stroustrup",
+  "Bjarne Stroustrup": "accepted:Bjarne Stroustrup",
+  "Brendan Eich": "accepted:Brendan Eich",
+  "Chris Lattner": "accepted:Chris Lattner",
+  "Dennis Ritchie": "accepted:Dennis Ritchie",
+  "Eich": "accepted:Brendan Eich",
+  "Gosling": "accepted:James Gosling",
+  "Grace Hopper": "accepted:Grace Hopper",
+  "Graydon Hoare": "accepted:Graydon Hoare",
+  "Guido": "accepted:Guido van Rossum",
+  "Guido van Rossum": "accepted:Guido van Rossum",
+  "Hejlsberg": "accepted:Anders Hejlsberg",
+  "James Gosling": "accepted:James Gosling",
+  "John Backus": "accepted:John Backus",
+  "John McCarthy": "accepted:John McCarthy",
+  "Jose Valim": "accepted:José Valim",
+  "Ken Thompson": "accepted:Ken Thompson",
+  "Kristen Nygaard": "accepted:Kristen Nygaard",
+  "Larry Wall": "accepted:Larry Wall",
+  "Martin Odersky": "accepted:Martin Odersky",
+  "Matz": "accepted:Yukihiro Matsumoto",
+  "Niklaus Wirth": "accepted:Niklaus Wirth",
+  "Rasmus Lerdorf": "accepted:Rasmus Lerdorf",
+  "Rich Hickey": "accepted:Rich Hickey",
+  "Ritchie": "accepted:Dennis Ritchie",
+  "Rob Pike": "accepted:Rob Pike",
+  "Simon Peyton Jones": "accepted:Simon Peyton Jones",
+  "Stroustrup": "accepted:Bjarne Stroustrup",
+  "Thompson": "accepted:Ken Thompson",
+  "Van Rossum": "accepted:Guido van Rossum",
+  "Wirth": "accepted:Niklaus Wirth",
+  "Yukihiro Matsumoto": "accepted:Yukihiro Matsumoto"
+ },
+ "origin": {
+  "Alan Kay": [
+   "prior"
+  ],
+  "Anders Hejlsberg": [
+   "prior"
+  ],
+  "Bjarne": [
+   "prior"
+  ],
+  "Bjarne Stroustrup": [
+   "prior"
+  ],
+  "Brendan Eich": [
+   "prior"
+  ],
+  "Chris Lattner": [
+   "prior"
+  ],
+  "Dennis Ritchie": [
+   "prior"
+  ],
+  "Eich": [
+   "prior"
+  ],
+  "Gosling": [
+   "prior"
+  ],
+  "Grace Hopper": [
+   "prior"
+  ],
+  "Graydon Hoare": [
+   "prior"
+  ],
+  "Guido": [
+   "prior"
+  ],
+  "Guido van Rossum": [
+   "prior"
+  ],
+  "Hejlsberg": [
+   "prior"
+  ],
+  "James Gosling": [
+   "prior"
+  ],
+  "John Backus": [
+   "prior"
+  ],
+  "John McCarthy": [
+   "prior"
+  ],
+  "Jose Valim": [
+   "prior"
+  ],
+  "Ken Thompson": [
+   "prior"
+  ],
+  "Kristen Nygaard": [
+   "prior"
+  ],
+  "Larry Wall": [
+   "prior"
+  ],
+  "Martin Odersky": [
+   "prior"
+  ],
+  "Matz": [
+   "prior"
+  ],
+  "Niklaus Wirth": [
+   "prior"
+  ],
+  "Rasmus Lerdorf": [
+   "prior"
+  ],
+  "Rich Hickey": [
+   "prior"
+  ],
+  "Ritchie": [
+   "prior"
+  ],
+  "Rob Pike": [
+   "prior"
+  ],
+  "Simon Peyton Jones": [
+   "prior"
+  ],
+  "Stroustrup": [
+   "prior"
+  ],
+  "Thompson": [
+   "prior"
+  ],
+  "Van Rossum": [
+   "prior"
+  ],
+  "Wirth": [
+   "prior"
+  ],
+  "Yukihiro Matsumoto": [
+   "prior"
+  ],
+  "Ada Lovelace": [
+   "gemini"
+  ],
+  "Alan Turing": [
+   "gemini"
+  ],
+  "COBOL": [
+   "obvious-rejected"
+  ],
+  "Google": [
+   "obvious-rejected"
+  ],
+  "IBM": [
+   "obvious-rejected"
+  ],
+  "JetBrains": [
+   "obvious-rejected"
+  ],
+  "Larry Wall's Perl": [
+   "haiku"
+  ],
+  "Linus Torvalds": [
+   "gemini"
+  ],
+  "Microsoft": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Ada Lovelace",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Theorists with no language",
+   "jev": 0.3,
+   "cost": 1
+  },
+  {
+   "guess": "Alan Turing",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Theorists with no language (Alan Turing",
+   "jev": 0.41,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Theorists with no language"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "COBOL",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Language names, paradigms or books",
+   "jev": 0.06,
+   "cost": 0
+  },
+  {
+   "guess": "Google",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.12,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "companies or products"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "IBM",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.17,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "companies or products"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "JetBrains",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products (Sun Microsystems, Mozilla, JetBrains)",
+   "jev": 0.13,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "companies or products (Sun Microsystems, Mozilla, JetBrains)"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Larry Wall's Perl",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Larry Wall (Perl)",
+   "jev": 0.91,
+   "cost": 1,
+   "form_of": "Larry Wall"
+  },
+  {
+   "guess": "Linus Torvalds",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Linus Torvalds, who wrote Linux",
+   "jev": 1.24,
+   "cost": 1
+  },
+  {
+   "guess": "Microsoft",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "companies or products",
+   "jev": 0.11,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "companies or products"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

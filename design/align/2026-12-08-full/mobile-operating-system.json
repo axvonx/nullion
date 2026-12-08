@@ -1,0 +1,329 @@
+{
+ "id": "mobile-operating-system",
+ "prompt": "Name a smartphone or mobile operating system",
+ "subtitle": "Phone, PDA or tablet systems, not skins, watches or desktops",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "Android": "accepted:Android",
+  "Bada": "accepted:Bada",
+  "BlackBerry OS": "accepted:BlackBerry OS",
+  "CyanogenMod": "accepted:LineageOS",
+  "Firefox OS": "accepted:Firefox OS",
+  "Fuchsia": "accepted:Fuchsia",
+  "GrapheneOS": "accepted:GrapheneOS",
+  "HarmonyOS": "accepted:HarmonyOS",
+  "KaiOS": "accepted:KaiOS",
+  "LineageOS": "accepted:LineageOS",
+  "Maemo": "accepted:Maemo",
+  "MeeGo": "accepted:MeeGo",
+  "Palm OS": "accepted:Palm OS",
+  "Replicant": "accepted:Replicant",
+  "Sailfish OS": "accepted:Sailfish OS",
+  "Symbian": "accepted:Symbian",
+  "Tizen": "accepted:Tizen",
+  "Ubuntu Touch": "accepted:Ubuntu Touch",
+  "Windows Mobile": "accepted:Windows Mobile",
+  "Windows Phone": "accepted:Windows Phone",
+  "iOS": "accepted:iOS",
+  "iPadOS": "accepted:iPadOS",
+  "iPhone OS": "accepted:iOS",
+  "webOS": "accepted:webOS"
+ },
+ "origin": {
+  "Android": [
+   "prior"
+  ],
+  "Bada": [
+   "prior"
+  ],
+  "BlackBerry OS": [
+   "prior"
+  ],
+  "CyanogenMod": [
+   "prior"
+  ],
+  "Firefox OS": [
+   "prior"
+  ],
+  "Fuchsia": [
+   "prior"
+  ],
+  "GrapheneOS": [
+   "prior"
+  ],
+  "HarmonyOS": [
+   "prior"
+  ],
+  "KaiOS": [
+   "prior"
+  ],
+  "LineageOS": [
+   "prior"
+  ],
+  "Maemo": [
+   "prior"
+  ],
+  "MeeGo": [
+   "prior"
+  ],
+  "Palm OS": [
+   "prior"
+  ],
+  "Replicant": [
+   "prior"
+  ],
+  "Sailfish OS": [
+   "prior"
+  ],
+  "Symbian": [
+   "prior"
+  ],
+  "Tizen": [
+   "prior"
+  ],
+  "Ubuntu Touch": [
+   "prior"
+  ],
+  "Windows Mobile": [
+   "prior"
+  ],
+  "Windows Phone": [
+   "prior"
+  ],
+  "iOS": [
+   "prior"
+  ],
+  "iPadOS": [
+   "prior"
+  ],
+  "iPhone OS": [
+   "prior"
+  ],
+  "webOS": [
+   "prior"
+  ],
+  "Android 14": [
+   "haiku"
+  ],
+  "ColorOS": [
+   "gemini"
+  ],
+  "EMUI": [
+   "haiku"
+  ],
+  "MIUI": [
+   "haiku",
+   "gemini"
+  ],
+  "Nokia S40": [
+   "haiku"
+  ],
+  "One UI": [
+   "gemini"
+  ],
+  "OxygenOS": [
+   "gemini"
+  ],
+  "Pixel OS": [
+   "haiku"
+  ],
+  "Samsung One UI": [
+   "haiku"
+  ],
+  "Wear OS": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Android 14",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Android",
+   "jev": 1.65,
+   "cost": 1,
+   "form_of": "Android"
+  },
+  {
+   "guess": "ColorOS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Launchers and custom skins",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "EMUI",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Launchers and custom skins",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "MIUI",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Launchers and custom skins",
+   "jev": 0.17,
+   "cost": 2
+  },
+  {
+   "guess": "Nokia S40",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Series 40 (Nokia's feature-phone platform)",
+   "jev": 1.12,
+   "cost": 1,
+   "form_of": "Series 40"
+  },
+  {
+   "guess": "One UI",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Launchers and custom skins",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "OxygenOS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Launchers and custom skins",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "Pixel OS",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Forks and successors named as their own OS",
+   "jev": 0.7,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Launchers and custom skins"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Samsung One UI",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Launchers and custom skins",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "Wear OS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Wearable OSes",
+   "jev": 0.06,
+   "cost": 1
+  }
+ ]
+}

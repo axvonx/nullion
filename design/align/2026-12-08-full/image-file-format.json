@@ -1,0 +1,290 @@
+{
+ "id": "image-file-format",
+ "prompt": "Name an image file format",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "AI": "accepted:AI",
+  "AVIF": "accepted:AVIF",
+  "BMP": "accepted:BMP",
+  "CR2": "accepted:CR2",
+  "DNG": "accepted:DNG",
+  "EPS": "accepted:EPS",
+  "GIF": "accepted:GIF",
+  "HEIC": "accepted:HEIC",
+  "ICO": "accepted:ICO",
+  "JPEG": "accepted:JPEG",
+  "JPG": "accepted:JPEG",
+  "JXL": "accepted:JPEG XL",
+  "NEF": "accepted:NEF",
+  "PBM": "accepted:PBM",
+  "PCX": "accepted:PCX",
+  "PNG": "accepted:PNG",
+  "PPM": "accepted:PPM",
+  "PSD": "accepted:PSD",
+  "SVG": "accepted:SVG",
+  "TIF": "accepted:TIFF",
+  "TIFF": "accepted:TIFF",
+  "WEBP": "accepted:WebP",
+  "XBM": "accepted:XBM",
+  "bitmap": "accepted:BMP",
+  "jp2": "accepted:JPEG 2000",
+  "tga": "accepted:TGA",
+  "xcf": "accepted:XCF"
+ },
+ "origin": {
+  "AI": [
+   "prior"
+  ],
+  "AVIF": [
+   "prior"
+  ],
+  "BMP": [
+   "prior"
+  ],
+  "CR2": [
+   "prior"
+  ],
+  "DNG": [
+   "prior"
+  ],
+  "EPS": [
+   "prior"
+  ],
+  "GIF": [
+   "prior"
+  ],
+  "HEIC": [
+   "prior"
+  ],
+  "ICO": [
+   "prior"
+  ],
+  "JPEG": [
+   "prior"
+  ],
+  "JPG": [
+   "prior"
+  ],
+  "JXL": [
+   "prior"
+  ],
+  "NEF": [
+   "prior"
+  ],
+  "PBM": [
+   "prior"
+  ],
+  "PCX": [
+   "prior"
+  ],
+  "PNG": [
+   "prior"
+  ],
+  "PPM": [
+   "prior"
+  ],
+  "PSD": [
+   "prior"
+  ],
+  "SVG": [
+   "prior"
+  ],
+  "TIF": [
+   "prior"
+  ],
+  "TIFF": [
+   "prior"
+  ],
+  "WEBP": [
+   "prior"
+  ],
+  "XBM": [
+   "prior"
+  ],
+  "bitmap": [
+   "prior"
+  ],
+  "jp2": [
+   "prior"
+  ],
+  "tga": [
+   "prior"
+  ],
+  "xcf": [
+   "prior"
+  ],
+  "PDF": [
+   "haiku",
+   "gemini"
+  ],
+  "PNG image": [
+   "haiku"
+  ],
+  "PostScript": [
+   "obvious-rejected"
+  ],
+  "RAW": [
+   "haiku",
+   "gemini"
+  ],
+  "svgz": [
+   "haiku"
+  ],
+  "woff": [
+   "playtest"
+  ],
+  "yiff": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "PDF",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Page description and document formats (PDF, PostScript as a language)",
+   "jev": 0.28,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Page description and document formats (PDF, PostScript as a language)"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "PNG image",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The format's name or its standard abbreviation",
+   "jev": 1.92,
+   "cost": 1,
+   "form_of": "PNG"
+  },
+  {
+   "guess": "PostScript",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "PostScript as a language",
+   "jev": 0.95,
+   "cost": 0
+  },
+  {
+   "guess": "RAW",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Any raster or vector image format, current or historical",
+   "jev": 1.71,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Any raster or vector image format, current or historical"
+   ]
+  },
+  {
+   "guess": "svgz",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Compression algorithms and codecs on their own",
+   "jev": 1.85,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "The format's name or its standard abbreviation"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "woff",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "font and CAD exchange formats",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "yiff",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named file format that stores a single raster or vector picture",
+   "jev": 0.12,
+   "cost": 1
+  }
+ ]
+}

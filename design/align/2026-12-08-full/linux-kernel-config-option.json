@@ -1,0 +1,809 @@
+{
+ "id": "linux-kernel-config-option",
+ "prompt": "Name a Linux kernel config option",
+ "subtitle": "Name the feature, not the CONFIG_ symbol, menu, or setting",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "CONFIG_EXT4_FS": "accepted:ext4",
+  "CONFIG_MODULES": "accepted:CONFIG_MODULES",
+  "CONFIG_MODULES=y": "corrected:CONFIG_MODULES",
+  "CONFIG_PREEMPT_RT": "accepted:CONFIG_PREEMPT_RT",
+  "CONFIG_PRINTK": "accepted:CONFIG_PRINTK",
+  "CONFIG_SMP": "accepted:CONFIG_SMP",
+  "CONFIG_USB": "corrected:configfs"
+ },
+ "origin": {
+  "CONFIG_EXT4_FS": [
+   "prior"
+  ],
+  "CONFIG_MODULES": [
+   "prior"
+  ],
+  "CONFIG_MODULES=y": [
+   "prior"
+  ],
+  "CONFIG_PREEMPT_RT": [
+   "prior"
+  ],
+  "CONFIG_PRINTK": [
+   "prior"
+  ],
+  "CONFIG_SMP": [
+   "prior"
+  ],
+  "CONFIG_USB": [
+   "prior"
+  ],
+  "CONFIG_32BIT": [
+   "obvious-rejected"
+  ],
+  "CONFIG_ACPI": [
+   "haiku"
+  ],
+  "CONFIG_ARM64": [
+   "gemini"
+  ],
+  "CONFIG_AUDIT": [
+   "gemini"
+  ],
+  "CONFIG_BLK_DEV_NVME": [
+   "haiku"
+  ],
+  "CONFIG_BPF_SYSCALL": [
+   "gemini"
+  ],
+  "CONFIG_BTRFS_FS": [
+   "haiku",
+   "gemini"
+  ],
+  "CONFIG_CGROUPS": [
+   "gemini"
+  ],
+  "CONFIG_DEBUG_INFO": [
+   "haiku",
+   "gemini"
+  ],
+  "CONFIG_DEBUG_KERNEL": [
+   "haiku"
+  ],
+  "CONFIG_FTRACE": [
+   "haiku"
+  ],
+  "CONFIG_HZ_1000": [
+   "haiku",
+   "gemini"
+  ],
+  "CONFIG_INET": [
+   "gemini"
+  ],
+  "CONFIG_IPV6": [
+   "haiku"
+  ],
+  "CONFIG_KVM": [
+   "haiku",
+   "gemini"
+  ],
+  "CONFIG_LOCALVERSION": [
+   "haiku",
+   "gemini"
+  ],
+  "CONFIG_NAMESPACES": [
+   "gemini"
+  ],
+  "CONFIG_NET": [
+   "gemini"
+  ],
+  "CONFIG_NETFILTER": [
+   "haiku"
+  ],
+  "CONFIG_NUMA": [
+   "haiku"
+  ],
+  "CONFIG_PCI": [
+   "haiku"
+  ],
+  "CONFIG_PREEMPT": [
+   "haiku",
+   "gemini"
+  ],
+  "CONFIG_PROC_FS": [
+   "gemini"
+  ],
+  "CONFIG_SECCOMP": [
+   "gemini"
+  ],
+  "CONFIG_SECURITY": [
+   "gemini"
+  ],
+  "CONFIG_SECURITY_SELINUX": [
+   "haiku"
+  ],
+  "CONFIG_SOUND": [
+   "haiku"
+  ],
+  "CONFIG_SWAP": [
+   "haiku",
+   "gemini"
+  ],
+  "CONFIG_SYSFS": [
+   "gemini"
+  ],
+  "CONFIG_TMPFS": [
+   "gemini"
+  ],
+  "CONFIG_VIRTUALIZATION": [
+   "gemini"
+  ],
+  "CONFIG_X86_64": [
+   "haiku",
+   "gemini"
+  ],
+  "make menuconfig": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "CONFIG_32BIT",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Build options that aren't features",
+   "jev": 0.05,
+   "cost": 0
+  },
+  {
+   "guess": "CONFIG_ACPI",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "ACPI",
+   "jev": 0.09,
+   "cost": 1,
+   "form_of": "ACPI"
+  },
+  {
+   "guess": "CONFIG_ARM64",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Build options that aren't features",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "CONFIG_AUDIT",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A named feature, subsystem",
+   "jev": 0.1,
+   "cost": 1,
+   "form_of": "audit"
+  },
+  {
+   "guess": "CONFIG_BLK_DEV_NVME",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "individual device drivers",
+   "jev": 0.13,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "in",
+    "scores as KASLR"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "CONFIG_BPF_SYSCALL",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A named feature",
+   "jev": 0.07,
+   "cost": 1,
+   "form_of": "BPF"
+  },
+  {
+   "guess": "CONFIG_BTRFS_FS",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Btrfs",
+   "jev": 0.13,
+   "cost": 2,
+   "form_of": "Btrfs"
+  },
+  {
+   "guess": "CONFIG_CGROUPS",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "cgroups",
+   "jev": 0.08,
+   "cost": 1,
+   "form_of": "cgroups"
+  },
+  {
+   "guess": "CONFIG_DEBUG_INFO",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Build options that aren't features",
+   "jev": 0.08,
+   "cost": 2
+  },
+  {
+   "guess": "CONFIG_DEBUG_KERNEL",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Kconfig menu headings that group options",
+   "jev": 0.12,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Kconfig menu headings that group options"
+   ]
+  },
+  {
+   "guess": "CONFIG_FTRACE",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "ftrace",
+   "jev": 0.08,
+   "cost": 1,
+   "form_of": "ftrace"
+  },
+  {
+   "guess": "CONFIG_HZ_1000",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Config states and values",
+   "jev": 0.09,
+   "cost": 2
+  },
+  {
+   "guess": "CONFIG_INET",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "protocol stack",
+   "jev": 0.07,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "in",
+    "scores as KASLR"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "CONFIG_IPV6",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "IPv6",
+   "jev": 0.09,
+   "cost": 1,
+   "form_of": "IPv6"
+  },
+  {
+   "guess": "CONFIG_KVM",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A named feature, subsystem",
+   "jev": 0.08,
+   "cost": 2,
+   "form_of": "KVM"
+  },
+  {
+   "guess": "CONFIG_LOCALVERSION",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Config states and values",
+   "jev": 0.11,
+   "cost": 2
+  },
+  {
+   "guess": "CONFIG_NAMESPACES",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "namespaces",
+   "jev": 0.1,
+   "cost": 1,
+   "form_of": "Linux namespaces"
+  },
+  {
+   "guess": "CONFIG_NET",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Kconfig menu headings that group options",
+   "jev": 0.07,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Networking support"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "CONFIG_NETFILTER",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "netfilter",
+   "jev": 0.06,
+   "cost": 1,
+   "form_of": "Netfilter"
+  },
+  {
+   "guess": "CONFIG_NUMA",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "NUMA",
+   "jev": 0.13,
+   "cost": 1,
+   "form_of": "NUMA"
+  },
+  {
+   "guess": "CONFIG_PCI",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "subsystem",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "CONFIG_PREEMPT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "preemption models",
+   "jev": 0.14,
+   "cost": 2
+  },
+  {
+   "guess": "CONFIG_PROC_FS",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "/proc and /sys paths",
+   "jev": 0.12,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "in",
+    "each filesystem driver family is one option"
+   ],
+   "by": "sonnet",
+   "form_of": "procfs"
+  },
+  {
+   "guess": "CONFIG_SECCOMP",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "seccomp",
+   "jev": 0.08,
+   "cost": 1,
+   "form_of": "seccomp"
+  },
+  {
+   "guess": "CONFIG_SECURITY",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "security framework",
+   "jev": 0.08,
+   "cost": 1,
+   "form_of": "Linux Security Modules"
+  },
+  {
+   "guess": "CONFIG_SECURITY_SELINUX",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "SELinux",
+   "jev": 0.09,
+   "cost": 1,
+   "form_of": "SELinux"
+  },
+  {
+   "guess": "CONFIG_SOUND",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Kconfig menu headings that group options",
+   "jev": 0.07,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "in",
+    "subsystem or driver family"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "CONFIG_SWAP",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "swap",
+   "jev": 0.1,
+   "cost": 2,
+   "form_of": "swap"
+  },
+  {
+   "guess": "CONFIG_SYSFS",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "/proc and /sys paths",
+   "jev": 0.08,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "in",
+    "each filesystem driver family is one option"
+   ],
+   "by": "sonnet",
+   "form_of": "sysfs"
+  },
+  {
+   "guess": "CONFIG_TMPFS",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "filesystems",
+   "jev": 0.1,
+   "cost": 1,
+   "form_of": "tmpfs"
+  },
+  {
+   "guess": "CONFIG_VIRTUALIZATION",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Kconfig menu headings that group options",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "CONFIG_X86_64",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Build options that aren't features",
+   "jev": 0.12,
+   "cost": 2
+  },
+  {
+   "guess": "make menuconfig",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "make targets and tool names",
+   "jev": 0.03,
+   "cost": 1
+  }
+ ]
+}

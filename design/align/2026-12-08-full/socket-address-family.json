@@ -1,0 +1,273 @@
+{
+ "id": "socket-address-family",
+ "prompt": "Name a socket address family",
+ "subtitle": "An AF_ constant from the socket headers, not a socket type or protocol",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "AF_ALG": "accepted:AF_ALG",
+  "AF_APPLETALK": "accepted:AF_APPLETALK",
+  "AF_AX25": "accepted:AF_AX25",
+  "AF_BLUETOOTH": "accepted:AF_BLUETOOTH",
+  "AF_BRIDGE": "accepted:AF_BRIDGE",
+  "AF_CAN": "accepted:AF_CAN",
+  "AF_INET": "accepted:AF_INET",
+  "AF_INET6": "accepted:AF_INET6",
+  "AF_IPX": "accepted:AF_IPX",
+  "AF_IRDA": "accepted:AF_IRDA",
+  "AF_KEY": "accepted:AF_KEY",
+  "AF_LOCAL": "accepted:AF_UNIX",
+  "AF_NETLINK": "accepted:AF_NETLINK",
+  "AF_PACKET": "accepted:AF_PACKET",
+  "AF_ROUTE": "accepted:AF_ROUTE",
+  "AF_TIPC": "accepted:AF_TIPC",
+  "AF_UNIX": "accepted:AF_UNIX",
+  "AF_VSOCK": "accepted:AF_VSOCK",
+  "AF_X25": "accepted:AF_X25",
+  "AF_XDP": "accepted:AF_XDP",
+  "IPv4": "accepted:AF_INET",
+  "IPv6": "accepted:AF_INET6",
+  "PF_INET": "accepted:AF_INET",
+  "PF_INET6": "accepted:AF_INET6",
+  "PF_UNIX": "accepted:AF_UNIX",
+  "Unix domain": "accepted:AF_UNIX",
+  "inet": "accepted:AF_INET",
+  "inet6": "accepted:AF_INET6",
+  "unix": "accepted:AF_UNIX"
+ },
+ "origin": {
+  "AF_ALG": [
+   "prior"
+  ],
+  "AF_APPLETALK": [
+   "prior"
+  ],
+  "AF_AX25": [
+   "prior"
+  ],
+  "AF_BLUETOOTH": [
+   "prior"
+  ],
+  "AF_BRIDGE": [
+   "prior"
+  ],
+  "AF_CAN": [
+   "prior"
+  ],
+  "AF_INET": [
+   "prior"
+  ],
+  "AF_INET6": [
+   "prior"
+  ],
+  "AF_IPX": [
+   "prior"
+  ],
+  "AF_IRDA": [
+   "prior"
+  ],
+  "AF_KEY": [
+   "prior"
+  ],
+  "AF_LOCAL": [
+   "prior"
+  ],
+  "AF_NETLINK": [
+   "prior"
+  ],
+  "AF_PACKET": [
+   "prior"
+  ],
+  "AF_ROUTE": [
+   "prior"
+  ],
+  "AF_TIPC": [
+   "prior"
+  ],
+  "AF_UNIX": [
+   "prior"
+  ],
+  "AF_VSOCK": [
+   "prior"
+  ],
+  "AF_X25": [
+   "prior"
+  ],
+  "AF_XDP": [
+   "prior"
+  ],
+  "IPv4": [
+   "prior"
+  ],
+  "IPv6": [
+   "prior"
+  ],
+  "PF_INET": [
+   "prior"
+  ],
+  "PF_INET6": [
+   "prior"
+  ],
+  "PF_UNIX": [
+   "prior"
+  ],
+  "Unix domain": [
+   "prior"
+  ],
+  "inet": [
+   "prior"
+  ],
+  "inet6": [
+   "prior"
+  ],
+  "unix": [
+   "prior"
+  ],
+  "AF_INET6 (IPv6)": [
+   "haiku"
+  ],
+  "AF_UNSPEC": [
+   "gemini"
+  ],
+  "IP": [
+   "haiku"
+  ],
+  "TCP/IP": [
+   "haiku"
+  ],
+  "ipv4 socket": [
+   "haiku"
+  ],
+  "local": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "AF_INET6 (IPv6)",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "AF_INET6 (IPv6)",
+   "jev": 1.98,
+   "cost": 1,
+   "form_of": "AF_INET6"
+  },
+  {
+   "guess": "AF_UNSPEC",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sentinels that are not families: AF_UNSPEC",
+   "jev": 1.85,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Sentinels that are not families: AF_UNSPEC, AF_MAX"
+   ]
+  },
+  {
+   "guess": "IP",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic address words",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "TCP/IP",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "transport protocols: ... TCP",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "ipv4 socket",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "\"IPv4\" ... individual ... sockets",
+   "jev": 0.57,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "\"IPv4\" and \"IPv6\" for AF_INET and AF_INET6"
+   ]
+  },
+  {
+   "guess": "local",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "local: AF_UNIX (also AF_LOCAL)",
+   "jev": 0.98,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "AF_UNIX (also AF_LOCAL)"
+   ],
+   "by": "sonnet",
+   "form_of": "AF_UNIX"
+  }
+ ]
+}

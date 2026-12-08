@@ -1,0 +1,273 @@
+{
+ "id": "tcp-congestion-control-algorithm",
+ "prompt": "Name a TCP congestion control algorithm",
+ "subtitle": "Rules for the sender's window, not queue managers like CAKE",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "AIMD": "accepted:additive increase/multiplicative decrease",
+  "BBR": "accepted:BBR",
+  "BBRv2": "accepted:BBRv2",
+  "BBRv3": "accepted:BBRv3",
+  "BIC": "accepted:TCP BIC",
+  "CTCP": "accepted:Compound TCP",
+  "Compound TCP": "accepted:Compound TCP",
+  "Cubic": "accepted:CUBIC",
+  "DCTCP": "accepted:DCTCP",
+  "Fast TCP": "accepted:FAST TCP",
+  "H-TCP": "accepted:H-TCP",
+  "HTCP": "accepted:H-TCP",
+  "Hybla": "accepted:Hybla",
+  "Illinois": "accepted:Illinois",
+  "LEDBAT": "accepted:LEDBAT",
+  "NewReno": "accepted:NewReno",
+  "Prague": "accepted:TCP Prague",
+  "Reno": "accepted:Reno",
+  "Sprout": "accepted:Sprout",
+  "TCP BBR": "accepted:BBR",
+  "TCP Cubic": "accepted:CUBIC",
+  "TCP NewReno": "accepted:NewReno",
+  "TCP Tahoe": "accepted:TCP Tahoe",
+  "TCP Westwood": "accepted:TCP Westwood",
+  "Tahoe": "accepted:TCP Tahoe",
+  "Vegas": "accepted:TCP Vegas",
+  "Veno": "accepted:Veno",
+  "Westwood": "accepted:TCP Westwood",
+  "Westwood+": "accepted:TCP Westwood+",
+  "Yeah": "accepted:YeAH"
+ },
+ "origin": {
+  "AIMD": [
+   "prior"
+  ],
+  "BBR": [
+   "prior"
+  ],
+  "BBRv2": [
+   "prior"
+  ],
+  "BBRv3": [
+   "prior"
+  ],
+  "BIC": [
+   "prior"
+  ],
+  "CTCP": [
+   "prior"
+  ],
+  "Compound TCP": [
+   "prior"
+  ],
+  "Cubic": [
+   "prior"
+  ],
+  "DCTCP": [
+   "prior"
+  ],
+  "Fast TCP": [
+   "prior"
+  ],
+  "H-TCP": [
+   "prior"
+  ],
+  "HTCP": [
+   "prior"
+  ],
+  "Hybla": [
+   "prior"
+  ],
+  "Illinois": [
+   "prior"
+  ],
+  "LEDBAT": [
+   "prior"
+  ],
+  "NewReno": [
+   "prior"
+  ],
+  "Prague": [
+   "prior"
+  ],
+  "Reno": [
+   "prior"
+  ],
+  "Sprout": [
+   "prior"
+  ],
+  "TCP BBR": [
+   "prior"
+  ],
+  "TCP Cubic": [
+   "prior"
+  ],
+  "TCP NewReno": [
+   "prior"
+  ],
+  "TCP Tahoe": [
+   "prior"
+  ],
+  "TCP Westwood": [
+   "prior"
+  ],
+  "Tahoe": [
+   "prior"
+  ],
+  "Vegas": [
+   "prior"
+  ],
+  "Veno": [
+   "prior"
+  ],
+  "Westwood": [
+   "prior"
+  ],
+  "Westwood+": [
+   "prior"
+  ],
+  "Yeah": [
+   "prior"
+  ],
+  "Fast Retransmit/Fast Recovery": [
+   "obvious-rejected"
+  ],
+  "HighSpeed": [
+   "gemini"
+  ],
+  "Reno TCP": [
+   "haiku"
+  ],
+  "Scalable": [
+   "gemini"
+  ],
+  "TCP Congestion Control (RFC 5681)": [
+   "obvious-rejected"
+  ],
+  "Vegas TCP": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Fast Retransmit/Fast Recovery",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Loss detection and recovery mechanisms",
+   "jev": 1.69,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Loss detection and recovery mechanisms"
+   ]
+  },
+  {
+   "guess": "HighSpeed",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "HighSpeed TCP",
+   "jev": 1.79,
+   "cost": 1,
+   "form_of": "HighSpeed TCP"
+  },
+  {
+   "guess": "Reno TCP",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Reno",
+   "jev": 1.91,
+   "cost": 1,
+   "form_of": "Reno"
+  },
+  {
+   "guess": "Scalable",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Scalable TCP",
+   "jev": 1.4,
+   "cost": 1,
+   "form_of": "Scalable TCP"
+  },
+  {
+   "guess": "TCP Congestion Control (RFC 5681)",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Any algorithm named in an RFC",
+   "jev": 0.86,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "borderline",
+    "the RFC or the research-paper title"
+   ]
+  },
+  {
+   "guess": "Vegas TCP",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "TCP Vegas",
+   "jev": 1.94,
+   "cost": 1,
+   "form_of": "TCP Vegas"
+  }
+ ]
+}

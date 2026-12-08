@@ -1,0 +1,454 @@
+{
+ "id": "woman-in-computing",
+ "prompt": "Name a woman in computing",
+ "subtitle": "Real women classed in computing on Wikipedia, not just tech figures",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Ada Lovelace": "accepted:Ada Lovelace",
+  "Adele Goldberg": "accepted:Adele Goldberg",
+  "Anita Borg": "accepted:Anita Borg",
+  "Barbara Liskov": "accepted:Barbara Liskov",
+  "Betty Holberton": "accepted:Betty Holberton",
+  "Carol Shaw": "accepted:Carol Shaw",
+  "Dorothy Vaughan": "accepted:Dorothy Vaughan",
+  "Fei-Fei Li": "accepted:Fei-Fei Li",
+  "Frances Allen": "accepted:Frances Allen",
+  "Grace Hopper": "accepted:Grace Hopper",
+  "Ida Rhodes": "accepted:Ida Rhodes",
+  "Jean Bartik": "accepted:Jean Bartik",
+  "Joy Buolamwini": "accepted:Joy Buolamwini",
+  "Kathleen Booth": "accepted:Kathleen Booth",
+  "Lisa Su": "accepted:Lisa Su",
+  "Lois Haibt": "accepted:Lois Haibt",
+  "Lynn Conway": "accepted:Lynn Conway",
+  "Margaret Hamilton": "accepted:Margaret Hamilton",
+  "Marissa Mayer": "accepted:Marissa Mayer",
+  "Radia Perlman": "accepted:Radia Perlman",
+  "Shafi Goldwasser": "accepted:Shafi Goldwasser",
+  "Sister Mary Kenneth Keller": "accepted:Sister Mary Kenneth Keller",
+  "Sophie Wilson": "accepted:Sophie Wilson",
+  "Timnit Gebru": "accepted:Timnit Gebru"
+ },
+ "origin": {
+  "Ada Lovelace": [
+   "prior"
+  ],
+  "Adele Goldberg": [
+   "prior"
+  ],
+  "Anita Borg": [
+   "prior"
+  ],
+  "Barbara Liskov": [
+   "prior"
+  ],
+  "Betty Holberton": [
+   "prior"
+  ],
+  "Carol Shaw": [
+   "prior"
+  ],
+  "Dorothy Vaughan": [
+   "prior"
+  ],
+  "Fei-Fei Li": [
+   "prior"
+  ],
+  "Frances Allen": [
+   "prior"
+  ],
+  "Grace Hopper": [
+   "prior"
+  ],
+  "Ida Rhodes": [
+   "prior"
+  ],
+  "Jean Bartik": [
+   "prior"
+  ],
+  "Joy Buolamwini": [
+   "prior"
+  ],
+  "Kathleen Booth": [
+   "prior"
+  ],
+  "Lisa Su": [
+   "prior"
+  ],
+  "Lois Haibt": [
+   "prior"
+  ],
+  "Lynn Conway": [
+   "prior"
+  ],
+  "Margaret Hamilton": [
+   "prior"
+  ],
+  "Marissa Mayer": [
+   "prior"
+  ],
+  "Radia Perlman": [
+   "prior"
+  ],
+  "Shafi Goldwasser": [
+   "prior"
+  ],
+  "Sister Mary Kenneth Keller": [
+   "prior"
+  ],
+  "Sophie Wilson": [
+   "prior"
+  ],
+  "Timnit Gebru": [
+   "prior"
+  ],
+  "Ada": [
+   "haiku"
+  ],
+  "Edith Clarke": [
+   "haiku"
+  ],
+  "Ginni Rometty": [
+   "gemini"
+  ],
+  "Grace": [
+   "haiku"
+  ],
+  "Hedy Lamarr": [
+   "haiku",
+   "gemini"
+  ],
+  "Joan Clarke": [
+   "haiku"
+  ],
+  "Katherine Johnson": [
+   "haiku",
+   "gemini"
+  ],
+  "Mary Shelley": [
+   "haiku"
+  ],
+  "Meg Whitman": [
+   "gemini"
+  ],
+  "Roberta Williams": [
+   "gemini"
+  ],
+  "Sheryl Sandberg": [
+   "gemini"
+  ],
+  "Susan Kare": [
+   "haiku"
+  ],
+  "Susan Wojcicki": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Ada",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Languages, software, protocols, or hardware named after a woman, such as Ada",
+   "jev": 1.5,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Languages, software, protocols, or hardware named after a woman, such as Ada, the Ada language"
+   ]
+  },
+  {
+   "guess": "Edith Clarke",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Women whose Wikipedia article classifies them outside computing",
+   "jev": 1.24,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Wikipedia article classifies them as a computer scientist, programmer, engineer, mathematician working in computing"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Ginni Rometty",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Women whose Wikipedia article classifies them outside computing",
+   "jev": 0.71,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Her article must place her in computing, software, or computer science through what she did"
+   ]
+  },
+  {
+   "guess": "Grace",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Languages, software, protocols, or hardware named after a woman",
+   "jev": 1.16,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "The person counts, not a language, system, award, conference, or organisation"
+   ]
+  },
+  {
+   "guess": "Hedy Lamarr",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Women whose Wikipedia article classifies them outside computing, such as Hedy Lamarr",
+   "jev": 1.19,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Women whose Wikipedia article classifies them outside computing, such as Hedy Lamarr (actress and inventor)"
+   ]
+  },
+  {
+   "guess": "Joan Clarke",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "mathematician working in computing",
+   "jev": 1.62,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Women notable for work in computing whose article's lead also mentions another field"
+   ]
+  },
+  {
+   "guess": "Katherine Johnson",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Women whose Wikipedia article classifies them outside computing",
+   "jev": 1.26,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "mathematician working in computing, or similar computing role"
+   ]
+  },
+  {
+   "guess": "Mary Shelley",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Women whose Wikipedia article classifies them outside computing",
+   "jev": 1.16,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "A real woman notable in computing"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Meg Whitman",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Women whose Wikipedia article classifies them outside computing",
+   "jev": 0.82,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Her article must place her in computing, software, or computer science through what she did"
+   ]
+  },
+  {
+   "guess": "Roberta Williams",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "through what she did, such as designing",
+   "jev": 1.01,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "designing, programming, theorising, or engineering"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Sheryl Sandberg",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Women whose Wikipedia article classifies them outside computing",
+   "jev": 0.49,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Her article must place her in computing, software, or computer science through what she did"
+   ]
+  },
+  {
+   "guess": "Susan Kare",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "through what she did, such as designing",
+   "jev": 1.28,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Her article must place her in computing, software, or computer science through what she did"
+   ]
+  },
+  {
+   "guess": "Susan Wojcicki",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Women whose Wikipedia article classifies them outside computing",
+   "jev": 0.79,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Her article must place her in computing, software, or computer science through what she did"
+   ]
+  }
+ ]
+}

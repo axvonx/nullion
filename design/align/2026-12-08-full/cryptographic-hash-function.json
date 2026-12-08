@@ -1,0 +1,446 @@
+{
+ "id": "cryptographic-hash-function",
+ "prompt": "Name a cryptographic hash function",
+ "subtitle": "Not password hashes or non-crypto hashes; broken ones count",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "BLAKE2": "accepted:BLAKE2b",
+  "BLAKE3": "accepted:BLAKE3",
+  "GOST": "accepted:GOST R 34.11-94",
+  "Keccak": "accepted:SHA-3",
+  "MD4": "accepted:MD4",
+  "MD5": "accepted:MD5",
+  "RIPEMD-160": "accepted:RIPEMD-160",
+  "SHA": "accepted:Secure Hash Algorithms",
+  "SHA-1": "accepted:SHA-1",
+  "SHA-2": "accepted:SHA-2",
+  "SHA-224": "accepted:SHA-224",
+  "SHA-256": "accepted:SHA-256",
+  "SHA-3": "accepted:SHA-3",
+  "SHA-384": "accepted:SHA-384",
+  "SHA-512": "accepted:SHA-512",
+  "SHA256": "accepted:SHA-256",
+  "SM3": "accepted:SM3",
+  "Skein": "accepted:Skein",
+  "Tiger": "accepted:Tiger",
+  "Whirlpool": "accepted:Whirlpool"
+ },
+ "origin": {
+  "BLAKE2": [
+   "prior"
+  ],
+  "BLAKE3": [
+   "prior"
+  ],
+  "GOST": [
+   "prior"
+  ],
+  "Keccak": [
+   "prior"
+  ],
+  "MD4": [
+   "prior"
+  ],
+  "MD5": [
+   "prior"
+  ],
+  "RIPEMD-160": [
+   "prior"
+  ],
+  "SHA": [
+   "prior"
+  ],
+  "SHA-1": [
+   "prior"
+  ],
+  "SHA-2": [
+   "prior"
+  ],
+  "SHA-224": [
+   "prior"
+  ],
+  "SHA-256": [
+   "prior"
+  ],
+  "SHA-3": [
+   "prior"
+  ],
+  "SHA-384": [
+   "prior"
+  ],
+  "SHA-512": [
+   "prior"
+  ],
+  "SHA256": [
+   "prior"
+  ],
+  "SM3": [
+   "prior"
+  ],
+  "Skein": [
+   "prior"
+  ],
+  "Tiger": [
+   "prior"
+  ],
+  "Whirlpool": [
+   "prior"
+  ],
+  "Argon2": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "CRC32": [
+   "haiku"
+  ],
+  "HMAC": [
+   "haiku"
+  ],
+  "MurmurHash": [
+   "gemini"
+  ],
+  "PBKDF2": [
+   "haiku",
+   "gemini"
+  ],
+  "Poly1305": [
+   "haiku"
+  ],
+  "SipHash": [
+   "gemini",
+   "playtest"
+  ],
+  "Tiger2": [
+   "gemini"
+  ],
+  "ahahs": [
+   "playtest"
+  ],
+  "bcrypt": [
+   "haiku",
+   "gemini"
+  ],
+  "md5sum": [
+   "haiku"
+  ],
+  "murmur": [
+   "playtest"
+  ],
+  "scrypt": [
+   "haiku",
+   "gemini"
+  ],
+  "sha256sum": [
+   "haiku"
+  ],
+  "xxHash": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Argon2",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Password hashing and key derivation: bcrypt, scrypt, Argon2, PBKDF2",
+   "jev": 0.17,
+   "cost": 2
+  },
+  {
+   "guess": "CRC32",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-cryptographic hashes: CRC32",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "HMAC",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Keyed constructions and MACs: HMAC",
+   "jev": 0.19,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Keyed constructions and MACs: HMAC"
+   ]
+  },
+  {
+   "guess": "MurmurHash",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-cryptographic hashes: CRC32, Adler-32, FNV, MurmurHash",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "PBKDF2",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Password hashing and key derivation: bcrypt, scrypt, Argon2, PBKDF2",
+   "jev": 0.07,
+   "cost": 2
+  },
+  {
+   "guess": "Poly1305",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Keyed constructions and MACs: HMAC, KMAC, Poly1305, SipHash",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "SipHash",
+   "from": [
+    "gemini",
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Keyed constructions and MACs: HMAC, KMAC, Poly1305, SipHash",
+   "jev": 0.96,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Keyed constructions and MACs: HMAC, KMAC, Poly1305, SipHash"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Tiger2",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Designs with a published specification or paper",
+   "jev": 1.83,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Tiger"
+   ]
+  },
+  {
+   "guess": "ahahs",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named fixed-output function",
+   "jev": 0.45,
+   "cost": 1
+  },
+  {
+   "guess": "bcrypt",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Password hashing and key derivation: bcrypt",
+   "jev": 0.1,
+   "cost": 2
+  },
+  {
+   "guess": "md5sum",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tools, library calls and commands",
+   "jev": 1.16,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Tools, library calls and commands"
+   ]
+  },
+  {
+   "guess": "murmur",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-cryptographic hashes: CRC32, Adler-32, FNV, MurmurHash",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "scrypt",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Password hashing and key derivation: bcrypt, scrypt, Argon2, PBKDF2",
+   "jev": 0.22,
+   "cost": 2
+  },
+  {
+   "guess": "sha256sum",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tools, library calls and commands: sha256sum",
+   "jev": 1.06,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Tools, library calls and commands: sha256sum"
+   ]
+  },
+  {
+   "guess": "xxHash",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-cryptographic hashes: CRC32, Adler-32, FNV, MurmurHash, xxHash, CityHash",
+   "jev": 0.05,
+   "cost": 1
+  }
+ ]
+}

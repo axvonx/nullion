@@ -1,0 +1,296 @@
+{
+ "id": "character-encoding",
+ "prompt": "Name a character encoding",
+ "subtitle": "Text-to-bytes mapping; not Base64 or other armoring schemes",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "ASCII": "accepted:ASCII",
+  "Base64": "accepted:Base64",
+  "Baudot": "accepted:Baudot code",
+  "Big5": "accepted:Big5",
+  "CP1252": "accepted:Windows-1252",
+  "CP437": "accepted:CP437",
+  "Code page 437": "accepted:CP437",
+  "EBCDIC": "accepted:EBCDIC",
+  "EUC-JP": "accepted:EUC-JP",
+  "GB18030": "accepted:GB 18030",
+  "GB2312": "accepted:EUC-CN",
+  "GBK": "accepted:GBK",
+  "ISO 8859-1": "accepted:ISO 8859-1",
+  "ISO-8859-1": "accepted:ISO 8859-1",
+  "KOI8-R": "accepted:KOI8-R",
+  "Latin-1": "accepted:ISO 8859-1",
+  "MacRoman": "accepted:Mac OS Roman",
+  "Morse code": "accepted:Morse code",
+  "SJIS": "accepted:Shift JIS",
+  "Shift JIS": "accepted:Shift JIS",
+  "Shift-JIS": "accepted:Shift JIS",
+  "UCS-2": "accepted:UCS-2",
+  "UTF-16": "accepted:UTF-16",
+  "UTF-32": "accepted:UTF-32",
+  "UTF-8": "accepted:UTF-8",
+  "UTF8": "accepted:UTF-8",
+  "Unicode": "accepted:Unicode",
+  "Windows-1252": "accepted:Windows-1252",
+  "utf-16le": "accepted:UTF-16LE"
+ },
+ "origin": {
+  "ASCII": [
+   "prior"
+  ],
+  "Base64": [
+   "prior"
+  ],
+  "Baudot": [
+   "prior"
+  ],
+  "Big5": [
+   "prior"
+  ],
+  "CP1252": [
+   "prior"
+  ],
+  "CP437": [
+   "prior"
+  ],
+  "Code page 437": [
+   "prior"
+  ],
+  "EBCDIC": [
+   "prior"
+  ],
+  "EUC-JP": [
+   "prior"
+  ],
+  "GB18030": [
+   "prior"
+  ],
+  "GB2312": [
+   "prior"
+  ],
+  "GBK": [
+   "prior"
+  ],
+  "ISO 8859-1": [
+   "prior"
+  ],
+  "ISO-8859-1": [
+   "prior"
+  ],
+  "KOI8-R": [
+   "prior"
+  ],
+  "Latin-1": [
+   "prior"
+  ],
+  "MacRoman": [
+   "prior"
+  ],
+  "Morse code": [
+   "prior"
+  ],
+  "SJIS": [
+   "prior"
+  ],
+  "Shift JIS": [
+   "prior"
+  ],
+  "Shift-JIS": [
+   "prior"
+  ],
+  "UCS-2": [
+   "prior"
+  ],
+  "UTF-16": [
+   "prior"
+  ],
+  "UTF-32": [
+   "prior"
+  ],
+  "UTF-8": [
+   "prior"
+  ],
+  "UTF8": [
+   "prior"
+  ],
+  "Unicode": [
+   "prior"
+  ],
+  "Windows-1252": [
+   "prior"
+  ],
+  "utf-16le": [
+   "prior"
+  ],
+  "ANSI": [
+   "haiku",
+   "gemini"
+  ],
+  "ASCII art": [
+   "haiku"
+  ],
+  "Binary": [
+   "gemini"
+  ],
+  "Braille": [
+   "gemini"
+  ],
+  "Hex": [
+   "haiku",
+   "gemini"
+  ],
+  "index-windows-1252.txt": [
+   "obvious-rejected"
+  ],
+  "utf-64": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ANSI",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a character encoding by its standard name, IANA charset name or common name",
+   "jev": 1.44,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Character-set registries and standards bodies by themselves"
+   ]
+  },
+  {
+   "guess": "ASCII art",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named scheme that maps characters to numbers or byte sequences",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Binary",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named scheme that maps characters to numbers or byte sequences",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "Braille",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Individual code points, characters and blocks",
+   "jev": 0.9,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "telegraph or punched-card codes"
+   ]
+  },
+  {
+   "guess": "Hex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Binary-to-text schemes not about character data",
+   "jev": 0.25,
+   "cost": 2
+  },
+  {
+   "guess": "index-windows-1252.txt",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "name the encoding, not the registry",
+   "jev": 0.92,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "name the encoding, not the function"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "utf-64",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Unicode and ISO 10646 forms",
+   "jev": 1.36,
+   "cost": 1
+  }
+ ]
+}

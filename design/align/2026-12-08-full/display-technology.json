@@ -1,0 +1,508 @@
+{
+ "id": "display-technology",
+ "prompt": "Name a display technology",
+ "subtitle": "How the image is made, not resolution, size or connector",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "AMOLED": "accepted:OLED",
+  "CRT": "accepted:cathode ray tube",
+  "DLP": "accepted:Digital light processing",
+  "E-ink": "accepted:E Ink",
+  "IPS": "accepted:in-plane switching",
+  "LCD": "accepted:liquid-crystal display",
+  "LCoS": "accepted:liquid crystal on silicon",
+  "LED": "accepted:LED",
+  "MicroLED": "accepted:MicroLED",
+  "Mini LED": "accepted:Mini-LED",
+  "Mini-LED": "accepted:Mini-LED",
+  "Nixie tube": "accepted:Nixie tube",
+  "OLED": "accepted:OLED",
+  "Plasma": "accepted:plasma display",
+  "QD-OLED": "accepted:QD-OLED",
+  "QLED": "accepted:QLED",
+  "TFT": "accepted:TFT LCD",
+  "TN": "accepted:twisted nematic field effect",
+  "VA": "accepted:VA",
+  "VFD": "accepted:vacuum fluorescent display",
+  "e-paper": "accepted:E Ink",
+  "holographic display": "accepted:holographic display"
+ },
+ "origin": {
+  "AMOLED": [
+   "prior"
+  ],
+  "CRT": [
+   "prior"
+  ],
+  "DLP": [
+   "prior"
+  ],
+  "E-ink": [
+   "prior"
+  ],
+  "IPS": [
+   "prior"
+  ],
+  "LCD": [
+   "prior"
+  ],
+  "LCoS": [
+   "prior"
+  ],
+  "LED": [
+   "prior"
+  ],
+  "MicroLED": [
+   "prior"
+  ],
+  "Mini LED": [
+   "prior"
+  ],
+  "Mini-LED": [
+   "prior"
+  ],
+  "Nixie tube": [
+   "prior"
+  ],
+  "OLED": [
+   "prior"
+  ],
+  "Plasma": [
+   "prior"
+  ],
+  "QD-OLED": [
+   "prior"
+  ],
+  "QLED": [
+   "prior"
+  ],
+  "TFT": [
+   "prior"
+  ],
+  "TN": [
+   "prior"
+  ],
+  "VA": [
+   "prior"
+  ],
+  "VFD": [
+   "prior"
+  ],
+  "e-paper": [
+   "prior"
+  ],
+  "holographic display": [
+   "prior"
+  ],
+  "4K": [
+   "haiku"
+  ],
+  "7-segment display": [
+   "haiku",
+   "gemini"
+  ],
+  "DVI": [
+   "haiku"
+  ],
+  "DisplayPort": [
+   "haiku"
+  ],
+  "HDMI": [
+   "haiku"
+  ],
+  "HDR": [
+   "haiku"
+  ],
+  "HUD": [
+   "gemini"
+  ],
+  "Monitor": [
+   "haiku"
+  ],
+  "Projector": [
+   "haiku"
+  ],
+  "Resistive touchscreen": [
+   "haiku"
+  ],
+  "Retina": [
+   "haiku",
+   "gemini"
+  ],
+  "TN panel": [
+   "haiku"
+  ],
+  "Thin-film transistor": [
+   "obvious-rejected"
+  ],
+  "Touchscreen": [
+   "haiku"
+  ],
+  "VA panel": [
+   "haiku"
+  ],
+  "VGA": [
+   "haiku"
+  ],
+  "Video projector": [
+   "obvious-rejected"
+  ],
+  "laser projector": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "4K",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Resolutions and pixel densities: 4K, 1080p",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "7-segment display",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Character-only displays such as Nixie, VFD and split-flap",
+   "jev": 1.82,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Character-only displays such as Nixie, VFD and split-flap"
+   ]
+  },
+  {
+   "guess": "DVI",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards: HDMI, DisplayPort, DVI",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "DisplayPort",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards: HDMI, DisplayPort, DVI",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "HDMI",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards: HDMI, DisplayPort, DVI",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "HDR",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sync, refresh and colour features: G-Sync, FreeSync, ProMotion, HDR10",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "HUD",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Finished products: monitors, TVs, projectors",
+   "jev": 1.21,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Finished products"
+   ]
+  },
+  {
+   "guess": "Monitor",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products: monitors, TVs, projectors",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "Projector",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products: monitors, TVs, projectors",
+   "jev": 1.51,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Finished products: monitors, TVs, projectors"
+   ]
+  },
+  {
+   "guess": "Resistive touchscreen",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Touch sensing: capacitive and resistive touchscreens are input technologies",
+   "jev": 0.29,
+   "cost": 1
+  },
+  {
+   "guess": "Retina",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Resolutions and pixel densities: 4K, 1080p, VGA resolution, Retina",
+   "jev": 0.38,
+   "cost": 2
+  },
+  {
+   "guess": "TN panel",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "transmissive liquid crystal: LCD, TN, IPS, VA, TFT-LCD",
+   "jev": 1.7,
+   "cost": 1
+  },
+  {
+   "guess": "Thin-film transistor",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "TFT-LCD",
+   "jev": 0.92,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "borderline",
+    "TFT-LCD"
+   ]
+  },
+  {
+   "guess": "Touchscreen",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Touch sensing: capacitive and resistive touchscreens are input technologies",
+   "jev": 0.59,
+   "cost": 1
+  },
+  {
+   "guess": "VA panel",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "transmissive liquid crystal: LCD, TN, IPS, VA, TFT-LCD",
+   "jev": 1.72,
+   "cost": 1
+  },
+  {
+   "guess": "VGA",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Connector and interface standards: HDMI, DisplayPort, DVI, VGA",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "Video projector",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products: monitors, TVs, projectors",
+   "jev": 1.55,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Finished products: monitors, TVs, projectors"
+   ]
+  },
+  {
+   "guess": "laser projector",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Finished products: monitors, TVs, projectors",
+   "jev": 1.64,
+   "cost": 1
+  }
+ ]
+}

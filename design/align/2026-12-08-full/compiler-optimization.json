@@ -1,0 +1,220 @@
+{
+ "id": "compiler-optimization",
+ "prompt": "Name a compiler optimization",
+ "subtitle": "Named transformations, not flags or levels like -O2",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Auto-vectorization": "accepted:loop vectorization",
+  "CSE": "accepted:common subexpression elimination",
+  "Common subexpression elimination": "accepted:common subexpression elimination",
+  "Constant folding": "accepted:constant folding",
+  "Constant propagation": "accepted:constant propagation",
+  "Copy propagation": "accepted:copy propagation",
+  "Dead code elimination": "accepted:dead code elimination",
+  "Dead store elimination": "accepted:dead store elimination",
+  "Escape analysis": "accepted:escape analysis",
+  "Function inlining": "accepted:inlining",
+  "Inlining": "accepted:inlining",
+  "LICM": "accepted:loop-invariant code motion",
+  "Loop fusion": "accepted:loop fusion",
+  "Loop invariant code motion": "accepted:loop-invariant code motion",
+  "Loop unrolling": "accepted:loop unrolling",
+  "Peephole optimization": "accepted:peephole optimization",
+  "Register allocation": "accepted:register allocation",
+  "Strength reduction": "accepted:strength reduction",
+  "TCO": "accepted:tail call optimization",
+  "Tail call optimization": "accepted:tail call optimization",
+  "Vectorization": "accepted:loop vectorization",
+  "bounds check elimination": "accepted:bounds check elimination",
+  "devirtualization": "accepted:whole-program devirtualization",
+  "instruction scheduling": "accepted:instruction scheduling",
+  "link time optimization": "accepted:link-time optimization",
+  "lto": "accepted:link-time optimization",
+  "pgo": "accepted:profile-guided optimization",
+  "profile guided optimization": "accepted:profile-guided optimization"
+ },
+ "origin": {
+  "Auto-vectorization": [
+   "prior"
+  ],
+  "CSE": [
+   "prior"
+  ],
+  "Common subexpression elimination": [
+   "prior"
+  ],
+  "Constant folding": [
+   "prior"
+  ],
+  "Constant propagation": [
+   "prior"
+  ],
+  "Copy propagation": [
+   "prior"
+  ],
+  "Dead code elimination": [
+   "prior"
+  ],
+  "Dead store elimination": [
+   "prior"
+  ],
+  "Escape analysis": [
+   "prior"
+  ],
+  "Function inlining": [
+   "prior"
+  ],
+  "Inlining": [
+   "prior"
+  ],
+  "LICM": [
+   "prior"
+  ],
+  "Loop fusion": [
+   "prior"
+  ],
+  "Loop invariant code motion": [
+   "prior"
+  ],
+  "Loop unrolling": [
+   "prior"
+  ],
+  "Peephole optimization": [
+   "prior"
+  ],
+  "Register allocation": [
+   "prior"
+  ],
+  "Strength reduction": [
+   "prior"
+  ],
+  "TCO": [
+   "prior"
+  ],
+  "Tail call optimization": [
+   "prior"
+  ],
+  "Vectorization": [
+   "prior"
+  ],
+  "bounds check elimination": [
+   "prior"
+  ],
+  "devirtualization": [
+   "prior"
+  ],
+  "instruction scheduling": [
+   "prior"
+  ],
+  "link time optimization": [
+   "prior"
+  ],
+  "lto": [
+   "prior"
+  ],
+  "pgo": [
+   "prior"
+  ],
+  "profile guided optimization": [
+   "prior"
+  ],
+  "Branch prediction": [
+   "haiku"
+  ],
+  "Inline caching": [
+   "haiku"
+  ],
+  "SIMD": [
+   "haiku"
+  ],
+  "Short circuit evaluation": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Branch prediction",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named code transformation that a compiler applies",
+   "jev": 0.71,
+   "cost": 1
+  },
+  {
+   "guess": "Inline caching",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Any named transformation in a compiler textbook, research paper",
+   "jev": 1.45,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Compilers, interpreters, JITs and garbage collectors as systems"
+   ]
+  },
+  {
+   "guess": "SIMD",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepted answers name the transformation itself",
+   "jev": 0.72,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Accepted answers name the transformation itself, not the tool, flag or pass"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Short circuit evaluation",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named code transformation that a compiler applies to improve",
+   "jev": 1.78,
+   "cost": 1
+  }
+ ]
+}

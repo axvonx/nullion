@@ -1,0 +1,201 @@
+{
+ "id": "computing-benchmark",
+ "prompt": "Name a computing benchmark",
+ "subtitle": "Benchmarks, load-testing tools and AI test sets all count",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "3DMark": "accepted:3DMark",
+  "AnTuTu": "accepted:AnTuTu",
+  "Cinebench": "accepted:Cinebench",
+  "CoreMark": "accepted:CoreMark",
+  "CrystalDiskMark": "accepted:CrystalDiskMark",
+  "Dhrystone": "accepted:Dhrystone",
+  "Geekbench": "accepted:Geekbench",
+  "HPL": "accepted:HPL",
+  "Heaven": "accepted:Unigine Heaven",
+  "Linpack": "accepted:LINPACK",
+  "MLPerf": "accepted:MLPerf",
+  "PCMark": "accepted:PCMark",
+  "PassMark": "accepted:PassMark",
+  "Phoronix": "accepted:Phoronix Test Suite",
+  "Prime95": "accepted:Prime95",
+  "SPEC": "accepted:SPEC CPU",
+  "SPEC CPU": "accepted:SPEC CPU",
+  "SPECfp": "accepted:SPEC CPU",
+  "SPECint": "accepted:SPEC CPU",
+  "SPECjbb": "accepted:SPECjbb",
+  "STREAM": "accepted:STREAM",
+  "Sysbench": "accepted:Sysbench",
+  "TPC-C": "accepted:TPC-C",
+  "TPC-H": "accepted:TPC-H",
+  "Unigine Heaven": "accepted:Unigine Heaven",
+  "UserBenchmark": "accepted:UserBenchmark",
+  "Whetstone": "accepted:Whetstone",
+  "YCSB": "accepted:YCSB",
+  "fio": "accepted:fio",
+  "iozone": "accepted:IOzone"
+ },
+ "origin": {
+  "3DMark": [
+   "prior"
+  ],
+  "AnTuTu": [
+   "prior"
+  ],
+  "Cinebench": [
+   "prior"
+  ],
+  "CoreMark": [
+   "prior"
+  ],
+  "CrystalDiskMark": [
+   "prior"
+  ],
+  "Dhrystone": [
+   "prior"
+  ],
+  "Geekbench": [
+   "prior"
+  ],
+  "HPL": [
+   "prior"
+  ],
+  "Heaven": [
+   "prior"
+  ],
+  "Linpack": [
+   "prior"
+  ],
+  "MLPerf": [
+   "prior"
+  ],
+  "PCMark": [
+   "prior"
+  ],
+  "PassMark": [
+   "prior"
+  ],
+  "Phoronix": [
+   "prior"
+  ],
+  "Prime95": [
+   "prior"
+  ],
+  "SPEC": [
+   "prior"
+  ],
+  "SPEC CPU": [
+   "prior"
+  ],
+  "SPECfp": [
+   "prior"
+  ],
+  "SPECint": [
+   "prior"
+  ],
+  "SPECjbb": [
+   "prior"
+  ],
+  "STREAM": [
+   "prior"
+  ],
+  "Sysbench": [
+   "prior"
+  ],
+  "TPC-C": [
+   "prior"
+  ],
+  "TPC-H": [
+   "prior"
+  ],
+  "Unigine Heaven": [
+   "prior"
+  ],
+  "UserBenchmark": [
+   "prior"
+  ],
+  "Whetstone": [
+   "prior"
+  ],
+  "YCSB": [
+   "prior"
+  ],
+  "fio": [
+   "prior"
+  ],
+  "iozone": [
+   "prior"
+  ],
+  "Crystal Mark": [
+   "haiku"
+  ],
+  "FurMark": [
+   "haiku"
+  ],
+  "Time Spy": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Crystal Mark",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named benchmark suites and programs",
+   "jev": 1.39,
+   "cost": 1
+  },
+  {
+   "guess": "FurMark",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named stress tests that are used as benchmarks",
+   "jev": 1.82,
+   "cost": 1
+  },
+  {
+   "guess": "Time Spy",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "not by one workload or one run inside it",
+   "jev": 1.98,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "not by one workload or one run inside it"
+   ]
+  }
+ ]
+}

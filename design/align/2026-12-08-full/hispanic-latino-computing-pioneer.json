@@ -1,0 +1,965 @@
+{
+ "id": "hispanic-latino-computing-pioneer",
+ "prompt": "Name a Hispanic or Latino computing pioneer",
+ "subtitle": "Spain-born people don't count unless Wikipedia lists them as Hispanic",
+ "has_spec": true,
+ "probes": 49,
+ "accepted": {
+  "Cesar Hidalgo": "accepted:César Hidalgo",
+  "Ellen Ochoa": "accepted:Ellen Ochoa",
+  "Hector Garcia-Molina": "accepted:Héctor García-Molina",
+  "Jaime Carbonell": "accepted:Jaime Carbonell",
+  "Luis von Ahn": "accepted:Luis von Ahn",
+  "Manuel Blum": "accepted:Manuel Blum",
+  "Miguel de Icaza": "accepted:Miguel de Icaza",
+  "Raul Rojas": "accepted:Raúl Rojas",
+  "Ricardo Baeza-Yates": "accepted:Ricardo Baeza-Yates",
+  "Richard Tapia": "corrected:Richard A. Tapia"
+ },
+ "origin": {
+  "Cesar Hidalgo": [
+   "prior"
+  ],
+  "Ellen Ochoa": [
+   "prior"
+  ],
+  "Hector Garcia-Molina": [
+   "prior"
+  ],
+  "Jaime Carbonell": [
+   "prior"
+  ],
+  "Luis von Ahn": [
+   "prior"
+  ],
+  "Manuel Blum": [
+   "prior"
+  ],
+  "Miguel de Icaza": [
+   "prior"
+  ],
+  "Raul Rojas": [
+   "prior"
+  ],
+  "Ricardo Baeza-Yates": [
+   "prior"
+  ],
+  "Richard Tapia": [
+   "prior"
+  ],
+  "Ada Lovelace": [
+   "haiku"
+  ],
+  "Alan Turing": [
+   "haiku"
+  ],
+  "Alejandro Jaimes": [
+   "gemini"
+  ],
+  "Barbara Liskov": [
+   "haiku"
+  ],
+  "Carlos Guestrin": [
+   "gemini"
+  ],
+  "Cristina Amon": [
+   "gemini"
+  ],
+  "Dennis Ritchie": [
+   "haiku"
+  ],
+  "Dorothy Vaughan": [
+   "haiku"
+  ],
+  "Evelyn Boyd Granville": [
+   "haiku"
+  ],
+  "Evelyn Miralles": [
+   "gemini"
+  ],
+  "Fernando Corbato": [
+   "gemini"
+  ],
+  "Frances Allen": [
+   "haiku"
+  ],
+  "Gilda Garreton": [
+   "gemini"
+  ],
+  "Gladys": [
+   "haiku"
+  ],
+  "Gladys West": [
+   "haiku"
+  ],
+  "Grace Hopper": [
+   "haiku"
+  ],
+  "Guillermo Gonzalez Camarena": [
+   "gemini"
+  ],
+  "Hopper": [
+   "haiku"
+  ],
+  "Jose Blakeley": [
+   "gemini"
+  ],
+  "Joseph Weizenbaum": [
+   "haiku"
+  ],
+  "Juan Antonio Pérez": [
+   "haiku"
+  ],
+  "Juan Gilbert": [
+   "gemini"
+  ],
+  "Katherine Johnson": [
+   "haiku"
+  ],
+  "Ken Thompson": [
+   "haiku"
+  ],
+  "Leonardo Torres Quevedo": [
+   "haiku",
+   "gemini"
+  ],
+  "Lovelace": [
+   "haiku"
+  ],
+  "Lydia Tapia": [
+   "gemini"
+  ],
+  "Lynn Conway": [
+   "haiku"
+  ],
+  "Margaret Hamilton": [
+   "haiku"
+  ],
+  "Mark Dean": [
+   "haiku"
+  ],
+  "Mary Jackson": [
+   "haiku"
+  ],
+  "Nat Friedman": [
+   "gemini"
+  ],
+  "Oscar Garcia": [
+   "gemini"
+  ],
+  "Patricia Ordonez": [
+   "gemini"
+  ],
+  "Radia": [
+   "haiku"
+  ],
+  "Radia Perlman": [
+   "haiku"
+  ],
+  "Ritchie": [
+   "haiku"
+  ],
+  "Santiago Ontanon": [
+   "gemini"
+  ],
+  "Torres Quevedo": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Ada Lovelace",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Alan Turing",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Alejandro Jaimes",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 1.16,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "whose Hispanic or Latino background Wikipedia records"
+   ]
+  },
+  {
+   "guess": "Barbara Liskov",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "Carlos Guestrin",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 1.15,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Latin American-born people working in the US or elsewhere"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Cristina Amon",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 1.27,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "notable in computing for theory, algorithms, software, systems, hardware, or engineering work that uses computers"
+   ]
+  },
+  {
+   "guess": "Dennis Ritchie",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Dorothy Vaughan",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Evelyn Boyd Granville",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.57,
+   "cost": 1
+  },
+  {
+   "guess": "Evelyn Miralles",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 1.27,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "whose Hispanic or Latino background Wikipedia records"
+   ]
+  },
+  {
+   "guess": "Fernando Corbato",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 1.28,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "as Wikipedia classifies them as Hispanic or Latino"
+   ]
+  },
+  {
+   "guess": "Frances Allen",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Gilda Garreton",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 0.77,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Latin American-born people working in the US or elsewhere"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Gladys",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A real person",
+   "jev": 0.76,
+   "cost": 1
+  },
+  {
+   "guess": "Gladys West",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "Grace Hopper",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "Guillermo Gonzalez Camarena",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "notable outside computing",
+   "jev": 1.27,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Hispanic or Latino people notable outside computing"
+   ]
+  },
+  {
+   "guess": "Hopper",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "Jose Blakeley",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 1.25,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "Latin American-born people working in the US or elsewhere"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Joseph Weizenbaum",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "Juan Antonio Pérez",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "People born in Spain who Wikipedia does not classify as Hispanic or Latino",
+   "jev": 0.18,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "A real person, as Wikipedia classifies them as Hispanic or Latino"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Juan Gilbert",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 1.55,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Non-Hispanic computing pioneers"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Katherine Johnson",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Ken Thompson",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "Leonardo Torres Quevedo",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "People born in Spain who Wikipedia does not classify as Hispanic or Latino",
+   "jev": 0.6,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "People born in Spain who Wikipedia does not classify as Hispanic or Latino"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Lovelace",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Lydia Tapia",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 1.37,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Hispanic or Latino people who did computing work, whether research, teaching, engineering, or software"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Lynn Conway",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "Margaret Hamilton",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Mark Dean",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.42,
+   "cost": 1
+  },
+  {
+   "guess": "Mary Jackson",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "Nat Friedman",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.87,
+   "cost": 1
+  },
+  {
+   "guess": "Oscar Garcia",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 0.37,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Latin American-born people working in the US or elsewhere"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Patricia Ordonez",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "whose Hispanic or Latino background Wikipedia records",
+   "jev": 0.73,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Hispanic or Latino people who did computing work, whether research, teaching, engineering, or software"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Radia",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 1.01,
+   "cost": 1
+  },
+  {
+   "guess": "Radia Perlman",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.42,
+   "cost": 1
+  },
+  {
+   "guess": "Ritchie",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-Hispanic computing pioneers",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Santiago Ontanon",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "People born in Spain who Wikipedia does not classify as Hispanic or Latino",
+   "jev": 0.62,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "People born in Spain who Wikipedia does not classify as Hispanic or Latino"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Torres Quevedo",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "People born in Spain who Wikipedia does not classify as Hispanic or Latino",
+   "jev": 0.33,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "People born in Spain who Wikipedia does not classify as Hispanic or Latino"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "id": "programming-paradigm",
+ "prompt": "Name a programming paradigm",
+ "subtitle": "Styles or models of computing, not languages, patterns or typing",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "AOP": "accepted:aspect-oriented programming",
+  "Array programming": "accepted:array programming",
+  "Array-oriented": "accepted:array programming",
+  "Aspect-oriented": "accepted:aspect-oriented programming",
+  "Concatenative": "accepted:concatenative",
+  "Constraint": "accepted:constraint programming",
+  "Constraint programming": "accepted:constraint programming",
+  "Dataflow": "accepted:dataflow programming",
+  "Declarative": "accepted:declarative programming",
+  "Differentiable programming": "accepted:differentiable programming",
+  "Event-driven": "accepted:event-driven programming",
+  "Functional": "accepted:functional programming",
+  "Functional programming": "accepted:functional programming",
+  "Functional-style": "accepted:functional programming",
+  "Generic programming": "accepted:generic programming",
+  "Imperative": "accepted:imperative programming",
+  "Literate programming": "accepted:literate programming",
+  "Logic": "accepted:logic programming",
+  "Logic programming": "accepted:logic programming",
+  "Message passing": "accepted:Message passing",
+  "Metaprogramming": "accepted:metaprogramming",
+  "OOP": "accepted:object-oriented programming",
+  "Object oriented programming": "accepted:object-oriented programming",
+  "Object-oriented": "accepted:object-oriented programming",
+  "Procedural": "accepted:procedural programming",
+  "Reactive": "accepted:reactive programming",
+  "Structured": "accepted:structured programming",
+  "Structured programming": "accepted:structured programming",
+  "Symbolic programming": "accepted:symbolic programming"
+ },
+ "origin": {
+  "AOP": [
+   "prior"
+  ],
+  "Array programming": [
+   "prior"
+  ],
+  "Array-oriented": [
+   "prior"
+  ],
+  "Aspect-oriented": [
+   "prior"
+  ],
+  "Concatenative": [
+   "prior"
+  ],
+  "Constraint": [
+   "prior"
+  ],
+  "Constraint programming": [
+   "prior"
+  ],
+  "Dataflow": [
+   "prior"
+  ],
+  "Declarative": [
+   "prior"
+  ],
+  "Differentiable programming": [
+   "prior"
+  ],
+  "Event-driven": [
+   "prior"
+  ],
+  "Functional": [
+   "prior"
+  ],
+  "Functional programming": [
+   "prior"
+  ],
+  "Functional-style": [
+   "prior"
+  ],
+  "Generic programming": [
+   "prior"
+  ],
+  "Imperative": [
+   "prior"
+  ],
+  "Literate programming": [
+   "prior"
+  ],
+  "Logic": [
+   "prior"
+  ],
+  "Logic programming": [
+   "prior"
+  ],
+  "Message passing": [
+   "prior"
+  ],
+  "Metaprogramming": [
+   "prior"
+  ],
+  "OOP": [
+   "prior"
+  ],
+  "Object oriented programming": [
+   "prior"
+  ],
+  "Object-oriented": [
+   "prior"
+  ],
+  "Procedural": [
+   "prior"
+  ],
+  "Reactive": [
+   "prior"
+  ],
+  "Structured": [
+   "prior"
+  ],
+  "Structured programming": [
+   "prior"
+  ],
+  "Symbolic programming": [
+   "prior"
+  ],
+  "Agent-oriented": [
+   "gemini"
+  ],
+  "Concurrent": [
+   "haiku",
+   "gemini"
+  ],
+  "Data-oriented": [
+   "gemini"
+  ],
+  "Generic": [
+   "haiku"
+  ],
+  "Immutable": [
+   "haiku"
+  ],
+  "Java-style OOP": [
+   "haiku"
+  ],
+  "Lisp": [
+   "obvious-rejected"
+  ],
+  "Literate": [
+   "haiku"
+  ],
+  "Parallel": [
+   "gemini"
+  ],
+  "Prolog": [
+   "obvious-rejected"
+  ],
+  "Pure functional": [
+   "haiku"
+  ],
+  "Stack-based": [
+   "haiku",
+   "gemini"
+  ],
+  "duck typing": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Agent-oriented",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "a named style or model of programming",
+   "jev": 1.81,
+   "cost": 1,
+   "form_of": "Agent-oriented programming"
+  },
+  {
+   "guess": "Concurrent",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "concurrent and message-passing",
+   "jev": 1.72,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "concurrent and message-passing"
+   ]
+  },
+  {
+   "guess": "Data-oriented",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "a named style or model of programming",
+   "jev": 1.47,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "style or model of programming"
+   ]
+  },
+  {
+   "guess": "Generic",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "generic programming (STL)",
+   "jev": 0.23,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "generic programming (STL)"
+   ],
+   "by": "sonnet",
+   "form_of": "generic programming"
+  },
+  {
+   "guess": "Immutable",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Language features and techniques",
+   "jev": 0.47,
+   "cost": 1
+  },
+  {
+   "guess": "Java-style OOP",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "class-based",
+   "jev": 1.03,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Languages by name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Lisp",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Languages by name (Python, Haskell)",
+   "jev": 0.22,
+   "cost": 0
+  },
+  {
+   "guess": "Literate",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a named style or model of programming",
+   "jev": 1.37,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "style or model of programming"
+   ]
+  },
+  {
+   "guess": "Parallel",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a named style or model of programming",
+   "jev": 1.7,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "style or model of computation"
+   ]
+  },
+  {
+   "guess": "Prolog",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Languages by name (Python, Haskell)",
+   "jev": 0.52,
+   "cost": 0
+  },
+  {
+   "guess": "Pure functional",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "functional: ML, Haskell, Scheme",
+   "jev": 1.77,
+   "cost": 1,
+   "form_of": "functional programming"
+  },
+  {
+   "guess": "Stack-based",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "array and stack-based",
+   "jev": 1.13,
+   "cost": 2
+  },
+  {
+   "guess": "duck typing",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Type systems (dependent types, gradual typing, linear types)",
+   "jev": 0.13,
+   "cost": 1
+  }
+ ]
+}

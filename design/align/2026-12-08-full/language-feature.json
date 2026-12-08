@@ -1,0 +1,636 @@
+{
+ "id": "language-feature",
+ "prompt": "Name a programming language feature",
+ "subtitle": "Language-level constructs, not everyday basics like if or for loops",
+ "has_spec": false,
+ "probes": 64,
+ "accepted": {
+  "Async/await": "accepted:async await",
+  "Dynamic typing": "accepted:dynamic typing",
+  "First-class functions": "accepted:first-class functions",
+  "Multiple inheritance": "accepted:multiple inheritance",
+  "async await": "accepted:async await",
+  "classes": "accepted:Class",
+  "closures": "accepted:closure",
+  "constructors": "accepted:Constructor",
+  "coroutines": "accepted:coroutine",
+  "decorators": "accepted:decorators",
+  "destructors": "accepted:destructor",
+  "destructuring": "accepted:destructuring",
+  "duck typing": "accepted:Duck typing",
+  "enums": "accepted:enum",
+  "exceptions": "accepted:exception handling",
+  "garbage collection": "accepted:garbage collection",
+  "generators": "accepted:generator",
+  "generics": "accepted:generics",
+  "higher order functions": "accepted:first-class functions",
+  "hoisting": "accepted:Hoisting",
+  "inheritance": "accepted:inheritance",
+  "interfaces": "accepted:interface",
+  "iterators": "accepted:iterator",
+  "lambda expressions": "accepted:lambda",
+  "lambdas": "accepted:lambda",
+  "list comprehensions": "accepted:list comprehension",
+  "macros": "accepted:preprocessor macro",
+  "modules": "accepted:modules",
+  "namespaces": "accepted:namespace",
+  "operator overloading": "accepted:operator overloading",
+  "pattern matching": "accepted:pattern matching",
+  "pointers": "accepted:pointers",
+  "polymorphism": "accepted:polymorphism",
+  "recursion": "accepted:Recursion",
+  "references": "accepted:Reference",
+  "reflection": "accepted:reflection",
+  "static typing": "accepted:static typing",
+  "switch statement": "accepted:switch statement",
+  "tail call optimization": "accepted:tail call optimization",
+  "templates": "accepted:Template",
+  "ternary operator": "accepted:ternary operator",
+  "threads": "accepted:multithreading",
+  "try catch": "accepted:exception handling",
+  "type inference": "accepted:type inference",
+  "yield": "accepted:generator"
+ },
+ "origin": {
+  "Async/await": [
+   "prior"
+  ],
+  "Dynamic typing": [
+   "prior"
+  ],
+  "First-class functions": [
+   "prior"
+  ],
+  "Multiple inheritance": [
+   "prior"
+  ],
+  "async await": [
+   "prior"
+  ],
+  "classes": [
+   "prior"
+  ],
+  "closures": [
+   "prior"
+  ],
+  "constructors": [
+   "prior"
+  ],
+  "coroutines": [
+   "prior"
+  ],
+  "decorators": [
+   "prior"
+  ],
+  "destructors": [
+   "prior"
+  ],
+  "destructuring": [
+   "prior"
+  ],
+  "duck typing": [
+   "prior"
+  ],
+  "enums": [
+   "prior"
+  ],
+  "exceptions": [
+   "prior"
+  ],
+  "garbage collection": [
+   "prior"
+  ],
+  "generators": [
+   "prior"
+  ],
+  "generics": [
+   "prior"
+  ],
+  "higher order functions": [
+   "prior"
+  ],
+  "hoisting": [
+   "prior"
+  ],
+  "inheritance": [
+   "prior"
+  ],
+  "interfaces": [
+   "prior"
+  ],
+  "iterators": [
+   "prior"
+  ],
+  "lambda expressions": [
+   "prior"
+  ],
+  "lambdas": [
+   "prior"
+  ],
+  "list comprehensions": [
+   "prior"
+  ],
+  "macros": [
+   "prior"
+  ],
+  "modules": [
+   "prior"
+  ],
+  "namespaces": [
+   "prior"
+  ],
+  "operator overloading": [
+   "prior"
+  ],
+  "pattern matching": [
+   "prior"
+  ],
+  "pointers": [
+   "prior"
+  ],
+  "polymorphism": [
+   "prior"
+  ],
+  "recursion": [
+   "prior"
+  ],
+  "references": [
+   "prior"
+  ],
+  "reflection": [
+   "prior"
+  ],
+  "static typing": [
+   "prior"
+  ],
+  "switch statement": [
+   "prior"
+  ],
+  "tail call optimization": [
+   "prior"
+  ],
+  "templates": [
+   "prior"
+  ],
+  "ternary operator": [
+   "prior"
+  ],
+  "threads": [
+   "prior"
+  ],
+  "try catch": [
+   "prior"
+  ],
+  "type inference": [
+   "prior"
+  ],
+  "yield": [
+   "prior"
+  ],
+  "Algebraic data types": [
+   "gemini"
+  ],
+  "Borrow checker": [
+   "gemini"
+  ],
+  "Extend": [
+   "obvious-rejected"
+  ],
+  "Immutability": [
+   "gemini"
+  ],
+  "Index notation": [
+   "obvious-rejected"
+  ],
+  "MMIO": [
+   "playtest"
+  ],
+  "OOP": [
+   "haiku"
+  ],
+  "closures capture": [
+   "haiku"
+  ],
+  "currying": [
+   "haiku"
+  ],
+  "dependency injection": [
+   "haiku"
+  ],
+  "event loop": [
+   "haiku"
+  ],
+  "for loop": [
+   "haiku"
+  ],
+  "getters and setters": [
+   "haiku"
+  ],
+  "memory management": [
+   "haiku"
+  ],
+  "monads": [
+   "haiku"
+  ],
+  "null safety": [
+   "haiku"
+  ],
+  "optional chaining": [
+   "haiku"
+  ],
+  "spread operator": [
+   "haiku"
+  ],
+  "while loop": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Algebraic data types",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Any named construct or capability",
+   "jev": 1.99,
+   "cost": 1
+  },
+  {
+   "guess": "Borrow checker",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named construct or capability of a programming language",
+   "jev": 1.55,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "named construct or capability of a programming language"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Extend",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "named construct",
+   "jev": 1.38,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Any named construct"
+   ]
+  },
+  {
+   "guess": "Immutability",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "capability of a programming language",
+   "jev": 1.77,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "named construct or capability"
+   ]
+  },
+  {
+   "guess": "Index notation",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "named construct",
+   "jev": 1.37,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "described in a language manual"
+   ]
+  },
+  {
+   "guess": "MMIO",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "of a programming language",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "OOP",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named construct or capability",
+   "jev": 1.1,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "named construct or capability of a programming language"
+   ]
+  },
+  {
+   "guess": "closures capture",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "capability of a programming language",
+   "jev": 1.78,
+   "cost": 1,
+   "form_of": "closure"
+  },
+  {
+   "guess": "currying",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "described in research paper",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "dependency injection",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named construct or capability of a programming language",
+   "jev": 0.63,
+   "cost": 1
+  },
+  {
+   "guess": "event loop",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "of a programming language",
+   "jev": 1.02,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "capability of a programming language"
+   ]
+  },
+  {
+   "guess": "for loop",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named construct",
+   "jev": 0.05,
+   "cost": 1,
+   "form_of": "Loop"
+  },
+  {
+   "guess": "getters and setters",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "capability of a programming language",
+   "jev": 1.59,
+   "cost": 1
+  },
+  {
+   "guess": "memory management",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named construct or capability",
+   "jev": 1.12,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "named construct or capability of a programming language"
+   ]
+  },
+  {
+   "guess": "monads",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "described in research paper",
+   "jev": 1.94,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "described in a language manual, specification, or research paper"
+   ]
+  },
+  {
+   "guess": "null safety",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "capability of a programming language",
+   "jev": 1.82,
+   "cost": 1
+  },
+  {
+   "guess": "optional chaining",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "described in a language manual",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "spread operator",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "described in a language manual",
+   "jev": 1.93,
+   "cost": 1
+  },
+  {
+   "guess": "while loop",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named construct",
+   "jev": 0.12,
+   "cost": 1,
+   "form_of": "Loop"
+  }
+ ]
+}

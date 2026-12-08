@@ -1,0 +1,297 @@
+{
+ "id": "search-engine",
+ "prompt": "Name a search engine",
+ "subtitle": "Public web search, not search software for developers",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "AltaVista": "accepted:AltaVista",
+  "Ask": "accepted:Ask Jeeves",
+  "Ask Jeeves": "accepted:Ask Jeeves",
+  "Ask.com": "accepted:Ask Jeeves",
+  "Baidu": "accepted:Baidu",
+  "Bing": "accepted:Bing",
+  "Brave Search": "accepted:Brave Search",
+  "DDG": "accepted:DuckDuckGo",
+  "Dogpile": "accepted:Dogpile",
+  "DuckDuckGo": "accepted:DuckDuckGo",
+  "Ecosia": "accepted:Ecosia",
+  "Excite": "accepted:Excite",
+  "Google": "accepted:Google",
+  "Google Search": "accepted:Google",
+  "Google.com": "accepted:Google",
+  "Hotbot": "accepted:HotBot",
+  "Kagi": "accepted:Kagi",
+  "Lycos": "accepted:Lycos",
+  "Perplexity": "accepted:Perplexity AI",
+  "Qwant": "accepted:Qwant",
+  "SearXNG": "accepted:SearXNG",
+  "Searx": "accepted:Searx",
+  "Startpage": "accepted:Startpage",
+  "WebCrawler": "accepted:WebCrawler",
+  "Yahoo": "accepted:Yahoo Search",
+  "Yandex": "accepted:Yandex"
+ },
+ "origin": {
+  "AltaVista": [
+   "prior"
+  ],
+  "Ask": [
+   "prior"
+  ],
+  "Ask Jeeves": [
+   "prior"
+  ],
+  "Ask.com": [
+   "prior"
+  ],
+  "Baidu": [
+   "prior"
+  ],
+  "Bing": [
+   "prior"
+  ],
+  "Brave Search": [
+   "prior"
+  ],
+  "DDG": [
+   "prior"
+  ],
+  "Dogpile": [
+   "prior"
+  ],
+  "DuckDuckGo": [
+   "prior"
+  ],
+  "Ecosia": [
+   "prior"
+  ],
+  "Excite": [
+   "prior"
+  ],
+  "Google": [
+   "prior"
+  ],
+  "Google Search": [
+   "prior"
+  ],
+  "Google.com": [
+   "prior"
+  ],
+  "Hotbot": [
+   "prior"
+  ],
+  "Kagi": [
+   "prior"
+  ],
+  "Lycos": [
+   "prior"
+  ],
+  "Perplexity": [
+   "prior"
+  ],
+  "Qwant": [
+   "prior"
+  ],
+  "SearXNG": [
+   "prior"
+  ],
+  "Searx": [
+   "prior"
+  ],
+  "Startpage": [
+   "prior"
+  ],
+  "WebCrawler": [
+   "prior"
+  ],
+  "Yahoo": [
+   "prior"
+  ],
+  "Yandex": [
+   "prior"
+  ],
+  "AOL": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Algolia": [
+   "gemini"
+  ],
+  "Elasticsearch": [
+   "gemini"
+  ],
+  "Lucene": [
+   "gemini"
+  ],
+  "Meilisearch": [
+   "gemini"
+  ],
+  "Solr": [
+   "gemini"
+  ],
+  "Typesense": [
+   "gemini"
+  ],
+  "WolframAlpha": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "AOL",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "known by its own name",
+   "jev": 0.88,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "known by its own name"
+   ]
+  },
+  {
+   "guess": "Algolia",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Search APIs and endpoints",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Elasticsearch",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Lucene",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Meilisearch",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "Solr",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Typesense",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Full-text search servers and libraries that power site or app search",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "WolframAlpha",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Answer and computation engines that do not search the web",
+   "jev": 0.83,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Answer and computation engines that do not search the web"
+   ]
+  }
+ ]
+}

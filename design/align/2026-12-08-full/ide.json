@@ -1,0 +1,373 @@
+{
+ "id": "ide",
+ "prompt": "Name an IDE",
+ "subtitle": "Not plain text editors or game engine editors",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Android Studio": "accepted:Android Studio",
+  "CLion": "accepted:CLion",
+  "Code::Blocks": "accepted:Code::Blocks",
+  "Cursor": "accepted:Cursor",
+  "Eclipse": "accepted:Eclipse",
+  "GoLand": "accepted:GoLand",
+  "IDEA": "accepted:IntelliJ IDEA",
+  "IntelliJ": "accepted:IntelliJ IDEA",
+  "IntelliJ IDEA": "accepted:IntelliJ IDEA",
+  "NetBeans": "accepted:NetBeans",
+  "PhpStorm": "accepted:PhpStorm",
+  "PyCharm": "accepted:PyCharm",
+  "Qt Creator": "accepted:Qt Creator",
+  "RStudio": "accepted:RStudio",
+  "Rider": "accepted:JetBrains Rider",
+  "RubyMine": "accepted:RubyMine",
+  "Spyder": "accepted:Spyder",
+  "VS Code": "accepted:Visual Studio Code",
+  "VSCode": "accepted:Visual Studio Code",
+  "Visual Studio": "accepted:Visual Studio",
+  "Visual Studio Code": "accepted:Visual Studio Code",
+  "WebStorm": "accepted:WebStorm",
+  "Xcode": "accepted:Xcode",
+  "Zed": "accepted:Zed"
+ },
+ "origin": {
+  "Android Studio": [
+   "prior"
+  ],
+  "CLion": [
+   "prior"
+  ],
+  "Code::Blocks": [
+   "prior"
+  ],
+  "Cursor": [
+   "prior"
+  ],
+  "Eclipse": [
+   "prior"
+  ],
+  "GoLand": [
+   "prior"
+  ],
+  "IDEA": [
+   "prior"
+  ],
+  "IntelliJ": [
+   "prior"
+  ],
+  "IntelliJ IDEA": [
+   "prior"
+  ],
+  "NetBeans": [
+   "prior"
+  ],
+  "PhpStorm": [
+   "prior"
+  ],
+  "PyCharm": [
+   "prior"
+  ],
+  "Qt Creator": [
+   "prior"
+  ],
+  "RStudio": [
+   "prior"
+  ],
+  "Rider": [
+   "prior"
+  ],
+  "RubyMine": [
+   "prior"
+  ],
+  "Spyder": [
+   "prior"
+  ],
+  "VS Code": [
+   "prior"
+  ],
+  "VSCode": [
+   "prior"
+  ],
+  "Visual Studio": [
+   "prior"
+  ],
+  "Visual Studio Code": [
+   "prior"
+  ],
+  "WebStorm": [
+   "prior"
+  ],
+  "Xcode": [
+   "prior"
+  ],
+  "Zed": [
+   "prior"
+  ],
+  "Atom": [
+   "haiku",
+   "gemini"
+  ],
+  "Code": [
+   "haiku"
+  ],
+  "Emacs": [
+   "haiku",
+   "gemini"
+  ],
+  "GNU Emacs": [
+   "obvious-rejected"
+  ],
+  "Neovim": [
+   "gemini"
+  ],
+  "Notepad++": [
+   "haiku"
+  ],
+  "Sublime": [
+   "haiku"
+  ],
+  "Sublime Text": [
+   "haiku",
+   "gemini"
+  ],
+  "VS": [
+   "haiku"
+  ],
+  "Vim": [
+   "haiku",
+   "gemini"
+  ],
+  "Visual Basic .NET": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Atom",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors",
+   "jev": 0.76,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Plain text editors, including vi, Vim, Emacs, Sublime Text"
+   ]
+  },
+  {
+   "guess": "Code",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Only named products count.",
+   "jev": 0.77,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "\"VS Code\" is an alias of Visual Studio Code"
+   ]
+  },
+  {
+   "guess": "Emacs",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Emacs is a near miss and needs an owner ruling.",
+   "jev": 0.57,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Emacs is a near miss and needs an owner ruling"
+   ]
+  },
+  {
+   "guess": "GNU Emacs",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Emacs is a near miss and needs an owner ruling.",
+   "jev": 0.51,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Emacs is a near miss and needs an owner ruling"
+   ]
+  },
+  {
+   "guess": "Neovim",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors, including vi, Vim",
+   "jev": 0.32,
+   "cost": 1
+  },
+  {
+   "guess": "Notepad++",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "Sublime",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sublime Text",
+   "jev": 0.5,
+   "cost": 1
+  },
+  {
+   "guess": "Sublime Text",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sublime Text",
+   "jev": 0.2,
+   "cost": 2
+  },
+  {
+   "guess": "VS",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Only named products count.",
+   "jev": 1.48,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "\"Visual Studio\" and \"Visual Studio Code\" are separate answers"
+   ]
+  },
+  {
+   "guess": "Vim",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain text editors, including vi, Vim",
+   "jev": 0.1,
+   "cost": 2
+  },
+  {
+   "guess": "Visual Basic .NET",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Only named products count.",
+   "jev": 0.94,
+   "cost": 0
+  }
+ ]
+}

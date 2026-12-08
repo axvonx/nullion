@@ -1,0 +1,393 @@
+{
+ "id": "defunct-computer-company",
+ "prompt": "Name a computer hardware company that no longer exists",
+ "subtitle": "Makers gone or absorbed; brands still sold today don't count",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "3dfx": "accepted:3dfx Interactive",
+  "Acorn": "accepted:Acorn Computers",
+  "Amstrad": "accepted:Amstrad",
+  "Atari": "accepted:Atari Corporation",
+  "Burroughs": "accepted:Burroughs Corporation",
+  "Commodore": "accepted:Commodore",
+  "Compaq": "accepted:Compaq",
+  "Control Data Corporation": "accepted:Control Data Corporation",
+  "Cray Research": "accepted:Cray",
+  "Cromemco": "accepted:Cromemco",
+  "DEC": "accepted:Digital Equipment Corporation",
+  "Data General": "accepted:Data General",
+  "Digital Equipment Corporation": "accepted:Digital Equipment Corporation",
+  "Hewlett-Packard": "accepted:Hewlett-Packard",
+  "Kaypro": "accepted:Kaypro",
+  "NeXT": "accepted:NeXT",
+  "Osborne": "accepted:Osborne Computer Corporation",
+  "Palm": "accepted:Palm",
+  "SGI": "accepted:Silicon Graphics",
+  "Silicon Graphics": "accepted:Silicon Graphics",
+  "Sinclair": "accepted:Sinclair Research",
+  "Sperry": "accepted:Sperry Corporation",
+  "Sun": "accepted:Sun Microsystems",
+  "Sun Microsystems": "accepted:Sun Microsystems",
+  "Tandem": "accepted:Tandem Computers",
+  "Tandy": "accepted:Tandy Corporation",
+  "Univac": "accepted:UNIVAC",
+  "Wang": "accepted:Wang Laboratories",
+  "Wang Laboratories": "accepted:Wang Laboratories"
+ },
+ "origin": {
+  "3dfx": [
+   "prior"
+  ],
+  "Acorn": [
+   "prior"
+  ],
+  "Amstrad": [
+   "prior"
+  ],
+  "Atari": [
+   "prior"
+  ],
+  "Burroughs": [
+   "prior"
+  ],
+  "Commodore": [
+   "prior"
+  ],
+  "Compaq": [
+   "prior"
+  ],
+  "Control Data Corporation": [
+   "prior"
+  ],
+  "Cray Research": [
+   "prior"
+  ],
+  "Cromemco": [
+   "prior"
+  ],
+  "DEC": [
+   "prior"
+  ],
+  "Data General": [
+   "prior"
+  ],
+  "Digital Equipment Corporation": [
+   "prior"
+  ],
+  "Hewlett-Packard": [
+   "prior"
+  ],
+  "Kaypro": [
+   "prior"
+  ],
+  "NeXT": [
+   "prior"
+  ],
+  "Osborne": [
+   "prior"
+  ],
+  "Palm": [
+   "prior"
+  ],
+  "SGI": [
+   "prior"
+  ],
+  "Silicon Graphics": [
+   "prior"
+  ],
+  "Sinclair": [
+   "prior"
+  ],
+  "Sperry": [
+   "prior"
+  ],
+  "Sun": [
+   "prior"
+  ],
+  "Sun Microsystems": [
+   "prior"
+  ],
+  "Tandem": [
+   "prior"
+  ],
+  "Tandy": [
+   "prior"
+  ],
+  "Univac": [
+   "prior"
+  ],
+  "Wang": [
+   "prior"
+  ],
+  "Wang Laboratories": [
+   "prior"
+  ],
+  "Amiga": [
+   "haiku"
+  ],
+  "Apple Lisa": [
+   "haiku"
+  ],
+  "Gateway": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Honeywell": [
+   "haiku"
+  ],
+  "IBM Personal Computer Company": [
+   "obvious-rejected"
+  ],
+  "Linksys": [
+   "obvious-rejected"
+  ],
+  "Packard Bell": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "RadioShack": [
+   "obvious-rejected"
+  ],
+  "Texas Instruments": [
+   "haiku"
+  ],
+  "Xerox": [
+   "haiku"
+  ],
+  "eMachines": [
+   "gemini",
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Amiga",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Amiga Corporation",
+   "jev": 0.6,
+   "cost": 1,
+   "form_of": "Amiga Corporation"
+  },
+  {
+   "guess": "Apple Lisa",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products, models and lines",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Gateway",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands a living owner still sells under",
+   "jev": 1.75,
+   "cost": 2
+  },
+  {
+   "guess": "Honeywell",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Companies still trading under their own name",
+   "jev": 0.3,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Companies still trading under their own name"
+   ]
+  },
+  {
+   "guess": "IBM Personal Computer Company",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a division or a former brand inside another firm",
+   "jev": 0.63,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Products, models and lines"
+   ]
+  },
+  {
+   "guess": "Linksys",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands a living owner still sells under",
+   "jev": 0.41,
+   "cost": 0
+  },
+  {
+   "guess": "Packard Bell",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands a living owner still sells under",
+   "jev": 1.07,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "out",
+    "Brands a living owner still sells under"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "RadioShack",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Retailers and resellers that sold hardware without making it",
+   "jev": 1.14,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Retailers and resellers that sold hardware without making it"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Texas Instruments",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Companies still trading under their own name",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Xerox",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Companies still trading under their own name",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "eMachines",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Brands a living owner still sells under",
+   "jev": 1.61,
+   "cost": 1
+  }
+ ]
+}

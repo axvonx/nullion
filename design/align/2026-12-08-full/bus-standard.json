@@ -1,0 +1,286 @@
+{
+ "id": "bus-standard",
+ "prompt": "Name a computer bus or peripheral interface standard",
+ "subtitle": "Internal buses and external ports, old or new",
+ "has_spec": false,
+ "probes": 41,
+ "accepted": {
+  "AGP": "accepted:AGP",
+  "ATA": "accepted:ATA",
+  "CAN bus": "accepted:CAN bus",
+  "Centronics": "accepted:Centronics",
+  "DVI": "accepted:DVI",
+  "DisplayPort": "accepted:DisplayPort",
+  "FireWire": "accepted:FireWire",
+  "Firewire 800": "accepted:FireWire",
+  "GPIB": "accepted:GPIB",
+  "HDMI": "accepted:HDMI",
+  "I2C": "accepted:I2C",
+  "IDE": "accepted:ATA",
+  "IEEE 1394": "accepted:FireWire",
+  "ISA": "accepted:ISA",
+  "Lightning": "accepted:Lightning",
+  "M.2": "accepted:M.2",
+  "MIDI": "accepted:MIDI",
+  "NVMe": "accepted:NVMe",
+  "PCI": "accepted:PCI",
+  "PCI Express": "accepted:PCIe",
+  "PCIe": "accepted:PCIe",
+  "PS/2": "accepted:PS/2",
+  "Parallel port": "accepted:Parallel port",
+  "RS-232": "accepted:RS-232",
+  "SATA": "accepted:SATA",
+  "SCSI": "accepted:SCSI",
+  "SPI": "accepted:SPI",
+  "Thunderbolt": "accepted:Thunderbolt",
+  "Thunderbolt 4": "accepted:Thunderbolt",
+  "UART": "accepted:UART",
+  "USB": "accepted:USB",
+  "USB 3.0": "accepted:USB",
+  "USB-C": "accepted:USB",
+  "USB4": "accepted:USB4",
+  "VGA": "accepted:VGA",
+  "eSATA": "accepted:eSATA"
+ },
+ "origin": {
+  "AGP": [
+   "prior"
+  ],
+  "ATA": [
+   "prior"
+  ],
+  "CAN bus": [
+   "prior"
+  ],
+  "Centronics": [
+   "prior"
+  ],
+  "DVI": [
+   "prior"
+  ],
+  "DisplayPort": [
+   "prior"
+  ],
+  "FireWire": [
+   "prior"
+  ],
+  "Firewire 800": [
+   "prior"
+  ],
+  "GPIB": [
+   "prior"
+  ],
+  "HDMI": [
+   "prior"
+  ],
+  "I2C": [
+   "prior"
+  ],
+  "IDE": [
+   "prior"
+  ],
+  "IEEE 1394": [
+   "prior"
+  ],
+  "ISA": [
+   "prior"
+  ],
+  "Lightning": [
+   "prior"
+  ],
+  "M.2": [
+   "prior"
+  ],
+  "MIDI": [
+   "prior"
+  ],
+  "NVMe": [
+   "prior"
+  ],
+  "PCI": [
+   "prior"
+  ],
+  "PCI Express": [
+   "prior"
+  ],
+  "PCIe": [
+   "prior"
+  ],
+  "PS/2": [
+   "prior"
+  ],
+  "Parallel port": [
+   "prior"
+  ],
+  "RS-232": [
+   "prior"
+  ],
+  "SATA": [
+   "prior"
+  ],
+  "SCSI": [
+   "prior"
+  ],
+  "SPI": [
+   "prior"
+  ],
+  "Thunderbolt": [
+   "prior"
+  ],
+  "Thunderbolt 4": [
+   "prior"
+  ],
+  "UART": [
+   "prior"
+  ],
+  "USB": [
+   "prior"
+  ],
+  "USB 3.0": [
+   "prior"
+  ],
+  "USB-C": [
+   "prior"
+  ],
+  "USB4": [
+   "prior"
+  ],
+  "VGA": [
+   "prior"
+  ],
+  "eSATA": [
+   "prior"
+  ],
+  "Bluetooth": [
+   "haiku",
+   "gemini"
+  ],
+  "Ethernet": [
+   "haiku",
+   "gemini"
+  ],
+  "Serial": [
+   "haiku"
+  ],
+  "Wi-Fi": [
+   "haiku"
+  ],
+  "parallel": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bluetooth",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "peripheral interface",
+   "jev": 1.72,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "peripheral interface"
+   ]
+  },
+  {
+   "guess": "Ethernet",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "computer system bus, expansion bus or peripheral interface",
+   "jev": 1.28,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "named standard for a computer system bus"
+   ]
+  },
+  {
+   "guess": "Serial",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named standard",
+   "jev": 0.91,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "named standard"
+   ]
+  },
+  {
+   "guess": "Wi-Fi",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "computer system bus, expansion bus or peripheral interface",
+   "jev": 1.08,
+   "cost": 1
+  },
+  {
+   "guess": "parallel",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named standard",
+   "jev": 0.89,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "named standard"
+   ]
+  }
+ ]
+}

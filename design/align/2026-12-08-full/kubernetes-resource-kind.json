@@ -1,0 +1,150 @@
+{
+ "id": "kubernetes-resource-kind",
+ "prompt": "Name a Kubernetes resource kind",
+ "subtitle": "Built-in API kinds, not custom ones from add-ons or operators",
+ "has_spec": true,
+ "probes": 28,
+ "accepted": {
+  "CRD": "accepted:CustomResourceDefinition",
+  "ClusterRole": "accepted:ClusterRole",
+  "ClusterRoleBinding": "accepted:ClusterRoleBinding",
+  "ConfigMap": "accepted:ConfigMap",
+  "CronJob": "accepted:CronJob",
+  "CustomResourceDefinition": "accepted:CustomResourceDefinition",
+  "DaemonSet": "accepted:DaemonSet",
+  "Deployment": "accepted:Deployment",
+  "Endpoints": "accepted:Endpoints",
+  "HorizontalPodAutoscaler": "accepted:HorizontalPodAutoscaler",
+  "Ingress": "accepted:Ingress",
+  "Job": "accepted:Job",
+  "Namespace": "accepted:Namespace",
+  "NetworkPolicy": "accepted:NetworkPolicy",
+  "Node": "accepted:Node",
+  "PersistentVolume": "accepted:PersistentVolume",
+  "PersistentVolumeClaim": "accepted:PersistentVolumeClaim",
+  "Pod": "accepted:Pod",
+  "ReplicaSet": "accepted:ReplicaSet",
+  "Role": "accepted:Role",
+  "RoleBinding": "accepted:RoleBinding",
+  "Secret": "accepted:Secret",
+  "Service": "accepted:Service",
+  "ServiceAccount": "accepted:ServiceAccount",
+  "StatefulSet": "accepted:StatefulSet",
+  "StorageClass": "accepted:StorageClass"
+ },
+ "origin": {
+  "CRD": [
+   "prior"
+  ],
+  "ClusterRole": [
+   "prior"
+  ],
+  "ClusterRoleBinding": [
+   "prior"
+  ],
+  "ConfigMap": [
+   "prior"
+  ],
+  "CronJob": [
+   "prior"
+  ],
+  "CustomResourceDefinition": [
+   "prior"
+  ],
+  "DaemonSet": [
+   "prior"
+  ],
+  "Deployment": [
+   "prior"
+  ],
+  "Endpoints": [
+   "prior"
+  ],
+  "HorizontalPodAutoscaler": [
+   "prior"
+  ],
+  "Ingress": [
+   "prior"
+  ],
+  "Job": [
+   "prior"
+  ],
+  "Namespace": [
+   "prior"
+  ],
+  "NetworkPolicy": [
+   "prior"
+  ],
+  "Node": [
+   "prior"
+  ],
+  "PersistentVolume": [
+   "prior"
+  ],
+  "PersistentVolumeClaim": [
+   "prior"
+  ],
+  "Pod": [
+   "prior"
+  ],
+  "ReplicaSet": [
+   "prior"
+  ],
+  "Role": [
+   "prior"
+  ],
+  "RoleBinding": [
+   "prior"
+  ],
+  "Secret": [
+   "prior"
+  ],
+  "Service": [
+   "prior"
+  ],
+  "ServiceAccount": [
+   "prior"
+  ],
+  "StatefulSet": [
+   "prior"
+  ],
+  "StorageClass": [
+   "prior"
+  ],
+  "Job, CronJob": [
+   "obvious-rejected"
+  ],
+  "thread": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Job, CronJob",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "thread",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Linux and container-runtime concepts",
+   "jev": 0.11,
+   "cost": 1
+  }
+ ]
+}

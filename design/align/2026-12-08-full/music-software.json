@@ -1,0 +1,243 @@
+{
+ "id": "music-software",
+ "prompt": "Name a music-making program",
+ "subtitle": "Software for making music, not players or hardware",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "Ableton": "accepted:Ableton Live",
+  "Ableton Live": "accepted:Ableton Live",
+  "Ardour": "accepted:Ardour",
+  "Audacity": "accepted:Audacity",
+  "BandLab": "accepted:BandLab",
+  "Bitwig": "accepted:Bitwig Studio",
+  "Bitwig Studio": "accepted:Bitwig Studio",
+  "Cakewalk": "accepted:Cakewalk",
+  "Cubase": "accepted:Cubase",
+  "Dorico": "accepted:Dorico",
+  "FL": "accepted:FL Studio",
+  "FL Studio": "accepted:FL Studio",
+  "Finale": "accepted:Finale",
+  "Fruity Loops": "accepted:FL Studio",
+  "FruityLoops": "accepted:FL Studio",
+  "GarageBand": "accepted:GarageBand",
+  "LMMS": "accepted:LMMS",
+  "Live": "accepted:Ableton Live",
+  "Logic": "accepted:Logic Pro",
+  "Logic Pro": "accepted:Logic Pro",
+  "Logic Pro X": "accepted:Logic Pro",
+  "Max/MSP": "accepted:Max",
+  "MuseScore": "accepted:MuseScore",
+  "Pro Tools": "accepted:Pro Tools",
+  "ProTools": "accepted:Pro Tools",
+  "Pure Data": "accepted:Pure Data",
+  "Reaper": "accepted:Reaper",
+  "Reason": "accepted:Reason",
+  "Renoise": "accepted:Renoise",
+  "Sibelius": "accepted:Sibelius",
+  "Soundtrap": "accepted:Soundtrap",
+  "Studio One": "accepted:Studio Pro"
+ },
+ "origin": {
+  "Ableton": [
+   "prior"
+  ],
+  "Ableton Live": [
+   "prior"
+  ],
+  "Ardour": [
+   "prior"
+  ],
+  "Audacity": [
+   "prior"
+  ],
+  "BandLab": [
+   "prior"
+  ],
+  "Bitwig": [
+   "prior"
+  ],
+  "Bitwig Studio": [
+   "prior"
+  ],
+  "Cakewalk": [
+   "prior"
+  ],
+  "Cubase": [
+   "prior"
+  ],
+  "Dorico": [
+   "prior"
+  ],
+  "FL": [
+   "prior"
+  ],
+  "FL Studio": [
+   "prior"
+  ],
+  "Finale": [
+   "prior"
+  ],
+  "Fruity Loops": [
+   "prior"
+  ],
+  "FruityLoops": [
+   "prior"
+  ],
+  "GarageBand": [
+   "prior"
+  ],
+  "LMMS": [
+   "prior"
+  ],
+  "Live": [
+   "prior"
+  ],
+  "Logic": [
+   "prior"
+  ],
+  "Logic Pro": [
+   "prior"
+  ],
+  "Logic Pro X": [
+   "prior"
+  ],
+  "Max/MSP": [
+   "prior"
+  ],
+  "MuseScore": [
+   "prior"
+  ],
+  "Pro Tools": [
+   "prior"
+  ],
+  "ProTools": [
+   "prior"
+  ],
+  "Pure Data": [
+   "prior"
+  ],
+  "Reaper": [
+   "prior"
+  ],
+  "Reason": [
+   "prior"
+  ],
+  "Renoise": [
+   "prior"
+  ],
+  "Sibelius": [
+   "prior"
+  ],
+  "Soundtrap": [
+   "prior"
+  ],
+  "Studio One": [
+   "prior"
+  ],
+  "Propellerhead Reason": [
+   "haiku"
+  ],
+  "Roland Cloud": [
+   "obvious-rejected"
+  ],
+  "Suno": [
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Udio": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Propellerhead Reason",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "DAWs and recording suites: ... Reason",
+   "jev": 1.96,
+   "cost": 1,
+   "form_of": "Reason"
+  },
+  {
+   "guess": "Roland Cloud",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "emulations of a specific hardware synth sold as software",
+   "jev": 0.84,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "emulations of a specific hardware synth sold as software"
+   ]
+  },
+  {
+   "guess": "Suno",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Suno and Udio are left out until the owner rules",
+   "jev": 1.55,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Suno and Udio are left out until the owner rules"
+   ]
+  },
+  {
+   "guess": "Udio",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Suno and Udio are left out until the owner rules",
+   "jev": 1.43,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Suno and Udio are left out until the owner rules"
+   ]
+  }
+ ]
+}

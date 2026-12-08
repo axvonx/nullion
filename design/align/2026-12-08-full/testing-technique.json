@@ -1,0 +1,191 @@
+{
+ "id": "testing-technique",
+ "prompt": "Name a software testing technique",
+ "subtitle": "A way of designing or running tests, not a tool or code analysis",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "A/B testing": "accepted:A/B testing",
+  "Acceptance testing": "accepted:acceptance testing",
+  "BDD": "accepted:behaviour-driven development",
+  "Black box testing": "accepted:black-box testing",
+  "Boundary value analysis": "accepted:boundary value analysis",
+  "E2E testing": "accepted:end-to-end testing",
+  "Equivalence partitioning": "accepted:equivalence partitioning",
+  "Exploratory testing": "accepted:exploratory testing",
+  "Fuzz testing": "accepted:fuzzing",
+  "Fuzzing": "accepted:fuzzing",
+  "Glass box testing": "accepted:white-box testing",
+  "Integration testing": "accepted:integration testing",
+  "Load testing": "accepted:load testing",
+  "Mutation testing": "accepted:mutation testing",
+  "Performance testing": "accepted:performance testing",
+  "Regression testing": "accepted:regression testing",
+  "Sanity testing": "accepted:sanity testing",
+  "Smoke testing": "accepted:smoke testing",
+  "Stress testing": "accepted:stress testing",
+  "System testing": "accepted:system testing",
+  "TDD": "accepted:test-driven development",
+  "Test-driven development": "accepted:test-driven development",
+  "UAT": "accepted:acceptance testing",
+  "Unit testing": "accepted:unit testing",
+  "Unit tests": "accepted:unit testing",
+  "White box testing": "accepted:white-box testing",
+  "black-box testing": "accepted:black-box testing",
+  "chaos testing": "accepted:chaos engineering",
+  "contract testing": "accepted:contract testing",
+  "end-to-end testing": "accepted:end-to-end testing",
+  "gray-box testing": "accepted:gray-box testing",
+  "property-based testing": "accepted:property-based testing",
+  "snapshot testing": "accepted:snapshot testing",
+  "white-box testing": "accepted:white-box testing"
+ },
+ "origin": {
+  "A/B testing": [
+   "prior"
+  ],
+  "Acceptance testing": [
+   "prior"
+  ],
+  "BDD": [
+   "prior"
+  ],
+  "Black box testing": [
+   "prior"
+  ],
+  "Boundary value analysis": [
+   "prior"
+  ],
+  "E2E testing": [
+   "prior"
+  ],
+  "Equivalence partitioning": [
+   "prior"
+  ],
+  "Exploratory testing": [
+   "prior"
+  ],
+  "Fuzz testing": [
+   "prior"
+  ],
+  "Fuzzing": [
+   "prior"
+  ],
+  "Glass box testing": [
+   "prior"
+  ],
+  "Integration testing": [
+   "prior"
+  ],
+  "Load testing": [
+   "prior"
+  ],
+  "Mutation testing": [
+   "prior"
+  ],
+  "Performance testing": [
+   "prior"
+  ],
+  "Regression testing": [
+   "prior"
+  ],
+  "Sanity testing": [
+   "prior"
+  ],
+  "Smoke testing": [
+   "prior"
+  ],
+  "Stress testing": [
+   "prior"
+  ],
+  "System testing": [
+   "prior"
+  ],
+  "TDD": [
+   "prior"
+  ],
+  "Test-driven development": [
+   "prior"
+  ],
+  "UAT": [
+   "prior"
+  ],
+  "Unit testing": [
+   "prior"
+  ],
+  "Unit tests": [
+   "prior"
+  ],
+  "White box testing": [
+   "prior"
+  ],
+  "black-box testing": [
+   "prior"
+  ],
+  "chaos testing": [
+   "prior"
+  ],
+  "contract testing": [
+   "prior"
+  ],
+  "end-to-end testing": [
+   "prior"
+  ],
+  "gray-box testing": [
+   "prior"
+  ],
+  "property-based testing": [
+   "prior"
+  ],
+  "snapshot testing": [
+   "prior"
+  ],
+  "white-box testing": [
+   "prior"
+  ],
+  "Code coverage": [
+   "obvious-rejected"
+  ],
+  "a/b": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Code coverage",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "metrics such as \"code coverage\"",
+   "jev": 0.93,
+   "cost": 0
+  },
+  {
+   "guess": "a/b",
+   "from": [
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A/B testing",
+   "jev": 1.36,
+   "cost": 1
+  }
+ ]
+}

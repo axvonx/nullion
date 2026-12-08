@@ -1,0 +1,191 @@
+{
+ "id": "systemd-directive",
+ "prompt": "Name a systemd unit directive",
+ "subtitle": "A setting name from any unit type, not a value or section",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "After": "accepted:After",
+  "Before": "accepted:Before",
+  "BindsTo": "accepted:BindsTo",
+  "CPUQuota": "accepted:CPUQuota",
+  "ConditionPathExists": "accepted:ConditionPathExists",
+  "Conflicts": "accepted:Conflicts",
+  "Description": "accepted:Description",
+  "Documentation": "accepted:Documentation",
+  "Environment": "accepted:Environment",
+  "EnvironmentFile": "accepted:EnvironmentFile",
+  "ExecReload": "accepted:ExecReload",
+  "ExecStart": "accepted:ExecStart",
+  "ExecStartPre": "accepted:ExecStartPre",
+  "ExecStop": "accepted:ExecStop",
+  "Group": "accepted:Group",
+  "KillMode": "accepted:KillMode",
+  "ListenStream": "accepted:ListenStream",
+  "MemoryMax": "accepted:MemoryMax",
+  "PartOf": "accepted:PartOf",
+  "PrivateTmp": "accepted:PrivateTmp",
+  "ProtectSystem": "accepted:ProtectSystem",
+  "RemainAfterExit": "accepted:RemainAfterExit",
+  "Requires": "accepted:Requires",
+  "Restart": "accepted:Restart",
+  "RestartSec": "accepted:RestartSec",
+  "StandardError": "accepted:StandardError",
+  "StandardOutput": "accepted:StandardOutput",
+  "TimeoutStartSec": "accepted:TimeoutStartSec",
+  "TimeoutStopSec": "accepted:TimeoutStopSec",
+  "Type": "accepted:Type",
+  "User": "accepted:User",
+  "WantedBy": "accepted:WantedBy",
+  "Wants": "accepted:Wants",
+  "WorkingDirectory": "accepted:WorkingDirectory"
+ },
+ "origin": {
+  "After": [
+   "prior"
+  ],
+  "Before": [
+   "prior"
+  ],
+  "BindsTo": [
+   "prior"
+  ],
+  "CPUQuota": [
+   "prior"
+  ],
+  "ConditionPathExists": [
+   "prior"
+  ],
+  "Conflicts": [
+   "prior"
+  ],
+  "Description": [
+   "prior"
+  ],
+  "Documentation": [
+   "prior"
+  ],
+  "Environment": [
+   "prior"
+  ],
+  "EnvironmentFile": [
+   "prior"
+  ],
+  "ExecReload": [
+   "prior"
+  ],
+  "ExecStart": [
+   "prior"
+  ],
+  "ExecStartPre": [
+   "prior"
+  ],
+  "ExecStop": [
+   "prior"
+  ],
+  "Group": [
+   "prior"
+  ],
+  "KillMode": [
+   "prior"
+  ],
+  "ListenStream": [
+   "prior"
+  ],
+  "MemoryMax": [
+   "prior"
+  ],
+  "PartOf": [
+   "prior"
+  ],
+  "PrivateTmp": [
+   "prior"
+  ],
+  "ProtectSystem": [
+   "prior"
+  ],
+  "RemainAfterExit": [
+   "prior"
+  ],
+  "Requires": [
+   "prior"
+  ],
+  "Restart": [
+   "prior"
+  ],
+  "RestartSec": [
+   "prior"
+  ],
+  "StandardError": [
+   "prior"
+  ],
+  "StandardOutput": [
+   "prior"
+  ],
+  "TimeoutStartSec": [
+   "prior"
+  ],
+  "TimeoutStopSec": [
+   "prior"
+  ],
+  "Type": [
+   "prior"
+  ],
+  "User": [
+   "prior"
+  ],
+  "WantedBy": [
+   "prior"
+  ],
+  "Wants": [
+   "prior"
+  ],
+  "WorkingDirectory": [
+   "prior"
+  ],
+  "cron": [
+   "playtest"
+  ],
+  "schedule": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "cron",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A setting key written in a systemd unit file",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "schedule",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A setting key written in a systemd unit file",
+   "jev": 0.49,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "id": "hardware-description-language",
+ "prompt": "Name a hardware description language",
+ "subtitle": "A language, not a tool like Vivado or a format like EDIF",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "ABEL": "accepted:ABEL",
+  "AHDL": "accepted:AHDL",
+  "Amaranth": "accepted:Amaranth",
+  "BSV": "accepted:Bluespec",
+  "Bluespec": "accepted:Bluespec",
+  "CUPL": "accepted:CUPL",
+  "Chisel": "accepted:Chisel",
+  "Clash": "accepted:Clash",
+  "Confluence": "accepted:Confluence",
+  "Handel-C": "accepted:Handel-C",
+  "Hardcaml": "accepted:Hardcaml",
+  "Lava": "accepted:Lava",
+  "Magma": "accepted:Magma",
+  "Migen": "accepted:Migen",
+  "MyHDL": "accepted:MyHDL",
+  "PALASM": "accepted:PALASM",
+  "PipelineC": "accepted:PipelineC",
+  "PyRTL": "accepted:PyRTL",
+  "Silice": "accepted:Silice",
+  "SpinalHDL": "accepted:SpinalHDL",
+  "SystemC": "accepted:SystemC",
+  "SystemVerilog": "accepted:SystemVerilog",
+  "VHDL": "accepted:VHDL",
+  "VHDL-2008": "accepted:VHDL",
+  "VHDL-AMS": "accepted:VHDL-AMS",
+  "Verilog": "accepted:Verilog",
+  "Verilog HDL": "accepted:Verilog",
+  "Verilog-A": "accepted:Verilog-A",
+  "Verilog-AMS": "accepted:Verilog-AMS",
+  "nMigen": "accepted:Amaranth"
+ },
+ "origin": {
+  "ABEL": [
+   "prior"
+  ],
+  "AHDL": [
+   "prior"
+  ],
+  "Amaranth": [
+   "prior"
+  ],
+  "BSV": [
+   "prior"
+  ],
+  "Bluespec": [
+   "prior"
+  ],
+  "CUPL": [
+   "prior"
+  ],
+  "Chisel": [
+   "prior"
+  ],
+  "Clash": [
+   "prior"
+  ],
+  "Confluence": [
+   "prior"
+  ],
+  "Handel-C": [
+   "prior"
+  ],
+  "Hardcaml": [
+   "prior"
+  ],
+  "Lava": [
+   "prior"
+  ],
+  "Magma": [
+   "prior"
+  ],
+  "Migen": [
+   "prior"
+  ],
+  "MyHDL": [
+   "prior"
+  ],
+  "PALASM": [
+   "prior"
+  ],
+  "PipelineC": [
+   "prior"
+  ],
+  "PyRTL": [
+   "prior"
+  ],
+  "Silice": [
+   "prior"
+  ],
+  "SpinalHDL": [
+   "prior"
+  ],
+  "SystemC": [
+   "prior"
+  ],
+  "SystemVerilog": [
+   "prior"
+  ],
+  "VHDL": [
+   "prior"
+  ],
+  "VHDL-2008": [
+   "prior"
+  ],
+  "VHDL-AMS": [
+   "prior"
+  ],
+  "Verilog": [
+   "prior"
+  ],
+  "Verilog HDL": [
+   "prior"
+  ],
+  "Verilog-A": [
+   "prior"
+  ],
+  "Verilog-AMS": [
+   "prior"
+  ],
+  "nMigen": [
+   "prior"
+  ],
+  "Altera HDL": [
+   "haiku"
+  ],
+  "FIRRTL": [
+   "haiku"
+  ],
+  "HDL": [
+   "haiku"
+  ],
+  "Hardware description language": [
+   "haiku"
+  ],
+  "HardwareDescriptionLanguage": [
+   "haiku"
+  ],
+  "Lucid": [
+   "haiku"
+  ],
+  "Lustre": [
+   "gemini"
+  ],
+  "PSL": [
+   "haiku"
+  ],
+  "SPICE": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Hardware description language",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "HardwareDescriptionLanguage",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "Altera HDL",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "AHDL (Altera's)",
+   "jev": 1.17,
+   "cost": 1,
+   "form_of": "AHDL"
+  },
+  {
+   "guess": "FIRRTL",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Intermediate representations and netlist formats: FIRRTL",
+   "jev": 1.42,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Intermediate representations and netlist formats: FIRRTL"
+   ]
+  },
+  {
+   "guess": "HDL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The generic phrase itself: \"HDL\"",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "Lucid",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Any vendor, standard, era or host language counts when experts call it a hardware description language",
+   "jev": 1.47,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Any HDL or hardware construction language, current or historical"
+   ]
+  },
+  {
+   "guess": "Lustre",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A language for describing digital, analog or mixed-signal hardware",
+   "jev": 0.53,
+   "cost": 1
+  },
+  {
+   "guess": "PSL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A language for describing digital, analog or mixed-signal hardware",
+   "jev": 0.32,
+   "cost": 1
+  },
+  {
+   "guess": "SPICE",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Circuit-simulation netlists: SPICE and its netlist dialects",
+   "jev": 0.26,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Circuit-simulation netlists: SPICE and its netlist dialects"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

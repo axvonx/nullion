@@ -1,0 +1,278 @@
+{
+ "id": "simd-extension",
+ "prompt": "Name a SIMD extension",
+ "subtitle": "Hardware vector extensions of any architecture, not WebAssembly SIMD",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "3DNow!": "accepted:3DNow!",
+  "AVX": "accepted:AVX",
+  "AVX-512": "accepted:AVX-512",
+  "AVX10": "accepted:AVX10",
+  "AVX2": "accepted:AVX2",
+  "AVX512": "accepted:AVX-512",
+  "AltiVec": "accepted:AltiVec",
+  "F16C": "accepted:F16C",
+  "MIPS MSA": "accepted:MSA",
+  "MMX": "accepted:MMX",
+  "NEON": "accepted:NEON",
+  "RVV": "accepted:RVV",
+  "SSE": "accepted:SSE",
+  "SSE2": "accepted:SSE2",
+  "SSE3": "accepted:SSE3",
+  "SSE4": "accepted:SSE4.2",
+  "SSE4.1": "accepted:SSE4.1",
+  "SSE4.2": "accepted:SSE4.2",
+  "SSE4a": "accepted:SSE4A",
+  "SSSE3": "accepted:SSSE3",
+  "SVE": "accepted:SVE",
+  "SVE2": "accepted:SVE2",
+  "VMX": "accepted:AltiVec",
+  "VSX": "accepted:VSX",
+  "XOP": "accepted:XOP"
+ },
+ "origin": {
+  "3DNow!": [
+   "prior"
+  ],
+  "AVX": [
+   "prior"
+  ],
+  "AVX-512": [
+   "prior"
+  ],
+  "AVX10": [
+   "prior"
+  ],
+  "AVX2": [
+   "prior"
+  ],
+  "AVX512": [
+   "prior"
+  ],
+  "AltiVec": [
+   "prior"
+  ],
+  "F16C": [
+   "prior"
+  ],
+  "MIPS MSA": [
+   "prior"
+  ],
+  "MMX": [
+   "prior"
+  ],
+  "NEON": [
+   "prior"
+  ],
+  "RVV": [
+   "prior"
+  ],
+  "SSE": [
+   "prior"
+  ],
+  "SSE2": [
+   "prior"
+  ],
+  "SSE3": [
+   "prior"
+  ],
+  "SSE4": [
+   "prior"
+  ],
+  "SSE4.1": [
+   "prior"
+  ],
+  "SSE4.2": [
+   "prior"
+  ],
+  "SSE4a": [
+   "prior"
+  ],
+  "SSSE3": [
+   "prior"
+  ],
+  "SVE": [
+   "prior"
+  ],
+  "SVE2": [
+   "prior"
+  ],
+  "VMX": [
+   "prior"
+  ],
+  "VSX": [
+   "prior"
+  ],
+  "XOP": [
+   "prior"
+  ],
+  "AMX": [
+   "haiku",
+   "gemini"
+  ],
+  "FMA": [
+   "haiku",
+   "gemini"
+  ],
+  "MMX and iwMMXt": [
+   "obvious-rejected"
+  ],
+  "MMX+": [
+   "haiku"
+  ],
+  "RISC-V V": [
+   "gemini"
+  ],
+  "SIMD": [
+   "haiku"
+  ],
+  "WebAssembly SIMD": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "SIMD",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "AMX",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Matrix and tile units: AMX and SME",
+   "jev": 1.66,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Matrix and tile units: AMX and SME"
+   ]
+  },
+  {
+   "guess": "FMA",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named subsets that are their own extension",
+   "jev": 1.03,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Named subsets that are their own extension"
+   ]
+  },
+  {
+   "guess": "MMX and iwMMXt",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "The answer is the extension's name as experts use it",
+   "jev": 1.87,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "The answer is the extension's name"
+   ]
+  },
+  {
+   "guess": "MMX+",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "as its vendor or the architecture manual gives it",
+   "jev": 0.54,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Any CPU or DSP vector extension, current or historical"
+   ],
+   "by": "sonnet",
+   "form_of": "Extended MMX"
+  },
+  {
+   "guess": "RISC-V V",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "RVV (the V vector extension)",
+   "jev": 1.83,
+   "cost": 1,
+   "form_of": "RVV"
+  },
+  {
+   "guess": "WebAssembly SIMD",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any CPU or DSP vector extension",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

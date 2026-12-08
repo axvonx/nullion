@@ -1,0 +1,206 @@
+{
+ "id": "git-hosting-service",
+ "prompt": "Name a git hosting service",
+ "subtitle": "Where repos are hosted, not git clients or protocols",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "AWS CodeCommit": "accepted:AWS CodeCommit",
+  "Assembla": "accepted:Assembla",
+  "Azure DevOps": "accepted:Azure DevOps",
+  "Beanstalk": "accepted:Beanstalk",
+  "Bitbucket": "accepted:Bitbucket",
+  "Codeberg": "accepted:Codeberg",
+  "Forgejo": "accepted:Forgejo",
+  "Gerrit": "accepted:Gerrit",
+  "GitBucket": "accepted:GitBucket",
+  "GitHub": "accepted:GitHub",
+  "GitHub.com": "accepted:GitHub",
+  "GitLab": "accepted:GitLab",
+  "Gitea": "accepted:Gitea",
+  "Gitee": "accepted:Gitee",
+  "Gitolite": "accepted:Gitolite",
+  "Gogs": "accepted:Gogs",
+  "Google Cloud Source Repositories": "accepted:Google Cloud Source Repositories",
+  "Kallithea": "accepted:Kallithea",
+  "Launchpad": "accepted:Launchpad",
+  "OneDev": "accepted:OneDev",
+  "Perforce Helix": "accepted:Perforce Helix",
+  "Phabricator": "accepted:Phabricator",
+  "Radicle": "accepted:Radicle",
+  "RhodeCode": "accepted:RhodeCode",
+  "Savannah": "accepted:Savannah",
+  "SourceForge": "accepted:SourceForge",
+  "Sourcehut": "accepted:SourceHut",
+  "git hub": "accepted:GitHub",
+  "gitlab.com": "accepted:GitLab",
+  "sr.ht": "accepted:SourceHut"
+ },
+ "origin": {
+  "AWS CodeCommit": [
+   "prior"
+  ],
+  "Assembla": [
+   "prior"
+  ],
+  "Azure DevOps": [
+   "prior"
+  ],
+  "Beanstalk": [
+   "prior"
+  ],
+  "Bitbucket": [
+   "prior"
+  ],
+  "Codeberg": [
+   "prior"
+  ],
+  "Forgejo": [
+   "prior"
+  ],
+  "Gerrit": [
+   "prior"
+  ],
+  "GitBucket": [
+   "prior"
+  ],
+  "GitHub": [
+   "prior"
+  ],
+  "GitHub.com": [
+   "prior"
+  ],
+  "GitLab": [
+   "prior"
+  ],
+  "Gitea": [
+   "prior"
+  ],
+  "Gitee": [
+   "prior"
+  ],
+  "Gitolite": [
+   "prior"
+  ],
+  "Gogs": [
+   "prior"
+  ],
+  "Google Cloud Source Repositories": [
+   "prior"
+  ],
+  "Kallithea": [
+   "prior"
+  ],
+  "Launchpad": [
+   "prior"
+  ],
+  "OneDev": [
+   "prior"
+  ],
+  "Perforce Helix": [
+   "prior"
+  ],
+  "Phabricator": [
+   "prior"
+  ],
+  "Radicle": [
+   "prior"
+  ],
+  "RhodeCode": [
+   "prior"
+  ],
+  "Savannah": [
+   "prior"
+  ],
+  "SourceForge": [
+   "prior"
+  ],
+  "Sourcehut": [
+   "prior"
+  ],
+  "git hub": [
+   "prior"
+  ],
+  "gitlab.com": [
+   "prior"
+  ],
+  "sr.ht": [
+   "prior"
+  ],
+  "GitKraken": [
+   "gemini"
+  ],
+  "GitWeb": [
+   "gemini"
+  ],
+  "cgit": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "GitKraken",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "git itself and its client programs or GUIs",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "GitWeb",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Read-only viewers that do not host",
+   "jev": 0.4,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Read-only viewers that do not host (gitweb, cgit, gitk)"
+   ]
+  },
+  {
+   "guess": "cgit",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Read-only viewers that do not host",
+   "jev": 0.15,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Read-only viewers that do not host (gitweb, cgit, gitk)"
+   ]
+  }
+ ]
+}

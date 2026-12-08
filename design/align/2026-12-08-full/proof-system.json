@@ -1,0 +1,909 @@
+{
+ "id": "proof-system",
+ "prompt": "Name a proof system",
+ "subtitle": "A formal logic calculus or proof method, not crypto consensus",
+ "has_spec": true,
+ "probes": 48,
+ "accepted": {
+  "Agda": "accepted:Agda",
+  "Bulletproofs": "accepted:Bulletproofs",
+  "Coq": "accepted:Calculus of Inductive Constructions",
+  "HOL": "accepted:Isabelle/HOL",
+  "Hilbert system": "accepted:Hilbert system",
+  "Hoare logic": "accepted:Hoare logic",
+  "Isabelle": "accepted:Isabelle/HOL",
+  "Lean": "accepted:Lean kernel",
+  "Natural deduction": "accepted:Natural deduction",
+  "Resolution": "accepted:resolution",
+  "STARK": "accepted:STARK",
+  "Sequent calculus": "accepted:Sequent calculus",
+  "zk-SNARK": "accepted:zk-SNARK",
+  "zk-STARK": "corrected:zk-SNARK"
+ },
+ "origin": {
+  "Agda": [
+   "prior"
+  ],
+  "Bulletproofs": [
+   "prior"
+  ],
+  "Coq": [
+   "prior"
+  ],
+  "HOL": [
+   "prior"
+  ],
+  "Hilbert system": [
+   "prior"
+  ],
+  "Hoare logic": [
+   "prior"
+  ],
+  "Isabelle": [
+   "prior"
+  ],
+  "Lean": [
+   "prior"
+  ],
+  "Natural deduction": [
+   "prior"
+  ],
+  "Resolution": [
+   "prior"
+  ],
+  "STARK": [
+   "prior"
+  ],
+  "Sequent calculus": [
+   "prior"
+  ],
+  "zk-SNARK": [
+   "prior"
+  ],
+  "zk-STARK": [
+   "prior"
+  ],
+  "AES": [
+   "haiku"
+  ],
+  "Curry-Howard": [
+   "haiku",
+   "gemini"
+  ],
+  "Fiat-Shamir": [
+   "haiku"
+  ],
+  "Fitch": [
+   "gemini"
+  ],
+  "Groth16": [
+   "haiku"
+  ],
+  "Halo 2": [
+   "haiku"
+  ],
+  "Hashcash": [
+   "haiku"
+  ],
+  "Idris": [
+   "gemini"
+  ],
+  "Induction": [
+   "gemini"
+  ],
+  "Kerberos": [
+   "haiku"
+  ],
+  "Lambda calculus": [
+   "gemini"
+  ],
+  "Merkle tree": [
+   "haiku"
+  ],
+  "PCP": [
+   "haiku",
+   "gemini"
+  ],
+  "PLONK": [
+   "haiku"
+  ],
+  "Pedersen commitment": [
+   "haiku"
+  ],
+  "Proof by contradiction": [
+   "gemini"
+  ],
+  "Proof of Stake": [
+   "haiku"
+  ],
+  "Proof of Work": [
+   "haiku"
+  ],
+  "RSA": [
+   "haiku"
+  ],
+  "SAT solver": [
+   "gemini"
+  ],
+  "SHA-256": [
+   "haiku"
+  ],
+  "SNARK": [
+   "haiku"
+  ],
+  "Schnorr proof": [
+   "haiku"
+  ],
+  "Sudoku proof": [
+   "haiku"
+  ],
+  "TLS handshake": [
+   "haiku"
+  ],
+  "Tableaux": [
+   "gemini"
+  ],
+  "Truth table": [
+   "gemini"
+  ],
+  "Z3": [
+   "gemini"
+  ],
+  "ZK": [
+   "haiku"
+  ],
+  "bitcoin mining": [
+   "haiku"
+  ],
+  "interactive proof": [
+   "haiku",
+   "gemini"
+  ],
+  "mathematical induction": [
+   "haiku"
+  ],
+  "sigma protocol": [
+   "haiku"
+  ],
+  "zero-knowledge proof": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "AES",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Curry-Howard",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "in logic, mathematics, type theory",
+   "jev": 0.92,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Individual axioms or rules taken alone"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Fiat-Shamir",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.52,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Individual proofs, theorems, or lemmas"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Fitch",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the Fitch-style variant used in teaching",
+   "jev": 1.81,
+   "cost": 1,
+   "form_of": "Fitch-style natural deduction"
+  },
+  {
+   "guess": "Groth16",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to establish theorems, in logic, mathematics",
+   "jev": 0.23,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Halo 2",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to establish theorems, in logic, mathematics",
+   "jev": 0.19,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Hashcash",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Idris",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "type-theoretic and proof-assistant systems",
+   "jev": 0.91,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Type-theoretic and proof-assistant systems"
+   ]
+  },
+  {
+   "guess": "Induction",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named proof primitives or methods they are built on",
+   "jev": 1.34,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Individual axioms or rules taken alone"
+   ]
+  },
+  {
+   "guess": "Kerberos",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Lambda calculus",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "proof calculus",
+   "jev": 0.96,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Logic names without a proof calculus"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Merkle tree",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "PCP",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "named proof techniques or certificates",
+   "jev": 1.19,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Individual proofs, theorems, or lemmas"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "PLONK",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to establish theorems, in logic, mathematics",
+   "jev": 0.3,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Pedersen commitment",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Proof by contradiction",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named proof primitives or methods they are built on",
+   "jev": 1.21,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Individual axioms or rules taken alone"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Proof of Stake",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Proof of Work",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "RSA",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "SAT solver",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formal verification methods that are not proof systems",
+   "jev": 0.69,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "SAT solving"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "SHA-256",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "SNARK",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to establish theorems, in logic, mathematics",
+   "jev": 0.27,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Schnorr proof",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to establish theorems, in logic, mathematics",
+   "jev": 0.66,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Sudoku proof",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.29,
+   "cost": 1
+  },
+  {
+   "guess": "TLS handshake",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Tableaux",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "analytic tableaux (Beth, Smullyan), and semantic tableaux",
+   "jev": 1.93,
+   "cost": 1,
+   "form_of": "Beth tableaux"
+  },
+  {
+   "guess": "Truth table",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model-theoretic or semantic frameworks without a proof calculus",
+   "jev": 0.92,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Model-theoretic or semantic frameworks without a proof calculus"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Z3",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formal verification methods that are not proof systems",
+   "jev": 0.89,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "ZK",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to establish theorems, in logic, mathematics",
+   "jev": 0.3,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "bitcoin mining",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named formal proof system or proof calculus",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "interactive proof",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to establish theorems, in logic, mathematics",
+   "jev": 1.69,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ]
+  },
+  {
+   "guess": "mathematical induction",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named proof primitives or methods they are built on",
+   "jev": 1.51,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Individual axioms or rules taken alone"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "sigma protocol",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to establish theorems, in logic, mathematics",
+   "jev": 0.97,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "zero-knowledge proof",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "used to establish theorems, in logic, mathematics",
+   "jev": 0.52,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Formal verification methods that are not proof systems"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "id": "multiplication-algorithm",
+ "prompt": "Name a multiplication algorithm",
+ "subtitle": "For multiplying numbers or polynomials, not matrices like Strassen",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "Ancient Egyptian multiplication": "accepted:Ancient Egyptian multiplication",
+  "Array multiplier": "accepted:Array multiplier",
+  "Baugh-Wooley": "accepted:Baugh–Wooley",
+  "Booth": "accepted:Booth's algorithm",
+  "Booth multiplication": "accepted:Booth's algorithm",
+  "Booth's algorithm": "accepted:Booth's algorithm",
+  "Dadda multiplier": "accepted:Dadda multiplier",
+  "FFT multiplication": "accepted:FFT-based multiplication",
+  "Fürer's algorithm": "accepted:Fürer's algorithm",
+  "Grade school multiplication": "accepted:long multiplication",
+  "Grid method": "accepted:grid method",
+  "Karatsuba": "accepted:Karatsuba",
+  "Karatsuba algorithm": "accepted:Karatsuba",
+  "Lattice multiplication": "accepted:Lattice multiplication",
+  "Long multiplication": "accepted:long multiplication",
+  "Long multiplication algorithm": "accepted:long multiplication",
+  "Montgomery multiplication": "accepted:Montgomery multiplication",
+  "Napier's bones": "accepted:Napier's bones",
+  "Peasant multiplication": "accepted:Russian peasant multiplication",
+  "Russian peasant multiplication": "accepted:Russian peasant multiplication",
+  "Schönhage-Strassen": "accepted:Schönhage–Strassen",
+  "Shift and add": "accepted:Shift-and-add algorithm",
+  "Toom-Cook": "accepted:Toom–Cook multiplication",
+  "Vedic multiplication": "accepted:Vedic multiplication",
+  "Wallace tree": "accepted:Wallace tree"
+ },
+ "origin": {
+  "Ancient Egyptian multiplication": [
+   "prior"
+  ],
+  "Array multiplier": [
+   "prior"
+  ],
+  "Baugh-Wooley": [
+   "prior"
+  ],
+  "Booth": [
+   "prior"
+  ],
+  "Booth multiplication": [
+   "prior"
+  ],
+  "Booth's algorithm": [
+   "prior"
+  ],
+  "Dadda multiplier": [
+   "prior"
+  ],
+  "FFT multiplication": [
+   "prior"
+  ],
+  "Fürer's algorithm": [
+   "prior"
+  ],
+  "Grade school multiplication": [
+   "prior"
+  ],
+  "Grid method": [
+   "prior"
+  ],
+  "Karatsuba": [
+   "prior"
+  ],
+  "Karatsuba algorithm": [
+   "prior"
+  ],
+  "Lattice multiplication": [
+   "prior"
+  ],
+  "Long multiplication": [
+   "prior"
+  ],
+  "Long multiplication algorithm": [
+   "prior"
+  ],
+  "Montgomery multiplication": [
+   "prior"
+  ],
+  "Napier's bones": [
+   "prior"
+  ],
+  "Peasant multiplication": [
+   "prior"
+  ],
+  "Russian peasant multiplication": [
+   "prior"
+  ],
+  "Schönhage-Strassen": [
+   "prior"
+  ],
+  "Shift and add": [
+   "prior"
+  ],
+  "Toom-Cook": [
+   "prior"
+  ],
+  "Vedic multiplication": [
+   "prior"
+  ],
+  "Wallace tree": [
+   "prior"
+  ],
+  "Binary multiplication": [
+   "haiku",
+   "gemini"
+  ],
+  "Box method": [
+   "gemini"
+  ],
+  "Bubble sort": [
+   "haiku"
+  ],
+  "Fast matrix multiplication": [
+   "obvious-rejected"
+  ],
+  "Fourier": [
+   "obvious-rejected"
+  ],
+  "Matrix multiplication": [
+   "obvious-rejected"
+  ],
+  "Matrix multiplication algorithm": [
+   "obvious-rejected"
+  ],
+  "Matrix multiplication algorithms": [
+   "obvious-rejected"
+  ],
+  "Merge sort": [
+   "haiku"
+  ],
+  "Multiplication": [
+   "obvious-rejected"
+  ],
+  "Multiplication algorithm": [
+   "obvious-rejected"
+  ],
+  "Quicksort": [
+   "haiku"
+  ],
+  "Repeated addition": [
+   "gemini"
+  ],
+  "Schoolbook matrix multiplication": [
+   "obvious-rejected"
+  ],
+  "Schoolbook multiplication": [
+   "haiku"
+  ],
+  "Strassen algorithm": [
+   "obvious-rejected"
+  ],
+  "Strassen's algorithm": [
+   "gemini",
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Multiplication",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "Multiplication algorithm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "Binary multiplication",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named method for multiplying two numbers",
+   "jev": 1.74,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "A named method for multiplying two numbers"
+   ]
+  },
+  {
+   "guess": "Box method",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "from the schoolbook method taught in primary school",
+   "jev": 1.73,
+   "cost": 1,
+   "form_of": "grid method"
+  },
+  {
+   "guess": "Bubble sort",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named method for multiplying two numbers",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Fast matrix multiplication",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Matrix multiplication (Strassen, Coppersmith–Winograd, Le Gall): a different problem",
+   "jev": 0.03,
+   "cost": 0
+  },
+  {
+   "guess": "Fourier",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named method for multiplying two numbers",
+   "jev": 1.48,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "A named method for multiplying two numbers"
+   ]
+  },
+  {
+   "guess": "Matrix multiplication",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Matrix multiplication (Strassen, Coppersmith–Winograd, Le Gall): a different problem",
+   "jev": 0.04,
+   "cost": 0
+  },
+  {
+   "guess": "Matrix multiplication algorithm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Matrix multiplication (Strassen, Coppersmith–Winograd, Le Gall): a different problem",
+   "jev": 0.05,
+   "cost": 0
+  },
+  {
+   "guess": "Matrix multiplication algorithms",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Matrix multiplication (Strassen, Coppersmith–Winograd, Le Gall): a different problem",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "Merge sort",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named method for multiplying two numbers",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "Quicksort",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named method for multiplying two numbers",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Repeated addition",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Ancient and folk methods that a textbook or history names",
+   "jev": 1.56,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "from the schoolbook method taught in primary school"
+   ]
+  },
+  {
+   "guess": "Schoolbook matrix multiplication",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Matrix multiplication (Strassen, Coppersmith–Winograd, Le Gall): a different problem",
+   "jev": 0.09,
+   "cost": 0
+  },
+  {
+   "guess": "Schoolbook multiplication",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "from the schoolbook method taught in primary school",
+   "jev": 1.92,
+   "cost": 1,
+   "form_of": "long multiplication"
+  },
+  {
+   "guess": "Strassen algorithm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Matrix multiplication (Strassen, Coppersmith–Winograd, Le Gall): a different problem",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "Strassen's algorithm",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Matrix multiplication (Strassen, Coppersmith–Winograd, Le Gall): a different problem",
+   "jev": 0.02,
+   "cost": 1
+  }
+ ]
+}

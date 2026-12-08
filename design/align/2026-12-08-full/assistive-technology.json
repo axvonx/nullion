@@ -1,0 +1,501 @@
+{
+ "id": "assistive-technology",
+ "prompt": "Name an assistive or accessibility technology",
+ "subtitle": "Aids for computer users; not medical devices, ARIA or standards",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Braille display": "accepted:refreshable braille display",
+  "Dragon NaturallySpeaking": "accepted:Dragon NaturallySpeaking",
+  "JAWS": "accepted:JAWS",
+  "Magnifier": "accepted:Windows Magnifier",
+  "NVDA": "accepted:NVDA",
+  "Narrator": "accepted:Narrator",
+  "Orca": "accepted:Orca",
+  "Screen magnifier": "accepted:screen magnifier",
+  "Screen reader": "accepted:screen reader",
+  "Sip and puff": "accepted:sip-and-puff",
+  "Speech recognition": "accepted:Windows Speech Recognition",
+  "Sticky keys": "accepted:Sticky Keys",
+  "Switch access": "accepted:Switch Access",
+  "TalkBack": "accepted:TalkBack",
+  "Voice control": "accepted:Voice Control",
+  "VoiceOver": "accepted:VoiceOver",
+  "ZoomText": "accepted:ZoomText",
+  "head mouse": "accepted:HeadMouse",
+  "hearing aid": "accepted:Hearing aid",
+  "live captions": "accepted:Live Caption",
+  "refreshable braille display": "accepted:refreshable braille display",
+  "sip-and-puff": "accepted:sip-and-puff"
+ },
+ "origin": {
+  "Braille display": [
+   "prior"
+  ],
+  "Dragon NaturallySpeaking": [
+   "prior"
+  ],
+  "JAWS": [
+   "prior"
+  ],
+  "Magnifier": [
+   "prior"
+  ],
+  "NVDA": [
+   "prior"
+  ],
+  "Narrator": [
+   "prior"
+  ],
+  "Orca": [
+   "prior"
+  ],
+  "Screen magnifier": [
+   "prior"
+  ],
+  "Screen reader": [
+   "prior"
+  ],
+  "Sip and puff": [
+   "prior"
+  ],
+  "Speech recognition": [
+   "prior"
+  ],
+  "Sticky keys": [
+   "prior"
+  ],
+  "Switch access": [
+   "prior"
+  ],
+  "TalkBack": [
+   "prior"
+  ],
+  "Voice control": [
+   "prior"
+  ],
+  "VoiceOver": [
+   "prior"
+  ],
+  "ZoomText": [
+   "prior"
+  ],
+  "head mouse": [
+   "prior"
+  ],
+  "hearing aid": [
+   "prior"
+  ],
+  "live captions": [
+   "prior"
+  ],
+  "refreshable braille display": [
+   "prior"
+  ],
+  "sip-and-puff": [
+   "prior"
+  ],
+  "ARIA": [
+   "haiku"
+  ],
+  "Alt text": [
+   "haiku",
+   "gemini"
+  ],
+  "Captions": [
+   "haiku"
+  ],
+  "Closed captions": [
+   "haiku",
+   "gemini"
+  ],
+  "Dictation": [
+   "haiku",
+   "gemini"
+  ],
+  "Eye tracking": [
+   "haiku"
+  ],
+  "High contrast mode": [
+   "haiku",
+   "gemini"
+  ],
+  "Subtitles": [
+   "obvious-rejected"
+  ],
+  "TTY": [
+   "gemini"
+  ],
+  "Text-to-speech": [
+   "haiku",
+   "gemini"
+  ],
+  "WCAG": [
+   "obvious-rejected"
+  ],
+  "braille": [
+   "playtest",
+   "obvious-rejected"
+  ],
+  "braille screen": [
+   "playtest"
+  ],
+  "cochlear implant": [
+   "gemini"
+  ],
+  "eye tracker": [
+   "gemini"
+  ],
+  "speech-to-text": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ARIA",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accessibility APIs and protocols: ... WAI-ARIA",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Alt text",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Web and document markup: alt text",
+   "jev": 0.59,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Web and document markup: alt text"
+   ]
+  },
+  {
+   "guess": "Captions",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "captioning and OCR aids made for people with disabilities",
+   "jev": 1.57,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Reading, captioning and OCR aids made for people with disabilities"
+   ]
+  },
+  {
+   "guess": "Closed captions",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "captioning and OCR aids made for people with disabilities",
+   "jev": 1.47,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Reading, captioning and OCR aids made for people with disabilities"
+   ]
+  },
+  {
+   "guess": "Dictation",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Speech and voice control: Dragon NaturallySpeaking",
+   "jev": 1.47,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Speech and voice control"
+   ]
+  },
+  {
+   "guess": "Eye tracking",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "eye-gaze control such as Tobii Dynavox",
+   "jev": 1.86,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "eye-gaze control such as Tobii Dynavox"
+   ]
+  },
+  {
+   "guess": "High contrast mode",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "OS built-in accessibility features ... including their named modes",
+   "jev": 1.8,
+   "cost": 2,
+   "form_of": "Windows High Contrast"
+  },
+  {
+   "guess": "Subtitles",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Web and document markup",
+   "jev": 1.47,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "not a named product, feature or hardware aid"
+   ]
+  },
+  {
+   "guess": "TTY",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Hardware made as an assistive aid",
+   "jev": 1.5,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Hardware made as an assistive aid"
+   ]
+  },
+  {
+   "guess": "Text-to-speech",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "speaks or brailles the screen",
+   "jev": 1.93,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "helps people with disabilities perceive, operate or communicate"
+   ]
+  },
+  {
+   "guess": "WCAG",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Standards and guidelines: WCAG",
+   "jev": 0.03,
+   "cost": 0
+  },
+  {
+   "guess": "braille",
+   "from": [
+    "playtest",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "refreshable braille displays and the software that drives them",
+   "jev": 1.22,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "File formats: BRF"
+   ]
+  },
+  {
+   "guess": "braille screen",
+   "from": [
+    "playtest"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "refreshable braille displays",
+   "jev": 1.81,
+   "cost": 1,
+   "form_of": "refreshable braille display"
+  },
+  {
+   "guess": "cochlear implant",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "perceive, operate or communicate with a computer",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "eye tracker",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Hardware made as an assistive aid (braille displays, switch boxes, eye trackers)",
+   "jev": 1.87,
+   "cost": 1
+  },
+  {
+   "guess": "speech-to-text",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Speech and voice control",
+   "jev": 1.92,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Speech and voice control"
+   ]
+  }
+ ]
+}

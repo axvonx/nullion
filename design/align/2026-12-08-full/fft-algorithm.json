@@ -1,0 +1,575 @@
+{
+ "id": "fft-algorithm",
+ "prompt": "Name an FFT algorithm",
+ "subtitle": "An algorithm by name, not a single transform like the DFT",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "Bluestein": "accepted:Bluestein's algorithm",
+  "Bluestein's algorithm": "accepted:Bluestein's algorithm",
+  "Cooley-Tukey": "accepted:Cooley-Tukey",
+  "Cooley-Tukey FFT": "accepted:Cooley-Tukey",
+  "Danielson-Lanczos": "accepted:Cooley-Tukey",
+  "FFTW": "accepted:FFTW",
+  "Goertzel": "accepted:Goertzel algorithm",
+  "Good-Thomas": "accepted:Good-Thomas algorithm",
+  "NTT": "accepted:number-theoretic transform",
+  "Pease FFT": "accepted:Pease FFT",
+  "Prime-factor": "accepted:Good-Thomas algorithm",
+  "Rader": "accepted:Rader's algorithm",
+  "Rader's algorithm": "accepted:Rader's algorithm",
+  "Stockham": "accepted:Stockham autosort FFT",
+  "Winograd": "accepted:Winograd FFT",
+  "Winograd FFT": "accepted:Winograd FFT",
+  "prime factor algorithm": "accepted:Good-Thomas algorithm",
+  "radix-2": "accepted:Cooley-Tukey",
+  "radix-2 FFT": "accepted:Cooley-Tukey",
+  "radix-4": "accepted:radix-4 FFT",
+  "split-radix": "accepted:Split-radix"
+ },
+ "origin": {
+  "Bluestein": [
+   "prior"
+  ],
+  "Bluestein's algorithm": [
+   "prior"
+  ],
+  "Cooley-Tukey": [
+   "prior"
+  ],
+  "Cooley-Tukey FFT": [
+   "prior"
+  ],
+  "Danielson-Lanczos": [
+   "prior"
+  ],
+  "FFTW": [
+   "prior"
+  ],
+  "Goertzel": [
+   "prior"
+  ],
+  "Good-Thomas": [
+   "prior"
+  ],
+  "NTT": [
+   "prior"
+  ],
+  "Pease FFT": [
+   "prior"
+  ],
+  "Prime-factor": [
+   "prior"
+  ],
+  "Rader": [
+   "prior"
+  ],
+  "Rader's algorithm": [
+   "prior"
+  ],
+  "Stockham": [
+   "prior"
+  ],
+  "Winograd": [
+   "prior"
+  ],
+  "Winograd FFT": [
+   "prior"
+  ],
+  "prime factor algorithm": [
+   "prior"
+  ],
+  "radix-2": [
+   "prior"
+  ],
+  "radix-2 FFT": [
+   "prior"
+  ],
+  "radix-4": [
+   "prior"
+  ],
+  "split-radix": [
+   "prior"
+  ],
+  "Bit-reversal FFT": [
+   "haiku"
+  ],
+  "Bruun": [
+   "gemini"
+  ],
+  "DFT": [
+   "haiku",
+   "gemini"
+  ],
+  "DIT": [
+   "gemini"
+  ],
+  "FFT": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "FHT": [
+   "gemini"
+  ],
+  "Fast Fourier Transform": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Hartley": [
+   "gemini"
+  ],
+  "Iterative FFT": [
+   "haiku"
+  ],
+  "KissFFT": [
+   "gemini"
+  ],
+  "PFA": [
+   "haiku"
+  ],
+  "Pease": [
+   "gemini"
+  ],
+  "PocketFFT": [
+   "gemini"
+  ],
+  "Radix-2 DIT": [
+   "haiku"
+  ],
+  "cuFFT": [
+   "gemini"
+  ],
+  "decimation in frequency": [
+   "gemini"
+  ],
+  "decimation in time": [
+   "gemini"
+  ],
+  "mixed radix": [
+   "haiku"
+  ],
+  "mixed-radix": [
+   "gemini"
+  ],
+  "radix-2 DIF": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "FFT",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "Bit-reversal FFT",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms with no named algorithm behind them",
+   "jev": 1.24,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic terms with no named algorithm behind them"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Bruun",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Bruun's polynomial-based FFT",
+   "jev": 1.81,
+   "cost": 1,
+   "form_of": "Bruun's FFT algorithm"
+  },
+  {
+   "guess": "DFT",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Single DFT definitions or the transform itself",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "DIT",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "the original radix-2 decimation-in-time",
+   "jev": 1.72,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "original radix-2 decimation-in-time and decimation-in-frequency FFT"
+   ]
+  },
+  {
+   "guess": "FHT",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-FFT transforms and filters",
+   "jev": 1.11,
+   "cost": 1
+  },
+  {
+   "guess": "Fast Fourier Transform",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Generic terms with no named algorithm behind them",
+   "jev": 0.73,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Single DFT definitions or the transform itself"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Hartley",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-FFT transforms and filters",
+   "jev": 0.5,
+   "cost": 1
+  },
+  {
+   "guess": "Iterative FFT",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms with no named algorithm behind them",
+   "jev": 1.68,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic terms with no named algorithm behind them"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "KissFFT",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Library function calls and API symbols",
+   "jev": 1.13,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Library function calls and API symbols"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "PFA",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "prime-factor: the Good-Thomas algorithm",
+   "jev": 1.84,
+   "cost": 1
+  },
+  {
+   "guess": "Pease",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the Pease FFT",
+   "jev": 1.52,
+   "cost": 1,
+   "form_of": "Pease FFT"
+  },
+  {
+   "guess": "PocketFFT",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Library function calls and API symbols",
+   "jev": 0.54,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Library function calls and API symbols"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Radix-2 DIT",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "radix-2 decimation-in-time",
+   "jev": 1.94,
+   "cost": 1,
+   "form_of": "Cooley-Tukey"
+  },
+  {
+   "guess": "cuFFT",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Library function calls and API symbols",
+   "jev": 0.92,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Library function calls and API symbols"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "decimation in frequency",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "the original radix-2 decimation-in-time and decimation-in-frequency FFT",
+   "jev": 1.77,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "radix-2 decimation-in-time and decimation-in-frequency FFT"
+   ],
+   "by": "sonnet",
+   "form_of": "decimation-in-frequency FFT"
+  },
+  {
+   "guess": "decimation in time",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "the original radix-2 decimation-in-time and decimation-in-frequency FFT",
+   "jev": 1.59,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "radix-2 decimation-in-time and decimation-in-frequency FFT"
+   ],
+   "by": "sonnet",
+   "form_of": "decimation-in-time FFT"
+  },
+  {
+   "guess": "mixed radix",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "its mixed-radix generalisation",
+   "jev": 1.54,
+   "cost": 1,
+   "form_of": "mixed-radix FFT"
+  },
+  {
+   "guess": "mixed-radix",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "its mixed-radix generalisation",
+   "jev": 1.44,
+   "cost": 1,
+   "form_of": "mixed-radix FFT"
+  },
+  {
+   "guess": "radix-2 DIF",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "radix-2 decimation-in-frequency",
+   "jev": 1.94,
+   "cost": 1,
+   "form_of": "Cooley-Tukey"
+  }
+ ]
+}

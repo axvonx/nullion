@@ -1,0 +1,261 @@
+{
+ "id": "profiler",
+ "prompt": "Name a profiler",
+ "subtitle": "Program-level tools, not monitoring services like New Relic",
+ "has_spec": true,
+ "probes": 31,
+ "accepted": {
+  "AQtime": "accepted:AQtime",
+  "Blackfire": "accepted:Blackfire Profiler",
+  "Chrome DevTools": "accepted:Chrome DevTools",
+  "Chrome DevTools profiler": "accepted:Chrome DevTools profiler",
+  "Instruments": "accepted:Instruments",
+  "Intel VTune": "accepted:VTune",
+  "JProfiler": "accepted:JProfiler",
+  "Linux perf": "accepted:perf",
+  "Tracy": "accepted:Tracy",
+  "VTune": "accepted:VTune",
+  "Valgrind": "accepted:Valgrind",
+  "VisualVM": "accepted:VisualVM",
+  "Xdebug": "accepted:Xdebug",
+  "async-profiler": "accepted:async-profiler",
+  "cProfile": "accepted:cProfile",
+  "cachegrind": "accepted:Cachegrind",
+  "callgrind": "accepted:Callgrind",
+  "dotTrace": "accepted:dotTrace",
+  "dtrace": "accepted:DTrace",
+  "flamegraph": "accepted:flame graph",
+  "gprof": "accepted:gprof",
+  "oprofile": "accepted:OProfile",
+  "perf": "accepted:perf",
+  "pprof": "accepted:pprof",
+  "py-spy": "accepted:py-spy"
+ },
+ "origin": {
+  "AQtime": [
+   "prior"
+  ],
+  "Blackfire": [
+   "prior"
+  ],
+  "Chrome DevTools": [
+   "prior"
+  ],
+  "Chrome DevTools profiler": [
+   "prior"
+  ],
+  "Instruments": [
+   "prior"
+  ],
+  "Intel VTune": [
+   "prior"
+  ],
+  "JProfiler": [
+   "prior"
+  ],
+  "Linux perf": [
+   "prior"
+  ],
+  "Tracy": [
+   "prior"
+  ],
+  "VTune": [
+   "prior"
+  ],
+  "Valgrind": [
+   "prior"
+  ],
+  "VisualVM": [
+   "prior"
+  ],
+  "Xdebug": [
+   "prior"
+  ],
+  "async-profiler": [
+   "prior"
+  ],
+  "cProfile": [
+   "prior"
+  ],
+  "cachegrind": [
+   "prior"
+  ],
+  "callgrind": [
+   "prior"
+  ],
+  "dotTrace": [
+   "prior"
+  ],
+  "dtrace": [
+   "prior"
+  ],
+  "flamegraph": [
+   "prior"
+  ],
+  "gprof": [
+   "prior"
+  ],
+  "oprofile": [
+   "prior"
+  ],
+  "perf": [
+   "prior"
+  ],
+  "pprof": [
+   "prior"
+  ],
+  "py-spy": [
+   "prior"
+  ],
+  "Dynatrace": [
+   "obvious-rejected"
+  ],
+  "RenderDoc": [
+   "gemini"
+  ],
+  "Xcode Instruments": [
+   "haiku",
+   "gemini"
+  ],
+  "YourKit": [
+   "haiku",
+   "gemini"
+  ],
+  "ltrace": [
+   "haiku"
+  ],
+  "strace": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Dynatrace",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "APM products whose main job is request tracing",
+   "jev": 0.09,
+   "cost": 0
+  },
+  {
+   "guess": "RenderDoc",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Debuggers and tracers that are not profilers",
+   "jev": 1.31,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "measures where a program spends time"
+   ]
+  },
+  {
+   "guess": "Xcode Instruments",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Instruments on macOS",
+   "jev": 1.92,
+   "cost": 2,
+   "form_of": "Instruments"
+  },
+  {
+   "guess": "YourKit",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named profilers: standalone programs",
+   "jev": 1.95,
+   "cost": 2
+  },
+  {
+   "guess": "ltrace",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Debuggers and tracers that are not profilers (gdb, strace, ltrace)",
+   "jev": 1.12,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Debuggers and tracers that are not profilers (gdb, strace, ltrace)"
+   ]
+  },
+  {
+   "guess": "strace",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Debuggers and tracers that are not profilers (gdb, strace, ltrace)",
+   "jev": 0.85,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Debuggers and tracers that are not profilers (gdb, strace, ltrace)"
+   ]
+  }
+ ]
+}

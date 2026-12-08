@@ -1,0 +1,477 @@
+{
+ "id": "system-on-chip",
+ "prompt": "Name a system on a chip",
+ "subtitle": "The chip itself, not a board or device like Raspberry Pi",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "A17 Pro": "accepted:Apple A17 Pro",
+  "Allwinner": "accepted:Allwinner A64",
+  "Apple M1": "accepted:Apple M1",
+  "Apple M2": "accepted:Apple M2",
+  "Apple M3": "accepted:Apple M3",
+  "Apple silicon": "accepted:Apple silicon",
+  "Broadcom BCM2711": "accepted:Broadcom BCM2711",
+  "Dimensity 9300": "accepted:MediaTek Dimensity 9300",
+  "ESP32": "accepted:ESP32",
+  "ESP8266": "accepted:ESP8266",
+  "Exynos": "accepted:Exynos",
+  "Google Tensor": "accepted:Google Tensor",
+  "HiSilicon Kirin": "accepted:Kirin",
+  "Intel Atom": "accepted:Intel Atom",
+  "Kirin 9000": "accepted:Kirin",
+  "M1": "accepted:Apple M1",
+  "MediaTek Dimensity": "accepted:MediaTek Dimensity",
+  "Nvidia Tegra": "accepted:Tegra",
+  "Qualcomm Snapdragon": "accepted:Snapdragon",
+  "RP2040": "accepted:RP2040",
+  "STM32": "accepted:STM32",
+  "Snapdragon": "accepted:Snapdragon",
+  "Snapdragon 8 Gen 3": "accepted:Snapdragon 8 Gen 3",
+  "Tegra": "accepted:Tegra",
+  "Tegra X1": "accepted:Tegra X1",
+  "nRF52840": "accepted:nRF52840"
+ },
+ "origin": {
+  "A17 Pro": [
+   "prior"
+  ],
+  "Allwinner": [
+   "prior"
+  ],
+  "Apple M1": [
+   "prior"
+  ],
+  "Apple M2": [
+   "prior"
+  ],
+  "Apple M3": [
+   "prior"
+  ],
+  "Apple silicon": [
+   "prior"
+  ],
+  "Broadcom BCM2711": [
+   "prior"
+  ],
+  "Dimensity 9300": [
+   "prior"
+  ],
+  "ESP32": [
+   "prior"
+  ],
+  "ESP8266": [
+   "prior"
+  ],
+  "Exynos": [
+   "prior"
+  ],
+  "Google Tensor": [
+   "prior"
+  ],
+  "HiSilicon Kirin": [
+   "prior"
+  ],
+  "Intel Atom": [
+   "prior"
+  ],
+  "Kirin 9000": [
+   "prior"
+  ],
+  "M1": [
+   "prior"
+  ],
+  "MediaTek Dimensity": [
+   "prior"
+  ],
+  "Nvidia Tegra": [
+   "prior"
+  ],
+  "Qualcomm Snapdragon": [
+   "prior"
+  ],
+  "RP2040": [
+   "prior"
+  ],
+  "STM32": [
+   "prior"
+  ],
+  "Snapdragon": [
+   "prior"
+  ],
+  "Snapdragon 8 Gen 3": [
+   "prior"
+  ],
+  "Tegra": [
+   "prior"
+  ],
+  "Tegra X1": [
+   "prior"
+  ],
+  "nRF52840": [
+   "prior"
+  ],
+  "7c": [
+   "obvious-rejected"
+  ],
+  "A14 Bionic": [
+   "gemini"
+  ],
+  "ARM SoC": [
+   "haiku"
+  ],
+  "CPU and GPU": [
+   "haiku"
+  ],
+  "Intel Core": [
+   "haiku"
+  ],
+  "Microcontroller": [
+   "haiku"
+  ],
+  "Motherboard": [
+   "haiku"
+  ],
+  "Qualcomm": [
+   "haiku"
+  ],
+  "RISC-V": [
+   "haiku"
+  ],
+  "Raspberry Pi": [
+   "haiku"
+  ],
+  "Raspberry Pi Pico": [
+   "haiku"
+  ],
+  "Ryzen": [
+   "haiku"
+  ],
+  "SoC": [
+   "haiku"
+  ],
+  "System on Chip": [
+   "haiku"
+  ],
+  "System on a Chip": [
+   "haiku"
+  ],
+  "Tensor G3": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "System on Chip",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "System on a Chip",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "7c",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "The answer is the SoC's name",
+   "jev": 0.81,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Snapdragon family named chip, but bare \"7c\" lacks the family name"
+   ]
+  },
+  {
+   "guess": "A14 Bionic",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "mobile application processors",
+   "jev": 1.88,
+   "cost": 1,
+   "form_of": "Apple A14"
+  },
+  {
+   "guess": "ARM SoC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named family or kind",
+   "jev": 0.89,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "The answer is the SoC's name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "CPU and GPU",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Standalone CPUs, GPUs or memory",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "Intel Core",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Standalone CPUs",
+   "jev": 0.44,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Standalone CPUs, GPUs or memory"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Microcontroller",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "The answer is the SoC's name",
+   "jev": 0.99,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "The answer is the SoC's name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Motherboard",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Boards, devices and products",
+   "jev": 0.0,
+   "cost": 1
+  },
+  {
+   "guess": "Qualcomm",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "The answer is the SoC's name",
+   "jev": 0.46,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "A named integrated circuit design or product line"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "RISC-V",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "ISAs with no system around them",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "Raspberry Pi",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Boards, devices and products that merely use a SoC",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Raspberry Pi Pico",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Boards, devices and products that merely use a SoC",
+   "jev": 0.57,
+   "cost": 1
+  },
+  {
+   "guess": "Ryzen",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "AMD Ryzen APUs",
+   "jev": 0.47,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "AMD Ryzen APUs"
+   ]
+  },
+  {
+   "guess": "SoC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The answer is the SoC's name",
+   "jev": 0.54,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "The answer is the SoC's name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Tensor G3",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "mobile application processors",
+   "jev": 1.86,
+   "cost": 1,
+   "form_of": "Google Tensor G3"
+  }
+ ]
+}

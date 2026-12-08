@@ -1,0 +1,605 @@
+{
+ "id": "storage-engine",
+ "prompt": "Name a storage engine",
+ "subtitle": "Engine under a database, not the server, a file system or a B-tree",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "Archive": "accepted:Archive",
+  "Aria": "accepted:Aria",
+  "Badger": "accepted:Badger",
+  "BadgerDB": "accepted:Badger",
+  "Berkeley DB": "accepted:Berkeley DB",
+  "BerkeleyDB": "accepted:Berkeley DB",
+  "Bitcask": "accepted:Bitcask",
+  "ISAM": "accepted:ISAM",
+  "InnoDB": "accepted:InnoDB",
+  "LMDB": "accepted:LMDB",
+  "LevelDB": "accepted:LevelDB",
+  "MEMORY": "accepted:MEMORY",
+  "MyISAM": "accepted:MyISAM",
+  "MyRocks": "accepted:MyRocks",
+  "Pebble": "accepted:Pebble",
+  "RocksDB": "accepted:RocksDB",
+  "SQLite": "accepted:SQLite",
+  "TokuDB": "accepted:TokuDB",
+  "WiredTiger": "accepted:WiredTiger"
+ },
+ "origin": {
+  "Archive": [
+   "prior"
+  ],
+  "Aria": [
+   "prior"
+  ],
+  "Badger": [
+   "prior"
+  ],
+  "BadgerDB": [
+   "prior"
+  ],
+  "Berkeley DB": [
+   "prior"
+  ],
+  "BerkeleyDB": [
+   "prior"
+  ],
+  "Bitcask": [
+   "prior"
+  ],
+  "ISAM": [
+   "prior"
+  ],
+  "InnoDB": [
+   "prior"
+  ],
+  "LMDB": [
+   "prior"
+  ],
+  "LevelDB": [
+   "prior"
+  ],
+  "MEMORY": [
+   "prior"
+  ],
+  "MyISAM": [
+   "prior"
+  ],
+  "MyRocks": [
+   "prior"
+  ],
+  "Pebble": [
+   "prior"
+  ],
+  "RocksDB": [
+   "prior"
+  ],
+  "SQLite": [
+   "prior"
+  ],
+  "TokuDB": [
+   "prior"
+  ],
+  "WiredTiger": [
+   "prior"
+  ],
+  "B-tree": [
+   "gemini"
+  ],
+  "Btrfs": [
+   "haiku"
+  ],
+  "Cassandra": [
+   "haiku",
+   "gemini"
+  ],
+  "Ceph": [
+   "gemini"
+  ],
+  "H2": [
+   "obvious-rejected"
+  ],
+  "HBase": [
+   "haiku"
+  ],
+  "LSM-tree": [
+   "gemini"
+  ],
+  "Memcached": [
+   "obvious-rejected"
+  ],
+  "MongoDB": [
+   "haiku",
+   "playtest"
+  ],
+  "MySQL": [
+   "haiku"
+  ],
+  "NTFS": [
+   "gemini"
+  ],
+  "Oracle": [
+   "haiku"
+  ],
+  "PostgreSQL": [
+   "haiku"
+  ],
+  "Postgres": [
+   "haiku"
+  ],
+  "Redis": [
+   "haiku"
+  ],
+  "S3": [
+   "gemini"
+  ],
+  "SQL Server": [
+   "haiku"
+  ],
+  "TigerBeetle": [
+   "gemini"
+  ],
+  "ZFS": [
+   "gemini"
+  ],
+  "amazon s3 glacier deep": [
+   "playtest"
+  ],
+  "ext4": [
+   "haiku",
+   "gemini"
+  ],
+  "glacier deep": [
+   "playtest"
+  ],
+  "mariadb": [
+   "playtest"
+  ],
+  "s3 glacier deep": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "B-tree",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Index and data-structure names: B-tree",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Btrfs",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "File systems: ext4, ZFS, btrfs",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "Cassandra",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.59,
+   "cost": 2
+  },
+  {
+   "guess": "Ceph",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "It is the layer under a database's query processing",
+   "jev": 0.42,
+   "cost": 1
+  },
+  {
+   "guess": "H2",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 1.33,
+   "cost": 0
+  },
+  {
+   "guess": "HBase",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.92,
+   "cost": 1
+  },
+  {
+   "guess": "LSM-tree",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Index and data-structure names: B-tree, LSM-tree",
+   "jev": 0.84,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Index and data-structure names: B-tree, LSM-tree, skip list"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Memcached",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.17,
+   "cost": 0
+  },
+  {
+   "guess": "MongoDB",
+   "from": [
+    "haiku",
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.33,
+   "cost": 2
+  },
+  {
+   "guess": "MySQL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "NTFS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "File systems",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Oracle",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "PostgreSQL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "Postgres",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "Redis",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.32,
+   "cost": 1
+  },
+  {
+   "guess": "S3",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "It is the layer under a database's query processing",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "SQL Server",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "TigerBeetle",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 1.0,
+   "cost": 1
+  },
+  {
+   "guess": "ZFS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "File systems: ext4, ZFS",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "amazon s3 glacier deep",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "It is the layer under a database's query processing",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "ext4",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "File systems: ext4",
+   "jev": 0.06,
+   "cost": 2
+  },
+  {
+   "guess": "glacier deep",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "It is the layer under a database's query processing",
+   "jev": 0.51,
+   "cost": 1
+  },
+  {
+   "guess": "mariadb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Whole database servers and products",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "s3 glacier deep",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "It is the layer under a database's query processing",
+   "jev": 0.21,
+   "cost": 1
+  }
+ ]
+}

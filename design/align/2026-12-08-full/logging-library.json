@@ -1,0 +1,218 @@
+{
+ "id": "logging-library",
+ "prompt": "Name a logging library",
+ "subtitle": "A library, not syslog, log collectors or analysis tools like Splunk",
+ "has_spec": true,
+ "probes": 31,
+ "accepted": {
+  "Bunyan": "accepted:Bunyan",
+  "Log4J 2": "accepted:log4j",
+  "Logback": "accepted:Logback",
+  "Loguru": "accepted:loguru",
+  "Monolog": "accepted:Monolog",
+  "NLog": "accepted:NLog",
+  "Pino": "accepted:pino",
+  "Python logging": "accepted:Python logging module",
+  "SLF4J": "accepted:SLF4J",
+  "Serilog": "accepted:Serilog",
+  "Winston": "accepted:winston",
+  "Zap": "accepted:zap",
+  "commons-logging": "accepted:Apache Commons Logging",
+  "env_logger": "accepted:env_logger",
+  "glog": "accepted:glog",
+  "jul": "accepted:java.util.logging",
+  "log4cxx": "accepted:log4cxx",
+  "log4j": "accepted:log4j",
+  "log4j2": "accepted:log4j",
+  "log4net": "accepted:log4net",
+  "logging": "accepted:Python logging module",
+  "logrus": "accepted:logrus",
+  "slog": "accepted:slog",
+  "spdlog": "accepted:spdlog",
+  "structlog": "accepted:structlog",
+  "tracing": "accepted:tracing",
+  "zerolog": "accepted:zerolog"
+ },
+ "origin": {
+  "Bunyan": [
+   "prior"
+  ],
+  "Log4J 2": [
+   "prior"
+  ],
+  "Logback": [
+   "prior"
+  ],
+  "Loguru": [
+   "prior"
+  ],
+  "Monolog": [
+   "prior"
+  ],
+  "NLog": [
+   "prior"
+  ],
+  "Pino": [
+   "prior"
+  ],
+  "Python logging": [
+   "prior"
+  ],
+  "SLF4J": [
+   "prior"
+  ],
+  "Serilog": [
+   "prior"
+  ],
+  "Winston": [
+   "prior"
+  ],
+  "Zap": [
+   "prior"
+  ],
+  "commons-logging": [
+   "prior"
+  ],
+  "env_logger": [
+   "prior"
+  ],
+  "glog": [
+   "prior"
+  ],
+  "jul": [
+   "prior"
+  ],
+  "log4cxx": [
+   "prior"
+  ],
+  "log4j": [
+   "prior"
+  ],
+  "log4j2": [
+   "prior"
+  ],
+  "log4net": [
+   "prior"
+  ],
+  "logging": [
+   "prior"
+  ],
+  "logrus": [
+   "prior"
+  ],
+  "slog": [
+   "prior"
+  ],
+  "spdlog": [
+   "prior"
+  ],
+  "structlog": [
+   "prior"
+  ],
+  "tracing": [
+   "prior"
+  ],
+  "zerolog": [
+   "prior"
+  ],
+  "NSLog": [
+   "obvious-rejected"
+  ],
+  "Timber": [
+   "haiku"
+  ],
+  "morgan": [
+   "gemini"
+  ],
+  "syslog": [
+   "gemini",
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "NSLog",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "It does not cover the calls a program makes into a library",
+   "jev": 1.47,
+   "cost": 0,
+   "sonnet": [
+    "in",
+    "out",
+    "Calls and functions"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Timber",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A software library, framework or facade that a program uses to record leveled diagnostic messages",
+   "jev": 1.72,
+   "cost": 1
+  },
+  {
+   "guess": "morgan",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "record leveled diagnostic messages",
+   "jev": 1.07,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "leveled diagnostic messages"
+   ]
+  },
+  {
+   "guess": "syslog",
+   "from": [
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Calls and functions: syslog(3)",
+   "jev": 0.05,
+   "cost": 1
+  }
+ ]
+}

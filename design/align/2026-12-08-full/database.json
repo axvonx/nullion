@@ -1,0 +1,382 @@
+{
+ "id": "database",
+ "prompt": "Name a database",
+ "subtitle": "A database system, not a debugger, query language or tool",
+ "has_spec": true,
+ "probes": 40,
+ "accepted": {
+  "Access": "accepted:Microsoft Access",
+  "BigQuery": "accepted:Google BigQuery",
+  "Cassandra": "accepted:Apache Cassandra",
+  "CockroachDB": "accepted:CockroachDB",
+  "CouchDB": "accepted:CouchDB",
+  "DB2": "accepted:IBM Db2",
+  "DuckDB": "accepted:DuckDB",
+  "DynamoDB": "accepted:Amazon DynamoDB",
+  "Elasticsearch": "accepted:Elasticsearch",
+  "Excel": "accepted:Microsoft Excel",
+  "InfluxDB": "accepted:InfluxDB",
+  "Informix": "accepted:Informix",
+  "MariaDB": "accepted:MariaDB",
+  "Microsoft Access": "accepted:Microsoft Access",
+  "Mongo": "accepted:MongoDB",
+  "MongoDB": "accepted:MongoDB",
+  "MySQL": "accepted:MySQL",
+  "Neo4j": "accepted:Neo4j",
+  "Oracle": "accepted:Oracle Database",
+  "PostgreSQL": "accepted:PostgreSQL",
+  "Postgres": "accepted:PostgreSQL",
+  "Realm": "accepted:Realm",
+  "Redis": "accepted:Redis",
+  "SQL Server": "accepted:Microsoft SQL Server",
+  "SQLite": "accepted:SQLite",
+  "Snowflake": "accepted:Snowflake",
+  "Supabase": "accepted:Supabase",
+  "Sybase": "accepted:Sybase",
+  "firestore": "accepted:Firestore"
+ },
+ "origin": {
+  "Access": [
+   "prior"
+  ],
+  "BigQuery": [
+   "prior"
+  ],
+  "Cassandra": [
+   "prior"
+  ],
+  "CockroachDB": [
+   "prior"
+  ],
+  "CouchDB": [
+   "prior"
+  ],
+  "DB2": [
+   "prior"
+  ],
+  "DuckDB": [
+   "prior"
+  ],
+  "DynamoDB": [
+   "prior"
+  ],
+  "Elasticsearch": [
+   "prior"
+  ],
+  "Excel": [
+   "prior"
+  ],
+  "InfluxDB": [
+   "prior"
+  ],
+  "Informix": [
+   "prior"
+  ],
+  "MariaDB": [
+   "prior"
+  ],
+  "Microsoft Access": [
+   "prior"
+  ],
+  "Mongo": [
+   "prior"
+  ],
+  "MongoDB": [
+   "prior"
+  ],
+  "MySQL": [
+   "prior"
+  ],
+  "Neo4j": [
+   "prior"
+  ],
+  "Oracle": [
+   "prior"
+  ],
+  "PostgreSQL": [
+   "prior"
+  ],
+  "Postgres": [
+   "prior"
+  ],
+  "Realm": [
+   "prior"
+  ],
+  "Redis": [
+   "prior"
+  ],
+  "SQL Server": [
+   "prior"
+  ],
+  "SQLite": [
+   "prior"
+  ],
+  "Snowflake": [
+   "prior"
+  ],
+  "Supabase": [
+   "prior"
+  ],
+  "Sybase": [
+   "prior"
+  ],
+  "firestore": [
+   "prior"
+  ],
+  "Couch": [
+   "haiku"
+  ],
+  "Firebase": [
+   "haiku",
+   "gemini"
+  ],
+  "SQL": [
+   "haiku"
+  ],
+  "apache": [
+   "playtest"
+  ],
+  "edb": [
+   "playtest"
+  ],
+  "g": [
+   "playtest"
+  ],
+  "gdb": [
+   "playtest"
+  ],
+  "mdb": [
+   "playtest"
+  ],
+  "pdb": [
+   "playtest"
+  ],
+  "qdb": [
+   "playtest"
+  ],
+  "wdb": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Couch",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Apache CouchDB",
+   "jev": 1.29,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Apache CouchDB"
+   ]
+  },
+  {
+   "guess": "Firebase",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Hosted or cloud database services",
+   "jev": 1.61,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "hosted or cloud database services sold under their own product name"
+   ]
+  },
+  {
+   "guess": "SQL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query languages and data models",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "apache",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "edb",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named DBMS products, current or historical",
+   "jev": 0.68,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Named DBMS products, current or historical"
+   ]
+  },
+  {
+   "guess": "g",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.38,
+   "cost": 1
+  },
+  {
+   "guess": "gdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "mdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data file formats",
+   "jev": 1.34,
+   "cost": 1
+  },
+  {
+   "guess": "pdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "qdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named DBMS products",
+   "jev": 0.3,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named DBMS products, current or historical"
+   ]
+  },
+  {
+   "guess": "wdb",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named database management system",
+   "jev": 0.37,
+   "cost": 1
+  }
+ ]
+}

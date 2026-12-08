@@ -1,0 +1,197 @@
+{
+ "id": "historical-cipher",
+ "prompt": "Name a historical cipher",
+ "subtitle": "Pre-1970 ciphers, not codes like Morse or modern ones like DES",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "ADFGVX": "accepted:ADFGVX",
+  "Affine cipher": "accepted:Affine cipher",
+  "Alberti cipher": "accepted:Alberti cipher",
+  "Atbash": "accepted:Atbash",
+  "Autokey cipher": "accepted:Autokey cipher",
+  "Bacon's cipher": "accepted:Baconian cipher",
+  "Beaufort cipher": "accepted:Beaufort cipher",
+  "Bifid cipher": "accepted:Bifid cipher",
+  "Book cipher": "accepted:Book cipher",
+  "Caesar": "accepted:Caesar cipher",
+  "Caesar cipher": "accepted:Caesar cipher",
+  "Caesar shift": "accepted:Caesar cipher",
+  "Enigma": "accepted:Enigma",
+  "Enigma machine": "accepted:Enigma",
+  "Four-square cipher": "accepted:Four-square cipher",
+  "Hill cipher": "accepted:Hill cipher",
+  "Lorenz cipher": "accepted:Lorenz cipher",
+  "Nihilist cipher": "accepted:Nihilist cipher",
+  "One-time pad": "accepted:One-time pad",
+  "Pigpen": "accepted:pigpen cipher",
+  "Pigpen cipher": "accepted:pigpen cipher",
+  "Playfair": "accepted:Playfair cipher",
+  "Playfair cipher": "accepted:Playfair cipher",
+  "Polybius square": "accepted:Polybius square",
+  "ROT-13": "accepted:Caesar cipher",
+  "ROT13": "accepted:Caesar cipher",
+  "Rail fence": "accepted:Rail fence cipher",
+  "Rail fence cipher": "accepted:Rail fence cipher",
+  "Scytale": "accepted:scytale",
+  "Substitution cipher": "accepted:Simple substitution",
+  "Vernam cipher": "accepted:One-time pad",
+  "Vigenere": "accepted:Vigenère cipher",
+  "Vigenere cipher": "accepted:Vigenère cipher",
+  "Vigenère": "accepted:Vigenère cipher"
+ },
+ "origin": {
+  "ADFGVX": [
+   "prior"
+  ],
+  "Affine cipher": [
+   "prior"
+  ],
+  "Alberti cipher": [
+   "prior"
+  ],
+  "Atbash": [
+   "prior"
+  ],
+  "Autokey cipher": [
+   "prior"
+  ],
+  "Bacon's cipher": [
+   "prior"
+  ],
+  "Beaufort cipher": [
+   "prior"
+  ],
+  "Bifid cipher": [
+   "prior"
+  ],
+  "Book cipher": [
+   "prior"
+  ],
+  "Caesar": [
+   "prior"
+  ],
+  "Caesar cipher": [
+   "prior"
+  ],
+  "Caesar shift": [
+   "prior"
+  ],
+  "Enigma": [
+   "prior"
+  ],
+  "Enigma machine": [
+   "prior"
+  ],
+  "Four-square cipher": [
+   "prior"
+  ],
+  "Hill cipher": [
+   "prior"
+  ],
+  "Lorenz cipher": [
+   "prior"
+  ],
+  "Nihilist cipher": [
+   "prior"
+  ],
+  "One-time pad": [
+   "prior"
+  ],
+  "Pigpen": [
+   "prior"
+  ],
+  "Pigpen cipher": [
+   "prior"
+  ],
+  "Playfair": [
+   "prior"
+  ],
+  "Playfair cipher": [
+   "prior"
+  ],
+  "Polybius square": [
+   "prior"
+  ],
+  "ROT-13": [
+   "prior"
+  ],
+  "ROT13": [
+   "prior"
+  ],
+  "Rail fence": [
+   "prior"
+  ],
+  "Rail fence cipher": [
+   "prior"
+  ],
+  "Scytale": [
+   "prior"
+  ],
+  "Substitution cipher": [
+   "prior"
+  ],
+  "Vernam cipher": [
+   "prior"
+  ],
+  "Vigenere": [
+   "prior"
+  ],
+  "Vigenere cipher": [
+   "prior"
+  ],
+  "Vigenère": [
+   "prior"
+  ],
+  "Navajo code": [
+   "gemini"
+  ],
+  "chacha20": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Navajo code",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "classical substitution and transposition methods",
+   "jev": 0.16,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Individual keys, codebooks, settings or messages"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "chacha20",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not modern algorithms such as AES or RSA",
+   "jev": 0.01,
+   "cost": 1
+  }
+ ]
+}

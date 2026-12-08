@@ -1,0 +1,167 @@
+{
+ "id": "x86-instruction",
+ "prompt": "Name an x86 instruction",
+ "subtitle": "A single mnemonic, not an extension name like SSE or AVX",
+ "has_spec": false,
+ "probes": 31,
+ "accepted": {
+  "ADD": "accepted:ADD",
+  "CALL": "accepted:CALL",
+  "CMP": "accepted:CMP",
+  "CPUID": "accepted:CPUID",
+  "HLT": "accepted:HLT",
+  "IMUL": "accepted:IMUL",
+  "JE": "accepted:Jcc",
+  "JMP": "accepted:JMP",
+  "LEA": "accepted:LEA",
+  "LOOP": "accepted:LOOP",
+  "MOV": "accepted:MOV",
+  "MOVSB": "accepted:MOVS",
+  "NOP": "accepted:NOP",
+  "POP": "accepted:POP",
+  "PUSH": "accepted:PUSH",
+  "RET": "accepted:RET",
+  "SHL": "accepted:SAL",
+  "SYSCALL": "accepted:SYSCALL",
+  "and": "accepted:AND",
+  "dec": "accepted:DEC",
+  "div": "accepted:DIV",
+  "inc": "accepted:INC",
+  "int": "accepted:INT n",
+  "jne": "accepted:Jcc",
+  "mul": "accepted:MUL",
+  "or": "accepted:OR",
+  "sub": "accepted:SUB",
+  "test": "accepted:TEST",
+  "xor": "accepted:XOR"
+ },
+ "origin": {
+  "ADD": [
+   "prior"
+  ],
+  "CALL": [
+   "prior"
+  ],
+  "CMP": [
+   "prior"
+  ],
+  "CPUID": [
+   "prior"
+  ],
+  "HLT": [
+   "prior"
+  ],
+  "IMUL": [
+   "prior"
+  ],
+  "JE": [
+   "prior"
+  ],
+  "JMP": [
+   "prior"
+  ],
+  "LEA": [
+   "prior"
+  ],
+  "LOOP": [
+   "prior"
+  ],
+  "MOV": [
+   "prior"
+  ],
+  "MOVSB": [
+   "prior"
+  ],
+  "NOP": [
+   "prior"
+  ],
+  "POP": [
+   "prior"
+  ],
+  "PUSH": [
+   "prior"
+  ],
+  "RET": [
+   "prior"
+  ],
+  "SHL": [
+   "prior"
+  ],
+  "SYSCALL": [
+   "prior"
+  ],
+  "and": [
+   "prior"
+  ],
+  "dec": [
+   "prior"
+  ],
+  "div": [
+   "prior"
+  ],
+  "inc": [
+   "prior"
+  ],
+  "int": [
+   "prior"
+  ],
+  "jne": [
+   "prior"
+  ],
+  "mul": [
+   "prior"
+  ],
+  "or": [
+   "prior"
+  ],
+  "sub": [
+   "prior"
+  ],
+  "test": [
+   "prior"
+  ],
+  "xor": [
+   "prior"
+  ],
+  "INT 0x80": [
+   "haiku"
+  ],
+  "XOR eax, eax": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "XOR eax, eax",
+   "from": [
+    "haiku"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "INT 0x80",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "a mnemonic for an x86 or x86-64 machine instruction",
+   "jev": 1.33,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "a mnemonic for an x86 or x86-64 machine instruction"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,537 @@
+{
+ "id": "file-sharing",
+ "prompt": "Name a file-sharing network or program",
+ "subtitle": "Peer-to-peer networks or clients, not cloud storage or FTP",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "Ares": "accepted:Ares Galaxy",
+  "BearShare": "accepted:BearShare",
+  "BitComet": "accepted:BitComet",
+  "BitTorrent": "accepted:BitTorrent",
+  "DC++": "accepted:DC++",
+  "Direct Connect": "accepted:Direct Connect",
+  "FrostWire": "accepted:FrostWire",
+  "Gnutella": "accepted:Gnutella",
+  "IPFS": "accepted:IPFS",
+  "Kazaa": "accepted:Kazaa",
+  "Kazaa Lite": "accepted:Kazaa Lite",
+  "Limewire": "accepted:LimeWire",
+  "Morpheus": "accepted:Morpheus",
+  "Napster": "accepted:Napster",
+  "Shareaza": "accepted:Shareaza",
+  "Soulseek": "accepted:Soulseek",
+  "Transmission": "accepted:Transmission",
+  "Vuze": "accepted:Vuze",
+  "WinMX": "accepted:WinMX",
+  "eDonkey": "accepted:eDonkey",
+  "eMule": "accepted:eMule",
+  "qBittorrent": "accepted:qBittorrent",
+  "uTorrent": "accepted:µTorrent"
+ },
+ "origin": {
+  "Ares": [
+   "prior"
+  ],
+  "BearShare": [
+   "prior"
+  ],
+  "BitComet": [
+   "prior"
+  ],
+  "BitTorrent": [
+   "prior"
+  ],
+  "DC++": [
+   "prior"
+  ],
+  "Direct Connect": [
+   "prior"
+  ],
+  "FrostWire": [
+   "prior"
+  ],
+  "Gnutella": [
+   "prior"
+  ],
+  "IPFS": [
+   "prior"
+  ],
+  "Kazaa": [
+   "prior"
+  ],
+  "Kazaa Lite": [
+   "prior"
+  ],
+  "Limewire": [
+   "prior"
+  ],
+  "Morpheus": [
+   "prior"
+  ],
+  "Napster": [
+   "prior"
+  ],
+  "Shareaza": [
+   "prior"
+  ],
+  "Soulseek": [
+   "prior"
+  ],
+  "Transmission": [
+   "prior"
+  ],
+  "Vuze": [
+   "prior"
+  ],
+  "WinMX": [
+   "prior"
+  ],
+  "eDonkey": [
+   "prior"
+  ],
+  "eMule": [
+   "prior"
+  ],
+  "qBittorrent": [
+   "prior"
+  ],
+  "uTorrent": [
+   "prior"
+  ],
+  "AIM": [
+   "haiku"
+  ],
+  "Dropbox": [
+   "haiku",
+   "gemini"
+  ],
+  "FTP": [
+   "haiku",
+   "gemini"
+  ],
+  "Google Drive": [
+   "haiku",
+   "gemini"
+  ],
+  "IRC": [
+   "haiku"
+  ],
+  "Magnet Links": [
+   "obvious-rejected"
+  ],
+  "Magnet URI": [
+   "obvious-rejected"
+  ],
+  "Mega": [
+   "haiku",
+   "gemini"
+  ],
+  "NFS": [
+   "gemini"
+  ],
+  "Pirate Bay": [
+   "haiku"
+  ],
+  "SMB": [
+   "gemini"
+  ],
+  "ShareReactor": [
+   "haiku"
+  ],
+  "The Pirate Bay": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Tor": [
+   "haiku"
+  ],
+  "Torrent": [
+   "haiku"
+  ],
+  "Usenet": [
+   "haiku"
+  ],
+  "Warez": [
+   "haiku"
+  ],
+  "WeTransfer": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "AIM",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A peer-to-peer or file-sharing network, protocol or client",
+   "jev": 0.77,
+   "cost": 1
+  },
+  {
+   "guess": "Dropbox",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cloud storage and sync services: Dropbox",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "FTP",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain FTP, HTTP, SFTP, rsync and other client-server transfer tools",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "Google Drive",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cloud storage and sync services: ... Google Drive",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "IRC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A peer-to-peer or file-sharing network, protocol or client",
+   "jev": 0.46,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Internet-wide services that merely transfer data"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Magnet Links",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms (torrent, seeder, peer, magnet link)",
+   "jev": 0.45,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic terms (torrent, seeder, peer, magnet link)"
+   ]
+  },
+  {
+   "guess": "Magnet URI",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms (torrent, seeder, peer, magnet link)",
+   "jev": 0.38,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic terms (torrent, seeder, peer, magnet link)"
+   ]
+  },
+  {
+   "guess": "Mega",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Cloud storage and sync services",
+   "jev": 0.13,
+   "cost": 2
+  },
+  {
+   "guess": "NFS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain FTP, HTTP, SFTP, rsync and other client-server transfer tools",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Pirate Bay",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named by its program, protocol or network name",
+   "jev": 1.2,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named networks, protocols and clients for sharing or exchanging files peer-to-peer"
+   ]
+  },
+  {
+   "guess": "SMB",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "client-server transfer tools, unless used as a P2P network",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "ShareReactor",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named by its program, protocol or network name",
+   "jev": 1.3,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named networks, protocols and clients for sharing or exchanging files peer-to-peer"
+   ]
+  },
+  {
+   "guess": "The Pirate Bay",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named by its program, protocol or network name",
+   "jev": 1.3,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Named networks, protocols and clients for sharing or exchanging files peer-to-peer"
+   ]
+  },
+  {
+   "guess": "Tor",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A peer-to-peer or file-sharing network, protocol or client",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "Torrent",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms (torrent, seeder, peer, magnet link)",
+   "jev": 1.42,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic terms (torrent, seeder, peer, magnet link)"
+   ]
+  },
+  {
+   "guess": "Usenet",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "for sharing or exchanging files peer-to-peer",
+   "jev": 0.65,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Internet-wide services that merely transfer data"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Warez",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic terms (torrent, seeder, peer, magnet link)",
+   "jev": 0.47,
+   "cost": 1
+  },
+  {
+   "guess": "WeTransfer",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Internet-wide services that merely transfer data",
+   "jev": 0.07,
+   "cost": 2
+  }
+ ]
+}

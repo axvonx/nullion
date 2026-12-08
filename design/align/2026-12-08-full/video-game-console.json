@@ -1,0 +1,171 @@
+{
+ "id": "video-game-console",
+ "prompt": "Name a video game console",
+ "subtitle": "Home or handheld, dedicated units too; not PCs like Steam Deck",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "3DS": "accepted:Nintendo 3DS",
+  "Atari 2600": "accepted:Atari 2600",
+  "DS": "accepted:Nintendo DS",
+  "Dreamcast": "accepted:Dreamcast",
+  "GBA": "accepted:Game Boy Advance",
+  "Game Boy": "accepted:Game Boy",
+  "Game Gear": "accepted:Game Gear",
+  "GameCube": "accepted:GameCube",
+  "Genesis": "accepted:Sega Genesis",
+  "N64": "accepted:Nintendo 64",
+  "NES": "accepted:Nintendo Entertainment System",
+  "Nintendo Switch": "accepted:Nintendo Switch",
+  "PS2": "accepted:PlayStation 2",
+  "PS3": "accepted:PlayStation 3",
+  "PS4": "accepted:PlayStation 4",
+  "PS5": "accepted:PlayStation 5",
+  "PSP": "accepted:PlayStation Portable",
+  "PlayStation": "accepted:PlayStation",
+  "SNES": "accepted:Super Nintendo Entertainment System",
+  "Saturn": "accepted:Sega Saturn",
+  "Sega Genesis": "accepted:Sega Genesis",
+  "Switch": "accepted:Nintendo Switch",
+  "Vita": "accepted:PlayStation Vita",
+  "Wii": "accepted:Wii",
+  "Wii U": "accepted:Wii U",
+  "Xbox": "accepted:Xbox",
+  "Xbox 360": "accepted:Xbox 360",
+  "Xbox One": "accepted:Xbox One",
+  "Xbox Series X": "accepted:Xbox Series X",
+  "nintendo 64": "accepted:Nintendo 64",
+  "playstation 2": "accepted:PlayStation 2",
+  "playstation 4": "accepted:PlayStation 4",
+  "playstation 5": "accepted:PlayStation 5",
+  "ps1": "accepted:PlayStation"
+ },
+ "origin": {
+  "3DS": [
+   "prior"
+  ],
+  "Atari 2600": [
+   "prior"
+  ],
+  "DS": [
+   "prior"
+  ],
+  "Dreamcast": [
+   "prior"
+  ],
+  "GBA": [
+   "prior"
+  ],
+  "Game Boy": [
+   "prior"
+  ],
+  "Game Gear": [
+   "prior"
+  ],
+  "GameCube": [
+   "prior"
+  ],
+  "Genesis": [
+   "prior"
+  ],
+  "N64": [
+   "prior"
+  ],
+  "NES": [
+   "prior"
+  ],
+  "Nintendo Switch": [
+   "prior"
+  ],
+  "PS2": [
+   "prior"
+  ],
+  "PS3": [
+   "prior"
+  ],
+  "PS4": [
+   "prior"
+  ],
+  "PS5": [
+   "prior"
+  ],
+  "PSP": [
+   "prior"
+  ],
+  "PlayStation": [
+   "prior"
+  ],
+  "SNES": [
+   "prior"
+  ],
+  "Saturn": [
+   "prior"
+  ],
+  "Sega Genesis": [
+   "prior"
+  ],
+  "Switch": [
+   "prior"
+  ],
+  "Vita": [
+   "prior"
+  ],
+  "Wii": [
+   "prior"
+  ],
+  "Wii U": [
+   "prior"
+  ],
+  "Xbox": [
+   "prior"
+  ],
+  "Xbox 360": [
+   "prior"
+  ],
+  "Xbox One": [
+   "prior"
+  ],
+  "Xbox Series X": [
+   "prior"
+  ],
+  "nintendo 64": [
+   "prior"
+  ],
+  "playstation 2": [
+   "prior"
+  ],
+  "playstation 4": [
+   "prior"
+  ],
+  "playstation 5": [
+   "prior"
+  ],
+  "ps1": [
+   "prior"
+  ],
+  "super nintendo": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "super nintendo",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Regional names of one console, counted once",
+   "jev": 1.99,
+   "cost": 1,
+   "form_of": "Super Nintendo Entertainment System"
+  }
+ ]
+}

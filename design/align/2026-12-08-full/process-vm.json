@@ -1,0 +1,319 @@
+{
+ "id": "process-vm",
+ "prompt": "Name a bytecode virtual machine",
+ "subtitle": "Bytecode runtimes by name, not VirtualBox-style VMs or languages",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  ".NET CLR": "accepted:CLR",
+  "ART": "accepted:Android Runtime",
+  "Android Runtime": "accepted:Android Runtime",
+  "BEAM": "accepted:BEAM",
+  "CLR": "accepted:CLR",
+  "CPython": "accepted:CPython",
+  "Common Language Runtime": "accepted:CLR",
+  "Dalvik": "accepted:Dalvik",
+  "Duktape": "accepted:Duktape",
+  "EVM": "accepted:EVM",
+  "Erlang VM": "accepted:BEAM",
+  "GraalVM": "accepted:GraalVM",
+  "JVM": "accepted:JVM",
+  "Java Virtual Machine": "accepted:JVM",
+  "Lua VM": "accepted:Lua",
+  "LuaJIT": "accepted:LuaJIT",
+  "Mono": "accepted:Mono",
+  "P-machine": "accepted:p-code machine",
+  "Parrot": "accepted:Parrot virtual machine",
+  "PyPy": "accepted:PyPy",
+  "Ruby VM": "accepted:YARV",
+  "SpiderMonkey": "accepted:SpiderMonkey",
+  "V8": "accepted:V8",
+  "Wasm": "accepted:WebAssembly",
+  "WebAssembly": "accepted:WebAssembly",
+  "YARV": "accepted:YARV",
+  "Zend Engine": "accepted:Zend Engine",
+  "eBPF": "accepted:eBPF"
+ },
+ "origin": {
+  ".NET CLR": [
+   "prior"
+  ],
+  "ART": [
+   "prior"
+  ],
+  "Android Runtime": [
+   "prior"
+  ],
+  "BEAM": [
+   "prior"
+  ],
+  "CLR": [
+   "prior"
+  ],
+  "CPython": [
+   "prior"
+  ],
+  "Common Language Runtime": [
+   "prior"
+  ],
+  "Dalvik": [
+   "prior"
+  ],
+  "Duktape": [
+   "prior"
+  ],
+  "EVM": [
+   "prior"
+  ],
+  "Erlang VM": [
+   "prior"
+  ],
+  "GraalVM": [
+   "prior"
+  ],
+  "JVM": [
+   "prior"
+  ],
+  "Java Virtual Machine": [
+   "prior"
+  ],
+  "Lua VM": [
+   "prior"
+  ],
+  "LuaJIT": [
+   "prior"
+  ],
+  "Mono": [
+   "prior"
+  ],
+  "P-machine": [
+   "prior"
+  ],
+  "Parrot": [
+   "prior"
+  ],
+  "PyPy": [
+   "prior"
+  ],
+  "Ruby VM": [
+   "prior"
+  ],
+  "SpiderMonkey": [
+   "prior"
+  ],
+  "V8": [
+   "prior"
+  ],
+  "Wasm": [
+   "prior"
+  ],
+  "WebAssembly": [
+   "prior"
+  ],
+  "YARV": [
+   "prior"
+  ],
+  "Zend Engine": [
+   "prior"
+  ],
+  "eBPF": [
+   "prior"
+  ],
+  "CPython and PyPy": [
+   "obvious-rejected"
+  ],
+  "LLVM IR": [
+   "gemini"
+  ],
+  "Node.js": [
+   "obvious-rejected"
+  ],
+  "Python VM": [
+   "haiku",
+   "gemini",
+   "playtest"
+  ],
+  "Smalltalk VM": [
+   "haiku"
+  ],
+  "Tcl VM": [
+   "haiku"
+  ],
+  "llvm": [
+   "playtest"
+  ],
+  "scala vm": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "CPython and PyPy",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "name the VM by its implementation or project name",
+   "jev": 1.59,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Players name the VM by its implementation or project name"
+   ]
+  },
+  {
+   "guess": "LLVM IR",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IRs and shader ISAs that are not run by a VM",
+   "jev": 0.34,
+   "cost": 1
+  },
+  {
+   "guess": "Node.js",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "A named program, runtime",
+   "jev": 0.46,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Languages, compilers and file formats instead of the VM"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Python VM",
+   "from": [
+    "haiku",
+    "gemini",
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "not the language alone",
+   "jev": 1.1,
+   "cost": 3,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "The VM by the name people use, not the language alone: CPython, not \"Python\""
+   ]
+  },
+  {
+   "guess": "Smalltalk VM",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Smalltalk-80",
+   "jev": 1.63,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Squeak/Pharo (Cog), Self, Smalltalk-80"
+   ]
+  },
+  {
+   "guess": "Tcl VM",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Tcl",
+   "jev": 1.34,
+   "cost": 1,
+   "form_of": "Tcl"
+  },
+  {
+   "guess": "llvm",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "IRs and shader ISAs that are not run by a VM",
+   "jev": 0.57,
+   "cost": 1
+  },
+  {
+   "guess": "scala vm",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not the language alone",
+   "jev": 0.82,
+   "cost": 1
+  }
+ ]
+}

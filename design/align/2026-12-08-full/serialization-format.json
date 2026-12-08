@@ -1,0 +1,337 @@
+{
+ "id": "serialization-format",
+ "prompt": "Name a data serialization format",
+ "subtitle": "",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "ASN.1": "accepted:ASN.1",
+  "Avro": "accepted:Avro",
+  "BSON": "accepted:BSON",
+  "Bencode": "accepted:Bencode",
+  "CBOR": "accepted:CBOR",
+  "CSV": "accepted:CSV",
+  "Cap'n Proto": "accepted:Cap'n Proto",
+  "EDN": "accepted:EDN",
+  "FlatBuffers": "accepted:FlatBuffers",
+  "HDF5": "accepted:HDF5",
+  "INI": "accepted:INI",
+  "Ion": "accepted:Ion",
+  "JSON": "accepted:JSON",
+  "JSON5": "accepted:JSON5",
+  "MessagePack": "accepted:MessagePack",
+  "Parquet": "accepted:Parquet",
+  "Pickle": "accepted:Pickle",
+  "Protobuf": "accepted:Protocol Buffers",
+  "Protocol Buffers": "accepted:Protocol Buffers",
+  "S-expressions": "accepted:S-expressions",
+  "Smile": "accepted:Smile",
+  "TOML": "accepted:TOML",
+  "Thrift": "accepted:Thrift",
+  "XML": "accepted:XML",
+  "YAML": "accepted:YAML",
+  "YAML Ain't Markup Language": "accepted:YAML",
+  "msgpack": "accepted:MessagePack",
+  "ubjson": "accepted:UBJSON"
+ },
+ "origin": {
+  "ASN.1": [
+   "prior"
+  ],
+  "Avro": [
+   "prior"
+  ],
+  "BSON": [
+   "prior"
+  ],
+  "Bencode": [
+   "prior"
+  ],
+  "CBOR": [
+   "prior"
+  ],
+  "CSV": [
+   "prior"
+  ],
+  "Cap'n Proto": [
+   "prior"
+  ],
+  "EDN": [
+   "prior"
+  ],
+  "FlatBuffers": [
+   "prior"
+  ],
+  "HDF5": [
+   "prior"
+  ],
+  "INI": [
+   "prior"
+  ],
+  "Ion": [
+   "prior"
+  ],
+  "JSON": [
+   "prior"
+  ],
+  "JSON5": [
+   "prior"
+  ],
+  "MessagePack": [
+   "prior"
+  ],
+  "Parquet": [
+   "prior"
+  ],
+  "Pickle": [
+   "prior"
+  ],
+  "Protobuf": [
+   "prior"
+  ],
+  "Protocol Buffers": [
+   "prior"
+  ],
+  "S-expressions": [
+   "prior"
+  ],
+  "Smile": [
+   "prior"
+  ],
+  "TOML": [
+   "prior"
+  ],
+  "Thrift": [
+   "prior"
+  ],
+  "XML": [
+   "prior"
+  ],
+  "YAML": [
+   "prior"
+  ],
+  "YAML Ain't Markup Language": [
+   "prior"
+  ],
+  "msgpack": [
+   "prior"
+  ],
+  "ubjson": [
+   "prior"
+  ],
+  "HCL": [
+   "gemini"
+  ],
+  "Lotus 1-2-3": [
+   "obvious-rejected"
+  ],
+  "ORC": [
+   "haiku"
+  ],
+  "PNG": [
+   "obvious-rejected"
+  ],
+  "RON": [
+   "gemini"
+  ],
+  "SAML assertion XML": [
+   "obvious-rejected"
+  ],
+  "SAML metadata XML": [
+   "obvious-rejected"
+  ],
+  "STL": [
+   "obvious-rejected"
+  ],
+  "gRPC": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "HCL",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "encoding structured data as ... text",
+   "jev": 0.87,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "A named format for encoding structured data"
+   ]
+  },
+  {
+   "guess": "Lotus 1-2-3",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual files",
+   "jev": 0.5,
+   "cost": 0
+  },
+  {
+   "guess": "ORC",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "encodes structured data ... for storage",
+   "jev": 1.58,
+   "cost": 1,
+   "form_of": "Apache ORC"
+  },
+  {
+   "guess": "PNG",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Individual files",
+   "jev": 0.69,
+   "cost": 0
+  },
+  {
+   "guess": "RON",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "text formats",
+   "jev": 1.22,
+   "cost": 1
+  },
+  {
+   "guess": "SAML assertion XML",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "per-instance data",
+   "jev": 1.04,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Individual files, config keys, MIME types and per-instance data"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "SAML metadata XML",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "per-instance data",
+   "jev": 1.05,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Individual files, config keys, MIME types and per-instance data"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "STL",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Libraries, parsers, serializers",
+   "jev": 0.56,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "A named format for encoding structured data as bytes or text for storage"
+   ]
+  },
+  {
+   "guess": "gRPC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not by a library or tool",
+   "jev": 0.55,
+   "cost": 1
+  }
+ ]
+}

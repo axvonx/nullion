@@ -1,0 +1,187 @@
+{
+ "id": "web-browser",
+ "prompt": "Name a web browser",
+ "subtitle": "Any browser, famous or obscure, old or new",
+ "has_spec": true,
+ "probes": 29,
+ "accepted": {
+  "Arc": "accepted:Arc",
+  "Brave": "accepted:Brave",
+  "Chrome": "accepted:Google Chrome",
+  "Chromium": "accepted:Chromium",
+  "DuckDuckGo": "accepted:DuckDuckGo",
+  "Edge": "accepted:Microsoft Edge",
+  "Firefox": "accepted:Firefox",
+  "Google Chrome": "accepted:Google Chrome",
+  "Internet Explorer": "accepted:Internet Explorer",
+  "Konqueror": "accepted:Konqueror",
+  "Lynx": "accepted:Lynx",
+  "Microsoft Edge": "accepted:Microsoft Edge",
+  "Mosaic": "accepted:NCSA Mosaic",
+  "Mozilla Firefox": "accepted:Firefox",
+  "Netscape": "accepted:Netscape Navigator",
+  "Netscape Navigator": "accepted:Netscape Navigator",
+  "Opera": "accepted:Opera",
+  "Opera GX": "accepted:Opera GX",
+  "Safari": "accepted:Safari",
+  "Safari browser": "accepted:Safari",
+  "Samsung Internet": "accepted:Samsung Browser",
+  "Tor Browser": "accepted:Tor Browser",
+  "UC Browser": "accepted:UC Browser",
+  "Vivaldi": "accepted:Vivaldi",
+  "Waterfox": "accepted:Waterfox",
+  "Zen Browser": "accepted:Zen Browser"
+ },
+ "origin": {
+  "Arc": [
+   "prior"
+  ],
+  "Brave": [
+   "prior"
+  ],
+  "Chrome": [
+   "prior"
+  ],
+  "Chromium": [
+   "prior"
+  ],
+  "DuckDuckGo": [
+   "prior"
+  ],
+  "Edge": [
+   "prior"
+  ],
+  "Firefox": [
+   "prior"
+  ],
+  "Google Chrome": [
+   "prior"
+  ],
+  "Internet Explorer": [
+   "prior"
+  ],
+  "Konqueror": [
+   "prior"
+  ],
+  "Lynx": [
+   "prior"
+  ],
+  "Microsoft Edge": [
+   "prior"
+  ],
+  "Mosaic": [
+   "prior"
+  ],
+  "Mozilla Firefox": [
+   "prior"
+  ],
+  "Netscape": [
+   "prior"
+  ],
+  "Netscape Navigator": [
+   "prior"
+  ],
+  "Opera": [
+   "prior"
+  ],
+  "Opera GX": [
+   "prior"
+  ],
+  "Safari": [
+   "prior"
+  ],
+  "Safari browser": [
+   "prior"
+  ],
+  "Samsung Internet": [
+   "prior"
+  ],
+  "Tor Browser": [
+   "prior"
+  ],
+  "UC Browser": [
+   "prior"
+  ],
+  "Vivaldi": [
+   "prior"
+  ],
+  "Waterfox": [
+   "prior"
+  ],
+  "Zen Browser": [
+   "prior"
+  ],
+  "Explorer": [
+   "haiku"
+  ],
+  "Firefox Quantum": [
+   "haiku"
+  ],
+  "IE": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Explorer",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Non-web browsers: file browsers such as Finder or Nautilus",
+   "jev": 1.68,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "named by its product name"
+   ]
+  },
+  {
+   "guess": "Firefox Quantum",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "version-numbered releases are not separate answers",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "IE",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "named by its product name",
+   "jev": 1.96,
+   "cost": 2
+  }
+ ]
+}

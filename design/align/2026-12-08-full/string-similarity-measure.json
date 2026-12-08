@@ -1,0 +1,413 @@
+{
+ "id": "string-similarity-measure",
+ "prompt": "Name a string similarity measure",
+ "subtitle": "A specific named measure; 'edit distance' alone is too general",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Cosine": "accepted:cosine similarity",
+  "Damerau-Levenshtein": "accepted:Damerau-Levenshtein distance",
+  "Dice coefficient": "accepted:Sorensen-Dice coefficient",
+  "Hamming": "accepted:Hamming distance",
+  "Hamming distance": "accepted:Hamming distance",
+  "Jaccard": "accepted:Jaccard index",
+  "Jaccard index": "accepted:Jaccard index",
+  "Jaccard similarity": "accepted:Jaccard index",
+  "Jaro": "accepted:Jaro",
+  "Jaro-Winkler": "accepted:Jaro-Winkler",
+  "LCS": "accepted:LCSseq",
+  "Levenshtein": "accepted:Levenshtein distance",
+  "Levenshtein distance": "accepted:Levenshtein distance",
+  "Manhattan distance": "accepted:Manhattan distance",
+  "Needleman-Wunsch": "accepted:Needleman-Wunsch",
+  "Ratcliff-Obershelp": "accepted:Ratcliff/Obershelp",
+  "Smith-Waterman": "accepted:Smith-Waterman",
+  "Sorensen-Dice": "accepted:Sorensen-Dice coefficient",
+  "Sørensen-Dice": "accepted:Sorensen-Dice coefficient",
+  "bigram similarity": "corrected:Trigram similarity",
+  "cosine similarity": "accepted:cosine similarity",
+  "longest common subsequence": "accepted:LCSseq"
+ },
+ "origin": {
+  "Cosine": [
+   "prior"
+  ],
+  "Damerau-Levenshtein": [
+   "prior"
+  ],
+  "Dice coefficient": [
+   "prior"
+  ],
+  "Hamming": [
+   "prior"
+  ],
+  "Hamming distance": [
+   "prior"
+  ],
+  "Jaccard": [
+   "prior"
+  ],
+  "Jaccard index": [
+   "prior"
+  ],
+  "Jaccard similarity": [
+   "prior"
+  ],
+  "Jaro": [
+   "prior"
+  ],
+  "Jaro-Winkler": [
+   "prior"
+  ],
+  "LCS": [
+   "prior"
+  ],
+  "Levenshtein": [
+   "prior"
+  ],
+  "Levenshtein distance": [
+   "prior"
+  ],
+  "Manhattan distance": [
+   "prior"
+  ],
+  "Needleman-Wunsch": [
+   "prior"
+  ],
+  "Ratcliff-Obershelp": [
+   "prior"
+  ],
+  "Smith-Waterman": [
+   "prior"
+  ],
+  "Sorensen-Dice": [
+   "prior"
+  ],
+  "Sørensen-Dice": [
+   "prior"
+  ],
+  "bigram similarity": [
+   "prior"
+  ],
+  "cosine similarity": [
+   "prior"
+  ],
+  "longest common subsequence": [
+   "prior"
+  ],
+  "Dice": [
+   "gemini"
+  ],
+  "Euclidean distance": [
+   "haiku"
+  ],
+  "Fuzzy": [
+   "gemini"
+  ],
+  "Metaphone": [
+   "haiku",
+   "gemini"
+  ],
+  "N-gram": [
+   "gemini"
+  ],
+  "Optimal string alignment": [
+   "gemini"
+  ],
+  "Sorensen": [
+   "haiku"
+  ],
+  "Soundex": [
+   "haiku",
+   "gemini"
+  ],
+  "String metric": [
+   "obvious-rejected"
+  ],
+  "TF-IDF cosine": [
+   "haiku"
+  ],
+  "Trigram": [
+   "gemini"
+  ],
+  "edit distance": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "n-gram similarity": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Dice",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Sorensen-Dice coefficient",
+   "jev": 1.68,
+   "cost": 1,
+   "form_of": "Sorensen-Dice coefficient"
+  },
+  {
+   "guess": "Euclidean distance",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named measure that scores how alike two strings are",
+   "jev": 0.43,
+   "cost": 1
+  },
+  {
+   "guess": "Fuzzy",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "fuzzy matching",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "Metaphone",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Phonetic codes: Soundex, Metaphone",
+   "jev": 1.11,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Phonetic codes: Soundex, Metaphone, Double Metaphone, NYSIIS encode a word and compare by equality"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "N-gram",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Family names",
+   "jev": 1.06,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Family names"
+   ]
+  },
+  {
+   "guess": "Optimal string alignment",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "published variants that carry their own name",
+   "jev": 1.82,
+   "cost": 1,
+   "form_of": "optimal string alignment distance"
+  },
+  {
+   "guess": "Sorensen",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Sorensen-Dice coefficient",
+   "jev": 1.33,
+   "cost": 1,
+   "form_of": "Sorensen-Dice coefficient"
+  },
+  {
+   "guess": "Soundex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Phonetic codes: Soundex",
+   "jev": 1.72,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Phonetic codes: Soundex, Metaphone, Double Metaphone, NYSIIS encode a word and compare by equality"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "String metric",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "String metric",
+   "jev": 0.25,
+   "cost": 0
+  },
+  {
+   "guess": "TF-IDF cosine",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "cosine similarity over n-grams or TF-IDF",
+   "jev": 0.86,
+   "cost": 1,
+   "form_of": "cosine similarity"
+  },
+  {
+   "guess": "Trigram",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named measure that scores how alike two strings are",
+   "jev": 1.15,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "set and n-gram overlap"
+   ]
+  },
+  {
+   "guess": "edit distance",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "edit distance",
+   "jev": 0.06,
+   "cost": 2
+  },
+  {
+   "guess": "n-gram similarity",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "set and n-gram overlap",
+   "jev": 1.6,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "set and n-gram overlap"
+   ]
+  }
+ ]
+}

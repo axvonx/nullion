@@ -1,0 +1,298 @@
+{
+ "id": "riscv-extension",
+ "prompt": "Name a RISC-V extension",
+ "subtitle": "Single letters and Z or S names count; not profiles or vendor ones",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "A": "accepted:A",
+  "Atomic": "accepted:A",
+  "B": "accepted:B",
+  "C": "accepted:C",
+  "D": "accepted:D",
+  "F": "accepted:F",
+  "G": "accepted:G",
+  "H": "accepted:H",
+  "I": "accepted:I",
+  "M": "accepted:M",
+  "Q": "accepted:Q",
+  "RVV": "accepted:V extension",
+  "V": "accepted:V extension",
+  "Zawrs": "accepted:Zawrs",
+  "Zba": "accepted:Zba",
+  "Zbb": "accepted:Zbb",
+  "Zbc": "accepted:Zbc",
+  "Zbs": "accepted:Zbs",
+  "Zfh": "accepted:Zfh",
+  "Zicond": "accepted:Zicond",
+  "Zicsr": "accepted:Zicsr",
+  "Zifencei": "accepted:Zifencei",
+  "Zkn": "accepted:Zkn",
+  "Zmmul": "accepted:Zmmul",
+  "Zvbb": "accepted:Zvbb",
+  "atomics": "accepted:A",
+  "bitmanip": "accepted:B",
+  "compressed": "accepted:C",
+  "vector": "accepted:V extension"
+ },
+ "origin": {
+  "A": [
+   "prior"
+  ],
+  "Atomic": [
+   "prior"
+  ],
+  "B": [
+   "prior"
+  ],
+  "C": [
+   "prior"
+  ],
+  "D": [
+   "prior"
+  ],
+  "F": [
+   "prior"
+  ],
+  "G": [
+   "prior"
+  ],
+  "H": [
+   "prior"
+  ],
+  "I": [
+   "prior"
+  ],
+  "M": [
+   "prior"
+  ],
+  "Q": [
+   "prior"
+  ],
+  "RVV": [
+   "prior"
+  ],
+  "V": [
+   "prior"
+  ],
+  "Zawrs": [
+   "prior"
+  ],
+  "Zba": [
+   "prior"
+  ],
+  "Zbb": [
+   "prior"
+  ],
+  "Zbc": [
+   "prior"
+  ],
+  "Zbs": [
+   "prior"
+  ],
+  "Zfh": [
+   "prior"
+  ],
+  "Zicond": [
+   "prior"
+  ],
+  "Zicsr": [
+   "prior"
+  ],
+  "Zifencei": [
+   "prior"
+  ],
+  "Zkn": [
+   "prior"
+  ],
+  "Zmmul": [
+   "prior"
+  ],
+  "Zvbb": [
+   "prior"
+  ],
+  "atomics": [
+   "prior"
+  ],
+  "bitmanip": [
+   "prior"
+  ],
+  "compressed": [
+   "prior"
+  ],
+  "vector": [
+   "prior"
+  ],
+  "E": [
+   "haiku"
+  ],
+  "RV32I": [
+   "gemini"
+  ],
+  "RV64I": [
+   "gemini"
+  ],
+  "S": [
+   "gemini"
+  ],
+  "U": [
+   "gemini"
+  ],
+  "p": [
+   "playtest"
+  ],
+  "r": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "E",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "out"
+   ],
+   "clause": "the lettered standard extensions",
+   "jev": 1.53,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Base ISAs and combined names"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "RV32I",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Base ISAs and combined names",
+   "jev": 0.62,
+   "cost": 1
+  },
+  {
+   "guess": "RV64I",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Base ISAs and combined names",
+   "jev": 0.62,
+   "cost": 1
+  },
+  {
+   "guess": "S",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "S-prefixed (privileged) extensions",
+   "jev": 1.56,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Any extension named in the RISC-V ISA manual"
+   ]
+  },
+  {
+   "guess": "U",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "unprivileged ISA",
+   "jev": 1.3,
+   "cost": 1
+  },
+  {
+   "guess": "p",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "as the specifications write them",
+   "jev": 0.85,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "named in the RISC-V ISA manual or a ratified RISC-V specification"
+   ]
+  },
+  {
+   "guess": "r",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any extension named in the RISC-V ISA manual",
+   "jev": 0.82,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Any extension named in the RISC-V ISA manual"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

@@ -1,0 +1,505 @@
+{
+ "id": "portable-media-player",
+ "prompt": "Name a portable media player",
+ "subtitle": "Product lines or firmware, not single models, phones or consoles",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "Archos": "accepted:Archos",
+  "Astell&Kern": "accepted:Astell&Kern",
+  "Cowon": "accepted:Cowon iAudio",
+  "Creative Zen": "accepted:Creative Zen",
+  "Discman": "accepted:Discman",
+  "Diskman": "corrected:Discman",
+  "Fiio": "accepted:FiiO",
+  "MP3 player": "accepted:MP3 player",
+  "Nomad Jukebox": "accepted:Creative Nomad",
+  "Pono": "accepted:PonoPlayer",
+  "Portable CD player": "accepted:Discman",
+  "Rio PMP300": "accepted:Diamond Rio",
+  "Rockbox": "accepted:Rockbox",
+  "SanDisk Sansa": "accepted:Sansa",
+  "Sansa Clip": "accepted:Sansa Clip",
+  "Sony Discman": "accepted:Discman",
+  "Sony Walkman": "accepted:Walkman",
+  "Walkman": "accepted:Walkman",
+  "Zune": "accepted:Zune",
+  "Zune HD": "accepted:Zune HD",
+  "iPod": "accepted:iPod",
+  "iPod Classic": "accepted:iPod Classic",
+  "iPod Nano": "accepted:iPod Nano",
+  "iPod Shuffle": "accepted:iPod Shuffle",
+  "iPod Touch": "accepted:iPod Touch",
+  "iRiver": "accepted:iRiver"
+ },
+ "origin": {
+  "Archos": [
+   "prior"
+  ],
+  "Astell&Kern": [
+   "prior"
+  ],
+  "Cowon": [
+   "prior"
+  ],
+  "Creative Zen": [
+   "prior"
+  ],
+  "Discman": [
+   "prior"
+  ],
+  "Diskman": [
+   "prior"
+  ],
+  "Fiio": [
+   "prior"
+  ],
+  "MP3 player": [
+   "prior"
+  ],
+  "Nomad Jukebox": [
+   "prior"
+  ],
+  "Pono": [
+   "prior"
+  ],
+  "Portable CD player": [
+   "prior"
+  ],
+  "Rio PMP300": [
+   "prior"
+  ],
+  "Rockbox": [
+   "prior"
+  ],
+  "SanDisk Sansa": [
+   "prior"
+  ],
+  "Sansa Clip": [
+   "prior"
+  ],
+  "Sony Discman": [
+   "prior"
+  ],
+  "Sony Walkman": [
+   "prior"
+  ],
+  "Walkman": [
+   "prior"
+  ],
+  "Zune": [
+   "prior"
+  ],
+  "Zune HD": [
+   "prior"
+  ],
+  "iPod": [
+   "prior"
+  ],
+  "iPod Classic": [
+   "prior"
+  ],
+  "iPod Nano": [
+   "prior"
+  ],
+  "iPod Shuffle": [
+   "prior"
+  ],
+  "iPod Touch": [
+   "prior"
+  ],
+  "iRiver": [
+   "prior"
+  ],
+  "Atari Lynx": [
+   "haiku"
+  ],
+  "CD player": [
+   "gemini"
+  ],
+  "Game Boy": [
+   "haiku",
+   "gemini"
+  ],
+  "Hi-Res player": [
+   "haiku"
+  ],
+  "MiniDisc": [
+   "haiku",
+   "gemini"
+  ],
+  "Minidisc player": [
+   "haiku"
+  ],
+  "Nintendo DS": [
+   "gemini"
+  ],
+  "PSP": [
+   "haiku",
+   "gemini"
+  ],
+  "Sony MZ-R": [
+   "haiku"
+  ],
+  "Sony NW-A": [
+   "haiku"
+  ],
+  "Tape player": [
+   "haiku"
+  ],
+  "Walkman Cassette": [
+   "haiku"
+  ],
+  "Zen Stone": [
+   "haiku"
+  ],
+  "boombox": [
+   "gemini"
+  ],
+  "cassette player": [
+   "gemini"
+  ],
+  "iPhone": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Atari Lynx",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Handheld game consoles that play media as a side feature",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "CD player",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named as a product line",
+   "jev": 1.1,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Product lines and families by name ONLY"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Game Boy",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Handheld game consoles that play media as a side feature",
+   "jev": 0.27,
+   "cost": 2
+  },
+  {
+   "guess": "Hi-Res player",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named as a product line",
+   "jev": 0.64,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Product lines and families by name ONLY"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "MiniDisc",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "bare codecs or file formats",
+   "jev": 1.44,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "named as a product line, a hardware design, or a software platform"
+   ]
+  },
+  {
+   "guess": "Minidisc player",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named as a product line",
+   "jev": 1.38,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "named as a product line, a hardware design, or a software platform"
+   ]
+  },
+  {
+   "guess": "Nintendo DS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Handheld game consoles that play media as a side feature (Nintendo DS",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "PSP",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the PSP's UMD Video does not make it a media player",
+   "jev": 0.28,
+   "cost": 2
+  },
+  {
+   "guess": "Sony MZ-R",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model numbers (Sony MZ-R900, NW-A306, Zen Xtreme) are never answers",
+   "jev": 0.51,
+   "cost": 1
+  },
+  {
+   "guess": "Sony NW-A",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model numbers (Sony MZ-R900, NW-A306, Zen Xtreme) are never answers",
+   "jev": 1.09,
+   "cost": 1
+  },
+  {
+   "guess": "Tape player",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named as a product line",
+   "jev": 0.77,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Product lines and families by name ONLY"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Walkman Cassette",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Walkman",
+   "jev": 1.49,
+   "cost": 1,
+   "form_of": "Walkman"
+  },
+  {
+   "guess": "Zen Stone",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "in",
+    "out"
+   ],
+   "clause": "a sub-line counts when it is sold as its own line",
+   "jev": 0.6,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "a sub-line counts when it is sold as its own line"
+   ]
+  },
+  {
+   "guess": "boombox",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A battery-powered, pocketable device",
+   "jev": 0.63,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "portable radios with no stored-media playback"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "cassette player",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named as a product line",
+   "jev": 1.13,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Product lines and families by name ONLY"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "iPhone",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the iPod touch counts, the iPhone does not",
+   "jev": 0.1,
+   "cost": 1
+  }
+ ]
+}

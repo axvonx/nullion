@@ -1,0 +1,565 @@
+{
+ "id": "dns-record-type",
+ "prompt": "Name a DNS record type",
+ "subtitle": "Registered record types, not query types like AXFR or ANY",
+ "has_spec": true,
+ "probes": 51,
+ "accepted": {
+  "A": "accepted:A",
+  "AAAA": "accepted:AAAA",
+  "ALIAS": "accepted:CNAME",
+  "CAA": "accepted:CAA",
+  "CNAME": "accepted:CNAME",
+  "CNAME record": "accepted:CNAME",
+  "DNAME": "accepted:DNAME",
+  "DNSKEY": "accepted:DNSKEY",
+  "DS": "accepted:DS",
+  "HINFO": "accepted:HINFO",
+  "HTTPS": "accepted:HTTPS",
+  "IPv4 address": "accepted:A",
+  "LOC": "accepted:LOC",
+  "MX": "accepted:MX",
+  "MX record": "accepted:MX",
+  "NAPTR": "accepted:NAPTR",
+  "NS": "accepted:NS",
+  "NSEC": "accepted:NSEC",
+  "NSEC3": "accepted:NSEC3",
+  "PTR": "accepted:PTR",
+  "RRSIG": "accepted:RRSIG",
+  "SOA": "accepted:SOA",
+  "SOA record": "accepted:SOA",
+  "SPF": "accepted:SPF",
+  "SRV": "accepted:SRV",
+  "SRV record": "accepted:SRV",
+  "SSHFP": "accepted:SSHFP",
+  "SVCB": "accepted:SVCB",
+  "TLSA": "accepted:TLSA",
+  "TXT": "accepted:TXT",
+  "TXT record": "accepted:TXT"
+ },
+ "origin": {
+  "A": [
+   "prior"
+  ],
+  "AAAA": [
+   "prior"
+  ],
+  "ALIAS": [
+   "prior"
+  ],
+  "CAA": [
+   "prior"
+  ],
+  "CNAME": [
+   "prior"
+  ],
+  "CNAME record": [
+   "prior"
+  ],
+  "DNAME": [
+   "prior"
+  ],
+  "DNSKEY": [
+   "prior"
+  ],
+  "DS": [
+   "prior"
+  ],
+  "HINFO": [
+   "prior"
+  ],
+  "HTTPS": [
+   "prior"
+  ],
+  "IPv4 address": [
+   "prior"
+  ],
+  "LOC": [
+   "prior"
+  ],
+  "MX": [
+   "prior"
+  ],
+  "MX record": [
+   "prior"
+  ],
+  "NAPTR": [
+   "prior"
+  ],
+  "NS": [
+   "prior"
+  ],
+  "NSEC": [
+   "prior"
+  ],
+  "NSEC3": [
+   "prior"
+  ],
+  "PTR": [
+   "prior"
+  ],
+  "RRSIG": [
+   "prior"
+  ],
+  "SOA": [
+   "prior"
+  ],
+  "SOA record": [
+   "prior"
+  ],
+  "SPF": [
+   "prior"
+  ],
+  "SRV": [
+   "prior"
+  ],
+  "SRV record": [
+   "prior"
+  ],
+  "SSHFP": [
+   "prior"
+  ],
+  "SVCB": [
+   "prior"
+  ],
+  "TLSA": [
+   "prior"
+  ],
+  "TXT": [
+   "prior"
+  ],
+  "TXT record": [
+   "prior"
+  ],
+  "A record": [
+   "haiku"
+  ],
+  "AAAA record": [
+   "haiku"
+  ],
+  "ANAME": [
+   "gemini"
+  ],
+  "ANY": [
+   "obvious-rejected"
+  ],
+  "DNSSEC": [
+   "haiku"
+  ],
+  "NS record": [
+   "haiku"
+  ],
+  "PTR record": [
+   "haiku"
+  ],
+  "b": [
+   "playtest"
+  ],
+  "c": [
+   "playtest"
+  ],
+  "d": [
+   "playtest"
+  ],
+  "e": [
+   "playtest"
+  ],
+  "f": [
+   "playtest"
+  ],
+  "g": [
+   "playtest"
+  ],
+  "h": [
+   "playtest"
+  ],
+  "mo": [
+   "playtest"
+  ],
+  "n": [
+   "playtest"
+  ],
+  "o": [
+   "playtest"
+  ],
+  "p": [
+   "playtest"
+  ],
+  "u": [
+   "playtest"
+  ],
+  "w": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "A record",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Types named by their record type mnemonic",
+   "jev": 1.95,
+   "cost": 1
+  },
+  {
+   "guess": "AAAA record",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Types named by their record type mnemonic",
+   "jev": 1.96,
+   "cost": 1,
+   "form_of": "AAAA"
+  },
+  {
+   "guess": "ANAME",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "unregistered, private-use or draft-only types",
+   "jev": 0.98,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "unregistered, private-use or draft-only types"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "ANY",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Query-only pseudo-types with no zone data: AXFR, IXFR, ANY",
+   "jev": 0.1,
+   "cost": 0
+  },
+  {
+   "guess": "DNSSEC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The record type is the thing named (the RR type)",
+   "jev": 0.53,
+   "cost": 1
+  },
+  {
+   "guess": "NS record",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Types named by their record type mnemonic",
+   "jev": 1.96,
+   "cost": 1
+  },
+  {
+   "guess": "PTR record",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Types named by their record type mnemonic",
+   "jev": 1.94,
+   "cost": 1,
+   "form_of": "PTR"
+  },
+  {
+   "guess": "b",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.7,
+   "cost": 1
+  },
+  {
+   "guess": "c",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.85,
+   "cost": 1
+  },
+  {
+   "guess": "d",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.78,
+   "cost": 1
+  },
+  {
+   "guess": "e",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.75,
+   "cost": 1
+  },
+  {
+   "guess": "f",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.68,
+   "cost": 1
+  },
+  {
+   "guess": "g",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.59,
+   "cost": 1
+  },
+  {
+   "guess": "h",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.86,
+   "cost": 1
+  },
+  {
+   "guess": "mo",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.64,
+   "cost": 1
+  },
+  {
+   "guess": "n",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.86,
+   "cost": 1
+  },
+  {
+   "guess": "o",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.79,
+   "cost": 1
+  },
+  {
+   "guess": "p",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.82,
+   "cost": 1
+  },
+  {
+   "guess": "u",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.89,
+   "cost": 1
+  },
+  {
+   "guess": "w",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Any resource record type with a registered TYPE number",
+   "jev": 0.86,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "id": "dynamic-programming-problem",
+ "prompt": "Name a dynamic programming problem",
+ "subtitle": "Not a technique like memoization, nor plain Fibonacci",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "0/1 knapsack": "accepted:knapsack problem",
+  "Bellman-Ford": "accepted:Bellman–Ford",
+  "Coin change": "accepted:coin change",
+  "Coin change problem": "accepted:coin change",
+  "Edit distance": "accepted:edit distance",
+  "Egg drop": "accepted:egg dropping problem",
+  "Floyd-Warshall": "accepted:Floyd–Warshall",
+  "Knapsack": "accepted:knapsack problem",
+  "LCS": "accepted:longest common subsequence",
+  "LIS": "accepted:longest increasing subsequence",
+  "Levenshtein distance": "accepted:edit distance",
+  "Longest common subsequence": "accepted:longest common subsequence",
+  "Longest increasing subsequence": "accepted:longest increasing subsequence",
+  "Longest palindromic subsequence": "accepted:longest palindromic subsequence",
+  "Matrix chain multiplication": "accepted:matrix chain multiplication",
+  "Maximum subarray": "accepted:maximum subarray problem",
+  "Palindrome partitioning": "accepted:palindrome partitioning",
+  "Rod cutting": "accepted:rod cutting",
+  "Subset sum": "accepted:subset sum",
+  "TSP": "accepted:traveling salesman problem",
+  "Traveling salesman": "accepted:traveling salesman problem",
+  "Word break": "accepted:word break"
+ },
+ "origin": {
+  "0/1 knapsack": [
+   "prior"
+  ],
+  "Bellman-Ford": [
+   "prior"
+  ],
+  "Coin change": [
+   "prior"
+  ],
+  "Coin change problem": [
+   "prior"
+  ],
+  "Edit distance": [
+   "prior"
+  ],
+  "Egg drop": [
+   "prior"
+  ],
+  "Floyd-Warshall": [
+   "prior"
+  ],
+  "Knapsack": [
+   "prior"
+  ],
+  "LCS": [
+   "prior"
+  ],
+  "LIS": [
+   "prior"
+  ],
+  "Levenshtein distance": [
+   "prior"
+  ],
+  "Longest common subsequence": [
+   "prior"
+  ],
+  "Longest increasing subsequence": [
+   "prior"
+  ],
+  "Longest palindromic subsequence": [
+   "prior"
+  ],
+  "Matrix chain multiplication": [
+   "prior"
+  ],
+  "Maximum subarray": [
+   "prior"
+  ],
+  "Palindrome partitioning": [
+   "prior"
+  ],
+  "Rod cutting": [
+   "prior"
+  ],
+  "Subset sum": [
+   "prior"
+  ],
+  "TSP": [
+   "prior"
+  ],
+  "Traveling salesman": [
+   "prior"
+  ],
+  "Word break": [
+   "prior"
+  ],
+  "Climbing stairs": [
+   "haiku",
+   "gemini"
+  ],
+  "Exchange": [
+   "obvious-rejected"
+  ],
+  "Fib with memo": [
+   "haiku"
+  ],
+  "Fibonacci": [
+   "haiku",
+   "gemini"
+  ],
+  "House robber": [
+   "haiku",
+   "gemini"
+  ],
+  "Min path sum grid": [
+   "haiku"
+  ],
+  "Partition equal subset sum": [
+   "gemini"
+  ],
+  "Shortest path": [
+   "obvious-rejected"
+  ],
+  "Shortest path Floyd-Warshall": [
+   "haiku"
+  ],
+  "Shortest path problem": [
+   "obvious-rejected"
+  ],
+  "TSP bitmask DP": [
+   "haiku"
+  ],
+  "Unique paths": [
+   "haiku",
+   "gemini"
+  ],
+  "coin": [
+   "playtest"
+  ],
+  "coin bag": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Climbing stairs",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "One-off instances",
+   "jev": 1.72,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "One-off instances"
+   ]
+  },
+  {
+   "guess": "Exchange",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "counting and change",
+   "jev": 1.19,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic phrases"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Fib with memo",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "memoization",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Fibonacci",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not the technique used to solve it",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "House robber",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "One-off instances",
+   "jev": 1.96,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Named problems and algorithms"
+   ]
+  },
+  {
+   "guess": "Min path sum grid",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "One-off instances",
+   "jev": 1.96,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "One-off instances"
+   ]
+  },
+  {
+   "guess": "Partition equal subset sum",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "partition problem",
+   "jev": 1.98,
+   "cost": 1,
+   "form_of": "partition problem"
+  },
+  {
+   "guess": "Shortest path",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "greedy algorithms (Dijkstra's algorithm)",
+   "jev": 1.64,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic phrases"
+   ]
+  },
+  {
+   "guess": "Shortest path Floyd-Warshall",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Floyd–Warshall",
+   "jev": 1.95,
+   "cost": 1,
+   "form_of": "Floyd–Warshall"
+  },
+  {
+   "guess": "Shortest path problem",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "greedy algorithms (Dijkstra's algorithm)",
+   "jev": 1.68,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Other paradigms"
+   ]
+  },
+  {
+   "guess": "TSP bitmask DP",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Held–Karp (bitmask DP for the travelling salesman problem)",
+   "jev": 1.84,
+   "cost": 1,
+   "form_of": "traveling salesman problem"
+  },
+  {
+   "guess": "Unique paths",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "One-off instances",
+   "jev": 1.97,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "One-off instances"
+   ]
+  },
+  {
+   "guess": "coin",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "counting and change",
+   "jev": 1.49,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "coin change"
+   ]
+  },
+  {
+   "guess": "coin bag",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named problem or algorithm",
+   "jev": 1.09,
+   "cost": 1
+  }
+ ]
+}

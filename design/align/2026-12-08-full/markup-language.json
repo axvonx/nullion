@@ -1,0 +1,242 @@
+{
+ "id": "markup-language",
+ "prompt": "Name a markup language",
+ "subtitle": "Includes XML-based data vocabularies, not JSON or YAML",
+ "has_spec": true,
+ "probes": 28,
+ "accepted": {
+  "AsciiDoc": "accepted:AsciiDoc",
+  "BBCode": "accepted:BBCode",
+  "DocBook": "accepted:DocBook",
+  "HTML": "accepted:HTML",
+  "HTML5": "accepted:HTML",
+  "KML": "accepted:KML",
+  "LaTeX": "accepted:LaTeX",
+  "Markdown": "accepted:Markdown",
+  "MathML": "accepted:MathML",
+  "Org-mode": "accepted:Org-mode",
+  "RSS": "accepted:RSS",
+  "RST": "accepted:reStructuredText",
+  "RTF": "accepted:RTF",
+  "SGML": "accepted:SGML",
+  "SVG": "accepted:SVG",
+  "TeX": "accepted:TeX",
+  "Textile": "accepted:Textile",
+  "Typst": "accepted:Typst",
+  "Wikitext": "accepted:wikitext",
+  "XHTML": "accepted:HTML",
+  "XML": "accepted:XML",
+  "reStructuredText": "accepted:reStructuredText"
+ },
+ "origin": {
+  "AsciiDoc": [
+   "prior"
+  ],
+  "BBCode": [
+   "prior"
+  ],
+  "DocBook": [
+   "prior"
+  ],
+  "HTML": [
+   "prior"
+  ],
+  "HTML5": [
+   "prior"
+  ],
+  "KML": [
+   "prior"
+  ],
+  "LaTeX": [
+   "prior"
+  ],
+  "Markdown": [
+   "prior"
+  ],
+  "MathML": [
+   "prior"
+  ],
+  "Org-mode": [
+   "prior"
+  ],
+  "RSS": [
+   "prior"
+  ],
+  "RST": [
+   "prior"
+  ],
+  "RTF": [
+   "prior"
+  ],
+  "SGML": [
+   "prior"
+  ],
+  "SVG": [
+   "prior"
+  ],
+  "TeX": [
+   "prior"
+  ],
+  "Textile": [
+   "prior"
+  ],
+  "Typst": [
+   "prior"
+  ],
+  "Wikitext": [
+   "prior"
+  ],
+  "XHTML": [
+   "prior"
+  ],
+  "XML": [
+   "prior"
+  ],
+  "reStructuredText": [
+   "prior"
+  ],
+  "CSS": [
+   "haiku"
+  ],
+  "Haml": [
+   "gemini"
+  ],
+  "JSON": [
+   "haiku",
+   "gemini"
+  ],
+  "Pug": [
+   "gemini"
+  ],
+  "TOML": [
+   "gemini"
+  ],
+  "YAML": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "CSS",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "named notation for text that marks up structure, presentation or meaning with tags",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Haml",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "They fill markup and are not markup languages",
+   "jev": 0.73,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Templating languages: Jinja, Handlebars, ERB, Mustache"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "JSON",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data serialization formats that are not markup: JSON",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "Pug",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "They fill markup and are not markup languages",
+   "jev": 0.82,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Templating languages: Jinja, Handlebars, ERB, Mustache"
+   ]
+  },
+  {
+   "guess": "TOML",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data serialization formats that are not markup: JSON, YAML, TOML",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "YAML",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data serialization formats that are not markup: JSON, YAML, TOML",
+   "jev": 0.09,
+   "cost": 2
+  }
+ ]
+}

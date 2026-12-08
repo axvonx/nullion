@@ -1,0 +1,205 @@
+{
+ "id": "unix-shell",
+ "prompt": "Name a Unix shell",
+ "subtitle": "Any era or system, even obscure ones; not terminals or PowerShell",
+ "has_spec": true,
+ "probes": 31,
+ "accepted": {
+  "Bourne Again Shell": "accepted:bash",
+  "Bourne shell": "accepted:sh",
+  "C shell": "accepted:csh",
+  "Korn shell": "accepted:ksh",
+  "PowerShell": "accepted:PowerShell",
+  "Z shell": "accepted:zsh",
+  "ash": "accepted:ash",
+  "bash": "accepted:bash",
+  "bash shell": "accepted:bash",
+  "csh": "accepted:csh",
+  "dash": "accepted:dash",
+  "elvish": "accepted:elvish",
+  "eshell": "accepted:Eshell",
+  "fish": "accepted:fish",
+  "ksh": "accepted:ksh",
+  "mksh": "accepted:mksh",
+  "nu": "accepted:nushell",
+  "nushell": "accepted:nushell",
+  "oil": "accepted:Oils",
+  "pwsh": "accepted:PowerShell",
+  "rc": "accepted:rc",
+  "sh": "accepted:sh",
+  "sh shell": "accepted:sh",
+  "tcsh": "accepted:tcsh",
+  "tcsh shell": "accepted:tcsh",
+  "xonsh": "accepted:xonsh",
+  "zsh": "accepted:zsh",
+  "zsh shell": "accepted:zsh"
+ },
+ "origin": {
+  "Bourne Again Shell": [
+   "prior"
+  ],
+  "Bourne shell": [
+   "prior"
+  ],
+  "C shell": [
+   "prior"
+  ],
+  "Korn shell": [
+   "prior"
+  ],
+  "PowerShell": [
+   "prior"
+  ],
+  "Z shell": [
+   "prior"
+  ],
+  "ash": [
+   "prior"
+  ],
+  "bash": [
+   "prior"
+  ],
+  "bash shell": [
+   "prior"
+  ],
+  "csh": [
+   "prior"
+  ],
+  "dash": [
+   "prior"
+  ],
+  "elvish": [
+   "prior"
+  ],
+  "eshell": [
+   "prior"
+  ],
+  "fish": [
+   "prior"
+  ],
+  "ksh": [
+   "prior"
+  ],
+  "mksh": [
+   "prior"
+  ],
+  "nu": [
+   "prior"
+  ],
+  "nushell": [
+   "prior"
+  ],
+  "oil": [
+   "prior"
+  ],
+  "pwsh": [
+   "prior"
+  ],
+  "rc": [
+   "prior"
+  ],
+  "sh": [
+   "prior"
+  ],
+  "sh shell": [
+   "prior"
+  ],
+  "tcsh": [
+   "prior"
+  ],
+  "tcsh shell": [
+   "prior"
+  ],
+  "xonsh": [
+   "prior"
+  ],
+  "zsh": [
+   "prior"
+  ],
+  "zsh shell": [
+   "prior"
+  ],
+  "busybox": [
+   "gemini"
+  ],
+  "cmd": [
+   "haiku"
+  ],
+  "xsh": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "busybox",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "BusyBox itself, which is one multi-call binary",
+   "jev": 0.61,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "BusyBox itself, which is one multi-call binary"
+   ]
+  },
+  {
+   "guess": "cmd",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Windows command interpreters: cmd.exe, PowerShell",
+   "jev": 0.03,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Windows command interpreters: cmd.exe"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "xsh",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A name counts when people say it as the shell",
+   "jev": 1.3,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "A name counts when people say it as the shell"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

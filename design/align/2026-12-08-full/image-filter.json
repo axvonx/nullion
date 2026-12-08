@@ -1,0 +1,655 @@
+{
+ "id": "image-filter",
+ "prompt": "Name an image filter",
+ "subtitle": "A named algorithm, not a plain effect like blur or grayscale",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "Canny": "accepted:Canny edge detector",
+  "Emboss": "accepted:emboss",
+  "Gaussian blur": "accepted:Gaussian blur",
+  "Median filter": "accepted:median filter",
+  "Mosaic": "accepted:mosaic",
+  "Oil paint": "accepted:oil paint",
+  "Pixelate": "accepted:pixelate",
+  "Sepia": "accepted:sepia",
+  "Sobel": "accepted:Sobel operator",
+  "Vignette": "accepted:vignette",
+  "bilateral": "accepted:bilateral filter",
+  "box blur": "accepted:box blur",
+  "laplacian": "accepted:Laplacian",
+  "low pass": "accepted:low-pass filter",
+  "median": "accepted:median filter",
+  "motion blur": "accepted:motion blur",
+  "posterize": "corrected:posterise",
+  "unsharp mask": "accepted:unsharp mask"
+ },
+ "origin": {
+  "Canny": [
+   "prior"
+  ],
+  "Emboss": [
+   "prior"
+  ],
+  "Gaussian blur": [
+   "prior"
+  ],
+  "Median filter": [
+   "prior"
+  ],
+  "Mosaic": [
+   "prior"
+  ],
+  "Oil paint": [
+   "prior"
+  ],
+  "Pixelate": [
+   "prior"
+  ],
+  "Sepia": [
+   "prior"
+  ],
+  "Sobel": [
+   "prior"
+  ],
+  "Vignette": [
+   "prior"
+  ],
+  "bilateral": [
+   "prior"
+  ],
+  "box blur": [
+   "prior"
+  ],
+  "laplacian": [
+   "prior"
+  ],
+  "low pass": [
+   "prior"
+  ],
+  "median": [
+   "prior"
+  ],
+  "motion blur": [
+   "prior"
+  ],
+  "posterize": [
+   "prior"
+  ],
+  "unsharp mask": [
+   "prior"
+  ],
+  "Black and white": [
+   "haiku",
+   "gemini"
+  ],
+  "Bloom": [
+   "haiku",
+   "gemini"
+  ],
+  "Blur": [
+   "haiku",
+   "gemini"
+  ],
+  "Brightness": [
+   "haiku"
+  ],
+  "Contrast": [
+   "haiku"
+  ],
+  "Edge detect": [
+   "haiku"
+  ],
+  "Grayscale": [
+   "haiku",
+   "gemini"
+  ],
+  "Greyscale": [
+   "haiku"
+  ],
+  "Instagram filter": [
+   "haiku"
+  ],
+  "Invert": [
+   "haiku",
+   "gemini"
+  ],
+  "Negative": [
+   "haiku"
+  ],
+  "Noir": [
+   "haiku"
+  ],
+  "Photoshop filter": [
+   "haiku"
+  ],
+  "Saturation": [
+   "haiku"
+  ],
+  "Sharpen": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Snapchat filter": [
+   "haiku"
+  ],
+  "Vintage": [
+   "haiku"
+  ],
+  "edge detection": [
+   "gemini"
+  ],
+  "film grain": [
+   "playtest"
+  ],
+  "gradient": [
+   "obvious-rejected"
+  ],
+  "high pass": [
+   "gemini"
+  ],
+  "monochrome": [
+   "gemini"
+  ],
+  "threshold": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Black and white",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named algorithm behind them",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "Bloom",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "glow, \"drop shadow\" on its own",
+   "jev": 0.48,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "glow, ... Generic words with no named algorithm behind them"
+   ]
+  },
+  {
+   "guess": "Blur",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named algorithm behind them: blur",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "Brightness",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named algorithm behind them: brightness",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Contrast",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named algorithm behind them: contrast",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "Edge detect",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "edge detectors: Canny, Sobel",
+   "jev": 1.22,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "edge detectors: Canny, Sobel"
+   ]
+  },
+  {
+   "guess": "Grayscale",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "grayscale luminance",
+   "jev": 0.02,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic words with no named algorithm behind them: blur, sharpen, grayscale"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Greyscale",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "grayscale luminance",
+   "jev": 0.02,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic words with no named algorithm behind them: blur, sharpen, grayscale"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Instagram filter",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Instagram-style filters are out",
+   "jev": 0.17,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Instagram-style filters are out"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Invert",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named algorithm behind them: invert",
+   "jev": 0.29,
+   "cost": 2
+  },
+  {
+   "guess": "Negative",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named algorithm behind them",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "Noir",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Commercial brand-named looks",
+   "jev": 0.48,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Commercial brand-named looks and social-app filters with no published algorithm"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Photoshop filter",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Filter products and libraries when that is how people say it",
+   "jev": 0.21,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Editor tools that are not per-pixel filters"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Saturation",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named algorithm behind them",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Sharpen",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "out"
+   ],
+   "clause": "convolution kernels: Gaussian blur, box blur, sharpen",
+   "jev": 0.23,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic words with no named algorithm behind them: blur, sharpen, grayscale"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Snapchat filter",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "social-app filters with no published algorithm",
+   "jev": 0.09,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "social-app filters with no published algorithm"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Vintage",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Commercial brand-named looks",
+   "jev": 0.15,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Commercial brand-named looks and social-app filters with no published algorithm"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "edge detection",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "edge detectors: Canny, Sobel",
+   "jev": 1.06,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "edge detectors: Canny, Sobel"
+   ]
+  },
+  {
+   "guess": "film grain",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named photo-style effects that are a whole algorithm",
+   "jev": 0.25,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "photo-style effect"
+   ]
+  },
+  {
+   "guess": "gradient",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "morphological gradient",
+   "jev": 0.39,
+   "cost": 0
+  },
+  {
+   "guess": "high pass",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "frequency-domain and photo effects: high-pass",
+   "jev": 1.51,
+   "cost": 1
+  },
+  {
+   "guess": "monochrome",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words with no named algorithm behind them",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "threshold",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic words with no named algorithm behind them",
+   "jev": 1.75,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "colour and tone"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "package-manager",
+ "prompt": "Name a package manager",
+ "subtitle": "Installs packages; build tools like Maven or Gradle don't count",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Bundler": "accepted:Bundler",
+  "Cargo": "accepted:Cargo",
+  "Chocolatey": "accepted:Chocolatey",
+  "Composer": "accepted:Composer",
+  "Conda": "accepted:Conda",
+  "Flatpak": "accepted:Flatpak",
+  "Homebrew": "accepted:Homebrew",
+  "Nix": "accepted:nix",
+  "NuGet": "accepted:NuGet",
+  "Portage": "accepted:Portage",
+  "RubyGems": "accepted:RubyGems",
+  "Snap": "accepted:Snap",
+  "apk": "accepted:apk",
+  "apt": "accepted:apt",
+  "apt-get": "accepted:apt",
+  "brew": "accepted:Homebrew",
+  "choco": "accepted:Chocolatey",
+  "dnf": "accepted:dnf",
+  "gem": "accepted:RubyGems",
+  "npm": "accepted:npm",
+  "pacman": "accepted:pacman",
+  "pip": "accepted:pip",
+  "pip3": "accepted:pip",
+  "pnpm": "accepted:pnpm",
+  "poetry": "accepted:Poetry",
+  "scoop": "accepted:Scoop",
+  "winget": "accepted:winget",
+  "yarn": "accepted:Yarn",
+  "yum": "accepted:yum"
+ },
+ "origin": {
+  "Bundler": [
+   "prior"
+  ],
+  "Cargo": [
+   "prior"
+  ],
+  "Chocolatey": [
+   "prior"
+  ],
+  "Composer": [
+   "prior"
+  ],
+  "Conda": [
+   "prior"
+  ],
+  "Flatpak": [
+   "prior"
+  ],
+  "Homebrew": [
+   "prior"
+  ],
+  "Nix": [
+   "prior"
+  ],
+  "NuGet": [
+   "prior"
+  ],
+  "Portage": [
+   "prior"
+  ],
+  "RubyGems": [
+   "prior"
+  ],
+  "Snap": [
+   "prior"
+  ],
+  "apk": [
+   "prior"
+  ],
+  "apt": [
+   "prior"
+  ],
+  "apt-get": [
+   "prior"
+  ],
+  "brew": [
+   "prior"
+  ],
+  "choco": [
+   "prior"
+  ],
+  "dnf": [
+   "prior"
+  ],
+  "gem": [
+   "prior"
+  ],
+  "npm": [
+   "prior"
+  ],
+  "pacman": [
+   "prior"
+  ],
+  "pip": [
+   "prior"
+  ],
+  "pip3": [
+   "prior"
+  ],
+  "pnpm": [
+   "prior"
+  ],
+  "poetry": [
+   "prior"
+  ],
+  "scoop": [
+   "prior"
+  ],
+  "winget": [
+   "prior"
+  ],
+  "yarn": [
+   "prior"
+  ],
+  "yum": [
+   "prior"
+  ],
+  "Go modules": [
+   "haiku"
+  ],
+  "Gradle": [
+   "haiku",
+   "gemini"
+  ],
+  "Maven": [
+   "haiku",
+   "gemini"
+  ],
+  "Yarn / npm": [
+   "obvious-rejected"
+  ],
+  "pipx": [
+   "haiku"
+  ],
+  "uv": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Yarn / npm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "two names joined",
+   "cost": 0
+  },
+  {
+   "guess": "Go modules",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Named by its program or project name",
+   "jev": 0.91,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Managers that resolve dependencies and install into a shared or per-project location"
+   ]
+  },
+  {
+   "guess": "Gradle",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Build systems and task runners, even when they fetch dependencies",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "Maven",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Build systems and task runners, even when they fetch dependencies",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "pipx",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A manager by its program or project name",
+   "jev": 1.59,
+   "cost": 1
+  },
+  {
+   "guess": "uv",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "A manager by its program or project name",
+   "jev": 1.79,
+   "cost": 1
+  }
+ ]
+}

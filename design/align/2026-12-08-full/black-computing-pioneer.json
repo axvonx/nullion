@@ -1,0 +1,526 @@
+{
+ "id": "black-computing-pioneer",
+ "prompt": "Name a Black pioneer in computing",
+ "subtitle": "Any computing field, from hardware to AI research",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Annie Easley": "accepted:Annie Easley",
+  "Ayanna Howard": "accepted:Ayanna Howard",
+  "Clarence Ellis": "accepted:Clarence Ellis",
+  "Dorothy Vaughan": "accepted:Dorothy Vaughan",
+  "Evelyn Boyd Granville": "accepted:Evelyn Boyd Granville",
+  "Gladys West": "accepted:Gladys West",
+  "Jerry Lawson": "accepted:Gerald Lawson",
+  "Joy Buolamwini": "accepted:Joy Buolamwini",
+  "Katherine Johnson": "accepted:Katherine Johnson",
+  "Kimberly Bryant": "accepted:Kimberly Bryant",
+  "Lisa Gelobter": "accepted:Lisa Gelobter",
+  "Marian Croak": "accepted:Marian Croak",
+  "Mark Dean": "accepted:Mark Dean",
+  "Mary Jackson": "accepted:Mary Jackson",
+  "Melba Roy Mouton": "accepted:Melba Roy Mouton",
+  "Philip Emeagwali": "accepted:Philip Emeagwali",
+  "Rediet Abebe": "accepted:Rediet Abebe",
+  "Roy Clay": "accepted:Roy Clay",
+  "Timnit Gebru": "accepted:Timnit Gebru"
+ },
+ "origin": {
+  "Annie Easley": [
+   "prior"
+  ],
+  "Ayanna Howard": [
+   "prior"
+  ],
+  "Clarence Ellis": [
+   "prior"
+  ],
+  "Dorothy Vaughan": [
+   "prior"
+  ],
+  "Evelyn Boyd Granville": [
+   "prior"
+  ],
+  "Gladys West": [
+   "prior"
+  ],
+  "Jerry Lawson": [
+   "prior"
+  ],
+  "Joy Buolamwini": [
+   "prior"
+  ],
+  "Katherine Johnson": [
+   "prior"
+  ],
+  "Kimberly Bryant": [
+   "prior"
+  ],
+  "Lisa Gelobter": [
+   "prior"
+  ],
+  "Marian Croak": [
+   "prior"
+  ],
+  "Mark Dean": [
+   "prior"
+  ],
+  "Mary Jackson": [
+   "prior"
+  ],
+  "Melba Roy Mouton": [
+   "prior"
+  ],
+  "Philip Emeagwali": [
+   "prior"
+  ],
+  "Rediet Abebe": [
+   "prior"
+  ],
+  "Roy Clay": [
+   "prior"
+  ],
+  "Timnit Gebru": [
+   "prior"
+  ],
+  "Ada Lovelace": [
+   "haiku"
+  ],
+  "Alan Emtage": [
+   "gemini"
+  ],
+  "Alan Turing": [
+   "haiku"
+  ],
+  "Dennis Ritchie": [
+   "haiku"
+  ],
+  "Emeagwali": [
+   "haiku"
+  ],
+  "Frank Greene": [
+   "gemini"
+  ],
+  "Frederick Jones": [
+   "haiku"
+  ],
+  "Grace Hopper": [
+   "haiku"
+  ],
+  "Hidden Figures": [
+   "haiku"
+  ],
+  "Ivan Sutherland": [
+   "haiku"
+  ],
+  "John Henry Thompson": [
+   "gemini"
+  ],
+  "Lonnie Johnson": [
+   "haiku"
+  ],
+  "Mae Jemison": [
+   "haiku"
+  ],
+  "Marc Hannah": [
+   "gemini",
+   "playtest"
+  ],
+  "Patricia Bath": [
+   "haiku"
+  ],
+  "Shirley Jackson": [
+   "haiku"
+  ],
+  "Skip Ellis": [
+   "gemini"
+  ],
+  "Valerie Thomas": [
+   "gemini"
+  ],
+  "Vint Cerf": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Ada Lovelace",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A real Black person",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Alan Emtage",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Black computer scientists, engineers",
+   "jev": 1.22,
+   "cost": 1
+  },
+  {
+   "guess": "Alan Turing",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A real Black person",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Dennis Ritchie",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A real Black person",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Emeagwali",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Black computer scientists, engineers",
+   "jev": 1.83,
+   "cost": 1,
+   "form_of": "Philip Emeagwali"
+  },
+  {
+   "guess": "Frank Greene",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Black computer scientists, engineers, mathematicians, programmers and researchers",
+   "jev": 0.98,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Black computer scientists, engineers, mathematicians, programmers and researchers, whether academic or industrial"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Frederick Jones",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Black people notable only outside computing",
+   "jev": 1.13,
+   "cost": 1
+  },
+  {
+   "guess": "Grace Hopper",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A real Black person",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Hidden Figures",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The prompt asks for the person, not for a system, product",
+   "jev": 0.5,
+   "cost": 1
+  },
+  {
+   "guess": "Ivan Sutherland",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A real Black person",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "John Henry Thompson",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Black computer scientists, engineers, mathematicians, programmers and researchers",
+   "jev": 1.05,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Black computer scientists, engineers, mathematicians, programmers and researchers"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Lonnie Johnson",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "People notable for computing work even when they are also known in another field",
+   "jev": 0.87,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Black people notable only outside computing"
+   ]
+  },
+  {
+   "guess": "Mae Jemison",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Black people notable only outside computing",
+   "jev": 0.69,
+   "cost": 1
+  },
+  {
+   "guess": "Marc Hannah",
+   "from": [
+    "gemini",
+    "playtest"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Black computer scientists, engineers, mathematicians, programmers and researchers",
+   "jev": 1.25,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "in",
+    "Black computer scientists, engineers, mathematicians, programmers and researchers, whether academic or industrial"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Patricia Bath",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Black people notable only outside computing",
+   "jev": 0.46,
+   "cost": 1
+  },
+  {
+   "guess": "Shirley Jackson",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Black people notable only outside computing",
+   "jev": 1.29,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "a physicist or engineer whose computing contributions are documented"
+   ]
+  },
+  {
+   "guess": "Skip Ellis",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Black computer scientists, engineers, mathematicians, programmers and researchers",
+   "jev": 1.15,
+   "cost": 1,
+   "form_of": "Clarence Ellis"
+  },
+  {
+   "guess": "Valerie Thomas",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "People notable for computing work even when they are also known in another field",
+   "jev": 1.86,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "Historical \"human computers\" and other computing staff who were notable for their computational work"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Vint Cerf",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A real Black person",
+   "jev": 0.02,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "id": "texture-compression-format",
+ "prompt": "Name a texture compression format",
+ "subtitle": "GPU block formats, not file types like PNG or DDS",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "3Dc": "accepted:3Dc",
+  "ASTC": "accepted:ASTC",
+  "ATC": "accepted:ATC",
+  "BC1": "accepted:DXT1",
+  "BC3": "accepted:BC3",
+  "BC4": "accepted:BC4",
+  "BC5": "accepted:BC5",
+  "BC6H": "accepted:BC6H",
+  "BC7": "accepted:BC7",
+  "BPTC": "accepted:BC7",
+  "Basis Universal": "accepted:Basis Universal",
+  "Crunch": "accepted:Crunch",
+  "DXT": "accepted:DXT1",
+  "DXT1": "accepted:DXT1",
+  "DXT3": "accepted:DXT3",
+  "DXT5": "accepted:DXT5",
+  "EAC": "accepted:EAC",
+  "ETC": "accepted:ETC1",
+  "ETC1": "accepted:ETC1",
+  "ETC2": "accepted:ETC2",
+  "FXT1": "accepted:FXT1",
+  "PVRTC": "accepted:PVRTC",
+  "RGTC": "accepted:RGTC",
+  "S3 texture compression": "accepted:S3TC",
+  "S3TC": "accepted:S3TC",
+  "UASTC": "accepted:UASTC"
+ },
+ "origin": {
+  "3Dc": [
+   "prior"
+  ],
+  "ASTC": [
+   "prior"
+  ],
+  "ATC": [
+   "prior"
+  ],
+  "BC1": [
+   "prior"
+  ],
+  "BC3": [
+   "prior"
+  ],
+  "BC4": [
+   "prior"
+  ],
+  "BC5": [
+   "prior"
+  ],
+  "BC6H": [
+   "prior"
+  ],
+  "BC7": [
+   "prior"
+  ],
+  "BPTC": [
+   "prior"
+  ],
+  "Basis Universal": [
+   "prior"
+  ],
+  "Crunch": [
+   "prior"
+  ],
+  "DXT": [
+   "prior"
+  ],
+  "DXT1": [
+   "prior"
+  ],
+  "DXT3": [
+   "prior"
+  ],
+  "DXT5": [
+   "prior"
+  ],
+  "EAC": [
+   "prior"
+  ],
+  "ETC": [
+   "prior"
+  ],
+  "ETC1": [
+   "prior"
+  ],
+  "ETC2": [
+   "prior"
+  ],
+  "FXT1": [
+   "prior"
+  ],
+  "PVRTC": [
+   "prior"
+  ],
+  "RGTC": [
+   "prior"
+  ],
+  "S3 texture compression": [
+   "prior"
+  ],
+  "S3TC": [
+   "prior"
+  ],
+  "UASTC": [
+   "prior"
+  ],
+  "ASTC 4x4": [
+   "haiku"
+  ],
+  "BC/DXT": [
+   "obvious-rejected"
+  ],
+  "BCn": [
+   "haiku"
+  ],
+  "DDS": [
+   "gemini"
+  ],
+  "KTX": [
+   "gemini"
+  ],
+  "PVR": [
+   "haiku"
+  ],
+  "VK_FORMAT_BC1_RGBA_SRGB_BLOCK": [
+   "obvious-rejected"
+  ],
+  "VK_FORMAT_BC1_RGBA_UNORM_BLOCK": [
+   "obvious-rejected"
+  ],
+  "VK_FORMAT_BC1_RGB_SRGB_BLOCK": [
+   "obvious-rejected"
+  ],
+  "VK_FORMAT_BC1_RGB_UNORM_BLOCK": [
+   "obvious-rejected"
+  ],
+  "VTC": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ASTC 4x4",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-block-size variants named by size alone",
+   "jev": 1.8,
+   "cost": 1
+  },
+  {
+   "guess": "BC/DXT",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Common shorthand that names a single format",
+   "jev": 1.83,
+   "cost": 0,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Common shorthand that names a single format"
+   ]
+  },
+  {
+   "guess": "BCn",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "ASTC for its family",
+   "jev": 1.84,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Common shorthand that names a single format"
+   ]
+  },
+  {
+   "guess": "DDS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "DDS as containers",
+   "jev": 0.07,
+   "cost": 1
+  },
+  {
+   "guess": "KTX",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "KTX2 and DDS name containers",
+   "jev": 0.27,
+   "cost": 1
+  },
+  {
+   "guess": "PVR",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "PowerVR and Adreno/Mali legacy: PVRTC",
+   "jev": 0.95,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Out: Image file formats for storage or display"
+   ]
+  },
+  {
+   "guess": "VK_FORMAT_BC1_RGBA_SRGB_BLOCK",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "VK_FORMAT_BC7_SRGB_BLOCK",
+   "jev": 1.68,
+   "cost": 0
+  },
+  {
+   "guess": "VK_FORMAT_BC1_RGBA_UNORM_BLOCK",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "VK_FORMAT_BC7_SRGB_BLOCK",
+   "jev": 1.62,
+   "cost": 0
+  },
+  {
+   "guess": "VK_FORMAT_BC1_RGB_SRGB_BLOCK",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "VK_FORMAT_BC7_SRGB_BLOCK",
+   "jev": 1.72,
+   "cost": 0
+  },
+  {
+   "guess": "VK_FORMAT_BC1_RGB_UNORM_BLOCK",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "VK_FORMAT_BC7_SRGB_BLOCK",
+   "jev": 1.72,
+   "cost": 0
+  },
+  {
+   "guess": "VTC",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named texture compression format",
+   "jev": 1.63,
+   "cost": 1
+  }
+ ]
+}

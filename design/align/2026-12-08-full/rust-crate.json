@@ -1,0 +1,150 @@
+{
+ "id": "rust-crate",
+ "prompt": "Name a Rust crate",
+ "subtitle": "A package published on crates.io, any size, not std or cargo",
+ "has_spec": true,
+ "probes": 30,
+ "accepted": {
+  "actix-web": "accepted:actix-web",
+  "anyhow": "accepted:anyhow",
+  "axum": "accepted:axum",
+  "bevy": "accepted:bevy",
+  "bytes": "accepted:bytes",
+  "chrono": "accepted:chrono",
+  "clap": "accepted:clap",
+  "crossbeam": "accepted:crossbeam",
+  "diesel": "accepted:diesel",
+  "futures": "accepted:futures",
+  "hyper": "accepted:hyper",
+  "image": "accepted:image",
+  "itertools": "accepted:itertools",
+  "lazy_static": "accepted:lazy-static",
+  "log": "accepted:log",
+  "nalgebra": "accepted:nalgebra",
+  "nom": "accepted:nom",
+  "rand": "accepted:rand",
+  "rayon": "accepted:rayon",
+  "regex": "accepted:regex",
+  "reqwest": "accepted:reqwest",
+  "rocket": "accepted:rocket",
+  "serde": "accepted:serde",
+  "serde_json": "accepted:serde_json",
+  "sqlx": "accepted:sqlx",
+  "thiserror": "accepted:thiserror",
+  "tokio": "accepted:tokio",
+  "tracing": "accepted:tracing",
+  "uuid": "accepted:uuid"
+ },
+ "origin": {
+  "actix-web": [
+   "prior"
+  ],
+  "anyhow": [
+   "prior"
+  ],
+  "axum": [
+   "prior"
+  ],
+  "bevy": [
+   "prior"
+  ],
+  "bytes": [
+   "prior"
+  ],
+  "chrono": [
+   "prior"
+  ],
+  "clap": [
+   "prior"
+  ],
+  "crossbeam": [
+   "prior"
+  ],
+  "diesel": [
+   "prior"
+  ],
+  "futures": [
+   "prior"
+  ],
+  "hyper": [
+   "prior"
+  ],
+  "image": [
+   "prior"
+  ],
+  "itertools": [
+   "prior"
+  ],
+  "lazy_static": [
+   "prior"
+  ],
+  "log": [
+   "prior"
+  ],
+  "nalgebra": [
+   "prior"
+  ],
+  "nom": [
+   "prior"
+  ],
+  "rand": [
+   "prior"
+  ],
+  "rayon": [
+   "prior"
+  ],
+  "regex": [
+   "prior"
+  ],
+  "reqwest": [
+   "prior"
+  ],
+  "rocket": [
+   "prior"
+  ],
+  "serde": [
+   "prior"
+  ],
+  "serde_json": [
+   "prior"
+  ],
+  "sqlx": [
+   "prior"
+  ],
+  "thiserror": [
+   "prior"
+  ],
+  "tokio": [
+   "prior"
+  ],
+  "tracing": [
+   "prior"
+  ],
+  "uuid": [
+   "prior"
+  ],
+  "Cargo": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Cargo",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Rust's tools (cargo, rustup, rustc, clippy): programs you run, not libraries you depend on.",
+   "jev": 0.06,
+   "cost": 0
+  }
+ ]
+}

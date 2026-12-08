@@ -1,0 +1,366 @@
+{
+ "id": "version-control-system",
+ "prompt": "Name a version control system",
+ "subtitle": "The version control software itself, not sites that host it",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Bazaar": "accepted:Bazaar",
+  "CVS": "accepted:CVS",
+  "Darcs": "accepted:Darcs",
+  "Fossil": "accepted:Fossil",
+  "Git": "accepted:git",
+  "Mercurial": "accepted:Mercurial",
+  "Monotone": "accepted:Monotone",
+  "Perforce": "accepted:Perforce",
+  "Pijul": "accepted:Pijul",
+  "Plastic SCM": "accepted:Unity Version Control",
+  "RCS": "accepted:RCS",
+  "SCCS": "accepted:SCCS",
+  "SVN": "accepted:Subversion",
+  "Sapling": "accepted:Sapling",
+  "Subversion": "accepted:Subversion",
+  "bitkeeper": "accepted:BitKeeper",
+  "bzr": "accepted:Bazaar",
+  "clearcase": "accepted:ClearCase",
+  "jujutsu": "accepted:Jujutsu",
+  "tfvc": "accepted:Team Foundation Version Control",
+  "visual sourcesafe": "accepted:Visual SourceSafe",
+  "vss": "accepted:Visual SourceSafe"
+ },
+ "origin": {
+  "Bazaar": [
+   "prior"
+  ],
+  "CVS": [
+   "prior"
+  ],
+  "Darcs": [
+   "prior"
+  ],
+  "Fossil": [
+   "prior"
+  ],
+  "Git": [
+   "prior"
+  ],
+  "Mercurial": [
+   "prior"
+  ],
+  "Monotone": [
+   "prior"
+  ],
+  "Perforce": [
+   "prior"
+  ],
+  "Pijul": [
+   "prior"
+  ],
+  "Plastic SCM": [
+   "prior"
+  ],
+  "RCS": [
+   "prior"
+  ],
+  "SCCS": [
+   "prior"
+  ],
+  "SVN": [
+   "prior"
+  ],
+  "Sapling": [
+   "prior"
+  ],
+  "Subversion": [
+   "prior"
+  ],
+  "bitkeeper": [
+   "prior"
+  ],
+  "bzr": [
+   "prior"
+  ],
+  "clearcase": [
+   "prior"
+  ],
+  "jujutsu": [
+   "prior"
+  ],
+  "tfvc": [
+   "prior"
+  ],
+  "visual sourcesafe": [
+   "prior"
+  ],
+  "vss": [
+   "prior"
+  ],
+  "Azure DevOps": [
+   "haiku"
+  ],
+  "Git LFS": [
+   "haiku"
+  ],
+  "GitHub": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "GitLab": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Gitea": [
+   "obvious-rejected"
+  ],
+  "TFS": [
+   "haiku",
+   "gemini"
+  ],
+  "Team Foundation Server": [
+   "haiku",
+   "gemini"
+  ],
+  "hg": [
+   "haiku",
+   "gemini"
+  ],
+  "jj": [
+   "gemini"
+  ],
+  "p4": [
+   "haiku",
+   "gemini"
+  ],
+  "plastic": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Azure DevOps",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosting and review sites and forges",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "Git LFS",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "git-lfs (an extension, not a system)",
+   "jev": 0.53,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "git-lfs (an extension, not a system)"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "GitHub",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosting and review sites and forges: GitHub",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "GitLab",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosting and review sites and forges: GitHub, GitLab",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "Gitea",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Hosting and review sites and forges",
+   "jev": 0.92,
+   "cost": 0
+  },
+  {
+   "guess": "TFS",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Team Foundation Version Control",
+   "jev": 1.61,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Team Foundation Version Control"
+   ]
+  },
+  {
+   "guess": "Team Foundation Server",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Team Foundation Version Control",
+   "jev": 1.44,
+   "cost": 2,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Team Foundation Version Control"
+   ]
+  },
+  {
+   "guess": "hg",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Mercurial (hg)",
+   "jev": 1.89,
+   "cost": 2
+  },
+  {
+   "guess": "jj",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Jujutsu (jj)",
+   "jev": 0.96,
+   "cost": 1
+  },
+  {
+   "guess": "p4",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "a command in one of these systems",
+   "jev": 1.8,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Perforce (Helix Core)"
+   ]
+  },
+  {
+   "guess": "plastic",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Plastic SCM",
+   "jev": 1.09,
+   "cost": 1,
+   "form_of": "Unity Version Control"
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "id": "spreadsheet-function",
+ "prompt": "Name a spreadsheet function",
+ "subtitle": "Any function built into Excel, Google Sheets or LibreOffice Calc",
+ "has_spec": true,
+ "probes": 31,
+ "accepted": {
+  "AVERAGE": "accepted:AVERAGE",
+  "CONCAT": "accepted:CONCAT",
+  "CONCATENATE": "accepted:CONCATENATE",
+  "COUNT": "accepted:COUNT",
+  "COUNTA": "accepted:COUNTA",
+  "COUNTIF": "accepted:COUNTIF",
+  "HLOOKUP": "accepted:HLOOKUP",
+  "IF": "accepted:IF",
+  "IFERROR": "accepted:IFERROR",
+  "INDEX": "accepted:INDEX",
+  "LEFT": "accepted:LEFT",
+  "LEN": "accepted:LEN",
+  "MATCH": "accepted:MATCH",
+  "MAX": "accepted:MAX",
+  "MID": "accepted:MID",
+  "MIN": "accepted:MIN",
+  "NOW": "accepted:NOW",
+  "RIGHT": "accepted:RIGHT",
+  "ROUND": "accepted:ROUND",
+  "SUM": "accepted:SUM",
+  "SUMIF": "accepted:SUMIF",
+  "SUMPRODUCT": "accepted:SUMPRODUCT",
+  "TEXTJOIN": "accepted:TEXTJOIN",
+  "TODAY": "accepted:TODAY",
+  "TRIM": "accepted:TRIM",
+  "VLOOKUP": "accepted:VLOOKUP",
+  "XLOOKUP": "accepted:XLOOKUP"
+ },
+ "origin": {
+  "AVERAGE": [
+   "prior"
+  ],
+  "CONCAT": [
+   "prior"
+  ],
+  "CONCATENATE": [
+   "prior"
+  ],
+  "COUNT": [
+   "prior"
+  ],
+  "COUNTA": [
+   "prior"
+  ],
+  "COUNTIF": [
+   "prior"
+  ],
+  "HLOOKUP": [
+   "prior"
+  ],
+  "IF": [
+   "prior"
+  ],
+  "IFERROR": [
+   "prior"
+  ],
+  "INDEX": [
+   "prior"
+  ],
+  "LEFT": [
+   "prior"
+  ],
+  "LEN": [
+   "prior"
+  ],
+  "MATCH": [
+   "prior"
+  ],
+  "MAX": [
+   "prior"
+  ],
+  "MID": [
+   "prior"
+  ],
+  "MIN": [
+   "prior"
+  ],
+  "NOW": [
+   "prior"
+  ],
+  "RIGHT": [
+   "prior"
+  ],
+  "ROUND": [
+   "prior"
+  ],
+  "SUM": [
+   "prior"
+  ],
+  "SUMIF": [
+   "prior"
+  ],
+  "SUMPRODUCT": [
+   "prior"
+  ],
+  "TEXTJOIN": [
+   "prior"
+  ],
+  "TODAY": [
+   "prior"
+  ],
+  "TRIM": [
+   "prior"
+  ],
+  "VLOOKUP": [
+   "prior"
+  ],
+  "XLOOKUP": [
+   "prior"
+  ],
+  "FALSE": [
+   "obvious-rejected"
+  ],
+  "PIVOT": [
+   "gemini"
+  ],
+  "PIVOT TABLE": [
+   "haiku"
+  ],
+  "TRUE": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "FALSE",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Operators and keywords (+, &, ^, TRUE, FALSE)",
+   "jev": 1.54,
+   "cost": 0
+  },
+  {
+   "guess": "PIVOT",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Menu features and tools that are not formulas: PivotTable",
+   "jev": 0.58,
+   "cost": 1
+  },
+  {
+   "guess": "PIVOT TABLE",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Menu features and tools that are not formulas: PivotTable",
+   "jev": 0.44,
+   "cost": 1
+  },
+  {
+   "guess": "TRUE",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Operators and keywords (+, &, ^, TRUE, FALSE)",
+   "jev": 0.57,
+   "cost": 0
+  }
+ ]
+}

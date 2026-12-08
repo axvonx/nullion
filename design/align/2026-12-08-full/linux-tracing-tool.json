@@ -1,0 +1,279 @@
+{
+ "id": "linux-tracing-tool",
+ "prompt": "Name a Linux tracing tool",
+ "subtitle": "Records execution traces; debuggers and packet sniffers don't count",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "BCC": "accepted:BCC",
+  "blktrace": "accepted:blktrace",
+  "bpftrace": "accepted:bpftrace",
+  "dtrace": "accepted:DTrace",
+  "eBPF": "accepted:eBPF",
+  "ebpf tools": "accepted:eBPF",
+  "execsnoop": "accepted:execsnoop",
+  "fatrace": "accepted:fatrace",
+  "ftrace": "accepted:ftrace",
+  "iotop": "corrected:biotop",
+  "kernelshark": "accepted:KernelShark",
+  "kprobe": "accepted:kprobes",
+  "kprobes": "accepted:kprobes",
+  "ltrace": "accepted:ltrace",
+  "lttng": "accepted:LTTng",
+  "opensnoop": "accepted:opensnoop",
+  "perf": "accepted:perf",
+  "ptrace": "accepted:ptrace",
+  "strace": "accepted:strace",
+  "sysdig": "accepted:sysdig",
+  "systemtap": "accepted:SystemTap",
+  "tcpdump": "accepted:tcpdump",
+  "trace-cmd": "accepted:trace-cmd",
+  "uftrace": "accepted:uftrace",
+  "uprobe": "accepted:uprobes",
+  "uprobes": "accepted:uprobes",
+  "valgrind": "accepted:Valgrind"
+ },
+ "origin": {
+  "BCC": [
+   "prior"
+  ],
+  "blktrace": [
+   "prior"
+  ],
+  "bpftrace": [
+   "prior"
+  ],
+  "dtrace": [
+   "prior"
+  ],
+  "eBPF": [
+   "prior"
+  ],
+  "ebpf tools": [
+   "prior"
+  ],
+  "execsnoop": [
+   "prior"
+  ],
+  "fatrace": [
+   "prior"
+  ],
+  "ftrace": [
+   "prior"
+  ],
+  "iotop": [
+   "prior"
+  ],
+  "kernelshark": [
+   "prior"
+  ],
+  "kprobe": [
+   "prior"
+  ],
+  "kprobes": [
+   "prior"
+  ],
+  "ltrace": [
+   "prior"
+  ],
+  "lttng": [
+   "prior"
+  ],
+  "opensnoop": [
+   "prior"
+  ],
+  "perf": [
+   "prior"
+  ],
+  "ptrace": [
+   "prior"
+  ],
+  "strace": [
+   "prior"
+  ],
+  "sysdig": [
+   "prior"
+  ],
+  "systemtap": [
+   "prior"
+  ],
+  "tcpdump": [
+   "prior"
+  ],
+  "trace-cmd": [
+   "prior"
+  ],
+  "uftrace": [
+   "prior"
+  ],
+  "uprobe": [
+   "prior"
+  ],
+  "uprobes": [
+   "prior"
+  ],
+  "valgrind": [
+   "prior"
+  ],
+  "Wireshark": [
+   "haiku"
+  ],
+  "atop": [
+   "haiku",
+   "gemini"
+  ],
+  "dmesg": [
+   "gemini"
+  ],
+  "gdb": [
+   "haiku",
+   "gemini"
+  ],
+  "htop": [
+   "haiku",
+   "gemini"
+  ],
+  "perf top": [
+   "haiku"
+  ],
+  "sar": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Wireshark",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Packet capture and network analysers: Wireshark (they trace packets, not execution).",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "atop",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "whose documented purpose is recording or analysing execution traces",
+   "jev": 0.43,
+   "cost": 2
+  },
+  {
+   "guess": "dmesg",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Auditing and logging",
+   "jev": 0.69,
+   "cost": 1
+  },
+  {
+   "guess": "gdb",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Debuggers: gdb, lldb",
+   "jev": 0.06,
+   "cost": 2
+  },
+  {
+   "guess": "htop",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "whose documented purpose is recording or analysing execution traces",
+   "jev": 0.08,
+   "cost": 2
+  },
+  {
+   "guess": "perf top",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "toolkits and front-ends: perf / Pure profilers that sample or count without recording a trace",
+   "jev": 1.52,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Pure profilers that sample or count without recording a trace"
+   ]
+  },
+  {
+   "guess": "sar",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Pure profilers that sample or count without recording a trace",
+   "jev": 0.75,
+   "cost": 1
+  }
+ ]
+}

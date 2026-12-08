@@ -1,0 +1,451 @@
+{
+ "id": "software-metric",
+ "prompt": "Name a software metric",
+ "subtitle": "Software engineering measures, not game stats like FPS or ping",
+ "has_spec": true,
+ "probes": 47,
+ "accepted": {
+  "DIT": "accepted:DIT",
+  "Halstead volume": "accepted:Halstead volume",
+  "LCOM": "accepted:LCOM",
+  "LOC": "accepted:lines of code",
+  "MTBF": "accepted:mean time between failures",
+  "MTTR": "accepted:MTTR",
+  "SLOC": "accepted:lines of code",
+  "WMC": "accepted:weighted methods per class",
+  "branch coverage": "accepted:branch coverage",
+  "burndown": "accepted:burndown",
+  "churn": "accepted:code churn",
+  "code churn": "accepted:code churn",
+  "code coverage": "accepted:code coverage",
+  "cohesion": "accepted:Cohesion",
+  "comment density": "accepted:Comment density",
+  "coupling": "accepted:Coupling",
+  "cycle time": "accepted:Cycle time",
+  "cyclomatic": "accepted:cyclomatic complexity",
+  "cyclomatic complexity": "accepted:cyclomatic complexity",
+  "defect density": "accepted:defect density",
+  "deployment frequency": "accepted:deployment frequency",
+  "error rate": "accepted:error rate",
+  "fan-in": "accepted:fan-in",
+  "fan-out": "accepted:efferent coupling",
+  "function points": "accepted:function points",
+  "lead time": "accepted:lead time",
+  "lines of code": "accepted:lines of code",
+  "maintainability index": "accepted:Maintainability Index",
+  "mean time between failures": "accepted:mean time between failures",
+  "story points": "accepted:story points",
+  "technical debt": "accepted:Technical debt",
+  "test coverage": "accepted:code coverage",
+  "throughput": "accepted:throughput",
+  "uptime": "accepted:availability",
+  "velocity": "accepted:velocity"
+ },
+ "origin": {
+  "DIT": [
+   "prior"
+  ],
+  "Halstead volume": [
+   "prior"
+  ],
+  "LCOM": [
+   "prior"
+  ],
+  "LOC": [
+   "prior"
+  ],
+  "MTBF": [
+   "prior"
+  ],
+  "MTTR": [
+   "prior"
+  ],
+  "SLOC": [
+   "prior"
+  ],
+  "WMC": [
+   "prior"
+  ],
+  "branch coverage": [
+   "prior"
+  ],
+  "burndown": [
+   "prior"
+  ],
+  "churn": [
+   "prior"
+  ],
+  "code churn": [
+   "prior"
+  ],
+  "code coverage": [
+   "prior"
+  ],
+  "cohesion": [
+   "prior"
+  ],
+  "comment density": [
+   "prior"
+  ],
+  "coupling": [
+   "prior"
+  ],
+  "cycle time": [
+   "prior"
+  ],
+  "cyclomatic": [
+   "prior"
+  ],
+  "cyclomatic complexity": [
+   "prior"
+  ],
+  "defect density": [
+   "prior"
+  ],
+  "deployment frequency": [
+   "prior"
+  ],
+  "error rate": [
+   "prior"
+  ],
+  "fan-in": [
+   "prior"
+  ],
+  "fan-out": [
+   "prior"
+  ],
+  "function points": [
+   "prior"
+  ],
+  "lead time": [
+   "prior"
+  ],
+  "lines of code": [
+   "prior"
+  ],
+  "maintainability index": [
+   "prior"
+  ],
+  "mean time between failures": [
+   "prior"
+  ],
+  "story points": [
+   "prior"
+  ],
+  "technical debt": [
+   "prior"
+  ],
+  "test coverage": [
+   "prior"
+  ],
+  "throughput": [
+   "prior"
+  ],
+  "uptime": [
+   "prior"
+  ],
+  "velocity": [
+   "prior"
+  ],
+  "Bugs": [
+   "obvious-rejected"
+  ],
+  "CK metrics": [
+   "haiku"
+  ],
+  "Code size": [
+   "obvious-rejected"
+  ],
+  "FP": [
+   "haiku"
+  ],
+  "Size": [
+   "obvious-rejected"
+  ],
+  "bugs per KLOC": [
+   "haiku"
+  ],
+  "change failure rate": [
+   "gemini"
+  ],
+  "complexity": [
+   "haiku"
+  ],
+  "depth of inheritance": [
+   "haiku"
+  ],
+  "latency": [
+   "haiku",
+   "gemini"
+  ],
+  "open issues": [
+   "haiku"
+  ],
+  "response time": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bugs",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not named metrics: \"bugs\"",
+   "jev": 1.44,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic words that are not named metrics: \"speed\", \"quality\", \"bugs\""
+   ]
+  },
+  {
+   "guess": "CK metrics",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Named metrics from standard literature (Halstead, McCabe, Chidamber–Kemerer)",
+   "jev": 1.38,
+   "cost": 1
+  },
+  {
+   "guess": "Code size",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic words that are not named metrics",
+   "jev": 1.86,
+   "cost": 0,
+   "sonnet": [
+    "in",
+    "borderline",
+    "software size"
+   ]
+  },
+  {
+   "guess": "FP",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "by its name or its established abbreviation",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "Size",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not named metrics: \"speed\", \"quality\"",
+   "jev": 1.67,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic words that are not named metrics"
+   ]
+  },
+  {
+   "guess": "bugs per KLOC",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "defect density",
+   "jev": 1.96,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "defect density"
+   ],
+   "by": "sonnet",
+   "form_of": "defect density"
+  },
+  {
+   "guess": "change failure rate",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "DORA metrics",
+   "jev": 1.66,
+   "cost": 1
+  },
+  {
+   "guess": "complexity",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not named metrics",
+   "jev": 1.39,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Generic words that are not named metrics"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "depth of inheritance",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "DIT (depth of inheritance tree)",
+   "jev": 1.96,
+   "cost": 1,
+   "form_of": "DIT"
+  },
+  {
+   "guess": "latency",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic words that are not named metrics",
+   "jev": 0.93,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "latency percentiles (p99)"
+   ]
+  },
+  {
+   "guess": "open issues",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not named metrics: \"test count\", \"commit count\"",
+   "jev": 1.55,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Individual measured values or project-specific figures"
+   ]
+  },
+  {
+   "guess": "response time",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic words that are not named metrics",
+   "jev": 1.32,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "performance and reliability"
+   ]
+  }
+ ]
+}

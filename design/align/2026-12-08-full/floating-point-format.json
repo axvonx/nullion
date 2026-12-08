@@ -1,0 +1,313 @@
+{
+ "id": "floating-point-format",
+ "prompt": "Name a floating-point format",
+ "subtitle": "Named formats, not language types like float or IEEE 754 itself",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "BF16": "accepted:bfloat16",
+  "E4M3": "accepted:FP8 E4M3",
+  "E5M2": "accepted:FP8 E5M2",
+  "FP16": "accepted:binary16",
+  "FP32": "accepted:binary32",
+  "FP64": "accepted:binary64",
+  "IEEE double": "accepted:binary64",
+  "IEEE single": "accepted:binary32",
+  "TF32": "accepted:TF32",
+  "TensorFloat-32": "accepted:TF32",
+  "bfloat16": "accepted:bfloat16",
+  "binary16": "accepted:binary16",
+  "binary32": "accepted:binary32",
+  "binary64": "accepted:binary64",
+  "decimal128": "accepted:decimal128",
+  "decimal32": "accepted:decimal32",
+  "decimal64": "accepted:decimal64",
+  "double": "accepted:binary64",
+  "double precision": "accepted:binary64",
+  "float16": "accepted:binary16",
+  "float32": "accepted:binary32",
+  "float64": "accepted:binary64",
+  "fp8": "accepted:FP8",
+  "half precision": "accepted:binary16",
+  "posit": "accepted:posit",
+  "quad precision": "accepted:binary128",
+  "single precision": "accepted:binary32",
+  "unum": "accepted:unum",
+  "x87 extended": "accepted:x87 extended"
+ },
+ "origin": {
+  "BF16": [
+   "prior"
+  ],
+  "E4M3": [
+   "prior"
+  ],
+  "E5M2": [
+   "prior"
+  ],
+  "FP16": [
+   "prior"
+  ],
+  "FP32": [
+   "prior"
+  ],
+  "FP64": [
+   "prior"
+  ],
+  "IEEE double": [
+   "prior"
+  ],
+  "IEEE single": [
+   "prior"
+  ],
+  "TF32": [
+   "prior"
+  ],
+  "TensorFloat-32": [
+   "prior"
+  ],
+  "bfloat16": [
+   "prior"
+  ],
+  "binary16": [
+   "prior"
+  ],
+  "binary32": [
+   "prior"
+  ],
+  "binary64": [
+   "prior"
+  ],
+  "decimal128": [
+   "prior"
+  ],
+  "decimal32": [
+   "prior"
+  ],
+  "decimal64": [
+   "prior"
+  ],
+  "double": [
+   "prior"
+  ],
+  "double precision": [
+   "prior"
+  ],
+  "float16": [
+   "prior"
+  ],
+  "float32": [
+   "prior"
+  ],
+  "float64": [
+   "prior"
+  ],
+  "fp8": [
+   "prior"
+  ],
+  "half precision": [
+   "prior"
+  ],
+  "posit": [
+   "prior"
+  ],
+  "quad precision": [
+   "prior"
+  ],
+  "single precision": [
+   "prior"
+  ],
+  "unum": [
+   "prior"
+  ],
+  "x87 extended": [
+   "prior"
+  ],
+  "80-bit extended": [
+   "haiku"
+  ],
+  "Extended precision": [
+   "obvious-rejected"
+  ],
+  "IEEE 754": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "IEEE 754 float": [
+   "haiku"
+  ],
+  "float": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "float128": [
+   "haiku"
+  ],
+  "fp128": [
+   "gemini"
+  ],
+  "long double": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "float",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "junk",
+   "clause": "the prompt's own noun",
+   "cost": 0
+  },
+  {
+   "guess": "80-bit extended",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "binary80 (x87 extended)",
+   "jev": 1.59,
+   "cost": 1,
+   "form_of": "x87 extended"
+  },
+  {
+   "guess": "Extended precision",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Generic concepts",
+   "jev": 0.73,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "extended and niche formats"
+   ]
+  },
+  {
+   "guess": "IEEE 754",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named binary or decimal floating-point representation",
+   "jev": 0.06,
+   "cost": 2
+  },
+  {
+   "guess": "IEEE 754 float",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data types and language keywords that merely map to a format: float",
+   "jev": 0.22,
+   "cost": 1
+  },
+  {
+   "guess": "float128",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data types and language keywords that merely map to a format",
+   "jev": 0.78,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "not a data type"
+   ]
+  },
+  {
+   "guess": "fp128",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Formats named by their nickname when that is how people say it",
+   "jev": 0.55,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "common nickname"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "long double",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "`long double` as a C type",
+   "jev": 0.27,
+   "cost": 0
+  }
+ ]
+}
