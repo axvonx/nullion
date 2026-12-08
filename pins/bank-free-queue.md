@@ -26,4 +26,8 @@ modifying the bank. In order:
 6. **`system-on-chip`:** widen to the historical sense (a whole system on one die), so the Intel 5810 (CHM's first
    SoC) counts; it's a Bit Flip candidate for the owner (#8).
 
+7. **Run `npm run bank:near` wherever the pipeline approves a category** (build.py's approve step), so a newly
+   approved category gets its known-name refusals (GitHub #10, 2aaaabed). Until then, rerun it by hand after
+   approvals; a category without a list just has no refusals.
+
 `proof-system` needs no item: its reword is `REVIEW-prompts.md` item 5, waiting for the owner's tick.
