@@ -16,7 +16,7 @@ id: memory-allocator · domain: os-systems · status: approved
 - pool allocator | memory pool | fixed-size block allocator (auto)
 - ptmalloc | ptmalloc2 | glibc malloc (auto)
 - dlmalloc | Doug Lea's malloc | Doug Lea malloc (auto)
-- tcmalloc | Thread-Caching Malloc (auto)
+- tcmalloc | Thread-Caching Malloc | tcmalloc (google) (auto)
 - mimalloc (auto)
 - best-fit allocator | best fit (auto)
 - next-fit allocator | next fit (auto)

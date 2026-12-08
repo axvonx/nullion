@@ -58,7 +58,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - ALP | Adaptive Lossless floating-Point (auto)
 - Pco | pcodec (auto)
 - FFOR | fused frame of reference (auto)
-- Delta-of-delta encoding (auto)
+- Delta-of-delta encoding | delta-of-delta (auto)
 - ORC RLE v2 (auto)
 - delta binary packed | DBP (auto)
 - delta byte array (auto)

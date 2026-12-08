@@ -3,7 +3,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 > Any named algorithm for multiplying integers, polynomials or matrices, including asymptotic and practical variants.
 
 ## Off-by-one
-- long multiplication | column multiplication | grade-school multiplication | Schoolbook long multiplication (auto)
+- long multiplication | column multiplication | grade-school multiplication | Schoolbook long multiplication | Schoolbook multiplication (auto)
 
 ## Works on my machine
 - Harvey-van der Hoeven algorithm
@@ -18,7 +18,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Trachtenberg system (auto)
 - Shift-and-add algorithm | Shift-and-add algorithms (auto)
 - Schönhage–Strassen | Schönhage (auto)
-- grid method (auto)
+- grid method | Box method (auto)
 - Kochanski multiplication (auto)
 
 ## Race condition

@@ -14,7 +14,7 @@ id: software-metric · domain: languages-tools · status: approved
 ## Null pointer exception
 - cyclomatic complexity | McCabe complexity | cyclomatic | cyclomatic number (auto)
 - function points | function point (auto)
-- defect density | defects per KLOC | defect rate (auto)
+- defect density | defects per KLOC | defect rate | bugs per KLOC (auto)
 - story points | story point | points (auto)
 - DORA metrics | DORA | DORA metric (auto)
 - velocity | team velocity (auto)
@@ -30,7 +30,7 @@ id: software-metric · domain: languages-tools · status: approved
 - NOM | number of methods (auto)
 - fan-in (auto)
 - CBO | Coupling between objects (auto)
-- DIT | Depth of inheritance tree (auto)
+- DIT | Depth of inheritance tree | depth of inheritance (auto)
 - RFC | Response for a class (auto)
 - path coverage (auto)
 - condition coverage (auto)

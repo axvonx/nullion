@@ -12,7 +12,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Apache Storm | Storm (auto)
 - Kafka Streams | KStreams (auto)
 - Apache Beam | Beam (auto)
-- Google Cloud Dataflow | Cloud Dataflow | GCP Dataflow (auto)
+- Google Cloud Dataflow | Cloud Dataflow | GCP Dataflow | Google Dataflow (auto)
 - Lambda architecture (auto)
 - Apache Samza | Samza (auto)
 - Azure Stream Analytics | Microsoft Azure Stream Analytics (auto)

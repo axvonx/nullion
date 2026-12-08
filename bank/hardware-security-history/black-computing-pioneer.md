@@ -15,7 +15,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Angie Jones (auto)
 
 ## Race condition
-- Philip Emeagwali | Phillip Emeagwali (auto)
+- Philip Emeagwali | Phillip Emeagwali | Emeagwali (auto)
 - James Mickens (auto)
 - Kaya Thomas (auto)
 - Nicki Washington | Alicia Nicki Washington (auto)
@@ -65,7 +65,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Nii Quaynor (auto)
 
 ## Bit Flip
-- Clarence Ellis | Clarence Ellis (computer scientist)
+- Clarence Ellis | Clarence Ellis (computer scientist) | Skip Ellis
   note: Clarence 'Skip' Ellis was the first African American to earn a PhD in computer science (University of Illinois, 1969), and he co-developed operational transformation (GROVE, 1989), the technique behind real-time collaborative editors like Google Docs.
 
 ## Inbox

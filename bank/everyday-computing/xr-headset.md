@@ -4,7 +4,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - Oculus Rift | Rift | Oculus Rift CV1 | Oculus Rift S | Rift S | Rift DK1 | Rift DK2 | drv_oculus_rift | drv_oculus_rift_s | Rift CV1 | Oculus Rift DK1 | Oculus Rift DK2 (auto)
-- Meta Quest | Quest | Oculus Quest | Quest 2 | Meta Quest 3 | Meta Quest 3S | Meta Quest Pro | Quest Pro | Quest 3 | Quest 1 (auto)
+- Meta Quest | Quest | Oculus Quest | Quest 2 | Meta Quest 3 | Meta Quest 3S | Meta Quest Pro | Quest Pro | Quest 3 | Quest 1 | Meta Quest 2 (auto)
 - PlayStation VR | PlayStation VR2 | PS VR | PS VR2 | drv_psvr | Project Morpheus | PlayStation VR1 (auto)
 - Apple Vision Pro | Vision Pro | AVP | Apple Vision (auto)
 

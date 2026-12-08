@@ -201,7 +201,7 @@ id: music-software · domain: everyday-computing · status: approved
 - Vanguard | Vanguard (synthesizer) (auto)
 - Sweep | Sweep (software) (auto)
 - Hierarchical Music Specification Language | HMSL (auto)
-- Reason | Reason (software) | Reason Studios (auto)
+- Reason | Reason (software) | Reason Studios | Propellerhead Reason (auto)
 - Reaper | Cockos Reaper (auto)
 - Finale | Finale (scorewriter) (auto)
 - Sibelius | Sibelius (scorewriter) (auto)

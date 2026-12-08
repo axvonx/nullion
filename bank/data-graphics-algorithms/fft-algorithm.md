@@ -3,8 +3,8 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for computing the discrete Fourier transform fast, including radix, prime-factor and convolution-based variants.
 
 ## Off-by-one
-- Cooley-Tukey | Cooley–Tukey FFT algorithm | radix-2 FFT | radix-2 | Cooley-Tukey FFT | Cooley-Tukey algorithm | Radix-2 decimation in time FFT | Radix-2 Decimation in Time FFT Algorithm | Danielson-Lanczos | Danielson | Radix-2 decimation in frequency FFT | Radix-2 Decimation in Frequency FFT Algorithm (auto)
-- decimation-in-time FFT | DIT FFT (auto)
+- Cooley-Tukey | Cooley–Tukey FFT algorithm | radix-2 FFT | radix-2 | Cooley-Tukey FFT | Cooley-Tukey algorithm | Radix-2 decimation in time FFT | Radix-2 Decimation in Time FFT Algorithm | Danielson-Lanczos | Danielson | Radix-2 decimation in frequency FFT | Radix-2 Decimation in Frequency FFT Algorithm | Radix-2 DIT | radix-2 DIF (auto)
+- decimation-in-time FFT | DIT FFT | decimation in time (auto)
 
 ## Works on my machine
 
@@ -23,7 +23,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 ## Heisenbug
 - Bailey's FFT algorithm | four-step FFT | Bailey's FFT (auto)
 - sliding DFT | SDFT (auto)
-- decimation-in-frequency FFT | DIF FFT (auto)
+- decimation-in-frequency FFT | DIF FFT | decimation in frequency (auto)
 - radix-16 FFT (auto)
 - Duhamel-Hollmann algorithm (auto)
 - Gentleman-Sande FFT (auto)
@@ -43,9 +43,9 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Rader's algorithm | Rader's FFT algorithm | Rader (auto)
 - Stockham autosort FFT | Stockham algorithm | Stockham FFT (auto)
 - radix-4 FFT | radix-4 (auto)
-- mixed-radix FFT (auto)
-- Pease FFT (auto)
-- Bruun's FFT algorithm | Bruun's FFT (auto)
+- mixed-radix FFT | mixed radix (auto)
+- Pease FFT | Pease (auto)
+- Bruun's FFT algorithm | Bruun's FFT | Bruun (auto)
 - vector-radix FFT | Vector-radix FFT algorithm (auto)
 - number-theoretic transform | NTT (auto)
 - Nussbaumer's transform (auto)

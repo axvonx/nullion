@@ -7,8 +7,8 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 
 ## Null pointer exception
 - Audrey Tang | Tang Feng (auto)
-- Tim Cook | Timothy Cook | Timothy Donald Cook (auto)
-- Lynn Conway | Conway (auto)
+- Tim Cook | Timothy Cook | Timothy Donald Cook | Tim Cook CEO (auto)
+- Lynn Conway | Conway | Lynn Conway trans (auto)
 
 ## Memory leak
 - Peter Thiel | Thiel | Peter Andreas Thiel (auto)

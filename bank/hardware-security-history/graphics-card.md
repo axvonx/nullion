@@ -3,7 +3,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 > Any named graphics hardware product or product line from any vendor or era, from IBM's VGA to an RTX 4090 or a virtual GPU, but not microarchitectures (Pascal, RDNA), companies, APIs, drivers, partner-brand boards or individual cards.
 
 ## Off-by-one
-- GeForce RTX 30 | GeForce RTX 30 series | RTX 30 series | GeForce RTX 3060 | GeForce RTX 3060 Ti | GeForce RTX 3050 | GeForce RTX 3090 | GeForce RTX 3080 | GeForce RTX 3070 | GeForce RTX 3090 Ti | GeForce RTX 3070 Ti | GeForce RTX 3080 Ti | RTX 3080 | 3080 (auto)
+- GeForce RTX 30 | GeForce RTX 30 series | RTX 30 series | GeForce RTX 3060 | GeForce RTX 3060 Ti | GeForce RTX 3050 | GeForce RTX 3090 | GeForce RTX 3080 | GeForce RTX 3070 | GeForce RTX 3090 Ti | GeForce RTX 3070 Ti | GeForce RTX 3080 Ti | RTX 3080 | 3080 | RTX 3060 | RTX 3090 (auto)
 - GeForce | Nvidia GeForce | GeForce GPU (auto)
 - Radeon | ATI Radeon | AMD Radeon (auto)
 
@@ -13,8 +13,8 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - GeForce 6 | GeForce 6 series | GeForce 6800 | GeForce 6800 GT | GeForce 6800 Ultra | GeForce 6600 GT | GeForce 6600 (auto)
 - GeForce 8 | GeForce 8 series | GeForce 8800 GTX | GeForce 8800 GT | GeForce 8800 Ultra | GeForce 8800 GTS | GeForce 8600 GT (auto)
 - GeForce 900 | GeForce 900 series | GeForce GTX 970 | GeForce GTX 980 | GeForce GTX 960 | GeForce GTX 980 Ti | GTX 970 | 970 (auto)
-- GeForce GTX 16 | GeForce GTX 16 series | GTX 16 series | GeForce GTX 1650 | GeForce GTX 1630 | GeForce GTX 1650 Super | GeForce GTX 1660 Ti | GeForce GTX 1660 Super | GeForce GTX 1660 (auto)
-- GeForce RTX 20 | GeForce RTX 20 series | RTX 20 series | GeForce RTX 2060 | GeForce RTX 2060 Super | GeForce RTX 2080 Ti | GeForce RTX 2080 | GeForce RTX 2070 | GeForce RTX 2070 Super | GeForce RTX 2080 Super | RTX 2080 | 2080 (auto)
+- GeForce GTX 16 | GeForce GTX 16 series | GTX 16 series | GeForce GTX 1650 | GeForce GTX 1630 | GeForce GTX 1650 Super | GeForce GTX 1660 Ti | GeForce GTX 1660 Super | GeForce GTX 1660 | GTX 1660 (auto)
+- GeForce RTX 20 | GeForce RTX 20 series | RTX 20 series | GeForce RTX 2060 | GeForce RTX 2060 Super | GeForce RTX 2080 Ti | GeForce RTX 2080 | GeForce RTX 2070 | GeForce RTX 2070 Super | GeForce RTX 2080 Super | RTX 2080 | 2080 | RTX 2060 | RTX 2080 Ti (auto)
 - Radeon 500 | Radeon 500 series | Radeon RX 580 | RX 580 | Polaris RX 580 (auto)
 - Radeon HD 5000 | Radeon HD 5000 series | Radeon HD 5870 | Mobility Radeon HD 5870 | HD 5870 | ATI HD 5870 | Radeon HD 5870 Eyefinity Edition | Radeon HD 5870 Eyefinity Edition [ c ] [ 55 ] (auto)
 - Radeon RX 5000 | Radeon RX 5000 series | RX 5000 series | Radeon RX 5000M series (auto)
@@ -31,18 +31,18 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - H100 | Nvidia H100 | H100 GPU (auto)
 - RX 7900 XTX | Radeon RX 7900 XTX | 7900 XTX (auto)
 - RX 6800 XT | Radeon RX 6800 XT | 6800 XT (auto)
-- GeForce 10 | GeForce 10 series | GeForce GTX 1050 Ti | GeForce GTX 1050 | GeForce GTX 1080 | GeForce GTX 1080 Ti | GeForce GTX 1070 | GeForce GTX 1060 | GeForce GTX 1070 Ti | GTX 1080 | GTX 1080 Ti | 1080 | 1080 Ti (auto)
-- GeForce RTX 40 | GeForce RTX 40 series | RTX 40 series | GeForce RTX 4060 | GeForce RTX 4060 Ti | GeForce RTX 4090 | GeForce RTX 4080 | GeForce RTX 4070 Ti | GeForce RTX 4070 | GeForce RTX 4070 Super | GeForce RTX 4080 Super | RTX 4090 | GeForce RTX 4090 D | 4090 (auto)
+- GeForce 10 | GeForce 10 series | GeForce GTX 1050 Ti | GeForce GTX 1050 | GeForce GTX 1080 | GeForce GTX 1080 Ti | GeForce GTX 1070 | GeForce GTX 1060 | GeForce GTX 1070 Ti | GTX 1080 | GTX 1080 Ti | 1080 | 1080 Ti | GTX 1060 (auto)
+- GeForce RTX 40 | GeForce RTX 40 series | RTX 40 series | GeForce RTX 4060 | GeForce RTX 4060 Ti | GeForce RTX 4090 | GeForce RTX 4080 | GeForce RTX 4070 Ti | GeForce RTX 4070 | GeForce RTX 4070 Super | GeForce RTX 4080 Super | RTX 4090 | GeForce RTX 4090 D | 4090 | RTX 4070 (auto)
 - Tesla | Nvidia Tesla | Tesla GPU (auto)
 - Video Graphics Array | VGA | IBM VGA (auto)
 - GeForce 9 | GeForce 9 series | GeForce 9800 GT | GeForce 9800 GTX | GeForce 9800 GX2 | GeForce 9600 GT (auto)
 - GeForce 400 | GeForce 400 series | GeForce GTX 480 | GeForce GTX 470 | GeForce GTX 465 | GeForce GTX 460 (auto)
 - GeForce 500 | GeForce 500 series | GeForce GTX 580 | GeForce GTX 570 | GeForce GTX 590 | GeForce GTX 560 Ti | GeForce GTX 550 Ti (auto)
 - GeForce 600 | GeForce 600 series | GeForce GTX 680 | GeForce GTX 670 | GeForce GTX 690 | GeForce GTX 660 Ti | GeForce GTX 650 Ti (auto)
-- GeForce 700 | GeForce 700 series | GeForce GTX 780 Ti | GeForce GTX 780 | GeForce GTX 770 | GeForce GTX 750 Ti | GeForce GTX 750 (auto)
+- GeForce 700 | GeForce 700 series | GeForce GTX 780 Ti | GeForce GTX 780 | GeForce GTX 770 | GeForce GTX 750 Ti | GeForce GTX 750 | GTX 750 Ti (auto)
 - GeForce RTX 50 | GeForce RTX 50 series | RTX 50 series | GeForce RTX 5070 | GeForce RTX 5070 Ti | GeForce RTX 5090 | GeForce RTX 5080 | RTX 5090 | GeForce RTX 5090 D | GeForce RTX 5090 D V2 | 5090 (auto)
 - Quadro | Nvidia Quadro (auto)
-- Radeon 400 | Radeon 400 series | Radeon RX 480 (auto)
+- Radeon 400 | Radeon 400 series | Radeon RX 480 | RX 480 (auto)
 - GeForce MX | GeForce MX150 | GeForce MX250 | GeForce MX110 | GeForce MX350 | GeForce MX450 (auto)
 - Titan X | Titan X Pascal | Titan Xp | GTX Titan X | GeForce GTX TITAN X | TITAN X Maxwell (auto)
 - Titan RTX (auto)
@@ -50,7 +50,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - GeForce GT 1030 (auto)
 - GeForce RTX 2050 (auto)
 - RTX PRO Blackwell | RTX PRO 6000 Blackwell | RTX PRO 6000 | RTX PRO 6000 Blackwell Workstation Edition | RTX PRO 5000 Blackwell (auto)
-- GeForce GT 710 (auto)
+- GeForce GT 710 | GT 710 (auto)
 - Radeon R9 Fury X | Radeon R9 Fury X [ 84 ] [ 87 ] (auto)
 
 ## Memory leak

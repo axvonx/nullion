@@ -119,7 +119,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - abductive logic programming (auto)
 - membrane computing (auto)
 - stack-oriented programming (auto)
-- Agent-oriented programming | Agent (auto)
+- Agent-oriented programming | Agent | Agent-oriented (auto)
 - Automatic mutual exclusion (auto)
 - Attribute-oriented programming (auto)
 - Invariant-based (auto)

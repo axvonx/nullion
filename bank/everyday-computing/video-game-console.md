@@ -26,7 +26,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 - Game Boy Advance | GBA | Nintendo Game Boy Advance (auto)
 - Game Boy Color | GBC | Nintendo Game Boy Color (auto)
 - GameCube | GCN | NGC | Nintendo GameCube (auto)
-- Super Nintendo Entertainment System | SNES | Super Famicom | Super NES (auto)
+- Super Nintendo Entertainment System | SNES | Super Famicom | Super NES | super nintendo (auto)
 - Nintendo 3DS | 3DS | Nintendo 3DS XL (auto)
 - Nintendo DS | NDS | DS | Nintendo DS Lite (auto)
 - PlayStation 3 | PS3 (auto)

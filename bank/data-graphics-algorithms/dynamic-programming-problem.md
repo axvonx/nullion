@@ -15,11 +15,11 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 ## Null pointer exception
 - subset sum | sum of subset | subset sum dynamic | subset sum problem (auto)
 - sequence alignment | sequence alignment problem (auto)
-- traveling salesman problem | travelling salesman problem | TSP | traveling salesman (auto)
+- traveling salesman problem | travelling salesman problem | TSP | traveling salesman | TSP bitmask DP (auto)
 - maximum subarray problem | Kadane's algorithm | maximum subarray (auto)
 - rod cutting | cut rod | rod cutting problem | Cut (auto)
 - unbounded knapsack | unbounded 0-1 knapsack | unbounded knapsack problem (auto)
-- Floyd–Warshall | Floyd–Warshall algorithm (auto)
+- Floyd–Warshall | Floyd–Warshall algorithm | Shortest path Floyd-Warshall (auto)
 - Bellman–Ford | Bellman–Ford algorithm | SPFA | Bellman (auto)
 - word break | word break problem (auto)
 - longest palindromic subsequence (auto)

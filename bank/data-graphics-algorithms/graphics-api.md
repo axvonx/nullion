@@ -4,7 +4,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - Direct3D | D3D | Direct3D 11 | Direct3D 12 | D3D11 | D3D12 | Direct3D 9 | D3D9 | Direct3D 10 | D3D10 | Direct3D 8 | D3D8 | DirectX | Microsoft DirectX | DirectX 12 | DirectX 11 | DirectX 9 | DirectX 10 | DX10 (auto)
-- OpenGL | OpenGL 2 | OpenGL 3 | gl1 | gl2 | gl3 | OGL | OpenGL SC | Core OpenGL (auto)
+- OpenGL | OpenGL 2 | OpenGL 3 | gl1 | gl2 | gl3 | OGL | OpenGL SC | Core OpenGL | OpenGL 4.6 (auto)
 - OpenGL ES | GLES | OpenGL ES 2.0 | GLES2 | opengles2 | OpenGL for Embedded Systems | OGLES (auto)
 
 ## Works on my machine

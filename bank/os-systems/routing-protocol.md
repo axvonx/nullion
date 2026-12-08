@@ -4,7 +4,7 @@ id: routing-protocol · domain: os-systems · status: approved
 
 ## Off-by-one
 - RIP | Routing Information Protocol | RIPv2 (auto)
-- OSPF | Open Shortest Path First | OSPFv2 (auto)
+- OSPF | Open Shortest Path First | OSPFv2 | OSPF routing (auto)
 
 ## Works on my machine
 - B.A.T.M.A.N. | BATMAN | Better Approach To Mobile Adhoc Networking
@@ -12,7 +12,7 @@ id: routing-protocol · domain: os-systems · status: approved
 ## Null pointer exception
 - BGP | Border Gateway Protocol | BGP-4 (auto)
 - IS-IS | Intermediate System to Intermediate System (auto)
-- EIGRP | Enhanced Interior Gateway Routing Protocol | Enhanced IGRP (auto)
+- EIGRP | Enhanced Interior Gateway Routing Protocol | Enhanced IGRP | EIGRP routing (auto)
 - OSPFv3 (auto)
 
 ## Memory leak

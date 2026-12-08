@@ -3,7 +3,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 > a named processor socket or slot standard used to mount a CPU.
 
 ## Off-by-one
-- AM4 | Socket AM4 | AM4 socket (auto)
+- AM4 | Socket AM4 | AM4 socket | AMD AM4 (auto)
 - LGA 1151 | Socket 1151 | Socket H4 (auto)
 
 ## Works on my machine

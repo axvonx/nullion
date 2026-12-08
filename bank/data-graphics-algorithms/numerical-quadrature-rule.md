@@ -66,7 +66,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Smolyak sparse grid (auto)
 - Halton sequence (auto)
 - Gauss–Radau quadrature | Radau quadrature (auto)
-- Gauss–Lobatto quadrature | Lobatto quadrature (auto)
+- Gauss–Lobatto quadrature | Lobatto quadrature | Gauss-Lobatto (auto)
 - Fejér quadrature | Fejér's first rule (auto)
 - Richardson-extrapolated trapezoid rule (auto)
 - Richardson-extrapolated Simpson rule (auto)

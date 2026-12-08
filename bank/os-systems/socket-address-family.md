@@ -9,7 +9,7 @@ id: socket-address-family · domain: os-systems · status: approved
 ## Works on my machine
 
 ## Null pointer exception
-- AF_INET6 | IPv6 | PF_INET6 | inet6 (auto)
+- AF_INET6 | IPv6 | PF_INET6 | inet6 | AF_INET6 (IPv6) (auto)
 
 ## Memory leak
 - AF_BLUETOOTH | bluetooth | PF_BLUETOOTH (auto)

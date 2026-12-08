@@ -33,7 +33,7 @@ id: graph-algorithm · domain: data-graphics-algorithms · status: approved
 - Hyperlink-Induced Topic Search (auto)
 - Stable marriage algorithm | StableMarriage (auto)
 - Critical path method | critical path problem (auto)
-- Yen's k-shortest paths | k th shortest path (auto)
+- Yen's k-shortest paths | k th shortest path | Yen's k-shortest (auto)
 - Connected-component labeling (auto)
 - HITS (auto)
 - Shortest Augmenting Path (auto)

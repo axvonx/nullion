@@ -25,7 +25,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Mark-compact algorithm (auto)
 
 ## Memory leak
-- Boehm GC | Boehm-Demers-Weiser (auto)
+- Boehm GC | Boehm-Demers-Weiser | Boehm (auto)
 - Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector (auto)
 
 ## Race condition

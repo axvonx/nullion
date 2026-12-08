@@ -3,7 +3,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 > Any named rigid-body or soft-body simulation library or engine, current or historical.
 
 ## Off-by-one
-- Box2D (auto)
+- Box2D | Box2D physics (auto)
 - PhysX | NVIDIA PhysX | AGEIA PhysX | PhysX SDK (auto)
 
 ## Works on my machine
@@ -57,8 +57,8 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Nape (auto)
 - MBDyn (auto)
 - ode4j (auto)
-- Rapier (auto)
-- Chaos | Chaos Physics (auto)
+- Rapier | Rapier physics (auto)
+- Chaos | Chaos Physics | Unreal Chaos (auto)
 - Planck.js | Planck (auto)
 - DART | Dynamic Animation and Robotics Toolkit (auto)
 - Karma | Karma Physics (auto)

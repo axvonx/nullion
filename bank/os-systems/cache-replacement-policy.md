@@ -9,7 +9,7 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 ## Works on my machine
 
 ## Null pointer exception
-- MRU | Most Recently Used (auto)
+- MRU | Most Recently Used | MRU eviction (auto)
 - LFU | Least Frequently Used (auto)
 - random replacement | random eviction | random (auto)
 - second chance | second chance algorithm (auto)

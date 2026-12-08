@@ -56,7 +56,7 @@ id: system-on-chip · domain: hardware-security-history · status: approved
 - Apple A6 (auto)
 - Apple A12 | Apple A12 Bionic | A12 (auto)
 - Apple A13 | Apple A13 Bionic (auto)
-- Apple A14 | Apple A14 Bionic (auto)
+- Apple A14 | Apple A14 Bionic | A14 Bionic (auto)
 - Apple A15 | Apple A15 Bionic (auto)
 - Apple A16 | Apple A16 Bionic (auto)
 - AWS Graviton | Graviton | Graviton4 | Graviton2 | Graviton3 (auto)

@@ -4,7 +4,7 @@ id: map-software · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - Waze | Waze Auto (auto)
-- Google Maps | Google Maps Navigation | GMaps (auto)
+- Google Maps | Google Maps Navigation | GMaps | Google Maps app (auto)
 - Apple Maps | Maps for iOS (auto)
 - Google Earth | Keyhole EarthViewer | Google Earth Pro | Google Earth Plugin (auto)
 - OpenStreetMap | OSM | OpenStreetMap API (auto)

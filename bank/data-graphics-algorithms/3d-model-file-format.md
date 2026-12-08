@@ -3,7 +3,7 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 > Any named file format for storing 3D geometry, scenes, or animation data.
 
 ## Off-by-one
-- OBJ | Wavefront OBJ (auto)
+- OBJ | Wavefront OBJ | OBJ file (auto)
 - STL | Stereolithography (auto)
 
 ## Null pointer exception
@@ -11,7 +11,7 @@ id: 3d-model-file-format · domain: data-graphics-algorithms · status: approved
 - BLEND | Blender (auto)
 - MAX | 3ds Max (auto)
 - 3DS | 3D Studio (auto)
-- FBX | Filmbox (auto)
+- FBX | Filmbox | FBX file (auto)
 - glTF | glTF2 | glTF 2.0 | GLB | GL Transmission Format | Binary glTF (auto)
 - MDL (auto)
 - SKP (auto)

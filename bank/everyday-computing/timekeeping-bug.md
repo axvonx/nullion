@@ -5,11 +5,11 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 ## Off-by-one
 - Year 2000 problem | Y2K | Millennium bug | Y2K bug | Y2K problem (auto)
 - Year 2038 problem | Y2038 | Y2038 problem | 2038 problem | Y2K38 | Epochalypse | 2038 bug (auto)
-- Patriot missile failure at Dhahran | Patriot missile Dhahran failure (auto)
+- Patriot missile failure at Dhahran | Patriot missile Dhahran failure | Patriot missile bug (auto)
 
 ## Null pointer exception
 - Excel 1900 leap year bug | Excel 1900 date bug (auto)
-- GPS week number rollover | GPS week rollover | 1999 GPS week rollover | 2019 GPS week rollover (auto)
+- GPS week number rollover | GPS week rollover | 1999 GPS week rollover | 2019 GPS week rollover | GPS rollover (auto)
 - Year 10,000 problem | Y10K (auto)
 - 2012 leap second | leap second 2012 | 2012 leap second bug | June 2012 leap second | leap second (auto)
 - Cloudflare 2017 leap second (auto)

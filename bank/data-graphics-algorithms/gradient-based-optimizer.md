@@ -3,7 +3,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 > Any named first-order or preconditioned optimizer that updates parameters from gradients, from papers or library implementations.
 
 ## Off-by-one
-- SGD | Stochastic Gradient Descent | gradient descent | Polyak SGD | GradientDescentOptimizer | MomentumOptimizer (auto)
+- SGD | Stochastic Gradient Descent | gradient descent | Polyak SGD | GradientDescentOptimizer | MomentumOptimizer | mini-batch SGD (auto)
 - Adam | Adaptive Moment Estimation (auto)
 
 ## Null pointer exception
@@ -13,7 +13,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Newton's method | Newton-Raphson (auto)
 - RMSProp | Root Mean Square Propagation | Centered RMSProp | ApplyCenteredRMSProp (auto)
 - momentum | SGD with momentum | heavy ball | momentum SGD (auto)
-- Nesterov accelerated gradient | NAG | Nesterov momentum (auto)
+- Nesterov accelerated gradient | NAG | Nesterov momentum | Nesterov (auto)
 
 ## Memory leak
 - Levenberg-Marquardt | LM | damped least-squares (auto)

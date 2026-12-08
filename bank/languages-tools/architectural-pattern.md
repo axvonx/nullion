@@ -5,7 +5,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 ## Off-by-one
 - MVC | Model–view–controller (auto)
 - client-server | client-server architecture | Client–server model (auto)
-- layered architecture | Multitier architecture | layered | n-tier architecture | three-tier architecture | Three-layer architecture (auto)
+- layered architecture | Multitier architecture | layered | n-tier architecture | three-tier architecture | Three-layer architecture | N-tier (auto)
 - microservices | microservice architecture | microservices architecture (auto)
 - service-oriented architecture | SOA (auto)
 - event-driven architecture | event-driven | EDA (auto)
@@ -23,7 +23,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - CQRS | command query responsibility segregation (auto)
 - Clean architecture (auto)
 - event sourcing (auto)
-- microkernel architecture | Plug-in architecture (auto)
+- microkernel architecture | Plug-in architecture | Microkernel (auto)
 - peer-to-peer | P2P (auto)
 - micro frontend (auto)
 - serverless computing | Serverless architecture (auto)
@@ -83,7 +83,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 - Unidirectional data flow (auto)
 
 ## Heisenbug
-- space-based architecture (auto)
+- space-based architecture | Space-based (auto)
 - LCHH architecture (auto)
 - presentation-abstraction-control (auto)
 - reflection architecture (auto)

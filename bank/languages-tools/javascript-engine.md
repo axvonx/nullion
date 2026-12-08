@@ -6,8 +6,8 @@ id: javascript-engine · domain: languages-tools · status: approved
 - V8 | V8 JavaScript engine | Google V8 | v8 engine (auto)
 
 ## Null pointer exception
-- SpiderMonkey | Mozilla SpiderMonkey (auto)
-- JavaScriptCore | JSCore | JSC | WebKit JavaScriptCore (auto)
+- SpiderMonkey | Mozilla SpiderMonkey | Firefox SpiderMonkey (auto)
+- JavaScriptCore | JSCore | JSC | WebKit JavaScriptCore | Safari JSC (auto)
 
 ## Memory leak
 - QuickJS | QuickJS engine (auto)

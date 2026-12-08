@@ -4,7 +4,7 @@ id: dec-computer · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - PDP-11 | Digital PDP-11 (auto)
-- VAX | vax11 | VAX-11/780 | Digital VAX (auto)
+- VAX | vax11 | VAX-11/780 | Digital VAX | DEC VAX (auto)
 
 ## Null pointer exception
 - DECstation | DECstation 3100 | DECstation 5000 (auto)

@@ -3,7 +3,7 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 > Any codename of an NSA or GCHQ surveillance, hacking or code-breaking program or tool that became public through leaked documents, such as PRISM, XKeyscore, Tempora or EternalBlue, but not CIA programs, researcher-named malware, or facility, target and classification names.
 
 ## Off-by-one
-- PRISM | US-984XN | Prism program (auto)
+- PRISM | US-984XN | Prism program | NSA PRISM (auto)
 
 ## Null pointer exception
 - Boundless Informant (auto)

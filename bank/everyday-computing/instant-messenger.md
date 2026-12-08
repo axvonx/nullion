@@ -11,7 +11,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 - Slack | Slack chat | Slack Technologies (auto)
 - WeChat | Weixin (auto)
 - iMessage | Messages (auto)
-- Microsoft Teams | MS Teams (auto)
+- Microsoft Teams | MS Teams | Teams (auto)
 - Messenger (auto)
 
 ## Null pointer exception

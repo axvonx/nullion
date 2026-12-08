@@ -3,7 +3,7 @@ id: build-tool · domain: languages-tools · status: approved
 > Any named program that drives compiling, linking, or other build steps from a dependency description, such as Ninja or Bazel.
 
 ## Off-by-one
-- make | GNU make | gmake | MPW Make (auto)
+- make | GNU make | gmake | MPW Make | make.exe (auto)
 - Maven | Apache Maven | mvn (auto)
 
 ## Null pointer exception

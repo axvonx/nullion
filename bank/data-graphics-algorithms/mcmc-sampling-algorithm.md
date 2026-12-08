@@ -88,7 +88,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Metropolis-coupled MCMC | MC3 (auto)
 - stochastic gradient Hamiltonian Monte Carlo | SGHMC (auto)
 - robust adaptive Metropolis (auto)
-- reversible-jump MCMC | RJMCMC | reversible-jump Markov chain Monte Carlo (auto)
+- reversible-jump MCMC | RJMCMC | reversible-jump Markov chain Monte Carlo | reversible jump (auto)
 - Wang-Landau algorithm | Wang and Landau algorithm | Wang-Landau (auto)
 - blocked Gibbs sampling (auto)
 - data augmentation | DA algorithm (auto)

@@ -4,17 +4,17 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - hash join (auto)
-- nested-loop join | nested loops join | NLJ (auto)
+- nested-loop join | nested loops join | NLJ | Nested loops (auto)
 
 ## Null pointer exception
-- sort-merge join | merge join | SMJ (auto)
-- block nested-loop join | blockwise nested loop join | BNL | BNLJ (auto)
+- sort-merge join | merge join | SMJ | Sort merge (auto)
+- block nested-loop join | blockwise nested loop join | BNL | BNLJ | Block nested loop (auto)
 - hybrid hash join | HHJ (auto)
 - skew join | skewed join (auto)
 - map-side join | map join (auto)
 - reduce-side join | reducer-side join | repartition join (auto)
 - broadcast hash join | BHJ (auto)
-- index nested-loop join | INLJ | index nested loops join (auto)
+- index nested-loop join | INLJ | index nested loops join | Index nested loop (auto)
 - shuffled hash join (auto)
 - Simple hash join (auto)
 - hash-merge join (auto)
@@ -47,7 +47,7 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - band join (auto)
 - bucket map join (auto)
 - adaptive join (auto)
-- batched key access join | BKA join | BKA (auto)
+- batched key access join | BKA join | BKA | Batched key access (auto)
 - R-tree spatial join (auto)
 - radix hash join | radix join (auto)
 - generic join (auto)

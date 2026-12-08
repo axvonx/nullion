@@ -241,6 +241,19 @@ calls, 3.52M input and 1.29M output tokens.
 - **Gaps are now mostly true missing answers.** Top categories: win32-api-function, language-feature and
   frontend-ui-library 7 each, timekeeping-bug and hispanic-latino-computing-pioneer 6.
 
+## Phase 1, step 1: missing aliases (2026-12-08)
+
+`scripts/bank/align-forms.py` turned the full run's 263 form rows into **181 aliases** across 79 categories (owner,
+2026-12-08: "(1) yes"). Each was checked by Sonnet ("same entry, or a level-shifted form pointing only to it", the
+metonymy rule) and by the alias pass's mechanical checks. 82 were dropped, each with its reason, in
+`design/aliases/align-forms-2026-12-08-full.md`. Examples of drops:
+- TSO: ambiguous between x86-TSO and SPARC TSO;
+- "British Airways": the company had several incidents;
+- "for loop" → Loop: a sibling;
+- single common words such as Canary and Radix.
+
+Done-check: the game's matcher accepts all 181 exactly. `bank:near` was rerun.
+
 ## Cost and model choice (checked 2026-12-08)
 
 | Call | Input tokens | Notes |

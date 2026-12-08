@@ -9,13 +9,13 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 
 ## Null pointer exception
 - Hamming distance | Hamming (auto)
-- cosine similarity | cosine | cosine distance | TF-IDF cosine similarity (auto)
+- cosine similarity | cosine | cosine distance | TF-IDF cosine similarity | TF-IDF cosine (auto)
 - Jaro-Winkler | Jaro–Winkler distance | Jaro-Winkler distance | Jaro–Winkler similarity (auto)
 - Jaccard index | Jaccard | Jaccard similarity | Jaccard coefficient | Tanimoto coefficient (auto)
 - Damerau-Levenshtein distance | Damerau–Levenshtein distance | DamerauLevenshtein (auto)
 - Jaro | Jaro distance | Jaro similarity (auto)
 - LCSseq | Longest common subsequence | LCS (auto)
-- Sorensen-Dice coefficient | Dice-Sørensen coefficient | Dice coefficient | Sorensen-Dice | Sørensen-Dice | Dice's coefficient | Sørensen–Dice coefficient (auto)
+- Sorensen-Dice coefficient | Dice-Sørensen coefficient | Dice coefficient | Sorensen-Dice | Sørensen-Dice | Dice's coefficient | Sørensen–Dice coefficient | Sorensen (auto)
 - Editex (auto)
 - Jaccard distance (auto)
 
@@ -60,7 +60,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - overlap coefficient | Szymkiewicz-Simpson coefficient (auto)
 - q-gram distance (auto)
 - longest common substring (auto)
-- optimal string alignment distance | OSA | OSA distance (auto)
+- optimal string alignment distance | OSA | OSA distance | Optimal string alignment (auto)
 - Gotoh's algorithm | Gotoh (auto)
 - soft TF-IDF (auto)
 - Sift4 (auto)

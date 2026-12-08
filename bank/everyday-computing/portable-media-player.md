@@ -16,7 +16,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - iPod Shuffle | shuffle | Apple iPod shuffle (auto)
 - iPod Mini (auto)
 - Creative Zen | Zen | ZEN V | ZEN Vision W | ZEN Vision:M | Zen (portable media player) | ZEN Vision | Creative Zen Xtra | Creative Zen Xtreme | Creative Zen Micro | Creative Zen Stone (auto)
-- Walkman | Walkman A Series | Walkman E Series | Walkman F Series | Walkman S Series | Walkman X series | Walkman Z Series | Walkman ZX Series | Walkman DD series | Sony Walkman | Sony NW-A810 | MD Walkman | MiniDisc Walkman | Cassette Walkman | Sony Walkman Professional | Walkman Professional | Sony MZ-R series | Sony Walkman NW-A series | Sony Walkman NW-ZX series (auto)
+- Walkman | Walkman A Series | Walkman E Series | Walkman F Series | Walkman S Series | Walkman X series | Walkman Z Series | Walkman ZX Series | Walkman DD series | Sony Walkman | Sony NW-A810 | MD Walkman | MiniDisc Walkman | Cassette Walkman | Sony Walkman Professional | Walkman Professional | Sony MZ-R series | Sony Walkman NW-A series | Sony Walkman NW-ZX series | Walkman Cassette (auto)
 - Zune | Zune 30 | Zune 4, 8, 16 | Zune 80, 120 | Microsoft Zune | Zune 80 | Zune 120 (auto)
 
 ## Memory leak

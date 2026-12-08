@@ -56,7 +56,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Verilog-A (auto)
 - Verilog-AMS | VAMS (auto)
 - VHDL-AMS (auto)
-- AHDL | Altera Hardware Description Language (auto)
+- AHDL | Altera Hardware Description Language | Altera HDL (auto)
 - ABEL | Advanced Boolean Expression Language | ABEL HDL (auto)
 - SystemC AMS (auto)
 - CUPL | Common Universal Programming Language (auto)

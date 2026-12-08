@@ -17,7 +17,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - MobX | mobx-vue-lite | mobx.js (auto)
 - Zustand | zustand.js (auto)
 - Vuex | Vuex.js (auto)
-- Pinia | Pinia.js (auto)
+- Pinia | Pinia.js | Vue Pinia (auto)
 - Flux | vue-flux | Facebook Flux (auto)
 - RTK Query (auto)
 - Reflux (auto)

@@ -41,7 +41,7 @@ id: process-vm · domain: languages-tools · status: approved
 - IKVM (auto)
 - NekoVM | Neko (auto)
 - Wren (auto)
-- Tcl | tcl interpreter (auto)
+- Tcl | tcl interpreter | Tcl VM (auto)
 - GHCi bytecode interpreter | GHCi (auto)
 - MSJVM (auto)
 - Jython (auto)

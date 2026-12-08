@@ -3,20 +3,20 @@ id: it-outage · domain: everyday-computing · status: approved
 > A specific outage, crash or overload of a computer system or online service, named by who went down (and the year when they had several): CrowdStrike, Facebook 2021, the Healthcare.gov launch.
 
 ## Off-by-one
-- Facebook outage | 2021 Facebook outage | Facebook | Meta outage | Facebook 2021 | WhatsApp outage 2021 | WhatsApp outage (auto)
+- Facebook outage | 2021 Facebook outage | Facebook | Meta outage | Facebook 2021 | WhatsApp outage 2021 | WhatsApp outage | Facebook BGP | Facebook down 2021 (auto)
 - CrowdStrike outage | 2024 CrowdStrike-related IT outages | CrowdStrike | CrowdStrike 2024 | 2024 CrowdStrike outage (auto)
 - 2021 AWS us-east-1 outage | AWS us-east-1 outage | AWS us-east-1 outage 2021 (auto)
-- Dyn DDoS | 2016 Dyn DDoS | DDoS attacks on Dyn | Dyn | Dyn outage (auto)
+- Dyn DDoS | 2016 Dyn DDoS | DDoS attacks on Dyn | Dyn | Dyn outage | Dyn DNS attack (auto)
 - Fail Whale | Twitter Fail Whale | Twitter outage | Twitter over capacity (auto)
 
 ## Null pointer exception
 - 2017 AWS S3 outage | AWS S3 outage | S3 outage | AWS outage | Amazon S3 outage (auto)
 - Fastly outage | Fastly | Fastly 2021 | 2021 Fastly outage (auto)
-- Healthcare.gov launch | Healthcare.gov | healthcare.gov outage | Obamacare website launch (auto)
+- Healthcare.gov launch | Healthcare.gov | healthcare.gov outage | Obamacare website launch | Healthcare.gov crash (auto)
 - PlayStation Network outage | 2011 PlayStation Network outage | PSN outage | PSN (auto)
 - Cloudflare outage (2019) | Cloudflare | Cloudflare outage | 2019 Cloudflare outage | Cloudflare regex outage | 2019 Cloudflare regex outage | Cloudflare 2019 (auto)
 - Pokémon Go launch | Pokemon Go | Pokemon Go outage | Pokemon Go 2016 (auto)
-- AT&T long-distance crash | AT&T crash | 1990 AT&T crash | AT&T 1990 outage | 1990 AT&T long-distance crash (auto)
+- AT&T long-distance crash | AT&T crash | 1990 AT&T crash | AT&T 1990 outage | 1990 AT&T long-distance crash | AT&T outage 1990 (auto)
 - Google Cloud outage (2019) | Google Cloud outage | GCP outage | Google Cloud | GCP | Google Cloud outage 2019 (auto)
 - 2012 Azure leap day outage | Azure leap day outage | Azure (2012) | Azure Leap Day outage 2012 | Azure outage | Azure | Microsoft Azure outage (auto)
 - GitLab database deletion | 2017 GitLab database deletion (auto)
@@ -29,9 +29,9 @@ id: it-outage · domain: everyday-computing · status: approved
 - British Airways outage 2017 (auto)
 - BlackBerry outage 2011 (auto)
 - AWS EBS outage 2011 (auto)
-- Ticketmaster presale crash 2022 (auto)
+- Ticketmaster presale crash 2022 | Ticketmaster Taylor Swift crash (auto)
 - MobileMe launch 2008 (auto)
-- OVHcloud fire 2021 (auto)
+- OVHcloud fire 2021 | OVHcloud fire (auto)
 - AWS DynamoDB DNS outage | AWS us-east-1 outage 2025 | 2025 AWS outage (auto)
 - Cloudflare outage (2020) (auto)
 - Cloudflare outage (2022) (auto)

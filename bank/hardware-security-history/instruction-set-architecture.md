@@ -11,7 +11,7 @@ id: instruction-set-architecture · domain: hardware-security-history · status:
   note: Intel's famously doomed VLIW Itanium architecture — everyone's favorite trivia flex.
 
 ## Null pointer exception
-- Motorola 68000 | M68k | 68k | 68000 | Motorola 68000 series | MC68000 | 680x0 | Motorola 68000 family | 68000 Family | Motorola 68020 | 68020 | Motorola 68030 | 68030 | Motorola 68040 | 68040 | Motorola 68060 | 68060 (auto)
+- Motorola 68000 | M68k | 68k | 68000 | Motorola 68000 series | MC68000 | 680x0 | Motorola 68000 family | 68000 Family | Motorola 68020 | 68020 | Motorola 68030 | 68030 | Motorola 68040 | 68040 | Motorola 68060 | 68060 | motorola 68k (auto)
 - MIPS | MIPS32 | MIPS64 | MIPS architecture | MIPS III | MIPS IV | MIPS II | MIPS V | MIPS I | MIPS architecture MIPS I (auto)
 - PowerPC | ppc | POWER | rs6000 | Power ISA | IBM POWER architecture | IBM POWER instruction set architecture | Ppc64 | Power Architecture | Power ISA v2.04 | Power ISA v2.05 | Power ISA v2.06B | PowerPC v2.01 | PowerPC v2.02 (auto)
 - Z80 | Zilog Z80 | Z80 instruction set (auto)

@@ -13,10 +13,10 @@ id: dns-record-type · domain: os-systems · status: approved
 ## Null pointer exception
 - SOA | start of authority | start of authority record | SOA record (auto)
 - SRV | service | service locator | service record | SRV record (auto)
-- AAAA | IPv6 address | quad A | IPv6 address record (auto)
+- AAAA | IPv6 address | quad A | IPv6 address record | AAAA record (auto)
 - MX | mail exchange | mail exchanger | mail exchange record | MX record (auto)
 - NS | name server | name server record (auto)
-- PTR | pointer | reverse | reverse pointer (auto)
+- PTR | pointer | reverse | reverse pointer | PTR record (auto)
 - TXT | text | text record | TXT record (auto)
 - SPF | sender policy framework | SPF record (auto)
 

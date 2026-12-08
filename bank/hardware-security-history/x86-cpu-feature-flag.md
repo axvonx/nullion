@@ -85,7 +85,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - WRMSRNS (auto)
 - ENQCMD (auto)
 - SERIALIZE (auto)
-- PCLMULQDQ | CLMUL instruction set (auto)
+- PCLMULQDQ | CLMUL instruction set | CLMUL (auto)
 - SMEP | Supervisor Mode Execution Prevention (auto)
 - PAT | Page attribute table (auto)
 - SHA extensions | SHA instruction set | SHA-NI (auto)

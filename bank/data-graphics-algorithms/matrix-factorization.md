@@ -3,8 +3,8 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 > Any named decomposition that writes a matrix as a product of structured matrices, from numerical linear algebra.
 
 ## Off-by-one
-- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition | LUP decomposition | PLU decomposition | LU reduction (auto)
-- singular value decomposition | SVD | singular value factorization (auto)
+- LU decomposition | LU factorization | Block LU decomposition | block LU factorization | LU factorisation | lower-upper decomposition | LUP decomposition | PLU decomposition | LU reduction | LUP | PLU (auto)
+- singular value decomposition | SVD | singular value factorization | SVD decomposition (auto)
 
 ## Works on my machine
 
@@ -75,7 +75,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - incomplete LU factorization (ILU) | Incomplete LU factorization (auto)
 - Hessenberg-triangular reduction (auto)
 - QZ decomposition (auto)
-- LDU decomposition (auto)
+- LDU decomposition | LDU (auto)
 - Hermite decomposition (auto)
 - UL decomposition | ul (auto)
 - RZ factorization | LinearAlgebra.LAPACK.tzrzf! (auto)

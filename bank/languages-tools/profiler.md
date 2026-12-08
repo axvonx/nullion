@@ -20,7 +20,7 @@ id: profiler · domain: languages-tools · status: approved
 - AddressSanitizer | ASan (auto)
 - heaptrack (auto)
 - gprof | GNU gprof | gnu profiler (auto)
-- Instruments | Instruments (software) (auto)
+- Instruments | Instruments (software) | Xcode Instruments (auto)
 - pprof | go pprof | google pprof (auto)
 - OProfile (auto)
 - Memcheck (auto)

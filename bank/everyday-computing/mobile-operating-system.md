@@ -4,7 +4,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - iOS | iPhone OS | Apple iOS | original iPhone OS | iOS 10 | iOS 11 | iOS 12 | iOS 13 | iOS 14 | iOS 15 | iOS 16 | iOS 17 | iOS 18 | iOS 26 | iOS 4 | iOS 5 | iOS 6 | iOS 7 | iOS 8 | iOS 9 | iPhone OS 2 | iPhone OS 3 | iOS 27 (auto)
-- Android | Android (operating system) | Google Android | Android OS | Android 3.0 Honeycomb | Android 3.0 | Android 4.0 Ice Cream Sandwich | Android 4.0 | Android 5.0 Lollipop | Android 7.0 Nougat | Android 8.0 Oreo | Android Go (auto)
+- Android | Android (operating system) | Google Android | Android OS | Android 3.0 Honeycomb | Android 3.0 | Android 4.0 Ice Cream Sandwich | Android 4.0 | Android 5.0 Lollipop | Android 7.0 Nougat | Android 8.0 Oreo | Android Go | Android 14 (auto)
 
 ## Works on my machine
 - Newton OS
@@ -36,7 +36,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Ubuntu Touch | Ubuntu Phone (auto)
 - Nokia X platform | Nokia X (auto)
 - Nura | Nura (operating system) (auto)
-- Series 40 | S40 (auto)
+- Series 40 | S40 | Nokia S40 (auto)
 - Windows RT (auto)
 - postmarketOS | pmOS (auto)
 - HarmonyOS NEXT (auto)

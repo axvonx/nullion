@@ -41,7 +41,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - AUI (auto)
 - DIN (auto)
 - TRS connector | TRS (auto)
-- 3.5mm TRS | 1/8" tip-ring-sleeve mini jack (auto)
+- 3.5mm TRS | 1/8" tip-ring-sleeve mini jack | 3.5mm (auto)
 - Pin header (auto)
 
 ## Memory leak

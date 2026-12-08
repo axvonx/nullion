@@ -4,7 +4,7 @@ id: language-feature · domain: languages-tools · status: approved
 
 ## Off-by-one
 - lambda | lambda expression | lambdas | anonymous function (auto)
-- closure | closures | lexical closure (auto)
+- closure | closures | lexical closure | closures capture (auto)
 - generics | generic types | generic programming (auto)
 - garbage collection | garbage collector | garbage collected (auto)
 - exception handling | exceptions | try catch (auto)

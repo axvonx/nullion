@@ -3,7 +3,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 > Any named algorithm that adjusts TCP's congestion window, from RFCs, Linux tcp_* modules or research papers.
 
 ## Off-by-one
-- Reno | TCP Reno (auto)
+- Reno | TCP Reno | Reno TCP (auto)
 - additive increase/multiplicative decrease | AIMD (auto)
 
 ## Null pointer exception
@@ -36,7 +36,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - TCP Nice (auto)
 - DCTCP | tcp_dctcp | cc_dctcp | Data Center TCP (auto)
 - TCP BIC | BIC | BIC-TCP | Binary Increase Congestion control (auto)
-- HighSpeed TCP | tcp_highspeed | HSTCP (auto)
+- HighSpeed TCP | tcp_highspeed | HSTCP | HighSpeed (auto)
 - H-TCP | tcp_htcp | cc_htcp | Hamilton TCP (auto)
 - Scalable TCP | tcp_scalable | STCP (auto)
 - TCP Westwood | Westwood (auto)
@@ -48,7 +48,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - TCP-Real (auto)
 - Elastic-TCP (auto)
 - Agile-TCP (auto)
-- TCP Vegas | cc_vegas | Vegas (auto)
+- TCP Vegas | cc_vegas | Vegas | Vegas TCP (auto)
   note: The delay-based classic everyone names right after Reno, CUBIC, and BBR.
 - binomial congestion control | Binomial Mechanisms (auto)
 - GAIMD (auto)

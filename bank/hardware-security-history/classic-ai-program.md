@@ -4,7 +4,7 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - ELIZA | Eliza chatbot | Eliza therapist (auto)
-- Deep Blue | IBM Deep Blue (auto)
+- Deep Blue | IBM Deep Blue | Deep Blue chess (auto)
 - Watson | IBM Watson | DeepQA | Watson Jeopardy (auto)
 
 ## Works on my machine
@@ -25,7 +25,7 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 - LISP | List Processing | Common Lisp (auto)
 - MYCIN | mycin expert system (auto)
 - Akinator (auto)
-- ALICE | Artificial Linguistic Internet Computer Entity | Alicebot (auto)
+- ALICE | Artificial Linguistic Internet Computer Entity | Alicebot | ALICE chatbot (auto)
 - scikit-learn | sklearn (auto)
 - Chessmaster (auto)
 - Sargon | Sargon 4 | Sargon III | Sargon V: World Class Chess (auto)

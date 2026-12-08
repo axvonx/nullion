@@ -3,7 +3,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 > Any named protocol from the database or transaction literature for serializing concurrent transactions.
 
 ## Off-by-one
-- two-phase locking | 2PL (auto)
+- two-phase locking | 2PL | 2-phase locking (auto)
 - multiversion concurrency control | MVCC (auto)
 
 ## Works on my machine

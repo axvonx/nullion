@@ -4,7 +4,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 
 ## Off-by-one
 - Spectre | Spectre (CVE-2017-5753, variant 1) | CVE-2017-5753 | Spectre variant 1 (auto)
-- Meltdown | Rogue Data Cache Load | Meltdown (CVE-2017-5754) | CVE-2017-5754 (auto)
+- Meltdown | Rogue Data Cache Load | Meltdown (CVE-2017-5754) | CVE-2017-5754 | Meltdown v3 (auto)
 - Spectre-PHT (auto)
 
 ## Null pointer exception

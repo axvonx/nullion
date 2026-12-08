@@ -6,7 +6,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Y2K bug | Y2K | Millennium bug | Year 2000 problem (auto)
 - Heartbleed | CVE-2014-0160 | Heartbleed bug | OpenSSL Heartbleed (auto)
 - Log4Shell | CVE-2021-44228 (auto)
-- Ariane 5 Flight 501 | Ariane 5 | Ariane 501 | Flight 501 | Ariane V (auto)
+- Ariane 5 Flight 501 | Ariane 5 | Ariane 501 | Flight 501 | Ariane V | Ariane 5 explosion (auto)
 - Mars Climate Orbiter | MCO | Mars Climate Orbiter loss | Climate Orbiter (auto)
 
 ## Works on my machine
@@ -14,13 +14,13 @@ id: software-failure · domain: everyday-computing · status: approved
 
 ## Null pointer exception
 - Shellshock | Shellshock (software bug) (auto)
-- Pentium FDIV bug | FDIV bug | Pentium bug | FDIV (auto)
+- Pentium FDIV bug | FDIV bug | Pentium bug | FDIV | Intel FDIV | Pentium FDIV (auto)
 - Cloudbleed (auto)
 - Stagefright | Stagefright (bug) (auto)
 - BlueKeep | CVE-2019-0708 (auto)
 - Zerologon | CVE-2020-1472 (auto)
 - Boeing 737 MAX MCAS | MCAS | Maneuvering Characteristics Augmentation System (auto)
-- Spectre (auto)
+- Spectre | Spectre bug (auto)
 - Meltdown (auto)
 - goto fail bug | Apple goto fail (auto)
 - ping of death (auto)
@@ -30,15 +30,15 @@ id: software-failure · domain: everyday-computing · status: approved
 - PrintNightmare | CVE-2021-34527 (auto)
 - POODLE | Padding Oracle On Downgraded Legacy Encryption (auto)
 - Knight Capital 2012 trading loss (auto)
-- Denver International Airport baggage system | DIA baggage system | BAE Automated Systems baggage system (auto)
-- Mars Polar Lander | MPL (auto)
-- Horizon Post Office scandal | Horizon IT scandal (auto)
+- Denver International Airport baggage system | DIA baggage system | BAE Automated Systems baggage system | Denver airport baggage system | Denver baggage (auto)
+- Mars Polar Lander | MPL | NASA Mars Polar Lander (auto)
+- Horizon Post Office scandal | Horizon IT scandal | Post Office Horizon (auto)
 - Pentium F00F bug | F00F bug (auto)
-- Patriot missile Dhahran failure | Dhahran Patriot missile failure | software error of a MIM-104 Patriot (auto)
-- Apollo 1202 alarm | 1202 alarm | 1202 program alarm (auto)
+- Patriot missile Dhahran failure | Dhahran Patriot missile failure | software error of a MIM-104 Patriot | Patriot missile | Patriot missile failure (auto)
+- Apollo 1202 alarm | 1202 alarm | 1202 program alarm | Apollo 11 1202 alarm (auto)
 - Windows Metafile vulnerability | WMF vulnerability (auto)
-- Zune 30GB leap year bug | Zune leap day bug (auto)
-- Therac-25 (auto)
+- Zune 30GB leap year bug | Zune leap day bug | Zune leap year (auto)
+- Therac-25 | Therac (auto)
 - Knight Capital (auto)
 - GPS week number rollover (auto)
 - Post Office Horizon scandal (auto)
@@ -52,7 +52,7 @@ id: software-failure · domain: everyday-computing · status: approved
 ## Memory leak
 - Qantas Flight 72 | QF72 (auto)
 - Rowhammer (auto)
-- Year 2038 problem (auto)
+- Year 2038 problem | the 2038 problem (auto)
 - 2018 Hawaii false missile alert | Hawaii false missile alert (auto)
 - Healthcare.gov launch failure (auto)
 - 2010 Flash Crash (auto)
@@ -67,7 +67,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - goto fail (auto)
 
 ## Race condition
-- Northeast blackout of 2003 (auto)
+- Northeast blackout of 2003 | Northeast blackout (auto)
 - Debian OpenSSL weak key bug (auto)
 - F-22 Raptors date line failure | F-22 Raptors (auto)
 - Schiaparelli Mars lander (auto)
@@ -89,7 +89,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - ACropalypse (auto)
 - British Post Office scandal (auto)
 - Death of Elaine Herzberg (auto)
-- npm left-pad incident (auto)
+- npm left-pad incident | left-pad (auto)
 
 ## Heisenbug
 - Hertzbleed (auto)

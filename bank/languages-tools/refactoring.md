@@ -10,7 +10,7 @@ id: refactoring · domain: languages-tools · status: approved
 - inline method | Inline Function | inline fn (auto)
 - remove dead code | dead code removal | delete dead code (auto)
 - rename field (auto)
-- replace magic literal | Replace Magic Number with Symbolic Constant | magic number | extract constant | replace magic number (auto)
+- replace magic literal | Replace Magic Number with Symbolic Constant | magic number | extract constant | replace magic number | Replace Magic Number with Constant (auto)
 
 ## Null pointer exception
 - move method | Move Function | move fn (auto)

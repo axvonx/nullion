@@ -15,7 +15,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - IBM SP2 | SP2 | IBM SP2/160 | SP2/160, | IBM SP2/256 | SP2/256, | IBM SP2/400 | SP2/400, | IBM SP2/512 | SP2/512, | IBM SP2/55 | SP2/55, | IBM RS/6000 SP (auto)
 - Intel ASCI Red | ASCI Option Red | ASCI Red (auto)
 - CDC 6600 | Control Data 6600 | CDC 6000 series (auto)
-- Connection Machine | CM-2 | CM-5 | Connection Machine CM-2 | CM-5/1024 (auto)
+- Connection Machine | CM-2 | CM-5 | Connection Machine CM-2 | CM-5/1024 | Thinking Machines CM-2 (auto)
 - Cray X-MP | Cray X-MP/4 | X-MP/4 (auto)
 - Cray C90 (auto)
 - Cray T3D | T3D | Cray T3D MPP | T3D MC1024-8, | T3D MC128-8, | T3D MC256-8, | T3D MC320-8, | T3D MC512-8, | T3D MCA128-2, | T3D MCA128-8, | T3D SC192-8/464, | T3D SC256-8/264, | T3D SC256-8/364, | T3D SC256-8/464, (auto)

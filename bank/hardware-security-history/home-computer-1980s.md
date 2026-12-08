@@ -30,7 +30,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - IBM PCjr | PCjr (auto)
 - TI-99/4A | Texas Instruments TI-99/4A | TI-99 (auto)
 - Apple IIgs | apple2gs | IIgs | 2GS (auto)
-- TRS-80 Color Computer | CoCo | Color Computer | TRS-80 CoCo | Tandy CoCo | TRS-80 Color Computer 1 | Tandy Colour Computer Model 1 (auto)
+- TRS-80 Color Computer | CoCo | Color Computer | TRS-80 CoCo | Tandy CoCo | TRS-80 Color Computer 1 | Tandy Colour Computer Model 1 | Tandy TRS-80 Color Computer (auto)
 - Amiga 1000 | A1000 (auto)
 
 ## Memory leak

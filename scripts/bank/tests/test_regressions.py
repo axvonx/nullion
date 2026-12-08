@@ -3137,3 +3137,20 @@ class Align(unittest.TestCase):
         self.assertEqual(align.form_candidates("British Airways", entries, "it outage"), [entries[0]])
         self.assertEqual(align.form_candidates("Cloudflare outage", entries, "it outage"), [])  # "outage" is the noun
 
+
+class AlignForms(unittest.TestCase):
+    """scripts/bank/align-forms.py: align's form rows become aliases only past the alias pass's mechanical checks."""
+
+    def test_mechanical(self):
+        spec = importlib.util.spec_from_file_location("align_forms", ROOT / "scripts" / "bank" / "align-forms.py")
+        AF = importlib.util.module_from_spec(spec)  # pyright: ignore[reportArgumentType]
+        spec.loader.exec_module(AF)  # pyright: ignore[reportOptionalMemberAccess]
+        b = BE.Bank(BE.bank_files()["web-attack"])
+        first, second = [e for _, e in b.tiered()][:2]
+        words = {"onion"}
+        self.assertEqual(AF.mechanical(first.name.upper(), first.name, b, words), "already a key of the entry")
+        self.assertEqual(AF.mechanical(second.name, first.name, b, words), f"another entry's key ({second.name})")
+        self.assertEqual(AF.mechanical("Onion", first.name, b, words), "a single common English word")  # round 2: onion architecture
+        self.assertEqual(AF.mechanical("xq", first.name, b, words), "shorter than 3 characters")
+        self.assertIsNone(AF.mechanical("Totally new spelling", first.name, b, words))
+

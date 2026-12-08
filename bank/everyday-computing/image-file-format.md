@@ -3,7 +3,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 > Any raster or vector image file format (PNG, ILBM, QOI, SVG); containers for video and generic archives are out.
 
 ## Off-by-one
-- PNG | Portable Network Graphics (auto)
+- PNG | Portable Network Graphics | PNG image (auto)
 - JPEG | JPEG File Interchange Format | JPG | Joint Photographic Experts Group | JFIF (auto)
 - GIF | Graphics Interchange Format (auto)
 

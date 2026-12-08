@@ -3,7 +3,7 @@ id: documentation-generator · domain: languages-tools · status: approved
 > Any named tool that builds API or project reference documentation from source code comments or annotations.
 
 ## Off-by-one
-- Doxygen | doxywizard | doxy (auto)
+- Doxygen | doxywizard | doxy | Doxygen (C++) (auto)
 - Javadoc | javadocs | Maven Javadoc Plugin (auto)
 
 ## Works on my machine

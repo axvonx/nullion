@@ -333,7 +333,7 @@ id: software-license · domain: languages-tools · status: approved
 - AMPAS (auto)
 - ANTLR Software Rights Notice | ANTLR-PD | ANTLR-PD-fallback (auto)
 - Adobe PostScript AFM License | APAFML (auto)
-- Adaptive Public License | APL-1.0 (auto)
+- Adaptive Public License | APL-1.0 | apl (auto)
 - ASWF Digital Assets License | ASWF-Digital-Assets-1.0 | ASWF-Digital-Assets-1.1 (auto)
 - AdaCore Doc License | AdaCore-doc (auto)
 - Adobe-2006 (auto)

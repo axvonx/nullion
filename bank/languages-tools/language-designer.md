@@ -25,7 +25,7 @@ id: language-designer · domain: languages-tools · status: approved
 - Tim Berners-Lee | TimBL | TBL | Berners-Lee (auto)
 - Graydon Hoare | Hoare | Graydon (auto)
 - Brian Kernighan | Brian W. Kernighan | Kernighan (auto)
-- Larry Wall | Wall (auto)
+- Larry Wall | Wall | Larry Wall's Perl (auto)
 - Alfred Aho | Al Aho | Alfred V. Aho (auto)
 - Barbara Liskov | Liskov (auto)
 - Bertrand Meyer | Meyer (auto)

@@ -7,7 +7,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Prometheus | Prometheus (software) | Prometheus TSDB | prom (auto)
 
 ## Works on my machine
-- kdb+
+- kdb+ | kdb
 
 ## Null pointer exception
 - Graphite | Graphite (software) (auto)
@@ -17,7 +17,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - ClickHouse (auto)
 - Amazon Timestream | AWS Timestream | Timestream (auto)
 - TDengine | TAOS (auto)
-- TimescaleDB | Timescale (auto)
+- TimescaleDB | Timescale | Postgres with Timescale (auto)
 - Grafana Mimir | Mimir (auto)
 - RRDtool | rrd | Round Robin Database (auto)
 

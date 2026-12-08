@@ -76,7 +76,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - snapd (auto)
 - qmail (auto)
 - anacron (auto)
-- systemd-journald (auto)
+- systemd-journald | journald (auto)
 - ftpd | inetutils-ftpd (auto)
 - ngetty (auto)
 - imap4d | mailutils-imap4d (auto)

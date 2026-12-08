@@ -10,7 +10,7 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - read-only memory | ROM (auto)
 - DDR | DDR SDRAM | ddr memory | double data rate (auto)
 - DDR5 | DDR5 SDRAM | DDR5 RAM (auto)
-- cache memory | CPU cache | processor cache | Cache (auto)
+- cache memory | CPU cache | processor cache | Cache | L1 cache | L2 cache (auto)
 
 ## Works on my machine
 - NVRAM | non-volatile RAM
@@ -26,7 +26,7 @@ id: memory-technology · domain: hardware-security-history · status: approved
 - EPROM | erasable PROM | erasable programmable ROM (auto)
 - EEPROM | electrically erasable PROM | electrically erasable programmable read-only memory | E2PROM (auto)
 - solid-state drive | SSD | solid-state disk (auto)
-- magnetic tape | tape | tape drive (auto)
+- magnetic tape | tape | tape drive | Magnetic-tape data storage (auto)
 - floppy disk | floppy | floppy drive | diskette (auto)
 - CD-ROM | compact disc read-only memory | compact disc (auto)
 - DVD | digital versatile disc | DVD-ROM | digital video disc (auto)

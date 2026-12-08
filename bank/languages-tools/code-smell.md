@@ -115,7 +115,7 @@ id: code-smell · domain: languages-tools · status: approved
 - Boolean blindness (auto)
 - hidden dependencies (auto)
 - type embedded in name (auto)
-- comments as deodorant | Comments | Dispensables Comments (auto)
+- comments as deodorant | Comments | Dispensables Comments | Comments explaining bad code (auto)
 - eager test (auto)
 - mystery guest (auto)
 - general fixture (auto)

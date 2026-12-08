@@ -5,7 +5,7 @@ id: programming-contest · domain: languages-tools · status: approved
 ## Off-by-one
 - HackerRank (auto)
 - LeetCode (auto)
-- Codeforces | CF (auto)
+- Codeforces | CF | Codeforces.com (auto)
 - Google Code Jam | GCJ | Code Jam (auto)
 - ICPC | International Collegiate Programming Contest | ACM ICPC | ACM International Collegiate Programming Contest | ICPC World Finals (auto)
 
@@ -30,7 +30,7 @@ id: programming-contest · domain: languages-tools · status: approved
 
 ## Memory leak
 - Kattis (auto)
-- CSES Problem Set (auto)
+- CSES Problem Set | CSES (auto)
 - Aizu Online Judge (auto)
 - Exercism (auto)
 - Codility (auto)
@@ -45,7 +45,7 @@ id: programming-contest · domain: languages-tools · status: approved
 ## Race condition
 - IOI | International Olympiad in Informatics (auto)
 - Underhanded C Contest | UCC (auto)
-- Kick Start (auto)
+- Kick Start | Google Kick Start (auto)
 - Microsoft Imagine Cup (auto)
 - Timus | Timus Online Judge (auto)
 - DMOJ (auto)

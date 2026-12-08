@@ -6,7 +6,7 @@ id: wiki · domain: everyday-computing · status: approved
 - Wikipedia | en.wikipedia | Wikipedia.org | English Wikipedia | Chinese Wikipedia | on the Chinese Wikipedia | Bambara Wikipedia | Bhojpuri Wikipedia | Gujarati Wikipedia | Russian Wikipedia (auto)
 
 ## Works on my machine
-- WikiWikiWeb | c2.com | Ward's Wiki | c2 wiki | the original wiki
+- WikiWikiWeb | c2.com | Ward's Wiki | c2 wiki | the original wiki | Ward Cunningham's wiki
 
 ## Null pointer exception
 - Fandom | Wikia | Fandom wikis (auto)

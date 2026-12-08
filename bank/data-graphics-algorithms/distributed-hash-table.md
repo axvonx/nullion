@@ -75,7 +75,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Chord successor list (auto)
 - Koorde (auto)
 - Vivaldi-coordinate overlays (auto)
-- Cassandra token ring (auto)
+- Cassandra token ring | Apache Cassandra (auto)
 - Maglev hashing | Maglev (auto)
 - Kelips (auto)
 - OpenStack Swift ring (auto)

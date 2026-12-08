@@ -41,7 +41,7 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - kernel.watchdog | watchdog (auto)
 - dirty_background_bytes (auto)
 - dirty_bytes (auto)
-- drop_caches (auto)
+- drop_caches | vm.drop_caches (auto)
 - printk (auto)
 
 ## Memory leak
