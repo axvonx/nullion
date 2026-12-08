@@ -3063,3 +3063,30 @@ class MissesScoredAs(unittest.TestCase):
         cats = MS.parse_paste("# nullion missed guesses (copied 2026-12-07)\n\n## operating-system · Name an operating system\n"
                               "- StreamOS · ×2 · scored as SteamOS\n- Plan 10 · ×1\n")
         self.assertEqual(cats["operating-system"]["guesses"], [("StreamOS", 2), ("Plan 10", 1)])
+
+
+class AgyRunsLean(unittest.TestCase):
+    """2026-12-08: agy ran from the repo (reading AGENTS.md -> CLAUDE.md, +3k tokens a call) with
+    --dangerously-skip-permissions. It must run from an empty directory, with files pasted into the prompt."""
+
+    def test_agy_call_is_lean(self):
+        import llm  # pyright: ignore[reportMissingImports]
+        seen = {}
+
+        def fake(cmd, *, stdin=None, cwd=llm.REPO, **_):
+            seen.update(cmd=cmd, cwd=cwd, files=sorted(os.listdir(cwd)))
+            body = {"files": {"design/x-out.json": {"ok": 1}}}
+            return subprocess.CompletedProcess(cmd, 0, json.dumps({"status": "SUCCESS", "response": json.dumps(body),
+                                                                   "usage": {"input_tokens": 5, "output_tokens": 1}}), "")
+        out = llm.REPO / "design" / "x-out.json"
+        with mock.patch.object(llm, "run_group", fake), mock.patch.object(llm, "A_BACKEND", "agy"):
+            try:
+                got = llm._once("gemini", "Read bank/index.md and write design/x-out.json.", out, None)
+            finally:
+                out.unlink(missing_ok=True)
+        self.assertEqual(got, {"ok": 1})
+        self.assertNotEqual(pathlib.Path(seen["cwd"]).resolve(), llm.REPO.resolve())
+        self.assertEqual(seen["files"], [])
+        self.assertNotIn("--dangerously-skip-permissions", seen["cmd"])
+        self.assertIn("===== FILE bank/index.md =====", seen["cmd"][seen["cmd"].index("-p") + 1])
+

@@ -1,8 +1,10 @@
 """LLM calls for the content pipeline (scripts/bank/pipeline.py). Stdlib only.
 
 Backends, all headless:
-  gemini  `agy -p <prompt> --model gemini-4-hydrogen-low --dangerously-skip-permissions`, cwd = the repo. The
-          prompt tells the model to WRITE a JSON file; we read and validate that file (stdout is the fallback).
+  gemini  `agy -p <prompt> --model gemini-4-hydrogen-low --output-format json`, run from a fresh EMPTY directory with
+          no permissions (agy_text, 2026-12-08: from the repo it read AGENTS.md, +3k tokens a call, and held repo
+          tools). Like the lean Claude path, files the prompt names are pasted in and the reply carries the JSON of
+          each file to write. The "agy" role is Gemini whatever NULLION_A_BACKEND says (a second model family).
   haiku   `claude -p --model haiku --tools ""`, prompt on stdin, JSON on stdout. No tools means no permission
           prompts; we write any files ourselves.
   sonnet  the same lean `claude -p`, on Sonnet: for judgement calls Haiku was unsure of (inbox-triage.py).
@@ -12,7 +14,7 @@ wrong). On a failure the call is retried ONCE with that message appended to the 
 Nothing about the user or their machine is added to a prompt: callers pass category data and repo-relative paths.
 
 The "gemini" role (filter pass A, plan, escalate, links) runs on Claude Haiku by default (NULLION_A_BACKEND=claude,
-the same defaults build.py uses); NULLION_A_BACKEND=agy puts it back on Gemini. On Claude it
+the same defaults build.py uses); NULLION_A_BACKEND=agy puts it back on Gemini. On either it
 runs LEAN (no tools): every repo file the prompt names is pasted into the prompt, and the model replies with the JSON
 of each file it was told to write ({"files": {"<path>": <json>}}), which we write.
 
@@ -31,6 +33,7 @@ import pathlib
 import re
 import signal
 import subprocess
+import tempfile
 import time
 from typing import Any, Callable
 
@@ -89,6 +92,27 @@ def claude_text(model: str, prompt: str) -> subprocess.CompletedProcess:
         why = {k: d[k] for k in ("subtype", "api_error_status", "terminal_reason", "errors", "result") if d.get(k)}
         note = f"CLI error {json.dumps(why, ensure_ascii=False)[:600]}; {note}"
     return subprocess.CompletedProcess(r.args, rc, str(d.get("result") or ""), (r.stderr + "\n" + note).strip())
+
+
+def agy_text(model: str, prompt: str) -> subprocess.CompletedProcess:
+    """One lean agy (Gemini) call: run from a fresh empty directory with no permissions granted, so it reads no
+    AGENTS.md (a symlink to CLAUDE.md: +3,011 input tokens a call, measured 2026-12-08) and cannot touch the repo. The
+    caller pastes any files into the prompt (inline_files). agy's own agent prompt (~11.9k tokens) can't be dropped.
+    Returns the reply as stdout and a `usage:` line in stderr, like claude_text."""
+    with tempfile.TemporaryDirectory(prefix="nullion-agy-") as d:
+        r = run_group(["agy", "-p", prompt, "--model", model, "--output-format", "json", "--disable-slash-commands"],
+                      cwd=pathlib.Path(d))
+    try:
+        env = json.loads(r.stdout)
+    except json.JSONDecodeError:
+        return r  # not the JSON envelope (an error text): the caller reports it as is
+    u = env.get("usage") or {}
+    note = f"usage: {int(u.get('input_tokens') or 0)} in, {int(u.get('output_tokens') or 0) + int(u.get('thinking_tokens') or 0)} out"
+    ok = env.get("status") == "SUCCESS"
+    if not ok:
+        note = f"agy status {env.get('status')!r}: {str(env)[:400]}; {note}"
+    return subprocess.CompletedProcess(r.args, r.returncode if ok else (r.returncode or 1), str(env.get("response") or ""),
+                                       (r.stderr + "\n" + note).strip())
 
 
 def inline_files(prompt: str, outs: list[pathlib.Path]) -> str:
@@ -176,14 +200,16 @@ def _once(model: str, prompt: str, out_path: pathlib.Path | None, log: pathlib.P
           also_out: list[pathlib.Path] | None = None, a_model: str | None = None) -> Any:
     t0 = time.time()
     outs = ([out_path] if out_path else []) + (also_out or [])
-    lean_files = model == "gemini" and A_BACKEND == "claude" and bool(outs)
+    lean_files = model == "gemini" and bool(outs)  # both backends: no model gets file tools (2026-12-08)
     if model == "gemini":
         for o in outs:
             o.unlink(missing_ok=True)
         if A_BACKEND == "claude":
             r = claude_text(a_model or A_MODEL, inline_files(prompt, outs) if lean_files else prompt)
         else:
-            r = run_group(["agy", "-p", prompt, "--model", GEMINI_MODEL, "--dangerously-skip-permissions"])
+            r = agy_text(GEMINI_MODEL, inline_files(prompt, outs) if lean_files else prompt)
+    elif model == "agy":  # Gemini whatever NULLION_A_BACKEND says: a second model family (align's readers)
+        r = agy_text(GEMINI_MODEL, prompt)
     elif model == "haiku":
         r = claude_text(HAIKU_MODEL, prompt)
     elif model == "sonnet":
