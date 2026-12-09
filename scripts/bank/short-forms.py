@@ -11,8 +11,9 @@ Approved categories only. Phases:
      the prompt's noun) or that has a one-word alias is not asked about.
   1. propose (Haiku, 150 answers a call): for each answer, the short form players really type for exactly it, if any.
   2. mechanical checks, then the matcher again: a proposal is dropped when it is already a key of the answer or a
-     plural of one, another answer's or an Inbox line's key, holds another answer's name, is a whole-word part of
-     another answer's or Inbox line's names (it could mean that one too), was proposed for two answers, is under 3
+     plural of one, another answer's or an Inbox line's key or a plural or singular of one, holds another answer's
+     name, is a run of whole words of another answer's or Inbox line's names, compared through the game's normalize
+     ("WebMatrix" is a part of "Web Matrix": it could mean that one too), was proposed for two answers, is under 3
      characters, is the prompt's noun or a generic tail, is a common English word written lowercase in the answer's
      own name (a capitalised one, "Graham", is a proper noun there and goes to the guard), or when the matcher
      already resolves it to any answer (another one: it would steal that guess; this one: nothing to add).
@@ -23,7 +24,9 @@ Approved categories only. Phases:
      "Alias pass") gives confirmed lines proposals only, while bankedit allows appending an alias; where they
      disagree this pass takes the narrower rule, and lists confirmed-line proposals in the report for the owner.
   5. verify: the matcher once more, on the bank as written: every applied alias must resolve exactly to its answer,
-     or the run fails.
+     and the other answers' own words (runs of their names' words that start like an alias, `sibling_probes`) must
+     resolve as they did before the write, or the run fails (the aliases stay written: drop them with bankedit).
+     Cached proposals whose answer left the tiers are dropped and counted in the report.
 Cache per category (proposals and verdicts, so a rerun spends nothing twice): design/aliases/short-forms/<id>.json.
 Report: design/aliases/short-forms.md. bank/index.md is not regenerated here (do it from the committed bank).
 """
@@ -159,40 +162,95 @@ def tails(prompt: str) -> set[str]:
     return {misses.norm(t) for t in GENERIC | {subject, subject.split()[-1]}}
 
 
+def word_runs(name: str) -> set[str]:
+    """Every run of consecutive whole words of a name, each joined and normalized the game's way (accents, case and
+    spaces dropped): "Bandai Super Vision 8000" holds "supervision", so "Supervision" is a part of it."""
+    ws = [w for w in (misses.norm(t) for t in TOK.findall(name)) if w]
+    return {"".join(ws[i:j]) for i in range(len(ws)) for j in range(i + 1, len(ws) + 1)}
+
+
+def clash(alias: str, name: str, bank: BE.Bank) -> str | None:
+    """Why the alias could mean another tiered answer or an Inbox line, or None. Compared through the game's
+    normalize, as the game compares (review of 787dd541: raw-token compares let "WebMatrix" past "Web Matrix")."""
+    es = [e for _, e in bank.tiered()]
+    owner_of = {misses.norm(n): e.name for e in es for n in e.names}
+    others = {k: o for k, o in owner_of.items() if o != name}
+    inbox = {misses.norm(n): e.name for e in bank.inbox() for n in e.names}
+    a = misses.norm(alias)
+    if a in others:
+        return f"another answer's key ({others[a]})"
+    if a in inbox:
+        return f"an Inbox line's key ({inbox[a]})"
+    if (k := next((k for k in others if AP.plural_of(a, {k})), None)):
+        return f"a plural or singular of another answer's key ({others[k]})"
+    if (k := next((k for k in inbox if AP.plural_of(a, {k})), None)):
+        return f"a plural or singular of an Inbox line's key ({inbox[k]})"
+    if (o := AP.embedded(alias, name, owner_of)):
+        return f"holds another answer's name ({o})"
+    for oname, ns in [(e.name, e.names) for e in es if e.name != name] + [(f"Inbox: {e.name}", e.names)
+                                                                          for e in bank.inbox()]:
+        if any(a in word_runs(n) for n in ns):
+            return f"a part of another name too ({oname}): it could mean that one"
+    return None
+
+
 def mechanical(alias: str, name: str, bank: BE.Bank, prompt: str, proposed_by: dict[str, set[str]],
                common: set[str]) -> str | None:
     """Why a proposal is dropped before the matcher and the guard, or None."""
-    es = [e for _, e in bank.tiered()]
-    own = {e.name: {misses.norm(n) for n in e.names} for e in es}
-    owner_of = {k: e.name for e in es for k in own[e.name]}
-    inbox = {misses.norm(n): e.name for e in bank.inbox() for n in e.names}
+    own = {misses.norm(n) for n in bank_entry(bank, name).names}
     a = misses.norm(alias)
     toks = [t.lower() for t in TOK.findall(alias)]
     if len(a) < 3:
         return "shorter than 3 characters"
-    if a in own[name] or AP.plural_of(a, own[name]):
+    if a in own or AP.plural_of(a, own):
         return "already a key of the answer"
-    if a in owner_of:
-        return f"another answer's key ({owner_of[a]})"
-    if a in inbox:
-        return f"an Inbox line's key ({inbox[a]})"
     if a in tails(prompt):
         return "the prompt's noun or a generic tail"
     if len(proposed_by[a]) > 1:
         return f"proposed for several answers ({', '.join(sorted(proposed_by[a]))})"
-    if (o := AP.embedded(alias, name, owner_of)):
-        return f"holds another answer's name ({o})"
-    others = [(e.name, e.names) for e in es if e.name != name] + [(f"Inbox: {e.name}", e.names) for e in bank.inbox()]
-    for oname, ns in others:
-        for n in ns:
-            w = [t.lower() for t in TOK.findall(n)]
-            if any(w[i:i + len(toks)] == toks for i in range(len(w) - len(toks) + 1)):
-                return f"a part of another name too ({oname}): it could mean that one"
+    if (why := clash(alias, name, bank)):
+        return why
     if len(toks) == 1 and toks[0] in common:
         written = [t for n in bank_entry(bank, name).names for t in TOK.findall(n) if t.lower() == toks[0]]
         if not written or all(t.islower() for t in written):
             return "a common English word"
     return None
+
+
+def near(x: str, y: str, k: int = 2) -> bool:
+    """Edit distance at most k (normalized strings)."""
+    if abs(len(x) - len(y)) > k:
+        return False
+    prev = list(range(len(y) + 1))
+    for i, cx in enumerate(x, 1):
+        cur = [i]
+        for j, cy in enumerate(y, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (cx != cy)))
+        if min(cur) > k:
+            return False
+        prev = cur
+    return prev[-1] <= k
+
+
+def sibling_probes(bank: BE.Bank, aliases: dict[str, str]) -> dict[str, set[str]]:
+    """Guesses that name OTHER answers than the ones getting an alias: {run of consecutive words of their names, as
+    text: the answers it comes from}. Kept to the runs a new alias could capture: within two edits of an alias (exact,
+    plural, a typo correction), or holding it at either end (a tail the game strips); phase 5 checks they resolve the
+    same after the write as before it."""
+    keys = {misses.norm(a) for a in aliases.values()}
+    out: dict[str, set[str]] = {}
+    for _, e in bank.tiered():
+        if e.name in aliases:
+            continue
+        for n in e.names:
+            ws = TOK.findall(n)
+            for i in range(len(ws)):
+                for j in range(i + 1, len(ws) + 1):
+                    g = " ".join(ws[i:j])
+                    k = misses.norm(g)
+                    if any(near(k, a) or k.startswith(a) or k.endswith(a) for a in keys):
+                        out.setdefault(g, set()).add(e.name)
+    return out
 
 
 def bank_entry(bank: BE.Bank, name: str):
@@ -231,9 +289,8 @@ def guard(cid: str, prompt: str, rows: list[dict], bank: BE.Bank, links: dict, c
         chunk = rows[i:i + GUARD_CHUNK]
         items = []
         for j, r in enumerate(chunk):
-            toks = {t.lower() for t in TOK.findall(r["alias"])}
-            share = [ns[0] for ns in allnames if ns[0] != r["name"]
-                     and toks & {t.lower() for n in ns for t in TOK.findall(n)}]
+            toks = {w for w in (misses.norm(t) for t in TOK.findall(r["alias"])) if w} | {misses.norm(r["alias"])}
+            share = [ns[0] for ns in allnames if ns[0] != r["name"] and toks & {k for n in ns for k in word_runs(n)}]
             items.append(json.dumps({
                 "id": str(j), "short form": r["alias"], "answer": " | ".join(bank_entry(bank, r["name"]).names),
                 "wikipedia for the short form": wiki(r["alias"]),
@@ -322,11 +379,14 @@ def main() -> None:
         bank = BE.Bank(files[cid])
         prompt = pipeline.parse_bank(files[cid])["prompt"]
         tiered = {e.name for _, e in bank.tiered()}
-        prop = {n: a.strip() for n, a in cache(cid).get("proposed", {}).items() if n in tiered}
+        cached = cache(cid).get("proposed", {})
+        prop = {n: a.strip() for n, a in cached.items() if n in tiered}
+        # A cached proposal whose answer left the tiers since (renamed, moved, merged) is dropped and counted.
+        rows[cid], drops[cid] = [], [f"{a} → {n}: the answer is no longer tiered (cached proposal)"
+                                     for n, a in sorted(cached.items()) if n not in tiered]
         by: dict[str, set[str]] = {}
         for n, a in prop.items():
             by.setdefault(misses.norm(a), set()).add(n)
-        rows[cid], drops[cid] = [], []
         for n, a in sorted(prop.items()):
             why = mechanical(a, n, bank, prompt, by, common)
             if why:
@@ -365,6 +425,15 @@ def main() -> None:
                 failed.append(f"{futs[f]}: guard: {e}")
                 print(f"{futs[f]}: FAILED guard: {e}", file=sys.stderr, flush=True)
     print(f"phase 3 done: calls so far {CALLS}", flush=True)
+
+    # Before any write: what the other answers' own words resolve to today (phase 5 compares). The matcher is a vitest
+    # run, too slow to hold the bank lock through, so the check is before-and-after rather than under the lock.
+    yes = {cid: {r["name"]: r["alias"] for r in rows[cid]
+                 if cache(cid).get("verdicts", {}).get(f"{r['name']}\t{r['alias']}", ["no"])[0] == "yes"}
+           for cid in ids if rows[cid]}
+    sib = {cid: sibling_probes(BE.Bank(files[cid]), al) for cid, al in yes.items() if al}
+    sib = {cid: ps for cid, ps in sib.items() if ps}
+    before = match({cid: sorted(ps) for cid, ps in sib.items()}) if sib and not dry else {}
 
     # 4: apply to (auto) lines; confirmed lines are proposals only.
     applied: dict[str, list[tuple[str, str]]] = {}
@@ -411,6 +480,16 @@ def main() -> None:
                  if got[cid][a] != f"accepted:{n}"]
         if wrong:
             raise SystemExit("applied aliases that do not resolve to their answer:\n" + "\n".join(wrong))
+        # The other direction: no other answer's own words now go to an answer that just got an alias.
+        after = match({cid: sorted(ps) for cid, ps in sib.items() if cid in applied})
+        got_alias = {cid: {f"accepted:{n}" for n, _ in xs} | {f"corrected:{n}" for n, _ in xs}
+                     for cid, xs in applied.items()}
+        stolen = [f"{cid}: {g!r} (from {', '.join(sorted(sib[cid][g]))}) was {before[cid][g]}, now {v}"
+                  for cid, res in after.items() for g, v in res.items()
+                  if v != before[cid][g] and v in got_alias[cid]]
+        if stolen:
+            raise SystemExit("applied aliases capture other answers' own words (the aliases are written; drop them "
+                             "with bankedit.drop_aliases):\n" + "\n".join(stolen))
 
     n_app = sum(map(len, applied.values()))
     md = ["# Short forms (scripts/bank/short-forms.py)", "",

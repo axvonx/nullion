@@ -168,7 +168,7 @@ id: ide · domain: languages-tools · status: approved
 - Dashcode (auto)
 - LINQPad (auto)
 - Macintosh Programmer's Workshop (auto)
-- Microsoft WebMatrix | WebMatrix (auto)
+- Microsoft WebMatrix (auto)
 - Oracle SQL Developer (auto)
 - PL/SQL Developer (auto)
 - QB64 (auto)

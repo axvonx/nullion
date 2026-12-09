@@ -1,5 +1,7 @@
 # Short forms (scripts/bank/short-forms.py)
 
+> 2026-12-09 review fix: two of the 714 were removed after the run, as they captured another answer's own words: WebMatrix (ide; "Web Matrix" is ASP.NET Web Matrix's) and Supervision (video-game-console; "Super Vision" is Bandai Super Vision 8000's). 712 remain.
+
 714 applied to (auto) lines, 5 proposed for confirmed lines (add by hand if right), 626 rejected by the Sonnet guard, 542 dropped by the checks. Calls: {'haiku': 275, 'sonnet': 149}.
 
 | category | applied | proposed (confirmed) | guard rejected | dropped |
