@@ -108,8 +108,16 @@ status: draft
 
 Next
 
+## title.tutorial.heading
+where: the titlebar of the interactive tutorial's message box, before the step's frame number (#2 / 7)
+when: the interactive tutorial is open
+max: 16
+status: draft
+
+How to play
+
 ## title.tutorial.skip
-where: the escape-hatch button in the corner of the interactive tutorial
+where: the escape-hatch key at the right end of the tutorial message box's titlebar (with " (Esc)" where there is a keyboard)
 when: the interactive tutorial is open
 max: 24
 status: draft
@@ -149,8 +157,8 @@ status: draft
 Okay
 
 ## title.tutorial.return
-where: the small gray button below the primary CTA on the final "Ready to play?" step of the tutorial
-when: the interactive tutorial reaches its final "Ready to play?" step
+where: the quiet key in the titlebar of the final "Ready to play?" step of the tutorial, beside the primary's Unwind today's stack
+when: the interactive tutorial reaches its final "Ready to play?" step after being opened from the title screen
 max: 24
 status: draft
 

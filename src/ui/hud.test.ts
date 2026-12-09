@@ -1039,13 +1039,13 @@ describe('title screen', () => {
     expect(mount.querySelector<HTMLElement>('[data-el="tutCallout"]')!.hidden).toBe(false);
     expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain("whatever's accepted first");
 
-    // Submit a real language (Python -> +1 frame, visually pushed deeper than 1); RHS stack holds at Application until Depth step.
+    // Submit a real language (Python -> +1 frame, and the dive goes exactly 1 deep, as in the game); RHS stack holds at Application.
     const input = mount.querySelector<HTMLInputElement>('#guess')!;
     input.value = 'Python';
     mount.querySelector<HTMLFormElement>('[data-el="form"]')!.dispatchEvent(new Event('submit', { cancelable: true }));
     hud.update(now, scene.displayDepth);
     expect(scene.dives.at(-1)!.frames).toBe(1);
-    expect(scene.dives.at(-1)!.to).toBeGreaterThan(1);
+    expect(scene.dives.at(-1)!.to).toBe(1);
     expect(mount.querySelector<HTMLElement>('[data-el="reveal"]')!.hidden).toBe(false);
     expect(mount.querySelector('[data-el="rvName"]')!.classList.contains('tut-spot')).toBe(true);
     expect(mount.querySelector('[data-el="rvFrames"]')!.classList.contains('tut-spot')).toBe(true);
@@ -1066,7 +1066,10 @@ describe('title screen', () => {
     expect(mount.querySelector('.layer-stack')!.classList.contains('tut-spot')).toBe(true);
     expect(mount.querySelector('.layer-stack [data-el="depth"]')).not.toBeNull();
     expect(mount.querySelector('.bar-right .depth')).toBeNull();
-    expect(mount.querySelectorAll('.layer-stack .ls-block').length).toBeGreaterThan(1);
+    // 1 frame is Application, as in the game; the next layer down shows greyed out for "deeper" to point at.
+    expect(mount.querySelectorAll('.layer-stack .ls-block:not(.ls-ghost)')).toHaveLength(1);
+    expect(mount.querySelector<HTMLElement>('.layer-stack .ls-ghost')!.dataset.layer).toBe('runtime');
+    expect(mount.querySelector('.layer-stack .ls-block.is-tip-auto')).toBeNull();
     expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('deeper in the machine');
 
     // Step 5: Compact tutorial end-card (1 backtrace row, is-tutorial hides Share/stats/links).
@@ -1075,6 +1078,8 @@ describe('title screen', () => {
     expect(result.hidden).toBe(false);
     expect(result.classList.contains('is-tutorial')).toBe(true);
     expect(mount.querySelectorAll('.bt-row')).toHaveLength(1);
+    expect(mount.querySelector('.bt-row')!.getAttribute('aria-expanded')).toBe('true');
+    expect(mount.querySelector('.layer-stack .ls-ghost')).toBeNull();
     expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('Everyone gets the same stack');
 
     // Step 6: Midnight line.
@@ -1086,10 +1091,31 @@ describe('title screen', () => {
     expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('Ready to play?');
     expect(mount.querySelector('[data-el="tutNext"]')!.textContent).toContain('Unwind today’s stack');
     expect(mount.querySelector('[data-el="tutSkip"]')!.textContent).toBe('Return to menu');
+    expect(mount.querySelector<HTMLElement>('[data-el="tutSkip"]')!.hidden).toBe(false);
     expect(game.phase.kind).toBe('ready');
     mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
     expect(mount.classList.contains('in-tutorial')).toBe(false);
     expect(game.phase.kind).toBe('reading');
+  });
+
+  it('tutorial opened away from the title ends with one way out (the skip key would do the same as the primary)', async () => {
+    document.body.innerHTML = '<div id="app"></div>';
+    const mount = document.getElementById('app')!;
+    const hud = new Hud(mount);
+    const scene = new FakeScene();
+    hud.bind(scene as unknown as Scene, () => 0);
+    hud.setGame(new Game(SET, 1, { timer: true, unlimited: false, autocorrect: 'confirm' }), '2026-11-26');
+    hud.update(0, 0);
+
+    await hud.startTutorial(false);
+    mount.querySelector<HTMLButtonElement>('[data-el="tutStart"]')!.click();
+    mount.querySelector<HTMLInputElement>('#guess')!.value = 'Python';
+    mount.querySelector<HTMLFormElement>('[data-el="form"]')!.dispatchEvent(new Event('submit', { cancelable: true }));
+    mount.querySelector<HTMLButtonElement>('[data-el="rvNext"]')!.click();
+    for (let i = 0; i < 4; i++) mount.querySelector<HTMLButtonElement>('[data-el="tutNext"]')!.click();
+    expect(mount.querySelector('[data-el="tutCallout"]')!.textContent).toContain('Ready to play?');
+    expect(mount.querySelector('[data-el="tutNext"]')!.textContent).toBe('Back to nullion');
+    expect(mount.querySelector<HTMLElement>('[data-el="tutSkip"]')!.hidden).toBe(true);
   });
 
   it('tutorial timeout shows standalone vignette + Okay step in the same bottom slot, then types APL and dives', async () => {

@@ -1628,64 +1628,58 @@ html.kb-open .still .console.low { animation: none; }
 }
 
 /* ---------------------------------------------------------------------------------------------
- * Interactive How-to-Play Tutorial (playable single-question walkthrough)
- * Standalone floating terminal-style guide console: distinct phosphor-cyan bezel, left-aligned
- * enlarged terminal text, no colored left bar, and shrinking full-viewport focus rings.
+ * Interactive How-to-Play Tutorial (playable single-question walkthrough). Debugger Chrome throughout
+ * (docs/ui-style.md §1): the message box is an obsidian panel with a titlebar, the spotlight is the cursor's
+ * own corner brackets (stepped jumps, one frame of colour split on landing), and the dim is an ordered dither.
  */
-#app.in-tutorial {
-  --tut-accent: #5ee7ff;
-  --tut-accent-dim: #2b8ea3;
-  --tut-ink: #e4fbff;
-  --tut-bg: rgba(5, 16, 22, 0.97);
-  --tut-bar-bg: #0c2633;
-  --tut-slice: #174959;
-}
 #app.in-tutorial .slots,
 #app.in-tutorial .hearts { display: none; }
 #app.in-tutorial .console:not(.has-tutorial-result) { bottom: calc(44px + var(--kb, 0px)); }
 #app.tut-step-intro .console { display: none; }
 #app.tut-has-dock .console:not(.has-tutorial-result) { display: none; }
 
+/* The dim: black pixels in a 2 px ordered dither, 75% (medium, blocks clicks) or 50% (soft), like the reveal's. */
 .tut-dim {
   position: fixed;
   inset: 0;
   z-index: 10;
-  background: rgba(4, 8, 14, 0.72);
+  background: conic-gradient(#000 0 75%, transparent 0) 0 0 / 4px 4px;
   pointer-events: auto;
 }
 .tut-dim.is-soft {
-  background: rgba(4, 8, 14, 0.54);
+  background: repeating-conic-gradient(#000 0% 25%, transparent 0% 50%) 0 0 / 4px 4px;
   pointer-events: none;
 }
 .tut-dim[hidden] { display: none; }
 
-/* Full-screen glow that rapidly shrinks onto the spotlighted spot so the eye follows it */
-.tut-focus-ring {
+/* The spotlight: the cursor's corner brackets (amber arms, black edge), coloured by --c. */
+.tut-corners {
+  --c: var(--signal);
   position: fixed;
   z-index: 28;
   pointer-events: none;
-  border: 3px solid var(--tut-accent, #5ee7ff);
-  box-shadow:
-    0 0 0 2px #000,
-    0 0 28px rgba(94, 231, 255, 0.9),
-    inset 0 0 36px rgba(94, 231, 255, 0.4);
-  opacity: 1;
 }
-.tut-focus-ring[hidden] { display: none; }
-.tut-focus-ring.is-shrinking {
-  transition:
-    left 380ms cubic-bezier(0.16, 1, 0.3, 1),
-    top 380ms cubic-bezier(0.16, 1, 0.3, 1),
-    width 380ms cubic-bezier(0.16, 1, 0.3, 1),
-    height 380ms cubic-bezier(0.16, 1, 0.3, 1),
-    opacity 200ms ease-out;
+.tut-corners[hidden] { display: none; }
+.tut-corners i {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border: 4px solid var(--c);
+  filter: drop-shadow(2px 0 0 #000) drop-shadow(-2px 0 0 #000) drop-shadow(0 2px 0 #000) drop-shadow(0 -2px 0 #000);
 }
-.tut-focus-ring.is-settled {
-  opacity: 0;
+.tut-corners i:nth-child(1) { left: 0; top: 0; border-right: 0; border-bottom: 0; }
+.tut-corners i:nth-child(2) { right: 0; top: 0; border-left: 0; border-bottom: 0; }
+.tut-corners i:nth-child(3) { left: 0; bottom: 0; border-right: 0; border-top: 0; }
+.tut-corners i:nth-child(4) { right: 0; bottom: 0; border-left: 0; border-top: 0; }
+/* Landing: one frame of the title glitch's colour split. */
+.tut-corners.tut-land i { animation: tut-land 70ms steps(1, end) 1; }
+@keyframes tut-land {
+  0% { filter: drop-shadow(-2px 0 0 #5fd3e0) drop-shadow(2px 0 0 #ff6ad5); }
+  100% { filter: drop-shadow(2px 0 0 #000) drop-shadow(-2px 0 0 #000) drop-shadow(0 2px 0 #000) drop-shadow(0 -2px 0 #000); }
 }
-.still .tut-focus-ring { display: none; }
+.still .tut-corners.tut-land i { animation: none; }
 
-/* Elevate spotlighted chrome above .tut-dim (including .chip.depth inside .bar's stacking context). */
+/* Lift spotlit chrome above .tut-dim (including .chip.depth inside .bar's stacking context). */
 .bar:has(.tut-spot) { z-index: 20; }
 .bar:has(.tut-spot) .bar-left,
 .bar:has(.tut-spot) .bar-mid,
@@ -1693,83 +1687,72 @@ html.kb-open .still .console.low { animation: none; }
   opacity: 0.25;
   pointer-events: none;
 }
-.tut-spot {
-  z-index: 20 !important;
-  outline: 2px solid var(--spot-c, var(--tut-accent, #5ee7ff));
-  outline-offset: 4px;
-  box-shadow: 0 0 0 2px #000, 0 0 22px color-mix(in srgb, var(--spot-c, var(--tut-accent, #5ee7ff)) 68%, transparent) !important;
-}
-.rv-name.tut-spot {
-  width: fit-content;
-  padding: 2px 10px;
-}
-.rv-frames.tut-spot {
-  display: inline-block;
-  padding: 0 6px;
-}
+.tut-spot { z-index: 20 !important; }
+.rv-name.tut-spot { width: fit-content; }
+.rv-frames.tut-spot { display: inline-block; }
 
-.tut-skip {
-  position: fixed;
-  left: 50%;
-  bottom: calc(8px + var(--kb, 0px));
-  transform: translateX(-50%);
-  z-index: 26;
-  min-height: 22px;
-  padding: 3px 11px;
-  border: 1px solid var(--rule-hi);
-  background: #23202c;
-  box-shadow: 0 2px 0 #000;
+/* The message box: the shared panel, a titlebar (name, frame number, skip key) and one centred line. */
+.tut-term {
+  width: min(520px, calc(calc(100vw / var(--ui, 1)) - 32px));
+  text-align: center;
+  padding: 0;
+  overflow: hidden;
+}
+.tut-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 26px;
+  padding: 3px 4px 3px 9px;
+  background: var(--titlebar);
+  border-bottom: 1px solid #000;
+  box-shadow: inset 0 1px 0 var(--titlebar-hi);
   font-family: var(--display);
   font-size: 9px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #b5afc4;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: background-color 80ms, color 80ms, border-color 80ms;
+  color: var(--dim);
 }
-.tut-skip:hover,
-.tut-skip:focus-visible {
-  background: #2e2a3a;
-  border-color: var(--ink);
-  color: var(--ink);
+.tut-bar-frame { margin-left: 8px; color: var(--signal); }
+.tut-skip {
+  min-height: 20px;
+  margin-bottom: 0;
+  padding: 2px 8px;
+  font-size: 9px;
+  white-space: nowrap;
 }
 .tut-skip[hidden] { display: none; }
-
-/* Unified standalone tutorial message box: consistent width, centered enlarged text, no window controls */
-.tut-term {
-  width: min(520px, calc(calc(100vw / var(--ui, 1)) - 32px));
-  background: var(--tut-bg);
-  border: 2px solid #000;
-  text-align: center;
-  padding: 0;
-  overflow: hidden;
-  box-shadow:
-    inset 0 0 0 1px var(--tut-accent),
-    0 3px 0 0 #000,
-    0 6px 0 0 var(--tut-slice),
-    0 8px 0 0 #000,
-    0 0 18px rgba(94, 231, 255, 0.24);
-}
 .tut-term-msg {
   margin: 0;
-  padding: 13px 16px 14px;
+  padding: 11px 16px 13px;
   font-family: var(--body);
   font-size: clamp(24px, calc(4.2vw / var(--ui, 1)), 28px);
   line-height: 1.24;
-  color: var(--tut-ink);
-  text-shadow: 0 0 10px rgba(94, 231, 255, 0.22);
+  color: var(--ink);
 }
+/* Typing: untyped characters hold their place; the next one wears the amber block caret. */
+.tut-ch.pend { color: transparent; }
+.tut-ch.caret { background: var(--signal); }
+.tut-term-msg.is-typing .tut-hl:has(.pend)::before,
+.tut-term-msg.is-typing .tut-hl:has(.pend)::after { visibility: hidden; }
+/* A phrase paired with a spotlit target: its colour, and two of the same corners (top-left, bottom-right). */
 .tut-hl {
-  display: inline-block;
-  padding: 0 5px;
-  margin: 0 1px;
-  color: var(--hl-c, var(--tut-accent));
-  background: color-mix(in srgb, var(--hl-c, var(--tut-accent)) 20%, transparent);
-  border: 1px solid var(--hl-c, var(--tut-accent));
-  box-shadow: 0 0 8px color-mix(in srgb, var(--hl-c, var(--tut-accent)) 40%, transparent);
-  line-height: 1.06;
+  position: relative;
+  padding: 0 4px;
+  color: var(--hl-c, var(--signal));
+  background: none;
 }
+.tut-hl::before,
+.tut-hl::after {
+  content: '';
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border: 2px solid var(--hl-c, var(--signal));
+}
+.tut-hl::before { left: -1px; top: 1px; border-right: 0; border-bottom: 0; }
+.tut-hl::after { right: -1px; bottom: 1px; border-left: 0; border-top: 0; }
 .tut-box-btn {
   align-self: center;
   margin: 0 16px 16px;
@@ -1811,7 +1794,7 @@ html.kb-open .still .console.low { animation: none; }
 }
 .tut-callout[hidden] { display: none; }
 
-/* Step 4: Illuminated 7-tier bug ladder card (floats above the callout + NEXT dock) */
+/* Step 3: the 7-tier bug ladder card (floats above the callout + NEXT dock) */
 .tut-tiers-card {
   position: fixed;
   left: 0;
@@ -1825,13 +1808,12 @@ html.kb-open .still .console.low { animation: none; }
   background: var(--panel-fill);
 }
 .tut-tiers-card[hidden] { display: none; }
-.tut-tiers-card.tut-fade-in { animation: fade-in 180ms ease-out; }
+.tut-tiers-card.tut-fade-in { animation: fade-in 180ms steps(3, end); }
 .still .tut-tiers-card.tut-fade-in { animation: none; }
 .tut-tiers-list { margin-top: 10px; }
 .tut-tiers-list li {
+  position: relative;
   padding: 3px 6px;
-  border: 1px solid transparent;
-  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 .tut-tiers-list li.tut-tier-pop {
   animation: tut-tier-pop 180ms steps(4, end) var(--pop-delay, 0ms) both;
@@ -1842,14 +1824,11 @@ html.kb-open .still .console.low { animation: none; }
   100% { opacity: 1; transform: none; }
 }
 .still .tut-tiers-list li.tut-tier-pop { animation: none; opacity: 1; transform: none; }
-.tut-tiers-list li.is-own.is-own-lit {
-  background: color-mix(in srgb, var(--own-c, var(--tut-accent)) 18%, transparent);
-  border-color: var(--own-c, var(--tut-accent));
-  box-shadow: 0 0 12px color-mix(in srgb, var(--own-c, var(--tut-accent)) 42%, transparent);
-}
-.tut-tiers-list li.is-own.is-own-lit .tt-frames {
-  color: var(--own-c, var(--tut-accent));
-}
+/* The player's row: the cursor's corners in the tier's colour once it lights (in place, smaller arms). */
+.tut-tiers-list li .tut-corners { position: absolute; inset: -2px; z-index: 1; --c: var(--own-c, var(--signal)); }
+.tut-tiers-list li .tut-corners i { width: 9px; height: 9px; border-width: 3px; }
+.tut-tiers-list li.is-own:not(.is-own-lit) .tut-corners { display: none; }
+.tut-tiers-list li.is-own.is-own-lit .tt-frames { color: var(--own-c, var(--signal)); }
 
 /* Keep the single tutorial progression button lit above .tut-dim in both reveal (.rv-next) and dock (.tut-next-dock) */
 #app.in-tutorial.unwinding .console { z-index: 25; }
@@ -1869,6 +1848,13 @@ html.kb-open .still .console.low { animation: none; }
   flex: 1;
   min-height: 48px;
   font-size: 14px;
+}
+
+/* The next layer below the reached ones, greyed out while the tutorial's depth step points at it. */
+.ls-block.ls-ghost {
+  opacity: 0.38;
+  filter: grayscale(1);
+  pointer-events: none;
 }
 
 /* Compact tutorial End Card: cut cleanly after the 1-row backtrace (no Share, stats, manual, links, hide, build tag) */
@@ -1892,7 +1878,6 @@ html.kb-open .still .console.low { animation: none; }
 }
 
 @media (max-width: 480px) {
-  .tut-skip { bottom: calc(6px + var(--kb, 0px)); font-size: 8.5px; }
   .tut-term-msg { padding: 10px 12px 12px; font-size: 22px; }
   #app.in-tutorial .console:not(.has-tutorial-result) { bottom: calc(34px + var(--kb, 0px)); }
   .tut-callout { bottom: calc(112px + var(--kb, 0px)); }

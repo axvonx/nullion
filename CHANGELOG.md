@@ -8,6 +8,9 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **How to play, in the game's own look:** the tutorial drops its cyan skin and glows for the debugger chrome every other panel wears. The spotlight is the cursor's corner brackets jumping from target to target in steps, each beat is numbered like a backtrace frame (#2 / 7), the world dims in a pixel dither, and lines type in. The dive now goes as deep as the game would take your answer (5 frames is Runtime, not Kernel), with the next layer down shown greyed out. (minor)
+- **How to play fixes:** the layer tooltip no longer covers the stack on phones, the skip key drops "(Esc)" where there is no keyboard, the last step no longer offers two buttons that do the same thing, and the mini end card shows your answer without a hover. (patch)
+
 ## 0.18.0-alpha — 2026-12-08
 
 - **Rarity in the stack:** the reveal's 7 tiny pips are gone. When an answer is accepted, a tier gauge opens under the right-hand layer stack (each tier's icon and name, top to bottom), a cursor-cornered box follows the dive down it in step with the cursor, and the answer's tier lights as the reveal pops; on Unwind it closes as the new layers fly in.

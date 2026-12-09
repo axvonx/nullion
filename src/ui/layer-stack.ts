@@ -455,6 +455,8 @@ export interface StackSyncOptions {
   reduced: boolean;
   /** Animate even when more than 4 layers are added in a single jump (used by the interactive tutorial). */
   forceAnimate?: boolean;
+  /** Skip the newly entered layer's auto tooltip (the tutorial's callout explains it instead). */
+  noTip?: boolean;
 }
 
 export class LayerStack {
@@ -518,6 +520,7 @@ export class LayerStack {
 
   /** Sync the visible RHS stack to the current depth and mode. */
   sync(depth: number, mode: StackMode, opts: StackSyncOptions) {
+    this.setNextGhost(false);
     const idx = layerIndexAt(Math.max(0, depth), mode);
     if (mode !== this.mode) {
       this.clearTimers();
@@ -581,7 +584,7 @@ export class LayerStack {
         child.classList.remove('ls-enter');
         (child as HTMLElement).style.removeProperty('--ls-delay');
       }
-    } else if (opts.animate && prev >= 0 && lastBlock && this.blurbs[stack[idx]!.id]) {
+    } else if (opts.animate && !opts.noTip && prev >= 0 && lastBlock && this.blurbs[stack[idx]!.id]) {
       // Auto-reveal the newly entered layer's plain-English tooltip after a short post-impact beat so it stays readable.
       const showAt = doAnim ? lastImpactAt + TIP_SHOW_DELAY_MS : TIP_SHOW_DELAY_MS;
       const targetBlock = lastBlock;
@@ -597,6 +600,22 @@ export class LayerStack {
 
     this.currentIdx = idx;
     this.refreshStates(idx);
+  }
+
+  /**
+   * Show (or take away) the layer below the current one, greyed out and unnamed for screen readers: the tutorial's
+   * "deeper in the machine" points at it. Any sync takes it away first, so it never counts as a reached layer.
+   */
+  setNextGhost(on: boolean) {
+    this.list.querySelector('.ls-ghost')?.remove();
+    if (!on || !this.mode) return;
+    const next = layersFor(this.mode)[this.currentIdx + 1];
+    if (!next) return;
+    const ghost = makeBlock(next);
+    ghost.classList.add('ls-ghost');
+    ghost.setAttribute('aria-hidden', 'true');
+    ghost.tabIndex = -1;
+    this.list.append(ghost);
   }
 
   /** Update the soft stack-frame counter sitting below the RHS stack layers. */

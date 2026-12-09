@@ -416,7 +416,8 @@ export class EndCard {
       const row = document.createElement('button');
       row.type = 'button';
       row.className = 'bt-row';
-      row.setAttribute('aria-expanded', 'false');
+      // The tutorial's card has one row and it is there to show the answer, so it opens without a hover or tap.
+      row.setAttribute('aria-expanded', String(Boolean(opts?.tutorial)));
       const prompt = r.prompt ?? answerSet?.questions.find((q) => q.id === r.question)?.prompt;
       const num = document.createElement('span');
       num.className = 'bt-n';

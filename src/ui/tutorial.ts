@@ -6,13 +6,14 @@ import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
 import { categoryTerms, loadBankCategory } from '../data/bank';
 import { reducedMotion } from '../looks';
 import { sound } from '../audio/sound';
+import { CURSOR_FRAC } from '../render/cursor-geom';
 import type { Scene } from '../render/scene';
 import { text } from '../text';
 import { refLink, replay, setSqText, sqSep } from './dom';
 import type { EndCard } from './end-card';
 import type { LayerStack } from './layer-stack';
 import type { Reveal } from './reveal';
-import { playOnHover, tierIcon } from './tier-icons';
+import { playOnHover, playTierIcon, tierIcon } from './tier-icons';
 import { toCss } from './ui-scale';
 
 export const TUTORIAL_CATEGORY_ID = 'programming-language';
@@ -39,13 +40,65 @@ export const TUTORIAL_QUESTION: Question = {
   prompt: 'Name a programming language',
 };
 
-/**
- * Push the camera visually further than a normal single round so every answer — even a +1 common pick —
- * visibly crosses layer boundaries and populates the right-hand stack diagram, while the displayed frame count
- * still matches the real tier score (+1..+13).
- */
-export function tutorialVisualDepth(frames: number): number {
-  return Math.max(6, Math.round(frames * 2.5 + 3.5));
+/** The tutorial's beats as frames of the backtrace it unwinds: the callout's titlebar shows `#n / LAST_FRAME`. */
+const STEP_FRAME: Partial<Record<TutorialStep, number>> = {
+  intro: 0,
+  question: 1,
+  timeout: 1,
+  reveal: 2,
+  bugs: 3,
+  depth: 4,
+  same: 5,
+  midnight: 6,
+  ready: 7,
+};
+const LAST_FRAME = 7;
+
+/** The spotlight's corner brackets jump to a new target in this many stepped frames (docs/gameplay-ui.md). */
+const CORNER_FRAMES = 4;
+const CORNER_FRAME_MS = 45;
+/** A callout line types in within this long, however long it is. */
+const TYPE_TOTAL_MS = 300;
+const TYPE_TICK_MS = 16;
+
+interface Box {
+  left: number;
+  top: number;
+  width: number;
+  height: number;
+}
+
+/** The world cursor's frame on screen (CSS px): centred, CURSOR_FRAC down; where the spotlight's corners start from. */
+function cursorBox(): Box {
+  const w = toCss(window.innerWidth);
+  const h = toCss(window.innerHeight);
+  return { left: Math.round(w / 2 - 30), top: Math.round(h * CURSOR_FRAC - 34), width: 60, height: 68 };
+}
+
+/** Four corner brackets, the cursor's own (`.tut-corners i`), coloured by `--c`. */
+function makeCorners(): HTMLElement {
+  const el = document.createElement('div');
+  el.className = 'tut-corners';
+  el.setAttribute('aria-hidden', 'true');
+  el.hidden = true;
+  for (let i = 0; i < 4; i++) el.append(document.createElement('i'));
+  return el;
+}
+
+function placeBox(el: HTMLElement, b: Box) {
+  el.style.left = `${Math.round(b.left)}px`;
+  el.style.top = `${Math.round(b.top)}px`;
+  el.style.width = `${Math.round(b.width)}px`;
+  el.style.height = `${Math.round(b.height)}px`;
+}
+
+function lerpBox(a: Box, b: Box, k: number): Box {
+  return {
+    left: a.left + (b.left - a.left) * k,
+    top: a.top + (b.top - a.top) * k,
+    width: a.width + (b.width - a.width) * k,
+    height: a.height + (b.height - a.height) * k,
+  };
 }
 
 let cachedSetPromise: Promise<AnswerSet> | undefined;
@@ -104,12 +157,11 @@ export interface TutorialHost {
 interface TutorialAnswer {
   entry: CategoryEntry;
   frames: number;
-  visualDepth: number;
 }
 
 /**
- * Reusable standalone tutorial message box: consistent width, centered enlarged text, no window controls,
- * keeping alignment and presentation identical across every tutorial beat.
+ * The tutorial's message box, in Debugger Chrome (docs/ui-style.md §1): a titlebar naming the tutorial and the beat
+ * as a backtrace frame (`#2 / 7`), with the skip key at its right end, over one centred line.
  */
 function createMessageBox(opts: {
   tag: 'div' | 'section';
@@ -118,20 +170,30 @@ function createMessageBox(opts: {
   ariaLabel?: string;
   live?: boolean;
   button?: { dataEl: string; extraClass: string; onClick: () => void };
-}): { el: HTMLElement; textEl: HTMLElement; btn?: HTMLButtonElement } {
+}): { el: HTMLElement; barEl: HTMLElement; frameEl: HTMLElement; textEl: HTMLElement; btn?: HTMLButtonElement } {
   const el = document.createElement(opts.tag);
   el.className = `tut-term panel ${opts.extraClass}`;
   el.dataset.el = opts.dataEl;
   el.hidden = true;
   if (opts.ariaLabel) el.setAttribute('aria-label', opts.ariaLabel);
-  if (opts.live) {
-    el.setAttribute('role', 'status');
-    el.setAttribute('aria-live', 'polite');
-  }
+
+  const barEl = document.createElement('div');
+  barEl.className = 'tut-bar';
+  const name = document.createElement('span');
+  name.className = 'tut-bar-name';
+  name.textContent = text('title.tutorial.heading');
+  const frameEl = document.createElement('span');
+  frameEl.className = 'tut-bar-frame';
+  name.append(frameEl);
+  barEl.append(name);
 
   const textEl = document.createElement('div');
   textEl.className = 'tut-term-msg';
-  el.append(textEl);
+  if (opts.live) {
+    textEl.setAttribute('role', 'status');
+    textEl.setAttribute('aria-live', 'polite');
+  }
+  el.append(barEl, textEl);
 
   let btn: HTMLButtonElement | undefined;
   if (opts.button) {
@@ -142,7 +204,7 @@ function createMessageBox(opts: {
     btn.addEventListener('click', opts.button.onClick);
     el.append(btn);
   }
-  return { el, textEl, btn };
+  return { el, barEl, frameEl, textEl, btn };
 }
 
 /**
@@ -151,12 +213,16 @@ function createMessageBox(opts: {
  * 1. Presents the real "Name a programming language" prompt, dimming the outer screen and highlighting the console.
  *    Timing out dims the outer screen, highlights the timeout message in the same spot + "Okay", then visibly types
  *    APL into the prompt and zooms down.
- * 2. Dives visually deeper than normal and shows the real tier Reveal, outlining the tier name (in its tier color,
- *    matched to "rarer") and exact frame count (in amber, matched to "stack frames") + NEXT button.
- * 3. Morphs/expands the highlight into the 7-tier bug ladder: the box appears, tiers pop in one after another, and
- *    the player's just-answered tier highlights in sync + NEXT.
- * 4. On NEXT, flies the newly crossed layers into the RHS stack while morphing the highlight onto the depth counter
- *    (amber, matched to "stack frames") and RHS layer stack (cyan, matched to "deeper in the machine") + NEXT.
+ * 2. Dives to the answer's real depth (its frames, as in the game) and shows the real tier Reveal, bracketing the
+ *    tier name (in its tier colour, matched to "rarer") and exact frame count (amber, matched to "stack frames") + NEXT.
+ * 3. Jumps the brackets onto the 7-tier bug ladder: the box appears, tiers pop in one after another, and the
+ *    player's just-answered tier is bracketed in its colour + NEXT.
+ * 4. On NEXT, flies the reached layers into the RHS stack, the next layer below shown greyed out, and brackets the
+ *    stack + NEXT.
+ *
+ * The spotlight is the cursor's own corner brackets: they leave the cursor (or the last target) and jump to the next
+ * target in CORNER_FRAMES stepped frames, with one frame of colour split on landing, then follow it while the beat
+ * lasts. Callout lines type in. Under reduced motion both happen at once.
  * 5. Opens a shrunken End Card (soft outer dim + morphed highlight, no Share/stats/links) + "Everyone gets the same stack and questions." + NEXT.
  * 6. Shows "Unwind the next one at midnight." + NEXT.
  * 7. Shows "Ready to play?" + "Unwind today’s stack" (or "Back to nullion" when today is already done).
@@ -170,20 +236,28 @@ export class Tutorial {
   private rejectedCount = 0;
   private pendingCorrection: CategoryEntry | undefined;
   private typeTimer = 0;
-  private focusRingTimer = 0;
   private tierTimers: number[] = [];
-  private lastRingRect: { left: number; top: number; width: number; height: number } | undefined;
+  /** Corner-bracket sets (one per spotlit target), their targets, and where each set last landed. */
+  private corners: HTMLElement[] = [];
+  private spotItems: { el: HTMLElement; color?: string }[] = [];
+  private cornerBoxes: Box[] = [];
+  private cornerTimer = 0;
+  private cornerMoving = false;
+  private lineTimer = 0;
   private launchedFromTitle = false;
   private savedDepth = 0;
   private savedScroll = false;
 
   private readonly dimEl: HTMLElement;
-  private readonly focusRingEl: HTMLElement;
   private readonly skipBtn: HTMLButtonElement;
   private readonly introEl: HTMLElement;
+  private readonly introBarEl: HTMLElement;
+  private readonly introFrameEl: HTMLElement;
   private readonly introTextEl: HTMLElement;
   private readonly introBtn: HTMLButtonElement;
   private readonly calloutEl: HTMLElement;
+  private readonly calloutBarEl: HTMLElement;
+  private readonly calloutFrameEl: HTMLElement;
   private readonly calloutTextEl: HTMLElement;
   private readonly tiersCardEl: HTMLElement;
   private readonly tiersListEl: HTMLElement;
@@ -193,26 +267,19 @@ export class Tutorial {
   constructor(private readonly host: TutorialHost) {
     const root = host.root;
 
-    // Soft/medium outer screen dim backdrop for spotlight steps.
+    // Soft/medium outer screen dim for spotlight steps: an ordered dither of black pixels, like the reveal's.
     this.dimEl = document.createElement('div');
     this.dimEl.className = 'tut-dim';
     this.dimEl.dataset.el = 'tutDim';
     this.dimEl.hidden = true;
 
-    // Highlight rectangle: shrinks from full viewport on first focus, then morphs smoothly between targets.
-    this.focusRingEl = document.createElement('div');
-    this.focusRingEl.className = 'tut-focus-ring';
-    this.focusRingEl.dataset.el = 'tutFocusRing';
-    this.focusRingEl.setAttribute('aria-hidden', 'true');
-    this.focusRingEl.hidden = true;
-
-    // Escape hatch: small quiet gray button centered at the bottom below the primary CTA / console.
+    // Escape hatch: a quiet key at the right end of whichever message box's titlebar is up.
     this.skipBtn = document.createElement('button');
     this.skipBtn.type = 'button';
-    this.skipBtn.className = 'tut-skip';
+    this.skipBtn.className = 'ui-key ui-key--quiet tut-skip';
     this.skipBtn.dataset.el = 'tutSkip';
     this.skipBtn.hidden = true;
-    this.skipBtn.textContent = `${text('title.tutorial.skip')} (Esc)`;
+    this.skipBtn.textContent = skipLabel();
     this.skipBtn.addEventListener('click', () => this.exit(false));
 
     // Step 0: Standalone intro box.
@@ -224,6 +291,8 @@ export class Tutorial {
       button: { dataEl: 'tutStart', extraClass: 'title-start tut-box-btn', onClick: () => this.enterQuestion() },
     });
     this.introEl = intro.el;
+    this.introBarEl = intro.barEl;
+    this.introFrameEl = intro.frameEl;
     this.introTextEl = intro.textEl;
     this.introBtn = intro.btn!;
     this.introBtn.innerHTML = `<span></span><span class="title-arrow" aria-hidden="true">▾</span>`;
@@ -237,6 +306,8 @@ export class Tutorial {
       live: true,
     });
     this.calloutEl = callout.el;
+    this.calloutBarEl = callout.barEl;
+    this.calloutFrameEl = callout.frameEl;
     this.calloutTextEl = callout.textEl;
 
     // Step 3: Illuminated 7-tier bug ladder card.
@@ -264,10 +335,9 @@ export class Tutorial {
     this.nextDockBtn.addEventListener('click', () => this.advance());
     this.nextDockEl.append(this.nextDockBtn);
 
+    this.calloutBarEl.append(this.skipBtn);
     root.append(
       this.dimEl,
-      this.focusRingEl,
-      this.skipBtn,
       this.introEl,
       this.tiersCardEl,
       this.calloutEl,
@@ -299,9 +369,8 @@ export class Tutorial {
     if (!this.answer) return 0;
     if (this.step === 'diving') {
       const scene = this.host.scene();
-      if (!scene || this.answer.visualDepth <= 0) return this.answer.frames;
-      const frac = Math.max(0, Math.min(1, scene.displayDepth / this.answer.visualDepth));
-      return Math.round(frac * this.answer.frames);
+      if (!scene) return this.answer.frames;
+      return Math.round(Math.max(0, Math.min(this.answer.frames, scene.displayDepth)));
     }
     return this.answer.frames;
   }
@@ -322,7 +391,7 @@ export class Tutorial {
     this.step = 'loading';
     this.host.onStart();
     this.host.root.classList.add('in-tutorial');
-    this.skipBtn.textContent = `${text('title.tutorial.skip')} (Esc)`;
+    this.skipBtn.textContent = skipLabel();
     this.skipBtn.hidden = false;
 
     // Zip camera straight back to the top (depth 0).
@@ -422,6 +491,7 @@ export class Tutorial {
   /** Per-frame tick from Hud.update(). Drives the 25s question timer and auto-save timeout. */
   update(now: number) {
     if (!this.isActive) return;
+    this.followTargets();
     if (this.step === 'question') {
       const elapsed = Math.max(0, now - this.questionStart);
       const left = Math.max(0, 1 - elapsed / ANSWER_MS);
@@ -462,6 +532,7 @@ export class Tutorial {
   exit(startLive: boolean) {
     if (!this.isActive) return;
     clearTimeout(this.typeTimer);
+    clearTimeout(this.lineTimer);
     this.clearTierTimers();
     this.step = 'idle';
     this.answer = undefined;
@@ -476,6 +547,7 @@ export class Tutorial {
     this.calloutEl.classList.remove('above-console');
     this.tiersCardEl.hidden = true;
     this.nextDockEl.hidden = true;
+    this.host.layerStack.setNextGhost(false);
     this.host.consoleEl.classList.remove('is-tut-typing');
     this.host.root.classList.remove('in-tutorial', 'tut-step-intro', 'tut-step-endcard', 'tut-has-dock');
 
@@ -507,7 +579,9 @@ export class Tutorial {
   private enterIntro() {
     this.step = 'intro';
     this.host.root.classList.add('tut-step-intro');
-    this.introTextEl.textContent = text('title.rule.prompts', { prompts: PROMPTS_PER_DAY, seconds: ANSWER_MS / 1000 });
+    this.introBarEl.append(this.skipBtn);
+    this.introFrameEl.textContent = frameLabel('intro');
+    this.typeLine(this.introTextEl, text('title.rule.prompts', { prompts: PROMPTS_PER_DAY, seconds: ANSWER_MS / 1000 }));
     this.introEl.hidden = false;
     replay(this.introEl, 'settle-in');
     this.introBtn.focus({ preventScroll: true });
@@ -518,6 +592,7 @@ export class Tutorial {
     this.step = 'question';
     this.host.root.classList.remove('tut-step-intro');
     this.introEl.hidden = true;
+    this.calloutBarEl.append(this.skipBtn);
     sound.unlock();
     sound.diveStart();
     this.host.scene()?.introDive();
@@ -614,9 +689,9 @@ export class Tutorial {
   }
 
   private lockAndDive(entry: CategoryEntry) {
+    // The dive goes exactly as deep as the game would take this answer, so the depth step teaches the real map.
     const frames = TIERS[entry.tier].frames;
-    const visualDepth = tutorialVisualDepth(frames);
-    this.answer = { entry, frames, visualDepth };
+    this.answer = { entry, frames };
     this.step = 'diving';
     this.clearSpotlights();
     this.setDim('none');
@@ -628,7 +703,7 @@ export class Tutorial {
 
     const scene = this.host.scene();
     if (scene) {
-      scene.diveTo(visualDepth, entry.tier, frames, true, () => {
+      scene.diveTo(frames, entry.tier, frames, true, () => {
         if (this.step === 'diving') this.enterReveal();
       });
     } else {
@@ -653,7 +728,7 @@ export class Tutorial {
     );
 
     const tierColor = TIER_COLOR[entry.tier];
-    const framesColor = 'var(--ink)';
+    const framesColor = 'var(--signal)';
     const allFrames = TIER_IDS.map((id) => TIERS[id].frames);
     this.showCallout(text('title.rule.frames', { min: Math.min(...allFrames), max: Math.max(...allFrames) }), {
       highlights: [
@@ -662,7 +737,7 @@ export class Tutorial {
       ],
     });
 
-    // Outline the tier name (matching "rarer") and exact frame count (matching "stack frames" in its own --ink color).
+    // Bracket the tier name (matching "rarer") and exact frame count (matching "stack frames", amber like the frame chip).
     const rvName = this.host.root.querySelector<HTMLElement>('[data-el="rvName"]');
     const rvFrames = this.host.root.querySelector<HTMLElement>('[data-el="rvFrames"]');
     const targets: { el: HTMLElement; color?: string }[] = [];
@@ -684,6 +759,7 @@ export class Tutorial {
     const still = reducedMotion();
     this.tiersListEl.replaceChildren();
     let ownRow: HTMLLIElement | undefined;
+    let ownIcon: HTMLImageElement | undefined;
     let ownPopDelay = 0;
     TIER_IDS.forEach((id, idx) => {
       const t = TIERS[id];
@@ -708,18 +784,26 @@ export class Tutorial {
       const icon = tierIcon(t.id);
       playOnHover(li, icon);
       li.append(icon, name, right);
+      if (id === ownTier) {
+        ownIcon = icon;
+        const corners = makeCorners();
+        corners.hidden = false;
+        li.append(corners);
+      }
       this.tiersListEl.append(li);
     });
 
     // Fade in without touching transform: translateY(-50%) so getBoundingClientRect() is exact immediately.
     this.tiersCardEl.hidden = false;
     replay(this.tiersCardEl, 'tut-fade-in');
-    if (!still && ownRow) {
+    if (!still && ownRow && ownIcon) {
       const target = ownRow;
+      const icon = ownIcon;
       this.tierTimers.push(
         window.setTimeout(() => {
           if (this.step !== 'bugs') return;
           target.classList.add('is-own-lit');
+          playTierIcon(icon);
         }, ownPopDelay + 120),
       );
     }
@@ -736,12 +820,16 @@ export class Tutorial {
     this.setDim('medium');
     this.host.layerStack.setVisible(true);
 
-    // Fly the newly crossed layers into the RHS stack right now upon hitting NEXT, synced with the morphed spotlight.
-    this.host.layerStack.sync(this.answer.visualDepth, 'daily', {
+    // Fly the reached layers into the RHS stack right now upon hitting NEXT, and show the next one down greyed out:
+    // the answer's real depth, so a +1 answer stays in Application and the line still has somewhere to point.
+    // No auto tooltip: the callout is the explanation, and on a phone the tooltip covers the spine.
+    this.host.layerStack.sync(this.answer.frames, 'daily', {
       animate: true,
       reduced: reducedMotion(),
       forceAnimate: true,
+      noTip: true,
     });
+    this.host.layerStack.setNextGhost(true);
     this.setSpotlights(this.host.layerStack.el);
     this.showCallout(text('title.rule.depth'));
     this.showNextDock(`${text('title.tutorial.next')} ▾`);
@@ -752,10 +840,11 @@ export class Tutorial {
     this.step = 'same';
     this.host.root.classList.add('tut-step-endcard');
 
-    const { entry, frames, visualDepth } = this.answer;
+    const { entry, frames } = this.answer;
     const q = this.set.questions[0]!;
     const rows = [{ kind: 'answer' as const, question: q.id, prompt: q.prompt, tier: entry.tier, name: entry.name, pushed: frames }];
-    this.host.card.show(rows, frames, 0, { tutorial: true, stackDepth: visualDepth, answerSet: this.set });
+    this.host.layerStack.setNextGhost(false);
+    this.host.card.show(rows, frames, 0, { tutorial: true, stackDepth: frames, answerSet: this.set });
     this.setDim('soft');
     this.setSpotlights(this.host.consoleEl);
     this.showCallout(text('title.rule.same'));
@@ -774,11 +863,13 @@ export class Tutorial {
     this.step = 'ready';
     this.clearSpotlights();
     this.setDim('none');
+    // From the title the primary starts today's stack, so the skip key is the other way out; anywhere else both
+    // would just leave, so only the primary stays.
+    const startsDay = this.launchedFromTitle && this.host.isTitleReady();
     this.skipBtn.textContent = text('title.tutorial.return');
+    this.skipBtn.hidden = !startsDay;
     this.showCallout(text('title.tutorial.ready'));
-    const finalLabel =
-      this.launchedFromTitle && this.host.isTitleReady() ? `${text('title.tutorial.play')} ▾` : text('title.tutorial.done');
-    this.showNextDock(finalLabel);
+    this.showNextDock(startsDay ? `${text('title.tutorial.play')} ▾` : text('title.tutorial.done'));
   }
 
   private setDim(level: 'none' | 'soft' | 'medium') {
@@ -788,16 +879,59 @@ export class Tutorial {
 
   private showCallout(line: string, opts?: { aboveConsole?: boolean; highlights?: CalloutHighlight[] }) {
     this.calloutEl.classList.toggle('above-console', Boolean(opts?.aboveConsole));
-    this.renderCalloutText(line, opts?.highlights);
+    this.calloutFrameEl.textContent = frameLabel(this.step);
+    this.typeLine(this.calloutTextEl, line, opts?.highlights);
     this.calloutEl.hidden = false;
     replay(this.calloutEl, 'settle-in');
   }
 
-  private renderCalloutText(line: string, highlights?: CalloutHighlight[]) {
-    if (!highlights?.length) {
-      setSqText(this.calloutTextEl, line);
-      return;
-    }
+  /**
+   * Put `line` into `el` one span per character and type it in: the whole line takes TYPE_TOTAL_MS at most, the
+   * next character carries the amber block caret, and untyped characters keep their place (transparent), so the box
+   * never resizes. The text is all there from the start for screen readers and tests. Reduced motion: at once.
+   */
+  private typeLine(el: HTMLElement, line: string, highlights?: CalloutHighlight[]) {
+    clearTimeout(this.lineTimer);
+    const chars: HTMLElement[] = [];
+    const spell = (s: string): HTMLElement[] =>
+      [...s].map((ch) => {
+        const c = document.createElement('span');
+        c.className = 'tut-ch';
+        c.textContent = ch;
+        chars.push(c);
+        return c;
+      });
+    const nodes = this.calloutNodes(line, highlights).map((n) => {
+      if (typeof n === 'string') return spell(n);
+      n.replaceChildren(...spell(n.textContent ?? ''));
+      return [n];
+    });
+    el.replaceChildren(...nodes.flat());
+    if (reducedMotion() || chars.length === 0) return;
+
+    el.classList.add('is-typing');
+    for (const c of chars) c.classList.add('pend');
+    chars[0]!.classList.add('caret');
+    const ticks = Math.max(1, Math.ceil(TYPE_TOTAL_MS / TYPE_TICK_MS));
+    const perTick = Math.max(1, Math.ceil(chars.length / ticks));
+    let shown = 0;
+    const tick = () => {
+      chars[shown]?.classList.remove('caret');
+      const until = Math.min(chars.length, shown + perTick);
+      for (; shown < until; shown++) chars[shown]!.classList.remove('pend');
+      if (shown < chars.length) {
+        chars[shown]!.classList.add('caret');
+        this.lineTimer = window.setTimeout(tick, TYPE_TICK_MS);
+      } else {
+        el.classList.remove('is-typing');
+      }
+    };
+    this.lineTimer = window.setTimeout(tick, TYPE_TICK_MS);
+  }
+
+  /** The line as text runs and `<mark>`s for its highlighted phrases (each mark carries its colour in `--hl-c`). */
+  private calloutNodes(line: string, highlights?: CalloutHighlight[]): (string | HTMLElement)[] {
+    if (!highlights?.length) return [line];
     const lower = line.toLowerCase();
     const spans: { start: number; end: number; color: string }[] = [];
     for (const h of highlights) {
@@ -805,7 +939,7 @@ export class Tutorial {
       if (idx >= 0) spans.push({ start: idx, end: idx + h.phrase.length, color: h.color });
     }
     spans.sort((a, b) => a.start - b.start);
-    const nodes: (string | Node)[] = [];
+    const nodes: (string | HTMLElement)[] = [];
     let pos = 0;
     for (const s of spans) {
       if (s.start < pos) continue;
@@ -818,7 +952,7 @@ export class Tutorial {
       pos = s.end;
     }
     if (pos < line.length) nodes.push(line.slice(pos));
-    this.calloutTextEl.replaceChildren(...nodes);
+    return nodes;
   }
 
   private showNextDock(label: string) {
@@ -833,15 +967,9 @@ export class Tutorial {
   }
 
   private setSpotlightsColored(items: { el: HTMLElement; color?: string }[]) {
-    for (const el of this.host.root.querySelectorAll<HTMLElement>('.tut-spot')) {
-      el.classList.remove('tut-spot');
-      el.style.removeProperty('--spot-c');
-    }
-    for (const { el, color } of items) {
-      el.classList.add('tut-spot');
-      if (color) el.style.setProperty('--spot-c', color);
-    }
-    this.shrinkFocusRing(items.map((i) => i.el));
+    for (const el of this.host.root.querySelectorAll<HTMLElement>('.tut-spot')) el.classList.remove('tut-spot');
+    for (const { el } of items) el.classList.add('tut-spot');
+    this.jumpCorners(items);
   }
 
   private clearTierTimers() {
@@ -849,82 +977,97 @@ export class Tutorial {
     this.tierTimers.length = 0;
   }
 
+  /** Where a spotlit element's brackets sit (CSS px, padded), or undefined while it has no box. */
+  private targetBox(el: HTMLElement): Box | undefined {
+    const r = el.getBoundingClientRect();
+    if (r.width <= 0 || r.height <= 0) return undefined;
+    const pad = 6;
+    return {
+      left: toCss(r.left) - pad,
+      top: toCss(r.top) - pad,
+      width: toCss(r.width) + pad * 2,
+      height: toCss(r.height) + pad * 2,
+    };
+  }
+
   /**
-   * Animate the highlight rectangle onto `els`: if no rectangle is active yet, start encapsulating the whole
-   * viewport and rapidly shrink onto the target; if one already exists, smoothly morph from its previous rect.
+   * Send one set of corner brackets to each item: from where that set last landed (or from the cursor, when the
+   * spotlight is fresh) in CORNER_FRAMES stepped jumps, then one frame of colour split. Reduced motion: in place.
    */
-  private shrinkFocusRing(els: HTMLElement[]) {
-    clearTimeout(this.focusRingTimer);
-    const ring = this.focusRingEl;
-    if (reducedMotion() || !els.length) {
-      ring.hidden = true;
-      this.lastRingRect = undefined;
+  private jumpCorners(items: { el: HTMLElement; color?: string }[]) {
+    clearTimeout(this.cornerTimer);
+    this.spotItems = items;
+    while (this.corners.length < items.length) {
+      const c = makeCorners();
+      this.host.root.append(c);
+      this.corners.push(c);
+    }
+    const to = items.map((i) => this.targetBox(i.el));
+    const from = items.map((_, k) => this.cornerBoxes[k] ?? this.cornerBoxes[0] ?? cursorBox());
+    this.corners.forEach((c, k) => {
+      c.hidden = k >= items.length || !to[k];
+      if (k < items.length) c.style.setProperty('--c', items[k]!.color ?? 'var(--signal)');
+    });
+    const land = () => {
+      this.cornerMoving = false;
+      to.forEach((b, k) => {
+        if (!b) return;
+        placeBox(this.corners[k]!, b);
+        if (!reducedMotion()) replay(this.corners[k]!, 'tut-land');
+      });
+    };
+    this.cornerBoxes = to.map((b, k) => b ?? from[k]!);
+    if (reducedMotion()) {
+      land();
       return;
     }
+    this.cornerMoving = true;
+    let f = 0;
+    const step = () => {
+      f++;
+      if (f >= CORNER_FRAMES) {
+        land();
+        return;
+      }
+      to.forEach((b, k) => b && placeBox(this.corners[k]!, lerpBox(from[k]!, b, f / CORNER_FRAMES)));
+      this.cornerTimer = window.setTimeout(step, CORNER_FRAME_MS);
+    };
+    to.forEach((b, k) => b && placeBox(this.corners[k]!, from[k]!));
+    this.cornerTimer = window.setTimeout(step, CORNER_FRAME_MS);
+  }
 
-    const rects = els
-      .map((el) => el.getBoundingClientRect())
-      .filter((r) => r.width > 0 && r.height > 0);
-    if (!rects.length) return;
-
-    const pad = 6;
-    const left = Math.round(toCss(Math.min(...rects.map((r) => r.left))) - pad);
-    const top = Math.round(toCss(Math.min(...rects.map((r) => r.top))) - pad);
-    const width = Math.round(Math.max(16, toCss(Math.max(...rects.map((r) => r.right))) + pad - left));
-    const height = Math.round(Math.max(16, toCss(Math.max(...rects.map((r) => r.bottom))) + pad - top));
-    const nextRect = { left, top, width, height };
-
-    const prev = this.lastRingRect;
-    this.lastRingRect = nextRect;
-
-    ring.classList.remove('is-shrinking', 'is-settled');
-    if (prev) {
-      // Morph directly from the previous highlighted rectangle.
-      Object.assign(ring.style, {
-        left: `${prev.left}px`,
-        top: `${prev.top}px`,
-        width: `${prev.width}px`,
-        height: `${prev.height}px`,
-      });
-    } else {
-      // First highlight: start encapsulating the entire viewport.
-      const vw = toCss(window.innerWidth || 1280);
-      const vh = toCss(window.innerHeight || 800);
-      Object.assign(ring.style, {
-        left: '0px',
-        top: '0px',
-        width: `${vw}px`,
-        height: `${vh}px`,
-      });
-    }
-    ring.hidden = false;
-    void ring.offsetWidth;
-
-    ring.classList.add('is-shrinking');
-    Object.assign(ring.style, {
-      left: `${nextRect.left}px`,
-      top: `${nextRect.top}px`,
-      width: `${nextRect.width}px`,
-      height: `${nextRect.height}px`,
+  /** Per frame: keep landed brackets on their targets as those move (a reveal settling, a resize, the stack growing). */
+  private followTargets() {
+    if (this.cornerMoving) return;
+    this.spotItems.forEach((item, k) => {
+      const b = this.targetBox(item.el);
+      const c = this.corners[k]!;
+      c.hidden = !b;
+      if (!b) return;
+      this.cornerBoxes[k] = b;
+      placeBox(c, b);
     });
-
-    this.focusRingTimer = window.setTimeout(() => {
-      ring.classList.add('is-settled');
-      this.focusRingTimer = window.setTimeout(() => {
-        ring.hidden = true;
-        ring.classList.remove('is-shrinking', 'is-settled');
-      }, 220);
-    }, 380);
   }
 
   private clearSpotlights() {
-    clearTimeout(this.focusRingTimer);
-    this.lastRingRect = undefined;
-    this.focusRingEl.hidden = true;
-    this.focusRingEl.classList.remove('is-shrinking', 'is-settled');
-    for (const el of this.host.root.querySelectorAll<HTMLElement>('.tut-spot')) {
-      el.classList.remove('tut-spot');
-      el.style.removeProperty('--spot-c');
-    }
+    clearTimeout(this.cornerTimer);
+    this.cornerMoving = false;
+    this.spotItems = [];
+    this.cornerBoxes = [];
+    for (const c of this.corners) c.hidden = true;
+    for (const el of this.host.root.querySelectorAll<HTMLElement>('.tut-spot')) el.classList.remove('tut-spot');
   }
 }
+
+/** The skip key's label: the Esc hint only where there is a keyboard to press it on. */
+function skipLabel(): string {
+  const skip = text('title.tutorial.skip');
+  return window.matchMedia('(pointer: fine)').matches ? `${skip} (Esc)` : skip;
+}
+
+/** The titlebar's frame number for a beat, e.g. `#2 / 7`. */
+function frameLabel(step: TutorialStep): string {
+  const n = STEP_FRAME[step];
+  return n === undefined ? '' : `#${n} / ${LAST_FRAME}`;
+}
+
