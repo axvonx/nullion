@@ -7,6 +7,8 @@ dev log: player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.18.0-alpha — 2026-12-08
+
 - **Rarity in the stack:** the reveal's 7 tiny pips are gone. When an answer is accepted, a tier gauge opens under the right-hand layer stack (each tier's icon and name, top to bottom), a cursor-cornered box follows the dive down it in step with the cursor, and the answer's tier lights as the reveal pops; on Unwind it closes as the new layers fly in.
 - **Words in another order are a correction:** "prime fibonacci" now offers Fibonacci primes, when the words are one answer's and no other's; and a plural answer of two or more words accepts its singular ("Wieferich prime"), which the known-name check had been rejecting.
 
