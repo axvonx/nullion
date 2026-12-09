@@ -257,7 +257,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 - VTech CreatiVision (auto)
 - VTech Socrates (auto)
 - V.Flash (auto)
-- Watara Supervision | Supervision (auto)
+- Watara Supervision (auto)
 - Wonder Wizard (auto)
 - Xavix (auto)
 - ZX Spectrum Vega | ZX Spectrum Vega+ (auto)

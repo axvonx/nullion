@@ -3243,12 +3243,18 @@ id: ode · domain: test · status: approved
 - Lobatto IIIB (auto)
 - quick sort engine (auto)
 - Cannon.js (auto)
+- ASP.NET Web Matrix (auto)
+- Bézier Workstation (auto)
+- Quokkas (auto)
+- Microsoft WebMatrix (auto)
+- Watara Bezier (auto)
 
 ## Bit Flip
 - Flip
 
 ## Inbox
 - Verner (suggested: race)
+- Zebras (suggested: race)
 """
 
     def drop(self, alias: str, name: str, by: dict | None = None) -> str | None:
@@ -3263,10 +3269,56 @@ id: ode · domain: test · status: approved
         self.assertIn("a part of another name too", self.drop("Lobatto", "Lobatto IIIA"))
 
     def test_an_inbox_key_is_dropped(self):
-        self.assertIn("Inbox", self.drop("Verner", "Graham scan"))
+        self.assertEqual(self.drop("Verner", "Graham scan"), "an Inbox line's key (Verner)")
 
     def test_the_prompts_noun_and_generic_tails_are_dropped(self):
-        self.assertIn("generic", self.drop("engine", "quick sort engine"))
+        self.assertEqual(self.drop("engine", "quick sort engine"), "the prompt's noun or a generic tail")
+
+    def test_the_prompts_own_noun_is_dropped(self):
+        self.assertEqual(self.drop("solver", "Graham scan"), "the prompt's noun or a generic tail")
+
+    def test_an_alias_holding_another_answers_name_is_dropped(self):
+        self.assertEqual(self.drop("Flip Rosenbrock", "Graham scan"), "holds another answer's name (Flip)")
+
+    def test_a_plural_of_the_answers_own_key_is_already_a_key(self):
+        self.assertEqual(self.drop("Graham scans", "Graham scan"), "already a key of the answer")
+
+    def test_under_three_characters_is_dropped(self):
+        self.assertEqual(self.drop("IV", "Lobatto IIIA"), "shorter than 3 characters")
+
+    def test_an_alias_that_is_several_words_of_another_name_run_together_is_dropped(self):
+        # Review of 787dd541: "WebMatrix" for Microsoft WebMatrix went past "ASP.NET Web Matrix" (raw tokens differ),
+        # and the game then scored "Web Matrix" as Microsoft's.
+        self.assertEqual(self.drop("WebMatrix", "Microsoft WebMatrix"),
+                         "a part of another name too (ASP.NET Web Matrix): it could mean that one")
+
+    def test_an_accented_spelling_of_another_names_word_is_dropped(self):
+        self.assertEqual(self.drop("Bezier", "Watara Bezier"),
+                         "a part of another name too (Bézier Workstation): it could mean that one")
+
+    def test_a_singular_of_another_answers_key_is_dropped(self):
+        self.assertEqual(self.drop("Quokka", "Graham scan"), "a plural or singular of another answer's key (Quokkas)")
+
+    def test_a_singular_of_an_inbox_key_is_dropped(self):
+        self.assertEqual(self.drop("Zebra", "Graham scan"), "a plural or singular of an Inbox line's key (Zebras)")
+
+    def test_word_runs_join_and_normalize(self):
+        self.assertIn("webmatrix", SF.word_runs("ASP.NET Web Matrix"))
+        self.assertIn("bezier", SF.word_runs("Bézier Workstation"))
+        self.assertNotIn("aspnetmatrix", SF.word_runs("ASP.NET Web Matrix"))
+
+    def test_sibling_probes_are_other_names_runs_starting_like_an_alias(self):
+        b = BE.Bank(pathlib.Path("ode.md"), self.TEXT)
+        got = SF.sibling_probes(b, {"Microsoft WebMatrix": "WebMatrix"})
+        self.assertEqual(got["Web Matrix"], {"ASP.NET Web Matrix"})
+        self.assertNotIn("Lobatto", got)
+        # the answer getting the alias is not its own sibling: its own "WebMatrix" would read as stolen after the write
+        self.assertNotIn("WebMatrix", got)
+        self.assertNotIn("Microsoft WebMatrix", got)
+
+    def test_sibling_probes_catch_a_one_edit_capture_in_the_first_letters(self):
+        b = BE.Bank(pathlib.Path("ode.md"), self.TEXT)
+        self.assertIn("Quokkas", SF.sibling_probes(b, {"Graham scan": "Kuokkas"}))
 
     def test_a_proper_noun_that_is_also_a_dictionary_word_goes_on(self):
         self.assertIsNone(self.drop("Graham", "Graham scan"))
@@ -3279,7 +3331,11 @@ id: ode · domain: test · status: approved
         self.assertIn("several answers", self.drop("Graham", "Graham scan", by))
 
     def test_lowercase_words_keeps_only_lowercase_dictionary_entries(self):
-        common = SF.lowercase_words()
-        self.assertIn("cannon", common)
-        self.assertNotIn("Rosenbrock", common)
-        self.assertTrue(all(w.islower() for w in list(common)[:500]))
+        with tempfile.TemporaryDirectory() as td:  # a fixture word list: the host's dictionary is not the test's
+            f = pathlib.Path(td) / "words"
+            f.write_text("cannon\nRosenbrock\nGraham\nquick\n")
+            with mock.patch.object(SF.AP, "WORDS_FILE", f):
+                self.assertEqual(SF.lowercase_words(), {"cannon", "quick"})
+            with mock.patch.object(SF.AP, "WORDS_FILE", pathlib.Path(td) / "missing"):
+                with self.assertRaises(SystemExit):
+                    SF.lowercase_words()
