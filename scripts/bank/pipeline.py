@@ -1435,19 +1435,25 @@ def stage_merge(run: Run) -> None:
 
 # ---------------------------------------------------------------- stage: obvious
 
-def obvious_bounds(n_answers: int | None) -> tuple[int, int, int]:
+def obvious_bounds(n_answers: int | None, known: int = 0) -> tuple[int, int, int]:
     """(min, target, max) size of an obvious list. 15-60 (about 30) for a big category; a small one (28 consoles of
-    the 1990s) is held to about a third of its answers, or "obvious" swallows its whole tail, Bit Flip included."""
+    the 1990s) is held to about a third of its answers, or "obvious" swallows its whole tail, Bit Flip included.
+
+    `known` is how many answers the probe writer listed for the category. A thin bank (hardware-flaw: 5 answers, a
+    2-to-3 window) can have more obvious answers than its size allows, because the model knows the category better
+    than the bank does: the maximum is half of the larger of the two, so obvious stays at most half of what is known.
+    The minimum and the target stay the bank's (2026-12-09)."""
     if n_answers is None or n_answers >= 90:
         return 15, 30, 60
     # The floor is 2, not 5: a 9-answer draft (software-easter-egg) asked for "5 to 5" groups, a window a model
     # misses, and the recall stage crashed instead of measuring (2026-12-07).
     lo = max(2, min(15, n_answers // 4))
-    return lo, max(lo, n_answers // 3), max(lo + 1, n_answers // 2)
+    hi = min(60, max(lo + 1, max(n_answers, known) // 2))
+    return lo, max(lo, n_answers // 3), hi
 
 
-def check_obvious(d, n_answers: int | None = None) -> list[dict]:
-    lo, _, hi = obvious_bounds(n_answers)
+def check_obvious(d, n_answers: int | None = None, known: int = 0) -> list[dict]:
+    lo, _, hi = obvious_bounds(n_answers, known)
     if not isinstance(d, list) or not lo <= len(d) <= hi:
         raise ValueError(f"expected a JSON list of {lo} to {hi} answer groups")
     for g in d:
@@ -1708,7 +1714,7 @@ def check_memory(d, n_answers: int | None, need_obvious: bool) -> dict:
         raise ValueError("no sub-kind names a source: each needs at least one that lists its answers")
     check_probe(memory_probe(d), minimum=PROBE_MIN)  # size, aliases, duplicates
     if need_obvious:
-        check_obvious(memory_obvious(d), n_answers)
+        check_obvious(memory_obvious(d), n_answers, len(memory_probe(d)))
     return d
 
 
@@ -1738,7 +1744,11 @@ def stage_recall(run: Run) -> None:
         # Drafted under the bounds of the category's size THEN; it has grown since (an Inbox triage, a re-source),
         # so the drafting minimum no longer applies: an existing list must be non-empty and within today's maximum.
         ob = json.loads(obv.read_text())
-        hi = obvious_bounds(n_answers)[2]
+        # The window it was drafted under grew with the probe writer's answer count (obvious_bounds): the cached
+        # memory still says how many that was. Without it, only the bank's size counts.
+        cached = run.measure / "memory.json"
+        known = len(memory_probe(json.loads(cached.read_text()))) if cached.exists() else 0
+        hi = obvious_bounds(n_answers, known)[2]
         if not isinstance(ob, list) or not 1 <= len(ob) <= hi:
             raise PipelineError(f"{obv.relative_to(REPO)}: {len(ob) if isinstance(ob, list) else '?'} obvious answers; "
                                 f"an existing list needs 1 to {hi} for a category of {n_answers}")

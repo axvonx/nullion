@@ -2894,6 +2894,39 @@ class ObviousBoundsSmallCategory(unittest.TestCase):
             self.assertLess(lo, hi, n)
 
 
+class ObviousWindowFromProbe(unittest.TestCase):
+    """2026-12-09: hardware-flaw had 5 answers, so its obvious window was 2 to 3; the probe writer knew 40 flaws and
+    rated 8 of them obvious (Antennagate, Rowhammer, Deathstar...), and recall failed on the window every attempt. The
+    window's top grows with what the probe lists; the floor stays the bank's; obvious is still at most half."""
+
+    @staticmethod
+    def memory(n_answers, n_common):
+        answers = [{"name": f"a{i}", "depth": "npe" if i < n_common else "deep"} for i in range(n_answers)]
+        return {"subkinds": [{"name": "s", "answers": answers, "sources": [{"k": 1}]}]}
+
+    def test_small_bank_rich_probe_passes(self):
+        P.check_memory(self.memory(40, 8), 5, True)
+
+    def test_obvious_still_at_most_half_of_what_the_probe_knows(self):
+        with self.assertRaisesRegex(ValueError, "answer groups"):
+            P.check_memory(self.memory(40, 21), 5, True)
+
+    def test_floor_stays_the_banks(self):
+        self.assertEqual(P.obvious_bounds(5, known=40)[0], P.obvious_bounds(5)[0])
+
+    def test_big_bank_unchanged(self):
+        self.assertEqual(P.obvious_bounds(120, known=300), (15, 30, 60))
+        self.assertEqual(P.obvious_bounds(None, known=300), (15, 30, 60))
+
+    def test_known_never_shrinks_the_window(self):
+        for n in range(2, 120):
+            self.assertEqual(P.obvious_bounds(n, known=0), P.obvious_bounds(n))
+            lo, target, hi = P.obvious_bounds(n, known=n + 50)
+            self.assertLessEqual(lo, target)
+            self.assertLessEqual(target, hi)
+            self.assertLessEqual(hi, 60)
+
+
 class MissesJudgeSwitch(unittest.TestCase):
     """2026-12-07: the guess judge can run on Gemini (owner: Claude usage ran low); an unknown value fails loudly."""
 
