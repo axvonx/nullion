@@ -2897,7 +2897,7 @@ class ObviousBoundsSmallCategory(unittest.TestCase):
 class ObviousWindowFromProbe(unittest.TestCase):
     """2026-12-09: hardware-flaw had 5 answers, so its obvious window was 2 to 3; the probe writer knew 40 flaws and
     rated 8 of them obvious (Antennagate, Rowhammer, Deathstar...), and recall failed on the window every attempt. The
-    window's top grows with what the probe lists; the floor stays the bank's; obvious is still at most half."""
+    window's top grows to a quarter of what the probe lists; the floor stays the bank's."""
 
     @staticmethod
     def memory(n_answers, n_common):
@@ -2907,9 +2907,24 @@ class ObviousWindowFromProbe(unittest.TestCase):
     def test_small_bank_rich_probe_passes(self):
         P.check_memory(self.memory(40, 8), 5, True)
 
-    def test_obvious_still_at_most_half_of_what_the_probe_knows(self):
+    def test_obvious_at_most_a_quarter_of_what_the_probe_knows(self):
         with self.assertRaisesRegex(ValueError, "answer groups"):
-            P.check_memory(self.memory(40, 21), 5, True)
+            P.check_memory(self.memory(40, 11), 5, True)
+
+    def test_rerun_uses_the_recorded_window_not_the_cache(self):
+        # review, 2026-12-09: a 10-answer list drafted under known=48 (window 2-12) sits in a 15-answer bank on the
+        # rerun; with no record the window would be 2-7 and the rerun would fail on a list it accepted itself
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(P, "REPO", pathlib.Path(tmp)):
+            obv, win = pathlib.Path(tmp) / "obv.json", pathlib.Path(tmp) / "obv.window"
+            obv.write_text(json.dumps([{"name": f"a{i}"} for i in range(10)]))
+            with self.assertRaisesRegex(P.PipelineError, "1 to 7"):
+                P.check_existing_obvious(obv, win, 15)
+            win.write_text(json.dumps({"known": 48}))
+            P.check_existing_obvious(obv, win, 15)
+
+    def test_padding_does_not_widen_a_mid_sized_bank(self):
+        # review, 2026-12-09: 28 consoles, a reply of 9 obvious + 45 mid/deep must not allow 27 obvious
+        self.assertEqual(P.obvious_bounds(28, known=54), P.obvious_bounds(28))
 
     def test_floor_stays_the_banks(self):
         self.assertEqual(P.obvious_bounds(5, known=40)[0], P.obvious_bounds(5)[0])
