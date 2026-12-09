@@ -32,6 +32,9 @@ A named integrated circuit design or product line that puts a processor and most
 - Per-instance silicon and variants (a single die, a stepping, a binned part like "M1 with 7 GPU cores"): name the model or family.
 - Fictional or unannounced chips with no public docs, datasheet or paper.
 
+## Rulings
+- 2026-12-07 · the historical sense counts: a whole system on one die, so the Intel 5810 (CHM's first SoC) is in · by: owner (pin bank-free-queue item 6, GitHub #8)
+
 ## Examples
 - off-by-one: Snapdragon, Apple M1, Exynos, Raspberry Pi's BCM2835, ESP32
 - npe: Tegra, Kirin, OMAP, Zynq-7000, Allwinner A64, RK3399

@@ -27,6 +27,9 @@ A named computational or decisional problem, taken to be hard, that a cryptograp
 - Libraries, functions, and symbols (OpenSSL, libsodium, BN_mod_exp).
 - Mathematical objects that are not assumptions (elliptic curves, lattices, pairings, groups) and generic phrases with no name ("hard problem", "discrete log" as a bare concept).
 
+## Rulings
+- 2026-12-07 · complexity conjectures (ETH, UGC, P ≠ NP) stay out, and the prompt says so directly · by: owner (pin bank-free-queue item 3, GitHub #6)
+
 ## Examples
 - off-by-one: factoring, discrete logarithm, RSA problem, Diffie-Hellman problem, ECDLP
 - npe: decisional Diffie-Hellman (DDH), Learning With Errors (LWE), Short Integer Solution (SIS), syndrome decoding, Learning Parity with Noise (LPN)

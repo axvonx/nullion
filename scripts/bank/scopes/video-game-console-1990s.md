@@ -28,6 +28,9 @@ A home, handheld, or multimedia video game console first released (in any market
 - Emulators, companies and generic terms: MAME, Atari as a company, "16-bit console", "fifth generation".
 - Handheld LCD games (Game & Watch) and games themselves.
 
+## Rulings
+- 2026-12-08 · a console counts if it launched in some major market (Japan, North America, Europe) during the 1990s, so the Genesis/Mega Drive (Europe 1990) and Game Boy (Europe 1990) count · by: owner (pin bank-free-queue item 8)
+
 ## Examples
 - off-by-one: Super Nintendo, PlayStation, Nintendo 64, Dreamcast, Game Gear
 - npe: Atari Jaguar, 3DO, Neo Geo AES, Virtual Boy, Sega Saturn
