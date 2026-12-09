@@ -3339,3 +3339,31 @@ id: ode · domain: test · status: approved
             with mock.patch.object(SF.AP, "WORDS_FILE", pathlib.Path(td) / "missing"):
                 with self.assertRaises(SystemExit):
                     SF.lowercase_words()
+
+
+AL = load("align_for_tests", "scripts/bank/align.py")
+
+
+class AlignFormJudge(unittest.TestCase):
+    """align's form judge: Haiku may answer with a candidate's other name ("BC1" for DXT1 | BC1). That crashed the
+    step 3 recheck twice (texture-compression-format, elliptic-curve, 2026-12-09); it maps to the first name."""
+
+    def run_forms(self, reply):
+        entries = [["DXT1", "BC1", "S3TC DXT1"], ["BC4"]]
+        captured = {}
+
+        def fake(model, prompt, ok, log=None):
+            captured["out"] = ok(reply)
+            return captured["out"]
+        with mock.patch.object(AL.llm, "call", fake):
+            return AL.forms("Name a texture compression format", ["BC1 SRGB"], entries, pathlib.Path("/dev/null"))
+
+    def test_an_alias_of_a_candidate_maps_to_its_first_name(self):
+        self.assertEqual(self.run_forms({"BC1 SRGB": "BC1"}), {"BC1 SRGB": "DXT1"})
+
+    def test_a_name_of_no_candidate_is_still_refused(self):
+        with self.assertRaises(ValueError):
+            self.run_forms({"BC1 SRGB": "ETC2"})
+
+    def test_none_means_no_form(self):
+        self.assertEqual(self.run_forms({"BC1 SRGB": None}), {})

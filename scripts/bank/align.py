@@ -266,10 +266,16 @@ def forms(prompt: str, gaps: list[str], entries: list[list[str]], log: pathlib.P
     def ok(o):
         if not isinstance(o, dict) or set(o) != set(cands):
             raise ValueError(f"reply must map exactly these guesses: {sorted(cands)[:5]}")
+        out = {}
         for g, v in o.items():
-            if v is not None and v not in {n[0] for n in cands[g]}:
-                raise ValueError(f"{g!r}: {v!r} is not the first name of one of its candidates")
-        return {g: v for g, v in o.items() if v}
+            if not v:
+                continue
+            # Haiku sometimes answers with one of the candidate's other names ("BC1" for DXT1 | BC1): its first name
+            first = next((n[0] for n in cands[g] if v in n), None)
+            if first is None:
+                raise ValueError(f"{g!r}: {v!r} is not a name of one of its candidates")
+            out[g] = first
+        return out
     return llm.call("haiku", FORM.format(p=prompt, items=items), ok, log=log)
 
 
