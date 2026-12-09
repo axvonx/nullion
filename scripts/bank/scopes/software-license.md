@@ -1,5 +1,6 @@
 # Scope: Name a software license
 id: software-license · by: claude (draft: the owner may veto any line)
+subtitle: Published licenses, code or content; name a specific one, not a family or a company EULA
 
 A named license under which software is distributed, taken from the SPDX license list or an established published license. The license's full name or its SPDX identifier counts, but not a version pinned to a particular project or a clause or exception that only modifies another license. Each entry names one license family or one standalone license, so MIT and GPL-2.0 are separate answers.
 
@@ -31,3 +32,9 @@ A named license under which software is distributed, taken from the SPDX license
 - leak: EPL-2.0, OSL-3.0, Artistic-2.0, CDDL-1.0, Sleepycat
 - race: CECILL-2.1, Beerware, NPL-1.1, Watcom-1.0
 - heisenbug: Spencer-86, Crossword, Naumen, Fair, NTP
+
+## Rulings
+- 2026-12-09 · Creative Commons is a family, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- Creative Commons: family → redirect (not built yet; no guess spent)

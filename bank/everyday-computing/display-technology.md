@@ -30,7 +30,7 @@ id: display-technology · domain: everyday-computing · status: approved
 
 ## Memory leak
 - Autostereoscopic display | Autostereoscopy (auto)
-- Laser projection | Laser (auto)
+- Laser projection | Laser | laser projector (auto)
 - QD-LED (auto)
 - Holographic screen (auto)
 - Laser TV (auto)

@@ -770,5 +770,837 @@
  "A_0PP": {
   "score": 0.2,
   "confidence": 0.92
+ },
+ "NC^1": {
+  "score": 0.94,
+  "confidence": 0.78
+ },
+ "NP ∩ coNP": {
+  "score": 1.42,
+  "confidence": 0.67
+ },
+ "REG": {
+  "score": 1.26,
+  "confidence": 0.66
+ },
+ "RNC": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "Σ2P": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "CFL": {
+  "score": 1.81,
+  "confidence": 0.53
+ },
+ "CSL": {
+  "score": 1.48,
+  "confidence": 0.6
+ },
+ "DCFL": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "EQP": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "EXP/poly": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "FPT": {
+  "score": 1.41,
+  "confidence": 0.7
+ },
+ "NC^0": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "P^NP": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "PCP": {
+  "score": 1.04,
+  "confidence": 0.71
+ },
+ "PromiseBPP": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "PromiseBQP": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "QAC0": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "UL": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "XP": {
+  "score": 0.89,
+  "confidence": 0.69
+ },
+ "ZPP^NP": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "coCFL": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "coMIP": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "PQP": {
+  "score": 1.18,
+  "confidence": 0.4
+ },
+ "EXPH": {
+  "score": 0.97,
+  "confidence": 0.71
+ },
+ "⊕SAC^0": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "AvgE": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "DisNP": {
+  "score": 1.36,
+  "confidence": 0.31
+ },
+ "AC^0[2]": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "BPEXP": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "BPP^NP": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "BQL": {
+  "score": 1.12,
+  "confidence": 0.41
+ },
+ "FewP": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "LFew": {
+  "score": 0.59,
+  "confidence": 0.69
+ },
+ "LIN": {
+  "score": 3.98,
+  "confidence": 0.0
+ },
+ "ModkL": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "ModkP": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "NC^2": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "NE/poly": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "NEE": {
+  "score": 1.27,
+  "confidence": 0.58
+ },
+ "NEEXP": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "NEXPSPACE": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "NEXP^NP": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "NIPZK": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "NL/poly": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "NLINSPACE": {
+  "score": 1.1,
+  "confidence": 0.71
+ },
+ "P_CTC": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "P^NP[k]": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "P^NP[log]": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "P parallel NP": {
+  "score": 1.67,
+  "confidence": 0.38
+ },
+ "P-Sel": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "P/log": {
+  "score": 0.47,
+  "confidence": 0.74
+ },
+ "PZK": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "PromiseP": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "PromiseRP": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "PromiseUP": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "QAC_f^0": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "QMA+": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "QMA(1)": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "QNC": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "QPSPACE": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "RNC^1": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "RP^NP": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "SAC": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "SNP": {
+  "score": 2.12,
+  "confidence": 0.24
+ },
+ "SPARSE": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Σ3P": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "TALLY": {
+  "score": 0.52,
+  "confidence": 0.72
+ },
+ "TC^1": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "TC^0/poly": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "UL/poly": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "W[*]": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "W[1]": {
+  "score": 0.8,
+  "confidence": 0.77
+ },
+ "W[P]": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "W[t]": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ZQP": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "coQMA": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "coRL": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "coUL": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "US": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "Π2P": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "HeurBPTIME": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "HeurP": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "ModL": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "NPI": {
+  "score": 1.57,
+  "confidence": 0.55
+ },
+ "RQP": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "SE": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "UCFL": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "coQAM": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Π3P": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "C=AC0": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "StoqMA": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "XNLP": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "ZPTIME": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "TOWER": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "coTALLY": {
+  "score": 0.97,
+  "confidence": 0.53
+ },
+ "coUAM": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "coUSBP": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "coUWAPP": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "⊕SAC^1": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "Function Polynomial time": {
+  "score": 1.38,
+  "confidence": 0.68
+ },
+ "NQP": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "AM_EXP": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "FOLL": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Few": {
+  "score": 1.66,
+  "confidence": 0.17
+ },
+ "FewEXP": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "FewL": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "FewUL": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "HVPZK": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "HVSZK": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "HeurBPP": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "HeurDTIME_δ": {
+  "score": 0.14,
+  "confidence": 0.95
+ },
+ "HeurNTIME_δ": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "IP[polylog]": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "LH": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "LogSNP": {
+  "score": 1.34,
+  "confidence": 0.52
+ },
+ "LWPP": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "L^DET": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "LogFew": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "LogFewNL": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "MMSNP": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "ModPH": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Mod_3P": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Mod_5P": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "NAuxPDA": {
+  "score": 0.47,
+  "confidence": 0.8
+ },
+ "NEEE": {
+  "score": 0.77,
+  "confidence": 0.61
+ },
+ "NP/log": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "O_2P": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "P^NP[log^2]": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "P^QMA[log]": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "P parallel QMA": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "P^{#P[1]}": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "P^{FewP}": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "P^{QMA}": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "QACC^0": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "QMA(log)": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "QMAM": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "QNC^0": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "QNC^0/qpoly": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "QNC^1": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "QNC_f^0": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "S_2E": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "TreeBQP": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "UP_cc": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "W*[t]": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "W[SAT]": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "XNL": {
+  "score": 1.83,
+  "confidence": 0.1
+ },
+ "βP": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "β₂P": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "coAM_{EXP}": {
+  "score": 0.11,
+  "confidence": 0.95
+ },
+ "coCZK": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "coC=L": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "coFewL": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "coFewP": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "coFewUL": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "coMA_E": {
+  "score": 1.71,
+  "confidence": 0.36
+ },
+ "coNEE": {
+  "score": 1.19,
+  "confidence": 0.63
+ },
+ "coNEEE": {
+  "score": 1.02,
+  "confidence": 0.51
+ },
+ "coNEEXP": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "coNISZK": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "coNLIN": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "coNP/log": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "coPZK": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "coQMIP": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "coQMIP_{ne}": {
+  "score": 0.03,
+  "confidence": 0.99
+ },
+ "coRBQP": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "coRNC": {
+  "score": 1.08,
+  "confidence": 0.63
+ },
+ "coRPE": {
+  "score": 1.23,
+  "confidence": 0.61
+ },
+ "coRP^NP": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "coRQP": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "coSAC^0": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "coSBP": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "coβ₂P": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "UE": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "k-EQBP": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "k-PBP": {
+  "score": 0.85,
+  "confidence": 0.55
+ },
+ "mNC^1": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "mNL": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "mNP": {
+  "score": 1.46,
+  "confidence": 0.26
+ },
+ "mP/poly": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "mTC^0": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "para-NL": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Θ2P": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "MA^cc": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "MIP^ns": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "PDQP": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "PrSPACE": {
+  "score": 1.27,
+  "confidence": 0.64
+ },
+ "QAC0[m]": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "QPH": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "ZBQP": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "coNIQSZK": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "coQCMA": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "coQIP[2]": {
+  "score": 0.08,
+  "confidence": 0.97
+ },
+ "coβP": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "para-L": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "SpanL": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "SpanP": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "BP H SPACE": {
+  "score": 1.01,
+  "confidence": 0.49
+ },
+ "MA POLYLOG": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "QPIP": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "R H SPACE": {
+  "score": 1.14,
+  "confidence": 0.42
+ },
+ "SKC": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "coA_0PP": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "coMIP*": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "coNEXP^{NP}": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "frIP": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "para-NL[f(k) log n]": {
+  "score": 0.07,
+  "confidence": 0.97
+ },
+ "coNP/one": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "BNQP": {
+  "score": 0.87,
+  "confidence": 0.57
  }
 }

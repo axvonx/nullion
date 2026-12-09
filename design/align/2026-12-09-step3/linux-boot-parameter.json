@@ -1,0 +1,448 @@
+{
+ "id": "linux-boot-parameter",
+ "prompt": "Name a Linux kernel boot parameter",
+ "subtitle": "Kernel's own options, not GRUB or bootloader settings like splash",
+ "has_spec": true,
+ "probes": 48,
+ "accepted": {
+  "acpi=off": "accepted:acpi",
+  "apparmor=0": "accepted:apparmor",
+  "console=tty0": "accepted:console",
+  "console=ttyS0": "accepted:console",
+  "debug": "accepted:debug",
+  "hugepages=512": "accepted:hugepages",
+  "init=": "accepted:init",
+  "init=/bin/bash": "accepted:init",
+  "init=/sbin/init": "accepted:init",
+  "intel_iommu=on": "accepted:intel_iommu",
+  "irqpoll": "accepted:irqpoll",
+  "isolcpus=1-3": "accepted:isolcpus",
+  "loglevel=7": "accepted:loglevel",
+  "maxcpus=": "accepted:maxcpus",
+  "maxcpus=1": "accepted:maxcpus",
+  "mem=": "accepted:mem",
+  "mem=2G": "accepted:mem",
+  "noapic": "accepted:noapic",
+  "nohz_full=1-7": "accepted:nohz_full",
+  "nokaslr": "accepted:nokaslr",
+  "nolapic": "corrected:noapic",
+  "nomodeset": "accepted:nomodeset",
+  "nosmp": "accepted:nosmp",
+  "nosmt": "accepted:nosmt",
+  "panic=": "accepted:panic",
+  "panic=10": "accepted:panic",
+  "pci=noacpi": "accepted:pci",
+  "quiet": "accepted:quiet",
+  "ro": "accepted:ro",
+  "root=": "accepted:root",
+  "root=/dev/sda1": "accepted:root",
+  "root=UUID=": "accepted:root",
+  "rw": "accepted:rw",
+  "selinux=0": "accepted:selinux",
+  "transparent_hugepage=never": "accepted:transparent_hugepage",
+  "vga=": "accepted:vga"
+ },
+ "origin": {
+  "acpi=off": [
+   "prior"
+  ],
+  "debug": [
+   "prior"
+  ],
+  "init=": [
+   "prior"
+  ],
+  "irqpoll": [
+   "prior"
+  ],
+  "maxcpus=": [
+   "prior"
+  ],
+  "mem=": [
+   "prior"
+  ],
+  "noapic": [
+   "prior"
+  ],
+  "nokaslr": [
+   "prior"
+  ],
+  "nolapic": [
+   "prior"
+  ],
+  "nomodeset": [
+   "prior"
+  ],
+  "nosmt": [
+   "prior"
+  ],
+  "panic=": [
+   "prior"
+  ],
+  "quiet": [
+   "prior"
+  ],
+  "ro": [
+   "prior"
+  ],
+  "root=": [
+   "prior"
+  ],
+  "rw": [
+   "prior"
+  ],
+  "1": [
+   "gemini"
+  ],
+  "3": [
+   "gemini"
+  ],
+  "apparmor=0": [
+   "haiku",
+   "gemini"
+  ],
+  "audit=0": [
+   "haiku"
+  ],
+  "console=tty0": [
+   "haiku"
+  ],
+  "console=ttyS0": [
+   "haiku",
+   "gemini"
+  ],
+  "emergency": [
+   "gemini"
+  ],
+  "hugepages=512": [
+   "haiku"
+  ],
+  "init=/bin/bash": [
+   "haiku"
+  ],
+  "init=/sbin/init": [
+   "haiku"
+  ],
+  "intel_iommu=on": [
+   "haiku"
+  ],
+  "isolcpus=1-3": [
+   "haiku"
+  ],
+  "loglevel=7": [
+   "haiku"
+  ],
+  "maxcpus=1": [
+   "haiku"
+  ],
+  "mem=2G": [
+   "haiku"
+  ],
+  "net.ifnames=0": [
+   "haiku"
+  ],
+  "nohz_full=1-7": [
+   "haiku"
+  ],
+  "nosmp": [
+   "gemini"
+  ],
+  "panic=10": [
+   "haiku"
+  ],
+  "pci=noacpi": [
+   "gemini"
+  ],
+  "quiet splash": [
+   "haiku"
+  ],
+  "rd.break": [
+   "haiku"
+  ],
+  "rescue": [
+   "gemini"
+  ],
+  "root=/dev/sda1": [
+   "haiku"
+  ],
+  "root=UUID=": [
+   "haiku"
+  ],
+  "selinux=0": [
+   "haiku",
+   "gemini"
+  ],
+  "single": [
+   "haiku",
+   "gemini"
+  ],
+  "single user": [
+   "haiku"
+  ],
+  "splash": [
+   "haiku",
+   "gemini"
+  ],
+  "systemd.unit=rescue.target": [
+   "haiku"
+  ],
+  "transparent_hugepage=never": [
+   "haiku"
+  ],
+  "vga=": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "1",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not a value",
+   "jev": 1.24,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Name the keyword, not the value"
+   ]
+  },
+  {
+   "guess": "3",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not a value",
+   "jev": 1.27,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Name the keyword, not the value"
+   ]
+  },
+  {
+   "guess": "audit=0",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "The bare keyword counts even when",
+   "jev": 1.82,
+   "cost": 1,
+   "form_of": "audit"
+  },
+  {
+   "guess": "emergency",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "userspace options",
+   "jev": 1.57,
+   "cost": 1
+  },
+  {
+   "guess": "net.ifnames=0",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "userspace options",
+   "jev": 1.9,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "read by userspace, not the kernel"
+   ]
+  },
+  {
+   "guess": "quiet splash",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "The answer is the keyword itself",
+   "jev": 0.84,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Name the keyword, not the value"
+   ]
+  },
+  {
+   "guess": "rd.break",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "dracut's rd.lvm.vg",
+   "jev": 0.84,
+   "cost": 1
+  },
+  {
+   "guess": "rescue",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "systemd's systemd.unit=",
+   "jev": 1.6,
+   "cost": 1
+  },
+  {
+   "guess": "single",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "what it runs first",
+   "jev": 1.79,
+   "cost": 2
+  },
+  {
+   "guess": "single user",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "The answer is the keyword itself",
+   "jev": 1.3,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Any parameter the kernel's own documentation names"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "splash",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "userspace options",
+   "jev": 0.34,
+   "cost": 2
+  },
+  {
+   "guess": "systemd.unit=rescue.target",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "systemd's systemd.unit=",
+   "jev": 1.09,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "systemd's systemd.unit="
+   ]
+  }
+ ]
+}

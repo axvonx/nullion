@@ -1,0 +1,304 @@
+{
+ "id": "cryptographic-attack",
+ "prompt": "Name a cryptographic attack",
+ "subtitle": "Attacks that break crypto, not general hacking like phishing",
+ "has_spec": true,
+ "probes": 41,
+ "accepted": {
+  "BEAST": "accepted:BEAST",
+  "Birthday attack": "accepted:birthday attack",
+  "Bit flipping attack": "accepted:bit-flipping attack",
+  "Brute force": "accepted:brute force",
+  "Chosen plaintext attack": "accepted:chosen-plaintext attack",
+  "Ciphertext-only attack": "accepted:ciphertext-only attack",
+  "Collision attack": "accepted:collision attack",
+  "Dictionary attack": "accepted:dictionary attack",
+  "Downgrade attack": "accepted:downgrade attack",
+  "Frequency analysis": "accepted:frequency analysis",
+  "Hash collision": "accepted:collision attack",
+  "Kasiski examination": "accepted:Kasiski examination",
+  "Known plaintext attack": "accepted:known-plaintext attack",
+  "Length extension attack": "accepted:length extension attack",
+  "MITM": "accepted:man-in-the-middle",
+  "Man-in-the-middle": "accepted:man-in-the-middle",
+  "Man-in-the-middle attack": "accepted:man-in-the-middle",
+  "Meet-in-the-middle": "accepted:meet-in-the-middle attack",
+  "POODLE": "accepted:POODLE",
+  "Padding oracle": "accepted:padding oracle attack",
+  "Rainbow table": "accepted:rainbow table",
+  "Replay attack": "accepted:replay attack",
+  "Side-channel attack": "accepted:side-channel attack",
+  "Timing attack": "accepted:timing attack",
+  "chosen ciphertext": "accepted:chosen-ciphertext attack",
+  "chosen plaintext": "accepted:chosen-plaintext attack",
+  "cold boot": "accepted:cold boot attack",
+  "differential cryptanalysis": "accepted:differential cryptanalysis",
+  "known plaintext": "accepted:known-plaintext attack",
+  "length extension": "accepted:length extension attack",
+  "linear cryptanalysis": "accepted:linear cryptanalysis",
+  "man in the middle": "accepted:man-in-the-middle",
+  "meet in the middle": "accepted:meet-in-the-middle attack",
+  "power analysis": "accepted:power analysis",
+  "side channel": "accepted:side-channel attack"
+ },
+ "origin": {
+  "BEAST": [
+   "prior"
+  ],
+  "Birthday attack": [
+   "prior"
+  ],
+  "Bit flipping attack": [
+   "prior"
+  ],
+  "Brute force": [
+   "prior"
+  ],
+  "Chosen plaintext attack": [
+   "prior"
+  ],
+  "Ciphertext-only attack": [
+   "prior"
+  ],
+  "Collision attack": [
+   "prior"
+  ],
+  "Dictionary attack": [
+   "prior"
+  ],
+  "Downgrade attack": [
+   "prior"
+  ],
+  "Frequency analysis": [
+   "prior"
+  ],
+  "Hash collision": [
+   "prior"
+  ],
+  "Kasiski examination": [
+   "prior"
+  ],
+  "Known plaintext attack": [
+   "prior"
+  ],
+  "Length extension attack": [
+   "prior"
+  ],
+  "MITM": [
+   "prior"
+  ],
+  "Man-in-the-middle": [
+   "prior"
+  ],
+  "Man-in-the-middle attack": [
+   "prior"
+  ],
+  "Meet-in-the-middle": [
+   "prior"
+  ],
+  "POODLE": [
+   "prior"
+  ],
+  "Padding oracle": [
+   "prior"
+  ],
+  "Rainbow table": [
+   "prior"
+  ],
+  "Side-channel attack": [
+   "prior"
+  ],
+  "Timing attack": [
+   "prior"
+  ],
+  "chosen ciphertext": [
+   "prior"
+  ],
+  "chosen plaintext": [
+   "prior"
+  ],
+  "cold boot": [
+   "prior"
+  ],
+  "differential cryptanalysis": [
+   "prior"
+  ],
+  "known plaintext": [
+   "prior"
+  ],
+  "length extension": [
+   "prior"
+  ],
+  "linear cryptanalysis": [
+   "prior"
+  ],
+  "man in the middle": [
+   "prior"
+  ],
+  "meet in the middle": [
+   "prior"
+  ],
+  "power analysis": [
+   "prior"
+  ],
+  "side channel": [
+   "prior"
+  ],
+  "Caesar cipher": [
+   "haiku"
+  ],
+  "Heartbleed": [
+   "gemini"
+  ],
+  "Password cracking": [
+   "obvious-rejected"
+  ],
+  "Replay attack": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Rubber hose": [
+   "haiku"
+  ],
+  "SQL injection": [
+   "haiku"
+  ],
+  "Salt bypass": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Caesar cipher",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Primitives and schemes themselves",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "Heartbleed",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Bugs named after a product or CVE (Heartbleed, Shellshock)",
+   "jev": 1.21,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Bugs named after a product or CVE (Heartbleed, Shellshock)"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Password cracking",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "generic threats do not count",
+   "jev": 1.11,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Generic or non-cryptographic attacks"
+   ]
+  },
+  {
+   "guess": "Rubber hose",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic or non-cryptographic attacks",
+   "jev": 1.1,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic or non-cryptographic attacks: ... social engineering"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "SQL injection",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SQL injection",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Salt bypass",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "The attack must have a name of its own",
+   "jev": 0.86,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "must have a name of its own"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

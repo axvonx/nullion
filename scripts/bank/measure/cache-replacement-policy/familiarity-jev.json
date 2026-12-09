@@ -238,5 +238,37 @@
  "LeCaR": {
   "score": 1.39,
   "confidence": 0.31
+ },
+ "LFU with dynamic aging": {
+  "score": 1.04,
+  "confidence": 0.72
+ },
+ "Belady's MIN": {
+  "score": 2.44,
+  "confidence": 0.58
+ },
+ "Clock2Q+": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "FIFO-Merge": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "GLCache": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "QD-LP": {
+  "score": 0.6,
+  "confidence": 0.68
+ },
+ "S4-FIFO": {
+  "score": 1.37,
+  "confidence": 0.31
+ },
+ "3LCache": {
+  "score": 0.38,
+  "confidence": 0.82
  }
 }

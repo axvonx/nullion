@@ -36,6 +36,9 @@ modifying the bank. In order:
 
 8. **`video-game-console-1990s`:** a console counts if it launched in some major market during the 1990s (owner,
    2026-12-08: "(2) yes"), so the Genesis/Mega Drive (Europe 1990) and Game Boy (Europe 1990) count. Write it as a
-   ruling in the card and say it in the subtitle (align Phase 0 had them misaligned).
+   ruling in the card and say it in the subtitle (align Phase 0 had them misaligned). **Card done 2026-12-09**
+   (Rulings, and `subtitle:` "A console launched in a major market in the 1990s, …"; Game Boy and Genesis are now
+   answers); the subtitle ships when the subtitles sheet takes the cards' lines. Items 3 and 6 are card Rulings too
+   (2026-12-09); their prompt reword and the Intel 5810 still wait.
 
 `proof-system` needs no item: its reword is `REVIEW-prompts.md` item 5, waiting for the owner's tick.

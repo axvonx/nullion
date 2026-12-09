@@ -1,0 +1,273 @@
+{
+ "id": "approximate-nearest-neighbor-index",
+ "prompt": "Name an approximate nearest neighbor index",
+ "subtitle": "Index algorithms or libraries, not vector database products",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "Annoy": "accepted:Annoy",
+  "Ball tree": "accepted:ball tree",
+  "DiskANN": "accepted:DiskANN",
+  "FAISS": "accepted:FAISS",
+  "FLANN": "accepted:FLANN",
+  "HNSW": "accepted:HNSW",
+  "HNSWFlat": "accepted:HNSW",
+  "Hierarchical Navigable Small World": "accepted:HNSW",
+  "IVF": "accepted:IVF",
+  "IVFFlat": "accepted:IVF-Flat",
+  "IVFPQ": "accepted:IVF-PQ",
+  "IVFSQ": "accepted:IVF-SQ",
+  "KD-tree": "accepted:KD-tree",
+  "KGraph": "accepted:KGraph",
+  "LSH": "accepted:LSH",
+  "Locality Sensitive Hashing": "accepted:LSH",
+  "NGT": "accepted:NGT",
+  "NSW": "accepted:NSW",
+  "PQ": "accepted:product quantization",
+  "Product Quantization": "accepted:product quantization",
+  "Random projection tree": "accepted:random projection trees",
+  "SPTAG": "accepted:SPTAG",
+  "ScaNN": "accepted:ScaNN",
+  "VP-tree": "accepted:vp-tree",
+  "Vamana": "accepted:Vamana",
+  "k-d tree": "accepted:KD-tree",
+  "kd tree": "accepted:KD-tree"
+ },
+ "origin": {
+  "Annoy": [
+   "prior"
+  ],
+  "Ball tree": [
+   "prior"
+  ],
+  "DiskANN": [
+   "prior"
+  ],
+  "FAISS": [
+   "prior"
+  ],
+  "FLANN": [
+   "prior"
+  ],
+  "HNSW": [
+   "prior"
+  ],
+  "Hierarchical Navigable Small World": [
+   "prior"
+  ],
+  "IVF": [
+   "prior"
+  ],
+  "IVFFlat": [
+   "prior"
+  ],
+  "IVFPQ": [
+   "prior"
+  ],
+  "IVFSQ": [
+   "prior"
+  ],
+  "KD-tree": [
+   "prior"
+  ],
+  "KGraph": [
+   "prior"
+  ],
+  "LSH": [
+   "prior"
+  ],
+  "Locality Sensitive Hashing": [
+   "prior"
+  ],
+  "NGT": [
+   "prior"
+  ],
+  "NSW": [
+   "prior"
+  ],
+  "Product Quantization": [
+   "prior"
+  ],
+  "Random projection tree": [
+   "prior"
+  ],
+  "SPTAG": [
+   "prior"
+  ],
+  "ScaNN": [
+   "prior"
+  ],
+  "VP-tree": [
+   "prior"
+  ],
+  "Vamana": [
+   "prior"
+  ],
+  "k-d tree": [
+   "prior"
+  ],
+  "kd tree": [
+   "prior"
+  ],
+  "Elasticsearch": [
+   "obvious-rejected"
+  ],
+  "HNSWFlat": [
+   "gemini"
+  ],
+  "Milvus": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "OpenSearch": [
+   "obvious-rejected"
+  ],
+  "PQ": [
+   "haiku",
+   "gemini"
+  ],
+  "Pinecone": [
+   "haiku"
+  ],
+  "R-tree": [
+   "gemini"
+  ],
+  "pgvector": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Elasticsearch",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Vector database products as products",
+   "jev": 0.6,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Vector database products as products"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Milvus",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Vector database products as products",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "OpenSearch",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Vector database products as products",
+   "jev": 0.76,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Vector database products as products"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Pinecone",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Vector database products as products",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "R-tree",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Exact spatial indexes used exactly, such as B-trees, R-trees",
+   "jev": 1.06,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Exact spatial indexes used exactly, such as B-trees, R-trees"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "pgvector",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Libraries or systems known by project name",
+   "jev": 0.57,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Vector database products as products"
+   ]
+  }
+ ]
+}

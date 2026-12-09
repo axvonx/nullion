@@ -21,7 +21,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - SPARC TSO (auto)
 - JavaScript memory model | ECMAScript memory model (auto)
 - weak ordering | Weak Memory Ordering (WMO) | WMO | Weak consistency (auto)
-- release-acquire model (auto)
+- release-acquire model | Acquire release (auto)
 - RC11 | Repaired C11 (auto)
 
 ## Memory leak

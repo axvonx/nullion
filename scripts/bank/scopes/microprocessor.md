@@ -1,5 +1,6 @@
 # Scope: Name a microprocessor
 id: microprocessor · by: claude (draft: the owner may veto any line)
+subtitle: A specific CPU chip, not a brand, architecture, or microcontroller
 
 A single-chip central processing unit, from the 1970s to today, named as the chip, its family, or the named design behind it, as experts name processors in docs, datasheets and papers. Covers historical 8-bit chips, 16-, 32- and 64-bit designs, single-chip versions of older machines, commercial and open-source cores, and research designs. Bare instruction-set names, microcontrollers, DSPs, GPUs and part numbers are not processors in their own right.
 

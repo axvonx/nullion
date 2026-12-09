@@ -1,5 +1,6 @@
 # Scope: Name a wiki
 id: wiki · by: claude (draft: the owner may veto any line)
+subtitle: Wiki software, hosts or famous sites; name projects, not the Foundation or fan wikis
 
 A website or software system whose pages are written and edited collaboratively by its users, usually with page history and links between pages. The prompt accepts wiki engines (the software, such as MediaWiki or DokuWiki), wiki-like tools and personal knowledge bases built on the wiki model, and famous wiki sites known by name (Wikipedia, WikiWikiWeb). It covers historical and current systems, hosted and self-hosted, in any language or stack.
 

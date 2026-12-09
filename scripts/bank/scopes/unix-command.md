@@ -24,6 +24,7 @@ An executable program on a Unix-like system that a user runs from a shell or scr
 - Any standard program a user invokes from a shell, including historical Unix commands (rsh, talk, write, mail).
 - Programs named by POSIX, GNU coreutils, util-linux, BSD userland or a comparable toolset, on Linux, macOS, the BSDs, Solaris/illumos or AIX.
 - A command by its program name, as people say it (grep, not grep(1)).
+- cc (align 2026-12-09: Standard POSIX-era compiler driver; bank already lists c99, clang, yacc, lex)
 
 ## Out
 - Daemons and background services: sshd, crond, syslogd, httpd (see unix-daemon).
@@ -40,3 +41,6 @@ An executable program on a Unix-like system that a user runs from a shell or scr
 - leak: tar, rsync, netstat, lsof, ps
 - race: rm, mkdir, mktemp, kill, pkill
 - heisenbug: nice, timeout, xargs, script, at
+
+## Rulings
+- 2026-12-09 · cc is in · by: align (two Sonnet calls agreed) · owner may veto

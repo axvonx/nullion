@@ -1,5 +1,6 @@
 # Scope: Name a chatbot or AI assistant
 id: chatbot · by: claude (draft: the owner may veto any line)
+subtitle: Must be something you hold a conversation with; help mascots don't count
 
 A named program that holds a conversation with a person in natural language, by typed text, speech or both, and is presented as a bot, assistant or agent, from historical talkers to today's voice and chat products. Products count by their product name, and the model behind a product counts only as an alias of that product.
 

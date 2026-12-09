@@ -1414,5 +1414,865 @@
  "GNU poke": {
   "score": 0.32,
   "confidence": 0.86
+ },
+ "ABAP": {
+  "score": 2.15,
+  "confidence": 0.53
+ },
+ "AutoHotkey": {
+  "score": 2.15,
+  "confidence": 0.68
+ },
+ "AutoLISP": {
+  "score": 1.53,
+  "confidence": 0.69
+ },
+ "CLIST": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "Control Language (CL)": {
+  "score": 1.46,
+  "confidence": 0.63
+ },
+ "DIGITAL Command Language (DCL)": {
+  "score": 1.14,
+  "confidence": 0.7
+ },
+ "Easytrieve": {
+  "score": 0.99,
+  "confidence": 0.64
+ },
+ "RPG": {
+  "score": 1.88,
+  "confidence": 0.52
+ },
+ "Jess": {
+  "score": 1.37,
+  "confidence": 0.55
+ },
+ "Open Shading Language": {
+  "score": 0.81,
+  "confidence": 0.8
+ },
+ "Pure Data": {
+  "score": 1.07,
+  "confidence": 0.8
+ },
+ "Simulink": {
+  "score": 1.96,
+  "confidence": 0.49
+ },
+ "SuperCollider": {
+  "score": 0.98,
+  "confidence": 0.83
+ },
+ "TorqueScript": {
+  "score": 0.79,
+  "confidence": 0.82
+ },
+ "UnrealScript": {
+  "score": 1.37,
+  "confidence": 0.76
+ },
+ "Authorware": {
+  "score": 0.76,
+  "confidence": 0.75
+ },
+ "GameMaker Language": {
+  "score": 1.49,
+  "confidence": 0.73
+ },
+ "Lasso": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "Less": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "Lingo": {
+  "score": 1.45,
+  "confidence": 0.3
+ },
+ "BBCode": {
+  "score": 2.43,
+  "confidence": 0.58
+ },
+ "1C:Enterprise": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "AIMMS": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "APT": {
+  "score": 2.41,
+  "confidence": 0.52
+ },
+ "C/AL": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "Constraint Handling Rules": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "EXEC 2": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "FOCUS": {
+  "score": 1.55,
+  "confidence": 0.52
+ },
+ "GrGen": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "Graphics Layout Engine": {
+  "score": 1.48,
+  "confidence": 0.46
+ },
+ "JASS": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "LZX": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "MAXScript": {
+  "score": 0.89,
+  "confidence": 0.82
+ },
+ "Max/MSP": {
+  "score": 1.19,
+  "confidence": 0.82
+ },
+ "NXT-G": {
+  "score": 1.01,
+  "confidence": 0.79
+ },
+ "OPS5": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "ObjectPAL": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "PLEX": {
+  "score": 0.95,
+  "confidence": 0.52
+ },
+ "PlayStation Shader Language": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "RDQL": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "SNOBOL": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "StreamSQL": {
+  "score": 0.93,
+  "confidence": 0.52
+ },
+ "TUTOR": {
+  "score": 1.05,
+  "confidence": 0.7
+ },
+ "Triton": {
+  "score": 1.46,
+  "confidence": 0.58
+ },
+ "VEE": {
+  "score": 1.16,
+  "confidence": 0.41
+ },
+ "VisSim": {
+  "score": 0.98,
+  "confidence": 0.69
+ },
+ "X++": {
+  "score": 1.07,
+  "confidence": 0.45
+ },
+ "bc": {
+  "score": 2.75,
+  "confidence": 0.68
+ },
+ "dBase": {
+  "score": 1.92,
+  "confidence": 0.52
+ },
+ "Futhark": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "MyHDL": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "ZPL": {
+  "score": 0.68,
+  "confidence": 0.65
+ },
+ "Atom": {
+  "score": 1.48,
+  "confidence": 0.29
+ },
+ "Keysight VEE": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Turtle": {
+  "score": 2.12,
+  "confidence": 0.36
+ },
+ "PROV-N": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "m4": {
+  "score": 2.03,
+  "confidence": 0.49
+ },
+ "Calcpad": {
+  "score": 0.63,
+  "confidence": 0.74
+ },
+ "Drools": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "ECMAScript for XML (E4X)": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "IEC 61131-3": {
+  "score": 1.07,
+  "confidence": 0.71
+ },
+ "MOO": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "Quartz Composer": {
+  "score": 0.78,
+  "confidence": 0.78
+ },
+ "Pencil Code": {
+  "score": 1.14,
+  "confidence": 0.82
+ },
+ "Comet": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "QL": {
+  "score": 2.49,
+  "confidence": 0.09
+ },
+ "Access query language": {
+  "score": 2.48,
+  "confidence": 0.5
+ },
+ "Pixel Bender": {
+  "score": 0.63,
+  "confidence": 0.76
+ },
+ "ArchiMate": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "Dexterity": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "DSSSL": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Function Block Diagram": {
+  "score": 1.66,
+  "confidence": 0.58
+ },
+ "Goal-oriented Requirements Language": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Grammatical Framework": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Gri": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "IDEF1X": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "JSONiq": {
+  "score": 0.6,
+  "confidence": 0.74
+ },
+ "JavaFX Script": {
+  "score": 0.65,
+  "confidence": 0.78
+ },
+ "LinkML": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Liquidsoap": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "MapBasic": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Optimization Programming Language": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "P4": {
+  "score": 1.78,
+  "confidence": 0.49
+ },
+ "PGF/TikZ": {
+  "score": 1.25,
+  "confidence": 0.8
+ },
+ "Q#": {
+  "score": 0.89,
+  "confidence": 0.79
+ },
+ "RAML": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "SQR": {
+  "score": 1.23,
+  "confidence": 0.55
+ },
+ "Schematron": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "SWRL": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "SRGS": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Structured Text": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "Stylus": {
+  "score": 2.31,
+  "confidence": 0.62
+ },
+ "TTCN": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "OWL": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "WSDL": {
+  "score": 2.28,
+  "confidence": 0.64
+ },
+ "YANG": {
+  "score": 1.98,
+  "confidence": 0.48
+ },
+ "Dockerfile": {
+  "score": 3.27,
+  "confidence": 0.57
+ },
+ "Work Flow Language": {
+  "score": 1.31,
+  "confidence": 0.6
+ },
+ "ARB assembly language": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "Adobe Graphics Assembly Language": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "CHILL": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "CMS EXEC": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "CMS Pipelines": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "CWIC": {
+  "score": 0.55,
+  "confidence": 0.76
+ },
+ "Cuneiform": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "Gelato Shading Language": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "LSE": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Lola": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "MOFM2T": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "OptimJ": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "PV-WAVE": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "TACL": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "vvvv": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "WOQL": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Distributed Application Specification Language": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Klerer-May System": {
+  "score": 0.34,
+  "confidence": 0.82
+ },
+ "MAPPER": {
+  "score": 1.34,
+  "confidence": 0.52
+ },
+ "XOD": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "XPL": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Abstract-Type and Scheme-Definition Language": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Apple Media Tool": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "BANCStar": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Emios": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "POSXML": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "psake": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "Relevance Language": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ "Robot Battle": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "TACPOL": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "RTML": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "WebDNA": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "APMonitor": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "ARC Macro Language": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "ALFA": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "AsmL": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ADL": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Antescofo": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "Arden Syntax": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Assertion Definition Language": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Axum": {
+  "score": 1.26,
+  "confidence": 0.62
+ },
+ "Battle Management Language": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Brook": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "BPML": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "CPL": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "CCSL": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CWL": {
+  "score": 0.77,
+  "confidence": 0.77
+ },
+ "Concise Command Language": {
+  "score": 1.36,
+  "confidence": 0.31
+ },
+ "Configuration Menu Language": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "CoreASM": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "Dialog Control Language": {
+  "score": 1.4,
+  "confidence": 0.68
+ },
+ "E-LOTOS": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "ETamil": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "EXAPT": {
+  "score": 0.84,
+  "confidence": 0.62
+ },
+ "Electronic Commerce Modeling Language": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "EPAL": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "EEML": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "Filetab": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "FreeFem++": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Frenetic": {
+  "score": 0.35,
+  "confidence": 0.86
+ },
+ "GNU MathProg": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "GOLOG": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GRASS": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "GReAT": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "Gesture Description Language": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "IFPS": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Ixi lang": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "JAPE": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Kinetic Rule Language": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Knowledge Interchange Format": {
+  "score": 1.2,
+  "confidence": 0.62
+ },
+ "LISA": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "Legal Knowledge Interchange Format": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "LibreLogo": {
+  "score": 0.74,
+  "confidence": 0.77
+ },
+ "Lifecycle Modeling Language": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Lightweight Imaging Device Interface Language": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Little b": {
+  "score": 1.82,
+  "confidence": 0.38
+ },
+ "MOF Model to Text Transformation Language": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Molecular Query Language": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Namespace-based Validation Dispatching Language": {
+  "score": 0.66,
+  "confidence": 0.7
+ },
+ "Namespace Routing Language": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Network Definition Language": {
+  "score": 1.29,
+  "confidence": 0.6
+ },
+ "NeuroML": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "OpenQASM": {
+  "score": 0.72,
+  "confidence": 0.8
+ },
+ "PLaSM": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "P": {
+  "score": 3.52,
+  "confidence": 0.0
+ },
+ "Pan": {
+  "score": 0.94,
+  "confidence": 0.55
+ },
+ "Praspel": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "QUIKSCRIPT": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "RascalMPL": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RTcmix": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Rebeca": {
+  "score": 0.8,
+  "confidence": 0.63
+ },
+ "Rich Representation Language": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "RTTTL": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "Rosetta-lang": {
+  "score": 0.82,
+  "confidence": 0.57
+ },
+ "RPSL": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "SA-C": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "SecPAL": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "SADL": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "SWSL": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "ShapeJS": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "STX": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Superlog": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "TNSDL": {
+  "score": 0.43,
+  "confidence": 0.82
+ },
+ "TidalCycles": {
+  "score": 0.7,
+  "confidence": 0.79
+ },
+ "ToneScript": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "TL1": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Tritium": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "UIML": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Universal Test Specification Language": {
+  "score": 0.54,
+  "confidence": 0.75
+ },
+ "WIDL": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "WebML": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "WSCL": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "WordBASIC": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Wright": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "XPIDL": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "YAWL": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Zebra Programming Language": {
+  "score": 0.51,
+  "confidence": 0.76
  }
 }

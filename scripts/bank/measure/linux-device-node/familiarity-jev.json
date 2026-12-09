@@ -446,5 +446,21 @@
  "/dev/kmsg": {
   "score": 1.91,
   "confidence": 0.47
+ },
+ "/dev/i2o/ctl": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "/dev/stderr": {
+  "score": 2.85,
+  "confidence": 0.44
+ },
+ "/dev/stdin": {
+  "score": 3.26,
+  "confidence": 0.44
+ },
+ "/dev/stdout": {
+  "score": 3.08,
+  "confidence": 0.48
  }
 }

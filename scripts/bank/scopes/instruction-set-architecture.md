@@ -1,5 +1,6 @@
 # Scope: Name an instruction set architecture
 id: instruction-set-architecture · by: claude (draft: the owner may veto any line)
+subtitle: The instruction set itself, not a chip brand, one CPU model, or an extension or mode
 
 A named programmer-visible instruction set architecture (the instructions, registers, addressing and encoding a processor exposes to software) of a hardware processor, past or present, from any vendor or era. One ISA may be implemented by many chips, and a named ISA counts whether or not it is still in production.
 

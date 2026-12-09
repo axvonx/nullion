@@ -416,6 +416,7 @@ id: complexity-class · domain: data-graphics-algorithms · status: approved
 - para-NL[f(k) log n] | para-NL[f log] (auto)
 - coNP/one | cocap.NP/one (auto)
 - BNQP (auto)
+- Function Polynomial time | FP (auto)
 
 ## Bit Flip
 - BQP_CTC

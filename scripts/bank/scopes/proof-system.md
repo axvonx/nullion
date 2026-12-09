@@ -1,5 +1,6 @@
 # Scope: Name a proof system
 id: proof-system · by: claude (draft: the owner may veto any line)
+subtitle: A formal logic calculus with inference rules, not a proof technique or crypto consensus
 
 A named formal proof system or proof calculus used to establish theorems, in logic, mathematics, type theory, or computer-verified mathematics: the systems themselves, their named variants, and the named proof primitives or methods they are built on. Covers classical, intuitionistic, and substructural logics, as well as proof assistants and their kernels. Systems may be historical or current.
 

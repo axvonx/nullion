@@ -87,6 +87,7 @@ id: riscv-extension · domain: hardware-security-history · status: approved
 - Q | Quad-Precision Floating-Point | Q extension (auto)
 - P extension (auto)
 - Zk | Scalar Cryptography (auto)
+- Embedded Base Integer (RV32E) | E (auto)
 
 ## Bit Flip
 - Zimop

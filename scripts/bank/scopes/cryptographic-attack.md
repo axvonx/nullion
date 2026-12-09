@@ -17,6 +17,7 @@ A named method for breaking or weakening cryptography, as experts name it in cry
 - Attacks named after the people who published them ("Bleichenbacher's attack") when the name is the one used in the literature.
 - Attacks on a protocol's cryptography, such as a padding oracle in TLS or a downgrade to weak export ciphers.
 - Fault and hardware attacks (Rowhammer) when they are used to break keys or ciphers.
+- replay attack (align 2026-12-09: Named unprompted; bank already accepts man-in-the-middle and reflection attack, so excluding it is unprincipled.)
 
 ## Out
 - Primitives and schemes themselves: AES, RSA, SHA-256, the one-time pad, the Enigma machine.
@@ -33,3 +34,6 @@ A named method for breaking or weakening cryptography, as experts name it in cry
 - leak: BEAST, CRIME, Wiener's attack, Coppersmith's attack, cold boot attack
 - race: Lucky Thirteen, Logjam, Flush+Reload, Rowhammer, Sweet32
 - heisenbug: invalid curve attack, related-key attack, Pollard's kangaroo, Hellman time-memory tradeoff, Bleichenbacher's attack
+
+## Rulings
+- 2026-12-09 · replay attack is in · by: align (two Sonnet calls agreed) · owner may veto

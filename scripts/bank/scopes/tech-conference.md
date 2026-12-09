@@ -20,6 +20,7 @@ A recurring, named gathering where people in computing meet to present talks, pa
 - Online-only and hybrid series, and defunct series.
 - Computing-adjacent shows with a substantial technology program (Maker Faire, Gamescom, CES).
 - Acronym or full name, as people say it (SOSP, "Symposium on Operating Systems Principles").
+- Money20/20 (align 2026-12-09: Recurring fintech conference with substantial technology program; similar to Singapore FinTech Festival, already included.)
 
 ## Out
 - A single edition as its own answer (WWDC 2024, CES 2019): name the series.
@@ -37,3 +38,6 @@ A recurring, named gathering where people in computing meet to present talks, pa
 - leak: NeurIPS, RSA Conference, AWS re:Invent, Hot Chips, Mobile World Congress, GopherCon
 - race: Chaos Communication Congress, USENIX ATC, linux.conf.au, Cisco Live, Gamescom, Maker Faire
 - heisenbug: COMDEX, West Coast Computer Faire, Strange Loop, ShmooCon, Interop, ISSCC
+
+## Rulings
+- 2026-12-09 · Money20/20 is in · by: align (two Sonnet calls agreed) · owner may veto

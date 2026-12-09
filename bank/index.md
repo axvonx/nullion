@@ -16,7 +16,7 @@
 | color-space | Name a color space | data-graphics-algorithms | approved | 183 | 182 | 51 |
 | column-encoding-scheme | Name a column encoding scheme | data-graphics-algorithms | approved | 58 | 57 | 2 |
 | combinatorial-optimization-heuristic | Name a combinatorial optimization heuristic | data-graphics-algorithms | approved | 191 | 189 | 6 |
-| complexity-class | Name a complexity class | data-graphics-algorithms | approved | 400 | 398 | 36 |
+| complexity-class | Name a complexity class | data-graphics-algorithms | approved | 401 | 399 | 36 |
 | computational-geometry-algorithm | Name a computational geometry algorithm | data-graphics-algorithms | approved | 107 | 106 | 30 |
 | computational-model | Name a computational model | data-graphics-algorithms | approved | 264 | 262 | 34 |
 | concurrency-control-protocol | Name a concurrency control protocol | data-graphics-algorithms | approved | 62 | 61 | 1 |
@@ -35,7 +35,7 @@
 | game-of-life-pattern | Name a Game of Life pattern | data-graphics-algorithms | draft | 65 | 64 | 117 |
 | gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 82 | 81 | 6 |
 | graph-algorithm | Name a graph algorithm | data-graphics-algorithms | approved | 134 | 133 | 76 |
-| graphics-api | Name a graphics API | data-graphics-algorithms | approved | 98 | 96 | 5 |
+| graphics-api | Name a graphics API | data-graphics-algorithms | approved | 99 | 97 | 5 |
 | graphics-pioneer | Name a computer graphics pioneer | data-graphics-algorithms | draft | 149 | 148 | 10 |
 | image-filter | Name an image filter | data-graphics-algorithms | approved | 108 | 107 | 26 |
 | integer-sequence | Name an integer sequence | data-graphics-algorithms | approved | 373 | 372 | 38 |
@@ -66,7 +66,7 @@
 | sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 67 | 46 | 1 |
 | storage-engine | Name a storage engine | data-graphics-algorithms | approved | 82 | 80 | 3 |
 | stream-processing-system | Name a stream processing system | data-graphics-algorithms | approved | 109 | 108 | 28 |
-| string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | approved | 77 | 76 | 5 |
+| string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | approved | 78 | 77 | 5 |
 | string-similarity-measure | Name a string similarity measure | data-graphics-algorithms | approved | 66 | 65 | 3 |
 | texture-compression-format | Name a texture compression format | data-graphics-algorithms | approved | 38 | 37 | 8 |
 | time-series-database | Name a time-series database | data-graphics-algorithms | approved | 75 | 73 | 18 |
@@ -131,7 +131,7 @@
 | macos-version | Name a macOS or classic Mac OS version | everyday-computing | draft | 97 | 95 | 14 |
 | malware-type | Name a type of malware | everyday-computing | draft | 64 | 63 | 4 |
 | map-software | Name a map app or GIS program | everyday-computing | approved | 431 | 430 | 42 |
-| media-player | Name a media player | everyday-computing | approved | 174 | 173 | 23 |
+| media-player | Name a media player | everyday-computing | approved | 175 | 174 | 23 |
 | mobile-game | Name a mobile game | everyday-computing | draft | 0 | 0 | 0 |
 | mobile-network-standard | Name a mobile network standard | everyday-computing | draft | 68 | 67 | 2 |
 | mobile-operating-system | Name a smartphone or mobile operating system | everyday-computing | approved | 99 | 97 | 5 |
@@ -154,10 +154,10 @@
 | software-company | Name a software company, current or defunct | everyday-computing | draft | 0 | 0 | 0 |
 | software-easter-egg | Name a software Easter egg | everyday-computing | draft | 19 | 17 | 120 |
 | software-failure | Name a software failure | everyday-computing | approved | 104 | 102 | 13 |
-| spreadsheet-function | Name a spreadsheet function | everyday-computing | approved | 502 | 500 | 4 |
+| spreadsheet-function | Name a spreadsheet function | everyday-computing | approved | 504 | 502 | 4 |
 | streaming-device | Name a TV streaming box or media player device | everyday-computing | draft | 85 | 84 | 12 |
 | system-sound | Name a system alert sound | everyday-computing | draft | 0 | 0 | 0 |
-| tech-conference | Name a tech conference or trade show | everyday-computing | approved | 742 | 741 | 25 |
+| tech-conference | Name a tech conference or trade show | everyday-computing | approved | 743 | 742 | 25 |
 | tech-flop | Name a tech product flop | everyday-computing | draft | 202 | 201 | 34 |
 | tech-law | Name a law about computers or the internet | everyday-computing | draft | 0 | 0 | 0 |
 | timekeeping-bug | Name a timekeeping bug | everyday-computing | approved | 28 | 27 | 5 |
@@ -200,13 +200,13 @@
 | cpu-side-channel-attack | Name a CPU side-channel attack | hardware-security-history | approved | 80 | 79 | 12 |
 | cpu-socket | Name a CPU socket | hardware-security-history | approved | 80 | 79 | 3 |
 | cryptographer | Name a cryptographer | hardware-security-history | draft | 330 | 329 | 8 |
-| cryptographic-attack | Name a cryptographic attack | hardware-security-history | approved | 134 | 132 | 5 |
+| cryptographic-attack | Name a cryptographic attack | hardware-security-history | approved | 135 | 133 | 5 |
 | cryptographic-hash-function | Name a cryptographic hash function | hardware-security-history | approved | 78 | 77 | 0 |
 | data-breach | Name a data breach | hardware-security-history | draft | 146 | 145 | 1 |
 | dec-computer | Name a Digital Equipment Corporation computer | hardware-security-history | approved | 288 | 287 | 39 |
-| defunct-computer-company | Name a computer hardware company that no longer exists | hardware-security-history | approved | 808 | 806 | 89 |
+| defunct-computer-company | Name a computer hardware company that no longer exists | hardware-security-history | approved | 810 | 808 | 89 |
 | device-jailbreak | Name a console or phone jailbreak exploit | hardware-security-history | draft | 107 | 106 | 51 |
-| disassembler | Name a disassembler or decompiler | hardware-security-history | approved | 78 | 76 | 10 |
+| disassembler | Name a disassembler or decompiler | hardware-security-history | approved | 79 | 77 | 10 |
 | electronic-component | Name an electronic component | hardware-security-history | draft | 249 | 248 | 9 |
 | elliptic-curve | Name an elliptic curve | hardware-security-history | approved | 84 | 83 | 6 |
 | error-code | Name an error-detecting or error-correcting code | hardware-security-history | approved | 114 | 113 | 8 |
@@ -238,7 +238,7 @@
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 70 | 69 | 4 |
 | pre-iphone-phone | Name a mobile phone from before the iPhone | hardware-security-history | draft | 407 | 406 | 22 |
 | public-key-encryption-scheme | Name a public-key encryption scheme | hardware-security-history | retired | 0 | 0 | 7 |
-| riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 78 | 77 | 0 |
+| riscv-extension | Name a RISC-V extension | hardware-security-history | approved | 79 | 78 | 0 |
 | robot | Name a robot | hardware-security-history | draft | 0 | 0 | 0 |
 | semiconductor-company | Name a semiconductor company still in business | hardware-security-history | draft | 150 | 149 | 2 |
 | sigint-codename | Name a leaked NSA or GCHQ program codename | hardware-security-history | approved | 185 | 184 | 24 |
@@ -252,7 +252,7 @@
 | tpm2-command | Name a TPM 2.0 command | hardware-security-history | retired | 0 | 0 | 7 |
 | turing-award-winner | Name a Turing Award winner | hardware-security-history | approved | 81 | 80 | 0 |
 | uefi-protocol | Name a UEFI protocol | hardware-security-history | retired | 0 | 0 | 7 |
-| video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | approved | 42 | 38 | 11 |
+| video-game-console-1990s | Name a video game console from the 1990s | hardware-security-history | approved | 44 | 40 | 11 |
 | web-attack | Name a web attack | hardware-security-history | approved | 129 | 127 | 4 |
 | win32-api-function | Name a Windows API function | hardware-security-history | approved | 687 | 685 | 400 |
 | woman-in-computing | Name a woman in computing | hardware-security-history | approved | 236 | 235 | 46 |
@@ -263,14 +263,14 @@
 | architectural-pattern | Name an architectural pattern | languages-tools | approved | 104 | 102 | 56 |
 | basic-keyword | Name a BASIC keyword | languages-tools | draft | 145 | 144 | 0 |
 | benchmarking-tool | Name a benchmarking tool | languages-tools | retired | 178 | 176 | 0 |
-| bug | Name a type of bug | languages-tools | approved | 132 | 108 | 4 |
+| bug | Name a type of bug | languages-tools | approved | 133 | 109 | 4 |
 | bug-tracker | Name a bug tracker | languages-tools | approved | 79 | 78 | 14 |
 | build-tool | Name a build tool | languages-tools | approved | 98 | 97 | 4 |
 | c-stdlib-function | Name a C standard library function | languages-tools | draft | 266 | 265 | 0 |
 | ci-service | Name a continuous integration service | languages-tools | approved | 86 | 85 | 5 |
 | cms | Name a CMS or website builder | languages-tools | approved | 238 | 237 | 17 |
 | code-formatter | Name a code formatter | languages-tools | approved | 217 | 216 | 48 |
-| code-smell | Name a code smell | languages-tools | approved | 123 | 122 | 2 |
+| code-smell | Name a code smell | languages-tools | approved | 124 | 123 | 2 |
 | compiler | Name a compiler | languages-tools | approved | 303 | 301 | 27 |
 | compiler-optimization | Name a compiler optimization | languages-tools | approved | 116 | 115 | 3 |
 | cpp-stdlib-name | Name a C++ standard library component | languages-tools | draft | 281 | 280 | 1 |
@@ -281,7 +281,7 @@
 | design-pattern | Name a design pattern | languages-tools | approved | 216 | 214 | 4 |
 | design-principle | Name a software design principle | languages-tools | approved | 101 | 99 | 8 |
 | documentation-generator | Name a documentation generator | languages-tools | approved | 85 | 84 | 13 |
-| domain-specific-language | Name a domain-specific language | languages-tools | approved | 568 | 567 | 46 |
+| domain-specific-language | Name a domain-specific language | languages-tools | approved | 569 | 568 | 46 |
 | dotnet-class | Name a .NET class | languages-tools | draft | 332 | 331 | 1 |
 | frontend-ui-library | Name a front-end UI library | languages-tools | approved | 128 | 126 | 8 |
 | garbage-collection-algorithm | Name a garbage collection algorithm | languages-tools | approved | 53 | 51 | 2 |
@@ -337,7 +337,7 @@
 | aws-service | Name an AWS service | os-systems | draft | 237 | 236 | 8 |
 | backup-tool | Name a backup tool | os-systems | draft | 199 | 198 | 3 |
 | bgp-path-attribute | Name a BGP path attribute | os-systems | retired | 0 | 0 | 7 |
-| cache-replacement-policy | Name a cache replacement policy | os-systems | approved | 67 | 66 | 3 |
+| cache-replacement-policy | Name a cache replacement policy | os-systems | approved | 68 | 67 | 3 |
 | cdn | Name a content delivery network | os-systems | draft | 0 | 0 | 0 |
 | cpu-scheduling-algorithm | Name a CPU scheduling algorithm | os-systems | retired | 0 | 0 | 7 |
 | dhcp-option | Name a DHCP option | os-systems | retired | 0 | 0 | 7 |
@@ -358,7 +358,7 @@
 | kubernetes-resource-kind | Name a Kubernetes resource kind | os-systems | approved | 76 | 75 | 4 |
 | linux-boot-parameter | Name a Linux kernel boot parameter | os-systems | approved | 152 | 151 | 0 |
 | linux-capability | Name a Linux capability | os-systems | approved | 41 | 40 | 0 |
-| linux-device-node | Name a Linux device node | os-systems | approved | 113 | 111 | 1 |
+| linux-device-node | Name a Linux device node | os-systems | approved | 116 | 114 | 1 |
 | linux-errno | Name a Linux errno value | os-systems | approved | 152 | 150 | 0 |
 | linux-ioctl-request | Name a Linux ioctl request | os-systems | retired | 0 | 0 | 7 |
 | linux-kernel-config-option | Name a Linux kernel config option | os-systems | approved | 235 | 233 | 234 |
@@ -386,7 +386,7 @@
 | systemd-directive | Name a systemd unit directive | os-systems | approved | 506 | 505 | 2 |
 | tcp-congestion-control-algorithm | Name a TCP congestion control algorithm | os-systems | approved | 53 | 52 | 13 |
 | tls-extension | Name a TLS extension | os-systems | retired | 0 | 0 | 7 |
-| unix-command | Name a Unix command | os-systems | approved | 543 | 541 | 13 |
+| unix-command | Name a Unix command | os-systems | approved | 544 | 542 | 13 |
 | unix-daemon | Name a Unix daemon | os-systems | approved | 1189 | 1188 | 1 |
 | unix-shell | Name a Unix shell | os-systems | approved | 62 | 61 | 22 |
 | unix-signal | Name a Unix signal | os-systems | approved | 57 | 55 | 0 |

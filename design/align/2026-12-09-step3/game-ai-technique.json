@@ -1,0 +1,649 @@
+{
+ "id": "game-ai-technique",
+ "prompt": "Name a game AI technique",
+ "subtitle": "A named agent-behaviour technique; not generic pathfinding, state machines or families",
+ "has_spec": true,
+ "probes": 54,
+ "accepted": {
+  "A star": "accepted:A*",
+  "A*": "accepted:A*",
+  "A-star": "accepted:A*",
+  "Alpha-beta": "accepted:alpha-beta pruning",
+  "Alpha-beta pruning": "accepted:alpha-beta pruning",
+  "Behavior trees": "accepted:behaviour tree",
+  "Behaviour tree": "accepted:behaviour tree",
+  "Boids": "accepted:flocking",
+  "Decision tree": "accepted:decision tree",
+  "Dijkstra": "accepted:Dijkstra's algorithm",
+  "FSM": "accepted:finite state machine",
+  "Finite state machine": "accepted:finite state machine",
+  "Flocking": "accepted:flocking",
+  "GOAP": "accepted:goal-oriented action planning",
+  "Genetic algorithm": "accepted:genetic algorithm",
+  "Goal-oriented action planning": "accepted:goal-oriented action planning",
+  "HTN": "accepted:HTN planning",
+  "MCTS": "accepted:Monte Carlo tree search",
+  "Minimax": "accepted:minimax",
+  "Minimax algorithm": "accepted:minimax",
+  "Monte Carlo tree search": "accepted:Monte Carlo tree search",
+  "Negamax": "accepted:negamax",
+  "Neural network": "accepted:neural network",
+  "Neural networks": "accepted:neural network",
+  "Q-learning": "accepted:Q-learning",
+  "Reinforcement learning": "accepted:reinforcement learning",
+  "Steering behaviors": "corrected:steering behaviours",
+  "Utility AI": "accepted:utility AI",
+  "behavior tree": "accepted:behaviour tree",
+  "influence map": "accepted:influence maps",
+  "navmesh": "accepted:navmesh"
+ },
+ "origin": {
+  "A star": [
+   "prior"
+  ],
+  "A*": [
+   "prior"
+  ],
+  "A-star": [
+   "prior"
+  ],
+  "Alpha-beta": [
+   "prior"
+  ],
+  "Alpha-beta pruning": [
+   "prior"
+  ],
+  "Behavior trees": [
+   "prior"
+  ],
+  "Behaviour tree": [
+   "prior"
+  ],
+  "Boids": [
+   "prior"
+  ],
+  "Decision tree": [
+   "prior"
+  ],
+  "Dijkstra": [
+   "prior"
+  ],
+  "FSM": [
+   "prior"
+  ],
+  "Finite state machine": [
+   "prior"
+  ],
+  "Flocking": [
+   "prior"
+  ],
+  "GOAP": [
+   "prior"
+  ],
+  "Genetic algorithm": [
+   "prior"
+  ],
+  "Goal-oriented action planning": [
+   "prior"
+  ],
+  "HTN": [
+   "prior"
+  ],
+  "MCTS": [
+   "prior"
+  ],
+  "Minimax": [
+   "prior"
+  ],
+  "Minimax algorithm": [
+   "prior"
+  ],
+  "Monte Carlo tree search": [
+   "prior"
+  ],
+  "Negamax": [
+   "prior"
+  ],
+  "Neural network": [
+   "prior"
+  ],
+  "Neural networks": [
+   "prior"
+  ],
+  "Q-learning": [
+   "prior"
+  ],
+  "Reinforcement learning": [
+   "prior"
+  ],
+  "Steering behaviors": [
+   "prior"
+  ],
+  "Utility AI": [
+   "prior"
+  ],
+  "behavior tree": [
+   "prior"
+  ],
+  "influence map": [
+   "prior"
+  ],
+  "navmesh": [
+   "prior"
+  ],
+  "AlphaGo": [
+   "obvious-rejected"
+  ],
+  "BFS": [
+   "haiku"
+  ],
+  "Breadth-first search": [
+   "haiku"
+  ],
+  "Convolutional neural network": [
+   "obvious-rejected"
+  ],
+  "DFS": [
+   "haiku"
+  ],
+  "Decorator": [
+   "obvious-rejected"
+  ],
+  "Depth-first search": [
+   "haiku"
+  ],
+  "Expert system": [
+   "haiku"
+  ],
+  "Heuristic search": [
+   "haiku"
+  ],
+  "Intelligent agent": [
+   "obvious-rejected"
+  ],
+  "Modular AI": [
+   "obvious-rejected"
+  ],
+  "Pathfinding": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Perlin noise": [
+   "haiku"
+  ],
+  "Procedural content generation": [
+   "obvious-rejected"
+  ],
+  "Procedural generation": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Pursuit": [
+   "obvious-rejected"
+  ],
+  "Random walk": [
+   "haiku"
+  ],
+  "Recurrent neural network": [
+   "obvious-rejected"
+  ],
+  "Rule-based AI": [
+   "haiku"
+  ],
+  "Transformer": [
+   "obvious-rejected"
+  ],
+  "blackboard": [
+   "gemini"
+  ],
+  "heuristics": [
+   "obvious-rejected"
+  ],
+  "waypoints": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "AlphaGo",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Go programs as products",
+   "jev": 0.39,
+   "cost": 0
+  },
+  {
+   "guess": "BFS",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "breadth-first search",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Breadth-first search",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "breadth-first search",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "Convolutional neural network",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General machine-learning and search algorithms that the game-AI literature does not name as its own",
+   "jev": 0.19,
+   "cost": 0
+  },
+  {
+   "guess": "DFS",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Depth-first search",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Decorator",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Only the technique's own name counts",
+   "jev": 0.86,
+   "cost": 0
+  },
+  {
+   "guess": "Depth-first search",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "breadth-first search",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Expert system",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Rete-style rule systems",
+   "jev": 0.58,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Rete-style rule systems"
+   ]
+  },
+  {
+   "guess": "Heuristic search",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Heuristic search is a family, not one answer",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "Intelligent agent",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not a technique",
+   "jev": 0.11,
+   "cost": 0
+  },
+  {
+   "guess": "Modular AI",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not a technique",
+   "jev": 0.37,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic words that are not a technique"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Pathfinding",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "pathfinding alone",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "Perlin noise",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "for making a non-player agent",
+   "jev": 0.25,
+   "cost": 1
+  },
+  {
+   "guess": "Procedural content generation",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "for making a non-player agent",
+   "jev": 0.13,
+   "cost": 0
+  },
+  {
+   "guess": "Procedural generation",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "for making a non-player agent",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "Pursuit",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "steering behaviours",
+   "jev": 1.31,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "in",
+    "steering behaviours"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Random walk",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General machine-learning and search algorithms that the game-AI literature does not name as its own",
+   "jev": 0.66,
+   "cost": 1
+  },
+  {
+   "guess": "Recurrent neural network",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General machine-learning and search algorithms that the game-AI literature does not name as its own",
+   "jev": 0.31,
+   "cost": 0
+  },
+  {
+   "guess": "Rule-based AI",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not a technique",
+   "jev": 0.3,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Rete-style rule systems"
+   ]
+  },
+  {
+   "guess": "Transformer",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "General machine-learning and search algorithms that the game-AI literature does not name as its own",
+   "jev": 0.3,
+   "cost": 0
+  },
+  {
+   "guess": "blackboard",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "blackboard architecture",
+   "jev": 0.78,
+   "cost": 1,
+   "form_of": "blackboard architecture"
+  },
+  {
+   "guess": "heuristics",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not a technique",
+   "jev": 0.16,
+   "cost": 0
+  },
+  {
+   "guess": "waypoints",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Only the technique's own name counts",
+   "jev": 0.25,
+   "cost": 1
+  }
+ ]
+}

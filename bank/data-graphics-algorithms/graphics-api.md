@@ -20,6 +20,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - Three.js (auto)
 - Canvas 2D API | HTML5 Canvas element (auto)
 - SDL | Simple DirectMedia Layer (auto)
+- Cairo (auto)
 
 ## Memory leak
 - WebGPU | wgpu | WebGPU API (auto)

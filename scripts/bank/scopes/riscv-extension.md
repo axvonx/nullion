@@ -11,6 +11,7 @@ A named extension of the RISC-V instruction set architecture, as defined in the 
 ## In
 - Any extension named in the RISC-V ISA manual or a ratified RISC-V specification, by its own name.
 - Both the letter form (M) and the Z/S form (Zba), as the specifications write them.
+- Embedded Base Integer (RV32E) (align 2026-12-09: I is already accepted, so excluding its reduced sibling E is unprincipled.)
 
 ## Out
 - Base ISAs and combined names: RV32I, RV64GC, RV64IMAFDC.
@@ -26,3 +27,6 @@ A named extension of the RISC-V instruction set architecture, as defined in the 
 - leak: Zbs, Zawrs, Zcb, Svnapot, Sstc
 - race: Zacas, Zabha, Svinval, Smepmp, Ssaia
 - heisenbug: Zimop, Zcmop, Sscofpmf, Svpbmt, Smstateen
+
+## Rulings
+- 2026-12-09 · Embedded Base Integer (RV32E) is in · by: align (two Sonnet calls agreed) · owner may veto

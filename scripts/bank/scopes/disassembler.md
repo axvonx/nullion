@@ -18,6 +18,7 @@ A program, engine or named framework that turns machine code or compiled bytecod
 - Named bytecode disassemblers and decompilers: JVM, Dalvik, CIL, Python, Lua (luadec), Erlang BEAM.
 - Engines and libraries named as the disassembly component (Capstone, Zydis, LLVM MC).
 - GUI front ends named as the tool: JD-GUI, dnSpy.
+- otool (align 2026-12-09: Named unprompted; a fair player counts it as objdump's Mach-O counterpart, and -tv is its disassembly mode.)
 
 ## Out
 - Assemblers, which do the reverse job: as, nasm, yasm, javac.
@@ -34,3 +35,6 @@ A program, engine or named framework that turns machine code or compiled bytecod
 - leak: Capstone, Boomerang, RetDec, Binary Ninja, Procyon
 - race: rellic, Zydis, Fernflower, pycdc, dnSpy
 - heisenbug: Snowman, Krakatau, Hopper, rizin, r2ghidra
+
+## Rulings
+- 2026-12-09 · otool is in · by: align (two Sonnet calls agreed) · owner may veto

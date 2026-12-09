@@ -14,6 +14,9 @@ A character or block device node under /dev that the Linux kernel or a driver cr
 - Character or block device nodes created under /dev by the Linux kernel or a driver, including ones in subdirectories (/dev/scanners/cuecat).
 - Named nodes documented in the kernel's devices.txt or driver documentation, even if rarely used.
 - Nodes whose name is a fixed path rather than a number (/dev/kvm, not /dev/kvm0).
+- /dev/stderr (align 2026-12-09: Universally known /dev path; fair player counts it, no owner ruling excludes.)
+- /dev/stdin (align 2026-12-09: Universally known /dev path; fair player counts it, no owner ruling excludes.)
+- /dev/stdout (align 2026-12-09: Universally known /dev path; fair player counts it, no owner ruling excludes.)
 
 ## Out
 - Per-instance numbered nodes: /dev/sda1, /dev/tty3, /dev/pts/4, /dev/loop0, /dev/fb0.
@@ -30,3 +33,8 @@ A character or block device node under /dev that the Linux kernel or a driver cr
 - leak: /dev/kmsg, /dev/mem, /dev/port, /dev/kmem, /dev/hwrng
 - race: /dev/ptmx, /dev/kvm, /dev/mapper/control, /dev/dri/renderD128, /dev/hpet
 - heisenbug: /dev/scanners/cuecat, /dev/vcs, /dev/rtc, /dev/full, /dev/nvram
+
+## Rulings
+- 2026-12-09 · /dev/stderr is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-09 · /dev/stdin is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-09 · /dev/stdout is in · by: align (two Sonnet calls agreed) · owner may veto

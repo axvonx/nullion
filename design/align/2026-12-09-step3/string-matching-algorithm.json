@@ -1,0 +1,451 @@
+{
+ "id": "string-matching-algorithm",
+ "prompt": "Name a string matching algorithm",
+ "subtitle": "Named search methods, not regex, edit distance or grep",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Aho-Corasick": "accepted:Aho-Corasick",
+  "Bitap": "accepted:Bitap",
+  "Boyer Moore": "accepted:Boyer-Moore",
+  "Boyer-Moore": "accepted:Boyer-Moore",
+  "Boyer-Moore-Horspool": "accepted:Boyer-Moore-Horspool",
+  "Brute force algorithm": "accepted:Brute Force algorithm",
+  "Commentz-Walter": "accepted:Commentz-Walter",
+  "Horspool": "accepted:Boyer-Moore-Horspool",
+  "KMP": "accepted:Knuth-Morris-Pratt",
+  "Knuth-Morris-Pratt": "accepted:Knuth-Morris-Pratt",
+  "Naive": "accepted:Brute Force algorithm",
+  "Naive algorithm": "accepted:Brute Force algorithm",
+  "Rabin Karp": "accepted:Rabin-Karp",
+  "Rabin-Karp": "accepted:Rabin-Karp",
+  "Shift-And": "accepted:Shift-And",
+  "Shift-Or": "accepted:Shift-Or",
+  "Sunday": "accepted:Quick Search",
+  "Sunday algorithm": "accepted:Quick Search",
+  "Two-way": "accepted:two-way string-matching",
+  "Wu-Manber": "accepted:Wu-Manber",
+  "Z algorithm": "accepted:Z-algorithm",
+  "Z-algorithm": "accepted:Z-algorithm",
+  "brute force": "accepted:Brute Force algorithm",
+  "naive search": "accepted:Brute Force algorithm"
+ },
+ "origin": {
+  "Aho-Corasick": [
+   "prior"
+  ],
+  "Bitap": [
+   "prior"
+  ],
+  "Boyer Moore": [
+   "prior"
+  ],
+  "Boyer-Moore": [
+   "prior"
+  ],
+  "Boyer-Moore-Horspool": [
+   "prior"
+  ],
+  "Commentz-Walter": [
+   "prior"
+  ],
+  "Horspool": [
+   "prior"
+  ],
+  "KMP": [
+   "prior"
+  ],
+  "Knuth-Morris-Pratt": [
+   "prior"
+  ],
+  "Rabin Karp": [
+   "prior"
+  ],
+  "Rabin-Karp": [
+   "prior"
+  ],
+  "Shift-And": [
+   "prior"
+  ],
+  "Shift-Or": [
+   "prior"
+  ],
+  "Sunday": [
+   "prior"
+  ],
+  "Sunday algorithm": [
+   "prior"
+  ],
+  "Two-way": [
+   "prior"
+  ],
+  "Wu-Manber": [
+   "prior"
+  ],
+  "Z algorithm": [
+   "prior"
+  ],
+  "Z-algorithm": [
+   "prior"
+  ],
+  "Brute force algorithm": [
+   "obvious-rejected"
+  ],
+  "Edit distance": [
+   "haiku"
+  ],
+  "Exact match": [
+   "gemini"
+  ],
+  "Fuzzy match": [
+   "gemini"
+  ],
+  "Gusfield": [
+   "gemini"
+  ],
+  "Levenshtein": [
+   "haiku",
+   "gemini"
+  ],
+  "Manacher": [
+   "gemini"
+  ],
+  "Naive": [
+   "gemini"
+  ],
+  "Naive algorithm": [
+   "obvious-rejected"
+  ],
+  "Needleman-Wunsch": [
+   "haiku"
+  ],
+  "Rolling hash": [
+   "gemini"
+  ],
+  "Smith-Waterman": [
+   "haiku"
+  ],
+  "Suffix array": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Suffix tree": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Trie": [
+   "haiku",
+   "gemini"
+  ],
+  "Wagner-Fischer": [
+   "haiku"
+  ],
+  "brute force": [
+   "haiku",
+   "gemini"
+  ],
+  "naive search": [
+   "haiku"
+  ],
+  "regex": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Edit distance",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Distance and alignment methods, which score similarity rather than find occurrences",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Exact match",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic descriptions with no proper name",
+   "jev": 0.31,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic descriptions with no proper name"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Fuzzy match",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic descriptions with no proper name",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "Gusfield",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Z-algorithm (Gusfield)",
+   "jev": 0.24,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "A named method for finding where one or more patterns occur"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Levenshtein",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Levenshtein",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "Manacher",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "finding where one or more patterns occur in a text",
+   "jev": 1.5,
+   "cost": 1
+  },
+  {
+   "guess": "Needleman-Wunsch",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Distance and alignment methods, which score similarity rather than find occurrences",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Rolling hash",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic descriptions with no proper name",
+   "jev": 1.41,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "hashing: Rabin-Karp, Karp-Rabin fingerprint search"
+   ]
+  },
+  {
+   "guess": "Smith-Waterman",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Distance and alignment methods, which score similarity rather than find occurrences",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "Suffix array",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures named alone: trie, suffix tree, suffix array",
+   "jev": 1.07,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Data structures named alone: trie, suffix tree, suffix array"
+   ]
+  },
+  {
+   "guess": "Suffix tree",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures named alone: trie, suffix tree, suffix array",
+   "jev": 1.42,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Data structures named alone: trie, suffix tree, suffix array"
+   ]
+  },
+  {
+   "guess": "Trie",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures named alone: trie, suffix tree, suffix array",
+   "jev": 1.17,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Data structures named alone: trie, suffix tree, suffix array"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Wagner-Fischer",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Distance and alignment methods, which score similarity rather than find occurrences",
+   "jev": 0.06,
+   "cost": 1
+  },
+  {
+   "guess": "regex",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Regular-expression matching and its engines",
+   "jev": 0.02,
+   "cost": 2
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 # Scope: Name a computer memory technology
 id: memory-technology · by: claude (2026-12-06, a narrowing drafted after the category was approved, on the owner's yes to "narrow to memory technologies only": the owner may veto any line)
+subtitle: A specific storage technology like DRAM or flash, not a broad family, product, disc or tape format
 
 A computer memory technology is a named way of storing bits in a computer's memory: the cell and device technologies
 of RAM and ROM, their named standards and generations, historical main-memory technologies, and emerging
@@ -38,3 +39,9 @@ CompactFlash stay accepted, because casual players type them for this prompt. Th
 - leak: HBM, core memory, 3D XPoint, DDR2
 - race: MRAM, ReRAM, Williams tube, delay-line memory, RDRAM
 - heisenbug: twistor, Selectron tube, racetrack memory, Z-RAM
+
+## Rulings
+- 2026-12-09 · Magnetic recording is a family, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- Magnetic recording: family → redirect (not built yet; no guess spent)

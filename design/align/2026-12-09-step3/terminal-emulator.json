@@ -1,0 +1,242 @@
+{
+ "id": "terminal-emulator",
+ "prompt": "Name a terminal emulator",
+ "subtitle": "Terminal emulator programs or libraries, not shells, multiplexers, or OS consoles",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Alacritty": "accepted:Alacritty",
+  "Console": "accepted:ConEmu",
+  "Eterm": "accepted:Eterm",
+  "GNOME Terminal": "accepted:GNOME Terminal",
+  "Ghostty": "accepted:Ghostty",
+  "Guake": "accepted:Guake",
+  "Hyper": "accepted:Hyper",
+  "Konsole": "accepted:Konsole",
+  "PuTTY": "accepted:PuTTY",
+  "Tabby": "accepted:Tabby",
+  "Terminal": "accepted:Terminal.app",
+  "Terminal.app": "accepted:Terminal.app",
+  "Terminator": "accepted:Terminator",
+  "Tilix": "accepted:Tilix",
+  "Warp": "accepted:Warp",
+  "WezTerm": "accepted:WezTerm",
+  "Windows Terminal": "accepted:Windows Terminal",
+  "Yakuake": "accepted:Yakuake",
+  "foot": "accepted:foot",
+  "gnome-terminal": "accepted:GNOME Terminal",
+  "iTerm": "accepted:iTerm2",
+  "iTerm2": "accepted:iTerm2",
+  "kitty": "accepted:kitty",
+  "mintty": "accepted:mintty",
+  "rxvt": "accepted:rxvt",
+  "rxvt-unicode": "accepted:rxvt-unicode",
+  "st": "accepted:st",
+  "urxvt": "accepted:rxvt-unicode",
+  "xfce4-terminal": "accepted:Xfce Terminal",
+  "xterm": "accepted:xterm"
+ },
+ "origin": {
+  "Alacritty": [
+   "prior"
+  ],
+  "Console": [
+   "prior"
+  ],
+  "Eterm": [
+   "prior"
+  ],
+  "GNOME Terminal": [
+   "prior"
+  ],
+  "Ghostty": [
+   "prior"
+  ],
+  "Guake": [
+   "prior"
+  ],
+  "Hyper": [
+   "prior"
+  ],
+  "Konsole": [
+   "prior"
+  ],
+  "PuTTY": [
+   "prior"
+  ],
+  "Tabby": [
+   "prior"
+  ],
+  "Terminal": [
+   "prior"
+  ],
+  "Terminal.app": [
+   "prior"
+  ],
+  "Terminator": [
+   "prior"
+  ],
+  "Tilix": [
+   "prior"
+  ],
+  "Warp": [
+   "prior"
+  ],
+  "WezTerm": [
+   "prior"
+  ],
+  "Windows Terminal": [
+   "prior"
+  ],
+  "Yakuake": [
+   "prior"
+  ],
+  "foot": [
+   "prior"
+  ],
+  "gnome-terminal": [
+   "prior"
+  ],
+  "iTerm": [
+   "prior"
+  ],
+  "iTerm2": [
+   "prior"
+  ],
+  "kitty": [
+   "prior"
+  ],
+  "mintty": [
+   "prior"
+  ],
+  "rxvt": [
+   "prior"
+  ],
+  "rxvt-unicode": [
+   "prior"
+  ],
+  "st": [
+   "prior"
+  ],
+  "urxvt": [
+   "prior"
+  ],
+  "xfce4-terminal": [
+   "prior"
+  ],
+  "xterm": [
+   "prior"
+  ],
+  "PowerShell": [
+   "gemini"
+  ],
+  "Windows Console": [
+   "obvious-rejected"
+  ],
+  "cmd": [
+   "haiku",
+   "gemini"
+  ],
+  "screen": [
+   "gemini"
+  ],
+  "tmux": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "PowerShell",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Shells that run inside a terminal (bash, zsh, fish, tcsh)",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Windows Console",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Windows conhost: kernel and console subsystems, not emulators",
+   "jev": 0.13,
+   "cost": 0
+  },
+  {
+   "guess": "cmd",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Shells that run inside a terminal",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "screen",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "multiplexers (tmux, GNU screen, Zellij)",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "tmux",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "multiplexers (tmux, GNU screen, Zellij)",
+   "jev": 0.03,
+   "cost": 2
+  }
+ ]
+}

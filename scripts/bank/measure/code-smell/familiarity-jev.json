@@ -446,5 +446,53 @@
  "database-as-IPC": {
   "score": 1.81,
   "confidence": 0.55
+ },
+ "Magic Strings": {
+  "score": 4.24,
+  "confidence": 0.45
+ },
+ "Premature Optimization": {
+  "score": 4.55,
+  "confidence": 0.42
+ },
+ "Object Cesspool": {
+  "score": 1.26,
+  "confidence": 0.64
+ },
+ "Clever Code": {
+  "score": 4.1,
+  "confidence": 0.33
+ },
+ "Circular Dependency": {
+  "score": 4.48,
+  "confidence": 0.58
+ },
+ "Busy waiting": {
+  "score": 2.31,
+  "confidence": 0.34
+ },
+ "Coding by Exception": {
+  "score": 1.78,
+  "confidence": 0.48
+ },
+ "Programming by permutation": {
+  "score": 0.7,
+  "confidence": 0.68
+ },
+ "Reinventing the square wheel": {
+  "score": 2.51,
+  "confidence": 0.13
+ },
+ "Deep Nesting": {
+  "score": 4.93,
+  "confidence": 0.6
+ },
+ "Input Kluge": {
+  "score": 1.31,
+  "confidence": 0.58
+ },
+ "Ambiguous Viewpoint": {
+  "score": 0.75,
+  "confidence": 0.64
  }
 }

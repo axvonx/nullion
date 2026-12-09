@@ -438,5 +438,101 @@
  "Plundervolt": {
   "score": 0.51,
   "confidence": 0.76
+ },
+ "Cache timing attack": {
+  "score": 2.16,
+  "confidence": 0.69
+ },
+ "Adaptive chosen-ciphertext attack": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "Cross-protocol attack": {
+  "score": 1.67,
+  "confidence": 0.62
+ },
+ "Electromagnetic attack": {
+  "score": 1.5,
+  "confidence": 0.63
+ },
+ "Power analysis attack": {
+  "score": 1.41,
+  "confidence": 0.72
+ },
+ "Fluhrer-Mantin-Shamir attack": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "SSL stripping": {
+  "score": 2.53,
+  "confidence": 0.63
+ },
+ "Coppersmith's method": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Known-key attack": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "AlFardan RC4 attack": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "TIME": {
+  "score": 2.78,
+  "confidence": 0.0
+ },
+ "Zygalski sheets": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Algebraic attack": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "Distinguishing attack": {
+  "score": 1.72,
+  "confidence": 0.55
+ },
+ "KRACK": {
+  "score": 2.71,
+  "confidence": 0.59
+ },
+ "Pohlig–Hellman algorithm": {
+  "score": 0.88,
+  "confidence": 0.77
+ },
+ "Reflection attack": {
+  "score": 1.89,
+  "confidence": 0.64
+ },
+ "replay attack": {
+  "score": 3.61,
+  "confidence": 0.51
+ },
+ "Mantin attack": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Paul-Preneel attack": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "Hill climbing cryptanalysis": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "Bicycle attack": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "GoFetch": {
+  "score": 1.09,
+  "confidence": 0.43
+ },
+ "TLBleed": {
+  "score": 0.89,
+  "confidence": 0.69
  }
 }

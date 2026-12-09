@@ -1,0 +1,407 @@
+{
+ "id": "cache-replacement-policy",
+ "prompt": "Name a cache replacement policy",
+ "subtitle": "A named eviction rule, from CPUs to web caches; not expiry timers",
+ "has_spec": true,
+ "probes": 47,
+ "accepted": {
+  "2Q": "accepted:2Q",
+  "ARC": "accepted:ARC",
+  "Adaptive Replacement Cache": "accepted:ARC",
+  "Belady's": "accepted:Belady's MIN",
+  "Bélády's algorithm": "accepted:Belady's MIN",
+  "Clock": "accepted:CLOCK",
+  "DRRIP": "accepted:DRRIP",
+  "FIFO": "accepted:FIFO",
+  "First In First Out": "accepted:FIFO",
+  "LFRU": "accepted:LFRU",
+  "LFU": "accepted:LFU",
+  "LIRS": "accepted:LIRS",
+  "LRU": "accepted:LRU",
+  "LRU-K": "accepted:LRU-K",
+  "Least Frequently Used": "accepted:LFU",
+  "Least Recently Used": "accepted:LRU",
+  "MQ": "accepted:MQ",
+  "MRU": "accepted:MRU",
+  "MRU eviction": "accepted:MRU",
+  "Most Recently Used": "accepted:MRU",
+  "NRU": "accepted:NRU",
+  "Not Recently Used": "accepted:NRU",
+  "RRIP": "accepted:RRIP",
+  "Random": "accepted:random replacement",
+  "Random eviction": "accepted:random replacement",
+  "Random replacement": "accepted:random replacement",
+  "S3-FIFO": "accepted:S3-FIFO",
+  "SLRU": "accepted:SLRU",
+  "SRRIP": "accepted:SRRIP",
+  "Segmented LRU": "accepted:SLRU",
+  "Sieve": "accepted:SIEVE",
+  "TinyLFU": "accepted:TinyLFU",
+  "Two Queue": "accepted:2Q",
+  "W-TinyLFU": "accepted:W-TinyLFU",
+  "pseudo-LRU": "accepted:tree-PLRU",
+  "second chance": "accepted:second chance"
+ },
+ "origin": {
+  "2Q": [
+   "prior"
+  ],
+  "ARC": [
+   "prior"
+  ],
+  "Adaptive Replacement Cache": [
+   "prior"
+  ],
+  "Clock": [
+   "prior"
+  ],
+  "DRRIP": [
+   "prior"
+  ],
+  "FIFO": [
+   "prior"
+  ],
+  "First In First Out": [
+   "prior"
+  ],
+  "LFRU": [
+   "prior"
+  ],
+  "LFU": [
+   "prior"
+  ],
+  "LIRS": [
+   "prior"
+  ],
+  "LRU": [
+   "prior"
+  ],
+  "LRU-K": [
+   "prior"
+  ],
+  "Least Frequently Used": [
+   "prior"
+  ],
+  "Least Recently Used": [
+   "prior"
+  ],
+  "MQ": [
+   "prior"
+  ],
+  "MRU": [
+   "prior"
+  ],
+  "Most Recently Used": [
+   "prior"
+  ],
+  "NRU": [
+   "prior"
+  ],
+  "Not Recently Used": [
+   "prior"
+  ],
+  "RRIP": [
+   "prior"
+  ],
+  "Random": [
+   "prior"
+  ],
+  "Random eviction": [
+   "prior"
+  ],
+  "Random replacement": [
+   "prior"
+  ],
+  "S3-FIFO": [
+   "prior"
+  ],
+  "SLRU": [
+   "prior"
+  ],
+  "SRRIP": [
+   "prior"
+  ],
+  "Segmented LRU": [
+   "prior"
+  ],
+  "Sieve": [
+   "prior"
+  ],
+  "TinyLFU": [
+   "prior"
+  ],
+  "Two Queue": [
+   "prior"
+  ],
+  "W-TinyLFU": [
+   "prior"
+  ],
+  "pseudo-LRU": [
+   "prior"
+  ],
+  "second chance": [
+   "prior"
+  ],
+  "Belady's": [
+   "haiku",
+   "gemini"
+  ],
+  "Bélády's algorithm": [
+   "haiku"
+  ],
+  "FIFO with second chance": [
+   "haiku"
+  ],
+  "LIFO": [
+   "gemini"
+  ],
+  "LRU approximation": [
+   "haiku"
+  ],
+  "Least Costly": [
+   "haiku"
+  ],
+  "MRU eviction": [
+   "haiku"
+  ],
+  "OPT": [
+   "haiku"
+  ],
+  "Optimal": [
+   "haiku",
+   "gemini"
+  ],
+  "PLRU": [
+   "haiku",
+   "gemini"
+  ],
+  "Round robin": [
+   "haiku"
+  ],
+  "TTL": [
+   "haiku"
+  ],
+  "Time-based expiry": [
+   "haiku"
+  ],
+  "Working Set": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "FIFO with second chance",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Queue and sweep: FIFO, second chance, and CLOCK",
+   "jev": 1.79,
+   "cost": 1,
+   "form_of": "second chance"
+  },
+  {
+   "guess": "LIFO",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named rule for choosing which entry a full cache drops",
+   "jev": 1.67,
+   "cost": 1
+  },
+  {
+   "guess": "LRU approximation",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the approximations real systems ship, such as tree-PLRU in CPUs and bit-PLRU",
+   "jev": 1.74,
+   "cost": 1,
+   "form_of": "tree-PLRU"
+  },
+  {
+   "guess": "Least Costly",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Size and cost aware: GreedyDual, GreedyDual-Size, and GDSF",
+   "jev": 0.66,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Any named eviction rule from a real system, paper or hardware design"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "OPT",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Belady's MIN (align 2026-12-09: Famously called the optimal replacement policy; fair players count it",
+   "jev": 1.87,
+   "cost": 1
+  },
+  {
+   "guess": "Optimal",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Belady's MIN (align 2026-12-09: Famously called the optimal replacement policy; fair players count it",
+   "jev": 1.95,
+   "cost": 2
+  },
+  {
+   "guess": "PLRU",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "the approximations real systems ship, such as tree-PLRU in CPUs and bit-PLRU",
+   "jev": 1.96,
+   "cost": 2,
+   "form_of": "tree-PLRU"
+  },
+  {
+   "guess": "Round robin",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named rule for choosing which entry a full cache drops",
+   "jev": 1.11,
+   "cost": 1
+  },
+  {
+   "guess": "TTL",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Eviction triggers rather than rules: TTL expiry",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "Time-based expiry",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Eviction triggers rather than rules: TTL expiry",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Working Set",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Unnamed lists in a kernel or app",
+   "jev": 1.58,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Kernel page-replacement designs that have their own name"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "id": "disassembler",
+ "prompt": "Name a disassembler or decompiler",
+ "subtitle": "Not debuggers like gdb; bytecode and native tools both count",
+ "has_spec": true,
+ "probes": 32,
+ "accepted": {
+  "Binary Ninja": "accepted:Binary Ninja",
+  "CFR": "accepted:CFR",
+  "Capstone": "accepted:Capstone",
+  "Cutter": "accepted:Cutter",
+  "Ghidra": "accepted:Ghidra",
+  "Ghidra decompiler": "accepted:Ghidra",
+  "Hex-Rays": "accepted:Hex-Rays",
+  "Hopper": "accepted:Hopper",
+  "IDA": "accepted:IDA Pro",
+  "IDA Pro": "accepted:IDA Pro",
+  "ILSpy": "accepted:ILSpy",
+  "JD-GUI": "accepted:JD-GUI",
+  "Procyon": "accepted:Procyon",
+  "Radare": "accepted:radare2",
+  "Recaf": "accepted:Recaf",
+  "Snowman": "accepted:Snowman",
+  "apktool": "accepted:Apktool",
+  "dnSpy": "accepted:dnSpy",
+  "jadx": "accepted:jadx",
+  "objdump": "accepted:objdump",
+  "otool": "accepted:otool",
+  "r2": "accepted:radare2",
+  "radare2": "accepted:radare2",
+  "reko": "accepted:Reko",
+  "retdec": "accepted:RetDec"
+ },
+ "origin": {
+  "Binary Ninja": [
+   "prior"
+  ],
+  "CFR": [
+   "prior"
+  ],
+  "Capstone": [
+   "prior"
+  ],
+  "Cutter": [
+   "prior"
+  ],
+  "Ghidra": [
+   "prior"
+  ],
+  "Ghidra decompiler": [
+   "prior"
+  ],
+  "Hex-Rays": [
+   "prior"
+  ],
+  "Hopper": [
+   "prior"
+  ],
+  "IDA": [
+   "prior"
+  ],
+  "IDA Pro": [
+   "prior"
+  ],
+  "ILSpy": [
+   "prior"
+  ],
+  "JD-GUI": [
+   "prior"
+  ],
+  "Procyon": [
+   "prior"
+  ],
+  "Radare": [
+   "prior"
+  ],
+  "Recaf": [
+   "prior"
+  ],
+  "Snowman": [
+   "prior"
+  ],
+  "dnSpy": [
+   "prior"
+  ],
+  "jadx": [
+   "prior"
+  ],
+  "objdump": [
+   "prior"
+  ],
+  "r2": [
+   "prior"
+  ],
+  "radare2": [
+   "prior"
+  ],
+  "reko": [
+   "prior"
+  ],
+  "retdec": [
+   "prior"
+  ],
+  "OllyDbg": [
+   "gemini"
+  ],
+  "angr": [
+   "haiku"
+  ],
+  "apktool": [
+   "haiku"
+  ],
+  "decompiler.com": [
+   "gemini"
+  ],
+  "dumpbin": [
+   "gemini"
+  ],
+  "gdb": [
+   "haiku",
+   "gemini"
+  ],
+  "lldb": [
+   "gemini"
+  ],
+  "otool": [
+   "haiku",
+   "gemini"
+  ],
+  "x64dbg": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "OllyDbg",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Subcommands of debuggers",
+   "jev": 0.63,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "a program... that turns machine code... back into a readable listing"
+   ]
+  },
+  {
+   "guess": "angr",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "generic \"reverse engineering\" as a category",
+   "jev": 1.05,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "A program, engine or named framework"
+   ]
+  },
+  {
+   "guess": "decompiler.com",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Tools are accepted by program or project name",
+   "jev": 0.42,
+   "cost": 1
+  },
+  {
+   "guess": "dumpbin",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "binary inspectors that do not disassemble",
+   "jev": 1.26,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "binary inspectors that do not disassemble"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "gdb",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Subcommands of debuggers or one-shot commands",
+   "jev": 0.01,
+   "cost": 2
+  },
+  {
+   "guess": "lldb",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "lldb's disassemble",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "x64dbg",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Subcommands of debuggers",
+   "jev": 0.33,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "a program... that turns machine code... back into a readable listing"
+   ]
+  }
+ ]
+}

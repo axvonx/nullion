@@ -13,6 +13,7 @@ An audio or video player application that plays media files or streams on a comp
 - Any audio or video player application, current or historical, on any platform.
 - Terminal and command-line players, counted as their own program names (cmus, moc).
 - Players known by program name or project name when that is how people say it (VLC, mpv, Winamp).
+- Jellyfin Media Player (align 2026-12-09: It is a standalone desktop player app that plays media files and streams, like Plex Media Player.)
 
 ## Out
 - Streaming services and websites (Spotify, Netflix, YouTube).
@@ -31,3 +32,6 @@ An audio or video player application that plays media files or streams on a comp
 - leak: Rhythmbox, Banshee, Miro, SMPlayer, Clementine
 - race: XBMC, GNOME Videos, MPC-HC, iTunes, RealPlayer
 - heisenbug: cmus, moc, mpg123, ogg123, Windows Media Player
+
+## Rulings
+- 2026-12-09 · Jellyfin Media Player is in · by: align (two Sonnet calls agreed) · owner may veto

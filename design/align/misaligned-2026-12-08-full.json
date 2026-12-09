@@ -1,0 +1,3202 @@
+{
+ "rows": {
+  "aapi-computing-pioneer": [
+   {
+    "guess": "Yao Qizhi",
+    "hot": false,
+    "clause": "classifies only by nationality",
+    "votes": [
+     [
+      "alias",
+      "Andrew Yao",
+      "Chinese name of Andrew Yao, the Turing Award winner already listed."
+     ],
+     [
+      "alias",
+      "Andrew Yao",
+      "Chinese name of Andrew Yao, the Turing Award winner already listed"
+     ]
+    ],
+    "outcome": "alias of Andrew Yao"
+   }
+  ],
+  "apple-macintosh-model": [
+   {
+    "guess": "Macintosh Performa",
+    "hot": false,
+    "clause": "Bare series names covering several models",
+    "votes": [
+     [
+      "redirect",
+      "series",
+      "Performa is a line covering dozens of models, not one machine."
+     ],
+     [
+      "redirect",
+      "series",
+      "Series covering many Performa models; no single answer."
+     ]
+    ],
+    "outcome": "redirect (series)"
+   },
+   {
+    "guess": "Macintosh Quadra",
+    "hot": false,
+    "clause": "Bare series names covering several models",
+    "votes": [
+     [
+      "redirect",
+      "series",
+      "Quadra is a line covering many models, not one machine."
+     ],
+     [
+      "redirect",
+      "series",
+      "Series covering many Quadra models; no single answer."
+     ]
+    ],
+    "outcome": "redirect (series)"
+   },
+   {
+    "guess": "PowerBook",
+    "hot": false,
+    "clause": "Bare series names covering several models",
+    "votes": [
+     [
+      "redirect",
+      "series",
+      "PowerBook is a line covering many models, not one machine."
+     ],
+     [
+      "redirect",
+      "series",
+      "Series covering many models; no single answer."
+     ]
+    ],
+    "outcome": "redirect (series)"
+   }
+  ],
+  "approximate-nearest-neighbor-index": [
+   {
+    "guess": "HNSWFlat",
+    "hot": false,
+    "clause": "API classes and function names, such as FAISS's IndexHNSWFlat",
+    "votes": [
+     [
+      "alias",
+      "HNSW",
+      "FAISS's HNSW-with-flat-storage index class is just the HNSW graph index."
+     ],
+     [
+      "alias",
+      "HNSW",
+      "FAISS's HNSW-Flat index class is just the HNSW graph index with flat storage."
+     ]
+    ],
+    "outcome": "alias of HNSW"
+   }
+  ],
+  "arm-core": [
+   {
+    "guess": "ARM Cortex-M",
+    "hot": false,
+    "clause": "Family names with no model number",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Cortex-M is a family mapping to many core models"
+     ],
+     [
+      "redirect",
+      "series",
+      "Cortex-M is a series mapping to many specific M-cores."
+     ]
+    ],
+    "outcome": "redirect (family)"
+   },
+   {
+    "guess": "ARM11",
+    "hot": true,
+    "clause": "ARM11 as a family",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "ARM11 is a family; maps to ARM1136, ARM1176 and others"
+     ],
+     [
+      "redirect",
+      "family",
+      "ARM11 is a family covering several cores (ARM1136, ARM1176, ARM1156)."
+     ]
+    ],
+    "outcome": "redirect (family)"
+   }
+  ],
+  "bug": [
+   {
+    "guess": "Typo",
+    "hot": true,
+    "clause": "Any named kind of software bug",
+    "votes": [
+     [
+      "widen",
+      "Typo",
+      "A typo is a common, nameable kind of code defect players readily name."
+     ],
+     [
+      "widen",
+      "Typographical error",
+      "Named unprompted; a typo is a common kind of code defect, fairly counted"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Typo"
+   },
+   {
+    "guess": "goto fail",
+    "hot": false,
+    "clause": "never one specific instance of a bug",
+    "votes": [
+     [
+      "redirect",
+      "other",
+      "Specific incident (Apple SSL bug); not a kind, maps to no particular answer."
+     ],
+     [
+      "subtitle",
+      "no specific incidents, only kinds",
+      "Apple's goto fail is one specific incident; player can't infer that"
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "regression",
+    "hot": false,
+    "clause": "regression",
+    "votes": [
+     [
+      "subtitle",
+      "process terms, not defect kinds",
+      "Regression is a process term; subtitle must say such terms are excluded."
+     ],
+     [
+      "subtitle",
+      "not a process term",
+      "A regression is a process term, and a player can't infer that exclusion"
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "cache-replacement-policy": [
+   {
+    "guess": "Belady's",
+    "hot": true,
+    "clause": "Belady's MIN/OPT: an offline oracle",
+    "votes": [
+     [
+      "widen",
+      "Belady's MIN",
+      "Famously called the optimal replacement policy; fair players count it, and no owner ruling blocks it."
+     ],
+     [
+      "widen",
+      "Belady's MIN",
+      "Named unprompted; the out-rule is only a draft, not a settled owner ruling."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Belady's MIN"
+   },
+   {
+    "guess": "Bélády's algorithm",
+    "hot": false,
+    "clause": "Belady's MIN/OPT: an offline oracle",
+    "votes": [
+     [
+      "widen",
+      "Belady's MIN",
+      "Same algorithm as Belady's; the out-rule is not inferable from the prompt."
+     ],
+     [
+      "widen",
+      "Belady's MIN",
+      "Textbooks list optimal replacement as a policy; a fair player counts it."
+     ]
+    ],
+    "outcome": "alias of Belady's MIN (widened to an answer it already is)"
+   },
+   {
+    "guess": "OPT",
+    "hot": false,
+    "clause": "Belady's MIN/OPT: an offline oracle",
+    "votes": [
+     [
+      "widen",
+      "Belady's MIN",
+      "OPT is the standard name for the same optimal replacement policy."
+     ],
+     [
+      "widen",
+      "Belady's MIN",
+      "Textbooks list optimal replacement as a policy; a fair player counts it."
+     ]
+    ],
+    "outcome": "widen dropped: already a name of Belady's MIN; as its alias: a single common English word"
+   }
+  ],
+  "chatbot": [
+   {
+    "guess": "Microsoft Office Assistant",
+    "hot": false,
+    "clause": "Non-conversational help or search features",
+    "votes": [
+     [
+      "subtitle",
+      "conversation required, not help mascots",
+      "Clippy-style help helper is rightly out, but players can't infer that from the prompt."
+     ],
+     [
+      "subtitle",
+      "no help-feature mascots",
+      "Clippy-style Office Assistant is a non-conversational help feature; subtitle should exclude it."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "clustering-algorithm": [
+   {
+    "guess": "Leiden",
+    "hot": false,
+    "clause": "Graph community detection (Louvain, Leiden, Infomap), unless the owner rules it in",
+    "votes": [
+     [
+      "widen",
+      "Leiden algorithm",
+      "Widely used as clustering (e.g. single-cell); fair players count it as clustering."
+     ],
+     [
+      "subtitle",
+      "no community detection",
+      "Same excluded graph community detection clause as Louvain; subtitle must state the rule."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "Louvain",
+    "hot": false,
+    "clause": "Graph community detection (Louvain, Leiden, Infomap), unless the owner rules it in",
+    "votes": [
+     [
+      "widen",
+      "Louvain method",
+      "Graph community detection is clustering of nodes; players would reasonably count it."
+     ],
+     [
+      "subtitle",
+      "no community detection",
+      "Graph community detection is excluded by definition; players may reasonably think graph modularity clustering counts, so subtitle should say it."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "code-smell": [
+   {
+    "guess": "Deep nesting",
+    "hot": true,
+    "clause": "a named symptom of it",
+    "votes": [
+     [
+      "widen",
+      "Deep Nesting",
+      "Widely named smell (arrow code); a named symptom of poor design, fair to include."
+     ],
+     [
+      "widen",
+      "Deeply nested code",
+      "Widely named smell (arrow code); fair reading includes it, and players named it unprompted."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Deep Nesting"
+   },
+   {
+    "guess": "Goto",
+    "hot": false,
+    "clause": "Gotchas that experts do not call smells",
+    "votes": [
+     [
+      "subtitle",
+      "Language features aren't smells",
+      "Goto is a construct, not a named smell; player can't infer exclusion."
+     ],
+     [
+      "redirect",
+      "other",
+      "A language construct, not a named smell; maps to no particular answer."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "collision-detection-algorithm": [
+   {
+    "guess": "AABB",
+    "hot": true,
+    "clause": "a bounding volume is a shape, not a method",
+    "votes": [
+     [
+      "subtitle",
+      "bounding shapes, not methods",
+      "The definition rightly excludes bare bounding shapes, but players can't infer it."
+     ],
+     [
+      "redirect",
+      "other",
+      "A bare shape name spanning AABB tree and swept AABB, so it maps to several answers."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "Axis-Aligned Bounding Box",
+    "hot": false,
+    "clause": "a bounding volume is a shape, not a method",
+    "votes": [
+     [
+      "subtitle",
+      "bounding shapes, not methods",
+      "The definition rightly excludes bare bounding shapes, but players can't infer it."
+     ],
+     [
+      "subtitle",
+      "methods, not bounding shapes or single tests",
+      "A bare bounding shape is not a method; the subtitle must say so."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Axis-aligned bounding box (AABB) overlap test",
+    "hot": false,
+    "clause": "an AABB overlap check",
+    "votes": [
+     [
+      "subtitle",
+      "single overlap tests don't count",
+      "A lone overlap test is not an algorithm family; rule is not inferable."
+     ],
+     [
+      "subtitle",
+      "methods, not bounding shapes or single tests",
+      "A single overlap check is not a named method; players can't infer that."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Bounding box",
+    "hot": false,
+    "clause": "\"bounding box\" alone",
+    "votes": [
+     [
+      "subtitle",
+      "bounding shapes, not methods",
+      "The definition rightly excludes bare bounding shapes, but players can't infer it."
+     ],
+     [
+      "subtitle",
+      "methods, not bounding shapes or single tests",
+      "A bare bounding shape is not a method; the subtitle must say so."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Bounding sphere",
+    "hot": false,
+    "clause": "a bounding volume is a shape, not a method",
+    "votes": [
+     [
+      "subtitle",
+      "bounding shapes, not methods",
+      "The definition rightly excludes bare bounding shapes, but players can't infer it."
+     ],
+     [
+      "subtitle",
+      "methods, not bounding shapes or single tests",
+      "A bare bounding shape is not a method; the subtitle must say so."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "OBB",
+    "hot": false,
+    "clause": "a bounding volume is a shape, not a method",
+    "votes": [
+     [
+      "subtitle",
+      "bounding shapes, not methods",
+      "The definition rightly excludes bare bounding shapes, but players can't infer it."
+     ],
+     [
+      "subtitle",
+      "methods, not bounding shapes or single tests",
+      "A bare bounding shape is not a method; the subtitle must say so."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Oriented bounding box",
+    "hot": false,
+    "clause": "a bounding volume is a shape, not a method",
+    "votes": [
+     [
+      "subtitle",
+      "bounding shapes, not methods",
+      "The definition rightly excludes bare bounding shapes, but players can't infer it."
+     ],
+     [
+      "subtitle",
+      "methods, not bounding shapes or single tests",
+      "A bare bounding shape is not a method; the subtitle must say so."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "capsule-capsule",
+    "hot": false,
+    "clause": "a capsule or hitbox",
+    "votes": [
+     [
+      "subtitle",
+      "single shape-pair tests don't count",
+      "A shape-pair overlap test isn't a named method; rule is not inferable."
+     ],
+     [
+      "subtitle",
+      "methods, not bounding shapes or single tests",
+      "A single shape-pair test is not a named method; players can't infer that."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "circle-circle",
+    "hot": false,
+    "clause": "Single tests and bare shapes",
+    "votes": [
+     [
+      "subtitle",
+      "single shape-pair tests don't count",
+      "A shape-pair overlap test isn't a named method; rule is not inferable."
+     ],
+     [
+      "subtitle",
+      "methods, not bounding shapes or single tests",
+      "A single shape-pair test is not a named method; players can't infer that."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "sphere-sphere",
+    "hot": false,
+    "clause": "a sphere test",
+    "votes": [
+     [
+      "subtitle",
+      "single shape-pair tests don't count",
+      "A shape-pair overlap test isn't a named method; rule is not inferable."
+     ],
+     [
+      "subtitle",
+      "methods, not bounding shapes or single tests",
+      "A single shape-pair test is not a named method; players can't infer that."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "complexity-class": [
+   {
+    "guess": "FP",
+    "hot": false,
+    "clause": "Non-decision classes such as function classes (FP, TFNP)",
+    "votes": [
+     [
+      "widen",
+      "Function Polynomial time",
+      "Well-known complexity class; bank already accepts #P and PPAD, so the function-class exclusion is unprincipled."
+     ],
+     [
+      "widen",
+      "FP (function polynomial time)",
+      "Bank already accepts #P and PPAD; FP is a standard Zoo class."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Function Polynomial time"
+   }
+  ],
+  "computational-geometry-algorithm": [
+   {
+    "guess": "Delaunay triangulation",
+    "hot": true,
+    "clause": "Geometric objects named without a method",
+    "votes": [
+     [
+      "subtitle",
+      "objects, not methods",
+      "Object named alone; subtitle says methods but doesn't rule out outputs clearly."
+     ],
+     [
+      "redirect",
+      "problem",
+      "An object that several algorithms build (Bowyer–Watson, Lawson flip, Guibas–Stolfi); not one method."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "computer-port": [
+   {
+    "guess": "EIA-232",
+    "hot": false,
+    "clause": "RS-232 as a signal standard",
+    "votes": [
+     [
+      "alias",
+      "serial port",
+      "Another name for the serial port's RS-232 standard."
+     ],
+     [
+      "subtitle",
+      "connectors, not signalling standards",
+      "EIA-232 is the same signal standard as RS-232, so it gets the same rule."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "LPT",
+    "hot": false,
+    "clause": "Per-instance device names",
+    "votes": [
+     [
+      "alias",
+      "parallel port",
+      "LPT is the name used only for the parallel port."
+     ],
+     [
+      "alias",
+      "parallel port",
+      "LPT is the generic name for the parallel port; only LPT1 is per-instance."
+     ]
+    ],
+    "outcome": "alias of parallel port"
+   },
+   {
+    "guess": "RS-232",
+    "hot": false,
+    "clause": "RS-232 as a signal standard",
+    "votes": [
+     [
+      "alias",
+      "serial port",
+      "Names the serial port standard; typing it should score serial port."
+     ],
+     [
+      "subtitle",
+      "connectors, not signalling standards",
+      "RS-232 is a signal standard; the subtitle should exclude it."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "consensus-protocol": [
+   {
+    "guess": "PoS",
+    "hot": true,
+    "clause": "proof of stake",
+    "votes": [
+     [
+      "subtitle",
+      "not a mechanism like proof of stake",
+      "Proof of stake is a mechanism, not a named protocol; subtitle only excludes proof of work."
+     ],
+     [
+      "redirect",
+      "other",
+      "Abbreviation of proof of stake, a mechanism spanning several protocols, not one."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "Proof of Stake",
+    "hot": true,
+    "clause": "Mechanisms and properties rather than protocols: proof of stake",
+    "votes": [
+     [
+      "subtitle",
+      "not a mechanism like proof of stake",
+      "Proof of stake is a mechanism, not a named protocol; subtitle only excludes proof of work."
+     ],
+     [
+      "redirect",
+      "other",
+      "A mechanism used by several answers (Ouroboros, Algorand, Casper FFG), not one protocol."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "cryptographic-attack": [
+   {
+    "guess": "Replay attack",
+    "hot": true,
+    "clause": "replay attacks count only under a crypto-specific name",
+    "votes": [
+     [
+      "widen",
+      "replay attack",
+      "Named unprompted; bank already accepts man-in-the-middle and reflection attack, so excluding it is unprincipled."
+     ],
+     [
+      "widen",
+      "replay attack",
+      "Named unprompted; the bank already accepts man-in-the-middle and reflection attacks, so replay fits."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "replay attack"
+   }
+  ],
+  "cryptographic-hardness-assumption": [
+   {
+    "guess": "lattice problems",
+    "hot": false,
+    "clause": "generic phrases with no name",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Maps to several lattice answers (SVP, CVP, SIS, LWE), none in particular."
+     ],
+     [
+      "redirect",
+      "family",
+      "Generic category mapping to many answers like SVP, LWE, SIS."
+     ]
+    ],
+    "outcome": "redirect (family)"
+   },
+   {
+    "guess": "pairing-based assumptions",
+    "hot": false,
+    "clause": "Named variants and families of assumptions",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Names a family covering BDH, co-CDH, SXDH, q-SDH, not one answer."
+     ],
+     [
+      "redirect",
+      "family",
+      "Names a family covering several answers like BDH, co-CDH, SXDH."
+     ]
+    ],
+    "outcome": "redirect (family)"
+   }
+  ],
+  "defunct-computer-company": [
+   {
+    "guess": "Packard Bell",
+    "hot": true,
+    "clause": "Brands a living owner still sells under",
+    "votes": [
+     [
+      "widen",
+      "Packard Bell",
+      "Company absorbed by Acer, brand retired; same as Compaq, which is in."
+     ],
+     [
+      "widen",
+      "Packard Bell",
+      "Company absorbed into NEC, then Acer; brand effectively retired, so a fair guess."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Packard Bell"
+   },
+   {
+    "guess": "eMachines",
+    "hot": false,
+    "clause": "Brands a living owner still sells under",
+    "votes": [
+     [
+      "widen",
+      "eMachines",
+      "Company absorbed by Gateway then Acer, brand retired; same as Compaq, which is in."
+     ],
+     [
+      "widen",
+      "eMachines",
+      "Company was absorbed by Gateway in 2004, and the brand is retired."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "eMachines"
+   }
+  ],
+  "disassembler": [
+   {
+    "guess": "otool",
+    "hot": true,
+    "clause": "otool -tv",
+    "votes": [
+     [
+      "widen",
+      "otool",
+      "Named unprompted; a fair player counts it as objdump's Mach-O counterpart, and -tv is its disassembly mode."
+     ],
+     [
+      "widen",
+      "otool",
+      "Mach-O counterpart of objdump, which is accepted; named unprompted and can disassemble with -tv."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "otool"
+   }
+  ],
+  "display-technology": [
+   {
+    "guess": "laser projector",
+    "hot": false,
+    "clause": "Finished products: monitors, TVs, projectors",
+    "votes": [
+     [
+      "alias",
+      "Laser projection",
+      "A laser projector is a device using laser projection; same technology, product-form name."
+     ],
+     [
+      "alias",
+      "Laser projection",
+      "A laser projector is a device using laser projection; it maps to that one answer."
+     ]
+    ],
+    "outcome": "alias of Laser projection"
+   }
+  ],
+  "domain-specific-language": [
+   {
+    "guess": "Dockerfile",
+    "hot": true,
+    "clause": "a Dockerfile",
+    "votes": [
+     [
+      "widen",
+      "Dockerfile",
+      "Named notation like Makefile, which is already listed; players name it as a language."
+     ],
+     [
+      "widen",
+      "Dockerfile",
+      "Names the build-notation language like Makefile, which is already accepted; players type it unprompted."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Dockerfile"
+   }
+  ],
+  "elliptic-curve": [
+   {
+    "guess": "Edwards curve",
+    "hot": false,
+    "clause": "Edwards form",
+    "votes": [
+     [
+      "subtitle",
+      "forms, not specific curves",
+      "Player can't infer that model forms are excluded; subtitle must say it."
+     ],
+     [
+      "redirect",
+      "family",
+      "Model form covering several named curves, not one specific curve."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "Montgomery curve",
+    "hot": false,
+    "clause": "Coordinate or model forms with no specific curve: Weierstrass, Montgomery form",
+    "votes": [
+     [
+      "subtitle",
+      "forms, not specific curves",
+      "Player can't infer that model forms are excluded; subtitle must say it."
+     ],
+     [
+      "redirect",
+      "family",
+      "Model form covering Curve25519, Curve448 and others, so no single answer."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "Twisted Edwards",
+    "hot": false,
+    "clause": "Edwards form",
+    "votes": [
+     [
+      "subtitle",
+      "forms, not specific curves",
+      "Player can't infer that model forms are excluded; subtitle must say it."
+     ],
+     [
+      "redirect",
+      "family",
+      "Model form covering many curves such as edwards25519 and Ed448."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "Weierstrass curve",
+    "hot": false,
+    "clause": "Weierstrass",
+    "votes": [
+     [
+      "subtitle",
+      "forms, not specific curves",
+      "Player can't infer that model forms are excluded; subtitle must say it."
+     ],
+     [
+      "redirect",
+      "family",
+      "Model form covering many named curves, not one specific curve."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "y^2 = x^3 + 7",
+    "hot": false,
+    "clause": "Coordinate or model forms with no specific curve",
+    "votes": [
+     [
+      "alias",
+      "secp256k1",
+      "Equation defining secp256k1's curve; used only for that one curve."
+     ],
+     [
+      "redirect",
+      "family",
+      "Equation shared by secp256k1, secp224k1, secp192k1 and secp160k1, so no single answer."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "exploit-mitigation": [
+   {
+    "guess": "grsecurity",
+    "hot": false,
+    "clause": "Whole products or patch sets as wholes",
+    "votes": [
+     [
+      "redirect",
+      "program",
+      "A patch set bundling several mitigations (PaX, UDEREF, KERNEXEC), not one named defence."
+     ],
+     [
+      "subtitle",
+      "patch sets and products don't count",
+      "Subtitle says OS or hardware defence; a whole product isn't a named mitigation."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "fuzzer": [
+   {
+    "guess": "ClusterFuzz",
+    "hot": true,
+    "clause": "Fuzzing services and infrastructure",
+    "votes": [
+     [
+      "redirect",
+      "other",
+      "Infrastructure that runs several fuzzers (libFuzzer, AFL++, honggfuzz), not one answer."
+     ],
+     [
+      "widen",
+      "ClusterFuzz",
+      "Named unprompted; players fairly count Google's fuzzing platform as a fuzzer."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "OSS-Fuzz",
+    "hot": true,
+    "clause": "Fuzzing services and infrastructure",
+    "votes": [
+     [
+      "redirect",
+      "other",
+      "Service running several fuzzers (libFuzzer, AFL++, honggfuzz), so it maps to no single answer."
+     ],
+     [
+      "widen",
+      "OSS-Fuzz",
+      "Named unprompted; players fairly count Google's fuzzing project as a fuzzer."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "game-ai-technique": [
+   {
+    "guess": "BFS",
+    "hot": false,
+    "clause": "breadth-first search",
+    "votes": [
+     [
+      "subtitle",
+      "General algorithms excluded; game-AI techniques only",
+      "Owner ruling excludes general search not named as game-AI technique; player can't infer it."
+     ],
+     [
+      "subtitle",
+      "game-AI methods, not general algorithms",
+      "Named in the owner ruling as a general search method that is out."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Breadth-first search",
+    "hot": false,
+    "clause": "breadth-first search",
+    "votes": [
+     [
+      "subtitle",
+      "General algorithms excluded; game-AI techniques only",
+      "Owner ruling excludes general search not named as game-AI technique; player can't infer it."
+     ],
+     [
+      "subtitle",
+      "game-AI methods, not general algorithms",
+      "Named in the owner ruling as a general search method that is out."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "DFS",
+    "hot": false,
+    "clause": "General machine-learning and search algorithms that the game-AI literature does not name as its own",
+    "votes": [
+     [
+      "subtitle",
+      "General algorithms excluded; game-AI techniques only",
+      "General search not named as game-AI technique is out per owner ruling."
+     ],
+     [
+      "subtitle",
+      "game-AI methods, not general algorithms",
+      "General search algorithm; the owner ruling excludes it unless game-AI sources name it."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Depth-first search",
+    "hot": false,
+    "clause": "General machine-learning and search algorithms that the game-AI literature does not name as its own",
+    "votes": [
+     [
+      "subtitle",
+      "General algorithms excluded; game-AI techniques only",
+      "General search not named as game-AI technique is out per owner ruling."
+     ],
+     [
+      "subtitle",
+      "game-AI methods, not general algorithms",
+      "General search algorithm; the owner ruling excludes it unless game-AI sources name it."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Heuristic search",
+    "hot": false,
+    "clause": "General machine-learning and search algorithms that the game-AI literature does not name as its own",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Broad family covering A*, IDA*, and others, not one specific technique."
+     ],
+     [
+      "redirect",
+      "family",
+      "Broad family covering A*, IDA*, and others, not one technique."
+     ]
+    ],
+    "outcome": "redirect (family)"
+   },
+   {
+    "guess": "Procedural content generation",
+    "hot": false,
+    "clause": "for making a non-player agent",
+    "votes": [
+     [
+      "subtitle",
+      "Agent behaviour only, not content generation",
+      "Line is sound: generates content, not agent decisions; subtitle must say so."
+     ],
+     [
+      "subtitle",
+      "agent decisions, not content generation",
+      "Level generation isn't about a non-player agent deciding or acting."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Procedural generation",
+    "hot": false,
+    "clause": "for making a non-player agent",
+    "votes": [
+     [
+      "subtitle",
+      "Agent behaviour only, not content generation",
+      "Line is sound: generates content, not agent decisions; subtitle must say so."
+     ],
+     [
+      "subtitle",
+      "agent decisions, not content generation",
+      "Level generation isn't about a non-player agent deciding or acting."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "game-engine": [
+   {
+    "guess": "Unreal 5",
+    "hot": false,
+    "clause": "engine versions",
+    "votes": [
+     [
+      "alias",
+      "Unreal Engine",
+      "Version of Unreal Engine; UE5 and Unreal Engine 5 already listed under it"
+     ],
+     [
+      "alias",
+      "Unreal Engine",
+      "A version of Unreal Engine, which is already an answer (UE5 is listed)."
+     ]
+    ],
+    "outcome": "alias of Unreal Engine"
+   }
+  ],
+  "gpu-microarchitecture": [
+   {
+    "guess": "Alchemist",
+    "hot": false,
+    "clause": "Alchemist and Battlemage are product lines",
+    "votes": [
+     [
+      "alias",
+      "Xe-HPG",
+      "Alchemist is the codename for the first-generation Xe-HPG design."
+     ],
+     [
+      "alias",
+      "Xe-HPG",
+      "Alchemist is the name for the first Xe-HPG generation."
+     ]
+    ],
+    "outcome": "alias dropped: a single common English word"
+   },
+   {
+    "guess": "Battlemage",
+    "hot": false,
+    "clause": "Alchemist and Battlemage are product lines",
+    "votes": [
+     [
+      "alias",
+      "Xe2",
+      "Battlemage is the codename for the second-generation Xe2 design."
+     ],
+     [
+      "alias",
+      "Xe2",
+      "Battlemage is the name for Intel's Xe2 generation."
+     ]
+    ],
+    "outcome": "alias of Xe2"
+   }
+  ],
+  "graphics-api": [
+   {
+    "guess": "Cairo",
+    "hot": false,
+    "clause": "for issuing GPU rendering or compute commands",
+    "votes": [
+     [
+      "widen",
+      "Cairo",
+      "A 2D vector graphics library for drawing, like Skia and Direct2D, fits the prompt."
+     ],
+     [
+      "widen",
+      "Cairo",
+      "A 2D vector graphics library for drawing, comparable to Skia and Quartz 2D in the list."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Cairo"
+   }
+  ],
+  "instruction-set-architecture": [
+   {
+    "guess": "Thumb",
+    "hot": false,
+    "clause": "ISA extensions and modes: SSE, AVX, MMX, NEON, Thumb, VFP",
+    "votes": [
+     [
+      "subtitle",
+      "extensions and modes don't count",
+      "Thumb is an ARM instruction set mode; player can't infer exclusion"
+     ],
+     [
+      "subtitle",
+      "extensions and modes don't count",
+      "Thumb is an ARM instruction set mode; player can't infer exclusion."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "join-algorithm": [
+   {
+    "guess": "Hash",
+    "hot": false,
+    "clause": "Hash family: hash join",
+    "votes": [
+     [
+      "alias",
+      "hash join",
+      "Bare 'Hash' is shorthand for the hash join, the answer 'hash join'."
+     ],
+     [
+      "redirect",
+      "family",
+      "Names the hash family, which covers several answers, not one specific join."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "Merge",
+    "hot": false,
+    "clause": "sort-merge join",
+    "votes": [
+     [
+      "alias",
+      "sort-merge join",
+      "Bare 'Merge' is shorthand for merge join, an alias of sort-merge join."
+     ],
+     [
+      "alias",
+      "sort-merge join",
+      "Shorthand for sort-merge join, the merge-based join; 'merge join' is already an alias."
+     ]
+    ],
+    "outcome": "alias dropped: a single common English word"
+   }
+  ],
+  "keyboard-layout": [
+   {
+    "guess": "Kinesis Advantage layout",
+    "hot": false,
+    "clause": "Keyboard models, brands",
+    "votes": [
+     [
+      "subtitle",
+      "keyboard models, not layouts",
+      "Kinesis Advantage is a keyboard model; its layout is generic QWERTY-based, so the model is out."
+     ],
+     [
+      "subtitle",
+      "keyboard models, not layouts",
+      "Kinesis Advantage is a keyboard model; its layout is generally QWERTY-based, so not a distinct layout."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "linux-boot-parameter": [
+   {
+    "guess": "console=tty0",
+    "hot": false,
+    "clause": "Values and instances",
+    "votes": [
+     [
+      "alias",
+      "console",
+      "value of console parameter"
+     ],
+     [
+      "alias",
+      "console",
+      "Value instance of the console parameter"
+     ]
+    ],
+    "outcome": "alias of console"
+   },
+   {
+    "guess": "console=ttyS0",
+    "hot": true,
+    "clause": "Values and instances",
+    "votes": [
+     [
+      "alias",
+      "console",
+      "value of console parameter"
+     ],
+     [
+      "alias",
+      "console",
+      "Value instance of the console parameter"
+     ]
+    ],
+    "outcome": "alias of console"
+   },
+   {
+    "guess": "init=/bin/bash",
+    "hot": false,
+    "clause": "Values and instances",
+    "votes": [
+     [
+      "alias",
+      "init",
+      "value of init parameter"
+     ],
+     [
+      "alias",
+      "init",
+      "Value instance of the init parameter"
+     ]
+    ],
+    "outcome": "alias of init"
+   },
+   {
+    "guess": "init=/sbin/init",
+    "hot": false,
+    "clause": "Values and instances",
+    "votes": [
+     [
+      "alias",
+      "init",
+      "value of init parameter"
+     ],
+     [
+      "alias",
+      "init",
+      "Value instance of the init parameter"
+     ]
+    ],
+    "outcome": "alias of init"
+   },
+   {
+    "guess": "isolcpus=1-3",
+    "hot": false,
+    "clause": "Values and instances",
+    "votes": [
+     [
+      "alias",
+      "isolcpus",
+      "instance of isolcpus with CPU list value"
+     ],
+     [
+      "alias",
+      "isolcpus",
+      "Value instance of isolcpus"
+     ]
+    ],
+    "outcome": "alias of isolcpus"
+   },
+   {
+    "guess": "nohz_full=1-7",
+    "hot": false,
+    "clause": "Values and instances",
+    "votes": [
+     [
+      "alias",
+      "nohz_full",
+      "instance of nohz_full with CPU list value"
+     ],
+     [
+      "alias",
+      "nohz_full",
+      "Value instance of nohz_full"
+     ]
+    ],
+    "outcome": "alias of nohz_full"
+   },
+   {
+    "guess": "root=/dev/sda1",
+    "hot": false,
+    "clause": "Values and instances",
+    "votes": [
+     [
+      "alias",
+      "root",
+      "value of root parameter"
+     ],
+     [
+      "alias",
+      "root",
+      "Instance value of the root parameter"
+     ]
+    ],
+    "outcome": "alias of root"
+   },
+   {
+    "guess": "root=UUID=",
+    "hot": false,
+    "clause": "Values and instances",
+    "votes": [
+     [
+      "alias",
+      "root",
+      "value form of root parameter"
+     ],
+     [
+      "alias",
+      "root",
+      "A root value form of the single answer root"
+     ]
+    ],
+    "outcome": "alias of root"
+   }
+  ],
+  "linux-device-node": [
+   {
+    "guess": "/dev/cdrom",
+    "hot": false,
+    "clause": "Sockets, FIFOs and symlinks under /dev",
+    "votes": [
+     [
+      "alias",
+      "/dev/sr0",
+      "Conventional symlink to the optical drive node /dev/sr0."
+     ],
+     [
+      "alias",
+      "/dev/sr0",
+      "Conventional symlink to the optical drive node, a name used only for it."
+     ]
+    ],
+    "outcome": "alias of /dev/sr0"
+   },
+   {
+    "guess": "/dev/stderr",
+    "hot": true,
+    "clause": "Sockets, FIFOs and symlinks under /dev",
+    "votes": [
+     [
+      "widen",
+      "/dev/stderr",
+      "Universally known /dev path; fair player counts it, no owner ruling excludes."
+     ],
+     [
+      "widen",
+      "/dev/stderr",
+      "Players name it unprompted and read it as a standard /dev entry; fair to include."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "/dev/stderr"
+   },
+   {
+    "guess": "/dev/stdin",
+    "hot": true,
+    "clause": "Sockets, FIFOs and symlinks under /dev",
+    "votes": [
+     [
+      "widen",
+      "/dev/stdin",
+      "Universally known /dev path; fair player counts it, no owner ruling excludes."
+     ],
+     [
+      "widen",
+      "/dev/stdin",
+      "Players name it unprompted and read it as a standard /dev entry; fair to include."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "/dev/stdin"
+   },
+   {
+    "guess": "/dev/stdout",
+    "hot": true,
+    "clause": "Sockets, FIFOs and symlinks under /dev",
+    "votes": [
+     [
+      "widen",
+      "/dev/stdout",
+      "Universally known /dev path; fair player counts it, no owner ruling excludes."
+     ],
+     [
+      "widen",
+      "/dev/stdout",
+      "Players name it unprompted and read it as a standard /dev entry; fair to include."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "/dev/stdout"
+   }
+  ],
+  "linux-kernel-thread": [
+   {
+    "guess": "cpuhp/0",
+    "hot": false,
+    "clause": "Per-instance names",
+    "votes": [
+     [
+      "alias",
+      "cpuhp",
+      "Per-CPU instance of the cpuhp hotplug thread answer"
+     ],
+     [
+      "alias",
+      "cpuhp",
+      "per-CPU instance of the cpuhp thread"
+     ]
+    ],
+    "outcome": "alias of cpuhp"
+   },
+   {
+    "guess": "irq/9-acpi",
+    "hot": false,
+    "clause": "Per-instance names",
+    "votes": [
+     [
+      "subtitle",
+      "family names, not instances",
+      "Per-IRQ threads have no family name; instance form not inferable"
+     ],
+     [
+      "redirect",
+      "family",
+      "irq/N-name threads are per-IRQ handlers; no single answer"
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "jbd2/sda1-8",
+    "hot": false,
+    "clause": "Per-instance names",
+    "votes": [
+     [
+      "alias",
+      "jbd2",
+      "Per-device instance of the jbd2 journal thread"
+     ],
+     [
+      "alias",
+      "jbd2",
+      "per-device instance of the jbd2 journal thread"
+     ]
+    ],
+    "outcome": "alias of jbd2"
+   },
+   {
+    "guess": "kcompactd0",
+    "hot": true,
+    "clause": "Named by family, not by its per-CPU or per-node copy",
+    "votes": [
+     [
+      "alias",
+      "kcompactd",
+      "Per-node instance of kcompactd"
+     ],
+     [
+      "alias",
+      "kcompactd",
+      "per-node instance of kcompactd"
+     ]
+    ],
+    "outcome": "alias of kcompactd"
+   },
+   {
+    "guess": "ksoftirqd/0",
+    "hot": false,
+    "clause": "Named by family, not by its per-CPU or per-node copy",
+    "votes": [
+     [
+      "alias",
+      "ksoftirqd",
+      "Per-CPU instance of ksoftirqd"
+     ],
+     [
+      "alias",
+      "ksoftirqd",
+      "per-CPU instance of ksoftirqd"
+     ]
+    ],
+    "outcome": "alias of ksoftirqd"
+   },
+   {
+    "guess": "kswapd0",
+    "hot": true,
+    "clause": "Named by family, not by its per-CPU or per-node copy",
+    "votes": [
+     [
+      "alias",
+      "kswapd",
+      "Per-node instance of kswapd"
+     ],
+     [
+      "alias",
+      "kswapd",
+      "per-node instance of kswapd"
+     ]
+    ],
+    "outcome": "alias of kswapd"
+   },
+   {
+    "guess": "kworker/0:1",
+    "hot": false,
+    "clause": "Per-instance names",
+    "votes": [
+     [
+      "alias",
+      "kworker",
+      "Instance of generic kworker workers"
+     ],
+     [
+      "alias",
+      "kworker",
+      "instance of the generic kworker thread"
+     ]
+    ],
+    "outcome": "alias of kworker"
+   },
+   {
+    "guess": "migration/0",
+    "hot": false,
+    "clause": "Per-instance names",
+    "votes": [
+     [
+      "alias",
+      "migration",
+      "Per-CPU instance of migration thread"
+     ],
+     [
+      "alias",
+      "migration",
+      "per-CPU instance of the migration thread"
+     ]
+    ],
+    "outcome": "alias of migration"
+   },
+   {
+    "guess": "watchdog/0",
+    "hot": false,
+    "clause": "Named by family, not by its per-CPU or per-node copy",
+    "votes": [
+     [
+      "alias",
+      "watchdog",
+      "Per-CPU instance of watchdog thread"
+     ],
+     [
+      "alias",
+      "watchdog",
+      "per-CPU instance of the watchdog thread"
+     ]
+    ],
+    "outcome": "alias of watchdog"
+   }
+  ],
+  "linux-system-call": [
+   {
+    "guess": "sys_old_mmap",
+    "hot": true,
+    "clause": "not as a kernel-internal symbol",
+    "votes": [
+     [
+      "alias",
+      "old_mmap",
+      "sys_ prefix is the kernel symbol form of old_mmap, which is an answer"
+     ],
+     [
+      "alias",
+      "old_mmap",
+      "Kernel table name sys_old_mmap is the kernel symbol form of old_mmap"
+     ]
+    ],
+    "outcome": "alias of old_mmap"
+   }
+  ],
+  "logging-library": [
+   {
+    "guess": "NSLog",
+    "hot": false,
+    "clause": "It does not cover the calls a program makes into a library",
+    "votes": [
+     [
+      "subtitle",
+      "a function, not a library",
+      "NSLog is a single Foundation call; the subtitle never says calls are excluded."
+     ],
+     [
+      "subtitle",
+      "Library name, not a log function",
+      "NSLog is a single Foundation call, not a library, and the subtitle doesn't say so."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "markup-language": [
+   {
+    "guess": "Haml",
+    "hot": false,
+    "clause": "They fill markup and are not markup languages",
+    "votes": [
+     [
+      "subtitle",
+      "templating languages excluded",
+      "Haml is a templating language; a player would count it as markup, so the subtitle must say so."
+     ],
+     [
+      "subtitle",
+      "templating languages excluded",
+      "Haml is a templating language; the player can't infer templating is out."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "media-player": [
+   {
+    "guess": "Jellyfin Media Player",
+    "hot": false,
+    "clause": "Client front-ends for servers",
+    "votes": [
+     [
+      "widen",
+      "Jellyfin Media Player",
+      "It is a standalone desktop player app that plays media files and streams, like Plex Media Player."
+     ],
+     [
+      "widen",
+      "Jellyfin Media Player",
+      "It is a standalone desktop player app that plays media files, not a server."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Jellyfin Media Player"
+   }
+  ],
+  "memory-allocator": [
+   {
+    "guess": "Windows HeapAlloc",
+    "hot": false,
+    "clause": "HeapAlloc",
+    "votes": [
+     [
+      "subtitle",
+      "Named allocators, not allocation function calls",
+      "HeapAlloc is an API call into the Windows heap, not a named allocator."
+     ],
+     [
+      "subtitle",
+      "Implementations, not allocation API calls",
+      "HeapAlloc is an interface call; the line is sound but the player can't infer it."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "memory-consistency-model": [
+   {
+    "guess": "Acquire release",
+    "hot": false,
+    "clause": "weak models with explicit acquire and release",
+    "votes": [
+     [
+      "alias",
+      "release-acquire model",
+      "Same release-acquire ordering, just worded differently."
+     ],
+     [
+      "alias",
+      "release-acquire model",
+      "Same model as release-acquire, just word order reversed."
+     ]
+    ],
+    "outcome": "alias of release-acquire model"
+   },
+   {
+    "guess": "Acquire-release",
+    "hot": true,
+    "clause": "weak models with explicit acquire and release",
+    "votes": [
+     [
+      "alias",
+      "release-acquire model",
+      "Same release-acquire ordering, just worded differently."
+     ],
+     [
+      "alias",
+      "release-acquire model",
+      "Same model as release-acquire, just word order reversed."
+     ]
+    ],
+    "outcome": "alias dropped: already a key of the entry"
+   }
+  ],
+  "memory-technology": [
+   {
+    "guess": "Magnetic recording",
+    "hot": false,
+    "clause": "Hard-disk recording techniques",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Broad principle spanning tape, drum, disk; maps to several answers, none in particular."
+     ],
+     [
+      "redirect",
+      "family",
+      "Broad principle spanning hard disk, tape, floppy and drum memory, not one answer."
+     ]
+    ],
+    "outcome": "redirect (family)"
+   }
+  ],
+  "microprocessor": [
+   {
+    "guess": "ATmega328",
+    "hot": false,
+    "clause": "Microcontrollers",
+    "votes": [
+     [
+      "subtitle",
+      "no microcontrollers",
+      "Microcontroller, not microprocessor; subtitle doesn't say so."
+     ],
+     [
+      "subtitle",
+      "microcontrollers excluded, only microprocessors",
+      "ATmega328 is a microcontroller; exclusion isn't inferable from the prompt."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Intel 8051",
+    "hot": false,
+    "clause": "Microcontrollers",
+    "votes": [
+     [
+      "subtitle",
+      "no microcontrollers",
+      "8051 is a microcontroller; players can't infer exclusion."
+     ],
+     [
+      "subtitle",
+      "microcontrollers excluded, only microprocessors",
+      "8051 is a microcontroller; exclusion isn't inferable from the prompt."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Intel Core i5-11600K",
+    "hot": false,
+    "clause": "Part numbers, SKUs and steppings",
+    "votes": [
+     [
+      "alias",
+      "Rocket Lake",
+      "SKU of the Rocket Lake design."
+     ],
+     [
+      "alias",
+      "Rocket Lake",
+      "SKU of the Rocket Lake design."
+     ]
+    ],
+    "outcome": "alias of Rocket Lake"
+   },
+   {
+    "guess": "Intel Core i5-13600K",
+    "hot": false,
+    "clause": "Part numbers, SKUs and steppings",
+    "votes": [
+     [
+      "alias",
+      "Raptor Lake",
+      "SKU of the Raptor Lake design."
+     ],
+     [
+      "alias",
+      "Raptor Lake",
+      "SKU of the Raptor Lake design."
+     ]
+    ],
+    "outcome": "alias of Raptor Lake"
+   },
+   {
+    "guess": "Intel Core i5-7600K",
+    "hot": false,
+    "clause": "Part numbers, SKUs and steppings",
+    "votes": [
+     [
+      "alias",
+      "Intel Kaby Lake",
+      "SKU of the Kaby Lake design."
+     ],
+     [
+      "alias",
+      "Intel Kaby Lake",
+      "SKU of Kaby Lake design."
+     ]
+    ],
+    "outcome": "alias of Intel Kaby Lake"
+   },
+   {
+    "guess": "Intel Core i7-11700K",
+    "hot": false,
+    "clause": "Part numbers, SKUs and steppings",
+    "votes": [
+     [
+      "alias",
+      "Rocket Lake",
+      "SKU of the Rocket Lake design."
+     ],
+     [
+      "alias",
+      "Rocket Lake",
+      "SKU of the Rocket Lake design."
+     ]
+    ],
+    "outcome": "alias of Rocket Lake"
+   },
+   {
+    "guess": "Intel Core i7-12700K",
+    "hot": false,
+    "clause": "Part numbers, SKUs and steppings",
+    "votes": [
+     [
+      "alias",
+      "Alder Lake",
+      "SKU of the Alder Lake design."
+     ],
+     [
+      "alias",
+      "Alder Lake",
+      "SKU of the Alder Lake design."
+     ]
+    ],
+    "outcome": "alias of Alder Lake"
+   },
+   {
+    "guess": "Intel Core i7-13700K",
+    "hot": false,
+    "clause": "Part numbers, SKUs and steppings",
+    "votes": [
+     [
+      "alias",
+      "Raptor Lake",
+      "SKU of the Raptor Lake design."
+     ],
+     [
+      "alias",
+      "Raptor Lake",
+      "SKU of the Raptor Lake design."
+     ]
+    ],
+    "outcome": "alias of Raptor Lake"
+   },
+   {
+    "guess": "Intel Core i7-7700K",
+    "hot": false,
+    "clause": "Part numbers, SKUs and steppings",
+    "votes": [
+     [
+      "alias",
+      "Intel Kaby Lake",
+      "SKU of the Kaby Lake design."
+     ],
+     [
+      "alias",
+      "Intel Kaby Lake",
+      "SKU of Kaby Lake design."
+     ]
+    ],
+    "outcome": "alias of Intel Kaby Lake"
+   },
+   {
+    "guess": "Intel Core i9-11900K",
+    "hot": false,
+    "clause": "Part numbers, SKUs and steppings",
+    "votes": [
+     [
+      "alias",
+      "Rocket Lake",
+      "SKU of the Rocket Lake design."
+     ],
+     [
+      "alias",
+      "Rocket Lake",
+      "SKU of the Rocket Lake design."
+     ]
+    ],
+    "outcome": "alias of Rocket Lake"
+   },
+   {
+    "guess": "Intel Core i9-13900K",
+    "hot": false,
+    "clause": "Part numbers, SKUs and steppings",
+    "votes": [
+     [
+      "alias",
+      "Raptor Lake",
+      "SKU of the Raptor Lake design."
+     ],
+     [
+      "alias",
+      "Raptor Lake",
+      "SKU of the Raptor Lake design; scores that answer."
+     ]
+    ],
+    "outcome": "alias of Raptor Lake"
+   },
+   {
+    "guess": "MCS-51",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers",
+    "votes": [
+     [
+      "subtitle",
+      "no microcontrollers",
+      "MCS-51 is a microcontroller family; players can't infer exclusion."
+     ],
+     [
+      "subtitle",
+      "microcontrollers excluded, only microprocessors",
+      "MCS-51 is a microcontroller family; the exclusion isn't inferable from the prompt."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Raspberry Pi RP2040",
+    "hot": false,
+    "clause": "SoC marketing names",
+    "votes": [
+     [
+      "subtitle",
+      "no microcontrollers",
+      "RP2040 is a microcontroller chip; subtitle silent on that."
+     ],
+     [
+      "subtitle",
+      "microcontrollers and SoCs excluded",
+      "RP2040 is a microcontroller; player can't infer exclusion from prompt."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "parsing-algorithm": [
+   {
+    "guess": "Shift-reduce",
+    "hot": true,
+    "clause": "\"shift-reduce\" alone",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Technique family covering LR, SLR, LALR and others, not one algorithm."
+     ],
+     [
+      "redirect",
+      "family",
+      "Technique family covering LR, SLR, LALR and others, not one algorithm"
+     ]
+    ],
+    "outcome": "redirect (family)"
+   },
+   {
+    "guess": "Shift-reduce parser",
+    "hot": false,
+    "clause": "\"shift-reduce\" alone",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Technique family covering LR, SLR, LALR and others, not one algorithm."
+     ],
+     [
+      "redirect",
+      "family",
+      "Technique family covering LR, SLR, LALR and others, not one algorithm"
+     ]
+    ],
+    "outcome": "redirect (family)"
+   }
+  ],
+  "penetration-testing-tool": [
+   {
+    "guess": "airodump-ng",
+    "hot": false,
+    "clause": "not a single command or module inside a tool",
+    "votes": [
+     [
+      "alias",
+      "Aircrack-ng",
+      "Part of the Aircrack-ng suite; answer lists suite's other tools as aliases."
+     ],
+     [
+      "alias",
+      "Aircrack-ng",
+      "Component tool of the Aircrack-ng suite; Airgraph-ng and tkiptun-ng are already aliases"
+     ]
+    ],
+    "outcome": "alias of Aircrack-ng"
+   },
+   {
+    "guess": "impacket-psexec",
+    "hot": false,
+    "clause": "Modules, plugins, scripts and extensions of a tool",
+    "votes": [
+     [
+      "alias",
+      "Impacket",
+      "Example script shipped in Impacket; named only for that toolkit."
+     ],
+     [
+      "alias",
+      "Impacket",
+      "Example script shipped with Impacket; a name used only for it"
+     ]
+    ],
+    "outcome": "alias of Impacket"
+   },
+   {
+    "guess": "impacket-secretsdump",
+    "hot": false,
+    "clause": "Modules, plugins, scripts and extensions of a tool",
+    "votes": [
+     [
+      "alias",
+      "Impacket",
+      "Example script shipped in Impacket; named only for that toolkit."
+     ],
+     [
+      "alias",
+      "Impacket",
+      "Script that ships with Impacket; a name used only for it"
+     ]
+    ],
+    "outcome": "alias of Impacket"
+   }
+  ],
+  "physics-engine": [
+   {
+    "guess": "Pymunk",
+    "hot": false,
+    "clause": "pymunk",
+    "votes": [
+     [
+      "alias",
+      "Chipmunk",
+      "Python wrapper bundling Chipmunk2D; name refers only to it"
+     ],
+     [
+      "subtitle",
+      "no language bindings or wrappers",
+      "Pymunk is a Python wrapper over Chipmunk; a player cannot infer bindings are excluded."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "portable-media-player": [
+   {
+    "guess": "Sony MZ-R",
+    "hot": false,
+    "clause": "Model numbers (Sony MZ-R900, NW-A306, Zen Xtreme) are never answers",
+    "votes": [
+     [
+      "alias",
+      "Walkman",
+      "Series prefix already listed as 'Sony MZ-R series' under Walkman; MD Walkman line."
+     ],
+     [
+      "alias",
+      "Walkman",
+      "MZ-R is a MiniDisc Walkman series, already listed under Walkman."
+     ]
+    ],
+    "outcome": "alias of Walkman"
+   },
+   {
+    "guess": "Sony NW-A",
+    "hot": false,
+    "clause": "Model numbers (Sony MZ-R900, NW-A306, Zen Xtreme) are never answers",
+    "votes": [
+     [
+      "alias",
+      "Walkman",
+      "Series prefix matches 'Sony Walkman NW-A series' under Walkman; used only for Walkman."
+     ],
+     [
+      "alias",
+      "Walkman",
+      "NW-A is a Walkman series, already listed under Walkman; aliases of the line are allowed."
+     ]
+    ],
+    "outcome": "alias of Walkman"
+   }
+  ],
+  "post-quantum-signature-scheme": [
+   {
+    "guess": "Dilithium3",
+    "hot": false,
+    "clause": "Parameter sets and security levels",
+    "votes": [
+     [
+      "alias",
+      "ML-DSA",
+      "Parameter set of Dilithium, which is ML-DSA's original submission."
+     ],
+     [
+      "alias",
+      "ML-DSA",
+      "A parameter set of Dilithium, which is an alias of ML-DSA."
+     ]
+    ],
+    "outcome": "alias of ML-DSA"
+   },
+   {
+    "guess": "FALCON-512",
+    "hot": false,
+    "clause": "Parameter sets and security levels",
+    "votes": [
+     [
+      "alias",
+      "Falcon",
+      "Security level instance of the Falcon scheme."
+     ],
+     [
+      "alias",
+      "Falcon",
+      "A parameter set of Falcon, so it should score that answer."
+     ]
+    ],
+    "outcome": "alias of Falcon"
+   },
+   {
+    "guess": "ML-DSA-65",
+    "hot": false,
+    "clause": "Parameter sets and security levels",
+    "votes": [
+     [
+      "alias",
+      "ML-DSA",
+      "Parameter set of ML-DSA; typing it should score ML-DSA."
+     ],
+     [
+      "alias",
+      "ML-DSA",
+      "A parameter set of ML-DSA, so it should score that answer."
+     ]
+    ],
+    "outcome": "alias of ML-DSA"
+   },
+   {
+    "guess": "SPHINCS+-SHA2",
+    "hot": false,
+    "clause": "Parameter sets and security levels",
+    "votes": [
+     [
+      "alias",
+      "SLH-DSA",
+      "Instantiation variant of SPHINCS+, which is SLH-DSA's original name."
+     ],
+     [
+      "alias",
+      "SLH-DSA",
+      "A variant instance of SPHINCS+, which is an alias of SLH-DSA."
+     ]
+    ],
+    "outcome": "alias of SLH-DSA"
+   }
+  ],
+  "procedural-noise-function": [
+   {
+    "guess": "Perlin noise 3D",
+    "hot": false,
+    "clause": "Perlin noise (1983, 2002 improved)",
+    "votes": [
+     [
+      "alias",
+      "Perlin noise",
+      "3D is a dimensional form of Perlin noise, so it should score that answer."
+     ],
+     [
+      "alias",
+      "Perlin noise",
+      "3D is a dimensional form of Perlin noise, so it scores that answer."
+     ]
+    ],
+    "outcome": "alias of Perlin noise"
+   }
+  ],
+  "programming-contest": [
+   {
+    "guess": "Codeforces Round",
+    "hot": false,
+    "clause": "Single rounds, problems or editions: Codeforces Round 900",
+    "votes": [
+     [
+      "redirect",
+      "series",
+      "Round is one of many rounds of Codeforces; maps to the site, not one answer"
+     ],
+     [
+      "alias",
+      "Codeforces",
+      "A Codeforces Round is an instance of the Codeforces contest series on that site."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "programming-language": [
+   {
+    "guess": "Machine code",
+    "hot": false,
+    "clause": "that a compiler, interpreter or runtime executes",
+    "votes": [
+     [
+      "subtitle",
+      "not machine code or binaries",
+      "Machine code is executed directly by hardware, not a compiler/interpreter; player can't infer exclusion."
+     ],
+     [
+      "subtitle",
+      "not machine code or binary",
+      "Machine code is executed by hardware, not a compiler or interpreter; player can't infer exclusion."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "proof-system": [
+   {
+    "guess": "Proof by contradiction",
+    "hot": false,
+    "clause": "named proof primitives or methods they are built on",
+    "votes": [
+     [
+      "subtitle",
+      "rules, not proof techniques",
+      "Generic proof technique, not a named formal system; player can't infer exclusion."
+     ],
+     [
+      "subtitle",
+      "general techniques out; formal calculi only",
+      "Generic proof technique, not a named formal system; player may count it"
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Truth table",
+    "hot": false,
+    "clause": "Model-theoretic or semantic frameworks without a proof calculus",
+    "votes": [
+     [
+      "subtitle",
+      "calculi, not semantic methods",
+      "Semantic evaluation method, not a proof calculus; subtitle should say so."
+     ],
+     [
+      "subtitle",
+      "semantic tools, not proof calculi",
+      "Truth tables are semantic evaluation, not a deductive calculus; subtitle should say so"
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "mathematical induction",
+    "hot": false,
+    "clause": "named proof primitives or methods they are built on",
+    "votes": [
+     [
+      "subtitle",
+      "rules, not proof techniques",
+      "Generic proof principle/rule, not a system; player can't infer exclusion."
+     ],
+     [
+      "subtitle",
+      "methods inside systems, not proof techniques",
+      "Induction is an axiom/rule within systems, not a calculus; player can't infer exclusion"
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "removable-storage": [
+   {
+    "guess": "Jaz drive",
+    "hot": false,
+    "clause": "names the medium itself, not the drive",
+    "votes": [
+     [
+      "alias",
+      "Jaz",
+      "Drive name for the Jaz cartridge; typing it should score Jaz."
+     ],
+     [
+      "alias",
+      "Jaz",
+      "A Jaz drive is commonly used to mean the Jaz disk; typing it should score Jaz."
+     ]
+    ],
+    "outcome": "alias of Jaz"
+   }
+  ],
+  "riscv-extension": [
+   {
+    "guess": "E",
+    "hot": false,
+    "clause": "the lettered standard extensions",
+    "votes": [
+     [
+      "widen",
+      "Embedded Base Integer (RV32E)",
+      "I is already accepted, so excluding its reduced sibling E is unprincipled."
+     ],
+     [
+      "widen",
+      "E | Reduced Base Integer",
+      "I is accepted as a lettered extension; E is the same kind of base-integer letter."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Embedded Base Integer (RV32E)"
+   },
+   {
+    "guess": "U",
+    "hot": false,
+    "clause": "unprivileged ISA",
+    "votes": [
+     [
+      "redirect",
+      "other",
+      "U is a privilege mode (misa bit), not an extension; it maps to no answer."
+     ],
+     [
+      "subtitle",
+      "Privilege modes don't count",
+      "U is a privilege mode (misa bit), not a named extension; the player can't infer that."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "software-failure": [
+   {
+    "guess": "CrowdStrike",
+    "hot": true,
+    "clause": "the CrowdStrike 2024 update outage",
+    "votes": [
+     [
+      "subtitle",
+      "not outages",
+      "Definition rightly excludes outages, but subtitle already says outages; player named company, not incident"
+     ],
+     [
+      "widen",
+      "2024 CrowdStrike incident",
+      "Named unprompted by both readers; no owner ruling excludes it, and it is not an alias or redirect."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   },
+   {
+    "guess": "CrowdStrike outage",
+    "hot": false,
+    "clause": "the CrowdStrike 2024 update outage",
+    "votes": [
+     [
+      "subtitle",
+      "not outages",
+      "Subtitle says 'not outages' yet player typed it; wording must be clearer"
+     ],
+     [
+      "widen",
+      "2024 CrowdStrike incident",
+      "Famous named incident with documented faulty-update story; same event as CrowdStrike."
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "software-license": [
+   {
+    "guess": "Creative Commons",
+    "hot": true,
+    "clause": "Creative Commons as an entity",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Names a family of licenses (CC BY, CC0, etc.), mapping to several answers."
+     ],
+     [
+      "redirect",
+      "family",
+      "Entity/family name mapping to many CC licenses, none in particular"
+     ]
+    ],
+    "outcome": "redirect (family)"
+   }
+  ],
+  "software-metric": [
+   {
+    "guess": "complexity",
+    "hot": false,
+    "clause": "Generic words that are not named metrics",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Names a family spanning cyclomatic, cognitive, Halstead, essential, and design complexity; no single answer."
+     ],
+     [
+      "redirect",
+      "family",
+      "Names a family of measures (cyclomatic, cognitive, Halstead), not one specific metric."
+     ]
+    ],
+    "outcome": "redirect (family)"
+   }
+  ],
+  "spreadsheet-function": [
+   {
+    "guess": "FALSE",
+    "hot": false,
+    "clause": "Operators and keywords (+, &, ^, TRUE, FALSE)",
+    "votes": [
+     [
+      "widen",
+      "FALSE",
+      "FALSE() is a documented built-in function in Excel, Sheets and Calc."
+     ],
+     [
+      "widen",
+      "FALSE",
+      "Excel, Sheets and Calc document FALSE() as a built-in logical function; players would count it."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "FALSE"
+   },
+   {
+    "guess": "TRUE",
+    "hot": false,
+    "clause": "Operators and keywords (+, &, ^, TRUE, FALSE)",
+    "votes": [
+     [
+      "widen",
+      "TRUE",
+      "TRUE() is a documented built-in function in Excel, Sheets and Calc."
+     ],
+     [
+      "widen",
+      "TRUE",
+      "Excel, Sheets and Calc document TRUE() as a built-in logical function; players would count it."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "TRUE"
+   }
+  ],
+  "string-matching-algorithm": [
+   {
+    "guess": "Brute force algorithm",
+    "hot": false,
+    "clause": "Generic descriptions with no proper name: \"brute force\"",
+    "votes": [
+     [
+      "widen",
+      "Brute Force algorithm",
+      "Named in Charras-Lecroq's handbook beside Not So Naive; fair answer"
+     ],
+     [
+      "widen",
+      "Brute force algorithm",
+      "Handbook-named baseline matcher; fair players count it as an algorithm."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Brute Force algorithm"
+   },
+   {
+    "guess": "Naive algorithm",
+    "hot": false,
+    "clause": "Generic descriptions with no proper name: \"naive search\"",
+    "votes": [
+     [
+      "widen",
+      "Brute Force algorithm",
+      "Same method as brute force; the baseline every textbook names"
+     ],
+     [
+      "widen",
+      "Brute force algorithm",
+      "Same baseline algorithm under its common textbook name."
+     ]
+    ],
+    "outcome": "alias of Brute Force algorithm (widened to an answer it already is)"
+   },
+   {
+    "guess": "brute force",
+    "hot": true,
+    "clause": "Generic descriptions with no proper name: \"brute force\"",
+    "votes": [
+     [
+      "widen",
+      "Brute Force algorithm",
+      "Named unprompted; the standard baseline search, same as brute force algorithm"
+     ],
+     [
+      "widen",
+      "Brute force algorithm",
+      "Named unprompted; the baseline exact-matching algorithm in textbooks."
+     ]
+    ],
+    "outcome": "alias of Brute Force algorithm (widened to an answer it already is)"
+   },
+   {
+    "guess": "naive search",
+    "hot": false,
+    "clause": "Generic descriptions with no proper name: \"naive search\"",
+    "votes": [
+     [
+      "widen",
+      "Brute Force algorithm",
+      "Same baseline method; players name it unprompted as a search algorithm"
+     ],
+     [
+      "widen",
+      "Brute force algorithm",
+      "Standard baseline search, named in Charras-Lecroq handbook; players count it."
+     ]
+    ],
+    "outcome": "alias of Brute Force algorithm (widened to an answer it already is)"
+   }
+  ],
+  "tech-conference": [
+   {
+    "guess": "Money20/20",
+    "hot": false,
+    "clause": "Any recurring named event whose subject is computing",
+    "votes": [
+     [
+      "widen",
+      "Money20/20",
+      "Recurring fintech conference with substantial technology program; similar to Singapore FinTech Festival, already included."
+     ],
+     [
+      "widen",
+      "Money20/20",
+      "Recurring fintech conference with a substantial technology program; fits the tech conference prompt."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Money20/20"
+   }
+  ],
+  "terminal-emulator": [
+   {
+    "guess": "Windows Console",
+    "hot": false,
+    "clause": "Windows conhost: kernel and console subsystems, not emulators",
+    "votes": [
+     [
+      "subtitle",
+      "OS consoles, not emulator programs",
+      "Conhost is a Windows console subsystem; the out-rule is sound but not inferable from the subtitle."
+     ],
+     [
+      "subtitle",
+      "not OS built-in consoles",
+      "Player can't infer that OS console subsystems like conhost are excluded."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "texture-compression-format": [
+   {
+    "guess": "ASTC 4x4",
+    "hot": false,
+    "clause": "Per-block-size variants named by size alone",
+    "votes": [
+     [
+      "alias",
+      "ASTC",
+      "Block-size variant of the ASTC family; typing it should score ASTC"
+     ],
+     [
+      "alias",
+      "ASTC",
+      "A block-size variant of the single ASTC format"
+     ]
+    ],
+    "outcome": "alias of ASTC"
+   },
+   {
+    "guess": "VK_FORMAT_BC1_RGBA_SRGB_BLOCK",
+    "hot": false,
+    "clause": "VK_FORMAT_BC7_SRGB_BLOCK",
+    "votes": [
+     [
+      "alias",
+      "DXT1",
+      "Vulkan enum value for BC1; maps only to the BC1 answer"
+     ],
+     [
+      "alias",
+      "DXT1",
+      "Vulkan enum value for BC1 with alpha, an existing answer"
+     ]
+    ],
+    "outcome": "alias of DXT1"
+   },
+   {
+    "guess": "VK_FORMAT_BC1_RGBA_UNORM_BLOCK",
+    "hot": false,
+    "clause": "VK_FORMAT_BC7_SRGB_BLOCK",
+    "votes": [
+     [
+      "alias",
+      "DXT1",
+      "Vulkan enum value for BC1; maps only to the BC1 answer"
+     ],
+     [
+      "alias",
+      "DXT1",
+      "Vulkan enum value for BC1 with alpha, an existing answer"
+     ]
+    ],
+    "outcome": "alias of DXT1"
+   },
+   {
+    "guess": "VK_FORMAT_BC1_RGB_SRGB_BLOCK",
+    "hot": false,
+    "clause": "VK_FORMAT_BC7_SRGB_BLOCK",
+    "votes": [
+     [
+      "alias",
+      "DXT1",
+      "Vulkan enum value for BC1; maps only to the BC1 answer"
+     ],
+     [
+      "alias",
+      "DXT1",
+      "Vulkan enum value for BC1, an existing answer"
+     ]
+    ],
+    "outcome": "alias of DXT1"
+   },
+   {
+    "guess": "VK_FORMAT_BC1_RGB_UNORM_BLOCK",
+    "hot": false,
+    "clause": "VK_FORMAT_BC7_SRGB_BLOCK",
+    "votes": [
+     [
+      "alias",
+      "DXT1",
+      "Vulkan enum value for BC1; maps only to the BC1 answer"
+     ],
+     [
+      "alias",
+      "DXT1",
+      "Vulkan enum value for BC1, an existing answer"
+     ]
+    ],
+    "outcome": "alias of DXT1"
+   }
+  ],
+  "unix-command": [
+   {
+    "guess": "cat /etc/passwd",
+    "hot": false,
+    "clause": "Names are the program's own, not an instance",
+    "votes": [
+     [
+      "alias",
+      "cat",
+      "Invocation of cat with an argument"
+     ],
+     [
+      "alias",
+      "cat",
+      "An invocation of cat with a file argument"
+     ]
+    ],
+    "outcome": "alias dropped: holds another entry's name (passwd)"
+   },
+   {
+    "guess": "cc",
+    "hot": false,
+    "clause": "Compilers, assemblers, linkers and parser generators",
+    "votes": [
+     [
+      "widen",
+      "cc",
+      "Standard POSIX-era compiler driver; bank already lists c99, clang, yacc, lex"
+     ],
+     [
+      "widen",
+      "cc",
+      "Classic standard Unix command; bank already includes c99, c89, yacc, lex"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "cc"
+   },
+   {
+    "guess": "chmod 777",
+    "hot": false,
+    "clause": "Names are the program's own, not an instance",
+    "votes": [
+     [
+      "alias",
+      "chmod",
+      "chmod invoked with a specific mode"
+     ],
+     [
+      "alias",
+      "chmod",
+      "An invocation of chmod with a mode argument"
+     ]
+    ],
+    "outcome": "alias of chmod"
+   },
+   {
+    "guess": "ls -l",
+    "hot": false,
+    "clause": "Options, flags and sub-commands",
+    "votes": [
+     [
+      "alias",
+      "ls",
+      "ls with a flag"
+     ],
+     [
+      "alias",
+      "ls",
+      "An invocation of ls with a flag"
+     ]
+    ],
+    "outcome": "alias of ls"
+   },
+   {
+    "guess": "ls -la",
+    "hot": false,
+    "clause": "Options, flags and sub-commands",
+    "votes": [
+     [
+      "alias",
+      "ls",
+      "ls with combined flags"
+     ],
+     [
+      "alias",
+      "ls",
+      "An invocation of ls with flags"
+     ]
+    ],
+    "outcome": "alias of ls"
+   },
+   {
+    "guess": "ps aux",
+    "hot": false,
+    "clause": "Options, flags and sub-commands",
+    "votes": [
+     [
+      "alias",
+      "ps",
+      "ps with common options"
+     ],
+     [
+      "alias",
+      "ps",
+      "An invocation of ps with options"
+     ]
+    ],
+    "outcome": "alias of ps"
+   },
+   {
+    "guess": "rm -rf",
+    "hot": false,
+    "clause": "Options, flags and sub-commands",
+    "votes": [
+     [
+      "alias",
+      "rm",
+      "rm with flags"
+     ],
+     [
+      "alias",
+      "rm",
+      "An invocation of rm with flags"
+     ]
+    ],
+    "outcome": "alias of rm"
+   },
+   {
+    "guess": "tar -xzf",
+    "hot": false,
+    "clause": "Options, flags and sub-commands",
+    "votes": [
+     [
+      "alias",
+      "tar",
+      "tar with extract flags"
+     ],
+     [
+      "alias",
+      "tar",
+      "An invocation of tar with flags"
+     ]
+    ],
+    "outcome": "alias of tar"
+   }
+  ],
+  "video-game-console-1990s": [
+   {
+    "guess": "GB",
+    "hot": false,
+    "clause": "first released (in any market) between 1990 and 1999",
+    "votes": [
+     [
+      "widen",
+      "Game Boy",
+      "Game Boy launched in Europe in 1990, so the Ruling counts it; it needs adding."
+     ],
+     [
+      "widen",
+      "Game Boy",
+      "Abbreviation of Game Boy, which is added per owner ruling"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Game Boy"
+   },
+   {
+    "guess": "Game Boy",
+    "hot": true,
+    "clause": "first released (in any market) between 1990 and 1999",
+    "votes": [
+     [
+      "widen",
+      "Game Boy",
+      "Europe 1990 launch counts per Ruling; named unprompted, so add it."
+     ],
+     [
+      "widen",
+      "Game Boy",
+      "Owner ruling: Europe 1990 launch counts; named unprompted"
+     ]
+    ],
+    "outcome": "widen dropped: already a name of Game Boy; as its alias: already a key of the entry"
+   },
+   {
+    "guess": "Game Boy Pocket",
+    "hot": false,
+    "clause": "Model revisions and hardware variants of one console: PSone, Game Boy Pocket",
+    "votes": [
+     [
+      "subtitle",
+      "not model revisions",
+      "A Pocket is a revision of the Game Boy, so the subtitle must exclude it."
+     ],
+     [
+      "subtitle",
+      "not model revisions or variants",
+      "Revision of Game Boy; player cannot infer exclusion from prompt"
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Genesis",
+    "hot": true,
+    "clause": "first released (in any market) between 1990 and 1999",
+    "votes": [
+     [
+      "widen",
+      "Sega Genesis",
+      "Europe 1990 launch counts per Ruling; named unprompted, so add it."
+     ],
+     [
+      "widen",
+      "Sega Genesis",
+      "Owner ruling: Genesis/Mega Drive counts via Europe 1990"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Sega Genesis"
+   },
+   {
+    "guess": "Mega Drive",
+    "hot": true,
+    "clause": "first released (in any market) between 1990 and 1999",
+    "votes": [
+     [
+      "widen",
+      "Sega Genesis",
+      "Same console as Genesis; Europe 1990 launch counts per Ruling."
+     ],
+     [
+      "widen",
+      "Sega Genesis",
+      "Owner ruling: Genesis/Mega Drive counts via Europe 1990"
+     ]
+    ],
+    "outcome": "alias of Sega Genesis (widened to an answer it already is)"
+   },
+   {
+    "guess": "Sega Genesis",
+    "hot": true,
+    "clause": "first released (in any market) between 1990 and 1999",
+    "votes": [
+     [
+      "widen",
+      "Sega Genesis",
+      "Europe 1990 launch counts per Ruling; named unprompted, so add it."
+     ],
+     [
+      "widen",
+      "Sega Genesis",
+      "Owner ruling: Genesis/Mega Drive counts via Europe 1990"
+     ]
+    ],
+    "outcome": "widen dropped: already a name of Sega Genesis; as its alias: already a key of the entry"
+   },
+   {
+    "guess": "TurboGrafx-16",
+    "hot": true,
+    "clause": "first released (in any market) between 1990 and 1999",
+    "votes": [
+     [
+      "subtitle",
+      "first released 1990 or later",
+      "Launched 1989, so out by date; subtitle should state the date bound."
+     ],
+     [
+      "widen",
+      "TurboGrafx-16",
+      "Launched in Europe 1990 under owner ruling; named unprompted"
+     ]
+    ],
+    "outcome": "disagreed: no change"
+   }
+  ],
+  "web-browser": [
+   {
+    "guess": "Firefox Quantum",
+    "hot": false,
+    "clause": "version-numbered releases are not separate answers",
+    "votes": [
+     [
+      "alias",
+      "Firefox",
+      "Quantum is a Firefox release branding (v57+), a version of one answer."
+     ],
+     [
+      "alias",
+      "Firefox",
+      "Quantum is a Firefox release branding (version 57+), not a separate browser."
+     ]
+    ],
+    "outcome": "alias of Firefox"
+   }
+  ],
+  "wiki": [
+   {
+    "guess": "Wikimedia",
+    "hot": false,
+    "clause": "Wikimedia Foundation as an organization: name its projects",
+    "votes": [
+     [
+      "subtitle",
+      "name projects, not the Foundation",
+      "Player can't infer the organization is excluded; Wikimedia is not itself a wiki."
+     ],
+     [
+      "subtitle",
+      "projects only, not the foundation",
+      "Player may think Wikimedia counts; subtitle should say organization excluded."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "xr-headset": [
+   {
+    "guess": "Oculus",
+    "hot": false,
+    "clause": "Companies and brands alone (Meta, Valve, Oculus)",
+    "votes": [
+     [
+      "redirect",
+      "brand",
+      "Brand spanning Rift, Go, Quest; subtitle says product lines, so no single answer."
+     ],
+     [
+      "redirect",
+      "brand",
+      "Brand covering several answers (Rift, Go, Quest), none in particular."
+     ]
+    ],
+    "outcome": "redirect (brand)"
+   }
+  ]
+ },
+ "subtitles": {
+  "apple-macintosh-model": [
+   "Any era, servers too; not Apple I, Apple II or Lisa",
+   "Any era, servers too; not Apple I/II, Lisa, or series names like Quadra, Performa, PowerBook"
+  ],
+  "arm-core": [
+   "CPU core designs, not chips like Snapdragon; licensee cores count",
+   "A specific CPU core design, not a chip or family (no Cortex-M, ARM11); licensee cores count"
+  ],
+  "bug": [
+   "A kind of code defect, not a symptom like a crash or lag",
+   "A kind of code defect, not a symptom like a crash or lag, nor a process like debugging"
+  ],
+  "chatbot": [
+   "",
+   "Must be something you hold a conversation with; help mascots don't count"
+  ],
+  "collision-detection-algorithm": [
+   "Geometry overlap methods, not networks, hitboxes or ray casts",
+   "Overlap algorithms (e.g. SAT, GJK), not bounding shapes, single pair tests, networks or rays"
+  ],
+  "cryptographic-hardness-assumption": [
+   "A hard problem a proof relies on, not P≠NP or one-way functions",
+   "A specific hard problem a proof relies on, not a family, P≠NP or one-way functions"
+  ],
+  "game-ai-technique": [
+   "A named technique; bare 'pathfinding' or 'state machine' won't do",
+   "A named agent-behaviour technique; not generic pathfinding, state machines or families"
+  ],
+  "instruction-set-architecture": [
+   "The instruction set itself, not a chip brand or one CPU model",
+   "The instruction set itself, not a chip brand, one CPU model, or an extension or mode"
+  ],
+  "keyboard-layout": [
+   "Key arrangements, not sizes like 60% or shapes like ANSI",
+   "Key arrangements like QWERTY or Dvorak, not sizes like 60%, shapes like ANSI, or keyboard models"
+  ],
+  "logging-library": [
+   "A library, not syslog, log collectors or analysis tools like Splunk",
+   "A whole library, not a single function, syslog, log collectors or tools like Splunk"
+  ],
+  "markup-language": [
+   "Includes XML-based data vocabularies, not JSON or YAML",
+   "Includes XML-based data vocabularies, not JSON, YAML, or templating languages"
+  ],
+  "memory-allocator": [
+   "Heap allocators for C-style programs, not garbage collectors",
+   "Named heap allocators for C-style programs, not GCs or malloc-style calls"
+  ],
+  "memory-technology": [
+   "The storage technology itself, not a product, disc or tape format",
+   "A specific storage technology like DRAM or flash, not a broad family, product, disc or tape format"
+  ],
+  "microprocessor": [
+   "A specific chip, not a brand like Ryzen or an architecture like x86",
+   "A specific CPU chip, not a brand, architecture, or microcontroller"
+  ],
+  "parsing-algorithm": [
+   "A grammar-based method, not a tool (Bison, yacc) or regex",
+   "A specific parsing algorithm (e.g. CYK), not a family, a tool (Bison, yacc) or regex"
+  ],
+  "programming-language": [
+   "Markup, query and hardware description languages don't count",
+   "Markup, query and hardware description languages, machine code and binaries don't count"
+  ],
+  "proof-system": [
+   "A formal logic calculus or proof method, not crypto consensus",
+   "A formal logic calculus with inference rules, not a proof technique or crypto consensus"
+  ],
+  "software-license": [
+   "Published licenses, code or content; not single-company EULAs",
+   "Published licenses, code or content; name a specific one, not a family or a company EULA"
+  ],
+  "software-metric": [
+   "Software engineering measures, not game stats like FPS or ping",
+   "Name a specific software engineering measure, not a family like complexity, or FPS or ping"
+  ],
+  "terminal-emulator": [
+   "Emulator programs or libraries, not shells or multiplexers",
+   "Terminal emulator programs or libraries, not shells, multiplexers, or OS consoles"
+  ],
+  "video-game-console-1990s": [
+   "A specific console, handhelds included, not a brand or add-on",
+   "A specific console, handhelds included, not a brand, add-on, or model revision"
+  ],
+  "wiki": [
+   "Wiki software, hosts or famous sites, not ordinary fan wikis",
+   "Wiki software, hosts or famous sites; name projects, not the Foundation or fan wikis"
+  ],
+  "xr-headset": [
+   "Product lines, any era, including military and industrial",
+   "Specific product lines, any era, incl. military and industrial; brands like Oculus don't count"
+  ]
+ }
+}

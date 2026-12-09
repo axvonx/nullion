@@ -3,7 +3,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 > Any named gradient, cellular, spectral or other coherent noise function used to generate procedural content.
 
 ## Off-by-one
-- Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise | TYPE_PERLIN | Ken Perlin's noise (auto)
+- Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise | TYPE_PERLIN | Ken Perlin's noise | Perlin noise 3D (auto)
 
 ## Works on my machine
 - OpenSimplex | OpenSimplex noise

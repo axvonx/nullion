@@ -1,0 +1,604 @@
+{
+ "id": "complexity-class",
+ "prompt": "Name a complexity class",
+ "subtitle": "Theory classes of problems, not Big-O growth rates",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "#P": "accepted:#P",
+  "BPP": "accepted:BPP",
+  "BQP": "accepted:BQP",
+  "EXPSPACE": "accepted:EXPSPACE",
+  "EXPTIME": "accepted:EXP",
+  "FP": "accepted:Function Polynomial time",
+  "L": "accepted:L",
+  "LOGSPACE": "accepted:L",
+  "NC": "accepted:NC",
+  "NEXPTIME": "accepted:NEXP",
+  "NL": "accepted:NL",
+  "NP": "accepted:NP",
+  "NP-complete": "accepted:NP",
+  "P": "accepted:P",
+  "P-complete": "accepted:P",
+  "PH": "accepted:PH",
+  "PSPACE": "accepted:PSPACE",
+  "RP": "accepted:RP",
+  "ZPP": "accepted:ZPP",
+  "co-NP": "accepted:coNP",
+  "e": "accepted:E"
+ },
+ "origin": {
+  "#P": [
+   "prior"
+  ],
+  "BPP": [
+   "prior"
+  ],
+  "BQP": [
+   "prior"
+  ],
+  "EXPSPACE": [
+   "prior"
+  ],
+  "EXPTIME": [
+   "prior"
+  ],
+  "L": [
+   "prior"
+  ],
+  "LOGSPACE": [
+   "prior"
+  ],
+  "NC": [
+   "prior"
+  ],
+  "NEXPTIME": [
+   "prior"
+  ],
+  "NL": [
+   "prior"
+  ],
+  "NP": [
+   "prior"
+  ],
+  "NP-complete": [
+   "prior"
+  ],
+  "P": [
+   "prior"
+  ],
+  "P-complete": [
+   "prior"
+  ],
+  "PH": [
+   "prior"
+  ],
+  "PSPACE": [
+   "prior"
+  ],
+  "RP": [
+   "prior"
+  ],
+  "ZPP": [
+   "prior"
+  ],
+  "co-NP": [
+   "prior"
+  ],
+  "e": [
+   "prior"
+  ],
+  "BigO": [
+   "haiku"
+  ],
+  "FP": [
+   "obvious-rejected"
+  ],
+  "NP-hard": [
+   "haiku",
+   "gemini"
+  ],
+  "NPC": [
+   "obvious-rejected"
+  ],
+  "O(1)": [
+   "haiku",
+   "gemini"
+  ],
+  "O(2^n)": [
+   "haiku"
+  ],
+  "O(log n)": [
+   "gemini"
+  ],
+  "O(n log n)": [
+   "haiku"
+  ],
+  "O(n)": [
+   "haiku",
+   "gemini"
+  ],
+  "O(n^2)": [
+   "haiku",
+   "gemini"
+  ],
+  "P vs NP": [
+   "haiku"
+  ],
+  "constant time": [
+   "haiku"
+  ],
+  "exponential": [
+   "haiku",
+   "gemini"
+  ],
+  "linear time": [
+   "haiku"
+  ],
+  "logarithmic": [
+   "haiku"
+  ],
+  "n": [
+   "playtest"
+  ],
+  "no": [
+   "playtest"
+  ],
+  "polynomial": [
+   "haiku",
+   "gemini"
+  ],
+  "quadratic": [
+   "haiku"
+  ],
+  "v": [
+   "playtest"
+  ],
+  "ve": [
+   "playtest"
+  ],
+  "vep": [
+   "playtest"
+  ],
+  "vp": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "BigO",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "complexity analysis notation",
+   "jev": 0.03,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "complexity analysis notation"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "NP-hard",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Complexity measures and bounds themselves",
+   "jev": 1.89,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Individual problems or languages"
+   ]
+  },
+  {
+   "guess": "NPC",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "name the class they are complete for",
+   "jev": 1.64,
+   "cost": 0,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Classes with a standard name in the Complexity Zoo"
+   ]
+  },
+  {
+   "guess": "O(1)",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "complexity analysis notation",
+   "jev": 0.07,
+   "cost": 2
+  },
+  {
+   "guess": "O(2^n)",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "complexity analysis notation",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "O(log n)",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "complexity analysis notation",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "O(n log n)",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "complexity analysis notation",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "O(n)",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "complexity analysis notation",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "O(n^2)",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "complexity analysis notation",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "P vs NP",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Theorems, conjectures and hypotheses",
+   "jev": 0.09,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Theorems, conjectures and hypotheses"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "constant time",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Complexity measures and bounds themselves",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "exponential",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Complexity measures and bounds themselves",
+   "jev": 0.21,
+   "cost": 2
+  },
+  {
+   "guess": "linear time",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Complexity measures and bounds themselves",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "logarithmic",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Complexity measures and bounds themselves",
+   "jev": 0.31,
+   "cost": 1
+  },
+  {
+   "guess": "n",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named class of decision problems",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "no",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named class of decision problems",
+   "jev": 0.52,
+   "cost": 1
+  },
+  {
+   "guess": "polynomial",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Complexity measures and bounds themselves",
+   "jev": 0.43,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Complexity measures and bounds themselves"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "quadratic",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Complexity measures and bounds themselves",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "v",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named class of decision problems",
+   "jev": 0.37,
+   "cost": 1
+  },
+  {
+   "guess": "ve",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named class of decision problems",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "vep",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named class of decision problems",
+   "jev": 0.75,
+   "cost": 1
+  },
+  {
+   "guess": "vp",
+   "from": [
+    "playtest"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "named by a single acronym",
+   "jev": 1.74,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Non-decision classes such as function classes"
+   ]
+  }
+ ]
+}

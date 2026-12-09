@@ -9,6 +9,7 @@
  "NRU": "NRU not recently used page replacement algorithm",
  "LFRU": "LFRU least frequently recently used cache replacement policy",
  "LFU with dynamic aging": "LFU with dynamic aging cache replacement policy",
+ "Belady's MIN": "Belady's MIN optimal cache replacement algorithm",
  "GreedyDual": "GreedyDual cache replacement algorithm",
  "GreedyDual-Size": "GreedyDual-Size web cache replacement algorithm",
  "GDSF": "GDSF Greedy Dual Size Frequency cache replacement",

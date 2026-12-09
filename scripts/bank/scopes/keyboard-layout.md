@@ -1,5 +1,6 @@
 # Scope: Name a keyboard layout
 id: keyboard-layout · by: claude (draft: the owner may veto any line)
+subtitle: Key arrangements like QWERTY or Dvorak, not sizes like 60%, shapes like ANSI, or keyboard models
 
 A named arrangement of keys that maps physical keys to characters or symbols, whether standard, national, ergonomic, historical or script-specific. The prompt accepts the layout's name as people use it, not the software or hardware that implements it.
 

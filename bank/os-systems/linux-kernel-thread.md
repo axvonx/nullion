@@ -3,27 +3,27 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 > Any named kernel thread that appears as a kernel process in the Linux kernel source or in ps output.
 
 ## Off-by-one
-- kworker | kernel worker (auto)
+- kworker | kernel worker | kworker/0:1 (auto)
 - kthreadd | kthread daemon (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
 - nfsd (auto)
-- kswapd | swap daemon (auto)
-- ksoftirqd | soft irq daemon (auto)
+- kswapd | swap daemon | kswapd0 (auto)
+- ksoftirqd | soft irq daemon | ksoftirqd/0 (auto)
 - khungtaskd (auto)
 - kauditd (auto)
 - kjournald (auto)
 - pdflush | pdflush daemon (auto)
-- watchdog (auto)
+- watchdog | watchdog/0 (auto)
 
 ## Heisenbug
 - kdamond (auto)
 - bdflush | buffer dirty flush (auto)
 - kupdated | update daemon (auto)
 - kintegrityd (auto)
-- cpuhp | cpu hotplug thread (auto)
+- cpuhp | cpu hotplug thread | cpuhp/0 (auto)
 - kmpath_rdacd (auto)
 - ecryptfs-kthread (auto)
 - rcu_tasks_trace_kthread (auto)
@@ -42,12 +42,12 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - khelper | kernel helper (auto)
 - dlm_scand (auto)
 - dlm_recoverd (auto)
-- migration | migration thread (auto)
+- migration | migration thread | migration/0 (auto)
 - rcu_preempt (auto)
-- kcompactd (auto)
+- kcompactd | kcompactd0 (auto)
 - kblockd (auto)
 - khugepaged | huge page daemon (auto)
-- jbd2 | journaling block device 2 (auto)
+- jbd2 | journaling block device 2 | jbd2/sda1-8 (auto)
 - kdevtmpfs (auto)
 - ksmd | ksm daemon (auto)
 - kthrotld (auto)

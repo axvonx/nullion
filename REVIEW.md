@@ -111,6 +111,14 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
 
 ## 0. Open decisions from the bank work
 
+- **align's misaligned rows, Phase 1 step 3 (2026-12-09): veto any ruling.** `design/align/misaligned-2026-12-08-full.md`
+  routes the 164 names players would count that the card kept out (two Sonnet calls each; only agreed rows changed
+  anything): 62 aliases (`ls -l` → ls, `kswapd0` → kswapd, i7-7700K → Kaby Lake), 22 widened into new answers (Game
+  Boy and Genesis by your 1990s ruling, Typo, Replay attack, /dev/stdin), 33 out with the rule now in a new subtitle (23
+  categories; on the cards' `subtitle:` lines, not shipped until the subtitles sheet takes them), 14 redirects
+  (series and families such as PowerBook, ARM11), 26 the calls disagreed on (unchanged). Strike a line or tell
+  Claude a name. Recheck: 87 of the 164 are now accepted and 45 are out by the player's own text; 43 misaligned
+  remain (`design/align/2026-12-09-step3/README.md`).
 - **align's gaps, Phase 1 step 2 (2026-12-09): veto any ruling.** `design/align/gaps-2026-12-08-full.md` lists all
   196 names the definition said were in but the game rejected, with Sonnet's ruling on each: 77 new `(auto)` answers
   (tiered by score.py), 58 aliases (17 of them short forms such as IE, XP, jj), 61 dropped with a reason. Sonnet

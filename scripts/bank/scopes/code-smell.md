@@ -16,6 +16,7 @@ A named pattern of poor code design, or a named symptom of it, in any programmin
 - Any smell named in *Refactoring*, the AntiPatterns books, the Wikipedia list or a named paper, in any language.
 - Folk names that programmers use for a smell in talk or writing (Spaghetti Code, Cargo Cult Programming).
 - Smells named for a domain, such as test smells, as long as the name is a standard name for a kind of problem, not one tool's rule.
+- Deep Nesting (align 2026-12-09: Widely named smell (arrow code); a named symptom of poor design, fair to include.)
 
 ## Out
 - Bugs and error classes: null dereference, off-by-one error, race condition, memory leak. These are the failures a smell may cause, not the smell.
@@ -33,3 +34,6 @@ A named pattern of poor code design, or a named symptom of it, in any programmin
 - leak: Speculative Generality, Lava Flow, Temporary Field, Boat Anchor
 - race: Divergent Change, Shotgun Surgery, Parallel Inheritance Hierarchies, Yo-yo Problem
 - heisenbug: Action at a Distance, Cargo Cult Programming, Alternative Classes with Different Interfaces, Incomplete Library Class
+
+## Rulings
+- 2026-12-09 · Deep Nesting is in · by: align (two Sonnet calls agreed) · owner may veto

@@ -1,5 +1,6 @@
 # Scope: Name a collision detection algorithm
 id: collision-detection-algorithm · by: claude (draft: the owner may veto any line)
+subtitle: Overlap algorithms (e.g. SAT, GJK), not bounding shapes, single pair tests, networks or rays
 
 A method, named in a paper, a codebase or its docs, for finding whether two shapes or objects touch, overlap or will touch, and sometimes when or where. Games, robotics, CAD, molecular simulation and graphics all use them, and most are two-phase: a cheap broad phase culls pairs, then an exact narrow phase tests the survivors. Only the method's name counts, so a player names the method or the structure that organizes it, not a single overlap test, an API call or a bounding shape on its own.
 

@@ -18,7 +18,7 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/loop0 | /dev/loop1 | loop0 (auto)
 - /dev/mem (auto)
 - /dev/pts/0 | /dev/pts/1 | pts/0 (auto)
-- /dev/sr0 | /dev/sr1 | sr0 (auto)
+- /dev/sr0 | /dev/sr1 | sr0 | /dev/cdrom (auto)
 - /dev/input/mice | input/mice (auto)
 - /dev/tty0 | /dev/tty1 | tty1 (auto)
 - /dev/nvme0n1 | nvme0n1 (auto)
@@ -37,6 +37,9 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/ram0 | /dev/ram1 (auto)
 - /dev/xvda | /dev/xvdb | /dev/xvdc (auto)
 - /dev/input/mouse0 | /dev/input/mouse1 (auto)
+- /dev/stderr (auto)
+- /dev/stdin (auto)
+- /dev/stdout (auto)
 
 ## Memory leak
 - /dev/uinput | uinput | /dev/input/uinput (auto)

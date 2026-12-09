@@ -1,0 +1,259 @@
+{
+ "id": "xr-headset",
+ "prompt": "Name a VR or AR headset",
+ "subtitle": "Specific product lines, any era, incl. military and industrial; brands like Oculus don't count",
+ "has_spec": true,
+ "probes": 43,
+ "accepted": {
+  "Apple Vision Pro": "accepted:Apple Vision Pro",
+  "Bigscreen Beyond": "accepted:Bigscreen Beyond",
+  "Gear VR": "accepted:Samsung Gear VR",
+  "Google Cardboard": "accepted:Google Cardboard",
+  "Google Daydream": "accepted:Google Daydream",
+  "Google Glass": "accepted:Google Glass",
+  "HTC Vive": "accepted:HTC Vive",
+  "HoloLens": "accepted:HoloLens",
+  "HoloLens 2": "accepted:HoloLens",
+  "Magic Leap": "accepted:Magic Leap",
+  "Magic Leap 2": "accepted:Magic Leap",
+  "Meta Quest": "accepted:Meta Quest",
+  "Meta Quest 2": "accepted:Meta Quest",
+  "Meta Quest 3": "accepted:Meta Quest",
+  "Meta Quest 3S": "accepted:Meta Quest",
+  "Nreal": "accepted:Xreal",
+  "Oculus Go": "accepted:Oculus Go",
+  "Oculus Quest": "accepted:Meta Quest",
+  "Oculus Rift": "accepted:Oculus Rift",
+  "PS VR": "accepted:PlayStation VR",
+  "PSVR": "accepted:PlayStation VR",
+  "PSVR2": "accepted:PlayStation VR",
+  "Pico 4": "accepted:Pico",
+  "Pimax": "accepted:Pimax",
+  "PlayStation VR": "accepted:PlayStation VR",
+  "PlayStation VR2": "accepted:PlayStation VR",
+  "Quest 2": "accepted:Meta Quest",
+  "Quest 3": "accepted:Meta Quest",
+  "Quest Pro": "accepted:Meta Quest",
+  "Ray-Ban Meta": "accepted:Meta smart glasses",
+  "Rift S": "accepted:Oculus Rift",
+  "Samsung Gear VR": "accepted:Samsung Gear VR",
+  "Valve Index": "accepted:Valve Index",
+  "Varjo": "accepted:Varjo",
+  "Varjo Aero": "accepted:Varjo",
+  "Vision Pro": "accepted:Apple Vision Pro",
+  "Vive Focus": "accepted:Vive Focus",
+  "Vive Pro": "accepted:HTC Vive",
+  "Windows Mixed Reality": "accepted:Windows Mixed Reality"
+ },
+ "origin": {
+  "Apple Vision Pro": [
+   "prior"
+  ],
+  "Bigscreen Beyond": [
+   "prior"
+  ],
+  "Gear VR": [
+   "prior"
+  ],
+  "Google Cardboard": [
+   "prior"
+  ],
+  "Google Daydream": [
+   "prior"
+  ],
+  "Google Glass": [
+   "prior"
+  ],
+  "HTC Vive": [
+   "prior"
+  ],
+  "HoloLens": [
+   "prior"
+  ],
+  "HoloLens 2": [
+   "prior"
+  ],
+  "Magic Leap": [
+   "prior"
+  ],
+  "Magic Leap 2": [
+   "prior"
+  ],
+  "Meta Quest": [
+   "prior"
+  ],
+  "Meta Quest 3": [
+   "prior"
+  ],
+  "Meta Quest 3S": [
+   "prior"
+  ],
+  "Nreal": [
+   "prior"
+  ],
+  "Oculus Go": [
+   "prior"
+  ],
+  "Oculus Quest": [
+   "prior"
+  ],
+  "Oculus Rift": [
+   "prior"
+  ],
+  "PS VR": [
+   "prior"
+  ],
+  "PSVR": [
+   "prior"
+  ],
+  "PSVR2": [
+   "prior"
+  ],
+  "Pico 4": [
+   "prior"
+  ],
+  "Pimax": [
+   "prior"
+  ],
+  "PlayStation VR": [
+   "prior"
+  ],
+  "PlayStation VR2": [
+   "prior"
+  ],
+  "Quest 2": [
+   "prior"
+  ],
+  "Quest 3": [
+   "prior"
+  ],
+  "Quest Pro": [
+   "prior"
+  ],
+  "Ray-Ban Meta": [
+   "prior"
+  ],
+  "Rift S": [
+   "prior"
+  ],
+  "Samsung Gear VR": [
+   "prior"
+  ],
+  "Valve Index": [
+   "prior"
+  ],
+  "Varjo": [
+   "prior"
+  ],
+  "Varjo Aero": [
+   "prior"
+  ],
+  "Vision Pro": [
+   "prior"
+  ],
+  "Vive Focus": [
+   "prior"
+  ],
+  "Vive Pro": [
+   "prior"
+  ],
+  "Windows Mixed Reality": [
+   "prior"
+  ],
+  "Meta Quest 2": [
+   "gemini"
+  ],
+  "Oculus": [
+   "obvious-rejected"
+  ],
+  "Vive Cosmos": [
+   "haiku"
+  ],
+  "WMR headset": [
+   "haiku"
+  ],
+  "Xbox": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Oculus",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Companies and brands alone",
+   "jev": 0.02,
+   "cost": 0
+  },
+  {
+   "guess": "Vive Cosmos",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "is an alias of its line",
+   "jev": 1.73,
+   "cost": 1,
+   "form_of": "HTC Vive"
+  },
+  {
+   "guess": "WMR headset",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "generic categories (\"HMD\", \"6DoF headset\") without a named design",
+   "jev": 1.41,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "generic categories (\"HMD\", \"6DoF headset\") without a named design"
+   ]
+  },
+  {
+   "guess": "Xbox",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Companies and brands alone",
+   "jev": 0.04,
+   "cost": 1
+  }
+ ]
+}

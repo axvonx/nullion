@@ -4,7 +4,7 @@ id: game-engine · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - Unity | Unity3D | Unity Engine | Unity (game engine) (auto)
-- Unreal Engine | Unreal | UE4 | UE5 | Unreal Engine 1 | Unreal Engine 2 | Unreal Engine 3 | Unreal Engine 4 | Unreal Engine 5 (auto)
+- Unreal Engine | Unreal | UE4 | UE5 | Unreal Engine 1 | Unreal Engine 2 | Unreal Engine 3 | Unreal Engine 4 | Unreal Engine 5 | Unreal 5 (auto)
 
 ## Works on my machine
 - SCUMM

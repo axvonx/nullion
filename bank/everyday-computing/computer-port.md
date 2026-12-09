@@ -11,7 +11,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - HDMI | hdmi connector | High-Definition Multimedia Interface | HDMI port | Mini HDMI (auto)
 - Lightning | Apple Lightning | Lightning connector | Lightning port (auto)
 - Thunderbolt | Thunderbolt 3 | Thunderbolt port | TB3 (auto)
-- parallel port | printer port | pc parallel port (auto)
+- parallel port | printer port | pc parallel port | LPT (auto)
 - D-Sub (auto)
 
 ## Works on my machine

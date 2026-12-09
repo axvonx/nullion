@@ -1,5 +1,6 @@
 # Scope: Name a VR or AR headset
 id: xr-headset · by: claude (draft: the owner may veto any line)
+subtitle: Specific product lines, any era, incl. military and industrial; brands like Oculus don't count
 
 A head-worn display device that provides virtual, augmented or mixed reality, sold, prototyped or documented as a named product or design: consumer and enterprise headsets, standalone and tethered, passthrough MR headsets, optical see-through AR glasses and headsets, and historical or research systems. Standalone product lines and specific models both count, from the 1960s Sword of Damocles to current devices.
 
@@ -40,3 +41,9 @@ A head-worn display device that provides virtual, augmented or mixed reality, so
 - leak: Samsung Gear VR, HP Reverb, Pico, Snap Spectacles, Varjo, Xreal
 - race: Virtual Boy, Sword of Damocles, Daydream View, Lynx, Vive Focus, Samsung Odyssey
 - heisenbug: VPL EyePhone, Forte VFX1, Daqri Smart Helmet, Lenovo Mirage, Trimble XR, Sensorama
+
+## Rulings
+- 2026-12-09 · Oculus is a brand, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- Oculus: brand → redirect (not built yet; no guess spent)

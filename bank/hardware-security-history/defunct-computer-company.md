@@ -42,6 +42,8 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 - Palm (auto)
 - Silicon Graphics International (auto)
 - Broadcom Corporation (auto)
+- Packard Bell (auto)
+- eMachines (auto)
 
 ## Memory leak
 - Adaptec (auto)

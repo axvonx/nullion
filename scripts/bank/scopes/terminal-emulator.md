@@ -1,5 +1,6 @@
 # Scope: Name a terminal emulator
 id: terminal-emulator · by: claude (draft: the owner may veto any line)
+subtitle: Terminal emulator programs or libraries, not shells, multiplexers, or OS consoles
 
 A program that draws a text terminal in a window (or a full-screen display) and connects it to a pseudo-terminal: it shows the output of a shell or program, interprets its escape sequences (VT100, xterm and the like), and sends keystrokes back. Counts on any platform, current or historical, and whatever the front end (native, GPU-accelerated, drop-down, web-embedded, retro). The emulation engine counts when experts name it as a terminal emulator in its own right (libvterm, VTE). Not the shell or multiplexer that runs inside it, nor the escape codes, terminfo entries or per-window settings.
 

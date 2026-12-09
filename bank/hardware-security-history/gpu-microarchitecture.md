@@ -108,7 +108,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - R300 | Radeon R300 (auto)
 - R600 | Radeon R600 (auto)
 - Curie | NVIDIA Curie (auto)
-- Xe2 | Intel Xe2 (auto)
+- Xe2 | Intel Xe2 | Battlemage (auto)
 - PowerVR Rogue | Rogue (auto)
 - RSX | Reality Synthesizer | RSX Reality Synthesizer (auto)
 - Xenos (auto)

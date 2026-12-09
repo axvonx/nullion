@@ -14,6 +14,7 @@ id: code-smell · domain: languages-tools · status: approved
 - switch statements | switch statement | switch smell (auto)
 - copy-paste programming | copy-paste | Copy-and-paste programming (auto)
 - global data (auto)
+- Deep Nesting (auto)
 
 ## Null pointer exception
 - message chains | message-chain (auto)

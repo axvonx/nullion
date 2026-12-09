@@ -1,5 +1,6 @@
 # Scope: Name a cryptographic hardness assumption
 id: cryptographic-hardness-assumption · by: claude (draft: the owner may veto any line)
+subtitle: A specific hard problem a proof relies on, not a family, P≠NP or one-way functions
 
 A named computational or decisional problem, taken to be hard, that a cryptographic construction's security proof or documentation relies on, in any cryptographic system: classical number-theoretic, elliptic-curve and pairing-based, lattice, code-based, multivariate, isogeny, and historical. Only the assumption counts, not the scheme that uses it. Named problems from standards, papers, and library docs all count.
 
@@ -29,6 +30,8 @@ A named computational or decisional problem, taken to be hard, that a cryptograp
 
 ## Rulings
 - 2026-12-07 · complexity conjectures (ETH, UGC, P ≠ NP) stay out, and the prompt says so directly · by: owner (pin bank-free-queue item 3, GitHub #6)
+- 2026-12-09 · lattice problems is a family, not one answer: out until the redirect exists · by: align · owner may veto
+- 2026-12-09 · pairing-based assumptions is a family, not one answer: out until the redirect exists · by: align · owner may veto
 
 ## Examples
 - off-by-one: factoring, discrete logarithm, RSA problem, Diffie-Hellman problem, ECDLP
@@ -36,3 +39,7 @@ A named computational or decisional problem, taken to be hard, that a cryptograp
 - leak: Strong RSA, q-SDH, decisional linear (DLIN), Ring-LWE, MQ problem
 - race: shortest vector problem (SVP), gap Diffie-Hellman, co-CDH, subset sum, NTRU
 - heisenbug: supersingular isogeny problem (SIDH), CSIDH group action problem, knowledge of exponent, one-more RSA inversion, decisional composite residuosity (DCR)
+
+## Levels
+- lattice problems: family → redirect (not built yet; no guess spent)
+- pairing-based assumptions: family → redirect (not built yet; no guess spent)

@@ -1,5 +1,6 @@
 # Scope: Name a type of bug
 id: bug · by: claude (draft: the owner may veto any line)
+subtitle: A kind of code defect, not a symptom like a crash or lag, nor a process like debugging
 
 Any named kind of software bug or defect that experts name in a real codebase, its documentation, or a paper: a class of programming error, a runtime or concurrency failure, a timing or data-representation defect, or a named metaphorical or historical bug category. The answer names the kind of defect, never the tool that finds or fixes it, and never one specific instance of a bug.
 
@@ -14,6 +15,7 @@ Any named kind of software bug or defect that experts name in a real codebase, i
 - Named classes of software defect used in codebases, docs, textbooks or papers, including memorable folklore names such as heisenbug and moth.
 - Named bug families and vocabulary from the bug-taxonomy literature, such as Bohrbug and Mandelbug.
 - Named failure patterns of software or hardware defects that are themselves kinds, such as bit flip or torn write.
+- Typo (align 2026-12-09: A typo is a common, nameable kind of code defect players readily name.)
 
 ## Out
 - Bug-finding, analysis or fixing tools: linters, sanitizers, debuggers, fuzzers, static analysers, valgrind, AddressSanitizer.
@@ -29,3 +31,6 @@ Any named kind of software bug or defect that experts name in a real codebase, i
 - leak: memory leak
 - race: race condition
 - heisenbug: heisenbug
+
+## Rulings
+- 2026-12-09 · Typo is in · by: align (two Sonnet calls agreed) · owner may veto

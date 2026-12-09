@@ -1,5 +1,6 @@
 # Scope: Name a markup language
 id: markup-language · by: claude (draft: the owner may veto any line)
+subtitle: Includes XML-based data vocabularies, not JSON, YAML, or templating languages
 
 A markup language is a named notation for text that marks up structure, presentation or meaning with tags, delimiters or commands, for documents, web pages, wikis, typesetting, help files or vocabularies built on them. It covers current and historical languages, the standards families they belong to, and the dialects and vocabularies experts give their own names. Data formats, programming languages, templating languages and the tools that process markup are outside it, as are the specific tags and attributes a language defines.
 

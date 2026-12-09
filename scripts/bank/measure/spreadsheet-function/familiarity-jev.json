@@ -674,5 +674,1341 @@
  "ERF": {
   "score": 0.87,
   "confidence": 0.57
+ },
+ "COS": {
+  "score": 3.03,
+  "confidence": 0.2
+ },
+ "DAY": {
+  "score": 3.2,
+  "confidence": 0.28
+ },
+ "INT": {
+  "score": 3.53,
+  "confidence": 0.16
+ },
+ "LOWER": {
+  "score": 3.53,
+  "confidence": 0.15
+ },
+ "MID": {
+  "score": 3.47,
+  "confidence": 0.2
+ },
+ "MIN": {
+  "score": 4.79,
+  "confidence": 0.5
+ },
+ "MOD": {
+  "score": 3.79,
+  "confidence": 0.21
+ },
+ "PI": {
+  "score": 3.81,
+  "confidence": 0.01
+ },
+ "RAND": {
+  "score": 3.64,
+  "confidence": 0.22
+ },
+ "RIGHT": {
+  "score": 3.14,
+  "confidence": 0.31
+ },
+ "ROW": {
+  "score": 3.17,
+  "confidence": 0.31
+ },
+ "SIN": {
+  "score": 3.9,
+  "confidence": 0.0
+ },
+ "SQRT": {
+  "score": 4.62,
+  "confidence": 0.26
+ },
+ "TAN": {
+  "score": 3.13,
+  "confidence": 0.0
+ },
+ "YEAR": {
+  "score": 3.54,
+  "confidence": 0.12
+ },
+ "ABS": {
+  "score": 4.65,
+  "confidence": 0.28
+ },
+ "CEILING": {
+  "score": 3.14,
+  "confidence": 0.35
+ },
+ "CHAR": {
+  "score": 2.26,
+  "confidence": 0.31
+ },
+ "DEGREES": {
+  "score": 2.2,
+  "confidence": 0.52
+ },
+ "EXP": {
+  "score": 3.08,
+  "confidence": 0.26
+ },
+ "FACT": {
+  "score": 3.01,
+  "confidence": 0.27
+ },
+ "FIND": {
+  "score": 3.16,
+  "confidence": 0.27
+ },
+ "FLOOR": {
+  "score": 2.72,
+  "confidence": 0.43
+ },
+ "FV": {
+  "score": 1.89,
+  "confidence": 0.5
+ },
+ "HOUR": {
+  "score": 2.37,
+  "confidence": 0.22
+ },
+ "ISERROR": {
+  "score": 3.17,
+  "confidence": 0.34
+ },
+ "ISEVEN": {
+  "score": 2.02,
+  "confidence": 0.45
+ },
+ "ISNA": {
+  "score": 1.89,
+  "confidence": 0.48
+ },
+ "ISODD": {
+  "score": 1.98,
+  "confidence": 0.6
+ },
+ "ISTEXT": {
+  "score": 2.46,
+  "confidence": 0.54
+ },
+ "LARGE": {
+  "score": 2.1,
+  "confidence": 0.6
+ },
+ "LEN": {
+  "score": 3.73,
+  "confidence": 0.26
+ },
+ "LN": {
+  "score": 2.75,
+  "confidence": 0.42
+ },
+ "LOG10": {
+  "score": 3.39,
+  "confidence": 0.2
+ },
+ "MINUTE": {
+  "score": 2.66,
+  "confidence": 0.37
+ },
+ "MONTH": {
+  "score": 3.39,
+  "confidence": 0.2
+ },
+ "NOT": {
+  "score": 3.59,
+  "confidence": 0.01
+ },
+ "POWER": {
+  "score": 3.11,
+  "confidence": 0.28
+ },
+ "PRODUCT": {
+  "score": 3.65,
+  "confidence": 0.12
+ },
+ "RANDBETWEEN": {
+  "score": 3.02,
+  "confidence": 0.42
+ },
+ "ROUNDDOWN": {
+  "score": 3.67,
+  "confidence": 0.23
+ },
+ "ROUNDUP": {
+  "score": 3.78,
+  "confidence": 0.27
+ },
+ "SEARCH": {
+  "score": 2.93,
+  "confidence": 0.36
+ },
+ "SECOND": {
+  "score": 2.19,
+  "confidence": 0.22
+ },
+ "SIGN": {
+  "score": 2.78,
+  "confidence": 0.32
+ },
+ "SMALL": {
+  "score": 2.47,
+  "confidence": 0.51
+ },
+ "STDEV": {
+  "score": 3.77,
+  "confidence": 0.3
+ },
+ "TEXT": {
+  "score": 3.14,
+  "confidence": 0.31
+ },
+ "TRANSPOSE": {
+  "score": 2.81,
+  "confidence": 0.5
+ },
+ "TRUNC": {
+  "score": 2.83,
+  "confidence": 0.44
+ },
+ "UPPER": {
+  "score": 3.88,
+  "confidence": 0.24
+ },
+ "WORKDAY": {
+  "score": 2.43,
+  "confidence": 0.6
+ },
+ "ACOS": {
+  "score": 2.6,
+  "confidence": 0.36
+ },
+ "AGGREGATE": {
+  "score": 1.52,
+  "confidence": 0.66
+ },
+ "ASC": {
+  "score": 1.32,
+  "confidence": 0.58
+ },
+ "ASIN": {
+  "score": 2.04,
+  "confidence": 0.44
+ },
+ "ATAN": {
+  "score": 2.59,
+  "confidence": 0.36
+ },
+ "ATAN2": {
+  "score": 2.41,
+  "confidence": 0.5
+ },
+ "AVERAGEA": {
+  "score": 1.66,
+  "confidence": 0.58
+ },
+ "BITAND": {
+  "score": 1.47,
+  "confidence": 0.62
+ },
+ "CELL": {
+  "score": 2.15,
+  "confidence": 0.36
+ },
+ "CHIDIST": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "CLEAN": {
+  "score": 1.64,
+  "confidence": 0.58
+ },
+ "CONVERT": {
+  "score": 2.2,
+  "confidence": 0.32
+ },
+ "COVARIANCE.S": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "DEC2OCT": {
+  "score": 1.66,
+  "confidence": 0.53
+ },
+ "DECIMAL": {
+  "score": 2.1,
+  "confidence": 0.31
+ },
+ "DOLLAR": {
+  "score": 2.24,
+  "confidence": 0.32
+ },
+ "DROP": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "EVEN": {
+  "score": 1.89,
+  "confidence": 0.53
+ },
+ "GAMMA": {
+  "score": 1.1,
+  "confidence": 0.6
+ },
+ "IMAGE": {
+  "score": 1.55,
+  "confidence": 0.57
+ },
+ "INFO": {
+  "score": 1.42,
+  "confidence": 0.5
+ },
+ "ISLOGICAL": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "ISNONTEXT": {
+  "score": 1.36,
+  "confidence": 0.69
+ },
+ "MAXA": {
+  "score": 1.13,
+  "confidence": 0.7
+ },
+ "MINVERSE": {
+  "score": 1.21,
+  "confidence": 0.71
+ },
+ "ODD": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "PERCENTILE": {
+  "score": 2.51,
+  "confidence": 0.6
+ },
+ "PRICE": {
+  "score": 1.58,
+  "confidence": 0.48
+ },
+ "PV": {
+  "score": 2.15,
+  "confidence": 0.6
+ },
+ "QUARTILE": {
+  "score": 2.04,
+  "confidence": 0.64
+ },
+ "RADIANS": {
+  "score": 2.4,
+  "confidence": 0.48
+ },
+ "RRI": {
+  "score": 0.84,
+  "confidence": 0.71
+ },
+ "RSQ": {
+  "score": 1.66,
+  "confidence": 0.61
+ },
+ "SEC": {
+  "score": 1.64,
+  "confidence": 0.2
+ },
+ "SINH": {
+  "score": 1.68,
+  "confidence": 0.57
+ },
+ "SKEW": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "SORTBY": {
+  "score": 2.3,
+  "confidence": 0.61
+ },
+ "STDEV.P": {
+  "score": 2.13,
+  "confidence": 0.62
+ },
+ "SUMSQ": {
+  "score": 1.63,
+  "confidence": 0.64
+ },
+ "SWITCH": {
+  "score": 3.13,
+  "confidence": 0.26
+ },
+ "T.TEST": {
+  "score": 2.0,
+  "confidence": 0.59
+ },
+ "TANH": {
+  "score": 2.38,
+  "confidence": 0.28
+ },
+ "TYPE": {
+  "score": 1.92,
+  "confidence": 0.39
+ },
+ "VSTACK": {
+  "score": 1.4,
+  "confidence": 0.66
+ },
+ "WEIBULL": {
+  "score": 1.26,
+  "confidence": 0.68
+ },
+ "WRAPCOLS": {
+  "score": 1.17,
+  "confidence": 0.73
+ },
+ "WRAPROWS": {
+  "score": 0.83,
+  "confidence": 0.76
+ },
+ "ACCRINT": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "ACCRINTM": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "ACOSH": {
+  "score": 0.87,
+  "confidence": 0.71
+ },
+ "ACOT": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "ARRAYTOTEXT": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "ASINH": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "ATANH": {
+  "score": 0.84,
+  "confidence": 0.71
+ },
+ "AVEDEV": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "BASE": {
+  "score": 1.78,
+  "confidence": 0.48
+ },
+ "BETA.DIST": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "BETA.INV": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "BIN2HEX": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "BIN2OCT": {
+  "score": 1.29,
+  "confidence": 0.66
+ },
+ "BINOM.DIST": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "BINOM.INV": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "BITLSHIFT": {
+  "score": 1.44,
+  "confidence": 0.56
+ },
+ "BITOR": {
+  "score": 1.53,
+  "confidence": 0.54
+ },
+ "BITRSHIFT": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "BITXOR": {
+  "score": 1.68,
+  "confidence": 0.53
+ },
+ "BYCOL": {
+  "score": 0.8,
+  "confidence": 0.73
+ },
+ "BYROW": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "CHISQ.DIST": {
+  "score": 1.17,
+  "confidence": 0.72
+ },
+ "COMBIN": {
+  "score": 1.81,
+  "confidence": 0.54
+ },
+ "COSH": {
+  "score": 2.34,
+  "confidence": 0.28
+ },
+ "COT": {
+  "score": 1.51,
+  "confidence": 0.24
+ },
+ "CRITBINOM": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "CSC": {
+  "score": 1.03,
+  "confidence": 0.5
+ },
+ "CSCH": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "CUMIPMT": {
+  "score": 0.72,
+  "confidence": 0.71
+ },
+ "CUMPRINC": {
+  "score": 0.67,
+  "confidence": 0.72
+ },
+ "DB": {
+  "score": 1.37,
+  "confidence": 0.63
+ },
+ "DDB": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "DEVSQ": {
+  "score": 1.09,
+  "confidence": 0.73
+ },
+ "DURATION": {
+  "score": 1.12,
+  "confidence": 0.6
+ },
+ "EFFECT": {
+  "score": 1.63,
+  "confidence": 0.55
+ },
+ "EXPAND": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "F.DIST.RT": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "F.INV": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "F.INV.RT": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "F.TEST": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "FIELDVALUE": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "FILTERXML": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "FISHER": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "FIXED": {
+  "score": 2.05,
+  "confidence": 0.43
+ },
+ "FORECAST.LINEAR": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "FORMULATEXT": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "FVSCHEDULE": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "GAMMA.DIST": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "GAMMA.INV": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "GAMMALN": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ "GEOMEAN": {
+  "score": 1.68,
+  "confidence": 0.64
+ },
+ "GETPIVOTDATA": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "GROWTH": {
+  "score": 1.48,
+  "confidence": 0.64
+ },
+ "HARMEAN": {
+  "score": 1.48,
+  "confidence": 0.48
+ },
+ "HSTACK": {
+  "score": 1.35,
+  "confidence": 0.64
+ },
+ "HYPGEOM.DIST": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "IFS": {
+  "score": 2.96,
+  "confidence": 0.42
+ },
+ "IMDIV": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "IMEXP": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "IMLN": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "IMPOWER": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "IMSIN": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "IMSQRT": {
+  "score": 0.97,
+  "confidence": 0.68
+ },
+ "IMSUB": {
+  "score": 0.95,
+  "confidence": 0.74
+ },
+ "IMSUM": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "INTRATE": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "ISERR": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "ISO.CEILING": {
+  "score": 1.57,
+  "confidence": 0.62
+ },
+ "ISPMT": {
+  "score": 0.87,
+  "confidence": 0.72
+ },
+ "JIS": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "KURT": {
+  "score": 1.23,
+  "confidence": 0.65
+ },
+ "LOGEST": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "LOGNORM.DIST": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "MAKEARRAY": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "MINA": {
+  "score": 1.12,
+  "confidence": 0.58
+ },
+ "MROUND": {
+  "score": 1.54,
+  "confidence": 0.66
+ },
+ "NOMINAL": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "NPER": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "PEARSON": {
+  "score": 1.76,
+  "confidence": 0.52
+ },
+ "PHONETIC": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "PIVOTBY": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "REPLACEB": {
+  "score": 1.1,
+  "confidence": 0.44
+ },
+ "RIGHTB": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "RTD": {
+  "score": 0.96,
+  "confidence": 0.71
+ },
+ "SEARCHB": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "SECH": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "SERIESSUM": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "SHEETS": {
+  "score": 1.89,
+  "confidence": 0.35
+ },
+ "SKEW.P": {
+  "score": 0.99,
+  "confidence": 0.74
+ },
+ "SLN": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "STDEVA": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "STDEVPA": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "STOCKHISTORY": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "T.INV": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "TEXTAFTER": {
+  "score": 1.36,
+  "confidence": 0.69
+ },
+ "TEXTBEFORE": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "TEXTSPLIT": {
+  "score": 1.81,
+  "confidence": 0.56
+ },
+ "TRIMMEAN": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "VALUETOTEXT": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ "VAR": {
+  "score": 2.11,
+  "confidence": 0.27
+ },
+ "VAR.P": {
+  "score": 1.91,
+  "confidence": 0.47
+ },
+ "VAR.S": {
+  "score": 1.97,
+  "confidence": 0.46
+ },
+ "VDB": {
+  "score": 0.99,
+  "confidence": 0.73
+ },
+ "WEBSERVICE": {
+  "score": 1.33,
+  "confidence": 0.61
+ },
+ "WEIBULL.DIST": {
+  "score": 0.98,
+  "confidence": 0.73
+ },
+ "YIELD": {
+  "score": 0.44,
+  "confidence": 0.76
+ },
+ "Z.TEST": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "FORECAST.ETS.ADD": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "FORECAST.ETS.CONFINT": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "FORECAST.ETS.MULT": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "FORECAST.ETS.SEASONALITY": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "FORECAST.ETS.STAT": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "MULTIPLE.OPERATIONS": {
+  "score": 0.83,
+  "confidence": 0.59
+ },
+ "NETWORKDAYS.INTL": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "FALSE": {
+  "score": 2.8,
+  "confidence": 0.02
+ },
+ "TRUE": {
+  "score": 2.42,
+  "confidence": 0.14
+ },
+ "ACOTH": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "AMORDEGRC": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "AMORLINC": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "ARABIC": {
+  "score": 1.14,
+  "confidence": 0.45
+ },
+ "BAHTTEXT": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "BESSELI": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "BESSELK": {
+  "score": 0.51,
+  "confidence": 0.77
+ },
+ "BESSELY": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "CHIINV": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "CHISQ.DIST.RT": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "CHISQ.INV": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "CHISQ.INV.RT": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "CHISQ.TEST": {
+  "score": 1.39,
+  "confidence": 0.72
+ },
+ "CHITEST": {
+  "score": 1.12,
+  "confidence": 0.66
+ },
+ "CHOOSEROWS": {
+  "score": 1.02,
+  "confidence": 0.62
+ },
+ "COMBINA": {
+  "score": 1.29,
+  "confidence": 0.7
+ },
+ "CONFIDENCE": {
+  "score": 1.4,
+  "confidence": 0.55
+ },
+ "CONFIDENCE.NORM": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "CONFIDENCE.T": {
+  "score": 0.95,
+  "confidence": 0.7
+ },
+ "COTH": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "COUPDAYBS": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "COUPDAYS": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "COUPDAYSNC": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "COUPNCD": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "COUPNUM": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "COUPPCD": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "CUBEKPIMEMBER": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "CUBEMEMBER": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "CUBESET": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "CUBESETCOUNT": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "CUBEVALUE": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "DBCS": {
+  "score": 0.46,
+  "confidence": 0.74
+ },
+ "DDE": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "DETECTLANGUAGE": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "DISC": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "EASTERSUNDAY": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "ERF.PRECISE": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "ERFC": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "ERFC.PRECISE": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "EUROCONVERT": {
+  "score": 1.13,
+  "confidence": 0.66
+ },
+ "EXPON.DIST": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "F.DIST": {
+  "score": 1.1,
+  "confidence": 0.73
+ },
+ "FINDB": {
+  "score": 2.37,
+  "confidence": 0.26
+ },
+ "FISHERINV": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "FORECAST.ETS": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "GAMMALN.PRECISE": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "GAUSS": {
+  "score": 1.21,
+  "confidence": 0.44
+ },
+ "GESTEP": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "HEX2BIN": {
+  "score": 1.69,
+  "confidence": 0.56
+ },
+ "HEX2OCT": {
+  "score": 1.12,
+  "confidence": 0.67
+ },
+ "IMABS": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "IMARGUMENT": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "IMCONJUGATE": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "IMCOS": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "IMCOSH": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "IMCOT": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "IMCSC": {
+  "score": 0.43,
+  "confidence": 0.76
+ },
+ "IMCSCH": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "IMLOG10": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "IMLOG2": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "IMSEC": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "IMSECH": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "IMSINH": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "IMTAN": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "ISOMITTED": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "LEFTB": {
+  "score": 2.02,
+  "confidence": 0.46
+ },
+ "LENB": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "LOGINV": {
+  "score": 0.92,
+  "confidence": 0.66
+ },
+ "LOGNORM.INV": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "MDURATION": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "MIDB": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "MODE.MULT": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "MULTINOMIAL": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "MUNIT": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "NEGBINOM.DIST": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "OCT2BIN": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "OCT2HEX": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "ODDFPRICE": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "ODDFYIELD": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ODDLPRICE": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "ODDLYIELD": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "PDURATION": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "PERCENTILE.EXC": {
+  "score": 1.34,
+  "confidence": 0.67
+ },
+ "PERCENTRANK.EXC": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "PERMUT": {
+  "score": 1.62,
+  "confidence": 0.62
+ },
+ "PERMUTATIONA": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "PHI": {
+  "score": 1.14,
+  "confidence": 0.56
+ },
+ "PRICEDISC": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "PRICEMAT": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "PROB": {
+  "score": 1.14,
+  "confidence": 0.68
+ },
+ "QUARTILE.EXC": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "QUARTILE.INC": {
+  "score": 1.43,
+  "confidence": 0.68
+ },
+ "RANK.AVG": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "RECEIVED": {
+  "score": 1.34,
+  "confidence": 0.32
+ },
+ "REGISTER.ID": {
+  "score": 0.56,
+  "confidence": 0.75
+ },
+ "STEYX": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "SYD": {
+  "score": 0.97,
+  "confidence": 0.71
+ },
+ "T.INV.2T": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "TAKE": {
+  "score": 1.47,
+  "confidence": 0.26
+ },
+ "TBILLEQ": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "TBILLPRICE": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "TBILLYIELD": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "TOCOL": {
+  "score": 0.83,
+  "confidence": 0.68
+ },
+ "TOROW": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "TRIMRANGE": {
+  "score": 0.65,
+  "confidence": 0.65
+ },
+ "VARA": {
+  "score": 0.9,
+  "confidence": 0.68
+ },
+ "VARPA": {
+  "score": 0.98,
+  "confidence": 0.72
+ },
+ "WEEKNUM_ADD": {
+  "score": 0.36,
+  "confidence": 0.86
+ },
+ "YIELDDISC": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "YIELDMAT": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "AI": {
+  "score": 1.59,
+  "confidence": 0.18
+ },
+ "BINOM.DIST.RANGE": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "CUBEMEMBERPROPERTY": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "CUBERANKEDMEMBER": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "FORECAST.ETS.PI.ADD": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "FORECAST.ETS.PI.MULT": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "FORECAST.ETS.STAT.ADD": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "FORECAST.ETS.STAT.MULT": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "OPT_PROB_INMONEY": {
+  "score": 0.34,
+  "confidence": 0.81
  }
 }

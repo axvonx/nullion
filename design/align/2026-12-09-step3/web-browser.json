@@ -1,0 +1,152 @@
+{
+ "id": "web-browser",
+ "prompt": "Name a web browser",
+ "subtitle": "Any browser, famous or obscure, old or new",
+ "has_spec": true,
+ "probes": 29,
+ "accepted": {
+  "Arc": "accepted:Arc",
+  "Brave": "accepted:Brave",
+  "Chrome": "accepted:Google Chrome",
+  "Chromium": "accepted:Chromium",
+  "DuckDuckGo": "accepted:DuckDuckGo",
+  "Edge": "accepted:Microsoft Edge",
+  "Firefox": "accepted:Firefox",
+  "Firefox Quantum": "accepted:Firefox",
+  "Google Chrome": "accepted:Google Chrome",
+  "IE": "accepted:Internet Explorer",
+  "Internet Explorer": "accepted:Internet Explorer",
+  "Konqueror": "accepted:Konqueror",
+  "Lynx": "accepted:Lynx",
+  "Microsoft Edge": "accepted:Microsoft Edge",
+  "Mosaic": "accepted:NCSA Mosaic",
+  "Mozilla Firefox": "accepted:Firefox",
+  "Netscape": "accepted:Netscape Navigator",
+  "Netscape Navigator": "accepted:Netscape Navigator",
+  "Opera": "accepted:Opera",
+  "Opera GX": "accepted:Opera GX",
+  "Safari": "accepted:Safari",
+  "Safari browser": "accepted:Safari",
+  "Samsung Internet": "accepted:Samsung Browser",
+  "Tor Browser": "accepted:Tor Browser",
+  "UC Browser": "accepted:UC Browser",
+  "Vivaldi": "accepted:Vivaldi",
+  "Waterfox": "accepted:Waterfox",
+  "Zen Browser": "accepted:Zen Browser"
+ },
+ "origin": {
+  "Arc": [
+   "prior"
+  ],
+  "Brave": [
+   "prior"
+  ],
+  "Chrome": [
+   "prior"
+  ],
+  "Chromium": [
+   "prior"
+  ],
+  "DuckDuckGo": [
+   "prior"
+  ],
+  "Edge": [
+   "prior"
+  ],
+  "Firefox": [
+   "prior"
+  ],
+  "Google Chrome": [
+   "prior"
+  ],
+  "Internet Explorer": [
+   "prior"
+  ],
+  "Konqueror": [
+   "prior"
+  ],
+  "Lynx": [
+   "prior"
+  ],
+  "Microsoft Edge": [
+   "prior"
+  ],
+  "Mosaic": [
+   "prior"
+  ],
+  "Mozilla Firefox": [
+   "prior"
+  ],
+  "Netscape": [
+   "prior"
+  ],
+  "Netscape Navigator": [
+   "prior"
+  ],
+  "Opera": [
+   "prior"
+  ],
+  "Opera GX": [
+   "prior"
+  ],
+  "Safari": [
+   "prior"
+  ],
+  "Safari browser": [
+   "prior"
+  ],
+  "Samsung Internet": [
+   "prior"
+  ],
+  "Tor Browser": [
+   "prior"
+  ],
+  "UC Browser": [
+   "prior"
+  ],
+  "Vivaldi": [
+   "prior"
+  ],
+  "Waterfox": [
+   "prior"
+  ],
+  "Zen Browser": [
+   "prior"
+  ],
+  "Explorer": [
+   "haiku"
+  ],
+  "Firefox Quantum": [
+   "haiku"
+  ],
+  "IE": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Explorer",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Answers are browsers by their product name",
+   "jev": 1.66,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "named by its product name"
+   ]
+  }
+ ]
+}

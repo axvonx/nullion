@@ -18,6 +18,8 @@ A named built-in worksheet function that a cell formula can call in Excel, Libre
 - Any function documented as built in by Excel, LibreOffice Calc or Google Sheets, in any category above, current or retired (for example Excel's compatibility functions such as FORECAST).
 - A function that is built in to one app only (IMPORTRANGE in Sheets, LET in Excel), as long as the app ships it.
 - The bare function name, with or without the dot (STDEV.S, STDEVS in other apps are both fine if the app documents them).
+- FALSE (align 2026-12-09: FALSE() is a documented built-in function in Excel, Sheets and Calc.)
+- TRUE (align 2026-12-09: TRUE() is a documented built-in function in Excel, Sheets and Calc.)
 
 ## Out
 - User-defined functions, named formulas and named ranges, including LAMBDAs saved under a name by the user.
@@ -34,3 +36,7 @@ A named built-in worksheet function that a cell formula can call in Excel, Libre
 - leak: SEQUENCE, LAMBDA, FILTER, GOOGLEFINANCE, IMPORTRANGE
 - race: XIRR, RANDARRAY, NOW, LET, NETWORKDAYS.INTL
 - heisenbug: ISOWEEKNUM, BESSELJ, DSUM, DGET, OFFSET
+
+## Rulings
+- 2026-12-09 · FALSE is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-09 · TRUE is in · by: align (two Sonnet calls agreed) · owner may veto

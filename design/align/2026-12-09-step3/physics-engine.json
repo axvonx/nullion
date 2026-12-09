@@ -1,0 +1,296 @@
+{
+ "id": "physics-engine",
+ "prompt": "Name a physics engine",
+ "subtitle": "The physics library itself, not a game engine or robot simulator",
+ "has_spec": true,
+ "probes": 38,
+ "accepted": {
+  "Ammo.js": "accepted:Ammo.js",
+  "Bepu": "accepted:BEPUphysics",
+  "Box2D": "accepted:Box2D",
+  "Box2D physics": "accepted:Box2D",
+  "Bullet": "accepted:Bullet",
+  "Bullet Physics": "accepted:Bullet",
+  "Cannon.js": "accepted:Cannon.js",
+  "Chaos": "accepted:Chaos",
+  "Chaos physics": "accepted:Chaos",
+  "Chipmunk": "accepted:Chipmunk",
+  "Chipmunk2D": "accepted:Chipmunk",
+  "CryPhysics": "accepted:CryPhysics",
+  "Godot Physics": "accepted:Godot Physics",
+  "Havok": "accepted:Havok",
+  "Havok physics": "accepted:Havok",
+  "Jolt": "accepted:Jolt Physics",
+  "Jolt Physics": "accepted:Jolt Physics",
+  "Matter.js": "accepted:Matter.js",
+  "MuJoCo": "accepted:MuJoCo",
+  "NVIDIA PhysX": "accepted:PhysX",
+  "ODE": "accepted:Open Dynamics Engine",
+  "Open Dynamics Engine": "accepted:Open Dynamics Engine",
+  "P2.js": "accepted:p2.js",
+  "PhysX": "accepted:PhysX",
+  "Planck.js": "accepted:Planck.js",
+  "Rapier": "accepted:Rapier",
+  "Rapier physics": "accepted:Rapier",
+  "Tokamak": "accepted:Tokamak",
+  "Unity physics": "accepted:Unity Physics",
+  "Unreal Chaos": "accepted:Chaos",
+  "Vortex": "accepted:Vortex"
+ },
+ "origin": {
+  "Ammo.js": [
+   "prior"
+  ],
+  "Bepu": [
+   "prior"
+  ],
+  "Box2D": [
+   "prior"
+  ],
+  "Bullet": [
+   "prior"
+  ],
+  "Bullet Physics": [
+   "prior"
+  ],
+  "Cannon.js": [
+   "prior"
+  ],
+  "Chaos": [
+   "prior"
+  ],
+  "Chaos physics": [
+   "prior"
+  ],
+  "Chipmunk": [
+   "prior"
+  ],
+  "Chipmunk2D": [
+   "prior"
+  ],
+  "CryPhysics": [
+   "prior"
+  ],
+  "Godot Physics": [
+   "prior"
+  ],
+  "Havok": [
+   "prior"
+  ],
+  "Havok physics": [
+   "prior"
+  ],
+  "Jolt": [
+   "prior"
+  ],
+  "Jolt Physics": [
+   "prior"
+  ],
+  "Matter.js": [
+   "prior"
+  ],
+  "MuJoCo": [
+   "prior"
+  ],
+  "NVIDIA PhysX": [
+   "prior"
+  ],
+  "ODE": [
+   "prior"
+  ],
+  "Open Dynamics Engine": [
+   "prior"
+  ],
+  "P2.js": [
+   "prior"
+  ],
+  "PhysX": [
+   "prior"
+  ],
+  "Planck.js": [
+   "prior"
+  ],
+  "Rapier": [
+   "prior"
+  ],
+  "Tokamak": [
+   "prior"
+  ],
+  "Unity physics": [
+   "prior"
+  ],
+  "Vortex": [
+   "prior"
+  ],
+  "Box2D physics": [
+   "haiku"
+  ],
+  "Cannon": [
+   "haiku"
+  ],
+  "FleX": [
+   "gemini"
+  ],
+  "Newton": [
+   "gemini"
+  ],
+  "Pymunk": [
+   "haiku"
+  ],
+  "Rapier physics": [
+   "haiku"
+  ],
+  "Source Engine": [
+   "gemini"
+  ],
+  "Unreal": [
+   "gemini"
+  ],
+  "Unreal Chaos": [
+   "haiku"
+  ],
+  "matter": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Cannon",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Any engine known by its own name",
+   "jev": 1.15,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Cannon.js"
+   ]
+  },
+  {
+   "guess": "FleX",
+   "from": [
+    "gemini"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "NVIDIA Flex",
+   "jev": 1.8,
+   "cost": 1,
+   "form_of": "NVIDIA Flex"
+  },
+  {
+   "guess": "Newton",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "Newton Game Dynamics",
+   "jev": 1.0,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Newton Game Dynamics"
+   ]
+  },
+  {
+   "guess": "Pymunk",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Language bindings named as language plus engine (pymunk)",
+   "jev": 1.88,
+   "cost": 1
+  },
+  {
+   "guess": "Source Engine",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Game engines themselves (Unity, Unreal, Godot)",
+   "jev": 0.14,
+   "cost": 1
+  },
+  {
+   "guess": "Unreal",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Game engines themselves (Unity, Unreal, Godot)",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "matter",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Matter.js",
+   "jev": 0.54,
+   "cost": 1,
+   "form_of": "Matter.js"
+  }
+ ]
+}

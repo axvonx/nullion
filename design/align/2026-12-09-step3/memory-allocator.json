@@ -1,0 +1,289 @@
+{
+ "id": "memory-allocator",
+ "prompt": "Name a memory allocator",
+ "subtitle": "Named heap allocators for C-style programs, not GCs or malloc-style calls",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "Doug Lea's malloc": "accepted:dlmalloc",
+  "Hoard": "accepted:Hoard",
+  "TLSF": "accepted:TLSF",
+  "arena": "accepted:arena allocator",
+  "arena allocator": "accepted:arena allocator",
+  "buddy allocator": "accepted:buddy allocator",
+  "bump allocator": "accepted:BumpPtrAllocator",
+  "dlmalloc": "accepted:dlmalloc",
+  "free list": "accepted:free list allocator",
+  "jemalloc": "accepted:jemalloc",
+  "jemaloc": "corrected:jemalloc",
+  "kmalloc": "accepted:kmalloc",
+  "libc malloc": "corrected:ptmalloc",
+  "malloc": "accepted:malloc",
+  "mimalloc": "accepted:mimalloc",
+  "nedmalloc": "accepted:nedmalloc",
+  "obstack": "accepted:obstack",
+  "pool allocator": "accepted:pool allocator",
+  "ptmalloc": "accepted:ptmalloc",
+  "rpmalloc": "accepted:rpmalloc",
+  "scudo": "accepted:Scudo",
+  "slab allocator": "accepted:slab allocator",
+  "slob": "accepted:SLOB allocator",
+  "slub": "accepted:SLUB allocator",
+  "snmalloc": "accepted:snmalloc",
+  "stack allocator": "accepted:stack allocator",
+  "talloc": "accepted:talloc",
+  "tcmalloc": "accepted:tcmalloc",
+  "tcmalloc (google)": "accepted:tcmalloc"
+ },
+ "origin": {
+  "Doug Lea's malloc": [
+   "prior"
+  ],
+  "Hoard": [
+   "prior"
+  ],
+  "TLSF": [
+   "prior"
+  ],
+  "arena": [
+   "prior"
+  ],
+  "arena allocator": [
+   "prior"
+  ],
+  "buddy allocator": [
+   "prior"
+  ],
+  "bump allocator": [
+   "prior"
+  ],
+  "dlmalloc": [
+   "prior"
+  ],
+  "free list": [
+   "prior"
+  ],
+  "jemalloc": [
+   "prior"
+  ],
+  "jemaloc": [
+   "prior"
+  ],
+  "kmalloc": [
+   "prior"
+  ],
+  "libc malloc": [
+   "prior"
+  ],
+  "malloc": [
+   "prior"
+  ],
+  "mimalloc": [
+   "prior"
+  ],
+  "nedmalloc": [
+   "prior"
+  ],
+  "obstack": [
+   "prior"
+  ],
+  "pool allocator": [
+   "prior"
+  ],
+  "ptmalloc": [
+   "prior"
+  ],
+  "rpmalloc": [
+   "prior"
+  ],
+  "scudo": [
+   "prior"
+  ],
+  "slab allocator": [
+   "prior"
+  ],
+  "slob": [
+   "prior"
+  ],
+  "slub": [
+   "prior"
+  ],
+  "snmalloc": [
+   "prior"
+  ],
+  "stack allocator": [
+   "prior"
+  ],
+  "talloc": [
+   "prior"
+  ],
+  "tcmalloc": [
+   "prior"
+  ],
+  "Windows HeapAlloc": [
+   "haiku"
+  ],
+  "calloc": [
+   "gemini"
+  ],
+  "free": [
+   "haiku"
+  ],
+  "glibc": [
+   "haiku"
+  ],
+  "mmap": [
+   "gemini"
+  ],
+  "new": [
+   "haiku",
+   "gemini"
+  ],
+  "sbrk": [
+   "gemini"
+  ],
+  "tcmalloc (google)": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Windows HeapAlloc",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Allocation calls and interfaces: ... HeapAlloc",
+   "jev": 0.73,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Allocation calls and interfaces: malloc, free, calloc, realloc, aligned_alloc, posix_memalign, operator new, std::allocator, HeapAlloc"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "calloc",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Allocation calls and interfaces: malloc, free, calloc",
+   "jev": 0.2,
+   "cost": 1
+  },
+  {
+   "guess": "free",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Allocation calls and interfaces: malloc, free, calloc",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "glibc",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a program or library that hands out and reclaims blocks of memory",
+   "jev": 0.43,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Variants and forks of a named allocator when people refer to them by name, such as ptmalloc for glibc"
+   ]
+  },
+  {
+   "guess": "mmap",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "System calls that obtain memory from the OS: mmap, munmap, brk, sbrk",
+   "jev": 1.07,
+   "cost": 1
+  },
+  {
+   "guess": "new",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Allocation calls and interfaces: ... operator new",
+   "jev": 0.25,
+   "cost": 2
+  },
+  {
+   "guess": "sbrk",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "System calls that obtain memory from the OS: mmap, munmap, brk, sbrk",
+   "jev": 1.05,
+   "cost": 1
+  }
+ ]
+}

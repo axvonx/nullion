@@ -1,0 +1,343 @@
+{
+ "id": "software-metric",
+ "prompt": "Name a software metric",
+ "subtitle": "Name a specific software engineering measure, not a family like complexity, or FPS or ping",
+ "has_spec": true,
+ "probes": 47,
+ "accepted": {
+  "CK metrics": "accepted:Chidamber and Kemerer metrics",
+  "DIT": "accepted:DIT",
+  "FP": "accepted:function points",
+  "Halstead volume": "accepted:Halstead volume",
+  "LCOM": "accepted:LCOM",
+  "LOC": "accepted:lines of code",
+  "MTBF": "accepted:mean time between failures",
+  "MTTR": "accepted:MTTR",
+  "SLOC": "accepted:lines of code",
+  "WMC": "accepted:weighted methods per class",
+  "branch coverage": "accepted:branch coverage",
+  "bugs per KLOC": "accepted:defect density",
+  "burndown": "accepted:burndown",
+  "change failure rate": "accepted:change failure rate",
+  "churn": "accepted:code churn",
+  "code churn": "accepted:code churn",
+  "code coverage": "accepted:code coverage",
+  "cohesion": "accepted:Cohesion",
+  "comment density": "accepted:Comment density",
+  "coupling": "accepted:Coupling",
+  "cycle time": "accepted:Cycle time",
+  "cyclomatic": "accepted:cyclomatic complexity",
+  "cyclomatic complexity": "accepted:cyclomatic complexity",
+  "defect density": "accepted:defect density",
+  "deployment frequency": "accepted:deployment frequency",
+  "depth of inheritance": "accepted:DIT",
+  "error rate": "accepted:error rate",
+  "fan-in": "accepted:fan-in",
+  "fan-out": "accepted:efferent coupling",
+  "function points": "accepted:function points",
+  "lead time": "accepted:lead time",
+  "lines of code": "accepted:lines of code",
+  "maintainability index": "accepted:Maintainability Index",
+  "mean time between failures": "accepted:mean time between failures",
+  "story points": "accepted:story points",
+  "technical debt": "accepted:Technical debt",
+  "test coverage": "accepted:code coverage",
+  "throughput": "accepted:throughput",
+  "uptime": "accepted:availability",
+  "velocity": "accepted:velocity"
+ },
+ "origin": {
+  "DIT": [
+   "prior"
+  ],
+  "Halstead volume": [
+   "prior"
+  ],
+  "LCOM": [
+   "prior"
+  ],
+  "LOC": [
+   "prior"
+  ],
+  "MTBF": [
+   "prior"
+  ],
+  "MTTR": [
+   "prior"
+  ],
+  "SLOC": [
+   "prior"
+  ],
+  "WMC": [
+   "prior"
+  ],
+  "branch coverage": [
+   "prior"
+  ],
+  "burndown": [
+   "prior"
+  ],
+  "churn": [
+   "prior"
+  ],
+  "code churn": [
+   "prior"
+  ],
+  "code coverage": [
+   "prior"
+  ],
+  "cohesion": [
+   "prior"
+  ],
+  "comment density": [
+   "prior"
+  ],
+  "coupling": [
+   "prior"
+  ],
+  "cycle time": [
+   "prior"
+  ],
+  "cyclomatic": [
+   "prior"
+  ],
+  "cyclomatic complexity": [
+   "prior"
+  ],
+  "defect density": [
+   "prior"
+  ],
+  "deployment frequency": [
+   "prior"
+  ],
+  "error rate": [
+   "prior"
+  ],
+  "fan-in": [
+   "prior"
+  ],
+  "fan-out": [
+   "prior"
+  ],
+  "function points": [
+   "prior"
+  ],
+  "lead time": [
+   "prior"
+  ],
+  "lines of code": [
+   "prior"
+  ],
+  "maintainability index": [
+   "prior"
+  ],
+  "mean time between failures": [
+   "prior"
+  ],
+  "story points": [
+   "prior"
+  ],
+  "technical debt": [
+   "prior"
+  ],
+  "test coverage": [
+   "prior"
+  ],
+  "throughput": [
+   "prior"
+  ],
+  "uptime": [
+   "prior"
+  ],
+  "velocity": [
+   "prior"
+  ],
+  "Bugs": [
+   "obvious-rejected"
+  ],
+  "CK metrics": [
+   "haiku"
+  ],
+  "Code size": [
+   "obvious-rejected"
+  ],
+  "FP": [
+   "haiku"
+  ],
+  "Size": [
+   "obvious-rejected"
+  ],
+  "bugs per KLOC": [
+   "haiku"
+  ],
+  "change failure rate": [
+   "gemini"
+  ],
+  "complexity": [
+   "haiku"
+  ],
+  "depth of inheritance": [
+   "haiku"
+  ],
+  "latency": [
+   "haiku",
+   "gemini"
+  ],
+  "open issues": [
+   "haiku"
+  ],
+  "response time": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Bugs",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not named metrics: \"speed\", \"quality\", \"bugs\"",
+   "jev": 0.89,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Generic words that are not named metrics: \"speed\", \"quality\", \"bugs\""
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Code size",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "a specific metric by its name or its established abbreviation",
+   "jev": 0.92,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Generic words that are not named metrics"
+   ]
+  },
+  {
+   "guess": "Size",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not a family like complexity",
+   "jev": 0.47,
+   "cost": 0
+  },
+  {
+   "guess": "complexity",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "not a family like complexity",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "latency",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic words that are not named metrics",
+   "jev": 0.71,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "latency percentiles (p99)"
+   ]
+  },
+  {
+   "guess": "open issues",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Generic words that are not named metrics",
+   "jev": 1.51,
+   "cost": 1
+  },
+  {
+   "guess": "response time",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Generic words that are not named metrics",
+   "jev": 1.02,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "performance and reliability"
+   ]
+  }
+ ]
+}

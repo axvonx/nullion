@@ -1,5 +1,6 @@
 # Scope: Name a memory allocator
 id: memory-allocator · by: claude (draft: the owner may veto any line)
+subtitle: Named heap allocators for C-style programs, not GCs or malloc-style calls
 
 A named dynamic memory allocator for C-style heaps: a program or library that hands out and reclaims blocks of memory on request, or a named algorithm for doing so. It covers general-purpose allocators, hardened and security-focused allocators, allocators built for embedded or real-time use, kernel object and slab caches, and the classic placement and fit strategies. The allocator is named by its project or algorithm name, such as dlmalloc or the buddy system, and not by the interface a program calls to reach it.
 

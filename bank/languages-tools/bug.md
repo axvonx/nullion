@@ -11,6 +11,7 @@ id: bug · domain: languages-tools · status: approved
 - SQL injection | SQLi (auto)
 - Syntax error (auto)
 - Logic error (auto)
+- Typo (auto)
 
 ## Works on my machine
 - heisenbug

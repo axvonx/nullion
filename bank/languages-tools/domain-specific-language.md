@@ -63,6 +63,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - EBNF (auto)
 - BNF (auto)
 - Typst (auto)
+- Dockerfile (auto)
 
 ## Memory leak
 - LilyPond (auto)

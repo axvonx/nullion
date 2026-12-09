@@ -4,17 +4,17 @@ id: unix-command · domain: os-systems · status: approved
 
 ## Off-by-one
 - cat (auto)
-- chmod (auto)
+- chmod | chmod 777 (auto)
 - cp (auto)
 - date (auto)
 - echo (auto)
 - head (auto)
 - kill (auto)
-- ls (auto)
+- ls | ls -l | ls -la (auto)
 - mkdir (auto)
 - printf (auto)
 - pwd (auto)
-- rm (auto)
+- rm | rm -rf (auto)
 - rmdir (auto)
 - sleep (auto)
 - sort (auto)
@@ -27,6 +27,7 @@ id: unix-command · domain: os-systems · status: approved
 - curl (auto)
 - ssh (auto)
 - sudo (auto)
+- cc (auto)
 
 ## Works on my machine
 - yes
@@ -120,7 +121,7 @@ id: unix-command · domain: os-systems · status: approved
 - dmesg (auto)
 - mount (auto)
 - umount (auto)
-- ps (auto)
+- ps | ps aux (auto)
 - awk (auto)
 - bc | gh-bc (auto)
 - bzip2 (auto)
@@ -130,7 +131,7 @@ id: unix-command · domain: os-systems · status: approved
 - passwd (auto)
 - sed (auto)
 - su (auto)
-- tar (auto)
+- tar | tar -xzf (auto)
 - time (auto)
 - top (auto)
 - unzip (auto)

@@ -16,6 +16,7 @@ A named method for finding where one or more patterns occur in a text, or whethe
 - Named methods from any era or field: textbook algorithms, papers, and the names used in real source trees (glibc, FreeBSD, Lucene, Python and Rust standard libraries).
 - Variants and combinations with their own name, such as Horspool or Quick Search as simplifications of Boyer-Moore, and Wu-Manber's k-errors form as its own approximate method.
 - Myers' bit-vector algorithm when it is named for approximate pattern search.
+- Brute Force algorithm (align 2026-12-09: Named in Charras-Lecroq's handbook beside Not So Naive; fair answer)
 
 ## Out
 - Library and language calls: strstr, memmem, memchr, std::string::find, indexOf, String.contains, grep's flags.
@@ -33,3 +34,6 @@ A named method for finding where one or more patterns occur in a text, or whethe
 - leak: Bitap, Wu-Manber, Quick Search, Galil-Seiferas
 - race: Commentz-Walter, Landau-Vishkin, Burrows-Wheeler, Manber-Myers
 - heisenbug: Apostolico-Giancarlo, Crochemore-Perrin, FM-index, Ukkonen
+
+## Rulings
+- 2026-12-09 · Brute Force algorithm is in · by: align (two Sonnet calls agreed) · owner may veto

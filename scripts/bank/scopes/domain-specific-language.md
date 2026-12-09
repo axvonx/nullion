@@ -20,6 +20,7 @@ A language built for one problem domain rather than general-purpose programming:
 - Named notations and syntaxes a community calls a language, such as regex, Gherkin, ABNF, PEG.
 - Named DSLs embedded in a host language when the community names them (JSX, Gradle's Groovy DSL, SwiftUI result builders).
 - Academic and research DSLs that experts name as languages (Lustre, Esterel, Alloy).
+- Dockerfile (align 2026-12-09: Named notation like Makefile, which is already listed; players name it as a language.)
 
 ## Out
 - General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).
@@ -35,3 +36,6 @@ A language built for one problem domain rather than general-purpose programming:
 - leak: PostScript, Tcl, sed, LaTeX, Jsonnet
 - race: Datalog, Starlark, AMPL, SVG path syntax, Lua
 - heisenbug: Lustre, Esterel, Alloy, Dhall, Modelica
+
+## Rulings
+- 2026-12-09 · Dockerfile is in · by: align (two Sonnet calls agreed) · owner may veto

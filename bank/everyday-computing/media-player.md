@@ -184,6 +184,7 @@ id: media-player · domain: everyday-computing · status: approved
 - EyeTV (auto)
 - Wax (auto)
 - BTR Amp (auto)
+- Jellyfin Media Player (auto)
 
 ## Bit Flip
 - SoundJam MP | SoundJam

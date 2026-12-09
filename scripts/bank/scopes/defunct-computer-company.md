@@ -17,6 +17,8 @@ A company that designed, built or sold computer hardware (whole systems, process
 - Any hardware maker, current or historical, in any country, whose company no longer exists under its own name.
 - A company that was absorbed and whose name survives only as a division or a former brand inside another firm (Compaq, Digital Equipment Corporation), when the company itself is gone.
 - The company's common name when that is how people say it (Commodore, not "Commodore International").
+- Packard Bell (align 2026-12-09: Company absorbed by Acer, brand retired; same as Compaq, which is in.)
+- eMachines (align 2026-12-09: Company absorbed by Gateway then Acer, brand retired; same as Compaq, which is in.)
 
 ## Out
 - Products, models and lines: Commodore 64, Amiga 500, Macintosh 128K, Presario, VAX, PowerBook.
@@ -33,3 +35,7 @@ A company that designed, built or sold computer hardware (whole systems, process
 - leak: SyQuest Technology, Conner Peripherals, Micropolis, Priam Corporation, Everex Systems
 - race: Inmos, Weitek, Rendition, 3dfx Interactive, Tandon Corporation
 - heisenbug: Control Data Corporation, Convex Computer, MasPar, Kendall Square Research, Chromatic Research
+
+## Rulings
+- 2026-12-09 · Packard Bell is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-09 · eMachines is in · by: align (two Sonnet calls agreed) · owner may veto

@@ -1,0 +1,289 @@
+{
+ "id": "chatbot",
+ "prompt": "Name a chatbot or AI assistant",
+ "subtitle": "Must be something you hold a conversation with; help mascots don't count",
+ "has_spec": true,
+ "probes": 34,
+ "accepted": {
+  "Alexa": "accepted:Alexa",
+  "Bard": "accepted:Google Gemini",
+  "Bing Chat": "accepted:Microsoft Copilot",
+  "Bixby": "accepted:Bixby",
+  "Character.AI": "accepted:Character.ai",
+  "ChatGPT": "accepted:ChatGPT",
+  "Claude": "accepted:Claude",
+  "Cleverbot": "accepted:Cleverbot",
+  "Copilot": "accepted:Microsoft Copilot",
+  "Cortana": "accepted:Cortana",
+  "DeepSeek": "accepted:DeepSeek",
+  "Eliza": "accepted:ELIZA",
+  "GPT": "accepted:ChatGPT",
+  "GPT-4": "accepted:ChatGPT",
+  "Gemini": "accepted:Google Gemini",
+  "Google Assistant": "accepted:Google Assistant",
+  "Grok": "accepted:Grok",
+  "HuggingChat": "accepted:HuggingChat",
+  "Meta AI": "accepted:Meta AI",
+  "Perplexity": "accepted:Perplexity",
+  "Pi": "accepted:Pi",
+  "Poe": "accepted:Poe",
+  "Qwen": "accepted:Qwen",
+  "Replika": "accepted:Replika",
+  "Siri": "accepted:Siri",
+  "SmarterChild": "accepted:SmarterChild",
+  "Watson": "accepted:IBM Watson Assistant"
+ },
+ "origin": {
+  "Alexa": [
+   "prior"
+  ],
+  "Bard": [
+   "prior"
+  ],
+  "Bing Chat": [
+   "prior"
+  ],
+  "Bixby": [
+   "prior"
+  ],
+  "Character.AI": [
+   "prior"
+  ],
+  "ChatGPT": [
+   "prior"
+  ],
+  "Claude": [
+   "prior"
+  ],
+  "Cleverbot": [
+   "prior"
+  ],
+  "Copilot": [
+   "prior"
+  ],
+  "Cortana": [
+   "prior"
+  ],
+  "DeepSeek": [
+   "prior"
+  ],
+  "Eliza": [
+   "prior"
+  ],
+  "GPT": [
+   "prior"
+  ],
+  "GPT-4": [
+   "prior"
+  ],
+  "Gemini": [
+   "prior"
+  ],
+  "Google Assistant": [
+   "prior"
+  ],
+  "Grok": [
+   "prior"
+  ],
+  "HuggingChat": [
+   "prior"
+  ],
+  "Meta AI": [
+   "prior"
+  ],
+  "Perplexity": [
+   "prior"
+  ],
+  "Pi": [
+   "prior"
+  ],
+  "Poe": [
+   "prior"
+  ],
+  "Qwen": [
+   "prior"
+  ],
+  "Replika": [
+   "prior"
+  ],
+  "Siri": [
+   "prior"
+  ],
+  "SmarterChild": [
+   "prior"
+  ],
+  "Watson": [
+   "prior"
+  ],
+  "Alexa+": [
+   "haiku"
+  ],
+  "Clippy": [
+   "haiku"
+  ],
+  "Generative pre-trained transformer": [
+   "obvious-rejected"
+  ],
+  "Llama": [
+   "haiku",
+   "gemini"
+  ],
+  "Microsoft Office Assistant": [
+   "obvious-rejected"
+  ],
+  "Mistral": [
+   "haiku",
+   "gemini"
+  ],
+  "Ollama": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Alexa+",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "Products count by their product name",
+   "jev": 1.1,
+   "cost": 1,
+   "form_of": "Alexa"
+  },
+  {
+   "guess": "Clippy",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-conversational help or search features, such as Clippy",
+   "jev": 0.5,
+   "cost": 1
+  },
+  {
+   "guess": "Generative pre-trained transformer",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model names on their own",
+   "jev": 0.46,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Model names on their own"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Llama",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model names on their own, such as GPT-4, LLaMA",
+   "jev": 1.24,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Model names on their own, such as GPT-4, LLaMA"
+   ]
+  },
+  {
+   "guess": "Microsoft Office Assistant",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Non-conversational help or search features",
+   "jev": 0.72,
+   "cost": 0
+  },
+  {
+   "guess": "Mistral",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Model names on their own",
+   "jev": 1.37,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Model names on their own"
+   ]
+  },
+  {
+   "guess": "Ollama",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "is presented as a bot, assistant or agent",
+   "jev": 0.56,
+   "cost": 1
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 # Scope: Name a programming language
 id: programming-language · by: claude (draft: the owner may veto any line)
+subtitle: Markup, query and hardware description languages, machine code and binaries don't count
 
 A notation, with a defined syntax and meaning, in which people write programs that a compiler, interpreter or runtime executes, whether or not it is practical, popular or still in use. Each named language counts once under its own name, and its dialects, versions and implementations (Python 2, Common Lisp, GNU C) answer as that language.
 

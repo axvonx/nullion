@@ -6,6 +6,8 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Nintendo 64 | N64 (auto)
 - Super Nintendo Entertainment System | SNES | Super NES | Super Famicom | Super Nintendo | SFC | Super Famicom/Super NES (auto)
 - PlayStation | PS1 | PSX | Sony PlayStation | Sony PlayStation 1 (auto)
+- Game Boy | GB (auto)
+- Sega Genesis | Genesis | Mega Drive (auto)
 
 ## Works on my machine
 - Philips CD-i | CD-i

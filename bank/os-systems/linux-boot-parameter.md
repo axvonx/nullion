@@ -3,7 +3,7 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 > Any option documented in the kernel's admin-guide kernel-parameters list that can be passed on the kernel command line.
 
 ## Off-by-one
-- root (auto)
+- root | root=/dev/sda1 | root=UUID= (auto)
 - quiet (auto)
 
 ## Works on my machine
@@ -22,8 +22,8 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - panic | panic=10 (auto)
 - nomodeset (auto)
 - ipv6.disable | ipv6.disable=1 (auto)
-- init (auto)
-- console (auto)
+- init | init=/bin/bash | init=/sbin/init (auto)
+- console | console=tty0 | console=ttyS0 (auto)
 - selinux | selinux=0 (auto)
 - pci | pci=noacpi (auto)
 - iommu (auto)
@@ -38,7 +38,7 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - nfsroot (auto)
 - disable_ipv6 (auto)
 - maxcpus | maxcpus=1 (auto)
-- isolcpus (auto)
+- isolcpus | isolcpus=1-3 (auto)
 - memtest (auto)
 - noresume (auto)
 - nosmp (auto)
@@ -118,7 +118,7 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - debug_pagealloc (auto)
 - lapic (auto)
 - psi | pressure stall information (auto)
-- nohz_full | full dynticks (auto)
+- nohz_full | full dynticks | nohz_full=1-7 (auto)
 - transparent_hugepage | thp | transparent_hugepage=never (auto)
 - earlycon (auto)
 - rootfstype (auto)

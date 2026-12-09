@@ -752,6 +752,7 @@ id: tech-conference · domain: everyday-computing · status: approved
 - VRTO (auto)
 - Workshop on Information Technologies and Systems (auto)
 - World Multiconference on Systemics, Cybernetics and Informatics (auto)
+- Money20/20 (auto)
 
 ## Bit Flip
 - Gulaschprogrammiernacht | GPN

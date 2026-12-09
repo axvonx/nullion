@@ -26,6 +26,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 - Hopper | Hopper Disassembler (auto)
 - udis86 (auto)
 - Binary Ninja | Binja (auto)
+- otool (auto)
 
 ## Memory leak
 - RetDec | Retargetable Decompiler (auto)

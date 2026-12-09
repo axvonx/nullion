@@ -1,5 +1,6 @@
 # Scope: Name a parsing algorithm
 id: parsing-algorithm · by: claude (draft: the owner may veto any line)
+subtitle: A specific parsing algorithm (e.g. CYK), not a family, a tool (Bison, yacc) or regex
 
 A named method for turning a token stream or string into a parse tree or AST, as the algorithm is described in a textbook, paper, compiler or tool's documentation, or a parser library's source. It covers top-down, bottom-up, general context-free, operator-precedence and memoizing parsers, including named variants and the names of their inventors where people use those names. A parser generator (yacc, ANTLR), a library's API or a grammar notation (BNF, EBNF) names a tool, not an algorithm, and never counts.
 
@@ -30,3 +31,11 @@ A named method for turning a token stream or string into a parse tree or AST, as
 - leak: operator-precedence parsing, packrat parsing, SLR(1), left-corner parsing
 - race: GLR (Tomita's), chart parsing, Marpa, Kasami's algorithm
 - heisenbug: Valiant's algorithm, LR-regular parsing
+
+## Rulings
+- 2026-12-09 · Shift-reduce is a family, not one answer: out until the redirect exists · by: align · owner may veto
+- 2026-12-09 · Shift-reduce parser is a family, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- Shift-reduce: family → redirect (not built yet; no guess spent)
+- Shift-reduce parser: family → redirect (not built yet; no guess spent)

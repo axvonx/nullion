@@ -1,0 +1,629 @@
+{
+ "id": "aapi-computing-pioneer",
+ "prompt": "Name an Asian American or Pacific Islander computing pioneer",
+ "subtitle": "Founders, executives and researchers all count",
+ "has_spec": true,
+ "probes": 44,
+ "accepted": {
+  "An Wang": "accepted:An Wang",
+  "Andrew Ng": "accepted:Andrew Ng",
+  "Andrew Yao": "accepted:Andrew Yao",
+  "Eric Yuan": "accepted:Eric Yuan",
+  "Fei-Fei Li": "accepted:Fei-Fei Li",
+  "Jensen Huang": "accepted:Jensen Huang",
+  "Jerry Yang": "accepted:Jerry Yang",
+  "Kai-Fu Lee": "accepted:Kai-Fu Lee",
+  "Lisa Su": "accepted:Lisa Su",
+  "Padmasree Warrior": "accepted:Padmasree Warrior",
+  "Raj Reddy": "accepted:Raj Reddy",
+  "Sanjay Mehrotra": "accepted:Sanjay Mehrotra",
+  "Satya Nadella": "accepted:Satya Nadella",
+  "Shantanu Narayen": "accepted:Shantanu Narayen",
+  "Steve Chen": "accepted:Steve Chen",
+  "Sundar Pichai": "accepted:Sundar Pichai",
+  "Vinod Khosla": "accepted:Vinod Khosla",
+  "Wen-mei Hwu": "accepted:Wen-mei Hwu",
+  "Yao Qizhi": "accepted:Andrew Yao",
+  "Yoky Matsuoka": "accepted:Yoky Matsuoka"
+ },
+ "origin": {
+  "An Wang": [
+   "prior"
+  ],
+  "Andrew Ng": [
+   "prior"
+  ],
+  "Andrew Yao": [
+   "prior"
+  ],
+  "Eric Yuan": [
+   "prior"
+  ],
+  "Fei-Fei Li": [
+   "prior"
+  ],
+  "Jensen Huang": [
+   "prior"
+  ],
+  "Jerry Yang": [
+   "prior"
+  ],
+  "Kai-Fu Lee": [
+   "prior"
+  ],
+  "Lisa Su": [
+   "prior"
+  ],
+  "Padmasree Warrior": [
+   "prior"
+  ],
+  "Raj Reddy": [
+   "prior"
+  ],
+  "Sanjay Mehrotra": [
+   "prior"
+  ],
+  "Satya Nadella": [
+   "prior"
+  ],
+  "Shantanu Narayen": [
+   "prior"
+  ],
+  "Steve Chen": [
+   "prior"
+  ],
+  "Sundar Pichai": [
+   "prior"
+  ],
+  "Vinod Khosla": [
+   "prior"
+  ],
+  "Wen-mei Hwu": [
+   "prior"
+  ],
+  "Yoky Matsuoka": [
+   "prior"
+  ],
+  "Ada Lovelace": [
+   "haiku"
+  ],
+  "Alan Turing": [
+   "haiku"
+  ],
+  "Arati Prabhakar": [
+   "gemini"
+  ],
+  "Bill Hewlett": [
+   "haiku"
+  ],
+  "C. L. Liu": [
+   "gemini"
+  ],
+  "Chieko Asakawa": [
+   "gemini"
+  ],
+  "Dan Bricklin": [
+   "haiku"
+  ],
+  "Dennis Ritchie": [
+   "haiku"
+  ],
+  "Grace Hopper": [
+   "haiku"
+  ],
+  "Hiroshi Ishii": [
+   "gemini"
+  ],
+  "Hopper": [
+   "haiku"
+  ],
+  "Kalpana Chawla": [
+   "haiku"
+  ],
+  "Ken Thompson": [
+   "haiku"
+  ],
+  "Linus Torvalds": [
+   "haiku"
+  ],
+  "Min Kao": [
+   "gemini"
+  ],
+  "Ritchie": [
+   "haiku"
+  ],
+  "Shakuntala Devi": [
+   "haiku"
+  ],
+  "Sophie Wilson": [
+   "haiku"
+  ],
+  "Steve Wozniak": [
+   "haiku"
+  ],
+  "Takeo Kanade": [
+   "gemini"
+  ],
+  "Tim Berners-Lee": [
+   "haiku"
+  ],
+  "Tony Fadell": [
+   "haiku"
+  ],
+  "Tsu-Jae King Liu": [
+   "gemini"
+  ],
+  "Woz": [
+   "haiku"
+  ],
+  "Yao Qizhi": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Ada Lovelace",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Alan Turing",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.01,
+   "cost": 1
+  },
+  {
+   "guess": "Arati Prabhakar",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "People notable outside computing",
+   "jev": 1.55,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "People notable outside computing"
+   ]
+  },
+  {
+   "guess": "Bill Hewlett",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "C. L. Liu",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "born in Asia who Wikipedia classifies only by nationality",
+   "jev": 1.61,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "Any computing field"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Chieko Asakawa",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "born in Asia who Wikipedia classifies only by nationality",
+   "jev": 1.77,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "classifies only by nationality"
+   ]
+  },
+  {
+   "guess": "Dan Bricklin",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "Dennis Ritchie",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Grace Hopper",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "Hiroshi Ishii",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "born in Asia who Wikipedia classifies only by nationality",
+   "jev": 1.2,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "classifies only by nationality"
+   ]
+  },
+  {
+   "guess": "Hopper",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "Kalpana Chawla",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "People notable outside computing",
+   "jev": 0.35,
+   "cost": 1
+  },
+  {
+   "guess": "Ken Thompson",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.19,
+   "cost": 1
+  },
+  {
+   "guess": "Linus Torvalds",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.16,
+   "cost": 1
+  },
+  {
+   "guess": "Min Kao",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Wikipedia must classify them as Asian American or Pacific Islander",
+   "jev": 1.75,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Founders, co-founders, and chief executives of computing companies"
+   ]
+  },
+  {
+   "guess": "Ritchie",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.13,
+   "cost": 1
+  },
+  {
+   "guess": "Shakuntala Devi",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "People notable outside computing",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "Sophie Wilson",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Steve Wozniak",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.08,
+   "cost": 1
+  },
+  {
+   "guess": "Takeo Kanade",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "born in Asia who Wikipedia classifies only by nationality",
+   "jev": 1.6,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "classifies only by nationality"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Tim Berners-Lee",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.02,
+   "cost": 1
+  },
+  {
+   "guess": "Tony Fadell",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.41,
+   "cost": 1
+  },
+  {
+   "guess": "Tsu-Jae King Liu",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "hardware and memory",
+   "jev": 1.63,
+   "cost": 1
+  },
+  {
+   "guess": "Woz",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Computing people not classified as Asian American or Pacific Islander",
+   "jev": 0.07,
+   "cost": 1
+  }
+ ]
+}

@@ -16,6 +16,7 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - CLOCK | clock algorithm | clock replacement (auto)
 - NRU | Not Recently Used (auto)
 - LFRU | Least Frequently Recently Used (auto)
+- Belady's MIN | Belady's | Bélády's algorithm (auto)
 
 ## Race condition
 - LFU with dynamic aging (auto)

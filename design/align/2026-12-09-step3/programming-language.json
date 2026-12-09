@@ -1,0 +1,150 @@
+{
+ "id": "programming-language",
+ "prompt": "Name a programming language",
+ "subtitle": "Markup, query and hardware description languages, machine code and binaries don't count",
+ "has_spec": true,
+ "probes": 30,
+ "accepted": {
+  "Assembly": "accepted:assembly language",
+  "Bash": "accepted:Bash",
+  "C": "accepted:C",
+  "C#": "accepted:C#",
+  "C++": "accepted:C++",
+  "Dart": "accepted:Dart",
+  "Elixir": "accepted:Elixir",
+  "Erlang": "accepted:Erlang",
+  "Go": "accepted:Go",
+  "Golang": "accepted:Go",
+  "Haskell": "accepted:Haskell",
+  "JS": "accepted:JavaScript",
+  "Java": "accepted:Java",
+  "JavaScript": "accepted:JavaScript",
+  "Julia": "accepted:Julia",
+  "Kotlin": "accepted:Kotlin",
+  "Lua": "accepted:Lua",
+  "MATLAB": "accepted:MATLAB",
+  "PHP": "accepted:PHP",
+  "Pascal": "accepted:Pascal",
+  "Perl": "accepted:Perl",
+  "Python": "accepted:Python",
+  "R": "accepted:R",
+  "Ruby": "accepted:Ruby",
+  "Rust": "accepted:Rust",
+  "SQL": "accepted:SQL",
+  "Scala": "accepted:Scala",
+  "Swift": "accepted:Swift",
+  "TypeScript": "accepted:TypeScript"
+ },
+ "origin": {
+  "Assembly": [
+   "prior"
+  ],
+  "Bash": [
+   "prior"
+  ],
+  "C": [
+   "prior"
+  ],
+  "C#": [
+   "prior"
+  ],
+  "C++": [
+   "prior"
+  ],
+  "Dart": [
+   "prior"
+  ],
+  "Elixir": [
+   "prior"
+  ],
+  "Erlang": [
+   "prior"
+  ],
+  "Go": [
+   "prior"
+  ],
+  "Golang": [
+   "prior"
+  ],
+  "Haskell": [
+   "prior"
+  ],
+  "JS": [
+   "prior"
+  ],
+  "Java": [
+   "prior"
+  ],
+  "JavaScript": [
+   "prior"
+  ],
+  "Julia": [
+   "prior"
+  ],
+  "Kotlin": [
+   "prior"
+  ],
+  "Lua": [
+   "prior"
+  ],
+  "MATLAB": [
+   "prior"
+  ],
+  "PHP": [
+   "prior"
+  ],
+  "Pascal": [
+   "prior"
+  ],
+  "Perl": [
+   "prior"
+  ],
+  "Python": [
+   "prior"
+  ],
+  "R": [
+   "prior"
+  ],
+  "Ruby": [
+   "prior"
+  ],
+  "Rust": [
+   "prior"
+  ],
+  "SQL": [
+   "prior"
+  ],
+  "Scala": [
+   "prior"
+  ],
+  "Swift": [
+   "prior"
+  ],
+  "TypeScript": [
+   "prior"
+  ],
+  "Machine code": [
+   "obvious-rejected"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Machine code",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "machine code and binaries don't count",
+   "jev": 0.03,
+   "cost": 0
+  }
+ ]
+}

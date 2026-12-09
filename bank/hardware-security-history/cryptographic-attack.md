@@ -42,6 +42,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Rowhammer (auto)
 - Logjam (auto)
 - Cache timing attack (auto)
+- replay attack (auto)
 
 ## Memory leak
 - Adaptive chosen-ciphertext attack (auto)

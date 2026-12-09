@@ -1,0 +1,292 @@
+{
+ "id": "linux-device-node",
+ "prompt": "Name a Linux device node",
+ "subtitle": "A fixed path under /dev, not numbered instances like /dev/sda1",
+ "has_spec": true,
+ "probes": 36,
+ "accepted": {
+  "/dev/cdrom": "accepted:/dev/sr0",
+  "/dev/console": "accepted:/dev/console",
+  "/dev/fb0": "accepted:/dev/fb0",
+  "/dev/full": "accepted:/dev/full",
+  "/dev/fuse": "accepted:/dev/fuse",
+  "/dev/input/event0": "accepted:/dev/input/event0",
+  "/dev/input/mice": "accepted:/dev/input/mice",
+  "/dev/kmem": "accepted:/dev/kmem",
+  "/dev/kmsg": "accepted:/dev/kmsg",
+  "/dev/kvm": "accepted:/dev/kvm",
+  "/dev/loop0": "accepted:/dev/loop0",
+  "/dev/mem": "accepted:/dev/mem",
+  "/dev/null": "accepted:/dev/null",
+  "/dev/nvme0n1": "accepted:/dev/nvme0n1",
+  "/dev/pts/0": "accepted:/dev/pts/0",
+  "/dev/random": "accepted:/dev/random",
+  "/dev/rtc0": "accepted:/dev/rtc0",
+  "/dev/sda": "accepted:/dev/sda",
+  "/dev/sdb": "accepted:/dev/sda",
+  "/dev/sr0": "accepted:/dev/sr0",
+  "/dev/stderr": "accepted:/dev/stderr",
+  "/dev/stdin": "accepted:/dev/stdin",
+  "/dev/stdout": "accepted:/dev/stdout",
+  "/dev/tty": "accepted:/dev/tty",
+  "/dev/tty0": "accepted:/dev/tty0",
+  "/dev/ttyS0": "accepted:/dev/ttyS0",
+  "/dev/urandom": "accepted:/dev/urandom",
+  "/dev/video0": "accepted:/dev/video0",
+  "/dev/zero": "accepted:/dev/zero"
+ },
+ "origin": {
+  "/dev/console": [
+   "prior"
+  ],
+  "/dev/fb0": [
+   "prior"
+  ],
+  "/dev/full": [
+   "prior"
+  ],
+  "/dev/fuse": [
+   "prior"
+  ],
+  "/dev/input/event0": [
+   "prior"
+  ],
+  "/dev/input/mice": [
+   "prior"
+  ],
+  "/dev/kmem": [
+   "prior"
+  ],
+  "/dev/kmsg": [
+   "prior"
+  ],
+  "/dev/kvm": [
+   "prior"
+  ],
+  "/dev/loop0": [
+   "prior"
+  ],
+  "/dev/mem": [
+   "prior"
+  ],
+  "/dev/null": [
+   "prior"
+  ],
+  "/dev/nvme0n1": [
+   "prior"
+  ],
+  "/dev/pts/0": [
+   "prior"
+  ],
+  "/dev/random": [
+   "prior"
+  ],
+  "/dev/rtc0": [
+   "prior"
+  ],
+  "/dev/sda": [
+   "prior"
+  ],
+  "/dev/sdb": [
+   "prior"
+  ],
+  "/dev/sr0": [
+   "prior"
+  ],
+  "/dev/tty": [
+   "prior"
+  ],
+  "/dev/tty0": [
+   "prior"
+  ],
+  "/dev/ttyS0": [
+   "prior"
+  ],
+  "/dev/urandom": [
+   "prior"
+  ],
+  "/dev/video0": [
+   "prior"
+  ],
+  "/dev/zero": [
+   "prior"
+  ],
+  "/dev/cdrom": [
+   "obvious-rejected"
+  ],
+  "/dev/fd": [
+   "haiku"
+  ],
+  "/dev/fly": [
+   "playtest"
+  ],
+  "/dev/modem": [
+   "obvious-rejected"
+  ],
+  "/dev/mouse": [
+   "obvious-rejected"
+  ],
+  "/dev/sda1": [
+   "haiku",
+   "gemini"
+  ],
+  "/dev/shm": [
+   "haiku"
+  ],
+  "/dev/stderr": [
+   "haiku",
+   "gemini"
+  ],
+  "/dev/stdin": [
+   "haiku",
+   "gemini"
+  ],
+  "/dev/stdout": [
+   "haiku",
+   "gemini"
+  ],
+  "/devundo": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "/dev/fd",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Sockets, FIFOs and symlinks under /dev",
+   "jev": 1.54,
+   "cost": 1
+  },
+  {
+   "guess": "/dev/fly",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the Linux kernel or a driver creates",
+   "jev": 0.5,
+   "cost": 1
+  },
+  {
+   "guess": "/dev/modem",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "the Linux kernel or a driver creates",
+   "jev": 1.72,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Sockets, FIFOs and symlinks under /dev"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "/dev/mouse",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Sockets, FIFOs and symlinks under /dev",
+   "jev": 1.45,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Sockets, FIFOs and symlinks under /dev"
+   ]
+  },
+  {
+   "guess": "/dev/sda1",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Per-instance numbered nodes",
+   "jev": 0.07,
+   "cost": 2
+  },
+  {
+   "guess": "/dev/shm",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Directories under /dev",
+   "jev": 1.39,
+   "cost": 1
+  },
+  {
+   "guess": "/devundo",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Entries outside /dev",
+   "jev": 0.86,
+   "cost": 1
+  }
+ ]
+}

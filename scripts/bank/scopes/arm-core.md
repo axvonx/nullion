@@ -1,5 +1,6 @@
 # Scope: Name an ARM core
 id: arm-core · by: claude (draft: the owner may veto any line)
+subtitle: A specific CPU core design, not a chip or family (no Cortex-M, ARM11); licensee cores count
 
 A named CPU core design from the ARM architecture family: ARM Holdings' own Cortex, Neoverse and classic ARM cores, plus custom cores that licensees such as Apple, Qualcomm and Nvidia built on ARM's architecture. Count the core by its model name as experts write it in technical reference manuals, datasheets, kernel sources or papers. The chip, board, GPU, interconnect and instruction set around a core do not count.
 
@@ -33,3 +34,11 @@ A named CPU core design from the ARM architecture family: ARM Holdings' own Cort
 - leak: ARM9TDMI, StrongARM, XScale, ARM1176JZF-S
 - race: Cortex-X1, Neoverse V1, Cortex-A5, Kryo
 - heisenbug: ARM1, ARM2, ARM6, Carmel
+
+## Rulings
+- 2026-12-09 · ARM Cortex-M is a family, not one answer: out until the redirect exists · by: align · owner may veto
+- 2026-12-09 · ARM11 is a family, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- ARM Cortex-M: family → redirect (not built yet; no guess spent)
+- ARM11: family → redirect (not built yet; no guess spent)

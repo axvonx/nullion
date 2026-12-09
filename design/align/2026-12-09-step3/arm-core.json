@@ -1,0 +1,217 @@
+{
+ "id": "arm-core",
+ "prompt": "Name an ARM core",
+ "subtitle": "A specific CPU core design, not a chip or family (no Cortex-M, ARM11); licensee cores count",
+ "has_spec": true,
+ "probes": 33,
+ "accepted": {
+  "A53": "accepted:Cortex-A53",
+  "A72": "accepted:Cortex-A72",
+  "ARM7": "accepted:ARM7TDMI",
+  "ARM7TDMI": "accepted:ARM7TDMI",
+  "ARM9": "accepted:ARM9TDMI",
+  "Cortex A15": "accepted:Cortex-A15",
+  "Cortex-A15": "accepted:Cortex-A15",
+  "Cortex-A53": "accepted:Cortex-A53",
+  "Cortex-A55": "accepted:Cortex-A55",
+  "Cortex-A57": "accepted:Cortex-A57",
+  "Cortex-A7": "accepted:Cortex-A7",
+  "Cortex-A72": "accepted:Cortex-A72",
+  "Cortex-A76": "accepted:Cortex-A76",
+  "Cortex-A78": "accepted:Cortex-A78",
+  "Cortex-A9": "accepted:Cortex-A9",
+  "Cortex-M0": "accepted:Cortex-M0",
+  "Cortex-M3": "accepted:Cortex-M3",
+  "Cortex-M33": "accepted:Cortex-M33",
+  "Cortex-M4": "accepted:Cortex-M4",
+  "Cortex-M7": "accepted:Cortex-M7",
+  "Cortex-R5": "accepted:Cortex-R5",
+  "Cortex-R52": "accepted:Cortex-R52",
+  "Cortex-X1": "accepted:Cortex-X1",
+  "Cortex-X4": "accepted:Cortex-X4",
+  "M4": "accepted:Cortex-M4",
+  "Neoverse N1": "accepted:Neoverse N1",
+  "Neoverse V1": "accepted:Neoverse V1",
+  "StrongARM": "accepted:StrongARM",
+  "XScale": "accepted:XScale"
+ },
+ "origin": {
+  "A53": [
+   "prior"
+  ],
+  "A72": [
+   "prior"
+  ],
+  "ARM7": [
+   "prior"
+  ],
+  "ARM7TDMI": [
+   "prior"
+  ],
+  "ARM9": [
+   "prior"
+  ],
+  "Cortex A15": [
+   "prior"
+  ],
+  "Cortex-A15": [
+   "prior"
+  ],
+  "Cortex-A53": [
+   "prior"
+  ],
+  "Cortex-A55": [
+   "prior"
+  ],
+  "Cortex-A57": [
+   "prior"
+  ],
+  "Cortex-A7": [
+   "prior"
+  ],
+  "Cortex-A72": [
+   "prior"
+  ],
+  "Cortex-A76": [
+   "prior"
+  ],
+  "Cortex-A78": [
+   "prior"
+  ],
+  "Cortex-A9": [
+   "prior"
+  ],
+  "Cortex-M0": [
+   "prior"
+  ],
+  "Cortex-M3": [
+   "prior"
+  ],
+  "Cortex-M33": [
+   "prior"
+  ],
+  "Cortex-M4": [
+   "prior"
+  ],
+  "Cortex-M7": [
+   "prior"
+  ],
+  "Cortex-R5": [
+   "prior"
+  ],
+  "Cortex-R52": [
+   "prior"
+  ],
+  "Cortex-X1": [
+   "prior"
+  ],
+  "Cortex-X4": [
+   "prior"
+  ],
+  "M4": [
+   "prior"
+  ],
+  "Neoverse N1": [
+   "prior"
+  ],
+  "Neoverse V1": [
+   "prior"
+  ],
+  "StrongARM": [
+   "prior"
+  ],
+  "XScale": [
+   "prior"
+  ],
+  "ARM Cortex-M": [
+   "obvious-rejected"
+  ],
+  "ARM11": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Apple M1": [
+   "gemini"
+  ],
+  "Snapdragon": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ARM Cortex-M",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Family names with no model number: Cortex-A, Cortex-M",
+   "jev": 0.05,
+   "cost": 0
+  },
+  {
+   "guess": "ARM11",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "ARM11 as a family",
+   "jev": 0.06,
+   "cost": 2
+  },
+  {
+   "guess": "Apple M1",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Chips and SoCs built around cores: Snapdragon, Exynos, Apple M1",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "Snapdragon",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Chips and SoCs built around cores: Snapdragon",
+   "jev": 0.11,
+   "cost": 1
+  }
+ ]
+}

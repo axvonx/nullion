@@ -1,0 +1,270 @@
+{
+ "id": "gpu-microarchitecture",
+ "prompt": "Name a GPU microarchitecture",
+ "subtitle": "GPU design generations, not card models or chip codes like GA102",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "Ada Lovelace": "accepted:Ada Lovelace",
+  "Adreno": "accepted:Adreno",
+  "Ampere": "accepted:Ampere",
+  "Battlemage": "accepted:Xe2",
+  "Blackwell": "accepted:Blackwell",
+  "CDNA": "accepted:CDNA",
+  "Fermi": "accepted:Fermi",
+  "GCN": "accepted:Graphics Core Next",
+  "GCN 5": "accepted:Graphics Core Next",
+  "Hopper": "accepted:Hopper",
+  "Kepler": "accepted:Kepler",
+  "Lovelace": "accepted:Ada Lovelace",
+  "Mali": "accepted:Mali",
+  "Maxwell": "accepted:Maxwell",
+  "Navi": "accepted:Navi",
+  "Pascal": "accepted:Pascal",
+  "Polaris": "accepted:Polaris",
+  "PowerVR": "accepted:PowerVR",
+  "RDNA": "accepted:RDNA",
+  "RDNA 2": "accepted:RDNA 2",
+  "RDNA 3": "accepted:RDNA 3",
+  "RDNA 4": "accepted:RDNA 4",
+  "Rubin": "accepted:Rubin",
+  "TeraScale": "accepted:TeraScale",
+  "Tesla": "accepted:Tesla",
+  "Turing": "accepted:Turing",
+  "Vega": "accepted:Vega",
+  "Volta": "accepted:Volta",
+  "Xe": "accepted:Xe"
+ },
+ "origin": {
+  "Ada Lovelace": [
+   "prior"
+  ],
+  "Adreno": [
+   "prior"
+  ],
+  "Ampere": [
+   "prior"
+  ],
+  "Blackwell": [
+   "prior"
+  ],
+  "CDNA": [
+   "prior"
+  ],
+  "Fermi": [
+   "prior"
+  ],
+  "GCN": [
+   "prior"
+  ],
+  "GCN 5": [
+   "prior"
+  ],
+  "Hopper": [
+   "prior"
+  ],
+  "Kepler": [
+   "prior"
+  ],
+  "Lovelace": [
+   "prior"
+  ],
+  "Mali": [
+   "prior"
+  ],
+  "Maxwell": [
+   "prior"
+  ],
+  "Navi": [
+   "prior"
+  ],
+  "Pascal": [
+   "prior"
+  ],
+  "Polaris": [
+   "prior"
+  ],
+  "PowerVR": [
+   "prior"
+  ],
+  "RDNA": [
+   "prior"
+  ],
+  "RDNA 2": [
+   "prior"
+  ],
+  "RDNA 3": [
+   "prior"
+  ],
+  "RDNA 4": [
+   "prior"
+  ],
+  "Rubin": [
+   "prior"
+  ],
+  "TeraScale": [
+   "prior"
+  ],
+  "Tesla": [
+   "prior"
+  ],
+  "Turing": [
+   "prior"
+  ],
+  "Vega": [
+   "prior"
+  ],
+  "Volta": [
+   "prior"
+  ],
+  "Xe": [
+   "prior"
+  ],
+  "Ada": [
+   "haiku"
+  ],
+  "Alchemist": [
+   "gemini"
+  ],
+  "Arc": [
+   "haiku"
+  ],
+  "Battlemage": [
+   "gemini"
+  ],
+  "GeForce 7 series": [
+   "obvious-rejected"
+  ],
+  "Intel Arc": [
+   "obvious-rejected"
+  ],
+  "Kepler GK110": [
+   "haiku"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Ada",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named generations, e.g. ... Ada Lovelace",
+   "jev": 1.87,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Ada Lovelace"
+   ]
+  },
+  {
+   "guess": "Alchemist",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Alchemist and Battlemage are product lines",
+   "jev": 1.44,
+   "cost": 1
+  },
+  {
+   "guess": "Arc",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product and SKU names",
+   "jev": 1.58,
+   "cost": 1
+  },
+  {
+   "guess": "GeForce 7 series",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Not the product",
+   "jev": 0.17,
+   "cost": 0
+  },
+  {
+   "guess": "Intel Arc",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Product and SKU names",
+   "jev": 0.62,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Alchemist and Battlemage are product lines"
+   ]
+  },
+  {
+   "guess": "Kepler GK110",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Chip die or silicon codenames used only for a single chip",
+   "jev": 0.86,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Chip die or silicon codenames used only for a single chip"
+   ]
+  }
+ ]
+}

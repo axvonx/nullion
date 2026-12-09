@@ -15,7 +15,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - FLANN | Fast Library for Approximate Nearest Neighbors (auto)
 - NSW | Navigable Small World (auto)
 - NGT | Neighborhood Graph and Tree (auto)
-- HNSW | Hierarchical Navigable Small World | hierarchical navigable small world graph | hnsw index | Lucene kNN (auto)
+- HNSW | Hierarchical Navigable Small World | hierarchical navigable small world graph | hnsw index | Lucene kNN | HNSWFlat (auto)
 - LSH | locality-sensitive hashing | IndexLSH | IndexLSH and its relationship with cell-probe methods | Binary LSH | Binary LSH codes (auto)
 - MinHash (auto)
 

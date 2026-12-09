@@ -3,12 +3,12 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 > a named digital signature scheme designed to resist quantum attacks.
 
 ## Off-by-one
-- ML-DSA | Dilithium | CRYSTALS-Dilithium (auto)
+- ML-DSA | Dilithium | CRYSTALS-Dilithium | Dilithium3 | ML-DSA-65 (auto)
 - SPHINCS (auto)
 
 ## Null pointer exception
 - Lamport signature | Lamport OTS | Lamport one-time signature (auto)
-- Falcon | FN-DSA | Falcon (signature scheme) (auto)
+- Falcon | FN-DSA | Falcon (signature scheme) | FALCON-512 (auto)
   note: Fast-Fourier Lattice-based Compact Signatures — the NTRU pick everyone reaches for after Dilithium.
 - Lamport (auto)
 
@@ -44,7 +44,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - pqsigRM (auto)
 - EagleSign (auto)
 - SOFIA (auto)
-- SLH-DSA | SPHINCS+ | SPHINCS-α | SPHINCS-alpha (auto)
+- SLH-DSA | SPHINCS+ | SPHINCS-α | SPHINCS-alpha | SPHINCS+-SHA2 (auto)
 - UOV | Unbalanced Oil and Vinegar | Unbalanced oil and vinegar scheme | TUOV | PQOV | pqov/pqov@fac2ec1 (auto)
 - MAYO (auto)
 - Rainbow (auto)

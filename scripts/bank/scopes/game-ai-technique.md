@@ -1,5 +1,6 @@
 # Scope: Name a game AI technique
 id: game-ai-technique · by: claude (draft: the owner may veto any line)
+subtitle: A named agent-behaviour technique; not generic pathfinding, state machines or families
 
 A named technique, algorithm, architecture or framework for making a non-player agent in a video or board game decide, plan, learn or act, as game developers, researchers and their papers name it. Covers classical search and planning, behaviour and decision structures, learning-based agents, and the pipeline and tooling used to build them. Only the technique's own name counts, not a particular game's AI or a single function inside one.
 
@@ -32,3 +33,9 @@ A named technique, algorithm, architecture or framework for making a non-player 
 - leak: influence map, blackboard architecture, utility AI, Dijkstra's algorithm, neuroevolution
 - race: director AI, counterfactual regret minimisation, hierarchical task network, Rete, potential fields
 - heisenbug: flow field, Nash equilibrium solver, dynamic difficulty adjustment, opponent modelling, sense-think-act loop
+
+## Rulings
+- 2026-12-09 · Heuristic search is a family, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- Heuristic search: family → redirect (not built yet; no guess spent)

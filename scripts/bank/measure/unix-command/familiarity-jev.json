@@ -1834,5 +1834,337 @@
  "mkswap": {
   "score": 1.48,
   "confidence": 0.6
+ },
+ "gunzip": {
+  "score": 3.99,
+  "confidence": 0.42
+ },
+ "fdisk": {
+  "score": 2.86,
+  "confidence": 0.68
+ },
+ "fsck": {
+  "score": 2.71,
+  "confidence": 0.62
+ },
+ "mkfs": {
+  "score": 2.2,
+  "confidence": 0.54
+ },
+ "md5": {
+  "score": 3.3,
+  "confidence": 0.51
+ },
+ "clear": {
+  "score": 4.8,
+  "confidence": 0.5
+ },
+ "ifconfig": {
+  "score": 3.79,
+  "confidence": 0.5
+ },
+ "ping": {
+  "score": 5.17,
+  "confidence": 0.54
+ },
+ "bunzip2": {
+  "score": 2.69,
+  "confidence": 0.57
+ },
+ "blockdev": {
+  "score": 1.24,
+  "confidence": 0.62
+ },
+ "cfdisk": {
+  "score": 1.94,
+  "confidence": 0.49
+ },
+ "fdformat": {
+  "score": 0.87,
+  "confidence": 0.66
+ },
+ "ionice": {
+  "score": 1.86,
+  "confidence": 0.52
+ },
+ "lastb": {
+  "score": 1.93,
+  "confidence": 0.5
+ },
+ "lslogins": {
+  "score": 0.94,
+  "confidence": 0.49
+ },
+ "sfdisk": {
+  "score": 1.7,
+  "confidence": 0.56
+ },
+ "taskset": {
+  "score": 1.56,
+  "confidence": 0.6
+ },
+ "agetty": {
+  "score": 1.26,
+  "confidence": 0.6
+ },
+ "getty": {
+  "score": 1.46,
+  "confidence": 0.56
+ },
+ "linux32": {
+  "score": 0.92,
+  "confidence": 0.69
+ },
+ "linux64": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "apropos": {
+  "score": 2.66,
+  "confidence": 0.62
+ },
+ "iostat": {
+  "score": 2.4,
+  "confidence": 0.64
+ },
+ "lsof": {
+  "score": 2.62,
+  "confidence": 0.66
+ },
+ "netcat": {
+  "score": 2.69,
+  "confidence": 0.66
+ },
+ "rsh": {
+  "score": 1.87,
+  "confidence": 0.51
+ },
+ "route": {
+  "score": 3.19,
+  "confidence": 0.64
+ },
+ "tcpdump": {
+  "score": 2.84,
+  "confidence": 0.7
+ },
+ "watch": {
+  "score": 3.02,
+  "confidence": 0.58
+ },
+ "addpart": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "delpart": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "fsck.cramfs": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "fsck.minix": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "isosize": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "mkfs.minix": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "partx": {
+  "score": 1.02,
+  "confidence": 0.68
+ },
+ "runuser": {
+  "score": 1.68,
+  "confidence": 0.58
+ },
+ "setterm": {
+  "score": 0.89,
+  "confidence": 0.67
+ },
+ "sulogin": {
+  "score": 1.26,
+  "confidence": 0.66
+ },
+ "utmpdump": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "arping": {
+  "score": 1.98,
+  "confidence": 0.49
+ },
+ "chsh": {
+  "score": 2.17,
+  "confidence": 0.51
+ },
+ "dig": {
+  "score": 2.88,
+  "confidence": 0.74
+ },
+ "doas": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "hdparm": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "info": {
+  "score": 2.88,
+  "confidence": 0.48
+ },
+ "lastlog": {
+  "score": 1.97,
+  "confidence": 0.45
+ },
+ "modprobe": {
+  "score": 2.08,
+  "confidence": 0.51
+ },
+ "mpstat": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "nroff": {
+  "score": 1.52,
+  "confidence": 0.61
+ },
+ "objdump": {
+  "score": 1.78,
+  "confidence": 0.53
+ },
+ "pgrep": {
+  "score": 2.35,
+  "confidence": 0.58
+ },
+ "pstree": {
+  "score": 2.29,
+  "confidence": 0.57
+ },
+ "ssh-keygen": {
+  "score": 2.97,
+  "confidence": 0.54
+ },
+ "sysctl": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "cc": {
+  "score": 2.1,
+  "confidence": 0.38
+ },
+ "mkfs.bfs": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "mkfs.cramfs": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "raw": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "rename.ul": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "swaplabel": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "uclampset": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "badblocks": {
+  "score": 1.72,
+  "confidence": 0.52
+ },
+ "bioctl": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "crypt": {
+  "score": 1.28,
+  "confidence": 0.54
+ },
+ "cu": {
+  "score": 1.08,
+  "confidence": 0.62
+ },
+ "Dsw": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "dump": {
+  "score": 1.93,
+  "confidence": 0.41
+ },
+ "eqn": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "Graph": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "groff": {
+  "score": 1.46,
+  "confidence": 0.65
+ },
+ "lspci": {
+  "score": 2.07,
+  "confidence": 0.5
+ },
+ "portsnap": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "rdate": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "refer": {
+  "score": 1.06,
+  "confidence": 0.47
+ },
+ "sar": {
+  "score": 1.99,
+  "confidence": 0.48
+ },
+ "spell": {
+  "score": 1.95,
+  "confidence": 0.47
+ },
+ "tc": {
+  "score": 1.84,
+  "confidence": 0.44
+ },
+ "tnftp": {
+  "score": 1.6,
+  "confidence": 0.4
+ },
+ "vipw": {
+  "score": 1.58,
+  "confidence": 0.55
+ },
+ "xinit": {
+  "score": 1.49,
+  "confidence": 0.64
+ },
+ "xrdb": {
+  "score": 0.94,
+  "confidence": 0.74
+ },
+ "xwd": {
+  "score": 1.01,
+  "confidence": 0.7
  }
 }

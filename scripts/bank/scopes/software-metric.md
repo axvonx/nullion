@@ -1,5 +1,6 @@
 # Scope: Name a software metric
 id: software-metric · by: claude (draft: the owner may veto any line)
+subtitle: Name a specific software engineering measure, not a family like complexity, or FPS or ping
 
 A quantitative or named measure used to assess software size, complexity, quality, performance, reliability, or process, as named in standard literature, tool documentation, or industry practice: a specific metric by its name or its established abbreviation, including named metric families. Any Unix-like or general context counts; the answer names the metric itself, not a tool that computes it.
 
@@ -34,3 +35,9 @@ A quantitative or named measure used to assess software size, complexity, qualit
 - leak: CBO, LCOM, DIT, technical debt ratio, DORA metrics
 - race: p99 latency, deployment frequency, afferent coupling, escaped defects, SQALE
 - heisenbug: instability (Martin's I), MC/DC coverage, Fenton's entropy measure, rework ratio, use case points
+
+## Rulings
+- 2026-12-09 · complexity is a family, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- complexity: family → redirect (not built yet; no guess spent)

@@ -16,6 +16,7 @@ A named class of decision problems defined by a resource bound (time, space, ran
 - Classes given by a bound or model plus a superscript, subscript or prefix (co-, Σ_k, relativized to an oracle).
 - Classes of decision problems defined by a resource bound, including nonuniform and oracle-relative ones.
 - Complexity-class names written as formulas or intersections when they are used as the class name.
+- Function Polynomial time (align 2026-12-09: Well-known complexity class; bank already accepts #P and PPAD, so the function-class exclusion is unprincipled.)
 
 ## Out
 - Individual problems or languages (SAT, PRIMES, GRAPH-ISOMORPHISM, the halting problem): name the class they are complete for, not the problem.
@@ -31,3 +32,6 @@ A named class of decision problems defined by a resource bound (time, space, ran
 - leak: NC, MA, ZPP, AC0, PP
 - race: BQP, PromiseBQP, MIP*, QIP, A_0PP
 - heisenbug: BQP/qpoly, CLIQUE-CLASS, UP, RP^NP, PH
+
+## Rulings
+- 2026-12-09 · Function Polynomial time is in · by: align (two Sonnet calls agreed) · owner may veto

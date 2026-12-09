@@ -5,6 +5,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 ## Off-by-one
 - Boyer-Moore | Boyer–Moore string-search algorithm | Boyer-Moore search | Boyer-Moore string-search algorithm | Boyer-Moore algorithm (auto)
 - Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm | KMP | Knuth-Morris-Pratt algorithm | KMP algorithm | Morris–Pratt algorithm (auto)
+- Brute Force algorithm | Naive algorithm | brute force | naive search (auto)
 
 ## Works on my machine
 

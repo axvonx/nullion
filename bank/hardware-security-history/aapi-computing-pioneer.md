@@ -30,7 +30,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Sanjay Ghemawat | Ghemawat Sanjay | Ghemawat (auto)
 - Lov Grover | Lov K. Grover (auto)
 - Quoc V. Le (auto)
-- Andrew Yao | Andrew Chi-Chih Yao (auto)
+- Andrew Yao | Andrew Chi-Chih Yao | Yao Qizhi (auto)
 - Chenming Hu (auto)
 - Ajay Bhatt (auto)
 - Fei-Fei Li | Li Fei-Fei (auto)

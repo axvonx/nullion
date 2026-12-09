@@ -93,7 +93,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - DVD-VR (auto)
 - CD-MO (auto)
 - MO disc | Magneto-optical disc | Magneto-optical disk (auto)
-- Jaz | Iomega Jaz | Jaz disk (auto)
+- Jaz | Iomega Jaz | Jaz disk | Jaz drive (auto)
 - SyQuest EZ135 | EZ135 (auto)
 - Super Video CD | SVCD (auto)
 - Enhanced CD | CD Extra (auto)

@@ -1,0 +1,556 @@
+{
+ "id": "consensus-protocol",
+ "prompt": "Name a consensus protocol",
+ "subtitle": "A named protocol, not proof of work or two-phase commit",
+ "has_spec": true,
+ "probes": 37,
+ "accepted": {
+  "Avalanche": "accepted:Avalanche",
+  "Bitcoin": "accepted:Nakamoto consensus",
+  "Chandra-Toueg": "accepted:Chandra-Toueg",
+  "EPaxos": "accepted:EPaxos",
+  "HoneyBadgerBFT": "accepted:HoneyBadgerBFT",
+  "HotStuff": "accepted:HotStuff",
+  "Multi-Paxos": "accepted:Multi-Paxos",
+  "Nakamoto consensus": "accepted:Nakamoto consensus",
+  "PBFT": "accepted:PBFT",
+  "Paxos": "accepted:Paxos",
+  "Practical Byzantine Fault Tolerance": "accepted:PBFT",
+  "Raft": "accepted:Raft",
+  "Raft consensus": "accepted:Raft",
+  "Tendermint": "accepted:Tendermint",
+  "Viewstamped Replication": "accepted:Viewstamped Replication",
+  "Zab": "accepted:Zab",
+  "ZooKeeper Atomic Broadcast": "accepted:Zab",
+  "algorand": "accepted:Algorand"
+ },
+ "origin": {
+  "Avalanche": [
+   "prior"
+  ],
+  "Bitcoin": [
+   "prior"
+  ],
+  "Chandra-Toueg": [
+   "prior"
+  ],
+  "EPaxos": [
+   "prior"
+  ],
+  "HoneyBadgerBFT": [
+   "prior"
+  ],
+  "HotStuff": [
+   "prior"
+  ],
+  "Multi-Paxos": [
+   "prior"
+  ],
+  "Nakamoto consensus": [
+   "prior"
+  ],
+  "PBFT": [
+   "prior"
+  ],
+  "Paxos": [
+   "prior"
+  ],
+  "Practical Byzantine Fault Tolerance": [
+   "prior"
+  ],
+  "Raft": [
+   "prior"
+  ],
+  "Raft consensus": [
+   "prior"
+  ],
+  "Tendermint": [
+   "prior"
+  ],
+  "Viewstamped Replication": [
+   "prior"
+  ],
+  "Zab": [
+   "prior"
+  ],
+  "ZooKeeper Atomic Broadcast": [
+   "prior"
+  ],
+  "algorand": [
+   "prior"
+  ],
+  "2PC": [
+   "haiku",
+   "gemini"
+  ],
+  "3PC": [
+   "gemini"
+  ],
+  "BFT": [
+   "haiku"
+  ],
+  "Bullying algorithm": [
+   "gemini"
+  ],
+  "Byzantine Fault Tolerance": [
+   "haiku",
+   "gemini"
+  ],
+  "Delegated Proof of Stake": [
+   "haiku"
+  ],
+  "Ethereum": [
+   "obvious-rejected"
+  ],
+  "Gossip": [
+   "gemini"
+  ],
+  "Gossip protocol": [
+   "haiku"
+  ],
+  "PoS": [
+   "haiku",
+   "gemini"
+  ],
+  "PoW": [
+   "haiku",
+   "gemini"
+  ],
+  "Polygon": [
+   "obvious-rejected"
+  ],
+  "Proof of Authority": [
+   "haiku"
+  ],
+  "Proof of Stake": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Proof of Work": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Three-phase commit": [
+   "haiku",
+   "gemini"
+  ],
+  "Two-phase commit": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "ZooKeeper": [
+   "obvious-rejected"
+  ],
+  "leader election": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "2PC",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Atomic commit: two-phase commit",
+   "jev": 0.09,
+   "cost": 2
+  },
+  {
+   "guess": "3PC",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Atomic commit: three-phase commit",
+   "jev": 1.29,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Atomic commit: two-phase commit and three-phase commit"
+   ]
+  },
+  {
+   "guess": "BFT",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Byzantine fault tolerance",
+   "jev": 1.29,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Mechanisms and properties rather than protocols: proof of work, proof of stake, Byzantine fault tolerance"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Bullying algorithm",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Leader election on its own: the bully algorithm",
+   "jev": 0.81,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Leader election on its own: the bully algorithm"
+   ]
+  },
+  {
+   "guess": "Byzantine Fault Tolerance",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms and properties rather than protocols: Byzantine fault tolerance",
+   "jev": 0.85,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Mechanisms and properties rather than protocols: proof of work, proof of stake, Byzantine fault tolerance"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Delegated Proof of Stake",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "Named variants and families that have their own name",
+   "jev": 1.36,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "borderline",
+    "Blockchain consensus protocols by their name"
+   ]
+  },
+  {
+   "guess": "Ethereum",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products and systems that implement a protocol: Ethereum",
+   "jev": 0.43,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Products and systems that implement a protocol"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Gossip",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "gossip and epidemic dissemination",
+   "jev": 1.26,
+   "cost": 1
+  },
+  {
+   "guess": "Gossip protocol",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "gossip and epidemic dissemination",
+   "jev": 1.15,
+   "cost": 1
+  },
+  {
+   "guess": "PoS",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms and properties rather than protocols: proof of stake",
+   "jev": 0.39,
+   "cost": 2
+  },
+  {
+   "guess": "PoW",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms and properties rather than protocols: proof of work",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "Polygon",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products and systems that implement a protocol",
+   "jev": 0.45,
+   "cost": 0
+  },
+  {
+   "guess": "Proof of Authority",
+   "from": [
+    "haiku"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms and properties rather than protocols: proof of stake",
+   "jev": 1.37,
+   "cost": 1
+  },
+  {
+   "guess": "Proof of Stake",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms and properties rather than protocols: proof of stake",
+   "jev": 0.72,
+   "cost": 2
+  },
+  {
+   "guess": "Proof of Work",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms and properties rather than protocols: proof of work",
+   "jev": 0.03,
+   "cost": 2
+  },
+  {
+   "guess": "Three-phase commit",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Atomic commit: three-phase commit",
+   "jev": 0.34,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Atomic commit: two-phase commit and three-phase commit"
+   ]
+  },
+  {
+   "guess": "Two-phase commit",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Atomic commit: two-phase commit",
+   "jev": 0.05,
+   "cost": 2
+  },
+  {
+   "guess": "ZooKeeper",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Products and systems that implement a protocol: ZooKeeper",
+   "jev": 1.18,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Products and systems that implement a protocol"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "leader election",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Leader election on its own",
+   "jev": 0.27,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Leader election on its own"
+   ],
+   "by": "sonnet"
+  }
+ ]
+}

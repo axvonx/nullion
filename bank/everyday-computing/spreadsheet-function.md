@@ -132,6 +132,8 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - TRUNC (auto)
 - UPPER (auto)
 - WORKDAY (auto)
+- FALSE (auto)
+- TRUE (auto)
 
 ## Memory leak
 - COLUMNS (auto)

@@ -1,5 +1,6 @@
 # Scope: Name a video game console from the 1990s
 id: video-game-console-1990s · by: claude (draft: the owner may veto any line)
+subtitle: A console launched in a major market in the 1990s, not a brand, add-on or revision
 
 A home, handheld, or multimedia video game console first released (in any market) between 1990 and 1999. Counts Japanese, American, and European consoles, and consoles that were commercial failures or sold only in one country. Counts the console's own name or the name its maker used, not the name of a model revision, add-on, or company. Judges decide by release date and whether the thing is a console that runs game software on its own.
 
@@ -16,6 +17,8 @@ A home, handheld, or multimedia video game console first released (in any market
 - Any 1990s console, however obscure, if it was sold to play game software and has its own name.
 - Consoles named by their maker's brand or by their codename when that is how people say it (Dreamcast, Playdia).
 - Handheld and tabletop consoles of the decade (Game Gear, Virtual Boy).
+- Game Boy (align 2026-12-09: Game Boy launched in Europe in 1990, so the Ruling counts it; it needs adding.)
+- Sega Genesis (align 2026-12-09: Europe 1990 launch counts per Ruling; named unprompted, so add it.)
 
 ## Out
 - Add-ons and peripherals that need another console: Sega 32X, Mega-CD, Super Game Boy, Game Boy Printer, Power Glove.
@@ -30,6 +33,8 @@ A home, handheld, or multimedia video game console first released (in any market
 
 ## Rulings
 - 2026-12-08 · a console counts if it launched in some major market (Japan, North America, Europe) during the 1990s, so the Genesis/Mega Drive (Europe 1990) and Game Boy (Europe 1990) count · by: owner (pin bank-free-queue item 8)
+- 2026-12-09 · Game Boy is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-09 · Sega Genesis is in · by: align (two Sonnet calls agreed) · owner may veto
 
 ## Examples
 - off-by-one: Super Nintendo, PlayStation, Nintendo 64, Dreamcast, Game Gear

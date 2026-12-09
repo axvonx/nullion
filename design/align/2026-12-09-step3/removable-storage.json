@@ -1,0 +1,360 @@
+{
+ "id": "removable-storage",
+ "prompt": "Name an optical disc or removable storage format",
+ "subtitle": "Discs and disks, not flash drives, memory cards or tape",
+ "has_spec": true,
+ "probes": 35,
+ "accepted": {
+  "3.5 inch floppy": "corrected:3.5-inch floppy disk",
+  "3.5-inch floppy": "corrected:3.5-inch floppy disk",
+  "BD": "accepted:Blu-ray",
+  "Blu-ray": "accepted:Blu-ray",
+  "CD": "accepted:compact disc",
+  "CD-R": "accepted:CD-R",
+  "CD-ROM": "accepted:CD-ROM",
+  "CD-RW": "accepted:CD-RW",
+  "DVD": "accepted:DVD",
+  "DVD+R": "accepted:DVD+R",
+  "DVD-R": "accepted:DVD-R",
+  "DVD-RAM": "accepted:DVD-RAM",
+  "HD DVD": "accepted:HD DVD",
+  "Jaz disk": "accepted:Jaz",
+  "Jaz drive": "accepted:Jaz",
+  "LS-120": "accepted:SuperDisk",
+  "Laserdisc": "accepted:LaserDisc",
+  "MiniDisc": "accepted:MiniDisc",
+  "SuperDisk": "accepted:SuperDisk",
+  "UMD": "accepted:Universal Media Disc",
+  "VCD": "accepted:Video CD",
+  "Zip disk": "accepted:Zip",
+  "floppy": "accepted:floppy disk",
+  "floppy disk": "accepted:floppy disk"
+ },
+ "origin": {
+  "3.5 inch floppy": [
+   "prior"
+  ],
+  "3.5-inch floppy": [
+   "prior"
+  ],
+  "BD": [
+   "prior"
+  ],
+  "Blu-ray": [
+   "prior"
+  ],
+  "CD": [
+   "prior"
+  ],
+  "CD-R": [
+   "prior"
+  ],
+  "CD-ROM": [
+   "prior"
+  ],
+  "CD-RW": [
+   "prior"
+  ],
+  "DVD": [
+   "prior"
+  ],
+  "DVD+R": [
+   "prior"
+  ],
+  "DVD-R": [
+   "prior"
+  ],
+  "DVD-RAM": [
+   "prior"
+  ],
+  "HD DVD": [
+   "prior"
+  ],
+  "Jaz disk": [
+   "prior"
+  ],
+  "LS-120": [
+   "prior"
+  ],
+  "Laserdisc": [
+   "prior"
+  ],
+  "MiniDisc": [
+   "prior"
+  ],
+  "SuperDisk": [
+   "prior"
+  ],
+  "UMD": [
+   "prior"
+  ],
+  "VCD": [
+   "prior"
+  ],
+  "Zip disk": [
+   "prior"
+  ],
+  "floppy": [
+   "prior"
+  ],
+  "floppy disk": [
+   "prior"
+  ],
+  "5.25 inch floppy": [
+   "haiku"
+  ],
+  "CompactFlash": [
+   "haiku",
+   "gemini"
+  ],
+  "Double-sided disk": [
+   "obvious-rejected"
+  ],
+  "External SSD": [
+   "gemini"
+  ],
+  "Jaz drive": [
+   "gemini"
+  ],
+  "LTO": [
+   "gemini"
+  ],
+  "Magnetic tape": [
+   "gemini"
+  ],
+  "SD card": [
+   "haiku",
+   "gemini"
+  ],
+  "USB flash drive": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "memory stick": [
+   "haiku",
+   "gemini"
+  ],
+  "microSD": [
+   "haiku",
+   "gemini"
+  ],
+  "thumb drive": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "5.25 inch floppy",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "in",
+    "in"
+   ],
+   "clause": "5.25-inch and 3.5-inch floppy disks",
+   "jev": 1.74,
+   "cost": 1,
+   "form_of": "5.25-inch floppy disk"
+  },
+  {
+   "guess": "CompactFlash",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SD and CompactFlash cards",
+   "jev": 0.07,
+   "cost": 2
+  },
+  {
+   "guess": "Double-sided disk",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "named as a standard, product line or format",
+   "jev": 1.24,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "borderline",
+    "floppy disks: 8-inch, 5.25-inch and 3.5-inch floppy disks"
+   ]
+  },
+  {
+   "guess": "External SSD",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Internal and fixed drives: hard disks, SSDs",
+   "jev": 0.04,
+   "cost": 1
+  },
+  {
+   "guess": "LTO",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Magnetic tape: DAT, LTO, QIC cartridges",
+   "jev": 0.1,
+   "cost": 1
+  },
+  {
+   "guess": "Magnetic tape",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Magnetic tape",
+   "jev": 0.05,
+   "cost": 1
+  },
+  {
+   "guess": "SD card",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "SD and CompactFlash cards",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "USB flash drive",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Memory chips and flash media: USB flash drives",
+   "jev": 0.02,
+   "cost": 2
+  },
+  {
+   "guess": "memory stick",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Memory Stick",
+   "jev": 0.06,
+   "cost": 2
+  },
+  {
+   "guess": "microSD",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Memory chips and flash media",
+   "jev": 0.04,
+   "cost": 2
+  },
+  {
+   "guess": "thumb drive",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Memory chips and flash media",
+   "jev": 0.02,
+   "cost": 2
+  }
+ ]
+}

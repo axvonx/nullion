@@ -1,5 +1,6 @@
 # Scope: Name a logging library
 id: logging-library · by: claude (draft: the owner may veto any line)
+subtitle: A whole library, not a single function, syslog, log collectors or tools like Splunk
 
 A software library, framework or facade that a program uses to record leveled diagnostic messages, in any language: Java, Python, Go, Rust, JavaScript, C and C++, .NET, Ruby, PHP, Perl and historical ones. It counts by its project or product name, and a named design it embodies (such as a facade over several backends) counts too. It does not cover the calls a program makes into a library, the formats its output takes, or the systems that collect and display it.
 
