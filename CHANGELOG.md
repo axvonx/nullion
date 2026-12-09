@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.19.1-alpha — 2026-12-09
+
 - **Phones: the tier list no longer covers the reveal:** under the right-hand stack it is a column of icons, like the stack itself, so the tier name and frame count stay clear. (patch)
 
 ## 0.19.0-alpha — 2026-12-09
