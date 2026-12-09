@@ -1,0 +1,203 @@
+{
+ "asked": [
+  "7700 Family",
+  "78K/0",
+  "78K/0S",
+  "78K/I",
+  "7900 Series",
+  "AMD Am29000",
+  "Apollo PRISM",
+  "BESM-6",
+  "Berkeley RISC",
+  "Burroughs B2000/B3000/B4000 series",
+  "Burroughs B5000",
+  "Burroughs B5000 series",
+  "Burroughs B6x00-7x00",
+  "C-SKY",
+  "CAP computer",
+  "CDC 160 series",
+  "CDC 1604",
+  "CDC 3000",
+  "CDC 3000 series",
+  "CDC 6000",
+  "CDC 6000 series",
+  "CDC 6600",
+  "CDC STAR-100",
+  "Cray-1",
+  "DEC PRISM",
+  "DG Nova",
+  "ECLIPSE/MV",
+  "Elbrus 2000",
+  "F2MC-16",
+  "F2MC-8L/F2MC-8FX",
+  "Ferranti F100-L",
+  "Freescale HC11",
+  "Freescale HC16",
+  "Freescale RS08",
+  "Fujitsu FR",
+  "Fujitsu FR-V",
+  "GE-600 series",
+  "H8/300H",
+  "H8/300L",
+  "H8/500",
+  "HP 2100",
+  "HP 3000",
+  "HP Saturn",
+  "Honeywell 6000",
+  "Honeywell Bull DPS-88",
+  "Honeywell Series 60 Level 66",
+  "IBM 1130",
+  "IBM 1400 series",
+  "IBM 1620",
+  "IBM 650",
+  "IBM 701",
+  "IBM 702",
+  "IBM 704",
+  "IBM 7070",
+  "IBM 709",
+  "IBM ACS",
+  "IBM ESA/390",
+  "IBM Series/1",
+  "IBM Stretch",
+  "IBM System/370-XA",
+  "IBM System/7",
+  "Infineon C166",
+  "Intel MCS-48",
+  "Intel MCS-96",
+  "Intel i860",
+  "Intel i960",
+  "Intel iAPX 432",
+  "LC-3",
+  "MCS-48",
+  "MIL-STD-1750A",
+  "MIPS-X",
+  "Mitsubishi 740 family",
+  "Mitsubishi D10V",
+  "Mitsubishi D30V",
+  "Motorola 6805",
+  "Motorola DSP56000",
+  "Motorola S08",
+  "NCR/32",
+  "NEC SX architecture",
+  "NEC V60",
+  "Nios II",
+  "OpenRISC 1000",
+  "PDP-1",
+  "PDP-10",
+  "PDP-11",
+  "PDP-12",
+  "PDP-15",
+  "PDP-4",
+  "PDP-5",
+  "PDP-6",
+  "PDP-7",
+  "PDP-8",
+  "PDP-9",
+  "RCA CDP1802",
+  "S+core",
+  "S-1 (LLNL)",
+  "SH-5",
+  "System/360",
+  "System/370",
+  "Tilera ISA",
+  "Toshiba MeP",
+  "UNIVAC 1100/2200 series",
+  "Unisys 2200 Series",
+  "V60/V70",
+  "Zilog Z800",
+  "Zilog Z8000",
+  "eSi-RISC",
+  "μCOM-87"
+ ],
+ "proposed": {
+  "AMD Am29000": "Am29000",
+  "Burroughs B5000": "B5000",
+  "CDC STAR-100": "STAR-100",
+  "Ferranti F100-L": "F100-L",
+  "Freescale HC11": "HC11",
+  "Freescale HC16": "HC16",
+  "Freescale RS08": "RS08",
+  "Honeywell Bull DPS-88": "DPS-88",
+  "IBM ESA/390": "ESA/390",
+  "IBM Stretch": "Stretch",
+  "Intel MCS-48": "MCS-48",
+  "Intel MCS-96": "MCS-96",
+  "Intel i860": "i860",
+  "Intel i960": "i960",
+  "Mitsubishi D10V": "D10V",
+  "Mitsubishi D30V": "D30V",
+  "Motorola 6805": "6805",
+  "Motorola DSP56000": "DSP56000",
+  "Motorola S08": "S08",
+  "RCA CDP1802": "CDP1802",
+  "Toshiba MeP": "MeP",
+  "Zilog Z800": "Z800",
+  "Zilog Z8000": "Z8000"
+ },
+ "verdicts": {
+  "CDC STAR-100\tSTAR-100": [
+   "yes",
+   "STAR-100 is the common name of that machine; redirects to it."
+  ],
+  "Ferranti F100-L\tF100-L": [
+   "yes",
+   "F100-L is the usual name for the Ferranti processor; unique."
+  ],
+  "Freescale HC11\tHC11": [
+   "yes",
+   "HC11 is the common name for the 68HC11 family; redirect confirms."
+  ],
+  "Freescale HC16\tHC16": [
+   "yes",
+   "HC16 is the common name for the Freescale/Motorola 68HC16 line."
+  ],
+  "Freescale RS08\tRS08": [
+   "yes",
+   "RS08 is the usual name; redirects to the article."
+  ],
+  "Honeywell Bull DPS-88\tDPS-88": [
+   "yes",
+   "DPS-88 identifies that Honeywell Bull architecture uniquely."
+  ],
+  "IBM ESA/390\tESA/390": [
+   "yes",
+   "ESA/390 is the standard name; redirects to the article."
+  ],
+  "IBM Stretch\tStretch": [
+   "yes",
+   "Stretch commonly means IBM 7030 Stretch in computing history, though the word is ambiguous."
+  ],
+  "Intel MCS-96\tMCS-96": [
+   "yes",
+   "MCS-96 is the standard name for that Intel microcontroller family."
+  ],
+  "Mitsubishi D10V\tD10V": [
+   "yes",
+   "D10V is used alone for the Mitsubishi core; unique."
+  ],
+  "Mitsubishi D30V\tD30V": [
+   "yes",
+   "D30V is used alone for the Mitsubishi core; unique."
+  ],
+  "Motorola 6805\t6805": [
+   "yes",
+   "6805 is commonly used for the Motorola 6805 family."
+  ],
+  "Motorola DSP56000\tDSP56000": [
+   "yes",
+   "DSP56000 is the common name for this DSP family."
+  ],
+  "Motorola S08\tS08": [
+   "no",
+   "S08 is ambiguous and could mean other things; HCS08 is the usual name."
+  ],
+  "Toshiba MeP\tMeP": [
+   "yes",
+   "MeP is the standard abbreviation and redirects to the article."
+  ],
+  "Zilog Z800\tZ800": [
+   "no",
+   "Z800 is a disambiguation page; it could mean other things."
+  ]
+ }
+}

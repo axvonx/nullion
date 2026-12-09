@@ -34,7 +34,7 @@ id: code-smell · domain: languages-tools · status: approved
 - divergent change | divergent (auto)
 - shotgun surgery | shotgun (auto)
 - parallel inheritance hierarchies | Parallel Hierarchies (auto)
-- anemic domain model | Anemic Model (auto)
+- anemic domain model | Anemic Model | Anemic (auto)
 - flag argument (auto)
 - golden hammer | Law of the instrument (auto)
 - base class depends on subclass (auto)

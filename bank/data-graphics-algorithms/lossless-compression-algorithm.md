@@ -43,7 +43,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - JBIG2 (auto)
 - Apple Lossless (auto)
 - delta encoding | delta compression (auto)
-- Dolby TrueHD (auto)
+- Dolby TrueHD | TrueHD (auto)
 - Lossless JPEG (auto)
 - Density | density 0.16.6 (auto)
 - Gipfeli | gipfeli 2016-08-16 (auto)

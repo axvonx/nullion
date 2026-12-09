@@ -1,0 +1,1054 @@
+{
+ "asked": [
+  "AMD Bald Eagle",
+  "AMD Bristol Ridge",
+  "AMD Brown Falcon",
+  "AMD Carrizo-L",
+  "AMD Crowned Eagle",
+  "AMD Dragon Range",
+  "AMD G-Series",
+  "AMD Gorgon Point",
+  "AMD Merlin Falcon",
+  "AMD Prairie Falcon",
+  "AMD R-Series",
+  "AMD Raven Ridge",
+  "AMD Ryzen AI 300",
+  "AMD Ryzen Z1",
+  "AMD Ryzen Z1 Extreme",
+  "AMD Steppe Eagle",
+  "AMD Stoney Ridge",
+  "AMD Strix Point",
+  "AMD Versal",
+  "APM X-Gene",
+  "ASPEED AST2400",
+  "AWS Graviton2",
+  "AWS Graviton3",
+  "AWS Graviton4",
+  "AWS Graviton5",
+  "Actel SmartFusion",
+  "Actions ATM702x",
+  "Alibaba Yitian 710",
+  "Alif Semiconductor Ensemble",
+  "Allwinner A100",
+  "Allwinner A133",
+  "Allwinner A527",
+  "Allwinner A80",
+  "Allwinner D1",
+  "Allwinner F1C200s",
+  "Allwinner H3",
+  "Allwinner H313",
+  "Allwinner H5",
+  "Allwinner H6",
+  "Allwinner H618",
+  "Allwinner H700",
+  "Allwinner R8",
+  "Allwinner T3",
+  "Altera Arria V SoC",
+  "Altera Cyclone V",
+  "Altera Excalibur",
+  "Altera Stratix 10",
+  "Ambarella CV",
+  "Amlogic A1",
+  "Amlogic AML8726",
+  "Amlogic C3",
+  "Amlogic M805",
+  "Amlogic S7",
+  "Amlogic S9 Family",
+  "Ampere Altra",
+  "Ampere Computing AmpereOne",
+  "Ampere eMAG",
+  "Analog Devices ADuCM300",
+  "Analog Devices ADuCM4x50",
+  "Annapurna Labs Alpine",
+  "Apple A-series",
+  "Apple A12X",
+  "Apple A12X/A12Z",
+  "Apple A13",
+  "Apple A14",
+  "Apple A15",
+  "Apple A16",
+  "Apple A17 Pro",
+  "Apple A19",
+  "Apple A20 Pro",
+  "Apple A5",
+  "Apple A5X",
+  "Apple A6",
+  "Apple A6X",
+  "Apple H1",
+  "Apple M5",
+  "Apple R1",
+  "Apple S1",
+  "Apple S2",
+  "Apple S9",
+  "Apple T1",
+  "Apple W1",
+  "Apple silicon",
+  "Atmel AT91SAM9",
+  "Atmel SAM D21",
+  "Atmel SAMA5D3",
+  "Atom SoC",
+  "Axis ARTPEC-9",
+  "Baikal-T1",
+  "Broadcom BCM21xxx",
+  "Broadcom BCM2711",
+  "Broadcom BCM2836",
+  "Broadcom BCM2837",
+  "Broadcom STB SoC",
+  "Cavium CNS3xxx",
+  "Cirrus Logic EP93xx",
+  "Cirrus Logic PS7000 series",
+  "Cypress PSoC 4000",
+  "Cypress PSoC 4000S",
+  "Dialog DA1469x",
+  "Dimensity 9200",
+  "Dimensity 9400",
+  "Dimensity 9500",
+  "DragonBall MC68328",
+  "EFM32 Tiny Gecko",
+  "ELVEES Multicore",
+  "ESP32-C6",
+  "EZchip TILE-Mx100",
+  "Exynos 1080",
+  "Exynos 1580",
+  "Exynos 2500",
+  "Exynos 4210",
+  "Exynos 5250",
+  "Exynos 5420",
+  "Exynos 5422",
+  "Exynos 5433",
+  "Exynos 7570",
+  "Exynos 7870",
+  "Exynos 7872",
+  "Exynos 7885",
+  "Exynos 850",
+  "Exynos 880",
+  "Exynos 8890",
+  "Exynos 8895",
+  "Exynos 9820",
+  "Freedom U540",
+  "Freescale QorIQ",
+  "Freescale i.MX1x",
+  "Freescale i.MX3x",
+  "Freescale i.MX5",
+  "Freescale i.MX6",
+  "Fujitsu FM3",
+  "GigaDevice GD32E2xx",
+  "GigaDevice GD32E5",
+  "Google Axion",
+  "Google Edge TPU",
+  "Google Tensor G2",
+  "Google Tensor G3",
+  "Google Tensor G4",
+  "Google Tensor G5",
+  "Google Tensor G6",
+  "Hailo-8",
+  "Hercules RM4x",
+  "HiSilicon Hi1610",
+  "HiSilicon K3V2",
+  "HiSilicon K3V3",
+  "HiSilicon Kirin 620",
+  "HiSilicon Kirin 710",
+  "HiSilicon Kirin 8000A",
+  "HiSilicon Kirin 810",
+  "HiSilicon Kirin 9010S",
+  "HiSilicon Kirin 950",
+  "Holtek HT32F",
+  "Holtek HT32F52000",
+  "Infineon PSoC Edge",
+  "Infineon XMC1000",
+  "Infineon XMC4000",
+  "InfoTM iMAPx210/220",
+  "InfoTM iMAPx820",
+  "InfoTM iMAPx912",
+  "Intel Agilex SoC FPGA",
+  "Intel Alder Lake-N",
+  "Intel Arria 10 SoC",
+  "Intel Cyclone V SoC",
+  "Intel Lunar Lake",
+  "Intel Meteor Lake",
+  "Intel Movidius Myriad 2",
+  "Intel Movidius Myriad X",
+  "Intel Quark",
+  "Intel Stratix 10 SoC",
+  "Intel Timna",
+  "Intel Xeon D",
+  "Kirin 710",
+  "Kirin 810",
+  "Kirin 950",
+  "Kunpeng 916",
+  "Leadcore LC1810",
+  "Leadcore LC1813",
+  "MSM8960T Pro",
+  "MSM8976 Pro",
+  "MSM8996 Pro-AB",
+  "MSM8996 Pro-AC",
+  "MStar 6A928",
+  "MStar 6A938",
+  "Marvell Armada",
+  "Marvell Armada 1500 Mini",
+  "Marvell Armada 1500 Mini Plus",
+  "Marvell Armada PXA1928",
+  "Marvell ThunderX3",
+  "MediaTek Dimensity 7200",
+  "MediaTek Dimensity 7500",
+  "MediaTek Dimensity 9000/9000+",
+  "MediaTek Dimensity 9200",
+  "MediaTek Dimensity 9400",
+  "MediaTek Dimensity 9500",
+  "MediaTek Kompanio 540",
+  "MediaTek MT62xx",
+  "MediaTek MT65xx",
+  "MediaTek MT6769",
+  "MediaTek MT6771",
+  "MediaTek MT6797",
+  "MediaTek MT6799",
+  "MediaTek MT6833",
+  "MediaTek MT8135",
+  "Microchip CEC1302",
+  "Microchip PIC32",
+  "Microchip PolarFire SoC",
+  "Microchip SmartFusion2",
+  "Microsemi SmartFusion2",
+  "Microsoft Azure Cobalt 100",
+  "Microsoft Azure Cobalt 200",
+  "Microsoft Cobalt 100",
+  "Milkymist SoC",
+  "Mindspeed Comcerto 1000",
+  "Mobileye EyeQ6",
+  "Motorola X8 Mobile Computing System",
+  "NVIDIA BlueField",
+  "NVIDIA Drive Orin",
+  "NVIDIA RTX Spark",
+  "NXP Kinetis KW41Z",
+  "NXP LPC1100",
+  "NXP LPC1300",
+  "NXP LPC2100",
+  "NXP LPC2900",
+  "NXP LPC4000",
+  "NXP LPC5500",
+  "NXP LPC800",
+  "NXP QorIQ LS2",
+  "NXP S32",
+  "NXP S32Z",
+  "NXP i.MX 7",
+  "NXP i.MX 8M",
+  "NXP i.MX 8X",
+  "Nexperia PNX4008",
+  "Nomadik STn8810",
+  "Nomadik STn8815",
+  "Nomadik STn8820",
+  "Nordic nRF51",
+  "Nordic nRF52",
+  "Nordic nRF91",
+  "Nufront NuSmart 2816M",
+  "Nuvoton M23xx",
+  "Nuvoton NUC900",
+  "Nuvoton NuMicro",
+  "Nvidia GB10 Superchip",
+  "Nvidia Tegra 4",
+  "Nvidia Tegra APX",
+  "Nvidia Tegra K1",
+  "Nvidia Tegra T239",
+  "Nvidia Tegra Xavier",
+  "ON Semiconductor RSL15",
+  "OpenSPARC T1",
+  "PS4 Liverpool",
+  "PS5 Oberon",
+  "Philips Nexperia PNX4008",
+  "Phytium FT-2000",
+  "QorIQ LS1028A",
+  "QorIQ LS1046A",
+  "QorIQ LS1088A",
+  "QorIQ LS2088A",
+  "QorIQ LX2160A",
+  "Qualcomm APQ8017",
+  "Qualcomm APQ8026",
+  "Qualcomm APQ8028",
+  "Qualcomm APQ8030",
+  "Qualcomm APQ8053",
+  "Qualcomm APQ8055",
+  "Qualcomm APQ8060",
+  "Qualcomm APQ8060A",
+  "Qualcomm MSM7000",
+  "Qualcomm MSM7200",
+  "Qualcomm SM6225",
+  "Qualcomm SM6375",
+  "Qualcomm SM6435",
+  "Qualcomm SM6475",
+  "Qualcomm SM7150",
+  "Qualcomm SM7250",
+  "Qualcomm SM7325",
+  "Qualcomm SM7350",
+  "Qualcomm SM7435",
+  "Qualcomm SM7635",
+  "Qualcomm SM7750",
+  "Qualcomm Snapdragon 200",
+  "Qualcomm Snapdragon 4 Gen 1",
+  "Qualcomm Snapdragon 410E",
+  "Qualcomm Snapdragon 480",
+  "Qualcomm Snapdragon 6 Gen 4",
+  "Qualcomm Snapdragon 600E",
+  "Qualcomm Snapdragon 602A",
+  "Qualcomm Snapdragon 650",
+  "Qualcomm Snapdragon 670",
+  "Qualcomm Snapdragon 690",
+  "Qualcomm Snapdragon 7 Gen 3",
+  "Qualcomm Snapdragon 7+ Gen 3",
+  "Qualcomm Snapdragon 8 Gen 2",
+  "Qualcomm Snapdragon 888",
+  "Qualcomm Snapdragon Ride",
+  "Qualcomm Snapdragon S4 Play",
+  "RDA RDA8810PL",
+  "RZ/G2LC",
+  "Rabbit 2000",
+  "Realtek RTL8720DN",
+  "Renesas EMMA EV2",
+  "Renesas R-Car H2",
+  "Renesas RA4",
+  "Renesas RA4W1",
+  "Renesas RA8",
+  "Renesas RZ/G2E",
+  "Renesas RZ/N2L",
+  "Renesas RZ/T1",
+  "Renesas RZ/V2M",
+  "Renesas Synergy S1",
+  "Renesas Synergy S3",
+  "Rockchip RK3126",
+  "Rockchip x3-C3230RK",
+  "SM4250-AA",
+  "SM4350-AC",
+  "SM4450-AF",
+  "SM6115-AC",
+  "ST-NXP Wireless Nomadik STn8820",
+  "Samsung Exynos 5422",
+  "Samsung Exynos 990",
+  "Scaleo OLEA",
+  "SiFive FU540",
+  "SiFive FU740",
+  "SiFive Freedom E310",
+  "Silicon Labs Precision32",
+  "Silicon Labs Wireless Gecko Series 2",
+  "Single-chip Cloud Computer",
+  "Sitara AM6x",
+  "Snapdragon 7 Gen 1",
+  "Snapdragon 7 Gen 3",
+  "Snapdragon 7+ Gen 2",
+  "Snapdragon 7+ Gen 3",
+  "Snapdragon 7s Gen 3 / 7+ Gen 3",
+  "Snapdragon 800E",
+  "Snapdragon 810E",
+  "Snapdragon 820Am",
+  "Snapdragon 820E",
+  "Snapdragon 855A",
+  "Snapdragon 860",
+  "Snapdragon S1",
+  "Snapdragon S2",
+  "Snapdragon S3",
+  "Snapdragon S4 Plus",
+  "Snapdragon S4 Pro",
+  "Snapdragon W5+ Gen 1",
+  "Snapdragon W5+ Gen 2",
+  "Snapdragon Wear 1200",
+  "Snapdragon Wear 2500",
+  "Snapdragon Wear 3100",
+  "Snapdragon Wear 4100+",
+  "Snapdragon X1E-00-1DE",
+  "Snapdragon X1E-84-100",
+  "Snapdragon X1P-46-100",
+  "Snapdragon X1P-66-100",
+  "Snapdragon X2 Elite Extreme",
+  "Snapdragon X2 Plus",
+  "Snapdragon X2E-80-100",
+  "Snapdragon X2E-84-100",
+  "Snapdragon X2E-88-100",
+  "Snapdragon X2E-96-100",
+  "Snapdragon X2P-64-100",
+  "Snapdragon XR2 Gen 2",
+  "Snapdragon XR2+ Gen 1",
+  "Snapdragon XR2+ Gen 2",
+  "Sonix SN32F700",
+  "Sony Handheld Engine",
+  "SpacemiT K1",
+  "Stellar G",
+  "StrongARM SA-1100",
+  "StrongARM SA-1110",
+  "Sun UltraSPARC T2",
+  "TI Jacinto",
+  "TI Sitara AM3xxx",
+  "TI Sitara AM4xxx",
+  "TI Sitara AM5xxx",
+  "TI Sitara AM6xxx",
+  "TILE-Gx",
+  "Telechips TCC8803",
+  "Telechips TCC8902",
+  "Telechips TCC892x",
+  "Tesla FSD chip",
+  "Texas Instruments AR7",
+  "Texas Instruments DaVinci",
+  "Tiva TM4C",
+  "Toshiba TX03",
+  "Toshiba TX04",
+  "UNISOC SC7731",
+  "UNISOC SC9820E",
+  "UNISOC SC9863A",
+  "UltraSPARC T1",
+  "Unisoc Tiger",
+  "VIA WonderMedia WM87x0",
+  "VIA WonderMedia WM88x0",
+  "Versal Net",
+  "Vorago VA108x0",
+  "Wii U Latte",
+  "Xbox One Durango",
+  "Xbox Series S Lockhart",
+  "Xiaomi XRING O1",
+  "Xilinx Zynq UltraScale+ MPSoC",
+  "Xilinx Zynq UltraScale+ RFSoC",
+  "Xilinx Zynq-7000",
+  "ZiiLABS ZMS-05",
+  "ZiiLABS ZMS-08",
+  "ZiiLABS ZMS-20",
+  "i.MX 8X",
+  "i.MX1",
+  "i.MX3x",
+  "i.MX5",
+  "i.MX6",
+  "i.MX6UL",
+  "i.MX7",
+  "i.MX8",
+  "i.MX8M"
+ ],
+ "proposed": {
+  "AMD Ryzen AI 300": "Ryzen AI 300",
+  "AMD Versal": "Versal",
+  "APM X-Gene": "X-Gene",
+  "ASPEED AST2400": "AST2400",
+  "AWS Graviton2": "Graviton2",
+  "AWS Graviton3": "Graviton3",
+  "AWS Graviton4": "Graviton4",
+  "AWS Graviton5": "Graviton5",
+  "Actel SmartFusion": "SmartFusion",
+  "Actions ATM702x": "ATM702x",
+  "Alibaba Yitian 710": "Yitian",
+  "Allwinner H618": "H618",
+  "Altera Cyclone V": "Cyclone V",
+  "Altera Excalibur": "Excalibur",
+  "Altera Stratix 10": "Stratix 10",
+  "Amlogic AML8726": "AML8726",
+  "Amlogic M805": "M805",
+  "Ampere Altra": "Altra",
+  "Ampere Computing AmpereOne": "AmpereOne",
+  "Ampere eMAG": "eMAG",
+  "Analog Devices ADuCM300": "ADuCM300",
+  "Analog Devices ADuCM4x50": "ADuCM4x50",
+  "Apple A12X": "A12X",
+  "Apple A13": "A13",
+  "Apple A14": "A14",
+  "Apple A15": "A15",
+  "Apple A16": "A16",
+  "Apple A17 Pro": "A17 Pro",
+  "Apple A5": "A5",
+  "Apple A5X": "A5X",
+  "Apple A6": "A6",
+  "Apple A6X": "A6X",
+  "Apple M5": "M5",
+  "Atmel AT91SAM9": "AT91SAM9",
+  "Atmel SAM D21": "SAM D21",
+  "Atmel SAMA5D3": "SAMA5D3",
+  "Axis ARTPEC-9": "ARTPEC-9",
+  "Broadcom BCM21xxx": "BCM21xxx",
+  "Broadcom BCM2711": "BCM2711",
+  "Broadcom BCM2836": "BCM2836",
+  "Broadcom BCM2837": "BCM2837",
+  "Cavium CNS3xxx": "CNS3xxx",
+  "Cirrus Logic EP93xx": "EP93xx",
+  "Cirrus Logic PS7000 series": "PS7000",
+  "Cypress PSoC 4000": "PSoC 4000",
+  "Dialog DA1469x": "DA1469x",
+  "DragonBall MC68328": "MC68328",
+  "EFM32 Tiny Gecko": "Tiny Gecko",
+  "EZchip TILE-Mx100": "TILE-Mx100",
+  "Freedom U540": "Freedom U540",
+  "Freescale QorIQ": "QorIQ",
+  "Freescale i.MX5": "i.MX5",
+  "Freescale i.MX6": "i.MX6",
+  "Fujitsu FM3": "FM3",
+  "GigaDevice GD32E2xx": "GD32E2xx",
+  "GigaDevice GD32E5": "GD32E5",
+  "Google Axion": "Axion",
+  "Google Edge TPU": "Edge TPU",
+  "Google Tensor G2": "Tensor G2",
+  "Google Tensor G3": "Tensor G3",
+  "Google Tensor G4": "Tensor G4",
+  "Google Tensor G5": "Tensor G5",
+  "HiSilicon Hi1610": "Hi1610",
+  "HiSilicon K3V2": "K3V2",
+  "HiSilicon K3V3": "K3V3",
+  "HiSilicon Kirin 620": "Kirin 620",
+  "HiSilicon Kirin 710": "Kirin 710",
+  "HiSilicon Kirin 810": "Kirin 810",
+  "HiSilicon Kirin 9010S": "Kirin 9010S",
+  "HiSilicon Kirin 950": "Kirin 950",
+  "Holtek HT32F": "HT32F",
+  "Holtek HT32F52000": "HT32F52000",
+  "Infineon XMC1000": "XMC1000",
+  "Infineon XMC4000": "XMC4000",
+  "InfoTM iMAPx210/220": "iMAPx210/220",
+  "InfoTM iMAPx820": "iMAPx820",
+  "InfoTM iMAPx912": "iMAPx912",
+  "Intel Agilex SoC FPGA": "Agilex",
+  "Intel Lunar Lake": "Lunar Lake",
+  "Intel Meteor Lake": "Meteor Lake",
+  "Intel Movidius Myriad 2": "Myriad 2",
+  "Intel Timna": "Timna",
+  "Leadcore LC1810": "LC1810",
+  "Leadcore LC1813": "LC1813",
+  "MStar 6A928": "6A928",
+  "MStar 6A938": "6A938",
+  "Marvell Armada": "Armada",
+  "Marvell Armada 1500 Mini": "Armada 1500 Mini",
+  "Marvell Armada 1500 Mini Plus": "Armada 1500 Mini Plus",
+  "Marvell Armada PXA1928": "PXA1928",
+  "Marvell ThunderX3": "ThunderX3",
+  "MediaTek Dimensity 7200": "Dimensity 7200",
+  "MediaTek Dimensity 7500": "Dimensity 7500",
+  "MediaTek Dimensity 9000/9000+": "Dimensity 9000",
+  "MediaTek Dimensity 9200": "Dimensity 9200",
+  "MediaTek Dimensity 9400": "Dimensity 9400",
+  "MediaTek Dimensity 9500": "Dimensity 9500",
+  "MediaTek Kompanio 540": "Kompanio 540",
+  "MediaTek MT6769": "MT6769",
+  "MediaTek MT6771": "MT6771",
+  "MediaTek MT6797": "MT6797",
+  "MediaTek MT6799": "MT6799",
+  "MediaTek MT6833": "MT6833",
+  "MediaTek MT8135": "MT8135",
+  "Microchip CEC1302": "CEC1302",
+  "Microchip PIC32": "PIC32",
+  "Microchip SmartFusion2": "SmartFusion2",
+  "Microsemi SmartFusion2": "SmartFusion2",
+  "Milkymist SoC": "Milkymist",
+  "Mindspeed Comcerto 1000": "Comcerto",
+  "Mobileye EyeQ6": "EyeQ6",
+  "NVIDIA BlueField": "BlueField",
+  "NXP Kinetis KW41Z": "KW41Z",
+  "NXP LPC1100": "LPC1100",
+  "NXP LPC1300": "LPC1300",
+  "NXP LPC2100": "LPC2100",
+  "NXP LPC2900": "LPC2900",
+  "NXP LPC4000": "LPC4000",
+  "NXP LPC5500": "LPC5500",
+  "NXP LPC800": "LPC800",
+  "NXP S32": "S32",
+  "NXP S32Z": "S32Z",
+  "Nexperia PNX4008": "PNX4008",
+  "Nomadik STn8810": "STn8810",
+  "Nomadik STn8815": "STn8815",
+  "Nomadik STn8820": "STn8820",
+  "Nordic nRF51": "nRF51",
+  "Nordic nRF52": "nRF52",
+  "Nordic nRF91": "nRF91",
+  "Nufront NuSmart 2816M": "NuSmart",
+  "Nuvoton NUC900": "NUC900",
+  "Nvidia GB10 Superchip": "GB10",
+  "Nvidia Tegra 4": "Tegra 4",
+  "Nvidia Tegra K1": "Tegra K1",
+  "ON Semiconductor RSL15": "RSL15",
+  "PS4 Liverpool": "Liverpool",
+  "Philips Nexperia PNX4008": "PNX4008",
+  "Phytium FT-2000": "FT-2000",
+  "QorIQ LS1028A": "LS1028A",
+  "QorIQ LS1046A": "LS1046A",
+  "QorIQ LS1088A": "LS1088A",
+  "QorIQ LS2088A": "LS2088A",
+  "QorIQ LX2160A": "LX2160A",
+  "Qualcomm APQ8017": "APQ8017",
+  "Qualcomm APQ8026": "APQ8026",
+  "Qualcomm APQ8028": "APQ8028",
+  "Qualcomm APQ8030": "APQ8030",
+  "Qualcomm APQ8053": "APQ8053",
+  "Qualcomm APQ8055": "APQ8055",
+  "Qualcomm APQ8060": "APQ8060",
+  "Qualcomm APQ8060A": "APQ8060A",
+  "Qualcomm MSM7000": "MSM7000",
+  "Qualcomm MSM7200": "MSM7200",
+  "Qualcomm SM6225": "SM6225",
+  "Qualcomm SM6375": "SM6375",
+  "Qualcomm SM6435": "SM6435",
+  "Qualcomm SM6475": "SM6475",
+  "Qualcomm SM7150": "SM7150",
+  "Qualcomm SM7250": "SM7250",
+  "Qualcomm SM7325": "SM7325",
+  "Qualcomm SM7350": "SM7350",
+  "Qualcomm SM7435": "SM7435",
+  "Qualcomm SM7635": "SM7635",
+  "Qualcomm SM7750": "SM7750",
+  "Qualcomm Snapdragon 200": "Snapdragon 200",
+  "Qualcomm Snapdragon 4 Gen 1": "Snapdragon 4 Gen 1",
+  "Qualcomm Snapdragon 480": "Snapdragon 480",
+  "Qualcomm Snapdragon 6 Gen 4": "Snapdragon 6 Gen 4",
+  "Qualcomm Snapdragon 650": "Snapdragon 650",
+  "Qualcomm Snapdragon 670": "Snapdragon 670",
+  "Qualcomm Snapdragon 690": "Snapdragon 690",
+  "Qualcomm Snapdragon 8 Gen 2": "Snapdragon 8 Gen 2",
+  "Qualcomm Snapdragon 888": "Snapdragon 888",
+  "RDA RDA8810PL": "RDA8810PL",
+  "Realtek RTL8720DN": "RTL8720DN",
+  "Renesas RA4": "RA4",
+  "Renesas RA4W1": "RA4W1",
+  "Renesas RA8": "RA8",
+  "Renesas RZ/G2E": "RZ/G2E",
+  "Renesas RZ/N2L": "RZ/N2L",
+  "Renesas RZ/T1": "RZ/T1",
+  "Renesas RZ/V2M": "RZ/V2M",
+  "Renesas Synergy S1": "Synergy S1",
+  "Renesas Synergy S3": "Synergy S3",
+  "Rockchip RK3126": "RK3126",
+  "SM4250-AA": "SM4250",
+  "SM4350-AC": "SM4350",
+  "SM4450-AF": "SM4450",
+  "SM6115-AC": "SM6115",
+  "ST-NXP Wireless Nomadik STn8820": "STn8820",
+  "Samsung Exynos 990": "Exynos 990",
+  "Scaleo OLEA": "OLEA",
+  "SiFive FU540": "FU540",
+  "SiFive FU740": "FU740",
+  "SiFive Freedom E310": "Freedom E310",
+  "Silicon Labs Precision32": "Precision32",
+  "Snapdragon S4 Plus": "S4 Plus",
+  "Snapdragon S4 Pro": "S4 Pro",
+  "Sonix SN32F700": "SN32F700",
+  "StrongARM SA-1100": "SA-1100",
+  "StrongARM SA-1110": "SA-1110",
+  "TI Jacinto": "Jacinto",
+  "TI Sitara AM3xxx": "AM3xxx",
+  "Telechips TCC8803": "TCC8803",
+  "Telechips TCC8902": "TCC8902",
+  "Texas Instruments AR7": "AR7",
+  "Texas Instruments DaVinci": "DaVinci",
+  "Tiva TM4C": "TM4C",
+  "Toshiba TX03": "TX03",
+  "Toshiba TX04": "TX04",
+  "UNISOC SC7731": "SC7731",
+  "UNISOC SC9820E": "SC9820E",
+  "UNISOC SC9863A": "SC9863A",
+  "VIA WonderMedia WM87x0": "WM87x0",
+  "VIA WonderMedia WM88x0": "WM88x0",
+  "Vorago VA108x0": "VA108x0",
+  "Wii U Latte": "Latte",
+  "Xbox One Durango": "Durango",
+  "Xbox Series S Lockhart": "Lockhart",
+  "Xiaomi XRING O1": "XRING O1",
+  "Xilinx Zynq UltraScale+ RFSoC": "RFSoC",
+  "Xilinx Zynq-7000": "Zynq-7000"
+ },
+ "verdicts": {
+  "AMD Ryzen AI 300\tRyzen AI 300": [
+   "no",
+   "Ryzen AI 300 is the series name; answer is the same, but ambiguous with other Ryzen AI parts"
+  ],
+  "ASPEED AST2400\tAST2400": [
+   "yes",
+   "AST2400 is how the BMC chip is commonly named"
+  ],
+  "Alibaba Yitian 710\tYitian": [
+   "yes",
+   "Yitian is the Alibaba chip line; only 710 listed"
+  ],
+  "Altera Excalibur\tExcalibur": [
+   "no",
+   "Excalibur is a sword, game and many other things"
+  ],
+  "Amlogic M805\tM805": [
+   "yes",
+   "M805 is the usual name for the Amlogic chip"
+  ],
+  "Ampere Altra\tAltra": [
+   "yes",
+   "Altra is Ampere's well-known server CPU name"
+  ],
+  "Ampere eMAG\teMAG": [
+   "yes",
+   "eMAG is uniquely Ampere's CPU line"
+  ],
+  "Analog Devices ADuCM300\tADuCM300": [
+   "yes",
+   "ADuCM300 is the bare part number, unique"
+  ],
+  "Analog Devices ADuCM4x50\tADuCM4x50": [
+   "yes",
+   "ADuCM4x50 is the bare part family name, unique"
+  ],
+  "Apple A14\tA14": [
+   "yes",
+   "A14 is commonly used for the Apple chip"
+  ],
+  "Apple A15\tA15": [
+   "yes",
+   "A15 is commonly used for the Apple chip"
+  ],
+  "Apple A16\tA16": [
+   "yes",
+   "A16 is commonly used for the Apple chip"
+  ],
+  "Apple A5X\tA5X": [
+   "yes",
+   "A5X is known as the Apple chip"
+  ],
+  "Apple A6X\tA6X": [
+   "yes",
+   "A6X is known as the Apple chip, redirects to it"
+  ],
+  "Atmel SAM D21\tSAM D21": [
+   "no",
+   "SAM D21 is also a family with other variants; ambiguous, and SAM is generic"
+  ],
+  "Cavium CNS3xxx\tCNS3xxx": [
+   "yes",
+   "CNS3xxx is the Cavium family name"
+  ],
+  "Cirrus Logic EP93xx\tEP93xx": [
+   "yes",
+   "EP93xx is the Cirrus family name"
+  ],
+  "Cirrus Logic PS7000 series\tPS7000": [
+   "yes",
+   "PS7000 is the bare series name"
+  ],
+  "Dialog DA1469x\tDA1469x": [
+   "yes",
+   "DA1469x is the bare family name"
+  ],
+  "EFM32 Tiny Gecko\tTiny Gecko": [
+   "yes",
+   "Tiny Gecko is the EFM32 family name"
+  ],
+  "EZchip TILE-Mx100\tTILE-Mx100": [
+   "yes",
+   "TILE-Mx100 is the bare product name"
+  ],
+  "Fujitsu FM3\tFM3": [
+   "no",
+   "FM3 is a Wikipedia article for another thing and broader"
+  ],
+  "GigaDevice GD32E2xx\tGD32E2xx": [
+   "yes",
+   "GD32E2xx is the bare family name"
+  ],
+  "GigaDevice GD32E5\tGD32E5": [
+   "yes",
+   "GD32E5 is the bare family name"
+  ],
+  "Google Axion\tAxion": [
+   "yes",
+   "Axion is widely used for Google's Arm CPU"
+  ],
+  "HiSilicon K3V2\tK3V2": [
+   "yes",
+   "K3V2 is the well-known HiSilicon chip name"
+  ],
+  "HiSilicon K3V3\tK3V3": [
+   "yes",
+   "K3V3 is the HiSilicon chip name"
+  ],
+  "Holtek HT32F\tHT32F": [
+   "no",
+   "HT32F is a generic prefix for many Holtek parts"
+  ],
+  "Holtek HT32F52000\tHT32F52000": [
+   "yes",
+   "HT32F52000 is the bare part number"
+  ],
+  "Infineon XMC1000\tXMC1000": [
+   "yes",
+   "XMC1000 is the bare family name"
+  ],
+  "Infineon XMC4000\tXMC4000": [
+   "yes",
+   "XMC4000 is the bare family name"
+  ],
+  "InfoTM iMAPx210/220\tiMAPx210/220": [
+   "yes",
+   "iMAPx210/220 is the bare chip name"
+  ],
+  "Intel Agilex SoC FPGA\tAgilex": [
+   "yes",
+   "Agilex is the Intel FPGA family; Agilex SoC is its answer"
+  ],
+  "Intel Timna\tTimna": [
+   "yes",
+   "Timna is Intel's known SoC codename"
+  ],
+  "MStar 6A928\t6A928": [
+   "yes",
+   "6A928 is the bare chip number"
+  ],
+  "MStar 6A938\t6A938": [
+   "yes",
+   "6A938 is the bare chip number"
+  ],
+  "Marvell Armada 1500 Mini Plus\tArmada 1500 Mini Plus": [
+   "no",
+   "Also shared with the Armada 1500 Mini answer; ambiguous"
+  ],
+  "Marvell Armada PXA1928\tPXA1928": [
+   "yes",
+   "PXA1928 is the bare chip name"
+  ],
+  "Marvell ThunderX3\tThunderX3": [
+   "yes",
+   "ThunderX3 is commonly used for the Marvell chip"
+  ],
+  "MediaTek MT6833\tMT6833": [
+   "yes",
+   "MT6833 is the bare MediaTek chip name"
+  ],
+  "MediaTek MT8135\tMT8135": [
+   "yes",
+   "MT8135 is the bare MediaTek chip name"
+  ],
+  "Microchip CEC1302\tCEC1302": [
+   "yes",
+   "CEC1302 is the bare part number"
+  ],
+  "Microchip PIC32\tPIC32": [
+   "no",
+   "PIC32 is a broader family of microcontrollers"
+  ],
+  "Milkymist SoC\tMilkymist": [
+   "yes",
+   "Milkymist is the name of the SoC project"
+  ],
+  "Mindspeed Comcerto 1000\tComcerto": [
+   "no",
+   "Comcerto is a family of several chips, broader than the 1000"
+  ],
+  "Mobileye EyeQ6\tEyeQ6": [
+   "yes",
+   "EyeQ6 is the usual name for the chip"
+  ],
+  "NXP Kinetis KW41Z\tKW41Z": [
+   "yes",
+   "KW41Z is the bare part number"
+  ],
+  "NXP S32\tS32": [
+   "no",
+   "S32 is a broader family of NXP processors"
+  ],
+  "NXP S32Z\tS32Z": [
+   "no",
+   "S32Z is one of several S32 variants but is itself a family"
+  ],
+  "Nomadik STn8810\tSTn8810": [
+   "yes",
+   "STn8810 is the bare chip name"
+  ],
+  "Nomadik STn8815\tSTn8815": [
+   "yes",
+   "STn8815 is the bare chip name"
+  ],
+  "Nordic nRF51\tnRF51": [
+   "no",
+   "nRF51 is a series with several chips, broader"
+  ],
+  "Nordic nRF91\tnRF91": [
+   "no",
+   "nRF91 is a series with several chips, broader"
+  ],
+  "Nufront NuSmart 2816M\tNuSmart": [
+   "yes",
+   "NuSmart is the product line name"
+  ],
+  "Nuvoton NUC900\tNUC900": [
+   "yes",
+   "NUC900 is the bare family name"
+  ],
+  "Nvidia GB10 Superchip\tGB10": [
+   "yes",
+   "GB10 is the common name for the Nvidia chip"
+  ],
+  "ON Semiconductor RSL15\tRSL15": [
+   "yes",
+   "RSL15 is the bare part number"
+  ],
+  "Phytium FT-2000\tFT-2000": [
+   "no",
+   "FT-2000 also redirects to the HQ-9 missile; ambiguous"
+  ],
+  "Qualcomm APQ8017\tAPQ8017": [
+   "yes",
+   "APQ8017 is the bare part number"
+  ],
+  "Qualcomm APQ8026\tAPQ8026": [
+   "yes",
+   "APQ8026 is the bare part number"
+  ],
+  "Qualcomm APQ8028\tAPQ8028": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm APQ8030\tAPQ8030": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm APQ8053\tAPQ8053": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm APQ8055\tAPQ8055": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm APQ8060\tAPQ8060": [
+   "yes",
+   "Part number used alone; APQ8060A is a separate variant, but the bare number is unambiguous."
+  ],
+  "Qualcomm APQ8060A\tAPQ8060A": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm SM6435\tSM6435": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm SM7150\tSM7150": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm SM7250\tSM7250": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm SM7350\tSM7350": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm SM7435\tSM7435": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "Qualcomm SM7750\tSM7750": [
+   "yes",
+   "Part number used alone for this SoC."
+  ],
+  "RDA RDA8810PL\tRDA8810PL": [
+   "yes",
+   "Unique part number, used without vendor."
+  ],
+  "Realtek RTL8720DN\tRTL8720DN": [
+   "yes",
+   "Unique part number, used without vendor."
+  ],
+  "Renesas RA4\tRA4": [
+   "yes",
+   "Renesas RA4 family is commonly called RA4 in embedded circles."
+  ],
+  "Renesas RA4W1\tRA4W1": [
+   "yes",
+   "Unique part number."
+  ],
+  "Renesas RA8\tRA8": [
+   "yes",
+   "Renesas RA8 family commonly called RA8."
+  ],
+  "Renesas RZ/N2L\tRZ/N2L": [
+   "yes",
+   "Unique part name, used without vendor."
+  ],
+  "Renesas RZ/T1\tRZ/T1": [
+   "yes",
+   "RZ/T1 is distinctly Renesas; Baikal-T1 differs."
+  ],
+  "Renesas Synergy S1\tSynergy S1": [
+   "yes",
+   "Synergy S1 is the Renesas line name."
+  ],
+  "Renesas Synergy S3\tSynergy S3": [
+   "yes",
+   "Synergy S3 is the Renesas line name."
+  ],
+  "Rockchip RK3126\tRK3126": [
+   "yes",
+   "Unique part number."
+  ],
+  "Scaleo OLEA\tOLEA": [
+   "yes",
+   "Unique chip name, used without vendor."
+  ],
+  "SiFive FU540\tFU540": [
+   "yes",
+   "FU540 is the well-known SiFive chip name."
+  ],
+  "SiFive FU740\tFU740": [
+   "yes",
+   "FU740 is the well-known SiFive chip name."
+  ],
+  "Silicon Labs Precision32\tPrecision32": [
+   "yes",
+   "Precision32 is the product line name."
+  ],
+  "Snapdragon S4 Plus\tS4 Plus": [
+   "no",
+   "Ambiguous with other S4 chips and Galaxy S4 naming."
+  ],
+  "Snapdragon S4 Pro\tS4 Pro": [
+   "no",
+   "Ambiguous with other S4 chips and Galaxy S4 naming."
+  ],
+  "Sonix SN32F700\tSN32F700": [
+   "yes",
+   "Unique part number."
+  ],
+  "StrongARM SA-1100\tSA-1100": [
+   "yes",
+   "SA-1100 is the standard name for this StrongARM chip."
+  ],
+  "StrongARM SA-1110\tSA-1110": [
+   "yes",
+   "SA-1110 is the standard name for this StrongARM chip."
+  ],
+  "TI Sitara AM3xxx\tAM3xxx": [
+   "yes",
+   "Sitara AM3xxx series is referred to as AM3xxx."
+  ],
+  "Telechips TCC8902\tTCC8902": [
+   "yes",
+   "Unique part number."
+  ],
+  "Texas Instruments AR7\tAR7": [
+   "no",
+   "AR7 is ambiguous; disambiguation page and other meanings."
+  ],
+  "Tiva TM4C\tTM4C": [
+   "yes",
+   "TM4C is the standard family name."
+  ],
+  "Toshiba TX03\tTX03": [
+   "yes",
+   "TX03 is the Toshiba series name."
+  ],
+  "Toshiba TX04\tTX04": [
+   "yes",
+   "TX04 is the Toshiba series name."
+  ],
+  "VIA WonderMedia WM87x0\tWM87x0": [
+   "yes",
+   "WM87x0 is used as the family name."
+  ],
+  "VIA WonderMedia WM88x0\tWM88x0": [
+   "yes",
+   "WM88x0 is used as the family name."
+  ],
+  "Vorago VA108x0\tVA108x0": [
+   "yes",
+   "VA108x0 is the family name."
+  ],
+  "Wii U Latte\tLatte": [
+   "no",
+   "Latte is a common word and drink; Wii U Latte not primary."
+  ],
+  "Xiaomi XRING O1\tXRING O1": [
+   "yes",
+   "XRING O1 is the chip's name without vendor."
+  ]
+ }
+}

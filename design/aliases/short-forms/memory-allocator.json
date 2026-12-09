@@ -1,0 +1,23 @@
+{
+ "asked": [
+  "Buddy system",
+  "Electric Fence",
+  "Low Fragmentation Heap",
+  "Memory Pool System",
+  "Region-based memory management",
+  "Segment Heap",
+  "Worst fit",
+  "Zend MM",
+  "best-fit allocator",
+  "first-fit allocator",
+  "half-fit",
+  "hardened_malloc",
+  "next-fit allocator",
+  "segregated free list allocator"
+ ],
+ "proposed": {
+  "best-fit allocator": "best-fit",
+  "first-fit allocator": "first-fit",
+  "next-fit allocator": "next-fit"
+ }
+}

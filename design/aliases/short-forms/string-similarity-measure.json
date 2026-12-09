@@ -1,0 +1,92 @@
+{
+ "asked": [
+  "Braun-Blanquet coefficient",
+  "Bray-Curtis dissimilarity",
+  "Chapman length deviation",
+  "Chapman mean length",
+  "Forbes coefficient",
+  "Fuzzy score",
+  "Gotoh's affine-gap alignment",
+  "Hamann coefficient",
+  "Jaccard distance",
+  "Jaro-Winkler",
+  "Kondrak n-gram similarity",
+  "Kulczynski coefficient",
+  "Lee distance",
+  "Longest common subsequence distance",
+  "Lowrance-Wagner distance",
+  "Manhattan distance",
+  "Monge-Elkan",
+  "Mongeau-Sankoff distance",
+  "Most frequent k characters",
+  "Needleman-Wunsch",
+  "Ochiai coefficient",
+  "Ratcliff/Obershelp",
+  "Russell-Rao coefficient",
+  "Ruzicka similarity",
+  "Shapira-Storer edit distance with moves",
+  "Smith-Waterman",
+  "Sokal-Michener coefficient",
+  "Sokal-Sneath coefficient",
+  "Strike a Match",
+  "TF–IDF distance",
+  "Trigram similarity",
+  "Tversky index",
+  "Waterman-Eggert",
+  "Waterman-Smith-Beyer",
+  "bag distance",
+  "greedy string tiling",
+  "local alignment kernel",
+  "longest common substring",
+  "mismatch kernel",
+  "normalized information distance",
+  "overlap coefficient",
+  "profile kernel",
+  "q-gram distance",
+  "soft TF-IDF",
+  "soft cosine measure",
+  "spectrum kernel",
+  "string subsequence kernel",
+  "weighted degree kernel"
+ ],
+ "proposed": {
+  "Gotoh's affine-gap alignment": "Gotoh",
+  "Hamann coefficient": "Hamann",
+  "Lowrance-Wagner distance": "Lowrance",
+  "Mongeau-Sankoff distance": "Mongeau",
+  "Needleman-Wunsch": "Needleman",
+  "Ochiai coefficient": "Ochiai",
+  "Ratcliff/Obershelp": "Ratcliff",
+  "Ruzicka similarity": "Ruzicka"
+ },
+ "verdicts": {
+  "Hamann coefficient\tHamann": [
+   "no",
+   "Hamann is a surname; not commonly used alone for the coefficient."
+  ],
+  "Lowrance-Wagner distance\tLowrance": [
+   "no",
+   "Lowrance is a company/surname; Lowrance-Wagner usually called Wagner-Fischer or edit distance."
+  ],
+  "Mongeau-Sankoff distance\tMongeau": [
+   "no",
+   "Mongeau is a surname/disambiguation; not used alone for the distance."
+  ],
+  "Needleman-Wunsch\tNeedleman": [
+   "yes",
+   "Needleman alone is commonly used for the Needleman-Wunsch algorithm in bioinformatics."
+  ],
+  "Ochiai coefficient\tOchiai": [
+   "yes",
+   "Ochiai alone commonly denotes the Ochiai coefficient; all name variants refer to it."
+  ],
+  "Ratcliff/Obershelp\tRatcliff": [
+   "no",
+   "Ratcliff is a common surname; the algorithm is Ratcliff/Obershelp or Gestalt."
+  ],
+  "Ruzicka similarity\tRuzicka": [
+   "no",
+   "Ruzicka is a surname; the bare form is rarely used for the similarity."
+  ]
+ }
+}

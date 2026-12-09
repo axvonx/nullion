@@ -1,0 +1,61 @@
+{
+ "asked": [
+  "ATI Mach",
+  "ATI Rage 128",
+  "Arctic Islands",
+  "Arm Mali",
+  "Graphcore IPU",
+  "Graphics Synthesizer",
+  "Intel Extreme Graphics",
+  "Intel Extreme Graphics 2",
+  "Intel Graphics Technology",
+  "Intel Graphics Technology Gen12",
+  "Intel Graphics Technology Gen5",
+  "Intel Graphics Technology Gen6",
+  "Intel Graphics Technology Gen7",
+  "Intel Graphics Technology Gen7.5",
+  "Intel Graphics Technology Gen8",
+  "Intel Graphics Technology Gen9",
+  "Intel Xe",
+  "Northern Islands",
+  "PowerVR SGX",
+  "PowerVR Series6",
+  "PowerVR Series8",
+  "RDNA 2",
+  "RDNA 3",
+  "RDNA 3.5",
+  "RDNA 4",
+  "Radeon R400",
+  "Riva 128",
+  "Riva TNT",
+  "S3 Savage",
+  "S3 ViRGE",
+  "Southern Islands",
+  "Volcanic Islands",
+  "Xe-HPC",
+  "Xe-HPG",
+  "Xe-LP"
+ ],
+ "proposed": {
+  "ATI Rage 128": "Rage 128",
+  "Intel Graphics Technology Gen12": "Gen12",
+  "Intel Graphics Technology Gen5": "Gen5",
+  "Intel Graphics Technology Gen6": "Gen6",
+  "Intel Graphics Technology Gen7": "Gen7",
+  "Intel Graphics Technology Gen7.5": "Gen7.5",
+  "Intel Graphics Technology Gen8": "Gen8",
+  "Intel Graphics Technology Gen9": "Gen9",
+  "Radeon R400": "R400",
+  "S3 Savage": "Savage"
+ },
+ "verdicts": {
+  "Intel Graphics Technology Gen7.5\tGen7.5": [
+   "yes",
+   "Gen7.5 is the established shorthand for Haswell-era Intel graphics; distinct from Gen7."
+  ],
+  "S3 Savage\tSavage": [
+   "no",
+   "Savage is a common word; also other S3 Savage chips and unrelated things."
+  ]
+ }
+}

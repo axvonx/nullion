@@ -1,0 +1,136 @@
+{
+ "asked": [
+  "A-Frame",
+  "AIDA/Web",
+  "ASP.NET",
+  "ASP.NET Dynamic Data",
+  "ASP.NET MVC",
+  "ASP.NET Web Forms",
+  "ATL Server",
+  "Action Pack",
+  "Adobe ColdFusion",
+  "Apache Axis",
+  "Apache Axis2",
+  "Apache Beehive",
+  "Apache CXF",
+  "Apache Click",
+  "Apache Cocoon",
+  "Apache Flex",
+  "Apache MyFaces",
+  "Apache OFBiz",
+  "Apache Shale",
+  "Apache Sling",
+  "Apache Struts 1",
+  "Apache Wink",
+  "ArsDigita Community System",
+  "Avaje Jex",
+  "Base One Foundation Component Library",
+  "Binding.scala",
+  "CSLA .NET",
+  "Direct Web Remoting",
+  "Eclipse RAP",
+  "Ext JS",
+  "Fat-Free Framework",
+  "JBoss Seam",
+  "Jakarta Faces",
+  "JavaServer Faces",
+  "Light-4j",
+  "Next.js",
+  "Oracle ADF",
+  "Oracle APEX",
+  "Oracle Application Development Framework",
+  "Prototype.js",
+  "Spring Boot",
+  "Spring Web Flow",
+  "Web Dynpro",
+  "WebApp.Net",
+  "WebSphere sMash",
+  "Wizzardo HTTP",
+  "Zope 2",
+  "socketify.py",
+  "tio-boot",
+  "web.py"
+ ],
+ "proposed": {
+  "Adobe ColdFusion": "ColdFusion",
+  "Apache Axis2": "Axis2",
+  "Apache Beehive": "Beehive",
+  "Apache Cocoon": "Cocoon",
+  "Apache MyFaces": "MyFaces",
+  "Apache OFBiz": "OFBiz",
+  "Apache Shale": "Shale",
+  "Apache Sling": "Sling",
+  "Apache Wink": "Wink",
+  "Avaje Jex": "Jex",
+  "Fat-Free Framework": "Fat-Free",
+  "JBoss Seam": "Seam",
+  "Jakarta Faces": "Faces",
+  "JavaServer Faces": "Faces",
+  "Web Dynpro": "Dynpro",
+  "WebSphere sMash": "sMash",
+  "Wizzardo HTTP": "Wizzardo",
+  "socketify.py": "socketify"
+ },
+ "verdicts": {
+  "Adobe ColdFusion\tColdFusion": [
+   "yes",
+   "ColdFusion is the standard name; Wikipedia redirects to Adobe ColdFusion."
+  ],
+  "Apache Axis2\tAxis2": [
+   "yes",
+   "Axis2 is the common name; redirects to Apache Axis2."
+  ],
+  "Apache Beehive\tBeehive": [
+   "no",
+   "Beehive is a common word; bare name ambiguous with the Wikipedia article."
+  ],
+  "Apache Cocoon\tCocoon": [
+   "yes",
+   "Cocoon is commonly used for the Apache framework in web context."
+  ],
+  "Apache MyFaces\tMyFaces": [
+   "yes",
+   "MyFaces is distinctive and redirects to Apache MyFaces."
+  ],
+  "Apache OFBiz\tOFBiz": [
+   "yes",
+   "OFBiz is the usual name; redirects to Apache OFBiz."
+  ],
+  "Apache Shale\tShale": [
+   "no",
+   "Shale is a rock; bare word would not mean the Apache framework."
+  ],
+  "Apache Sling\tSling": [
+   "yes",
+   "Sling is commonly used for Apache Sling in web framework context."
+  ],
+  "Apache Wink\tWink": [
+   "no",
+   "Wink is a common word and article; ambiguous with other things."
+  ],
+  "Avaje Jex\tJex": [
+   "yes",
+   "Jex is the framework's own name; Avaje is the organization."
+  ],
+  "JBoss Seam\tSeam": [
+   "yes",
+   "Seam is the usual name for JBoss Seam among Java developers."
+  ],
+  "Web Dynpro\tDynpro": [
+   "yes",
+   "Dynpro is the common name; redirects to Web Dynpro."
+  ],
+  "WebSphere sMash\tsMash": [
+   "yes",
+   "sMash is the distinctive name used for WebSphere sMash."
+  ],
+  "Wizzardo HTTP\tWizzardo": [
+   "yes",
+   "Wizzardo is the distinctive project name for this HTTP framework."
+  ],
+  "socketify.py\tsocketify": [
+   "yes",
+   "socketify is the project name; .py just marks the language."
+  ]
+ }
+}

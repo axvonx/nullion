@@ -1,0 +1,71 @@
+{
+ "asked": [
+  "@cycle/state",
+  "Ampersand.js",
+  "Apollo Client",
+  "Apollo Link State",
+  "Cycle.js",
+  "Easy Peasy",
+  "Ember Data",
+  "Fish Redux",
+  "Freezer.js",
+  "Legend-State",
+  "Marty.js",
+  "MobX.dart",
+  "Preact Signals",
+  "RTK Query",
+  "React Easy State",
+  "React Tracked",
+  "Redux-zero",
+  "S.js",
+  "Stencil Store",
+  "Svelte stores",
+  "TanStack Store",
+  "The Elm Architecture",
+  "Unstated Next",
+  "alien-signals",
+  "cycle-onionify",
+  "dob-react",
+  "flutter-native-state",
+  "flutter_provide",
+  "mobx-keystone",
+  "mp-store",
+  "ng-redux",
+  "pure-store",
+  "react-3ducks",
+  "react-automata",
+  "react-connect-context",
+  "react-context-connector",
+  "react-context-global-state",
+  "react-contextual",
+  "react-copy-write",
+  "react-hooks-global-state",
+  "react-nano-state",
+  "react-recollect",
+  "react-recomponent",
+  "react-recontext",
+  "react-sweet-state",
+  "redux-box",
+  "redux-lightweight",
+  "rex-state",
+  "tiny-atom",
+  "use-between",
+  "vue-reactive-store",
+  "wepy-redux"
+ ],
+ "proposed": {
+  "Freezer.js": "Freezer",
+  "Marty.js": "Marty",
+  "cycle-onionify": "Onionify"
+ },
+ "verdicts": {
+  "Marty.js\tMarty": [
+   "yes",
+   "Marty is the library's name; Marty.js is commonly called just Marty."
+  ],
+  "cycle-onionify\tOnionify": [
+   "yes",
+   "Onionify is the package's distinctive name; cycle-onionify is a Cycle.js plugin with no rival."
+  ]
+ }
+}

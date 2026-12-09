@@ -280,7 +280,7 @@ id: integer-sequence · domain: data-graphics-algorithms · status: approved
 - centered square numbers | centered square number (auto)
 - centered triangular numbers | centered triangular number (auto)
 - circular primes | circular prime (auto)
-- Cullen numbers | Cullen number (auto)
+- Cullen numbers | Cullen number | Cullen (auto)
 - decagonal numbers | decagonal number (auto)
 - Dedekind numbers | Dedekind number (auto)
 - Delannoy numbers | Delannoy number (auto)

@@ -1,0 +1,88 @@
+{
+ "asked": [
+  "Aho-Corasick",
+  "Amir-Lewenstein-Porat",
+  "Apostolico-Giancarlo",
+  "Apostolico–Crochemore algorithm",
+  "Backward Nondeterministic DAWG Matching algorithm",
+  "Backward Oracle Matching",
+  "Backward Oracle Matching algorithm",
+  "Berry-Ravindran",
+  "Berry–Ravindran algorithm",
+  "Bitap with errors",
+  "Boyer-Moore",
+  "Burrows-Wheeler search",
+  "Chang-Lawler",
+  "Cole-Hariharan",
+  "Colussi algorithm",
+  "Commentz-Walter",
+  "FM-index",
+  "Forward DAWG Matching",
+  "Forward DAWG Matching algorithm",
+  "Galil-Giancarlo",
+  "Galil-Park",
+  "Galil-Seiferas algorithm",
+  "Galil–Giancarlo algorithm",
+  "Hash-q",
+  "KMP Skip Search",
+  "Landau-Vishkin",
+  "Larsson-Sadakane",
+  "Levenshtein automaton",
+  "Manber-Myers",
+  "Maximal Shift algorithm",
+  "Morris-Pratt",
+  "Multiple Shift-And",
+  "Myers' bit-vector algorithm",
+  "Not So Naive algorithm",
+  "Optimal Mismatch algorithm",
+  "Rabin-Karp",
+  "Reverse Colussi algorithm",
+  "Reverse Factor",
+  "Reverse Factor algorithm",
+  "SA-IS",
+  "Set Horspool",
+  "Shift-And",
+  "Shift-Or",
+  "Skip Search algorithm",
+  "String Matching on Ordered Alphabets",
+  "Tuned Boyer-Moore",
+  "Tuned Boyer-Moore algorithm",
+  "Turbo Reverse Colussi",
+  "Turbo Reverse Factor algorithm",
+  "Turbo-BM",
+  "Turbo-BM algorithm",
+  "Wu-Manber",
+  "Wu-Manber k-errors",
+  "Z-algorithm",
+  "Zhu-Takaoka",
+  "Zhu-Takaoka algorithm",
+  "alpha-skip search",
+  "two-way string-matching"
+ ],
+ "proposed": {
+  "Aho-Corasick": "Corasick",
+  "Berry-Ravindran": "Ravindran",
+  "Berry–Ravindran algorithm": "Ravindran",
+  "Cole-Hariharan": "Hariharan",
+  "Commentz-Walter": "Commentz",
+  "Galil-Seiferas algorithm": "Seiferas"
+ },
+ "verdicts": {
+  "Aho-Corasick\tCorasick": [
+   "yes",
+   "Wikipedia redirects to the algorithm; Corasick used for Aho-Corasick."
+  ],
+  "Cole-Hariharan\tHariharan": [
+   "no",
+   "Disambiguation page; many people named Hariharan; rarely used alone for Cole-Hariharan."
+  ],
+  "Commentz-Walter\tCommentz": [
+   "no",
+   "Commentz alone is rarely used; Commentz-Walter is the usual name, Walter ambiguous."
+  ],
+  "Galil-Seiferas algorithm\tSeiferas": [
+   "no",
+   "Seiferas alone is not commonly used; Galil-Seiferas is the usual name."
+  ]
+ }
+}

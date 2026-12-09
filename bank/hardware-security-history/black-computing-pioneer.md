@@ -7,7 +7,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 
 ## Null pointer exception
 - Mark Dean | Mark Dean (computer scientist) | Mark E. Dean | Dean | Mark Dean IBM (auto)
-- Timnit Gebru | Timnit Gebru AI (auto)
+- Timnit Gebru | Timnit Gebru AI | Gebru (auto)
 - Dorothy Vaughan | Dorothy Johnson Vaughan | Dorothy Vaughn (auto)
 
 ## Memory leak
@@ -16,18 +16,18 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 
 ## Race condition
 - Philip Emeagwali | Phillip Emeagwali | Emeagwali (auto)
-- James Mickens (auto)
+- James Mickens | Mickens (auto)
 - Kaya Thomas (auto)
 - Nicki Washington | Alicia Nicki Washington (auto)
 - Kwabena Boahen | Boahen (auto)
-- Lisa Gelobter (auto)
+- Lisa Gelobter | Gelobter (auto)
 - Meredith Broussard (auto)
 - Yeshimabeit Milner (auto)
 
 ## Heisenbug
 - Marian Croak | Marian R. Croak (auto)
 - Ayanna Howard | Ayanna Marie Howard (auto)
-- Joy Buolamwini | Joy Adowaa Buolamwini (auto)
+- Joy Buolamwini | Joy Adowaa Buolamwini | Buolamwini (auto)
 - Valerie Taylor | Valerie Taylor (computer scientist) (auto)
 - Annie Easley (auto)
 - Mary Jackson | Mary Jackson (engineer) | Mary W. Jackson | Mary Winston Jackson (auto)
@@ -39,17 +39,17 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Jelani Nelson (auto)
 - Roy Clay (auto)
 - Odest Chadwicke Jenkins | Odest Jenkins (auto)
-- Nashlie Sephus (auto)
+- Nashlie Sephus | Sephus (auto)
 - Brandeis Marshall (auto)
 - Carol Espy-Wilson (auto)
 - Deborah Washington Brown (auto)
 - Shaundra Daily (auto)
-- Tawanna Dillahunt (auto)
+- Tawanna Dillahunt | Dillahunt (auto)
 - Seny Kamara (auto)
 - Gerald Lawson | Jerry Lawson | Gerald Anderson Lawson (auto)
-- Charles Lee Isbell Jr. | Charles Isbell (auto)
+- Charles Lee Isbell Jr. | Charles Isbell | Isbell (auto)
 - Jakita O. Thomas (auto)
-- James McLurkin (auto)
+- James McLurkin | McLurkin (auto)
 - Kerrie Holley (auto)
 - Lester Mackey (auto)
 - Gladys West (auto)
@@ -61,8 +61,8 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Melba Roy Mouton (auto)
 - Miriam D. Mann (auto)
 - Victoria Chibuogu Nneji (auto)
-- Valencia Koomson (auto)
-- Nii Quaynor (auto)
+- Valencia Koomson | Koomson (auto)
+- Nii Quaynor | Quaynor (auto)
 
 ## Bit Flip
 - Clarence Ellis | Clarence Ellis (computer scientist) | Skip Ellis

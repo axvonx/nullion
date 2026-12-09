@@ -1,0 +1,47 @@
+{
+ "asked": [
+  "Bentley–Ottmann",
+  "Chazelle–Dobkin",
+  "Chipmunk BBTree",
+  "Chung–Wang",
+  "Dobkin–Kirkpatrick hierarchy",
+  "Dynamic Plane Shifting BSP Traversal",
+  "Gilbert–Johnson–Keerthi distance algorithm",
+  "Guigue–Devillers triangle test",
+  "I-COLLIDE",
+  "Johnson's distance subalgorithm",
+  "Lin–Canny",
+  "MX-CIF quadtree",
+  "Möller triangle–triangle intersection test",
+  "OBB tree",
+  "Shamos–Hoey",
+  "Tight-Inclusion CCD",
+  "V-COLLIDE",
+  "V-Clip",
+  "Verlet list",
+  "cell list",
+  "conservative advancement",
+  "interval tree",
+  "k-DOP tree",
+  "k-d tree",
+  "kinetic AABB tree",
+  "linear octree",
+  "linear quadtree",
+  "loose octree",
+  "loose quadtree",
+  "spatial hash",
+  "sphere tree",
+  "swept AABB",
+  "uniform grid"
+ ],
+ "proposed": {
+  "Chipmunk BBTree": "BBTree",
+  "Guigue–Devillers triangle test": "Guigue"
+ },
+ "verdicts": {
+  "Guigue–Devillers triangle test\tGuigue": [
+   "no",
+   "Guigue is a surname of one co-author; players wouldn't type it alone for this test."
+  ]
+ }
+}

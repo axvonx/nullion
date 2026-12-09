@@ -227,7 +227,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Serum (auto)
 - Simple (auto)
 - Simplest (auto)
-- Simplified Saaze (auto)
+- Simplified Saaze | Saaze (auto)
 - Sitefi (auto)
 - Sitegen (auto)
 - Sitepipe (auto)

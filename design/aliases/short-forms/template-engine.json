@@ -1,0 +1,28 @@
+{
+ "asked": [
+  "Closure Templates",
+  "Consolidate.js",
+  "Emblem.js",
+  "Epsilon Generation Language",
+  "Go templates",
+  "Groovy templates",
+  "HTML::Template",
+  "Open Power Template",
+  "PHP Text Template",
+  "Template Attribute Language",
+  "Text::Template",
+  "Tornado templates",
+  "art-template",
+  "lua-resty-template",
+  "rust-mustache"
+ ],
+ "proposed": {
+  "Emblem.js": "Emblem"
+ },
+ "verdicts": {
+  "Emblem.js\tEmblem": [
+   "no",
+   "Common English word; players wouldn't type bare 'Emblem' for Emblem.js; ambiguous and obscure."
+  ]
+ }
+}

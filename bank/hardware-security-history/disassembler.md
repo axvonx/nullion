@@ -25,14 +25,14 @@ id: disassembler · domain: hardware-security-history · status: approved
 - dotPeek | JetBrains dotPeek (auto)
 - Hopper | Hopper Disassembler (auto)
 - udis86 (auto)
-- Binary Ninja (auto)
+- Binary Ninja | Binja (auto)
 
 ## Memory leak
 - RetDec | Retargetable Decompiler (auto)
 - ildasm | IL Disassembler (auto)
 - Androguard (auto)
 - Recaf (auto)
-- JPEXS Free Flash Decompiler | JPEXS Flash Decompiler (auto)
+- JPEXS Free Flash Decompiler | JPEXS Flash Decompiler | JPEXS (auto)
 
 ## Race condition
 - decompyle3 (auto)

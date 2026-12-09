@@ -1,0 +1,480 @@
+{
+ "asked": [
+  "ALGOL 60 committee",
+  "Adele Goldberg",
+  "Adin Falkoff",
+  "Adriaan van Wijngaarden",
+  "Akinori Yonezawa",
+  "Alan Cooper",
+  "Alan Edelman",
+  "Alan H. Borning",
+  "Alan Perlis",
+  "Alfred Aho",
+  "Alick Glennie",
+  "Allen Newell",
+  "Andreas Rumpf",
+  "Andrei Alexandrescu",
+  "Andrew Kelley",
+  "Andrey Yershov",
+  "Anthony C. Hearn",
+  "Anthony James Barr",
+  "Arthur Whitney",
+  "Barry J. Mailloux",
+  "Ben Olmstead",
+  "Benjamin Fry",
+  "Benoît Minisini",
+  "Bernard Galler",
+  "Brad Cox",
+  "Brian Reid",
+  "Brian Silverman",
+  "Calvin Mooers",
+  "Casey Reas",
+  "Charles Geschke",
+  "Charles H. Moore",
+  "Charles Leonard Hamblin",
+  "Chris Pressey",
+  "Christophe de Dinechin",
+  "Cleve Moler",
+  "Cliff Shaw",
+  "Conor McBride",
+  "Cornelis H. A. Koster",
+  "Corrado Böhm",
+  "Craig Chambers",
+  "Cynthia Solomon",
+  "Dan Ingalls",
+  "Daniel G. Bobrow",
+  "David A. Moon",
+  "David H. Munro",
+  "David J. Farber",
+  "David Korn",
+  "David Luckham",
+  "David May",
+  "David Morgan-Mar",
+  "David Turner",
+  "David Ungar",
+  "Dines Bjørner",
+  "Don Sannella",
+  "Don Syme",
+  "Don Woods",
+  "Donald Chamberlin",
+  "Douglas T. Ross",
+  "Edwin Brady",
+  "Emina Torlak",
+  "Erik Meijer",
+  "Eugene McDonnell",
+  "Evan Czaplicki",
+  "Friedrich L. Bauer",
+  "Gary Kildall",
+  "Gavin Wood",
+  "Gerard J. Holzmann",
+  "Gilad Bracha",
+  "Graham Nelson",
+  "Greg Nelson",
+  "Gregor Kiczales",
+  "Guy Blelloch",
+  "Guy L. Steele Jr.",
+  "Gérard Huet",
+  "Hal Abelson",
+  "Harold V. McIntosh",
+  "Haskell Committee",
+  "Henri Bal",
+  "Herbert A. Simon",
+  "Hundred Rabbits",
+  "IFIP WG 2.1",
+  "IFIP Working Group 2.1",
+  "J. Halcombe Laning",
+  "Jacob T. Schwartz",
+  "James Cordy",
+  "James G. Mitchell",
+  "James Noble",
+  "James Strachan",
+  "Jayadev Misra",
+  "Jean E. Sammet",
+  "Jim Horning",
+  "John Amsden Starkweather",
+  "John C. Reynolds",
+  "John Chambers",
+  "John E. L. Peck",
+  "John Horton Conway",
+  "John Launchbury",
+  "John M. Scholes",
+  "John Mauchly",
+  "John Warnock",
+  "Jonathan Blow",
+  "Joseph Henry Wegstein",
+  "Joseph Weizenbaum",
+  "José Valim",
+  "Jules Schwartz",
+  "Jürg Gutknecht",
+  "Kateryna Yushchenko",
+  "Kathleen Booth",
+  "Kees Koster",
+  "Ken Knowlton",
+  "Kenneth E. Iverson",
+  "Klaus Samelson",
+  "Lambert Meertens",
+  "Lars Bak",
+  "Lennart Augustsson",
+  "Luca Cardelli",
+  "Mads Tofte",
+  "Manfred von Thun",
+  "Mark Overmars",
+  "Mark S. Miller",
+  "Martin Richards",
+  "Matthew Flatt",
+  "Matthias Felleisen",
+  "Max Mathews",
+  "Mike Woodger",
+  "Miller Puckette",
+  "Mitchel Resnick",
+  "Ola Bini",
+  "Ole-Johan Dahl",
+  "Pat Hanrahan",
+  "Paul Graham",
+  "Paul Hudak",
+  "Per Brinch Hansen",
+  "Peter J. Landin",
+  "Peter J. Weinberger",
+  "Peter Landin",
+  "Philip Wadler",
+  "Raymond Boyce",
+  "Richard C. Holt",
+  "Richard H. Lathwell",
+  "Robert Bernecky",
+  "Robert Fourer",
+  "Robert Gentleman",
+  "Robert Kowalski",
+  "Roger Hui",
+  "Ross Ihaka",
+  "Slava Pestov",
+  "Sophie Wilson",
+  "Stefan Karpinski",
+  "Stephen R. Bourne",
+  "Steve Omohundro",
+  "Steven Pemberton",
+  "Ted Kaehler",
+  "Terry A. Davis",
+  "Thomas E. Kurtz",
+  "Tom Duff",
+  "Tony Brooker",
+  "Tony Hoare",
+  "Urban Müller",
+  "Victor Yngve",
+  "Viral B. Shah",
+  "Wally Feurzeig",
+  "Walter Bright",
+  "Wayne Ratliff",
+  "William Wulf",
+  "Wouter van Oortmerssen",
+  "Zeev Suraski",
+  "Zoltán Somogyi",
+  "Ørjan Johansen"
+ ],
+ "proposed": {
+  "Adin Falkoff": "Falkoff",
+  "Adriaan van Wijngaarden": "Wijngaarden",
+  "Alan Perlis": "Perlis",
+  "Alick Glennie": "Glennie",
+  "Allen Newell": "Newell",
+  "Andreas Rumpf": "Rumpf",
+  "Andrei Alexandrescu": "Alexandrescu",
+  "Andrey Yershov": "Yershov",
+  "Anthony C. Hearn": "Hearn",
+  "Arthur Whitney": "Whitney",
+  "Barry J. Mailloux": "Mailloux",
+  "Benoît Minisini": "Minisini",
+  "Calvin Mooers": "Mooers",
+  "Casey Reas": "Reas",
+  "Chris Pressey": "Pressey",
+  "Cleve Moler": "Moler",
+  "Conor McBride": "McBride",
+  "Cornelis H. A. Koster": "Koster",
+  "Dan Ingalls": "Ingalls",
+  "Daniel G. Bobrow": "Bobrow",
+  "David J. Farber": "Farber",
+  "David Luckham": "Luckham",
+  "Dines Bjørner": "Bjørner",
+  "Don Syme": "Syme",
+  "Donald Chamberlin": "Chamberlin",
+  "Emina Torlak": "Torlak",
+  "Erik Meijer": "Meijer",
+  "Evan Czaplicki": "Czaplicki",
+  "Gary Kildall": "Kildall",
+  "Gerard J. Holzmann": "Holzmann",
+  "Gilad Bracha": "Bracha",
+  "Gregor Kiczales": "Kiczales",
+  "Guy L. Steele Jr.": "Steele",
+  "Gérard Huet": "Huet",
+  "J. Halcombe Laning": "Laning",
+  "James Cordy": "Cordy",
+  "Jean E. Sammet": "Sammet",
+  "John Mauchly": "Mauchly",
+  "Joseph Weizenbaum": "Weizenbaum",
+  "José Valim": "Valim",
+  "Jürg Gutknecht": "Gutknecht",
+  "Kenneth E. Iverson": "Iverson",
+  "Lambert Meertens": "Meertens",
+  "Mads Tofte": "Tofte",
+  "Matthew Flatt": "Flatt",
+  "Miller Puckette": "Puckette",
+  "Peter J. Landin": "Landin",
+  "Peter Landin": "Landin",
+  "Philip Wadler": "Wadler",
+  "Robert Fourer": "Fourer",
+  "Robert Kowalski": "Kowalski",
+  "Roger Hui": "Hui",
+  "Ross Ihaka": "Ihaka",
+  "Slava Pestov": "Pestov",
+  "Stefan Karpinski": "Karpinski",
+  "Ted Kaehler": "Kaehler",
+  "Thomas E. Kurtz": "Kurtz",
+  "Tony Brooker": "Brooker",
+  "Victor Yngve": "Yngve",
+  "Wally Feurzeig": "Feurzeig",
+  "Wayne Ratliff": "Ratliff",
+  "Zeev Suraski": "Suraski",
+  "Zoltán Somogyi": "Somogyi"
+ },
+ "verdicts": {
+  "Adin Falkoff\tFalkoff": [
+   "yes",
+   "Falkoff is uniquely the APL co-designer."
+  ],
+  "Adriaan van Wijngaarden\tWijngaarden": [
+   "yes",
+   "Van Wijngaarden's name used bare for Algol 68 designer."
+  ],
+  "Alan Perlis\tPerlis": [
+   "no",
+   "Perlis is a Malaysian state."
+  ],
+  "Alick Glennie\tGlennie": [
+   "no",
+   "Evelyn Glennie is better known."
+  ],
+  "Allen Newell\tNewell": [
+   "no",
+   "Gabe Newell and others share it."
+  ],
+  "Andreas Rumpf\tRumpf": [
+   "no",
+   "German word and surname; Nim creator known as Araq."
+  ],
+  "Andrei Alexandrescu\tAlexandrescu": [
+   "yes",
+   "Uniquely identifies the D/Modern C++ Design author."
+  ],
+  "Andrey Yershov\tYershov": [
+   "yes",
+   "Transliteration of Ershov, unambiguous in computing."
+  ],
+  "Anthony C. Hearn\tHearn": [
+   "no",
+   "Hearn is shared by many notable people."
+  ],
+  "Arthur Whitney\tWhitney": [
+   "no",
+   "Whitney is a very common name, e.g. Eli Whitney."
+  ],
+  "Barry J. Mailloux\tMailloux": [
+   "yes",
+   "Mailloux is uniquely tied to Algol 68."
+  ],
+  "Benoît Minisini\tMinisini": [
+   "yes",
+   "Minisini is uniquely the Gambas creator."
+  ],
+  "Calvin Mooers\tMooers": [
+   "yes",
+   "Mooers is known for TRAC in computing."
+  ],
+  "Casey Reas\tReas": [
+   "no",
+   "Processing has co-creator Ben Fry too; Reas ambiguous."
+  ],
+  "Chris Pressey\tPressey": [
+   "yes",
+   "Pressey is rare, known for esolangs."
+  ],
+  "Cleve Moler\tMoler": [
+   "yes",
+   "Moler is uniquely the MATLAB creator."
+  ],
+  "Conor McBride\tMcBride": [
+   "no",
+   "McBride is a common surname with many notable bearers."
+  ],
+  "Dan Ingalls\tIngalls": [
+   "yes",
+   "Ingalls is known as the Smalltalk implementer."
+  ],
+  "Daniel G. Bobrow\tBobrow": [
+   "no",
+   "Several Bobrows; Daniel Bobrow not unique."
+  ],
+  "David J. Farber\tFarber": [
+   "no",
+   "Farber surname shared by many notable people."
+  ],
+  "David Luckham\tLuckham": [
+   "yes",
+   "Luckham uniquely identifies the Stanford Pascal/Anna designer."
+  ],
+  "Dines Bjørner\tBjørner": [
+   "yes",
+   "Bjørner is known as the VDM designer."
+  ],
+  "Don Syme\tSyme": [
+   "yes",
+   "Syme is known as the F# designer."
+  ],
+  "Donald Chamberlin\tChamberlin": [
+   "yes",
+   "Chamberlin is known as SQL co-designer."
+  ],
+  "Emina Torlak\tTorlak": [
+   "yes",
+   "Torlak is uniquely the Rosette designer."
+  ],
+  "Erik Meijer\tMeijer": [
+   "no",
+   "Meijer is a supermarket chain and common surname."
+  ],
+  "Evan Czaplicki\tCzaplicki": [
+   "yes",
+   "Czaplicki uniquely identifies the Elm creator."
+  ],
+  "Gary Kildall\tKildall": [
+   "yes",
+   "Kildall is uniquely Gary Kildall."
+  ],
+  "Gerard J. Holzmann\tHolzmann": [
+   "yes",
+   "Holzmann is known for Promela/SPIN."
+  ],
+  "Gilad Bracha\tBracha": [
+   "yes",
+   "Bracha is uniquely the Newspeak designer."
+  ],
+  "Gregor Kiczales\tKiczales": [
+   "yes",
+   "Kiczales is uniquely the AspectJ/CLOS MOP figure."
+  ],
+  "Guy L. Steele Jr.\tSteele": [
+   "yes",
+   "Steele is commonly used for the Scheme/Common Lisp designer."
+  ],
+  "Gérard Huet\tHuet": [
+   "no",
+   "Huet is a common name with other bearers."
+  ],
+  "J. Halcombe Laning\tLaning": [
+   "yes",
+   "Laning is known for the Laning and Zierler system."
+  ],
+  "James Cordy\tCordy": [
+   "no",
+   "Cordy is a common word and name."
+  ],
+  "Jean E. Sammet\tSammet": [
+   "yes",
+   "Sammet is uniquely Jean Sammet."
+  ],
+  "John Mauchly\tMauchly": [
+   "yes",
+   "Mauchly redirects to John Mauchly."
+  ],
+  "Joseph Weizenbaum\tWeizenbaum": [
+   "yes",
+   "Weizenbaum is uniquely the ELIZA creator."
+  ],
+  "José Valim\tValim": [
+   "yes",
+   "Valim is uniquely the Elixir creator."
+  ],
+  "Jürg Gutknecht\tGutknecht": [
+   "yes",
+   "Gutknecht is known as the Oberon co-designer."
+  ],
+  "Kenneth E. Iverson\tIverson": [
+   "yes",
+   "Iverson is known as the APL inventor."
+  ],
+  "Lambert Meertens\tMeertens": [
+   "yes",
+   "Meertens is uniquely the ABC language designer."
+  ],
+  "Mads Tofte\tTofte": [
+   "yes",
+   "Tofte is known as a Standard ML designer."
+  ],
+  "Matthew Flatt\tFlatt": [
+   "no",
+   "Flatt is a common surname, e.g. Lester Flatt."
+  ],
+  "Miller Puckette\tPuckette": [
+   "yes",
+   "Puckette is uniquely the Max/Pd creator."
+  ],
+  "Philip Wadler\tWadler": [
+   "yes",
+   "Wadler is uniquely the Haskell/Featherweight Java figure."
+  ],
+  "Robert Fourer\tFourer": [
+   "yes",
+   "Fourer is uniquely the AMPL designer."
+  ],
+  "Robert Kowalski\tKowalski": [
+   "no",
+   "Kowalski is a very common name and character."
+  ],
+  "Roger Hui\tHui": [
+   "no",
+   "Hui is a common surname and ethnic group."
+  ],
+  "Ross Ihaka\tIhaka": [
+   "yes",
+   "Ihaka is known as the R co-creator."
+  ],
+  "Slava Pestov\tPestov": [
+   "yes",
+   "Pestov is uniquely the Factor creator."
+  ],
+  "Stefan Karpinski\tKarpinski": [
+   "no",
+   "Karpinski is a shared common surname."
+  ],
+  "Ted Kaehler\tKaehler": [
+   "yes",
+   "Kaehler is known as the Smalltalk team member."
+  ],
+  "Thomas E. Kurtz\tKurtz": [
+   "no",
+   "Kurtz is Conrad's Colonel Kurtz and a common name."
+  ],
+  "Tony Brooker\tBrooker": [
+   "no",
+   "Brooker is a common surname."
+  ],
+  "Victor Yngve\tYngve": [
+   "yes",
+   "Yngve is uniquely the COMIT designer."
+  ],
+  "Wally Feurzeig\tFeurzeig": [
+   "yes",
+   "Feurzeig is uniquely the Logo co-creator."
+  ],
+  "Wayne Ratliff\tRatliff": [
+   "no",
+   "Ratliff is a common surname."
+  ],
+  "Zeev Suraski\tSuraski": [
+   "yes",
+   "Suraski is uniquely the PHP co-creator."
+  ],
+  "Zoltán Somogyi\tSomogyi": [
+   "no",
+   "Somogyi is a common Hungarian surname and county."
+  ]
+ }
+}

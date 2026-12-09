@@ -1,0 +1,88 @@
+{
+ "asked": [
+  "Baum–Welch algorithm",
+  "Count Number of Ways to Cover a Distance",
+  "Damerau–Levenshtein distance",
+  "Floyd–Warshall",
+  "Friends Pairing Problem",
+  "Gold Mine Problem",
+  "Held–Karp",
+  "Knuth–Plass line breaking algorithm",
+  "Longest Alternating Subsequence",
+  "Maximum Size Square Sub-matrix with All 1s",
+  "Maximum Sum Rectangle in a 2D Matrix",
+  "Minimum Cost Path",
+  "Minimum Insertions to Form a Palindrome",
+  "Minimum Number of Jumps to Reach End",
+  "Multiple sequence alignment",
+  "Myers–Miller algorithm",
+  "Needleman–Wunsch",
+  "RNA secondary structure prediction",
+  "Ruzzo–Tompa algorithm",
+  "Seam carving",
+  "Shortest path in a DAG",
+  "Smith–Waterman",
+  "assembly-line scheduling",
+  "bitonic tour",
+  "bounded knapsack problem",
+  "box stacking problem",
+  "coin change",
+  "egg dropping problem",
+  "forward–backward algorithm",
+  "integer partition",
+  "linear partition problem",
+  "longest bitonic subsequence",
+  "longest common substring",
+  "longest palindromic subsequence",
+  "longest palindromic substring",
+  "longest repeating subsequence",
+  "maximum sum increasing subsequence",
+  "optimal polygon triangulation",
+  "optimal string alignment",
+  "palindrome partitioning",
+  "regex matching",
+  "segmented least squares",
+  "sequence alignment",
+  "subset sum",
+  "tree edit distance",
+  "unbounded knapsack",
+  "weighted interval scheduling",
+  "wildcard matching",
+  "word break",
+  "word wrap problem"
+ ],
+ "proposed": {
+  "Baum–Welch algorithm": "Baum",
+  "Damerau–Levenshtein distance": "Damerau",
+  "Held–Karp": "Held",
+  "Knuth–Plass line breaking algorithm": "Plass",
+  "Needleman–Wunsch": "Needleman",
+  "Ruzzo–Tompa algorithm": "Ruzzo"
+ },
+ "verdicts": {
+  "Baum–Welch algorithm\tBaum": [
+   "no",
+   "Baum is a surname/article of other things; Baum-Welch needs both names"
+  ],
+  "Damerau–Levenshtein distance\tDamerau": [
+   "no",
+   "Damerau alone is a person; ambiguous with Levenshtein distance, which is a sibling"
+  ],
+  "Held–Karp\tHeld": [
+   "no",
+   "Held is a disambiguation; ambiguous surname, not used alone for the algorithm"
+  ],
+  "Knuth–Plass line breaking algorithm\tPlass": [
+   "no",
+   "Plass alone is rarely used; surname, not the algorithm's common short name"
+  ],
+  "Needleman–Wunsch\tNeedleman": [
+   "no",
+   "Needleman alone redirects to Needlework; a person, not the algorithm"
+  ],
+  "Ruzzo–Tompa algorithm\tRuzzo": [
+   "no",
+   "Ruzzo is a person with many works; no article, not a usual short form"
+  ]
+ }
+}

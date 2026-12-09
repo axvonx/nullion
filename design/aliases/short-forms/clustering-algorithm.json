@@ -1,0 +1,55 @@
+{
+ "asked": [
+  "Brown clustering",
+  "Chinese whispering",
+  "Consensus clustering",
+  "Correlation clustering",
+  "Elkan's k-means",
+  "G-means",
+  "HCS clustering",
+  "Hybrid Kohonen self-organizing map",
+  "Jarvis-Patrick clustering",
+  "Jenks natural breaks",
+  "Nearest-neighbor chain algorithm",
+  "Normalized cut",
+  "Suffix tree clustering",
+  "Web-scale k-means clustering",
+  "X-means",
+  "bisecting k-means",
+  "cluster-weighted modeling",
+  "complete-linkage clustering",
+  "density peaks clustering",
+  "farthest-first traversal",
+  "feature agglomeration",
+  "growing neural gas",
+  "k q-flats",
+  "k-means++",
+  "k-medians",
+  "k-modes",
+  "k-prototypes",
+  "kernel k-means",
+  "latent class analysis",
+  "mean shift",
+  "mini-batch k-means",
+  "neighbor joining",
+  "neural gas",
+  "possibilistic c-means",
+  "quantum clustering",
+  "single-linkage clustering",
+  "spherical k-means"
+ ],
+ "proposed": {
+  "Elkan's k-means": "Elkan",
+  "Jenks natural breaks": "Jenks"
+ },
+ "verdicts": {
+  "Elkan's k-means\tElkan": [
+   "no",
+   "Elkan is a person's name; people wouldn't type it alone for k-means variant."
+  ],
+  "Jenks natural breaks\tJenks": [
+   "no",
+   "Jenks is a surname/disambiguation; bare form ambiguous, though 'Jenks' alone sometimes used for the method."
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "asked": [
+  ".NET Persistence API",
+  "Apache Empire-db",
+  "Apache OJB",
+  "Base One Foundation Component Library",
+  "Batoo JPA",
+  "Bookshelf.js",
+  "Castle ActiveRecord",
+  "Core Data",
+  "DBIx::Class",
+  "Django ORM",
+  "Enterprise Objects Framework",
+  "Entity Framework",
+  "Java Persistence API",
+  "Java Persistence API (JPA)",
+  "Objection.js",
+  "TopLink for Smalltalk",
+  "Yii ActiveRecord",
+  "go-firestorm",
+  "go-pg",
+  "go-queryset",
+  "upper/db"
+ ],
+ "proposed": {
+  "Batoo JPA": "Batoo",
+  "Bookshelf.js": "Bookshelf",
+  "Objection.js": "Objection"
+ },
+ "verdicts": {
+  "Batoo JPA\tBatoo": [
+   "no",
+   "Batoo alone is obscure; the Wikipedia article 'Batoo' is unclear and not commonly used as the ORM's name."
+  ],
+  "Objection.js\tObjection": [
+   "no",
+   "Common English word with a disambiguation page; players wouldn't type it for this ORM."
+  ]
+ }
+}

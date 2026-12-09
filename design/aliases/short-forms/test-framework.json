@@ -1,0 +1,98 @@
+{
+ "asked": [
+  "ABAP Unit",
+  "AC-MiniTest",
+  "AdaTEST 95",
+  "Apache-Test",
+  "BDD-for-C",
+  "Boost.Test",
+  "Buster.JS",
+  "Canoo WebTest",
+  "DbUnit.NET",
+  "Enhance JS",
+  "Enhance PHP",
+  "GCC testsuite",
+  "GLib Testing",
+  "Go testing",
+  "HUnit-Plus",
+  "JSTest.NET",
+  "JavaTest harness",
+  "LabVIEW Unit Test Framework",
+  "Linux Desktop Testing Project (LDTP)",
+  "MATLAB xUnit Test Framework",
+  "Microsoft Unit Testing Framework for C++",
+  "Nette Tester",
+  "ObjexxFTK UnitTest",
+  "Parasoft C/C++test",
+  "QA Systems Cantata",
+  "RK Test",
+  "SRFI-64",
+  "Symbian OS Unit",
+  "TEST.easy",
+  "Test::Able",
+  "Test::Class",
+  "Test::Class::Moose",
+  "Test::Harness",
+  "Test::More",
+  "Test::Simple",
+  "Test::Unit",
+  "Test::Unit::Lite",
+  "Testy.Ts",
+  "Twisted Trial",
+  "Unit-test.el",
+  "Unit.js",
+  "VI Tester",
+  "VectorCAST/Ada",
+  "VectorCAST/C++",
+  "Visual Studio Unit Testing Framework",
+  "assert.sh",
+  "bash_unit",
+  "clojure.test",
+  "cobol-unit-test",
+  "cpptest-lite",
+  "elk-test",
+  "fast-check",
+  "illumos ctests",
+  "lisp-unit",
+  "lua-TestMore",
+  "matlab.unittest",
+  "polysemy-test",
+  "rspec-puppet",
+  "ruby-plsql-spec",
+  "screw-unit",
+  "tasty-bdd",
+  "test.check",
+  "test_run",
+  "unit.hpp"
+ ],
+ "proposed": {
+  "AdaTEST 95": "AdaTEST",
+  "Buster.JS": "Buster",
+  "JavaTest harness": "JavaTest",
+  "Test::Able": "Able",
+  "Twisted Trial": "Trial",
+  "screw-unit": "Screw"
+ },
+ "verdicts": {
+  "AdaTEST 95\tAdaTEST": [
+   "yes",
+   "AdaTEST is the product name; the version number 95 is dropped, and nothing else uses it."
+  ],
+  "Buster.JS\tBuster": [
+   "yes",
+   "Buster is commonly used for Buster.JS in testing context, though a common word."
+  ],
+  "JavaTest harness\tJavaTest": [
+   "no",
+   "JavaTest alone is ambiguous with JUnit-style Java tests; harness is the distinguishing part."
+  ],
+  "Test::Able\tAble": [
+   "no",
+   "Able is a common word, not used for Test::Able."
+  ],
+  "Twisted Trial\tTrial": [
+   "yes",
+   "Trial is the common name for Twisted's test framework among Python developers."
+  ]
+ }
+}

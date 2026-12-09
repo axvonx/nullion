@@ -1,0 +1,94 @@
+{
+ "asked": [
+  "Bruun's algorithm",
+  "Danielson-Lanczos algorithm",
+  "Duhamel-Hollmann algorithm",
+  "FFTW codelets",
+  "Gentleman-Sande FFT",
+  "Glassman FFT",
+  "Good-Thomas algorithm",
+  "Good-Thomas index map",
+  "Hexagonal fast Fourier transform",
+  "Johnson-Burrus FFT",
+  "Kolba-Parks FFT",
+  "Korn-Lambiotte FFT",
+  "Nussbaumer's transform",
+  "Nussbaumer-Quandalle polynomial transform",
+  "Pollard's finite-field FFT",
+  "Rader-Brenner algorithm",
+  "Radix-3",
+  "Schönhage-Strassen",
+  "Schönhage-Strassen transform",
+  "Singleton FFT",
+  "Sorensen real-valued FFT",
+  "Split-radix",
+  "Temperton FFT",
+  "cache-oblivious FFT",
+  "chirp transform algorithm",
+  "conjugate-pair split-radix FFT",
+  "cyclotomic fast Fourier transform",
+  "decimation-in-frequency FFT",
+  "decimation-in-time FFT",
+  "mixed-radix FFT",
+  "modified split-radix FFT",
+  "pruned FFT",
+  "radix-16 FFT",
+  "radix-2^2 FFT",
+  "radix-3 FFT",
+  "radix-4 FFT",
+  "radix-4 Stockham FFT",
+  "radix-5 FFT",
+  "radix-7 FFT",
+  "radix-8 FFT",
+  "real-FFT packing trick",
+  "six-step FFT",
+  "split-radix FFT",
+  "vector-radix FFT"
+ ],
+ "proposed": {
+  "Bruun's algorithm": "Bruun",
+  "Danielson-Lanczos algorithm": "Danielson",
+  "Duhamel-Hollmann algorithm": "Hollmann",
+  "Gentleman-Sande FFT": "Sande",
+  "Glassman FFT": "Glassman",
+  "Kolba-Parks FFT": "Kolba",
+  "Korn-Lambiotte FFT": "Lambiotte",
+  "Nussbaumer-Quandalle polynomial transform": "Quandalle",
+  "Singleton FFT": "Singleton",
+  "Temperton FFT": "Temperton"
+ },
+ "verdicts": {
+  "Duhamel-Hollmann algorithm\tHollmann": [
+   "no",
+   "Hollmann is an ambiguous surname; Duhamel alone is the usual name."
+  ],
+  "Gentleman-Sande FFT\tSande": [
+   "no",
+   "Sande is ambiguous and could mean Gentleman or Sande; Gentleman-Sande is the usual name."
+  ],
+  "Glassman FFT\tGlassman": [
+   "no",
+   "Glassman is a surname with a Wikipedia article for a person, not the algorithm."
+  ],
+  "Kolba-Parks FFT\tKolba": [
+   "no",
+   "Kolba alone is obscure and redirects to an unrelated place; Kolba-Parks is the usual name."
+  ],
+  "Korn-Lambiotte FFT\tLambiotte": [
+   "no",
+   "Lambiotte alone is obscure; the algorithm is known as Korn-Lambiotte."
+  ],
+  "Nussbaumer-Quandalle polynomial transform\tQuandalle": [
+   "no",
+   "Quandalle alone is obscure and not used for the polynomial transform."
+  ],
+  "Singleton FFT\tSingleton": [
+   "no",
+   "Singleton is a common word and disambiguation page with many meanings, including the singleton pattern."
+  ],
+  "Temperton FFT\tTemperton": [
+   "no",
+   "Temperton redirects to musician Rod Temperton, a different well-known person."
+  ]
+ }
+}

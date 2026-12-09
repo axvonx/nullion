@@ -41,7 +41,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - unum type I (auto)
 - unum type II (auto)
 - PowerPC double-double (auto)
-- Turbo Pascal Real48 (auto)
+- Turbo Pascal Real48 | Real48 (auto)
 - FP24 | FP24 (ATI R300) | ATI FP24 (auto)
 - MIL-STD-1750A floating point | MIL-STD-1750A (auto)
 - CDC 6600 60-bit floating point | CDC 6600 floating point (auto)
@@ -76,7 +76,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - posit (auto)
 - FP8 (auto)
 - DLFloat (auto)
-- PMBus Linear-11 (auto)
+- PMBus Linear-11 | Linear-11 (auto)
 - FP6 | float6 (auto)
 - IEEE 754-2008 binary256 (auto)
 

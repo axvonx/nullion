@@ -104,7 +104,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - TI ASC | Texas Instruments ASC (auto)
 - NEC SX-2 | SX-2 (auto)
 - KSR1 | Kendall Square Research KSR1 (auto)
-- IBM 7030 Stretch (auto)
+- IBM 7030 Stretch | Stretch (auto)
 - Loki (auto)
 - CP-PACS (auto)
 - Cray EL90 (auto)

@@ -1,0 +1,115 @@
+{
+ "asked": [
+  "4BSD scheduler",
+  "Adaptive partition scheduler",
+  "Anticipatory scheduler",
+  "Anticipatory scheduling",
+  "BEAM scheduler",
+  "C-LOOK",
+  "C-SCAN",
+  "Coffman–Graham algorithm",
+  "Core scheduling",
+  "Credit Scheduler",
+  "Credit-based fair queuing",
+  "Cyclic executive",
+  "DRM scheduler",
+  "Deadline scheduler",
+  "Delay scheduling",
+  "Drift plus penalty",
+  "Expected delay scheduling",
+  "FQ-CoDel",
+  "FQ-PIE",
+  "Fair queuing",
+  "Fixed-priority preemptive",
+  "Foreground-background",
+  "GMP scheduler",
+  "Generalized foreground-background",
+  "Generic Cell Rate Algorithm",
+  "Global EDF",
+  "Hilbert curve scheduling",
+  "Leaky bucket",
+  "Least Attained Service",
+  "Least connection scheduling",
+  "Low-latency queuing",
+  "Max-min fairness",
+  "N-Step-SCAN",
+  "Noop scheduler",
+  "O(1) scheduler",
+  "O(n) scheduler",
+  "Pfair scheduling",
+  "Pinwheel scheduling",
+  "Processor sharing",
+  "Proportional share scheduling",
+  "Proportional-fair scheduling",
+  "Round robin",
+  "SCHED_DEADLINE",
+  "SCHED_FIFO",
+  "SCHED_IDLE",
+  "SCHED_NORMAL",
+  "SCHED_RR",
+  "Time-driven priority",
+  "Tokio scheduler",
+  "Two-level scheduling",
+  "Virtual Clock",
+  "Windows NT processor scheduling",
+  "Work stealing",
+  "scx_bpfland",
+  "scx_cake",
+  "scx_central",
+  "scx_chaos",
+  "scx_cosmos",
+  "scx_cpu0",
+  "scx_flatcg",
+  "scx_layered",
+  "scx_mitosis",
+  "scx_p2dq",
+  "scx_pair",
+  "scx_pandemonium",
+  "scx_qmap",
+  "scx_rusty",
+  "scx_sdt",
+  "scx_simple",
+  "scx_userland"
+ ],
+ "proposed": {
+  "Noop scheduler": "Noop",
+  "Pfair scheduling": "Pfair",
+  "Tokio scheduler": "Tokio",
+  "scx_bpfland": "bpfland",
+  "scx_flatcg": "flatcg",
+  "scx_p2dq": "p2dq",
+  "scx_pandemonium": "pandemonium",
+  "scx_qmap": "qmap",
+  "scx_rusty": "rusty"
+ },
+ "verdicts": {
+  "Noop scheduler\tNoop": [
+   "no",
+   "Wikipedia 'Noop' is a different thing (no-op); ambiguous with instruction, not the scheduler."
+  ],
+  "Pfair scheduling\tPfair": [
+   "yes",
+   "Pfair is the standard short name for proportionate fair scheduling."
+  ],
+  "Tokio scheduler\tTokio": [
+   "no",
+   "Tokio is a Rust async runtime; bare name isn't a scheduling algorithm and is ambiguous."
+  ],
+  "scx_bpfland\tbpfland": [
+   "yes",
+   "bpfland is the commonly used name for the scx_bpfland scheduler."
+  ],
+  "scx_flatcg\tflatcg": [
+   "yes",
+   "flatcg is the usual short name for scx_flatcg, unique among schedulers."
+  ],
+  "scx_p2dq\tp2dq": [
+   "yes",
+   "p2dq is the sched-ext name for scx_p2dq, unambiguous."
+  ],
+  "scx_qmap\tqmap": [
+   "yes",
+   "qmap is the sched-ext name for scx_qmap, an example scheduler."
+  ]
+ }
+}

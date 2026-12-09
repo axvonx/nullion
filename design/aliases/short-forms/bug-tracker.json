@@ -1,0 +1,31 @@
+{
+ "asked": [
+  "Apache Bloodhound",
+  "Assembla Tickets",
+  "Azure DevOps Server",
+  "Bugs Everywhere",
+  "Endeavour Software Project Management",
+  "Faveo Helpdesk",
+  "Forgejo issues",
+  "Fossil ticket system",
+  "Gitee issues",
+  "Google Code Issues",
+  "Helix ALM",
+  "Jira Studio",
+  "SourceForge trackers",
+  "Sun Bug Database",
+  "TrackerSuite.Net",
+  "Zoho BugTracker",
+  "git-bug",
+  "todo.sr.ht"
+ ],
+ "proposed": {
+  "TrackerSuite.Net": "TrackerSuite"
+ },
+ "verdicts": {
+  "TrackerSuite.Net\tTrackerSuite": [
+   "no",
+   "Obscure product; dropping '.Net' is not an established usage and the evidence is unclear."
+  ]
+ }
+}

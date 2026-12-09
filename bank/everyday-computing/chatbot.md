@@ -44,7 +44,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - CarynAI (auto)
 - Chai (auto)
 - Google Now (auto)
-- My Friend Cayla (auto)
+- My Friend Cayla | Cayla (auto)
 - Qwen (auto)
 - True Knowledge (auto)
 - M (auto)
@@ -87,7 +87,7 @@ id: chatbot · domain: everyday-computing · status: approved
 
 ## Heisenbug
 - PARRY (auto)
-- Eugene Goostman (auto)
+- Eugene Goostman | Goostman (auto)
 - MegaHAL (auto)
 - Sparrow | Sparrow (chatbot) (auto)
 - Genial Understander System (auto)
@@ -123,7 +123,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Celia (auto)
 - Charlix (auto)
 - Infobot (auto)
-- Jeeney AI (auto)
+- Jeeney AI | Jeeney (auto)
 - Lenny (auto)
 - Mistral Vibe (auto)
 - Muse Spark (auto)

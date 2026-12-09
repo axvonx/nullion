@@ -1,0 +1,165 @@
+{
+ "asked": [
+  "Adaptive Simpson's method",
+  "Chebyshev quadrature",
+  "Chebyshev–Radau quadrature",
+  "Clenshaw-Curtis",
+  "Faure sequence",
+  "Fejér quadrature",
+  "Fejér's second rule",
+  "Fibonacci lattice rule",
+  "Filon–Clenshaw–Curtis quadrature",
+  "Gaussian quadrature",
+  "Gauss–Chebyshev quadrature",
+  "Gauss–Chebyshev quadrature of the second kind",
+  "Gauss–Gegenbauer quadrature",
+  "Gauss–Hermite quadrature",
+  "Gauss–Jacobi quadrature",
+  "Gauss–Kronrod",
+  "Gauss–Laguerre quadrature",
+  "Gauss–Legendre quadrature",
+  "Gauss–Lobatto quadrature",
+  "Gauss–Patterson rules",
+  "Gauss–Radau quadrature",
+  "Genz–Keister rule",
+  "Genz–Malik rule",
+  "Gregory's formula",
+  "Grundmann–Möller rules",
+  "Halton sequence",
+  "Hammersley point set",
+  "Hammer–Marlowe rules",
+  "Hammer–Stroud rules",
+  "Kronecker sequence",
+  "Lebedev quadrature",
+  "Lyness–Jespersen rules",
+  "Newton–Cotes formulas",
+  "Niederreiter sequence",
+  "Niederreiter–Xing sequence",
+  "Ooura Fourier integral quadrature",
+  "Patterson quadrature",
+  "Richardson-extrapolated Simpson rule",
+  "Richardson-extrapolated trapezoid rule",
+  "Romberg's method",
+  "Simpson's 3/8 rule",
+  "Smolyak sparse grid",
+  "Sobol' sequence",
+  "Strang–Fix rules",
+  "Stroud conical product rule",
+  "Stroud cube rules",
+  "Wandzura–Xiao rules",
+  "Witherden–Vincent rules",
+  "Woolhouse's Formulas",
+  "Xiao–Gimbutas rules",
+  "exp–sinh quadrature",
+  "rank-1 lattice rule",
+  "sinc quadrature",
+  "sinh–sinh quadrature",
+  "sparse-grid quadrature",
+  "tanh–sinh quadrature",
+  "tensor-product Clenshaw–Curtis rule",
+  "tensor-product Gauss rule",
+  "van den Bos quadrature"
+ ],
+ "proposed": {
+  "Faure sequence": "Faure",
+  "Gauss–Kronrod": "Kronrod",
+  "Gauss–Patterson rules": "Patterson",
+  "Genz–Keister rule": "Keister",
+  "Genz–Malik rule": "Malik",
+  "Grundmann–Möller rules": "Grundmann",
+  "Halton sequence": "Halton",
+  "Hammersley point set": "Hammersley",
+  "Lebedev quadrature": "Lebedev",
+  "Lyness–Jespersen rules": "Jespersen",
+  "Newton–Cotes formulas": "Cotes",
+  "Ooura Fourier integral quadrature": "Ooura",
+  "Patterson quadrature": "Patterson",
+  "Romberg's method": "Romberg",
+  "Smolyak sparse grid": "Smolyak",
+  "Sobol' sequence": "Sobol",
+  "Wandzura–Xiao rules": "Wandzura",
+  "Witherden–Vincent rules": "Witherden",
+  "Woolhouse's Formulas": "Woolhouse",
+  "exp–sinh quadrature": "exp–sinh",
+  "sinh–sinh quadrature": "sinh–sinh",
+  "tanh–sinh quadrature": "tanh–sinh"
+ },
+ "verdicts": {
+  "Faure sequence\tFaure": [
+   "no",
+   "Faure is a common surname/composer; ambiguous, not typed for this prompt"
+  ],
+  "Gauss–Kronrod\tKronrod": [
+   "yes",
+   "Kronrod commonly used for Gauss–Kronrod quadrature; Kronrod rule is standard"
+  ],
+  "Genz–Keister rule\tKeister": [
+   "no",
+   "Keister alone is ambiguous and rarely used for Genz–Keister"
+  ],
+  "Genz–Malik rule\tMalik": [
+   "no",
+   "Malik is a common name; Genz–Malik needs Genz"
+  ],
+  "Grundmann–Möller rules\tGrundmann": [
+   "no",
+   "Grundmann alone is a surname; rule is Grundmann–Möller"
+  ],
+  "Halton sequence\tHalton": [
+   "yes",
+   "Halton alone commonly means Halton sequence in numerical computing"
+  ],
+  "Hammersley point set\tHammersley": [
+   "yes",
+   "Hammersley alone commonly refers to Hammersley point set/sequence"
+  ],
+  "Lebedev quadrature\tLebedev": [
+   "yes",
+   "Lebedev alone is commonly used for Lebedev quadrature grids in chemistry"
+  ],
+  "Lyness–Jespersen rules\tJespersen": [
+   "no",
+   "Jespersen is a linguist surname; Lyness–Jespersen rarely shortened"
+  ],
+  "Newton–Cotes formulas\tCotes": [
+   "no",
+   "Cotes alone is ambiguous; Newton–Cotes is the name"
+  ],
+  "Ooura Fourier integral quadrature\tOoura": [
+   "yes",
+   "Ooura alone is used for Ooura's Fourier integral quadrature package"
+  ],
+  "Smolyak sparse grid\tSmolyak": [
+   "yes",
+   "Smolyak alone commonly denotes Smolyak sparse grid quadrature"
+  ],
+  "Sobol' sequence\tSobol": [
+   "yes",
+   "Sobol alone standardly means the Sobol sequence"
+  ],
+  "Wandzura–Xiao rules\tWandzura": [
+   "no",
+   "Wandzura alone is half of a two-author rule name"
+  ],
+  "Witherden–Vincent rules\tWitherden": [
+   "no",
+   "Witherden alone is a surname, half of a two-author name"
+  ],
+  "Woolhouse's Formulas\tWoolhouse": [
+   "no",
+   "Woolhouse alone is a surname; ambiguous with other things"
+  ],
+  "exp–sinh quadrature\texp–sinh": [
+   "no",
+   "exp–sinh is already the name; short form identical to answer's head, ambiguous with siblings"
+  ],
+  "sinh–sinh quadrature\tsinh–sinh": [
+   "no",
+   "sinh–sinh shares words with sibling quadratures; not a distinct short form"
+  ],
+  "tanh–sinh quadrature\ttanh–sinh": [
+   "yes",
+   "tanh–sinh is the common name for double-exponential quadrature"
+  ]
+ }
+}

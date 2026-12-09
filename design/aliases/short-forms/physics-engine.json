@@ -1,0 +1,33 @@
+{
+ "asked": [
+  "AGX Multiphysics",
+  "Ammo.js",
+  "Box2D Lite",
+  "Cannon.js",
+  "Chaos Cloth",
+  "Cyclone Physics",
+  "Digital Molecular Matter",
+  "Farseer Physics",
+  "Godot Physics",
+  "Havok Cloth",
+  "Ipion Virtual Physics",
+  "Jitter Physics",
+  "Matter.js",
+  "NVIDIA Flex",
+  "Newton Game Dynamics",
+  "OE-Cake!",
+  "Simulation Open Framework Architecture",
+  "Unity Physics",
+  "p2.js"
+ ],
+ "proposed": {
+  "Farseer Physics": "Farseer",
+  "p2.js": "p2"
+ },
+ "verdicts": {
+  "Farseer Physics\tFarseer": [
+   "yes",
+   "Farseer is commonly used for the Farseer Physics Engine (Box2D port); the disambiguation page doesn't contradict that."
+  ]
+ }
+}

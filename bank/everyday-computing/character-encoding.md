@@ -324,7 +324,7 @@ id: character-encoding · domain: everyday-computing · status: approved
 - Braille ASCII (auto)
 - Computer Braille Code (auto)
 - Xxencoding | XXencode (auto)
-- Wabun code (auto)
+- Wabun code | Wabun (auto)
 - VT100 encoding (auto)
 - Cork encoding | T1 encoding (auto)
 - JIS X 0211 (auto)

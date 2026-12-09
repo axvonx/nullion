@@ -33,7 +33,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Bitonic tour (auto)
 - Kirkpatrick's point location algorithm | Kirkpatrick (auto)
 - Newell's algorithm (auto)
-- Boustrophedon cell decomposition (auto)
+- Boustrophedon cell decomposition | Boustrophedon (auto)
 - Delaunay refinement (auto)
 - Greedy triangulation (auto)
 

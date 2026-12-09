@@ -1,0 +1,25 @@
+{
+ "asked": [
+  "Altair FlowTracer",
+  "Boost.Build",
+  "OpenMake Meister",
+  "cargo-make",
+  "mk-configure",
+  "netsurf-buildsystem",
+  "node-gyp"
+ ],
+ "proposed": {
+  "Altair FlowTracer": "FlowTracer",
+  "OpenMake Meister": "Meister"
+ },
+ "verdicts": {
+  "Altair FlowTracer\tFlowTracer": [
+   "no",
+   "Altair FlowTracer is a niche EDA workflow tool; players unlikely type bare FlowTracer, though it redirects."
+  ],
+  "OpenMake Meister\tMeister": [
+   "no",
+   "Meister is a common German word/title with its own article; ambiguous and not used for this tool."
+  ]
+ }
+}

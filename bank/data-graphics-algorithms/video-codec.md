@@ -102,7 +102,7 @@ id: video-codec · domain: data-graphics-algorithms · status: approved
 - RealVideo 2.0 | AV_CODEC_ID_RV20 (auto)
 - RealVideo 3.0 | AV_CODEC_ID_RV30 (auto)
 - RealVideo 4.0 | AV_CODEC_ID_RV40 (auto)
-- NewTek SpeedHQ | AV_CODEC_ID_SPEEDHQ (auto)
+- NewTek SpeedHQ | AV_CODEC_ID_SPEEDHQ | SpeedHQ (auto)
 - Sorenson Video 1 | AV_CODEC_ID_SVQ1 (auto)
 - TrueMotion 1 | AV_CODEC_ID_TRUEMOTION1 (auto)
 - TrueMotion 2 | AV_CODEC_ID_TRUEMOTION2 (auto)

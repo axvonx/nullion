@@ -1,0 +1,106 @@
+{
+ "asked": [
+  "ANTVR Cyclop",
+  "Acer Windows Mixed Reality Headset",
+  "AjnaLens AjnaXR",
+  "Alcatel Vision",
+  "Anduril EagleEye",
+  "Atari Jaguar VR",
+  "Atheer AiR",
+  "Avegant Glyph",
+  "Brilliant Labs Frame",
+  "Cy-Visor",
+  "DAQRI Smart Glasses",
+  "Dell Visor",
+  "Engo Eyewear",
+  "Eye-Trek",
+  "Fakespace Labs Wide5",
+  "Golden-i",
+  "Google Daydream View",
+  "HP Reverb",
+  "Half Dome",
+  "Huawei VR Glass",
+  "IIS VFX3D",
+  "Impression Pi",
+  "Intel Vaunt",
+  "Ivan Sutherland's head-mounted 3D display",
+  "LG 360 VR",
+  "Lenovo Explorer",
+  "Lenovo Mirage",
+  "Merge VR",
+  "Meta 1",
+  "Meta Company",
+  "Meta Orion",
+  "Meta smart glasses",
+  "NVIS nVisor SX",
+  "Nintendo Labo VR",
+  "North Focals",
+  "Osterhout Design Group R-7",
+  "Play For Dream",
+  "ProView 30",
+  "Project Haean",
+  "Project Iris",
+  "Q-Warrior",
+  "QWR VRone",
+  "Razer OSVR",
+  "Razer OSVR HDK",
+  "Samsung Galaxy Glasses",
+  "Samsung Galaxy XR",
+  "Samsung Gear VR",
+  "Sega VR",
+  "Steam Frame",
+  "Sulon Q",
+  "Takara Dynovisor",
+  "Telesphere Mask",
+  "The Sword of Damocles",
+  "VRgineers VRHero",
+  "VRgineers XTAL",
+  "Virtual Boy",
+  "Virtual Interface Environment Workstation",
+  "Virtual Research Flight Helmet",
+  "Vive Focus",
+  "Wearality Sky",
+  "Windows Mixed Reality",
+  "Woxter Neo VR100",
+  "Xiaomi Mi VR",
+  "Zeiss VR One",
+  "eMagin Z800 3DVisor",
+  "i-glasses",
+  "vivo Vision"
+ ],
+ "proposed": {
+  "Anduril EagleEye": "EagleEye",
+  "Intel Vaunt": "Vaunt",
+  "North Focals": "Focals",
+  "Project Haean": "Haean",
+  "Takara Dynovisor": "Dynovisor",
+  "Telesphere Mask": "Telesphere",
+  "The Sword of Damocles": "Damocles"
+ },
+ "verdicts": {
+  "Anduril EagleEye\tEagleEye": [
+   "no",
+   "EagleEye redirects to a satellite, a different well-known thing; ambiguous."
+  ],
+  "Intel Vaunt\tVaunt": [
+   "yes",
+   "Vaunt is used as the name of Intel's smart glasses; the Wikipedia redirect is just a common word."
+  ],
+  "North Focals\tFocals": [
+   "yes",
+   "Focals is the product name of North's smart glasses; no competing meaning."
+  ],
+  "Project Haean\tHaean": [
+   "no",
+   "Haean is a Wikipedia article for something else, a place in Korea."
+  ],
+  "Takara Dynovisor\tDynovisor": [
+   "yes",
+   "Dynovisor is the distinctive name of the Takara headset, with no other meaning."
+  ],
+  "Telesphere Mask\tTelesphere": [
+   "yes",
+   "Telesphere is the usual short name for the Telesphere Mask, though the Wikipedia article exists."
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "asked": [
+  "Bayer ordered dithering",
+  "CRT scanlines",
+  "Catmull-Rom",
+  "Chromatic aberration",
+  "Floyd-Steinberg",
+  "Frei–Chen operator",
+  "General mn-type image filter",
+  "Homomorphic filtering",
+  "Kirsch operator",
+  "Laplacian of Gaussian",
+  "Laplacian operator",
+  "Log-Gabor filter",
+  "Marr-Hildreth",
+  "Mean shift filtering",
+  "Optimum \"L\" filter",
+  "Oriented energy filters",
+  "Phase congruency",
+  "Phase stretch transform",
+  "Reinhard tone mapping",
+  "Richardson-Lucy deconvolution",
+  "Riemersma dithering",
+  "Savitzky-Golay filter",
+  "Scharr operator",
+  "anisotropic diffusion",
+  "black hat transform",
+  "blue noise dithering",
+  "difference of Gaussians",
+  "domain transform filter",
+  "gamma correction",
+  "geometric mean filter",
+  "gray world",
+  "low-pass filter",
+  "mean shift filter",
+  "morphological closing",
+  "morphological gradient",
+  "morphological opening",
+  "motion blur",
+  "nearest-neighbour",
+  "oil paint",
+  "top-hat transform",
+  "wavelet denoising"
+ ],
+ "proposed": {
+  "Reinhard tone mapping": "Reinhard",
+  "Riemersma dithering": "Riemersma",
+  "Savitzky-Golay filter": "Savitzky",
+  "Scharr operator": "Scharr"
+ },
+ "verdicts": {
+  "Reinhard tone mapping\tReinhard": [
+   "no",
+   "Reinhard is a surname page covering many people; ambiguous with other things."
+  ],
+  "Riemersma dithering\tRiemersma": [
+   "no",
+   "Surname alone is obscure; players wouldn't type it for dithering generally."
+  ],
+  "Savitzky-Golay filter\tSavitzky": [
+   "no",
+   "Surname redirects to a different thing (Savitsky); also half of a two-person name."
+  ]
+ }
+}

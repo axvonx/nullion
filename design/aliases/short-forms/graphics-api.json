@@ -1,0 +1,47 @@
+{
+ "asked": [
+  "Ab4d.SharpEngine",
+  "Borland Graphics Interface",
+  "C++ AMP",
+  "Canvas 2D API",
+  "Close to Metal",
+  "Core Animation",
+  "Core Image",
+  "Direct Rendering Infrastructure",
+  "DirectX Video Acceleration",
+  "HOOPS 3D Graphics System",
+  "IRIS GL",
+  "Java 2D",
+  "Java 3D",
+  "Managed DirectX",
+  "Matrox Simple Interface",
+  "Microsoft Talisman",
+  "Open Inventor",
+  "OpenGL Performer",
+  "Quartz 2D",
+  "QuickDraw 3D",
+  "QuickDraw GX",
+  "RenderMan Interface Specification",
+  "Rendition Verite",
+  "SDL_Renderer",
+  "SDL_gpu",
+  "Thor Vector Graphics",
+  "Three.js",
+  "Utah GLX",
+  "WPF 3D"
+ ],
+ "proposed": {
+  "Microsoft Talisman": "Talisman",
+  "OpenGL Performer": "Performer"
+ },
+ "verdicts": {
+  "Microsoft Talisman\tTalisman": [
+   "no",
+   "Common word, ambiguous with the board game Talisman and other things; not used alone for the API."
+  ],
+  "OpenGL Performer\tPerformer": [
+   "no",
+   "Common English word; Performer alone is not used for the API without OpenGL."
+  ]
+ }
+}

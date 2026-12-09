@@ -1,0 +1,77 @@
+{
+ "asked": [
+  "ANPA-1312",
+  "Akoma Ntoso",
+  "Aozora Bunko",
+  "Binary Application Markup Language",
+  "Biological Dynamics Markup Language",
+  "Business Intelligence Markup Language",
+  "C-HTML",
+  "Commodity Product Markup Language",
+  "Common Alerting Protocol",
+  "Common Compiler Feedback Format",
+  "Compact HTML",
+  "Compiled Wireless Markup Language",
+  "Confluence wiki markup",
+  "Doxygen markup",
+  "Edge Side Includes",
+  "Electronic Commerce Modeling Language",
+  "Hypertext Application Language",
+  "IBM Generalized Markup Language",
+  "IMS VDEX",
+  "IPTC 7901",
+  "ISO-TimeML",
+  "Information Presentation Facility",
+  "Internationalization Tag Set",
+  "JSPWiki markup",
+  "Jira Formatting Notation",
+  "Legal XML",
+  "MARIA XML",
+  "Maker Interchange Format",
+  "Office Open XML PresentationML",
+  "RDF/XML",
+  "RDoc markup",
+  "RIF-CS",
+  "Remote Telescope Markup Language",
+  "Ruby Document format",
+  "SCRIPT/VS",
+  "SED-ML",
+  "Simple Outline XML",
+  "Tiki wiki syntax",
+  "Time Management Markup Language",
+  "Trac wiki markup",
+  "Unified Office Format",
+  "Wakka markup",
+  "Wikidot markup",
+  "XHTML Basic",
+  "XML Events",
+  "XSL Formatting Objects",
+  "Zim wiki markup",
+  "enriched text"
+ ],
+ "proposed": {
+  "Aozora Bunko": "Aozora",
+  "IMS VDEX": "VDEX",
+  "MARIA XML": "MARIA",
+  "Office Open XML PresentationML": "PresentationML",
+  "Wakka markup": "Wakka"
+ },
+ "verdicts": {
+  "Aozora Bunko\tAozora": [
+   "no",
+   "Aozora is ambiguous; Aozora Bunko is the digital library, not a markup language, short form unclear."
+  ],
+  "IMS VDEX\tVDEX": [
+   "yes",
+   "VDEX is the common name for the IMS Vocabulary Definition Exchange spec."
+  ],
+  "MARIA XML\tMARIA": [
+   "yes",
+   "MARIA is the standard name for the MARIA XML language in this context."
+  ],
+  "Wakka markup\tWakka": [
+   "yes",
+   "Wakka is the common name for Wakka markup, used by WakkaWiki."
+  ]
+ }
+}

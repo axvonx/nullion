@@ -43,7 +43,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Compressor (auto)
 - Morris algorithm (auto)
 - Sapphire (auto)
-- Deutsch-Schorr-Waite algorithm (auto)
+- Deutsch-Schorr-Waite algorithm | Schorr-Waite (auto)
 - weighted reference counting (auto)
 - Bacon-Rajan cycle collection | Bacon-Rajan cycle collector (auto)
 - Appel collector (auto)

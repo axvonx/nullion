@@ -63,7 +63,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Man-in-the-Browser (auto)
 
 ## Race condition
-- DNS rebinding (auto)
+- DNS rebinding | Rebinding (auto)
 - prototype pollution | proto pollution | prototype pollution attack (auto)
 - HTTP request smuggling | request smuggling | HTTP smuggling (auto)
 - Padding oracle attack (auto)

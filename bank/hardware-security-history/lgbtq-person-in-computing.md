@@ -13,13 +13,13 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 ## Memory leak
 - Peter Thiel | Thiel | Peter Andreas Thiel (auto)
 - Sam Altman (auto)
-- Emily Gorcenski (auto)
+- Emily Gorcenski | Gorcenski (auto)
 
 ## Race condition
 - Sophie Wilson | Roger Wilson | Wilson (auto)
 - Zoe Quinn (auto)
 - Kate Starbird (auto)
-- Pamela Zave (auto)
+- Pamela Zave | Zave (auto)
 - Sarah Jamie Lewis (auto)
 - Edith Windsor (auto)
 - Peter Scott-Morgan (auto)
@@ -36,7 +36,7 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Tim Gill (auto)
 - Emma Haruka Iwao (auto)
 - Maddy Thorson (auto)
-- Maia Arson Crimew (auto)
+- Maia Arson Crimew | Crimew (auto)
 
 ## Bit Flip
 - Rebecca Heineman

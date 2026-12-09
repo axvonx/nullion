@@ -1,0 +1,49 @@
+{
+ "asked": [
+  "Bunch–Kaufman factorization",
+  "Bunch–Parlett factorization",
+  "CS decomposition",
+  "Funk SVD",
+  "Generalized Schur (QZ)",
+  "Hermite decomposition",
+  "Hessenberg reduction",
+  "Hessenberg-triangular reduction",
+  "Jordan normal form",
+  "LQ decomposition",
+  "LQ factorization",
+  "Lanczos bidiagonalization",
+  "Parlett–Reid factorization",
+  "Polynomial matrix spectral factorization",
+  "QL decomposition",
+  "QZ decomposition",
+  "RQ decomposition",
+  "RZ factorization",
+  "Rank decomposition",
+  "Semi-NMF",
+  "UTV decomposition",
+  "Weyr canonical form",
+  "convex NMF",
+  "hierarchical alternating least squares (HALS)",
+  "incomplete Cholesky factorization (IC)",
+  "incomplete LU factorization (ILU)",
+  "interpolative decomposition",
+  "modified Cholesky decomposition",
+  "orthogonal NMF",
+  "rank-revealing LU factorization",
+  "truncated SVD"
+ ],
+ "proposed": {
+  "Funk SVD": "Funk",
+  "Weyr canonical form": "Weyr"
+ },
+ "verdicts": {
+  "Funk SVD\tFunk": [
+   "no",
+   "Funk is a common word/surname; bare short form would not mean Funk SVD for players."
+  ],
+  "Weyr canonical form\tWeyr": [
+   "no",
+   "Weyr is a disambiguation page; also names Weyr brothers, ambiguous with other things."
+  ]
+ }
+}

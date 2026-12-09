@@ -109,7 +109,7 @@ id: profiler · domain: languages-tools · status: approved
 - Blackfire Profiler | Blackfire (auto)
 - klockstat (auto)
 - Intel PCM | Intel Performance Counter Monitor (auto)
-- AMD uProf (auto)
+- AMD uProf | uProf (auto)
 - Vampir (auto)
 - tprof (auto)
 - DHAT | Dynamic Heap Analysis Tool (auto)

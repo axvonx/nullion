@@ -88,7 +88,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - G2 | Socket G2 (auto)
 - sWRX8 | Socket sWRX8 (auto)
 - P | Socket P (auto)
-- Super Socket 7 | Socket Super 7 (auto)
+- Super Socket 7 | Socket Super 7 | Super 7 (auto)
 - Socket rPGA988B | rPGA988B (auto)
 - Socket SP4 | SP4 (auto)
 - Socket 463 | Socket 463/ Socket NexGen (auto)

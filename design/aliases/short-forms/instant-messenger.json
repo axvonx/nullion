@@ -1,0 +1,130 @@
+{
+ "asked": [
+  "BBM Enterprise",
+  "Baidu Hi",
+  "CGI:IRC",
+  "Cisco Jabber",
+  "Converse.js",
+  "Direct End to End Secure Chat Protocol",
+  "Facebook Slingshot",
+  "GNU Freetalk",
+  "Gadu-Gadu",
+  "Google Allo",
+  "Google Chat",
+  "Grove.io",
+  "Hall.com",
+  "Instagram Direct",
+  "KDE Telepathy",
+  "Messenger Kids",
+  "Microsoft Comic Chat",
+  "Microsoft Kaizala",
+  "Microsoft Lync",
+  "Microsoft Messaging",
+  "Microsoft V-Chat",
+  "Miranda NG",
+  "Monal IM",
+  "MySpace IM",
+  "Quassel IRC",
+  "RingCentral Glip",
+  "Rocket.Chat",
+  "SIP/SIMPLE",
+  "Salut à Toi",
+  "SimpleX Chat",
+  "Skype for Business",
+  "Soroush Plus",
+  "TOC protocol",
+  "TalkBox Voice Messenger",
+  "Thomson Reuters Messenger",
+  "Tlen.pl",
+  "VK Messenger",
+  "Vacuum-IM",
+  "Visual IRC",
+  "Windows Chat",
+  "Wireless Village",
+  "Xx messenger"
+ ],
+ "proposed": {
+  "Converse.js": "Converse",
+  "Facebook Slingshot": "Slingshot",
+  "GNU Freetalk": "Freetalk",
+  "Gadu-Gadu": "Gadu",
+  "Google Allo": "Allo",
+  "Microsoft Kaizala": "Kaizala",
+  "Microsoft Lync": "Lync",
+  "Monal IM": "Monal",
+  "Quassel IRC": "Quassel",
+  "RingCentral Glip": "Glip",
+  "Rocket.Chat": "Rocket",
+  "SimpleX Chat": "SimpleX",
+  "TalkBox Voice Messenger": "TalkBox",
+  "Tlen.pl": "Tlen",
+  "Vacuum-IM": "Vacuum",
+  "Wireless Village": "Village"
+ },
+ "verdicts": {
+  "Converse.js\tConverse": [
+   "no",
+   "Converse is a common word and ambiguous; people say Converse.js fully"
+  ],
+  "Facebook Slingshot\tSlingshot": [
+   "yes",
+   "Slingshot is commonly used for Facebook's messaging app in this context"
+  ],
+  "GNU Freetalk\tFreetalk": [
+   "yes",
+   "Freetalk is distinctive and refers to GNU Freetalk messenger"
+  ],
+  "Gadu-Gadu\tGadu": [
+   "yes",
+   "Gadu is a common abbreviation for Gadu-Gadu"
+  ],
+  "Google Allo\tAllo": [
+   "yes",
+   "Allo is widely used for Google's messenger app"
+  ],
+  "Microsoft Kaizala\tKaizala": [
+   "yes",
+   "Kaizala is unique and used for Microsoft Kaizala"
+  ],
+  "Microsoft Lync\tLync": [
+   "yes",
+   "Lync is the common name for Microsoft Lync"
+  ],
+  "Monal IM\tMonal": [
+   "yes",
+   "Monal is the standard name of the XMPP client"
+  ],
+  "Quassel IRC\tQuassel": [
+   "yes",
+   "Quassel is the common name for Quassel IRC"
+  ],
+  "RingCentral Glip\tGlip": [
+   "yes",
+   "Glip is the product's own name, unique in the category"
+  ],
+  "Rocket.Chat\tRocket": [
+   "no",
+   "Rocket is a generic word and ambiguous; the product is Rocket.Chat"
+  ],
+  "SimpleX Chat\tSimpleX": [
+   "yes",
+   "SimpleX is the common name for SimpleX Chat"
+  ],
+  "TalkBox Voice Messenger\tTalkBox": [
+   "yes",
+   "TalkBox is the distinctive product name, no competing meaning"
+  ],
+  "Tlen.pl\tTlen": [
+   "yes",
+   "Tlen is the common name for Tlen.pl"
+  ],
+  "Vacuum-IM\tVacuum": [
+   "no",
+   "Vacuum is a common word; nobody says it for Vacuum-IM"
+  ],
+  "Wireless Village\tVillage": [
+   "no",
+   "Village is a generic word and not used for Wireless Village"
+  ]
+ }
+}

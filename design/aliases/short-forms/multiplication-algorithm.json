@@ -1,0 +1,126 @@
+{
+ "asked": [
+  "4:2 compressor tree multiplier",
+  "Ancient Egyptian multiplication",
+  "Array multiplier",
+  "Barrett reduction",
+  "Baugh–Wooley",
+  "Bit-serial multiplier",
+  "Booth-encoded Wallace tree",
+  "Booth-encoded array multiplier",
+  "Brickell's modular multiplication",
+  "CORDIC-based multiplication",
+  "Canonical signed digit multiplication",
+  "Carry-save multiplier",
+  "Chinese finger multiplication",
+  "Chinese-remainder-theorem multiplication",
+  "Covanov–Thomé algorithm",
+  "Crandall's Mersenne-prime multiplication",
+  "Dadda multiplier",
+  "Ethiopian multiplication",
+  "FFT-based multiplication",
+  "Genaille–Lucas rulers",
+  "Harvey-van der Hoeven algorithm",
+  "Interleaved modular multiplication",
+  "Irish logarithm",
+  "Karatsuba over GF(2^m)",
+  "Kochanski multiplication",
+  "Kronecker substitution",
+  "Lattice multiplication",
+  "Massey–Omura multiplier",
+  "Mastrovito multiplier",
+  "Mitchell's logarithmic multiplier",
+  "Modified Baugh–Wooley",
+  "Modified Booth encoding",
+  "Montgomery multiplication",
+  "Montgomery reduction",
+  "Napier's bones",
+  "Number-theoretic transform multiplication",
+  "Nussbaumer multiplication",
+  "Pezaris array multiplier",
+  "Plantard multiplication",
+  "Preparata–Sarwate algorithm",
+  "Quarter-square multiplication",
+  "RNS multiplication",
+  "Radix-8 Booth encoding",
+  "Russian peasant multiplication",
+  "Schönhage–Strassen algorithm",
+  "Sequential shift-add multiplier",
+  "Shift-and-add algorithm",
+  "Shift-and-add multiplication",
+  "Shoup multiplication",
+  "Systolic array multiplier",
+  "Toom-2.5",
+  "Toom-4",
+  "Toom–Cook multiplication",
+  "Trachtenberg system",
+  "Truncated FFT multiplication",
+  "Vedic multiplication",
+  "Wallace tree",
+  "Winograd polynomial multiplication",
+  "Winograd's inner-product trick",
+  "long multiplication"
+ ],
+ "proposed": {
+  "Ancient Egyptian multiplication": "Egyptian",
+  "Barrett reduction": "Barrett",
+  "Baugh–Wooley": "Baugh",
+  "Dadda multiplier": "Dadda",
+  "Ethiopian multiplication": "Ethiopian",
+  "Genaille–Lucas rulers": "Genaille",
+  "Kochanski multiplication": "Kochanski",
+  "Mastrovito multiplier": "Mastrovito",
+  "Nussbaumer multiplication": "Nussbaumer",
+  "Pezaris array multiplier": "Pezaris",
+  "Plantard multiplication": "Plantard",
+  "Russian peasant multiplication": "Peasant",
+  "Trachtenberg system": "Trachtenberg",
+  "Wallace tree": "Wallace"
+ },
+ "verdicts": {
+  "Ancient Egyptian multiplication\tEgyptian": [
+   "no",
+   "Ambiguous: refers to people/other things; 'Egyptian' alone too generic."
+  ],
+  "Barrett reduction\tBarrett": [
+   "yes",
+   "Barrett alone commonly means Barrett reduction in computing context."
+  ],
+  "Dadda multiplier\tDadda": [
+   "yes",
+   "Dadda alone commonly denotes Dadda multiplier/tree; surname rarely otherwise used."
+  ],
+  "Ethiopian multiplication\tEthiopian": [
+   "no",
+   "Ethiopian alone means people or nationality, not the algorithm."
+  ],
+  "Genaille–Lucas rulers\tGenaille": [
+   "yes",
+   "Genaille rulers/Genaille-Lucas; Genaille uniquely identifies this device."
+  ],
+  "Kochanski multiplication\tKochanski": [
+   "yes",
+   "Kochanski alone refers to the multiplication algorithm in computing."
+  ],
+  "Mastrovito multiplier\tMastrovito": [
+   "yes",
+   "Mastrovito is known mainly for the Mastrovito multiplier."
+  ],
+  "Nussbaumer multiplication\tNussbaumer": [
+   "yes",
+   "Nussbaumer mainly known for Nussbaumer convolution/multiplication; unique among multiplication answers."
+  ],
+  "Pezaris array multiplier\tPezaris": [
+   "yes",
+   "Pezaris names the Pezaris array multiplier uniquely in this category."
+  ],
+  "Plantard multiplication\tPlantard": [
+   "no",
+   "Plantard is mainly Pierre Plantard; surname ambiguous."
+  ],
+  "Trachtenberg system\tTrachtenberg": [
+   "yes",
+   "Trachtenberg alone commonly means the Trachtenberg speed-math system."
+  ]
+ }
+}

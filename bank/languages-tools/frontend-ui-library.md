@@ -27,7 +27,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Ant Design | antd (auto)
 - styled-components (auto)
 - Bulma | Bulma CSS (auto)
-- Chakra UI (auto)
+- Chakra UI | Chakra (auto)
 - React-Admin (auto)
 
 ## Memory leak
@@ -115,7 +115,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Preact | Preact.js (auto)
 - Chosen | Chosen.js (auto)
 - Polymer (auto)
-- ChocolateChip-JS (auto)
+- ChocolateChip-JS | ChocolateChip (auto)
 - Analog (auto)
 - Apache Royale (auto)
 - Enyo (auto)
@@ -130,7 +130,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Mojito (auto)
 - iUI (auto)
 - jQTouch | JQT (auto)
-- Onsen UI (auto)
+- Onsen UI | Onsen (auto)
 - Spry Framework (auto)
 - Wink Toolkit (auto)
 

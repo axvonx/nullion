@@ -1,0 +1,35 @@
+{
+ "asked": [
+  "ALP-RD",
+  "Byte stream split",
+  "Delta-length byte array",
+  "Delta-of-delta encoding",
+  "Elias-Fano",
+  "Masked VByte",
+  "ORC RLE v1",
+  "ORC RLE v2",
+  "RLE/bit-packing hybrid",
+  "Rice coding",
+  "Run-end encoding",
+  "Short Repeat",
+  "Simple-8b",
+  "Simple-9",
+  "Stream VByte",
+  "Varint-G8IU",
+  "Varint-SU",
+  "bit packing",
+  "delta byte array",
+  "front coding",
+  "group varint",
+  "pseudodecimal encoding"
+ ],
+ "proposed": {
+  "pseudodecimal encoding": "Pseudodecimal"
+ },
+ "verdicts": {
+  "pseudodecimal encoding\tPseudodecimal": [
+   "no",
+   "Short form redirects to BCD, a different well-known encoding; ambiguous with the answer."
+  ]
+ }
+}

@@ -145,7 +145,7 @@ id: arm-core · domain: hardware-security-history · status: approved
 - FMP626TE (auto)
 - FA606TE | Faraday FA606TE (auto)
 - K12 (auto)
-- Marvell PJ4 | Marvell P4J (auto)
+- Marvell PJ4 | Marvell P4J | PJ4 (auto)
 - Broadcom Brahma-B15 (auto)
 - HiSilicon TaiShan v110 (auto)
 - Exynos M3 | Samsung Exynos M3 (auto)

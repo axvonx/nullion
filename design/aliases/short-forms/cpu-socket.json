@@ -1,0 +1,64 @@
+{
+ "asked": [
+  "AMD Socket G3",
+  "Intel Socket G3",
+  "LGA 1150",
+  "LGA 1151",
+  "LGA 1155",
+  "LGA 1156",
+  "LGA 1200",
+  "LGA 1248",
+  "LGA 1356",
+  "LGA 1366",
+  "LGA 1567",
+  "LGA 1700",
+  "LGA 1851",
+  "LGA 1954",
+  "LGA 2011",
+  "LGA 2011-3",
+  "LGA 2066",
+  "LGA 3647",
+  "LGA 4189",
+  "LGA 4677",
+  "LGA 4710",
+  "LGA 7529",
+  "LGA 771",
+  "LGA 775",
+  "Socket 1",
+  "Socket 2",
+  "Socket 3",
+  "Socket 4",
+  "Socket 423",
+  "Socket 463",
+  "Socket 479",
+  "Socket 495",
+  "Socket 5",
+  "Socket 563",
+  "Socket 6",
+  "Socket 603",
+  "Socket 604",
+  "Socket 7",
+  "Socket 754",
+  "Socket 8",
+  "Socket 939",
+  "Socket 940",
+  "Socket A",
+  "Socket S1",
+  "Super Socket 7"
+ ],
+ "proposed": {
+  "LGA 2011-3": "2011-3",
+  "Socket S1": "S1",
+  "Super Socket 7": "Super 7"
+ },
+ "verdicts": {
+  "LGA 2011-3\t2011-3": [
+   "no",
+   "Ambiguous with LGA 2011 variants; bare '2011-3' is not a common name."
+  ],
+  "Super Socket 7\tSuper 7": [
+   "yes",
+   "Super 7 is the common name for Super Socket 7 platform; unambiguous among sockets."
+  ]
+ }
+}

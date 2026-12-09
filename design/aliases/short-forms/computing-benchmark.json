@@ -1,0 +1,121 @@
+{
+ "asked": [
+  "AI-Benchmark",
+  "ARC-AGI",
+  "Akamai CloudTest",
+  "Application Center Test",
+  "BIG-bench",
+  "BRL-CAD",
+  "Benchmark.js",
+  "Byte Sieve",
+  "C-Eval",
+  "C-Ray",
+  "CoreMark-PRO",
+  "DEISA Benchmark Suite",
+  "EQ-Bench",
+  "Face Recognition Vendor Test",
+  "Flood.io",
+  "Geekbench AI",
+  "HD Tach",
+  "HPC Challenge RandomAccess",
+  "IBM TPNS",
+  "ImageNet Large Scale Visual Recognition Challenge",
+  "Large Text Compression Benchmark",
+  "MMLU-Pro",
+  "MMLU-Redux",
+  "Man or boy test",
+  "OpenMessaging Benchmark Framework",
+  "Oracle Application Testing Suite",
+  "POPLmark challenge",
+  "Putnam-AXIOM",
+  "RadView WebLOAD",
+  "Rational Performance Tester",
+  "Renaissance Benchmark Suite",
+  "Rugg/Feldman benchmarks",
+  "SPEC MPI2007",
+  "SPEC SFS",
+  "SWE-bench",
+  "Silk Performer",
+  "Super PI",
+  "TPC-C",
+  "TPC-DS",
+  "TPC-E",
+  "TPC-H",
+  "TPC-W",
+  "The Computer Language Benchmarks Game",
+  "The Grinder",
+  "Unigine Sanctuary",
+  "Unigine Tropics",
+  "Unigine Valley",
+  "V-Ray Benchmark",
+  "Web Polygraph",
+  "Yandex.Tank",
+  "ann-benchmarks",
+  "benchmark-ips",
+  "benchmark-memory",
+  "big-ann-benchmarks",
+  "cassandra-stress",
+  "curl-loader",
+  "db-benchmark",
+  "fs_mark",
+  "go-wrk",
+  "gpu-burn",
+  "ipc-bench",
+  "lambda-tensorflow-benchmark",
+  "libc-bench",
+  "openssl speed",
+  "pyHPC-benchmarks",
+  "pytest-benchmark",
+  "redis-benchmark",
+  "rpc-perf",
+  "s3-benchmark",
+  "speedtest-cli",
+  "vLLM Performance Benchmark",
+  "y-cruncher"
+ ],
+ "proposed": {
+  "Akamai CloudTest": "CloudTest",
+  "HD Tach": "Tach",
+  "POPLmark challenge": "POPLmark",
+  "RadView WebLOAD": "WebLOAD",
+  "SPEC MPI2007": "MPI2007",
+  "The Grinder": "Grinder",
+  "Unigine Sanctuary": "Sanctuary",
+  "Unigine Tropics": "Tropics",
+  "Unigine Valley": "Valley"
+ },
+ "verdicts": {
+  "Akamai CloudTest\tCloudTest": [
+   "no",
+   "Obscure fragment; no evidence people use CloudTest alone, though plausible product name."
+  ],
+  "HD Tach\tTach": [
+   "yes",
+   "HD Tach is commonly called Tach? Unclear; bare 'Tach' means tachometer, ambiguous."
+  ],
+  "POPLmark challenge\tPOPLmark": [
+   "yes",
+   "POPLmark redirects to the challenge article; commonly used name."
+  ],
+  "SPEC MPI2007\tMPI2007": [
+   "yes",
+   "MPI2007 is the benchmark's actual suite name, used without SPEC."
+  ],
+  "The Grinder\tGrinder": [
+   "no",
+   "Grinder is a common word with many meanings; ambiguous."
+  ],
+  "Unigine Sanctuary\tSanctuary": [
+   "no",
+   "Sanctuary is a common word and ambiguous; Unigine has other benchmarks."
+  ],
+  "Unigine Tropics\tTropics": [
+   "yes",
+   "Tropics is used by enthusiasts as the Unigine benchmark name."
+  ],
+  "Unigine Valley\tValley": [
+   "yes",
+   "Valley is widely used as the Unigine benchmark name."
+  ]
+ }
+}

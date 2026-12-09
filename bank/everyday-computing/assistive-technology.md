@@ -151,7 +151,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - LAMP Words for Life (auto)
 - Tobii Communicator (auto)
 - Gnopernicus (auto)
-- IBM ViaVoice (auto)
+- IBM ViaVoice | ViaVoice (auto)
 - Mercator | An Architecture for Transforming Graphical Interfaces (auto)
 - ClickHear Mobile | ClickHear Mobile [ 20 ] from gh LLC (auto)
 - PCVoz (auto)

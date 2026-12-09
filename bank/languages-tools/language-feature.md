@@ -264,7 +264,7 @@ id: language-feature · domain: languages-tools · status: approved
 - Elvis operator (auto)
 - Exception chaining (auto)
 - External variable (auto)
-- Hindley–Milner type system (auto)
+- Hindley–Milner type system | Hindley-Milner (auto)
 - IIf (auto)
 - Magic quotes (auto)
 - Manifest typing (auto)

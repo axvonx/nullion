@@ -50,7 +50,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Tiger R-Zone (auto)
 - Commodore CDTV (auto)
 - Commodore 64 Games System (auto)
-- Super A'Can | Funtech Super A'Can (auto)
+- Super A'Can | Funtech Super A'Can | A'Can (auto)
 - Design Master Denshi Mangajuku (auto)
 - Game Axe (auto)
 - Game Master (auto)

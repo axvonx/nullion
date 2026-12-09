@@ -11,11 +11,11 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Radia Perlman | Radia Joy Perlman | Radia Perlmann (auto)
 - Fei-Fei Li (auto)
 - Barbara Liskov | Barbara Hunt Liskov | Liskov (auto)
-- Timnit Gebru (auto)
+- Timnit Gebru | Gebru (auto)
 - Frances Allen | Fran Allen | Frances Elizabeth Allen | Frances E. Allen (auto)
 - Anita Borg (auto)
 - Jeannette Wing (auto)
-- Katie Bouman (auto)
+- Katie Bouman | Bouman (auto)
 - Limor Fried (auto)
 
 ## Memory leak
@@ -37,7 +37,7 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 ## Race condition
 - Sophie Wilson (auto)
 - Daphne Koller (auto)
-- Shafi Goldwasser | Shafrira Goldwasser | Shafi Goldwasser Turing (auto)
+- Shafi Goldwasser | Shafrira Goldwasser | Shafi Goldwasser Turing | Goldwasser (auto)
 - Lynn Conway (auto)
 - Klára Dán von Neumann (auto)
 - Adele Goldstine (auto)
@@ -145,7 +145,7 @@ id: woman-in-computing · domain: hardware-security-history · status: approved
 - Ruth Teitelbaum | Ruth Lichterman (auto)
 - Lenore Blum (auto)
 - Anna Karlin (auto)
-- Dana Angluin (auto)
+- Dana Angluin | Angluin (auto)
 - Joan Feigenbaum (auto)
 - Nancy Lynch (auto)
 - Evelyn Berezin (auto)

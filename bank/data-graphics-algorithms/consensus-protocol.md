@@ -53,7 +53,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Mysticeti (auto)
 - Tangaroa (auto)
 - Zab | ZooKeeper Atomic Broadcast (auto)
-- Viewstamped Replication | Viewstamped replication protocol (auto)
+- Viewstamped Replication | Viewstamped replication protocol | Viewstamped (auto)
 - HotStuff | HotStuff BFT (auto)
 - Sync HotStuff (auto)
 - Ouroboros | Ouroboros Praos | Ouroboros protocol (auto)

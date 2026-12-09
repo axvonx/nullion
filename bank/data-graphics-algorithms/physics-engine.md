@@ -49,7 +49,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - OimoPhysics | Oimo.js (auto)
 - Genesis (auto)
 - dyn4j (auto)
-- Farseer Physics (auto)
+- Farseer Physics | Farseer (auto)
 - Physac (auto)
 - NovodeX (auto)
 - JigLib (auto)

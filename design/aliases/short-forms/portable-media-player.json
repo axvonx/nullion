@@ -1,0 +1,47 @@
+{
+ "asked": [
+  "Aiwa CassetteBoy",
+  "Apple iPod OS",
+  "Archos Jukebox",
+  "Astell&Kern",
+  "Cowon JetAudio",
+  "Creative Zen X-Fi",
+  "Dell Digital Jukebox",
+  "HiBy OS",
+  "Jewel Pod",
+  "Olympus m:robe",
+  "Personal Jukebox",
+  "Philips Expanium",
+  "Portable Media Center",
+  "Samsung Pebble",
+  "Sansa Clip",
+  "Sony Rolly",
+  "Sony Signature Series",
+  "VAIO Pocket",
+  "Zune HD",
+  "Zune software",
+  "iPod Classic",
+  "iPod Mini",
+  "iPod Touch",
+  "theBit Opus"
+ ],
+ "proposed": {
+  "Aiwa CassetteBoy": "CassetteBoy",
+  "Philips Expanium": "Expanium",
+  "Sony Rolly": "Rolly"
+ },
+ "verdicts": {
+  "Aiwa CassetteBoy\tCassetteBoy": [
+   "yes",
+   "CassetteBoy is the distinctive product name; people use it without the Aiwa brand."
+  ],
+  "Philips Expanium\tExpanium": [
+   "no",
+   "Expanium is a Philips product line name, covering several models, not one."
+  ],
+  "Sony Rolly\tRolly": [
+   "yes",
+   "Rolly is the product's name; people refer to the Sony Rolly as Rolly."
+  ]
+ }
+}

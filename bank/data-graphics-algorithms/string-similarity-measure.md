@@ -24,7 +24,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - TF–IDF distance | TFIDF distance metric [ 6 ] (auto)
 
 ## Race condition
-- Needleman-Wunsch | Needleman–Wunsch algorithm (auto)
+- Needleman-Wunsch | Needleman–Wunsch algorithm | Needleman (auto)
 - Smith-Waterman | Smith–Waterman algorithm (auto)
 - Manhattan distance | Block distance or L1 distance or City block distance | Block distance (auto)
 - Fuzzy score (auto)
@@ -65,7 +65,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - soft TF-IDF (auto)
 - Sift4 (auto)
 - bag distance (auto)
-- Ochiai coefficient | Ochiai-Barkman coefficient | Otsuka-Ochiai coefficient (auto)
+- Ochiai coefficient | Ochiai-Barkman coefficient | Otsuka-Ochiai coefficient | Ochiai (auto)
 - Kulczynski coefficient (auto)
 - Bray-Curtis dissimilarity | Bray-Curtis distance (auto)
 - soft cosine measure (auto)

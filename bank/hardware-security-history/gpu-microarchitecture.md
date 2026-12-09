@@ -72,7 +72,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 - Intel Extreme Graphics | Extreme Graphics (auto)
 - Intel Extreme Graphics 2 | Extreme Graphics 2 (auto)
 - Intel Graphics Technology Gen5 (auto)
-- Intel Graphics Technology Gen7.5 (auto)
+- Intel Graphics Technology Gen7.5 | Gen7.5 (auto)
 - S3 Savage (auto)
 - S3 ViRGE (auto)
 

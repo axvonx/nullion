@@ -1,0 +1,83 @@
+{
+ "asked": [
+  "ARM alternative half-precision",
+  "Apple SANE extended",
+  "Binary Integer Decimal",
+  "Burroughs B5000 format",
+  "Burroughs B6700 floating point",
+  "CDC 6600 60-bit floating point",
+  "Cray floating point",
+  "Double-extended",
+  "IBM 7094 floating point",
+  "IBM HFP",
+  "IBM HFP extended",
+  "IEEE 754-2008 binary256",
+  "Intel 8087 80-bit extended",
+  "MIL-STD-1750A floating point",
+  "Motorola 68881 extended precision",
+  "NVIDIA fp16",
+  "PDP-10 floating point",
+  "PDP-11 floating point",
+  "PMBus Linear-11",
+  "PowerPC double-double",
+  "Turbo Pascal Real48",
+  "Type III unum",
+  "UNIVAC 1100 floating point",
+  "UNIVAC 1108 floating point",
+  "VAX D_floating",
+  "VAX F_floating",
+  "VAX G_floating",
+  "VAX H_floating",
+  "Zilog Z80 BCD-float",
+  "double-double",
+  "double-single",
+  "quad-double",
+  "unum type I",
+  "unum type II"
+ ],
+ "proposed": {
+  "IEEE 754-2008 binary256": "binary256",
+  "Intel 8087 80-bit extended": "8087",
+  "Motorola 68881 extended precision": "68881",
+  "PMBus Linear-11": "Linear-11",
+  "Turbo Pascal Real48": "Real48",
+  "VAX D_floating": "D_floating",
+  "VAX F_floating": "F_floating",
+  "VAX G_floating": "G_floating",
+  "VAX H_floating": "H_floating"
+ },
+ "verdicts": {
+  "Intel 8087 80-bit extended\t8087": [
+   "no",
+   "8087 is the coprocessor chip, not the format itself"
+  ],
+  "Motorola 68881 extended precision\t68881": [
+   "no",
+   "68881 is the FPU chip, not the format itself"
+  ],
+  "PMBus Linear-11\tLinear-11": [
+   "yes",
+   "Linear-11 is the PMBus format name used alone"
+  ],
+  "Turbo Pascal Real48\tReal48": [
+   "yes",
+   "Real48 is the Turbo Pascal type, used alone"
+  ],
+  "VAX D_floating\tD_floating": [
+   "no",
+   "D_floating alone is ambiguous without VAX; also used on other systems"
+  ],
+  "VAX F_floating\tF_floating": [
+   "no",
+   "F_floating alone is ambiguous without VAX; also used on other systems"
+  ],
+  "VAX G_floating\tG_floating": [
+   "no",
+   "G_floating alone is ambiguous without VAX; also used on other systems"
+  ],
+  "VAX H_floating\tH_floating": [
+   "no",
+   "H_floating alone is ambiguous without VAX; also used on other systems"
+  ]
+ }
+}

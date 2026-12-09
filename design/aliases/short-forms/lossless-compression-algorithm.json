@@ -1,0 +1,72 @@
+{
+ "asked": [
+  "Apple Lossless",
+  "Audio Lossless Coding",
+  "CCITT Group 4",
+  "Canonical Huffman coding",
+  "Context tree weighting",
+  "DTS-HD Master Audio",
+  "Direct Stream Transfer",
+  "Dolby TrueHD",
+  "Elias delta coding",
+  "Elias gamma coding",
+  "Elias omega coding",
+  "Even–Rodeh coding",
+  "Exponential-Golomb coding",
+  "Finite State Entropy",
+  "Freeman chain code",
+  "Golomb coding",
+  "JPEG-LS",
+  "Lempel-Ziv",
+  "Lempel–Ziv 842",
+  "Lossless JPEG",
+  "Lossless Transform Audio Compression",
+  "MPEG-4 SLS",
+  "MSU Lossless Video Codec",
+  "Meridian Lossless Packing",
+  "Modified Huffman coding",
+  "Monkey's Audio",
+  "Negafibonacci coding",
+  "Re-Pair",
+  "Rice coding",
+  "Shannon coding",
+  "Shannon-Fano coding",
+  "Shannon–Fano–Elias coding",
+  "Tunstall coding",
+  "Ut Video Codec Suite",
+  "WMA Lossless",
+  "arithmetic coding",
+  "byte-pair encoding",
+  "context mixing",
+  "delta encoding",
+  "dictionary coder",
+  "grammar-based code",
+  "lzmat 1.01 v1.0",
+  "modulo-N code",
+  "package-merge algorithm",
+  "range coding",
+  "unary coding"
+ ],
+ "proposed": {
+  "Dolby TrueHD": "TrueHD",
+  "Golomb coding": "Golomb",
+  "Lempel–Ziv 842": "842",
+  "Monkey's Audio": "Monkey",
+  "Rice coding": "Rice",
+  "Tunstall coding": "Tunstall"
+ },
+ "verdicts": {
+  "Dolby TrueHD\tTrueHD": [
+   "yes",
+   "TrueHD is commonly used for Dolby TrueHD; redirects there, unambiguous lossless codec."
+  ],
+  "Monkey's Audio\tMonkey": [
+   "no",
+   "Monkey is a common word/animal; bare 'Monkey' doesn't mean the audio codec."
+  ],
+  "Tunstall coding\tTunstall": [
+   "no",
+   "Tunstall is a surname with a disambiguation page; ambiguous bare form."
+  ]
+ }
+}

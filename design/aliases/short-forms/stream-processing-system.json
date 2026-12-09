@@ -1,0 +1,67 @@
+{
+ "asked": [
+  "Akka Streams",
+  "Apache Apex",
+  "Apache Edgent",
+  "Apache SAMOA",
+  "Apache StreamPipes",
+  "Azure Stream Analytics",
+  "Boyer–Moore majority vote algorithm",
+  "Differential Dataflow",
+  "Discretized Streams",
+  "Drools Fusion",
+  "Flink CEP",
+  "Google Cloud Dataflow",
+  "Google Photon",
+  "Hazelcast Jet",
+  "IBM InfoSphere Streams",
+  "Kappa architecture",
+  "Lambda architecture",
+  "Lossy Count Algorithm",
+  "Maki Nage",
+  "Misra–Gries heavy hitters algorithm",
+  "NVIDIA DeepStream SDK",
+  "Project Reactor",
+  "Quix Streams",
+  "Redpanda Connect",
+  "S-Store",
+  "Samza-Luwak",
+  "Spark Structured Streaming",
+  "Streamiz.Kafka.Net",
+  "System S",
+  "Timely Dataflow",
+  "Trident-ML",
+  "the Dataflow model"
+ ],
+ "proposed": {
+  "Apache Edgent": "Edgent",
+  "Apache SAMOA": "SAMOA",
+  "Apache StreamPipes": "StreamPipes",
+  "Misra–Gries heavy hitters algorithm": "Misra–Gries",
+  "NVIDIA DeepStream SDK": "DeepStream",
+  "Samza-Luwak": "Luwak",
+  "Streamiz.Kafka.Net": "Streamiz"
+ },
+ "verdicts": {
+  "Apache Edgent\tEdgent": [
+   "yes",
+   "Edgent is the commonly used name for Apache Edgent, unambiguous."
+  ],
+  "Apache StreamPipes\tStreamPipes": [
+   "yes",
+   "StreamPipes is the common name for Apache StreamPipes; nothing else shares it."
+  ],
+  "Misra–Gries heavy hitters algorithm\tMisra–Gries": [
+   "no",
+   "Misra–Gries is a person pair name; the answer is a specific algorithm, though it's likely used for it."
+  ],
+  "NVIDIA DeepStream SDK\tDeepStream": [
+   "yes",
+   "DeepStream is the common name for NVIDIA's SDK; unambiguous."
+  ],
+  "Samza-Luwak\tLuwak": [
+   "no",
+   "Luwak is a separate library and a palm civet name; Samza-Luwak is a combination."
+  ]
+ }
+}

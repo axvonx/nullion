@@ -1,0 +1,45 @@
+{
+ "asked": [
+  "Alternating step generator",
+  "Blum-Micali",
+  "CTR_DRBG",
+  "Complementary multiply-with-carry",
+  "Coveyou generator",
+  "Doty-Humphrey small fast counting generator",
+  "Dual EC DRBG",
+  "Generalized inversive congruential generator",
+  "HMAC_DRBG",
+  "Hash_DRBG",
+  "Micali-Schnorr generator",
+  "Middle Square Weyl Sequence RNG",
+  "Naor–Reingold pseudorandom function",
+  "PCG-XSL-RR",
+  "Rule 30",
+  "Vector inversion generator",
+  "Wichmann-Hill",
+  "Wichmann–Hill generator",
+  "middle-square method",
+  "self-shrinking generator",
+  "subtract with carry"
+ ],
+ "proposed": {
+  "Coveyou generator": "Coveyou",
+  "Doty-Humphrey small fast counting generator": "Doty-Humphrey",
+  "Dual EC DRBG": "Dual EC",
+  "Micali-Schnorr generator": "Micali-Schnorr",
+  "Naor–Reingold pseudorandom function": "Naor-Reingold",
+  "Wichmann-Hill": "Wichmann",
+  "Wichmann–Hill generator": "Wichmann",
+  "self-shrinking generator": "self-shrinking"
+ },
+ "verdicts": {
+  "Doty-Humphrey small fast counting generator\tDoty-Humphrey": [
+   "no",
+   "Names two people; bare surname pair is not a known short form for the generator."
+  ],
+  "Naor–Reingold pseudorandom function\tNaor-Reingold": [
+   "yes",
+   "Naor–Reingold is the standard name for that PRF; no other well-known thing shares it."
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "asked": [
+  "AG Grid",
+  "AJAX.OOP",
+  "ASP.NET AJAX",
+  "Angular Formly",
+  "Angular Gridster",
+  "Angular Material",
+  "Angular UI Bootstrap",
+  "Apache Royale",
+  "App Framework",
+  "Backbone.LayoutManager",
+  "Bootstrap Select",
+  "Chakra UI",
+  "ChocolateChip-JS",
+  "Google Closure Library",
+  "JsRender/JsViews",
+  "Kendo UI",
+  "Lively Kernel",
+  "Next.js",
+  "Onsen UI",
+  "Prototype.js",
+  "Pure.css",
+  "Radix UI",
+  "React-Admin",
+  "Semantic UI",
+  "Sencha Touch",
+  "Spry Framework",
+  "Wink Toolkit",
+  "jQuery Mobile",
+  "jQuery UI",
+  "ng-admin",
+  "script.aculo.us",
+  "styled-components"
+ ],
+ "proposed": {
+  "Angular Formly": "Formly",
+  "Chakra UI": "Chakra",
+  "ChocolateChip-JS": "ChocolateChip",
+  "Onsen UI": "Onsen",
+  "Spry Framework": "Spry"
+ },
+ "verdicts": {
+  "Angular Formly\tFormly": [
+   "no",
+   "Obscure; Formly alone is ambiguous with other form libraries like Ngx-formly."
+  ],
+  "Chakra UI\tChakra": [
+   "yes",
+   "Chakra is commonly used for Chakra UI in React context."
+  ],
+  "ChocolateChip-JS\tChocolateChip": [
+   "yes",
+   "ChocolateChip is the common name for ChocolateChip-JS/UI library."
+  ],
+  "Onsen UI\tOnsen": [
+   "yes",
+   "Onsen is commonly used for Onsen UI mobile framework."
+  ]
+ }
+}

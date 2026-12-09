@@ -227,7 +227,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - criticalstat (auto)
   note: An eBPF/bcc tool that tracks long preemption-off and interrupt-disabled kernel sections.
 - fatrace (auto)
-- rtla hwnoise (auto)
+- rtla hwnoise | hwnoise (auto)
 - System Trace Module (auto)
 - HiSilicon PCIe Tune and Trace (PTT) (auto)
 - DProbes (auto)

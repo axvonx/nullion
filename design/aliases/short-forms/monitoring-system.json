@@ -1,0 +1,127 @@
+{
+ "asked": [
+  "AKiPS Network Monitor",
+  "Advanced Host Monitor",
+  "Axence nVision",
+  "Better Stack",
+  "Big Brother",
+  "Big Sister",
+  "CommandCenter NOC",
+  "DEC PolyCenter",
+  "Distinct Network Monitor",
+  "DotCom-Monitor",
+  "Extromatica Network Monitor",
+  "GFI Network Server Monitor",
+  "GFI Network Services Monitor",
+  "GNetWatch 2",
+  "HP Business Service Management",
+  "HPE Systems Insight Manager",
+  "Heroix Longitude",
+  "IBM OMEGAMON",
+  "IPCheck Server Monitor",
+  "IPHost Network Monitor",
+  "Intellipool Network Monitor",
+  "JBoss Operations Network",
+  "Kaseya Network Monitor",
+  "Logit.io",
+  "ManageEngine NetFlow Analyzer",
+  "ManageEngine OpManager",
+  "Metrica NPR",
+  "Microsoft System Center Advisor",
+  "N-central",
+  "NetQoS Performance Center",
+  "New Relic",
+  "OPNET AppResponse Xpert",
+  "OSI NetExpert",
+  "Oh Dear",
+  "Open NerveCenter",
+  "OpenText SiteScope",
+  "Oracle Enterprise Manager",
+  "Overseer Network Monitor",
+  "PA Server Monitor",
+  "Pandora FMS",
+  "PathSolutions TotalView",
+  "Scout APM",
+  "Sematext Cloud",
+  "Sematext Synthetics",
+  "Server Nanny Network Monitor",
+  "SolarWinds NetFlow Traffic Analyzer",
+  "SolarWinds Network Performance Monitor",
+  "SolarWinds Orion",
+  "SolarWinds Server & Application Monitor",
+  "Sumo Logic",
+  "Sun Management Center",
+  "Sysload Software",
+  "System Center Operations Manager",
+  "TIBCO Hawk",
+  "The Dude",
+  "Total Network Monitor",
+  "Trisul Network Analytics",
+  "Uptime Kuma",
+  "Uptime.com",
+  "Verax NMS",
+  "Zyrion Traverse",
+  "elmah.io",
+  "op5 Monitor"
+ ],
+ "proposed": {
+  "Axence nVision": "nVision",
+  "CommandCenter NOC": "CommandCenter",
+  "Extromatica Network Monitor": "Extromatica",
+  "GNetWatch 2": "GNetWatch",
+  "IBM OMEGAMON": "OMEGAMON",
+  "Intellipool Network Monitor": "Intellipool",
+  "ManageEngine OpManager": "OpManager",
+  "OSI NetExpert": "NetExpert",
+  "Open NerveCenter": "NerveCenter",
+  "OpenText SiteScope": "SiteScope",
+  "Trisul Network Analytics": "Trisul",
+  "Verax NMS": "Verax"
+ },
+ "verdicts": {
+  "Axence nVision\tnVision": [
+   "yes",
+   "nVision is the product name; Axence is the company, used commonly"
+  ],
+  "CommandCenter NOC\tCommandCenter": [
+   "no",
+   "Generic-sounding; CommandCenter is used by other products too"
+  ],
+  "Extromatica Network Monitor\tExtromatica": [
+   "no",
+   "Company name; Extromatica makes several products"
+  ],
+  "GNetWatch 2\tGNetWatch": [
+   "yes",
+   "GNetWatch is the product name, version number dropped"
+  ],
+  "IBM OMEGAMON\tOMEGAMON": [
+   "yes",
+   "OMEGAMON redirects to the IBM OMEGAMON article; commonly used"
+  ],
+  "Intellipool Network Monitor\tIntellipool": [
+   "no",
+   "Company name; Intellipool has multiple products"
+  ],
+  "ManageEngine OpManager\tOpManager": [
+   "yes",
+   "OpManager is the product's common name, ManageEngine is the vendor"
+  ],
+  "OSI NetExpert\tNetExpert": [
+   "yes",
+   "NetExpert is the product's common name; Wikipedia article exists"
+  ],
+  "OpenText SiteScope\tSiteScope": [
+   "yes",
+   "SiteScope redirects to the OpenText SiteScope article"
+  ],
+  "Trisul Network Analytics\tTrisul": [
+   "no",
+   "Trisul article is likely a different thing; ambiguous"
+  ],
+  "Verax NMS\tVerax": [
+   "no",
+   "Disambiguation page; Verax is a company and ambiguous name"
+  ]
+ }
+}

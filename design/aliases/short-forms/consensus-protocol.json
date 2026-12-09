@@ -1,0 +1,47 @@
+{
+ "asked": [
+  "BFT-SMaRt",
+  "Ben-Or",
+  "Ben-Or Randomized Consensus",
+  "Bitcoin-NG",
+  "Chandra-Toueg",
+  "Cheap Paxos",
+  "Cordial Miners",
+  "DAG-Rider",
+  "Disk Paxos",
+  "Dolev-Strong",
+  "Fast Paxos",
+  "Feldman-Micali",
+  "Generalized Paxos",
+  "HQ Replication",
+  "Katz-Koo",
+  "King-Saia",
+  "Mir-BFT",
+  "Multi-Paxos",
+  "Oral Messages",
+  "Ouroboros Crypsinous",
+  "Ouroboros Genesis",
+  "Phase King",
+  "Phase Queen",
+  "Q/U",
+  "Quantum Byzantine agreement",
+  "Sync HotStuff",
+  "Vertical Paxos",
+  "Viewstamped Replication"
+ ],
+ "proposed": {
+  "Ben-Or Randomized Consensus": "Ben-Or",
+  "Ouroboros Crypsinous": "Crypsinous",
+  "Viewstamped Replication": "Viewstamped"
+ },
+ "verdicts": {
+  "Ouroboros Crypsinous\tCrypsinous": [
+   "no",
+   "Ouroboros is a family of protocols; Crypsinous is rarely used alone as a name."
+  ],
+  "Viewstamped Replication\tViewstamped": [
+   "yes",
+   "Viewstamped alone is commonly used for Viewstamped Replication; no other thing matches."
+  ]
+ }
+}

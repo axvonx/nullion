@@ -1,0 +1,202 @@
+{
+ "asked": [
+  "ASP.NET Web Matrix",
+  "Actor-Lab",
+  "Adobe ColdFusion Builder",
+  "Adobe Flash Builder",
+  "Allegro Common Lisp",
+  "Android Studio",
+  "Apple Dylan",
+  "Atmel Studio",
+  "BASIC-256",
+  "BlackBox Component Builder",
+  "Borland C++",
+  "Borland C++ Builder",
+  "Bricx Command Center",
+  "CA-Realizer",
+  "CPN-AMI",
+  "Carbide.c++",
+  "CodeCharge Studio",
+  "Dev-Pascal",
+  "DevEco Studio",
+  "Dolphin Smalltalk",
+  "Eclipse CDT",
+  "Eclipse Che",
+  "Eclipse Theia",
+  "FastTrack Automation Studio",
+  "Firebase Studio",
+  "Forte for Java",
+  "Free Pascal IDE",
+  "GNOME Builder",
+  "GitHub Codespaces",
+  "Google Antigravity",
+  "Hackety Hack",
+  "IAR Embedded Workbench",
+  "IBM Rational Application Developer",
+  "IBM Rational Business Developer",
+  "IBM Rational Software Architect",
+  "Illumination Software Creator",
+  "Interlisp-D",
+  "Keysight VEE",
+  "Kodu Game Lab",
+  "LabWindows/CVI",
+  "Liberty BASIC",
+  "Light Table",
+  "Lightspeed C",
+  "MCU 8051 IDE",
+  "MIT App Inventor",
+  "MPLAB X",
+  "Macintosh Common Lisp",
+  "Macintosh Programmer's Workshop",
+  "Maestro I",
+  "Microsoft Robotics Developer Studio",
+  "Microsoft Small Basic",
+  "Microsoft Visual C++",
+  "Microsoft WebMatrix",
+  "NS Basic",
+  "Ninja-IDE",
+  "Omnis Studio",
+  "Open Roberta",
+  "Open Watcom",
+  "Oracle Developer Studio",
+  "Oracle Forms",
+  "Oracle SQL Developer",
+  "Oracle Solaris Studio",
+  "PBASIC Stamp Editor",
+  "PL/SQL Developer",
+  "PascalABC.NET",
+  "Pelles C IDE",
+  "Project Builder",
+  "Qt Creator",
+  "Rapid PHP Editor",
+  "Rational R1000",
+  "SAP NetWeaver Developer Studio",
+  "Script Debugger",
+  "Simply Fortran",
+  "Sun Java Studio Creator",
+  "Swift Playgrounds",
+  "Symantec C++",
+  "Text Adventure Development System",
+  "Think C",
+  "Turbo C",
+  "Turbo C Sharp",
+  "Turbo C++",
+  "Turbo Delphi",
+  "Turbo Pascal",
+  "Turbo Prolog",
+  "U++ TheIDE",
+  "VX-REXX",
+  "Virtual Pascal",
+  "Visual Basic",
+  "Visual Basic Express",
+  "Visual C# Express",
+  "Visual C++ Express",
+  "Visual Café",
+  "Visual Eiffel",
+  "Visual InterDev",
+  "Visual J# Express",
+  "Visual J++",
+  "Visual LANSA",
+  "Visual Logic",
+  "Visual Prolog",
+  "Visual Smalltalk Enterprise",
+  "Visual Studio",
+  "Visual Studio Code",
+  "Visual Studio Community",
+  "Visual Studio Express",
+  "Visual Studio Express for Desktop",
+  "Visual Studio Express for Web",
+  "Visual Studio Express for Windows",
+  "Visual Studio Express for Windows Phone",
+  "Visual Web Developer Express",
+  "VisualAge for Java",
+  "VisualFBEditor / WinFBE",
+  "Xerox Development Environment",
+  "ZeroBrane Studio"
+ ],
+ "proposed": {
+  "Adobe ColdFusion Builder": "ColdFusion Builder",
+  "BlackBox Component Builder": "BlackBox",
+  "Bricx Command Center": "Bricx",
+  "CA-Realizer": "Realizer",
+  "DevEco Studio": "DevEco",
+  "Eclipse Che": "Che",
+  "Eclipse Theia": "Theia",
+  "GitHub Codespaces": "Codespaces",
+  "Google Antigravity": "Antigravity",
+  "Hackety Hack": "Hackety",
+  "Kodu Game Lab": "Kodu",
+  "MIT App Inventor": "App Inventor",
+  "Microsoft Small Basic": "Small Basic",
+  "Microsoft WebMatrix": "WebMatrix",
+  "Open Roberta": "Roberta",
+  "Pelles C IDE": "Pelles",
+  "ZeroBrane Studio": "ZeroBrane"
+ },
+ "verdicts": {
+  "Adobe ColdFusion Builder\tColdFusion Builder": [
+   "yes",
+   "ColdFusion Builder is used for the Adobe product; unambiguous."
+  ],
+  "BlackBox Component Builder\tBlackBox": [
+   "yes",
+   "BlackBox is commonly used for the Component Pascal IDE; no conflicting answer."
+  ],
+  "Bricx Command Center\tBricx": [
+   "yes",
+   "Bricx is the common name for Bricx Command Center."
+  ],
+  "CA-Realizer\tRealizer": [
+   "no",
+   "Realizer is a generic word; disambiguation page, rarely used for CA-Realizer."
+  ],
+  "DevEco Studio\tDevEco": [
+   "yes",
+   "DevEco is distinctive and refers to Huawei's DevEco Studio."
+  ],
+  "Eclipse Che\tChe": [
+   "yes",
+   "Che is commonly used for Eclipse Che in the IDE context."
+  ],
+  "Eclipse Theia\tTheia": [
+   "yes",
+   "Theia is the usual name for the Eclipse Theia IDE framework."
+  ],
+  "GitHub Codespaces\tCodespaces": [
+   "yes",
+   "Codespaces is the common name for GitHub Codespaces."
+  ],
+  "Google Antigravity\tAntigravity": [
+   "yes",
+   "Antigravity is how the Google IDE is commonly named."
+  ],
+  "Hackety Hack\tHackety": [
+   "no",
+   "Hackety alone is not how people refer to Hackety Hack."
+  ],
+  "Kodu Game Lab\tKodu": [
+   "yes",
+   "Kodu redirects to Kodu Game Lab and is the common name."
+  ],
+  "MIT App Inventor\tApp Inventor": [
+   "yes",
+   "App Inventor is the standard name for MIT App Inventor."
+  ],
+  "Microsoft WebMatrix\tWebMatrix": [
+   "yes",
+   "WebMatrix is the usual name for Microsoft WebMatrix."
+  ],
+  "Open Roberta\tRoberta": [
+   "yes",
+   "Roberta is the usual short name for the Open Roberta Lab."
+  ],
+  "Pelles C IDE\tPelles": [
+   "yes",
+   "Pelles C is called Pelles, but the Wikipedia redirect points elsewhere; borderline."
+  ],
+  "ZeroBrane Studio\tZeroBrane": [
+   "yes",
+   "ZeroBrane is the common name for ZeroBrane Studio."
+  ]
+ }
+}

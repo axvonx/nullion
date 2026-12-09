@@ -1,0 +1,66 @@
+{
+ "asked": [
+  "Adobe Business Catalyst",
+  "Agility CMS",
+  "Alchemy CMS",
+  "Alfresco Community Edition",
+  "Big Medium",
+  "Bloomreach Experience Manager",
+  "Blox CMS",
+  "Business Catalyst",
+  "C1 CMS",
+  "Cloud CMS",
+  "CoreMedia Content Cloud",
+  "Craft CMS",
+  "Crafter CMS",
+  "Decap CMS",
+  "Exponent CMS",
+  "Google Page Creator",
+  "Google Sites",
+  "Hippo CMS",
+  "ILCH CMS",
+  "Invision Community",
+  "Microsoft SharePoint",
+  "Midgard CMS",
+  "Movable Type",
+  "NetObjects Fusion",
+  "Netlify CMS",
+  "Nuxeo EP",
+  "OpenText TeamSite",
+  "Oracle Content Management",
+  "Oracle WebCenter",
+  "PHP-Fusion",
+  "PHP-Nuke",
+  "Radio UserLand",
+  "Read the Docs",
+  "SDL Tridion",
+  "Sling CMS",
+  "UBB.threads",
+  "Windows Live Spaces",
+  "Zen Cart",
+  "b2/cafelog",
+  "django CMS",
+  "eZ Publish"
+ ],
+ "proposed": {
+  "Crafter CMS": "Crafter",
+  "Decap CMS": "Decap",
+  "Microsoft SharePoint": "SharePoint",
+  "OpenText TeamSite": "TeamSite",
+  "SDL Tridion": "Tridion"
+ },
+ "verdicts": {
+  "Crafter CMS\tCrafter": [
+   "no",
+   "Crafter alone is ambiguous with the Volkswagen van and the game-like term; rarely used for Crafter CMS."
+  ],
+  "Decap CMS\tDecap": [
+   "yes",
+   "Decap CMS (formerly Netlify CMS) is commonly called just Decap in web dev."
+  ],
+  "SDL Tridion\tTridion": [
+   "yes",
+   "Tridion is the common name for the SDL/RWS Tridion CMS; no competing meaning."
+  ]
+ }
+}

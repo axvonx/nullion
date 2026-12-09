@@ -1,0 +1,53 @@
+{
+ "asked": [
+  "AMD CodeAnalyst",
+  "AMD CodeXL",
+  "AMD uProf",
+  "AQtime Pro",
+  "Adobe Scout",
+  "Arm MAP",
+  "Chrome DevTools profiler",
+  "HP Caliper",
+  "IBM Rational Purify",
+  "Intel Advisor",
+  "Intel GPA",
+  "Intel PCM",
+  "Intel Parallel Studio",
+  "JDK Mission Control",
+  "JRockit Mission Control",
+  "Linux Trace Toolkit",
+  "NVIDIA Nsight Compute",
+  "NVIDIA Visual Profiler",
+  "Oracle Solaris Studio Performance Analyzer",
+  "Parca Agent",
+  "PyTorch Memory Profiler",
+  "Rational PurifyPlus",
+  "Score-P",
+  "Sun Studio Performance Analyzer",
+  "Visual Studio Team System Profiler",
+  "Windows Performance Analyzer",
+  "cargo-flamegraph",
+  "flame graph",
+  "line_profiler",
+  "magic-trace",
+  "py-spy",
+  "tcmalloc heap profiler"
+ ],
+ "proposed": {
+  "AMD CodeAnalyst": "CodeAnalyst",
+  "AMD CodeXL": "CodeXL",
+  "AMD uProf": "uProf",
+  "AQtime Pro": "AQtime",
+  "Adobe Scout": "Scout"
+ },
+ "verdicts": {
+  "AMD uProf\tuProf": [
+   "yes",
+   "uProf is the common name for AMD uProf; unambiguous profiler."
+  ],
+  "Adobe Scout\tScout": [
+   "no",
+   "Scout is a common word with many meanings; too ambiguous without Adobe."
+  ]
+ }
+}

@@ -176,7 +176,7 @@ id: media-player · domain: everyday-computing · status: approved
 - Freevo (auto)
 - FreeAmp (auto)
 - ocp | Open Cubic Player (auto)
-- Dell MediaDirect (auto)
+- Dell MediaDirect | MediaDirect (auto)
 - InterActual Player (auto)
 - Ogle (auto)
 - sView (auto)

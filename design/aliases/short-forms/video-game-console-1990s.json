@@ -1,0 +1,44 @@
+{
+ "asked": [
+  "Barcode Battler",
+  "Commodore 64 Games System",
+  "Commodore CDTV",
+  "Design Master Denshi Mangajuku",
+  "Game Axe",
+  "Game Gear",
+  "Game Master",
+  "Mega Duck",
+  "Neo Geo AES",
+  "Neo Geo CD",
+  "PC Engine GT",
+  "PC-FX",
+  "Philips CD-i",
+  "R-Zone",
+  "Super A'Can",
+  "Tandy Video Information System",
+  "Tiger Game.com",
+  "Tiger R-Zone",
+  "Watara Supervision"
+ ],
+ "proposed": {
+  "Design Master Denshi Mangajuku": "Mangajuku",
+  "Super A'Can": "A'Can",
+  "Tiger Game.com": "Game.com",
+  "Tiger R-Zone": "R-Zone",
+  "Watara Supervision": "Supervision"
+ },
+ "verdicts": {
+  "Design Master Denshi Mangajuku\tMangajuku": [
+   "no",
+   "Mangajuku is a fragment of a long title; players wouldn't type it for the console."
+  ],
+  "Super A'Can\tA'Can": [
+   "yes",
+   "A'Can is the common name of the Super A'Can console, with no other meaning."
+  ],
+  "Watara Supervision\tSupervision": [
+   "no",
+   "Supervision is a generic word with a Wikipedia article for other things, and the Watara console is usually called Watara Supervision."
+  ]
+ }
+}

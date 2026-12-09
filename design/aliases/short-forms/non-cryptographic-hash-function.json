@@ -1,0 +1,62 @@
+{
+ "asked": [
+  "Adler-32",
+  "BSD checksum",
+  "CRC-16",
+  "CRC-24",
+  "CRC-32K",
+  "CRC-8",
+  "Edon-R",
+  "FNV-1",
+  "FNV1A_Pippip_Yurii",
+  "FNV1A_Totenschiff",
+  "Fletcher's checksum",
+  "Fletcher-4",
+  "Internet checksum",
+  "Longitudinal redundancy check",
+  "MUM/mir",
+  "MetroHash128_1",
+  "MetroHash128_2",
+  "MetroHash64_1",
+  "MetroHash64_2",
+  "OSDB hash",
+  "PJW hash",
+  "PMPML_32",
+  "PMPML_64",
+  "PMP_Multilinear",
+  "Pearson hashing",
+  "Rabin fingerprint",
+  "Rabin-Karp rolling hash",
+  "SHA-1",
+  "SHA-256",
+  "SHA-3",
+  "SYSV checksum",
+  "Toeplitz Hash Algorithm",
+  "Zobrist hashing",
+  "mir-hash",
+  "multiply-shift",
+  "polymur-hash",
+  "silicium_hash"
+ ],
+ "proposed": {
+  "FNV1A_Pippip_Yurii": "Pippip",
+  "FNV1A_Totenschiff": "Totenschiff",
+  "Zobrist hashing": "Zobrist",
+  "polymur-hash": "Polymur",
+  "silicium_hash": "Silicium"
+ },
+ "verdicts": {
+  "FNV1A_Totenschiff\tTotenschiff": [
+   "no",
+   "Obscure suffix of a variant name; players wouldn't type it alone for FNV-1a."
+  ],
+  "Zobrist hashing\tZobrist": [
+   "yes",
+   "Zobrist commonly refers to Zobrist hashing in programming; the Wikipedia article is a surname page for the inventor."
+  ],
+  "polymur-hash\tPolymur": [
+   "yes",
+   "Polymur is the distinctive name of this hash function, used without the suffix."
+  ]
+ }
+}

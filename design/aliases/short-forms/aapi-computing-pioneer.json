@@ -1,0 +1,429 @@
+{
+ "asked": [
+  "Ajay Bhatt",
+  "Alexandr Wang",
+  "Amit Sahai",
+  "Amit Sheth",
+  "Amit Singhal",
+  "An Wang",
+  "Anant Agarwal",
+  "Andrew Ng",
+  "Andrew Yao",
+  "Aneel Bhusri",
+  "Anima Anandkumar",
+  "Anirudh Devgan",
+  "Arun Netravali",
+  "Arvind Krishna",
+  "Ashok Agrawala",
+  "Ashwin Ram",
+  "Avinash Kak",
+  "Bhubaneswar Mishra",
+  "Bobby Murphy",
+  "C. Mohan",
+  "Charles B. Wang",
+  "Charles Wang",
+  "Chenming Hu",
+  "Chin-Hui Lee",
+  "Chittoor V. Ramamoorthy",
+  "Dawon Kahng",
+  "Der-Tsai Lee",
+  "Dharmendra Modha",
+  "Ding-Zhu Du",
+  "Eric Yuan",
+  "Fei-Fei Li",
+  "Feng-hsiung Hsu",
+  "Frances Yao",
+  "Francisco D'Souza",
+  "George Varghese",
+  "Gurtej Sandhu",
+  "H. T. Kung",
+  "Harry Shum",
+  "Hock Tan",
+  "Isaac Chuang",
+  "Jason Cong",
+  "Jay Chaudhry",
+  "Jayshree Ullal",
+  "Jensen Huang",
+  "Jerry Yang",
+  "Jiawei Han",
+  "Jitendra Malik",
+  "John S. Chen",
+  "Jyoti Bansal",
+  "Kai Li",
+  "Kai-Fu Lee",
+  "Ken Xie",
+  "Keshab K. Parhi",
+  "Keshav K Pingali",
+  "King-Sun Fu",
+  "Krishna Bharat",
+  "Leon Chua",
+  "Leon O. Chua",
+  "Lip-Bu Tan",
+  "Lisa Su",
+  "Lixia Zhang",
+  "Lov Grover",
+  "Madhu Sudan",
+  "Mahadev Satyanarayanan",
+  "Ming C. Lin",
+  "Ming Hsieh",
+  "Muneeb Ali",
+  "Mung Chiang",
+  "Narendra Karmarkar",
+  "Nasir Ahmed",
+  "Naveen Jain",
+  "Neal Mohan",
+  "Nikesh Arora",
+  "Niniane Wang",
+  "Padmasree Warrior",
+  "Parag Agrawal",
+  "Paul Tseng",
+  "Peter Chen",
+  "Philip S. Yu",
+  "Ping Fu",
+  "Ponnuswamy Sadayappan",
+  "Prabhakar Raghavan",
+  "Pradeep Khosla",
+  "Pradeep Sindhu",
+  "Quoc V. Le",
+  "Radhika Nagpal",
+  "Raj Jain",
+  "Raj Reddy",
+  "Rajeev Motwani",
+  "Rama Chellappa",
+  "Ravindra K. Ahuja",
+  "Rohit Khare",
+  "Romesh Wadhwani",
+  "Sabeer Bhatia",
+  "Sanjay Ghemawat",
+  "Sanjay Mehrotra",
+  "Sanjeev Arora",
+  "Santosh Vempala",
+  "Sartaj Sahni",
+  "Satya Nadella",
+  "Scott Wu",
+  "Sehat Sutardja",
+  "Shankar Sastry",
+  "Shantanu Narayen",
+  "Shwetak Patel",
+  "Srini Devadas",
+  "Steve Chen",
+  "Steve Sanghi",
+  "Subhash Kak",
+  "Subrah Iyar",
+  "Sujata Banerjee",
+  "Sundar Pichai",
+  "Surajit Chaudhuri",
+  "T. C. Hu",
+  "Teresa H. Meng",
+  "Theodore Ts'o",
+  "Thomas Anantharaman",
+  "Thomas Huang",
+  "Thomas Kailath",
+  "Tien Tzuo",
+  "Tin Kam Ho",
+  "Tracy Chou",
+  "Tsutomu Shimomura",
+  "Umesh Vazirani",
+  "V. S. Subrahmanian",
+  "Victor Bahl",
+  "Victor Zue",
+  "Vijay Kumar",
+  "Vijay S. Pande",
+  "Vijay Vazirani",
+  "Vinod Dham",
+  "Vinod Khosla",
+  "Vivek Ranadivé",
+  "Weili Dai",
+  "Wen-mei Hwu",
+  "Wenliang Du",
+  "Xuedong Huang",
+  "Yinyu Ye",
+  "Yishan Wong",
+  "Yoky Matsuoka"
+ ],
+ "proposed": {
+  "Ajay Bhatt": "Bhatt",
+  "Amit Sahai": "Sahai",
+  "Amit Sheth": "Sheth",
+  "Amit Singhal": "Singhal",
+  "Anant Agarwal": "Agarwal",
+  "Aneel Bhusri": "Bhusri",
+  "Anima Anandkumar": "Anandkumar",
+  "Anirudh Devgan": "Devgan",
+  "Arun Netravali": "Netravali",
+  "Chittoor V. Ramamoorthy": "Ramamoorthy",
+  "Dawon Kahng": "Kahng",
+  "Dharmendra Modha": "Modha",
+  "Fei-Fei Li": "Fei-Fei",
+  "Feng-hsiung Hsu": "Hsu",
+  "Francisco D'Souza": "D'Souza",
+  "Gurtej Sandhu": "Sandhu",
+  "Harry Shum": "Shum",
+  "Isaac Chuang": "Chuang",
+  "Jay Chaudhry": "Chaudhry",
+  "Jayshree Ullal": "Ullal",
+  "Jensen Huang": "Jensen",
+  "Jyoti Bansal": "Bansal",
+  "Keshab K. Parhi": "Parhi",
+  "Keshav K Pingali": "Pingali",
+  "Krishna Bharat": "Bharat",
+  "Leon Chua": "Chua",
+  "Leon O. Chua": "Chua",
+  "Narendra Karmarkar": "Karmarkar",
+  "Paul Tseng": "Tseng",
+  "Ponnuswamy Sadayappan": "Sadayappan",
+  "Prabhakar Raghavan": "Raghavan",
+  "Pradeep Sindhu": "Sindhu",
+  "Radhika Nagpal": "Nagpal",
+  "Raj Reddy": "Reddy",
+  "Rajeev Motwani": "Motwani",
+  "Rama Chellappa": "Chellappa",
+  "Ravindra K. Ahuja": "Ahuja",
+  "Rohit Khare": "Khare",
+  "Romesh Wadhwani": "Wadhwani",
+  "Sabeer Bhatia": "Bhatia",
+  "Sanjay Ghemawat": "Ghemawat",
+  "Sanjay Mehrotra": "Mehrotra",
+  "Santosh Vempala": "Vempala",
+  "Sartaj Sahni": "Sahni",
+  "Satya Nadella": "Nadella",
+  "Sehat Sutardja": "Sutardja",
+  "Shankar Sastry": "Sastry",
+  "Shantanu Narayen": "Narayen",
+  "Srini Devadas": "Devadas",
+  "Steve Sanghi": "Sanghi",
+  "Sundar Pichai": "Pichai",
+  "Theodore Ts'o": "Tytso",
+  "Thomas Kailath": "Kailath",
+  "Tien Tzuo": "Tzuo",
+  "Tsutomu Shimomura": "Shimomura",
+  "V. S. Subrahmanian": "Subrahmanian",
+  "Victor Bahl": "Bahl",
+  "Vijay S. Pande": "Pande",
+  "Vivek Ranadivé": "Ranadivé",
+  "Wen-mei Hwu": "Hwu",
+  "Yoky Matsuoka": "Matsuoka"
+ },
+ "verdicts": {
+  "Amit Sahai\tSahai": [
+   "no",
+   "Common surname; Wikipedia page covers several people."
+  ],
+  "Amit Sheth\tSheth": [
+   "no",
+   "Common surname shared by many people."
+  ],
+  "Amit Singhal\tSinghal": [
+   "no",
+   "Common surname; Mukesh Singhal and others share it."
+  ],
+  "Anant Agarwal\tAgarwal": [
+   "no",
+   "Very common surname; redirects to a generic surname page."
+  ],
+  "Aneel Bhusri\tBhusri": [
+   "yes",
+   "Bhusri redirects to Aneel Bhusri; unique."
+  ],
+  "Anima Anandkumar\tAnandkumar": [
+   "yes",
+   "Anandkumar redirects to Anima Anandkumar; unique."
+  ],
+  "Anirudh Devgan\tDevgan": [
+   "no",
+   "Surname page with several people, including an actor."
+  ],
+  "Arun Netravali\tNetravali": [
+   "no",
+   "Surname shared with Ravi Netravali and others."
+  ],
+  "Chittoor V. Ramamoorthy\tRamamoorthy": [
+   "no",
+   "Disambiguation page; several people share it."
+  ],
+  "Dawon Kahng\tKahng": [
+   "no",
+   "Andrew Kahng, an EDA researcher, shares the surname."
+  ],
+  "Dharmendra Modha\tModha": [
+   "yes",
+   "Rare surname, used for Dharmendra Modha in brain-inspired computing."
+  ],
+  "Fei-Fei Li\tFei-Fei": [
+   "no",
+   "Given name page; ambiguous."
+  ],
+  "Francisco D'Souza\tD'Souza": [
+   "no",
+   "Surname redirect to generic Sousa page; ambiguous."
+  ],
+  "Isaac Chuang\tChuang": [
+   "no",
+   "Zhuang/Chuang is ambiguous, including Chuang Tzu."
+  ],
+  "Jay Chaudhry\tChaudhry": [
+   "no",
+   "Common surname, redirects to Chowdhury."
+  ],
+  "Jayshree Ullal\tUllal": [
+   "no",
+   "Also a town; surname page lists several people."
+  ],
+  "Jensen Huang\tJensen": [
+   "no",
+   "Common surname and a car brand; disambiguation page."
+  ],
+  "Jyoti Bansal\tBansal": [
+   "no",
+   "Common surname with several notable people."
+  ],
+  "Keshab K. Parhi\tParhi": [
+   "yes",
+   "Rare surname, mainly Keshab Parhi in computing."
+  ],
+  "Keshav K Pingali\tPingali": [
+   "no",
+   "Disambiguation page; several people share it."
+  ],
+  "Krishna Bharat\tBharat": [
+   "no",
+   "Bharat means India; disambiguation page."
+  ],
+  "Narendra Karmarkar\tKarmarkar": [
+   "yes",
+   "Karmarkar redirects to Narendra Karmarkar, known for his algorithm."
+  ],
+  "Paul Tseng\tTseng": [
+   "no",
+   "Redirects to Zeng; ambiguous surname."
+  ],
+  "Ponnuswamy Sadayappan\tSadayappan": [
+   "yes",
+   "Rare surname, used for P. Sadayappan."
+  ],
+  "Prabhakar Raghavan\tRaghavan": [
+   "no",
+   "Disambiguation page; several people share it."
+  ],
+  "Pradeep Sindhu\tSindhu": [
+   "no",
+   "Redirects to the Indus River; ambiguous."
+  ],
+  "Radhika Nagpal\tNagpal": [
+   "no",
+   "Surname page with several people."
+  ],
+  "Raj Reddy\tReddy": [
+   "no",
+   "Very common surname."
+  ],
+  "Rajeev Motwani\tMotwani": [
+   "yes",
+   "Motwani is mainly known as the Stanford theorist Rajeev Motwani."
+  ],
+  "Rama Chellappa\tChellappa": [
+   "yes",
+   "Rare surname, used for Rama Chellappa."
+  ],
+  "Ravindra K. Ahuja\tAhuja": [
+   "no",
+   "Common surname; several notable people."
+  ],
+  "Rohit Khare\tKhare": [
+   "no",
+   "Common surname; several notable people."
+  ],
+  "Romesh Wadhwani\tWadhwani": [
+   "no",
+   "Sunil Wadhwani and the Wadhwani AI institute share it."
+  ],
+  "Sabeer Bhatia\tBhatia": [
+   "no",
+   "Disambiguation page; common surname."
+  ],
+  "Sanjay Ghemawat\tGhemawat": [
+   "yes",
+   "Sanjay Ghemawat is the one known in programming."
+  ],
+  "Sanjay Mehrotra\tMehrotra": [
+   "no",
+   "Surname page with several people."
+  ],
+  "Santosh Vempala\tVempala": [
+   "yes",
+   "Vempala redirects to Santosh Vempala; unique."
+  ],
+  "Sartaj Sahni\tSahni": [
+   "no",
+   "Common surname with several notable people."
+  ],
+  "Satya Nadella\tNadella": [
+   "yes",
+   "Nadella overwhelmingly means Satya Nadella."
+  ],
+  "Sehat Sutardja\tSutardja": [
+   "no",
+   "Sehat's brother Pantas shares the surname, and it redirects to a generic page."
+  ],
+  "Shankar Sastry\tSastry": [
+   "no",
+   "Common surname with several people."
+  ],
+  "Shantanu Narayen\tNarayen": [
+   "yes",
+   "Rare surname, used for Shantanu Narayen."
+  ],
+  "Srini Devadas\tDevadas": [
+   "no",
+   "Disambiguation page; several people share it."
+  ],
+  "Steve Sanghi\tSanghi": [
+   "no",
+   "Redirects to an unrelated page."
+  ],
+  "Sundar Pichai\tPichai": [
+   "yes",
+   "Pichai overwhelmingly means Sundar Pichai."
+  ],
+  "Theodore Ts'o\tTytso": [
+   "yes",
+   "Tytso is the well-known spelling and redirects to Ts'o."
+  ],
+  "Thomas Kailath\tKailath": [
+   "yes",
+   "Kailath is distinctively Thomas Kailath."
+  ],
+  "Tien Tzuo\tTzuo": [
+   "yes",
+   "Rare surname, used for Tien Tzuo."
+  ],
+  "Tsutomu Shimomura\tShimomura": [
+   "no",
+   "Surname page; Osamu Shimomura and others share it."
+  ],
+  "V. S. Subrahmanian\tSubrahmanian": [
+   "no",
+   "Common South Indian name shared by others."
+  ],
+  "Victor Bahl\tBahl": [
+   "no",
+   "Surname page with several people."
+  ],
+  "Vijay S. Pande\tPande": [
+   "no",
+   "Redirects to Pandey; ambiguous."
+  ],
+  "Vivek Ranadivé\tRanadivé": [
+   "yes",
+   "Rare surname, used for Vivek Ranadivé."
+  ],
+  "Wen-mei Hwu\tHwu": [
+   "yes",
+   "Hwu is distinctively Wen-mei Hwu in computing."
+  ],
+  "Yoky Matsuoka\tMatsuoka": [
+   "no",
+   "Satoshi Matsuoka, an HPC researcher, and others share it."
+  ]
+ }
+}

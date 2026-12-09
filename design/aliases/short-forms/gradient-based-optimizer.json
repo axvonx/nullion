@@ -1,0 +1,40 @@
+{
+ "asked": [
+  "AdaGrad-Norm",
+  "Adam-mini",
+  "Barzilai–Borwein method",
+  "Frank-Wolfe",
+  "Gauss-Newton",
+  "Hessian-free optimization",
+  "K-FAC",
+  "L-BFGS",
+  "Landweber iteration",
+  "MoMo-Adam",
+  "Optimistic Gradient Descent",
+  "Schedule-Free AdamW",
+  "Schedule-Free SGD",
+  "Stochastic gradient Langevin dynamics",
+  "coordinate descent",
+  "mirror descent",
+  "nonlinear conjugate gradient"
+ ],
+ "proposed": {
+  "Barzilai–Borwein method": "Barzilai",
+  "Frank-Wolfe": "Frank",
+  "Landweber iteration": "Landweber"
+ },
+ "verdicts": {
+  "Barzilai–Borwein method\tBarzilai": [
+   "no",
+   "Barzilai is a surname; Barzilai–Borwein is named for two people, so Barzilai alone is ambiguous."
+  ],
+  "Frank-Wolfe\tFrank": [
+   "no",
+   "Frank is a common given name and word; ambiguous, not used for this algorithm."
+  ],
+  "Landweber iteration\tLandweber": [
+   "no",
+   "Landweber is a surname; the method is named 'Landweber iteration', and it is not typically called an optimizer by surname alone."
+  ]
+ }
+}

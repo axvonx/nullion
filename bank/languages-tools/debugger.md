@@ -105,7 +105,7 @@ id: debugger · domain: languages-tools · status: approved
 - Venkman (auto)
 - Omniscient Debugger (auto)
 - ODT | On-line Debugging Tool (auto)
-- CA/EZTEST (auto)
+- CA/EZTEST | EZTEST (auto)
 
 ## Bit Flip
 - acid

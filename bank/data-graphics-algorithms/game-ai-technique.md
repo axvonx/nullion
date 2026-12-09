@@ -116,7 +116,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 - null-move heuristic | null-move pruning (auto)
 - late move reductions | LMR (auto)
 - aspiration window | aspiration search (auto)
-- Zobrist hashing | Zobrist keys (auto)
+- Zobrist hashing | Zobrist keys | Zobrist (auto)
 - potential fields (auto)
 - utility curves (auto)
 - behaviour cloning (auto)

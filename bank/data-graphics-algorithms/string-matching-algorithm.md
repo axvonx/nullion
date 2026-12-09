@@ -13,7 +13,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Boyer-Moore-Horspool | Boyer–Moore–Horspool algorithm | Horspool | Horspool algorithm | BMH (auto)
 
 ## Memory leak
-- Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm (auto)
+- Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm | Corasick (auto)
 
 ## Race condition
 - Galil–Giancarlo algorithm (auto)

@@ -1,0 +1,59 @@
+{
+ "asked": [
+  "AUTO-INC lock",
+  "BPF spin lock",
+  "Eisenberg & McGuire algorithm",
+  "IS lock",
+  "IX lock",
+  "Index locking",
+  "Lamport's distributed mutual exclusion algorithm",
+  "Naimi–Trehel algorithm",
+  "Ricart–Agrawala algorithm",
+  "Robust Mutex",
+  "Suzuki–Kasami algorithm",
+  "binary semaphore",
+  "bit spinlock",
+  "counting semaphore",
+  "critical section",
+  "executive spin lock",
+  "fast mutex",
+  "guarded mutex",
+  "in-stack queued spin lock",
+  "insert intention lock",
+  "interrupt spin lock",
+  "key-range lock",
+  "locks with ordered sharing",
+  "multiple granularity locking",
+  "named mutex",
+  "next-key lock",
+  "parking lot lock",
+  "partitioned ticket lock",
+  "percpu rwsem",
+  "raw spinlock",
+  "relation extension lock",
+  "room synchronization",
+  "sleep mutex",
+  "spin mutex",
+  "sx lock",
+  "ww mutex"
+ ],
+ "proposed": {
+  "Eisenberg & McGuire algorithm": "Eisenberg",
+  "Naimi–Trehel algorithm": "Naimi",
+  "Ricart–Agrawala algorithm": "Ricart"
+ },
+ "verdicts": {
+  "Eisenberg & McGuire algorithm\tEisenberg": [
+   "no",
+   "Eisenberg is a surname and disambiguation page; ambiguous, not used alone for the algorithm."
+  ],
+  "Naimi–Trehel algorithm\tNaimi": [
+   "no",
+   "Naimi alone is a surname; the algorithm is known by the pair Naimi–Trehel."
+  ],
+  "Ricart–Agrawala algorithm\tRicart": [
+   "no",
+   "Ricart is a surname article; the algorithm is Ricart–Agrawala, and Ricart alone isn't standard."
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "asked": [
+  "AVX-512",
+  "AVX-IFMA",
+  "AVX-NE-CONVERT",
+  "AVX-VNNI",
+  "AVX-VNNI-INT16",
+  "AVX-VNNI-INT8",
+  "AVX10.2",
+  "AVX512-4FMAPS",
+  "AVX512-4VNNIW",
+  "AVX512-BMM",
+  "Alpha MVI",
+  "MIPS MDMX",
+  "MIPS-3D",
+  "PA-RISC MAX",
+  "SSE4.1"
+ ],
+ "proposed": {
+  "AVX512-4FMAPS": "4FMAPS",
+  "AVX512-4VNNIW": "4VNNIW",
+  "Alpha MVI": "MVI",
+  "MIPS MDMX": "MDMX"
+ },
+ "verdicts": {
+  "AVX512-4FMAPS\t4FMAPS": [
+   "yes",
+   "4FMAPS is the distinctive feature name; used for AVX512-4FMAPS only."
+  ],
+  "AVX512-4VNNIW\t4VNNIW": [
+   "yes",
+   "4VNNIW is the distinctive feature name; used for AVX512-4VNNIW only."
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "asked": [
+  "Angular injector",
+  "Aura.Di",
+  "Aurelia DI",
+  "Avaje Inject",
+  "Boost.DI",
+  "Bottle.js",
+  "Dimension-DI",
+  "Go-Spring",
+  "GoLobby Container",
+  "Google Fruit",
+  "IOC-golang",
+  "JBoss Seam",
+  "Jodd Petite",
+  "League Container",
+  "Managed Extensibility Framework (MEF)",
+  "Microsoft.Extensions.DependencyInjection",
+  "NestJS injector",
+  "PHP-DI",
+  "Pico Container",
+  "Pure.DI",
+  "Puzzle.NFactory",
+  "Quarkus ArC",
+  "Ray.Di",
+  "S2Container.NET",
+  "Simple Injector",
+  "Spring.Net",
+  "Uber fx",
+  "VS MEF",
+  "container-ioc",
+  "dependency-injector",
+  "di-wise",
+  "dry-auto_inject",
+  "dry-container",
+  "facebookgo/inject",
+  "go-argmapper",
+  "go-beans",
+  "inject.dart",
+  "injection-js",
+  "kotlin-inject",
+  "laminas-di",
+  "laminas-servicemanager",
+  "needle-di",
+  "node-dependency-injection",
+  "python-injection",
+  "react-ioc",
+  "react-magnetic-di",
+  "samber/do",
+  "swift-dependencies",
+  "that-depends",
+  "typescript-ioc"
+ ],
+ "proposed": {
+  "Google Fruit": "Fruit"
+ },
+ "verdicts": {
+  "Google Fruit\tFruit": [
+   "no",
+   "Bare 'Fruit' is a common word for food; programmers would not say it for Google Fruit."
+  ]
+ }
+}

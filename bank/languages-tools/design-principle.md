@@ -18,7 +18,7 @@ id: design-principle · domain: languages-tools · status: approved
 ## Null pointer exception
 - Convention over configuration | Convention over code | CoC (auto)
 - Privacy by design | PbD (auto)
-- Law of Demeter | Principle of least knowledge (auto)
+- Law of Demeter | Principle of least knowledge | Demeter (auto)
 - Liskov substitution principle | Liskov substitution | LSP | Behavioral subtyping (auto)
 - Principle of least privilege | least privilege | PoLP | Principle of least authority (auto)
 - Data minimization | Data minimisation (auto)
@@ -59,7 +59,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Amdahl's law (auto)
 - Kerckhoffs's principle | Kerckhoffs's law (auto)
 - Brooks's law (auto)
-- Hyrum's law (auto)
+- Hyrum's law | Hyrum (auto)
 - Rule of Three | Apply the Rule of three (auto)
 - Do The Simplest Thing That Could Possibly Work (auto)
 - Encapsulate What Varies | Encapsulate What Changes (auto)

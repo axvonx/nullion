@@ -33,7 +33,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Denver International Airport baggage system | DIA baggage system | BAE Automated Systems baggage system | Denver airport baggage system | Denver baggage (auto)
 - Mars Polar Lander | MPL | NASA Mars Polar Lander (auto)
 - Horizon Post Office scandal | Horizon IT scandal | Post Office Horizon (auto)
-- Pentium F00F bug | F00F bug (auto)
+- Pentium F00F bug | F00F bug | F00F (auto)
 - Patriot missile Dhahran failure | Dhahran Patriot missile failure | software error of a MIM-104 Patriot | Patriot missile | Patriot missile failure (auto)
 - Apollo 1202 alarm | 1202 alarm | 1202 program alarm | Apollo 11 1202 alarm (auto)
 - Windows Metafile vulnerability | WMF vulnerability (auto)

@@ -168,7 +168,7 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - HDF4 | vnd.hdfgroup.hdf4 (auto)
 - CAR | vnd.ipld.car (auto)
 - Mapbox Vector Tile | vnd.mapbox-vector-tile (auto)
-- Apache CarbonData (auto)
+- Apache CarbonData | CarbonData (auto)
 - BiM (auto)
 - NDR | Network Data Representation (auto)
 - OIOXML (auto)

@@ -1,0 +1,32 @@
+{
+ "asked": [
+  "APT-RPM",
+  "Emdebian Grip",
+  "Enthought Canopy",
+  "F-Droid",
+  "FreeBSD Ports",
+  "M23 software distribution system",
+  "OpenBSD ports",
+  "Racket Packages",
+  "SMP/E",
+  "Windows Installer",
+  "apt-build",
+  "apt-cyg",
+  "deps.clj",
+  "elm-get",
+  "grt.frege",
+  "main.actor",
+  "pkg_add",
+  "psc-package",
+  "slapt-get"
+ ],
+ "proposed": {
+  "Enthought Canopy": "Canopy"
+ },
+ "verdicts": {
+  "Enthought Canopy\tCanopy": [
+   "no",
+   "Common word, disambiguation page; Canopy also names other software, e.g. Canopy Network; ambiguous for this prompt."
+  ]
+ }
+}

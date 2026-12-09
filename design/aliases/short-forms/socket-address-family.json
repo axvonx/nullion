@@ -1,0 +1,38 @@
+{
+ "asked": [
+  "AF_ALG",
+  "AF_ASH",
+  "AF_ATM",
+  "AF_BRIDGE",
+  "AF_BTH",
+  "AF_CAIF",
+  "AF_DLI",
+  "AF_ECMA",
+  "AF_HYLINK",
+  "AF_HYPERV",
+  "AF_IB",
+  "AF_IMPLINK",
+  "AF_ISDN",
+  "AF_LAT",
+  "AF_LINK",
+  "AF_LLC",
+  "AF_MPLS",
+  "AF_NATM",
+  "AF_NDRV",
+  "AF_OSI",
+  "AF_PUP",
+  "AF_ROSE",
+  "AF_ROUTE",
+  "AF_SYSTEM",
+  "AF_WANPIPE"
+ ],
+ "proposed": {
+  "AF_WANPIPE": "Wanpipe"
+ },
+ "verdicts": {
+  "AF_WANPIPE\tWanpipe": [
+   "no",
+   "Wanpipe is a Sangoma WAN driver family; bare name is not the address family constant, ambiguous and unfamiliar."
+  ]
+ }
+}

@@ -18,7 +18,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - NIST P-224 (auto)
 
 ## Race condition
-- ANSSI FRP256v1 (auto)
+- ANSSI FRP256v1 | FRP256 (auto)
 
 ## Heisenbug
 - BLS24-315 (auto)

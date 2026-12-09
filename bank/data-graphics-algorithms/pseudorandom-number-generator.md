@@ -96,7 +96,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - middle-square method | middle square | von Neumann middle-square (auto)
 - self-shrinking generator (auto)
 - Wichmann–Hill generator (auto)
-- Naor–Reingold pseudorandom function (auto)
+- Naor–Reingold pseudorandom function | Naor-Reingold (auto)
 - Coveyou | gsl_rng_coveyou (auto)
 - Fishman18 | gsl_rng_fishman18 (auto)
 - Fishman20 | gsl_rng_fishman20 (auto)

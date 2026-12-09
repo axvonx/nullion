@@ -104,7 +104,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Piret-Quisquater attack (auto)
 - linear cryptanalysis | linear attack | linear cryptanalysis attack (auto)
 - fault attack | fault injection attack | fault injection (auto)
-- Kasiski examination (auto)
+- Kasiski examination | Kasiski (auto)
 - black-bag cryptanalysis (auto)
 - Coppersmith's attack (auto)
 - slide attack | sliding attack (auto)

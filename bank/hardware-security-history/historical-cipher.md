@@ -90,7 +90,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Rasterschlüssel 44 (auto)
 - Reihenschieber (auto)
 - Arnold Cipher (auto)
-- Mlecchita vikalpa (auto)
+- Mlecchita vikalpa | Mlecchita (auto)
 - Reservehandverfahren (auto)
 - Sheshach (auto)
 - BID/60 (auto)
@@ -162,7 +162,7 @@ id: historical-cipher · domain: hardware-security-history · status: approved
 - Poem code (auto)
 - Rockex (auto)
 - Short Weather Cipher (auto)
-- Syko Cipher Device (auto)
+- Syko Cipher Device | Syko (auto)
 - Theban alphabet (auto)
 - Wadsworth's cipher (auto)
 

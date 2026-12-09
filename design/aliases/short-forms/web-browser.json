@@ -1,0 +1,87 @@
+{
+ "asked": [
+  "360 Secure Browser",
+  "360 Web Browser",
+  "AMSD Ariadna",
+  "ANT Fresco",
+  "AOL Explorer",
+  "AT&T Pogo",
+  "AirMosaic Internet in a Box",
+  "Amazon Silk",
+  "Baidu Mobile Browser",
+  "CM Browser",
+  "Comodo Dragon",
+  "Comodo IceDragon",
+  "Cốc Cốc",
+  "DOS Applications for Internet Use",
+  "DR-WebSpyder",
+  "DoD Secure Kiosk",
+  "Dolphin Anty",
+  "DuckDuckGo Browser",
+  "DuckDuckGo Private Browser",
+  "Emacs/W3",
+  "Firefox Focus",
+  "Firefox Lite",
+  "IBM Home Page Reader",
+  "Internet Channel",
+  "Internet Explorer Mobile",
+  "Internet Explorer for Mac",
+  "Iris Browser",
+  "K-Meleon",
+  "Kirix Strata",
+  "Line Mode Browser",
+  "MSN Explorer",
+  "Meta Quest Browser",
+  "Mosaic-CK",
+  "Mozilla Application Suite",
+  "MultiWeb Internet Browser",
+  "Naver Whale",
+  "Netscape Communicator",
+  "Nintendo DS Browser",
+  "Nokia Xpress",
+  "Opera Coast",
+  "Opera GX",
+  "Opera Mini",
+  "Opera Mobile",
+  "Opera Neon",
+  "Oracle PowerBrowser",
+  "Pale Moon",
+  "Puffin Browser",
+  "SRWare Iron",
+  "Spyglass Mosaic",
+  "Torch Browser",
+  "Ungoogled Chromium",
+  "VMS Mosaic",
+  "Vision Mobile Browser",
+  "Wii Internet Channel",
+  "XB Browser",
+  "Yahoo Axis",
+  "ZAC Browser"
+ ],
+ "proposed": {
+  "AMSD Ariadna": "Ariadna",
+  "AirMosaic Internet in a Box": "AirMosaic",
+  "DR-WebSpyder": "WebSpyder",
+  "MultiWeb Internet Browser": "MultiWeb",
+  "Ungoogled Chromium": "Ungoogled",
+  "ZAC Browser": "ZAC"
+ },
+ "verdicts": {
+  "AMSD Ariadna\tAriadna": [
+   "no",
+   "Ariadna is a given name; players wouldn't use it for the browser, ambiguous."
+  ],
+  "DR-WebSpyder\tWebSpyder": [
+   "yes",
+   "WebSpyder redirects to the article; the unique, distinctive name of the browser."
+  ],
+  "MultiWeb Internet Browser\tMultiWeb": [
+   "yes",
+   "MultiWeb is distinctive, unambiguous, and the natural short name for this browser."
+  ],
+  "Ungoogled Chromium\tUngoogled": [
+   "no",
+   "Ungoogled is a generic adjective; the browser is called Ungoogled Chromium, and other ungoogled forks exist."
+  ]
+ }
+}

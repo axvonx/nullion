@@ -1,0 +1,46 @@
+{
+ "asked": [
+  "ALL(*) parsing",
+  "Augmented transition network",
+  "Bounded-context parser",
+  "Burke–Fisher error repair",
+  "Canonical LR(1) parser",
+  "Frost-Hafiz-Callaghan parsing",
+  "GLL parser",
+  "LL(*) parsing",
+  "LL(k) parsing",
+  "LR parser",
+  "LR(0) parsing",
+  "LR(k) parsing",
+  "Left-corner chart parser",
+  "PEG parsing",
+  "Pika parsing",
+  "Predictive parser",
+  "Scannerless parsing",
+  "Simple precedence parser",
+  "Unger's parsing method",
+  "bounded-context parsing",
+  "canonical LR(1) parsing",
+  "chart parser",
+  "left corner parser",
+  "operator-precedence parser",
+  "parsing with derivatives",
+  "precedence climbing",
+  "predictive parsing",
+  "recursive ascent parser",
+  "recursive descent parser",
+  "shunting yard algorithm",
+  "simple precedence parsing",
+  "tail recursive parser"
+ ],
+ "proposed": {
+  "Unger's parsing method": "Unger",
+  "shunting yard algorithm": "Shunting"
+ },
+ "verdicts": {
+  "Unger's parsing method\tUnger": [
+   "no",
+   "Unger is a surname article; programmers don't say bare 'Unger' for the parsing method."
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "asked": [
+  "Appel collector",
+  "Appel-Ellis-Li real-time concurrent collection",
+  "Bacon-Rajan cycle collection",
+  "Baker's real-time copying collection",
+  "Bartlett's mostly-copying collection",
+  "Boehm–Demers–Weiser garbage collector",
+  "Brooks forwarding pointer",
+  "Concurrent Mark Sweep (CMS) collector",
+  "Deutsch-Schorr-Waite algorithm",
+  "Garbage-First (G1) collector",
+  "Goldberg's tagless garbage collection",
+  "Mark-compact algorithm",
+  "One-bit reference counting",
+  "Parallel GC",
+  "RC Immix",
+  "Serial GC",
+  "accurate garbage collection",
+  "concurrent garbage collection",
+  "conservative garbage collection",
+  "generational ZGC",
+  "incremental garbage collection",
+  "mark-compact",
+  "mark-sweep",
+  "mostly parallel GC",
+  "snapshot-at-the-beginning",
+  "tri-color marking",
+  "trial deletion",
+  "weighted reference counting"
+ ],
+ "proposed": {
+  "Bartlett's mostly-copying collection": "Bartlett",
+  "Boehm–Demers–Weiser garbage collector": "Boehm",
+  "Deutsch-Schorr-Waite algorithm": "Schorr-Waite"
+ },
+ "verdicts": {
+  "Bartlett's mostly-copying collection\tBartlett": [
+   "no",
+   "Bartlett is a surname; the answer is a specific named collector, ambiguous and not used bare."
+  ],
+  "Deutsch-Schorr-Waite algorithm\tSchorr-Waite": [
+   "yes",
+   "Schorr-Waite is the common name for this pointer-reversal marking algorithm, unambiguous."
+  ]
+ }
+}

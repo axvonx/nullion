@@ -1,0 +1,83 @@
+{
+ "asked": [
+  ".ARM.attributes",
+  ".BTF_ids",
+  ".SUNW_bss",
+  ".SUNW_capchain",
+  ".SUNW_capinfo",
+  ".SUNW_ctf",
+  ".SUNW_dynsymnsort",
+  ".SUNW_dynsymsort",
+  ".SUNW_dyntlssort",
+  ".SUNW_ldynsym",
+  ".SUNW_move",
+  ".SUNW_syminfo",
+  ".SUNW_symsort",
+  ".SUNW_symtabnsort",
+  ".SUNW_symtabsort",
+  ".SUNW_symtlssort",
+  ".data..percpu",
+  ".debug_abbrev",
+  ".debug_aranges",
+  ".debug_frame",
+  ".debug_info",
+  ".debug_line",
+  ".debug_ranges",
+  ".debug_str",
+  ".eh_frame",
+  ".eh_frame_hdr",
+  ".fini_array",
+  ".gcc_except_table",
+  ".gnu.hash",
+  ".gnu.linkonce.this_module",
+  ".gnu_debugaltlink",
+  ".gnu_debuglink",
+  ".got.plt",
+  ".init.data",
+  ".init.text",
+  ".init_array",
+  ".linker-options",
+  ".llvm.call-graph-profile",
+  ".llvm_faultmaps",
+  ".llvm_stackmaps",
+  ".note.ABI-tag",
+  ".note.GNU-stack",
+  ".note.Linux",
+  ".note.gnu.build-id",
+  ".note.gnu.property",
+  ".note.stapsdt",
+  ".plt.got",
+  ".preinit_array",
+  ".rel.dyn",
+  ".rel.plt",
+  ".rela.dyn",
+  ".rela.plt",
+  ".rela.text",
+  ".rodata.str1.1",
+  ".stack_sizes",
+  ".stapsdt.base",
+  ".symtab_shndx",
+  ".tm_clone_table",
+  "__ex_table"
+ ],
+ "proposed": {
+  ".gnu_debugaltlink": "debugaltlink",
+  ".gnu_debuglink": "debuglink",
+  ".llvm_faultmaps": "faultmaps",
+  ".llvm_stackmaps": "stackmaps"
+ },
+ "verdicts": {
+  ".gnu_debugaltlink\tdebugaltlink": [
+   "no",
+   "Dropping '.gnu_' prefix and dot; 'debugaltlink' is not how people name the section."
+  ],
+  ".llvm_faultmaps\tfaultmaps": [
+   "no",
+   "Rarely used bare; 'faultmaps' is not a common name for the section."
+  ],
+  ".llvm_stackmaps\tstackmaps": [
+   "yes",
+   "'stackmaps' is commonly used for the LLVM stack maps section; unique to that."
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "asked": [
+  "3D GameStudio",
+  "4A Engine",
+  "Action Game Maker",
+  "Aleph One",
+  "AnKi 3D Engine",
+  "Babylon.js",
+  "C4 Engine",
+  "Chrome Engine 6",
+  "Crystal Space",
+  "Cube 2",
+  "Cube 2 Engine",
+  "Cube Engine",
+  "DX Studio",
+  "Dark Basic",
+  "DimensioneX Multiplayer Engine",
+  "Doom engine",
+  "Drag[en]gine",
+  "Enigma Engine",
+  "Falling Everything Engine",
+  "Flowlab.io",
+  "FreeSpace Open",
+  "Future Pinball",
+  "G3D Innovation Engine",
+  "GB Studio",
+  "Gold Box",
+  "HARFANG 3D",
+  "Hork-Source",
+  "Infinite Reality Engine",
+  "LiteScene.js",
+  "MOLEK-SYNTEZ",
+  "MT Framework",
+  "Mach Engine",
+  "Microsoft MakeCode Arcade",
+  "Mini Micro",
+  "Moai SDK",
+  "Nu Game Engine",
+  "PICO-8",
+  "Panta Rhei",
+  "Pie in the Sky",
+  "Pixel Game Maker MV",
+  "Platinum Arts Sandbox",
+  "Quake II engine",
+  "RE Engine",
+  "REDengine 3",
+  "RPG Maker",
+  "RPG in a Box",
+  "S&box",
+  "Shark 3D",
+  "Silent Storm engine",
+  "Sim RPG Maker",
+  "Spartan Engine",
+  "TIC-80",
+  "Thousand Parsec",
+  "UbiArt Framework",
+  "V-Play",
+  "Vicarious Visions Alchemy",
+  "Virtual Theatre",
+  "Visionaire Studio",
+  "Visual Pinball",
+  "Wolfenstein 3D engine",
+  "Z-machine",
+  "ct.js"
+ ],
+ "proposed": {
+  "AnKi 3D Engine": "AnKi",
+  "DimensioneX Multiplayer Engine": "DimensioneX",
+  "Flowlab.io": "Flowlab",
+  "HARFANG 3D": "Harfang",
+  "Hork-Source": "Hork",
+  "MOLEK-SYNTEZ": "Molek",
+  "UbiArt Framework": "UbiArt",
+  "Visionaire Studio": "Visionaire"
+ },
+ "verdicts": {
+  "AnKi 3D Engine\tAnKi": [
+   "no",
+   "AnKi is a well-known flashcard app; ambiguous with the engine"
+  ],
+  "DimensioneX Multiplayer Engine\tDimensioneX": [
+   "yes",
+   "DimensioneX is the usual name for this engine, unambiguous"
+  ],
+  "Flowlab.io\tFlowlab": [
+   "yes",
+   "Flowlab is the common name for the game creation tool"
+  ],
+  "HARFANG 3D\tHarfang": [
+   "yes",
+   "Harfang is commonly used for the HARFANG 3D engine in the game dev community"
+  ],
+  "Hork-Source\tHork": [
+   "no",
+   "Hork has its own Wikipedia article, a different thing"
+  ],
+  "UbiArt Framework\tUbiArt": [
+   "yes",
+   "UbiArt is the common name for UbiArt Framework, unambiguous"
+  ],
+  "Visionaire Studio\tVisionaire": [
+   "no",
+   "Visionaire has its own Wikipedia article, a different thing (magazine)"
+  ]
+ }
+}

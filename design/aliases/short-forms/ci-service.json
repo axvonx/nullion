@@ -1,0 +1,73 @@
+{
+ "asked": [
+  "Abstruse CI",
+  "Apache Continuum",
+  "Apache Gump",
+  "Argo Workflows",
+  "Azure DevOps",
+  "Azure Pipelines",
+  "Bitbucket Pipelines",
+  "Capawesome Cloud",
+  "Cirrus CI",
+  "CloudBees CI",
+  "Continua CI",
+  "Crow CI",
+  "Earthly CI",
+  "Expo Application Services",
+  "Forgejo Actions",
+  "GitHub Actions",
+  "GitLab CI",
+  "Gitea Actions",
+  "Google Cloud Build",
+  "Harness CI",
+  "Heroku CI",
+  "IBM Rational Team Concert",
+  "Jaypore CI",
+  "Kraken CI",
+  "Magnum CI",
+  "OpenMake Meister",
+  "Probo.CI",
+  "Sail CI",
+  "Snap CI",
+  "Strider CI",
+  "Visual Studio App Center",
+  "Woodpecker CI",
+  "Xcode Cloud",
+  "builds.sr.ht",
+  "flow.ci"
+ ],
+ "proposed": {
+  "Abstruse CI": "Abstruse",
+  "Continua CI": "Continua",
+  "Jaypore CI": "Jaypore",
+  "OpenMake Meister": "Meister",
+  "Strider CI": "Strider",
+  "Woodpecker CI": "Woodpecker"
+ },
+ "verdicts": {
+  "Abstruse CI\tAbstruse": [
+   "no",
+   "Common word meaning obscure; players wouldn't type it for this CI service."
+  ],
+  "Continua CI\tContinua": [
+   "yes",
+   "Continua is a distinctive name used for Continua CI alone."
+  ],
+  "Jaypore CI\tJaypore": [
+   "yes",
+   "Jaypore is a unique product name; only Jaypore CI uses it."
+  ],
+  "OpenMake Meister\tMeister": [
+   "no",
+   "Meister is a generic German word/title; also Meister is a different product family (Mistral/Meister)."
+  ],
+  "Strider CI\tStrider": [
+   "yes",
+   "Strider is commonly used for Strider CI, an open-source CI/CD tool."
+  ],
+  "Woodpecker CI\tWoodpecker": [
+   "yes",
+   "Woodpecker is commonly used for the Woodpecker CI tool, a Drone fork."
+  ]
+ }
+}

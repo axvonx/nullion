@@ -1,0 +1,60 @@
+{
+ "asked": [
+  "ARM Cortex-A12",
+  "ARM Cortex-A17",
+  "ARM966E-S",
+  "ARM968E-S",
+  "Broadcom Brahma-B15",
+  "C1-Nano",
+  "C1-Premium",
+  "C1-Pro",
+  "C1-Ultra",
+  "C2-Ultra",
+  "Cortex-A12",
+  "Cortex-A32",
+  "Cortex-A34",
+  "Cortex-A5",
+  "Cortex-A7",
+  "Cortex-A8",
+  "Cortex-A9",
+  "Cortex-M52",
+  "Cortex-R52+",
+  "Cortex-R7",
+  "Cortex-R8",
+  "Cortex-R82",
+  "Cortex-X2",
+  "Cortex-X3",
+  "Cortex-X4",
+  "Denver 2",
+  "Exynos M1",
+  "Exynos M3",
+  "HiSilicon TaiShan v110",
+  "Marvell PJ4",
+  "Marvell Sheeva",
+  "Neoverse E1",
+  "Neoverse N1",
+  "Neoverse N2",
+  "Neoverse N3",
+  "Neoverse V1",
+  "Neoverse V2",
+  "Neoverse V3",
+  "Qualcomm Krait",
+  "Qualcomm Oryon",
+  "Qualcomm Scorpion",
+  "STAR-MC1",
+  "X-Gene"
+ ],
+ "proposed": {
+  "Marvell PJ4": "PJ4",
+  "Marvell Sheeva": "Sheeva",
+  "Qualcomm Krait": "Krait",
+  "Qualcomm Oryon": "Oryon",
+  "Qualcomm Scorpion": "Scorpion"
+ },
+ "verdicts": {
+  "Marvell PJ4\tPJ4": [
+   "yes",
+   "PJ4 is the Marvell core's actual name; Marvell prefix just identifies vendor, no other thing uses PJ4."
+  ]
+ }
+}

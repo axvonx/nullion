@@ -1,0 +1,43 @@
+{
+ "asked": [
+  "BYACC/J",
+  "CL-Yacc",
+  "CL-peg",
+  "Coco/R",
+  "Compiler Description Language",
+  "DMS Software Reengineering Toolkit",
+  "Grammar-Kit",
+  "JS/CC",
+  "KDevelop-PG-Qt",
+  "META II",
+  "ML-Yacc",
+  "Nemerle.Peg",
+  "PEG.js",
+  "Parrot Grammar Engine",
+  "Parse::Yapp",
+  "S/SL",
+  "SDF/SGLR",
+  "SLK [ 31 ]",
+  "Scannerless Boolean Parser",
+  "Spirit Parser Framework",
+  "Sweet Parser",
+  "TP Yacc",
+  "TREE-META",
+  "Tunnel Grammar Studio",
+  "Visual BNF",
+  "cpp-peglib",
+  "peg/leg",
+  "php-peg",
+  "rust-peg",
+  "tree-sitter"
+ ],
+ "proposed": {
+  "cpp-peglib": "peglib"
+ },
+ "verdicts": {
+  "cpp-peglib\tpeglib": [
+   "yes",
+   "peglib is the library's actual name; cpp-peglib is its repo name, no other thing uses it."
+  ]
+ }
+}

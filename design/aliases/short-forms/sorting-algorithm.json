@@ -1,0 +1,61 @@
+{
+ "asked": [
+  "Adaptive heap sort",
+  "American flag sort",
+  "Batcher odd–even mergesort",
+  "Block sort",
+  "Cartesian tree sort",
+  "Cascade merge sort",
+  "Interpolation sort",
+  "J sort",
+  "Kirkpatrick–Reisch sort",
+  "Polyphase merge sort",
+  "Proportion extend sort",
+  "Proxmap sort",
+  "Quantum sort",
+  "Sorting network",
+  "Stalin sort",
+  "Weak-heap sort",
+  "X + Y sorting",
+  "bead sort",
+  "bitonic sort",
+  "bubble sort",
+  "bucket sort",
+  "cocktail shaker sort",
+  "comb sort",
+  "counting sort",
+  "cycle sort",
+  "exchange sort",
+  "gnome sort",
+  "insertion sort",
+  "library sort",
+  "merge-insertion sort",
+  "multi-key quicksort",
+  "odd–even sort",
+  "oscillating merge sort",
+  "pairwise sorting network",
+  "pancake sorting",
+  "patience sorting",
+  "pigeonhole sort",
+  "radix sort",
+  "selection sort",
+  "sleep sort",
+  "spaghetti sort",
+  "stooge sort",
+  "strand sort",
+  "tournament sort",
+  "tree sort"
+ ],
+ "proposed": {
+  "bubble sort": "bubble",
+  "pancake sorting": "pancake",
+  "spaghetti sort": "spaghetti",
+  "stooge sort": "stooge"
+ },
+ "verdicts": {
+  "pancake sorting\tpancake": [
+   "no",
+   "Bare 'pancake' is the food; nobody names the sorting algorithm just 'pancake' in this prompt."
+  ]
+ }
+}

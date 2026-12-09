@@ -1,0 +1,72 @@
+{
+ "asked": [
+  ".NET nanoFramework",
+  "AML interpreter",
+  "Apple SWEET16",
+  "Azul Platform Prime",
+  "Blackdown Java",
+  "CHIP-8",
+  "Cairo VM",
+  "Da Vinci Machine",
+  "Dalvik Turbo",
+  "Emacs Lisp bytecode",
+  "Guile VM",
+  "Java Card VM",
+  "Jikes RVM",
+  "Jupiter JVM",
+  "K virtual machine",
+  "Maxine Virtual Machine",
+  "Microsoft Java Virtual Machine",
+  "Microsoft P-code",
+  "Mika VM",
+  "Move VM",
+  "O-code machine",
+  "P-Code",
+  "Pawn AMX",
+  "Portable.NET",
+  "Racket BC",
+  "Scheme 48",
+  "Smalltalk-80",
+  "Solana sBPF",
+  "Spin interpreter",
+  "Squeak Cog",
+  "Stackless Python",
+  "Sun CVM",
+  "TADS VM",
+  "UCSD Pascal P-machine",
+  "Unladen Swallow",
+  "Wonka VM",
+  "Z-machine",
+  "eBPF for Windows",
+  "p-code machine"
+ ],
+ "proposed": {
+  ".NET nanoFramework": "nanoFramework",
+  "Blackdown Java": "Blackdown",
+  "Maxine Virtual Machine": "Maxine",
+  "Stackless Python": "Stackless",
+  "Unladen Swallow": "Unladen"
+ },
+ "verdicts": {
+  ".NET nanoFramework\tnanoFramework": [
+   "no",
+   "nanoFramework is a project name; dropping .NET is plausible but unverified, no article"
+  ],
+  "Blackdown Java\tBlackdown": [
+   "no",
+   "Blackdown is a disambiguation page; also a place and hills, ambiguous"
+  ],
+  "Maxine Virtual Machine\tMaxine": [
+   "yes",
+   "Maxine is commonly used for the research VM, though disambiguation page exists"
+  ],
+  "Stackless Python\tStackless": [
+   "yes",
+   "Stackless redirects to Stackless Python; commonly used shorthand"
+  ],
+  "Unladen Swallow\tUnladen": [
+   "no",
+   "Unladen alone is not commonly used; people say Unladen Swallow"
+  ]
+ }
+}

@@ -47,7 +47,7 @@ id: elf-section · domain: os-systems · status: approved
 - .stapsdt.base (auto)
 - .gnu_debugaltlink (auto)
 - .stack_sizes (auto)
-- .llvm_stackmaps (auto)
+- .llvm_stackmaps | stackmaps (auto)
 - .llvm.call-graph-profile (auto)
 - .llvm_faultmaps (auto)
 - .ARM.attributes (auto)

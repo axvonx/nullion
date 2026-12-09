@@ -1,0 +1,487 @@
+{
+ "asked": [
+  "3Dlabs GLINT",
+  "3Dlabs Oxygen",
+  "3Dlabs Wildcat",
+  "3dfx Voodoo Rush",
+  "AMD APU graphics",
+  "AMD Instinct MI350X",
+  "AMD MxGPU",
+  "AMD Radeon HD 2600 XT",
+  "AMD Radeon HD 2900 GT",
+  "AMD Radeon HD 2900 XT",
+  "AMD Radeon RX 5000 series",
+  "AMD Radeon RX 6000 series",
+  "AMD Radeon RX 7000 series",
+  "ATI Wonder",
+  "Adreno 740",
+  "All-in-Wonder",
+  "Apple 80-Column Text Card",
+  "Apple AGX",
+  "Apple M-series GPU",
+  "Apple M1 GPU",
+  "Arc Pro",
+  "Cromemco Octart",
+  "Elan Graphics",
+  "Extended Video Graphics Array",
+  "FireMV 2200 PCIe",
+  "FireMV 2400 PCIe",
+  "FirePro 2450 Multi-View",
+  "FirePro 2460 Multi-View",
+  "FirePro D-Series",
+  "FirePro Remote",
+  "FirePro S9150",
+  "FirePro W9100",
+  "GMA 3100",
+  "GMA X3000",
+  "GeForce 100",
+  "GeForce 2",
+  "GeForce 200",
+  "GeForce 256",
+  "GeForce 300",
+  "GeForce 4",
+  "GeForce 400",
+  "GeForce 500",
+  "GeForce 6",
+  "GeForce 600",
+  "GeForce 7",
+  "GeForce 700",
+  "GeForce 8",
+  "GeForce 800M",
+  "GeForce 8M",
+  "GeForce 9",
+  "GeForce 9M",
+  "GeForce FX",
+  "GeForce FX Go",
+  "GeForce GT 1030",
+  "GeForce GT 240",
+  "GeForce GT 710",
+  "GeForce GTX 16",
+  "GeForce GTX 280",
+  "GeForce GTX TITAN Z",
+  "GeForce Go",
+  "GeForce Go 6",
+  "GeForce MX",
+  "GeForce PCX",
+  "GeForce RTX 2050",
+  "GeForce RTX 5060",
+  "GeForce2 GTS",
+  "GeForce2 MX",
+  "GeForce4 MX",
+  "GeForce4 Ti",
+  "HP Visualize fx",
+  "Hitachi HD63484 ACRTC",
+  "Hyper-V synthetic video",
+  "IBM GXT",
+  "Inmos G364",
+  "Intel Arc B580",
+  "Intel Data Center GPU Max",
+  "Intel Extreme Graphics",
+  "Intel GMA 950",
+  "Intel GMA X3100",
+  "Intel Iris Graphics",
+  "Intel Iris Pro Graphics",
+  "Intel UHD Graphics",
+  "Iris Xe Graphics",
+  "Kyro II",
+  "MOS Technology 8568",
+  "MOS Technology VIC-II",
+  "Mali-G78",
+  "Mali-T760",
+  "Matrox Graphics eXpansion Module",
+  "Microsoft Basic Display Adapter",
+  "Mobility FireGL 7800",
+  "Mobility FireGL 9000",
+  "Mobility FireGL T2",
+  "Mobility FireGL T2e",
+  "Mobility FireGL V3100",
+  "Mobility FireGL V3200",
+  "Mobility FireGL V5000",
+  "Mobility FireGL V5200",
+  "Mobility FireGL V5250",
+  "Mobility FireGL V5600",
+  "Mobility FireGL V5700",
+  "Mobility FireGL V5725",
+  "Mobility Quadro NVS",
+  "Mobility Radeon",
+  "Motorola 6847",
+  "NVIDIA Ion",
+  "NVIDIA NVS",
+  "NVIDIA T1000",
+  "NVIDIA vGPU",
+  "Number Nine Imagine 128",
+  "Oak OTI-067",
+  "PC Weasel 2000",
+  "Paradise PVGA1A",
+  "Ponte Vecchio",
+  "PowerVR PCX1",
+  "PowerVR SGX",
+  "QEMU Cirrus VGA",
+  "QEMU stdvga",
+  "Quadro 6000",
+  "Quadro CX",
+  "Quadro DCC",
+  "Quadro DDR",
+  "Quadro FX",
+  "Quadro FX Go",
+  "Quadro GV100",
+  "Quadro Go GL",
+  "Quadro K",
+  "Quadro M",
+  "Quadro NVS",
+  "Quadro P",
+  "Quadro Plex",
+  "Quadro RTX",
+  "Quadro VX 200",
+  "RIVA 128",
+  "RIVA TNT",
+  "RTX A1000",
+  "RTX A400",
+  "RTX A6000",
+  "RTX Ada Generation",
+  "RTX PRO Blackwell",
+  "RX 6800 XT",
+  "RX 7900 XTX",
+  "Radeon 200",
+  "Radeon 300",
+  "Radeon 400",
+  "Radeon 500",
+  "Radeon 600",
+  "Radeon 7000",
+  "Radeon 7500",
+  "Radeon 780M",
+  "Radeon 8000",
+  "Radeon 8500",
+  "Radeon 9000",
+  "Radeon 9200",
+  "Radeon 9500 Pro",
+  "Radeon 9600 Pro",
+  "Radeon 9800 Pro",
+  "Radeon Embedded",
+  "Radeon HD 2000",
+  "Radeon HD 3000",
+  "Radeon HD 3200 Graphics",
+  "Radeon HD 4000",
+  "Radeon HD 4200 Graphics",
+  "Radeon HD 4670",
+  "Radeon HD 5000",
+  "Radeon HD 6000",
+  "Radeon HD 7000",
+  "Radeon HD 7770 GHz Edition",
+  "Radeon HD 7870 GHz Edition",
+  "Radeon HD 7970 GHz Edition",
+  "Radeon HD 8000",
+  "Radeon Pro",
+  "Radeon Pro 5000/5000M series",
+  "Radeon Pro Duo",
+  "Radeon Pro V series",
+  "Radeon Pro Vega",
+  "Radeon Pro W5000/W5000M series",
+  "Radeon Pro W6000 series",
+  "Radeon Pro W6000/W6000M series",
+  "Radeon Pro W7900 Dual Slot",
+  "Radeon R100",
+  "Radeon R300",
+  "Radeon R400",
+  "Radeon R430",
+  "Radeon R7 360",
+  "Radeon R7 M460",
+  "Radeon R7 M465",
+  "Radeon R9 295X2",
+  "Radeon R9 Fury X",
+  "Radeon R9 M395X",
+  "Radeon RX 5000",
+  "Radeon RX 560",
+  "Radeon RX 6000",
+  "Radeon RX 6550S",
+  "Radeon RX 6600S",
+  "Radeon RX 6650M",
+  "Radeon RX 6700M",
+  "Radeon RX 7000",
+  "Radeon RX 9000",
+  "Radeon SDR",
+  "Radeon Sky",
+  "Radeon VII",
+  "Radeon X1000",
+  "Radeon X1300",
+  "Radeon X1600",
+  "Radeon X1800 XT",
+  "Radeon X1900 XTX",
+  "Radeon X1950 XTX",
+  "Radeon X300",
+  "Radeon X600",
+  "Radeon X700",
+  "Radeon X800",
+  "Radeon X850 XT",
+  "Radeon Xpress",
+  "Rage 128",
+  "Rage Fury MAXX",
+  "Rage Mobility",
+  "Rendition Verite",
+  "Riva Vanta",
+  "S3 86C911",
+  "S3 Chrome",
+  "SiS 300",
+  "SiS 630",
+  "SiS 6326",
+  "Sun Creator3D",
+  "Sun Elite3D",
+  "Sun XVR-1000",
+  "Sup'R'Terminal",
+  "Tesla K80",
+  "Texas Instruments Graphics Architecture",
+  "Titan RTX",
+  "Titan V",
+  "Titan X",
+  "Trident TVGA9000",
+  "VDM-1",
+  "VideoCore VI",
+  "Visualize EG",
+  "Vivante GC",
+  "Yamaha V9958",
+  "i810-DC100"
+ ],
+ "proposed": {
+  "3Dlabs GLINT": "GLINT",
+  "3Dlabs Wildcat": "Wildcat",
+  "3dfx Voodoo Rush": "Voodoo Rush",
+  "AMD Instinct MI350X": "MI350X",
+  "AMD MxGPU": "MxGPU",
+  "AMD Radeon HD 2600 XT": "HD 2600 XT",
+  "AMD Radeon HD 2900 GT": "HD 2900 GT",
+  "AMD Radeon HD 2900 XT": "HD 2900 XT",
+  "Cromemco Octart": "Octart",
+  "FirePro S9150": "S9150",
+  "FirePro W9100": "W9100",
+  "GeForce 800M": "800M",
+  "GeForce GT 1030": "GT 1030",
+  "GeForce GT 710": "GT 710",
+  "GeForce GTX 280": "GTX 280",
+  "GeForce RTX 2050": "RTX 2050",
+  "GeForce RTX 5060": "RTX 5060",
+  "Hitachi HD63484 ACRTC": "HD63484",
+  "Inmos G364": "G364",
+  "Intel Arc B580": "Arc B580",
+  "Intel GMA 950": "GMA 950",
+  "Intel GMA X3100": "X3100",
+  "Intel Iris Pro Graphics": "Iris Pro",
+  "Iris Xe Graphics": "Iris Xe",
+  "MOS Technology VIC-II": "VIC-II",
+  "Mali-G78": "G78",
+  "Mali-T760": "T760",
+  "Motorola 6847": "6847",
+  "NVIDIA T1000": "T1000",
+  "PC Weasel 2000": "Weasel",
+  "PowerVR SGX": "SGX",
+  "Quadro VX 200": "VX 200",
+  "RTX A6000": "A6000",
+  "RX 6800 XT": "6800 XT",
+  "RX 7900 XTX": "7900 XTX",
+  "Radeon 780M": "780M",
+  "Radeon 9500 Pro": "9500 Pro",
+  "Radeon 9600 Pro": "9600 Pro",
+  "Radeon 9800 Pro": "9800 Pro",
+  "Radeon HD 3200 Graphics": "HD 3200",
+  "Radeon HD 4200 Graphics": "HD 4200",
+  "Radeon HD 4670": "HD 4670",
+  "Radeon HD 7770 GHz Edition": "HD 7770 GHz",
+  "Radeon HD 7870 GHz Edition": "HD 7870 GHz",
+  "Radeon HD 7970 GHz Edition": "HD 7970 GHz",
+  "Radeon Pro Duo": "Pro Duo",
+  "Radeon R430": "R430",
+  "Radeon R7 360": "R7 360",
+  "Radeon R9 295X2": "295X2",
+  "Radeon RX 560": "RX 560",
+  "Radeon X1800 XT": "X1800 XT",
+  "Radeon X1900 XTX": "X1900 XTX",
+  "Rendition Verite": "Verite",
+  "Riva Vanta": "Vanta",
+  "SiS 6326": "6326",
+  "Sun Creator3D": "Creator3D",
+  "Sun Elite3D": "Elite3D",
+  "Tesla K80": "K80",
+  "Yamaha V9958": "V9958"
+ },
+ "verdicts": {
+  "3Dlabs GLINT\tGLINT": [
+   "yes",
+   "GLINT is the 3Dlabs chip family name; unambiguous in graphics context"
+  ],
+  "3Dlabs Wildcat\tWildcat": [
+   "no",
+   "Wildcat also a common word and other graphics lines (SGI/Intergraph Wildcat); ambiguous"
+  ],
+  "AMD Instinct MI350X\tMI350X": [
+   "yes",
+   "MI350X uniquely identifies this Instinct accelerator"
+  ],
+  "Cromemco Octart\tOctart": [
+   "yes",
+   "Octart is only the Cromemco board name"
+  ],
+  "FirePro S9150\tS9150": [
+   "yes",
+   "S9150 uniquely identifies FirePro S9150"
+  ],
+  "FirePro W9100\tW9100": [
+   "yes",
+   "W9100 uniquely identifies FirePro W9100"
+  ],
+  "GeForce 800M\t800M": [
+   "no",
+   "800M ambiguous bare number; could be other mobile series, weak usage"
+  ],
+  "GeForce GT 1030\tGT 1030": [
+   "yes",
+   "GT 1030 commonly used and uniquely identifies the card"
+  ],
+  "GeForce GTX 280\tGTX 280": [
+   "no",
+   "GTX 280 is one of several answers merged; not exactly that answer"
+  ],
+  "GeForce RTX 2050\tRTX 2050": [
+   "yes",
+   "RTX 2050 commonly used, uniquely the GeForce RTX 2050"
+  ],
+  "GeForce RTX 5060\tRTX 5060": [
+   "no",
+   "RTX 5060 is only one of three merged answers; Ti and 5050 differ"
+  ],
+  "Hitachi HD63484 ACRTC\tHD63484": [
+   "yes",
+   "HD63484 is the chip's part number, unique"
+  ],
+  "Inmos G364\tG364": [
+   "yes",
+   "G364 uniquely identifies the Inmos framebuffer"
+  ],
+  "Mali-G78\tG78": [
+   "no",
+   "G78 bare is ambiguous, expressway redirect; Mali prefix needed"
+  ],
+  "Mali-T760\tT760": [
+   "yes",
+   "T760 is commonly used for Mali-T760 in GPU context"
+  ],
+  "Motorola 6847\t6847": [
+   "no",
+   "6847 bare number; Motorola chip but weak, ambiguous usage"
+  ],
+  "NVIDIA T1000\tT1000": [
+   "no",
+   "T1000 is one of several T-series answers; also other things"
+  ],
+  "PC Weasel 2000\tWeasel": [
+   "no",
+   "Weasel is a common word, ambiguous"
+  ],
+  "PowerVR SGX\tSGX": [
+   "yes",
+   "SGX is commonly used for PowerVR SGX GPUs"
+  ],
+  "Quadro VX 200\tVX 200": [
+   "no",
+   "VX 200 is obscure; short form unlikely used and ambiguous"
+  ],
+  "RTX A6000\tA6000": [
+   "no",
+   "A6000 is one of several RTX A-series answers"
+  ],
+  "Radeon 780M\t780M": [
+   "yes",
+   "780M is commonly used for the Radeon 780M iGPU"
+  ],
+  "Radeon 9500 Pro\t9500 Pro": [
+   "no",
+   "9500 Pro merges with Radeon 9500 variants; lacks Radeon brand clarity"
+  ],
+  "Radeon 9600 Pro\t9600 Pro": [
+   "no",
+   "9600 Pro merges with other 9600 variants; ambiguous without Radeon"
+  ],
+  "Radeon 9800 Pro\t9800 Pro": [
+   "no",
+   "9800 Pro merges with other 9800 variants; ambiguous without Radeon"
+  ],
+  "Radeon HD 3200 Graphics\tHD 3200": [
+   "no",
+   "HD 3200 ambiguous; answer merged with AMD 780G"
+  ],
+  "Radeon HD 4200 Graphics\tHD 4200": [
+   "no",
+   "HD 4200 ambiguous; answer merged with AMD 785G"
+  ],
+  "Radeon HD 4670\tHD 4670": [
+   "yes",
+   "HD 4670 is commonly used for the Radeon HD 4670"
+  ],
+  "Radeon HD 7770 GHz Edition\tHD 7770 GHz": [
+   "yes",
+   "HD 7770 GHz commonly used for the GHz Edition card"
+  ],
+  "Radeon HD 7870 GHz Edition\tHD 7870 GHz": [
+   "yes",
+   "HD 7870 GHz commonly used for the GHz Edition card"
+  ],
+  "Radeon HD 7970 GHz Edition\tHD 7970 GHz": [
+   "yes",
+   "HD 7970 GHz commonly used for the GHz Edition card"
+  ],
+  "Radeon Pro Duo\tPro Duo": [
+   "no",
+   "Pro Duo is ambiguous; disambiguation page, also Nvidia Titan Z era dual cards"
+  ],
+  "Radeon R430\tR430": [
+   "yes",
+   "R430 is the Radeon R430 with its own article"
+  ],
+  "Radeon R7 360\tR7 360": [
+   "yes",
+   "R7 360 is commonly used for the Radeon R7 360"
+  ],
+  "Radeon R9 295X2\t295X2": [
+   "yes",
+   "295X2 is the standard shorthand for Radeon R9 295X2"
+  ],
+  "Radeon RX 560\tRX 560": [
+   "yes",
+   "RX 560 is commonly used for Radeon RX 560"
+  ],
+  "Radeon X1800 XT\tX1800 XT": [
+   "no",
+   "X1800 XT merged with other X1800 variants; not exactly that answer"
+  ],
+  "Radeon X1900 XTX\tX1900 XTX": [
+   "no",
+   "X1900 XTX merged with other X1900 variants; not exactly that answer"
+  ],
+  "Rendition Verite\tVerite": [
+   "no",
+   "Verite is a disambiguation term; also a broader Rendition chip family"
+  ],
+  "Riva Vanta\tVanta": [
+   "no",
+   "Vanta is a disambiguation term; also other Vanta uses (Nvidia, Vantablack)"
+  ],
+  "SiS 6326\t6326": [
+   "yes",
+   "6326 redirects to SiS 6326 and is the chip number"
+  ],
+  "Sun Creator3D\tCreator3D": [
+   "yes",
+   "Creator3D is the Sun product name"
+  ],
+  "Sun Elite3D\tElite3D": [
+   "yes",
+   "Elite3D is the Sun product name"
+  ],
+  "Tesla K80\tK80": [
+   "no",
+   "K80 is a disambiguation page and ambiguous with other things"
+  ],
+  "Yamaha V9958\tV9958": [
+   "yes",
+   "V9958 redirects to the Yamaha chip and is its name"
+  ]
+ }
+}

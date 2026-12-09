@@ -1,0 +1,103 @@
+{
+ "asked": [
+  "1T-SRAM",
+  "AGP Inline Memory Module",
+  "CD-ROM",
+  "Charge trap flash",
+  "Computational RAM",
+  "Content-addressable memory",
+  "DDR6 SDRAM",
+  "Diode matrix",
+  "Diode matrix ROM",
+  "Dual-port RAM",
+  "ECC memory",
+  "EDO DRAM",
+  "FJG RAM",
+  "FeFET memory",
+  "Ferroelectric flash memory",
+  "Floating-gate transistor",
+  "Flying-spot store",
+  "Fully Buffered DIMM",
+  "GDDR3 SDRAM",
+  "GDDR4 SDRAM",
+  "GDDR7 SDRAM",
+  "Hybrid Memory Cube",
+  "HyperCloud Memory",
+  "IBM Millipede",
+  "Mellon optical memory",
+  "Millipede memory",
+  "Molecular memory",
+  "Multi-level cell",
+  "Pipelined burst SRAM",
+  "Plated-wire memory",
+  "Programmable metallization cell",
+  "QDR SRAM",
+  "Racetrack memory",
+  "Read-mostly memory",
+  "Redundant array of independent memory",
+  "Regenerative capacitor memory",
+  "Rod memory",
+  "SD card",
+  "SIPP memory",
+  "STT-RAM",
+  "Scratchpad memory",
+  "Selectron tube",
+  "Storage tube",
+  "T-RAM",
+  "Thin-film memory",
+  "Trace cache",
+  "Transformer ROM",
+  "Transformer read-only storage",
+  "Twistor memory",
+  "USB flash drive",
+  "Williams tube",
+  "XDR DRAM",
+  "XDR2 DRAM",
+  "Z-RAM",
+  "bubble memory",
+  "core memory",
+  "core rope",
+  "drum memory",
+  "mercury delay line",
+  "persistent memory",
+  "serial flash"
+ ],
+ "proposed": {
+  "DDR6 SDRAM": "DDR6",
+  "GDDR3 SDRAM": "GDDR3",
+  "GDDR4 SDRAM": "GDDR4",
+  "GDDR7 SDRAM": "GDDR7",
+  "HyperCloud Memory": "HyperCloud",
+  "IBM Millipede": "Millipede",
+  "Millipede memory": "Millipede",
+  "Selectron tube": "Selectron",
+  "Twistor memory": "Twistor",
+  "XDR2 DRAM": "XDR2"
+ },
+ "verdicts": {
+  "DDR6 SDRAM\tDDR6": [
+   "yes",
+   "DDR6 is the common name; redirects to DDR6 SDRAM."
+  ],
+  "GDDR3 SDRAM\tGDDR3": [
+   "yes",
+   "GDDR3 is the common name for GDDR3 SDRAM; redirects there."
+  ],
+  "GDDR7 SDRAM\tGDDR7": [
+   "yes",
+   "GDDR7 is the common name for GDDR7 SDRAM; redirects there."
+  ],
+  "HyperCloud Memory\tHyperCloud": [
+   "no",
+   "Redirects to Netlist, the company; HyperCloud is a product brand, ambiguous."
+  ],
+  "Selectron tube\tSelectron": [
+   "yes",
+   "Selectron is the common name of the tube memory; the disambiguation page lists few other things."
+  ],
+  "XDR2 DRAM\tXDR2": [
+   "yes",
+   "XDR2 is the common name of the Rambus DRAM; no competing meaning."
+  ]
+ }
+}

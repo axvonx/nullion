@@ -1,0 +1,70 @@
+{
+ "asked": [
+  "CONFIG_KASAN",
+  "CONFIG_LOCKDEP",
+  "CONFIG_MODULES",
+  "CONFIG_PREEMPT_RT",
+  "CONFIG_PRINTK",
+  "CONFIG_TRANSPARENT_HUGEPAGE",
+  "IIO Framework",
+  "Linux DM Multipath",
+  "PID namespaces",
+  "PREEMPT RT",
+  "RAM drive",
+  "TCP BBR",
+  "TUN/TAP",
+  "TUX web server",
+  "X.25",
+  "anticipatory scheduling",
+  "batman-adv",
+  "binfmt misc",
+  "checkpoint/restore",
+  "core scheduling",
+  "device mapper",
+  "dm-cache",
+  "dm-crypt",
+  "function graph tracer",
+  "function tracer",
+  "hwlat tracer",
+  "io_uring",
+  "irqsoff tracer",
+  "kernel marker",
+  "loop device",
+  "memory compaction",
+  "memory hotplug",
+  "network namespaces",
+  "network scheduler",
+  "osnoise tracer",
+  "perf events",
+  "raw device",
+  "stack tracer",
+  "timerlat tracer",
+  "transcendent memory",
+  "wakeup tracer"
+ ],
+ "proposed": {
+  "anticipatory scheduling": "anticipatory",
+  "hwlat tracer": "hwlat",
+  "irqsoff tracer": "irqsoff",
+  "osnoise tracer": "osnoise",
+  "timerlat tracer": "timerlat"
+ },
+ "verdicts": {
+  "hwlat tracer\thwlat": [
+   "yes",
+   "hwlat is the standard name for the hardware latency tracer in ftrace."
+  ],
+  "irqsoff tracer\tirqsoff": [
+   "yes",
+   "irqsoff is the tracer's actual name, used bare in ftrace."
+  ],
+  "osnoise tracer\tosnoise": [
+   "yes",
+   "osnoise is the tracer's name, used bare."
+  ],
+  "timerlat tracer\ttimerlat": [
+   "yes",
+   "timerlat is the tracer's name, used bare."
+  ]
+ }
+}

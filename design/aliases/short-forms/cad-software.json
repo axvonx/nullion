@@ -1,0 +1,100 @@
+{
+ "asked": [
+  "123D Circuits",
+  "AVEVA E3D",
+  "Abaqus/CAE",
+  "AutoCAD Electrical",
+  "AutoCAD Map 3D",
+  "AutoCAD Plant 3D",
+  "BRL-CAD",
+  "BrickLink Studio",
+  "C3D Modeler",
+  "CAD Sketcher",
+  "CQ-editor",
+  "CR-5000",
+  "CR-8000",
+  "Cadence Innovus",
+  "Cadence Virtuoso",
+  "Chief Architect",
+  "Civil 3D",
+  "Claris CAD",
+  "Creo Elements/Direct",
+  "Creo Elements/Direct Drafting",
+  "DAC-1",
+  "DesignSpark Mechanical",
+  "Digital Project",
+  "FINE MEP",
+  "FREE!ship",
+  "Flux.ai",
+  "Form-Z",
+  "Gable CAD",
+  "Horizon EDA",
+  "I-DEAS",
+  "K3 kernel",
+  "K3-Furniture",
+  "KOMPAS-3D",
+  "Kubotek Kosmos",
+  "LEGO Digital Designer",
+  "LIRA-CAD",
+  "Live Home 3D",
+  "Micro-Cap",
+  "Motor-CAD",
+  "NI Ultiboard and Multisim",
+  "NTP Truboprovod",
+  "OpenRoads Designer",
+  "P-CAD",
+  "PADL-2",
+  "PCon.planner",
+  "Pro/DESKTOP",
+  "Quartus Prime",
+  "Revit Structure",
+  "SOLIDWORKS Electrical",
+  "SmartPlant 3D",
+  "Solid Edge",
+  "Sweet Home 3D",
+  "T-FLEX CAD",
+  "Vectorworks Architect",
+  "WorkNC-CAD",
+  "Xilinx ISE",
+  "pcb-rnd"
+ ],
+ "proposed": {
+  "Cadence Innovus": "Innovus",
+  "Cadence Virtuoso": "Virtuoso",
+  "Gable CAD": "Gable",
+  "Kubotek Kosmos": "Kosmos",
+  "NTP Truboprovod": "Truboprovod",
+  "Quartus Prime": "Quartus",
+  "T-FLEX CAD": "T-FLEX"
+ },
+ "verdicts": {
+  "Cadence Innovus\tInnovus": [
+   "no",
+   "Innovus is a digital implementation tool, not a CAD program in common usage."
+  ],
+  "Cadence Virtuoso\tVirtuoso": [
+   "yes",
+   "Virtuoso is widely used alone for Cadence's custom IC design platform."
+  ],
+  "Gable CAD\tGable": [
+   "no",
+   "Gable is a common word; the product is known as Gable CAD."
+  ],
+  "Kubotek Kosmos\tKosmos": [
+   "no",
+   "Kosmos is ambiguous with Cosmos and many other products."
+  ],
+  "NTP Truboprovod\tTruboprovod": [
+   "yes",
+   "Truboprovod is the distinctive product name, used alone in Russian CAD context."
+  ],
+  "Quartus Prime\tQuartus": [
+   "no",
+   "Quartus is an FPGA design suite, not a CAD program in common usage."
+  ],
+  "T-FLEX CAD\tT-FLEX": [
+   "yes",
+   "T-FLEX is the common name for the T-FLEX CAD software."
+  ]
+ }
+}

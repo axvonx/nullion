@@ -140,7 +140,7 @@ id: parser-generator · domain: languages-tools · status: approved
 - Visual BNF (auto)
 - peg/leg (auto)
 - vembyr (auto)
-- cpp-peglib (auto)
+- cpp-peglib | peglib (auto)
 - Essence | Essence [ 14 ] (auto)
 
 ## Bit Flip

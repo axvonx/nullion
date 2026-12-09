@@ -1,0 +1,38 @@
+{
+ "asked": [
+  "HiSilicon PCIe Tune and Trace (PTT)",
+  "Intel PT",
+  "Intel Trace Hub",
+  "Kernel markers",
+  "LTTng-UST",
+  "Linux Trace Toolkit",
+  "Perfetto trace processor",
+  "System Trace Module",
+  "Trace Compass",
+  "boot-time tracing",
+  "mysqld_qslower",
+  "perf-stat-hist",
+  "perf-tools",
+  "reset-trace",
+  "rtla hwnoise",
+  "trace events",
+  "trace-cmd",
+  "user_events",
+  "wakeup_dl",
+  "wakeup_rt"
+ ],
+ "proposed": {
+  "Trace Compass": "Compass",
+  "rtla hwnoise": "hwnoise"
+ },
+ "verdicts": {
+  "Trace Compass\tCompass": [
+   "no",
+   "Bare 'Compass' is a common word and many other things; ambiguous with navigation tool."
+  ],
+  "rtla hwnoise\thwnoise": [
+   "yes",
+   "hwnoise is the distinctive tool name; rtla is the umbrella with timerlat, osnoise, etc."
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "asked": [
+  "1/t Wang-Landau",
+  "Barker proposal MCMC",
+  "Binary Hamiltonian Monte Carlo",
+  "Contour stochastic gradient Langevin dynamics",
+  "Generalized Hamiltonian Monte Carlo",
+  "Houdayer cluster move",
+  "Independent Metropolis-Hastings (IMH)",
+  "Leimkuhler–Matthews method",
+  "Polya-Gamma Gibbs sampler",
+  "Preconditioned Hamiltonian Monte Carlo",
+  "Preconditioned No-U-Turn Sampler",
+  "Pseudo-marginal Metropolis–Hastings algorithm",
+  "Replica cluster move",
+  "Reptation Monte Carlo",
+  "Riemannian manifold Hamiltonian Monte Carlo",
+  "SNAPER Hamiltonian Monte Carlo",
+  "Shrinkage Slice",
+  "Slice Simplex",
+  "Stochastic Gradient MCMC",
+  "Swendsen-Wang",
+  "Swendsen–Wang algorithm",
+  "Transition path sampling",
+  "Wang-Landau algorithm",
+  "adaptive Hamiltonian Monte Carlo",
+  "adaptive Metropolis",
+  "adaptive direction sampling",
+  "blocked Gibbs sampler",
+  "blocked Gibbs sampling",
+  "chromatic Gibbs sampler",
+  "collapsed Gibbs",
+  "coupled HMC",
+  "data augmentation",
+  "dynamic HMC",
+  "elliptical slice sampling",
+  "ensemble slice sampling",
+  "equi-energy sampler",
+  "heat-bath",
+  "jump-diffusion MCMC",
+  "particle Gibbs",
+  "periodic orbital MCMC",
+  "random-scan Gibbs",
+  "robust adaptive Metropolis",
+  "simulated tempering",
+  "slice sampling",
+  "stepping-out slice sampling",
+  "stretch move",
+  "tempered transitions",
+  "unadjusted Langevin algorithm",
+  "zig-zag sampler"
+ ],
+ "proposed": {
+  "Houdayer cluster move": "Houdayer"
+ },
+ "verdicts": {
+  "Houdayer cluster move\tHoudayer": [
+   "no",
+   "Surname of the physicist; bare name not used for the move, no article, ambiguous."
+  ]
+ }
+}

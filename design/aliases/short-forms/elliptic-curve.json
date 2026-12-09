@@ -1,0 +1,30 @@
+{
+ "asked": [
+  "ANSSI FRP256v1",
+  "BLS12-377",
+  "BLS12-381",
+  "BLS24-315",
+  "BLS24-317",
+  "BW6-633",
+  "BW6-761",
+  "Baby Jubjub",
+  "E-222",
+  "E-382",
+  "E-521",
+  "M-221",
+  "M-383",
+  "M-511",
+  "MNT4-753",
+  "MNT6-753",
+  "NIST P-224"
+ ],
+ "proposed": {
+  "ANSSI FRP256v1": "FRP256"
+ },
+ "verdicts": {
+  "ANSSI FRP256v1\tFRP256": [
+   "yes",
+   "FRP256 is the curve's name prefix, used for FRP256v1; no other thing shares it."
+  ]
+ }
+}

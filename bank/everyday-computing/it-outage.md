@@ -84,7 +84,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - 2012 RBS Group outage | RBS outage (2012) | 2012 RBS Group computer system problems (auto)
 - 2009 Google blacklist outage (auto)
 - Delta outage 2016 (auto)
-- Diablo III Error 37 (auto)
+- Diablo III Error 37 | Error 37 (auto)
 - Netflix outage 2008 (auto)
 - CenturyLink outage 2018 (auto)
 - United Airlines outage 2015 (auto)

@@ -1,0 +1,30 @@
+{
+ "asked": [
+  "Binary Ninja",
+  "Bytecode Viewer",
+  "DJ Java Decompiler",
+  "Hex-Rays",
+  "JD-Core",
+  "JD-GUI",
+  "JPEXS Free Flash Decompiler",
+  "LLVM MC",
+  "REC Studio",
+  "iced-x86",
+  "llvm-objdump",
+  "rev.ng"
+ ],
+ "proposed": {
+  "Binary Ninja": "Binja",
+  "JPEXS Free Flash Decompiler": "JPEXS"
+ },
+ "verdicts": {
+  "Binary Ninja\tBinja": [
+   "yes",
+   "Binja is the common community nickname for Binary Ninja; no other well-known meaning."
+  ],
+  "JPEXS Free Flash Decompiler\tJPEXS": [
+   "yes",
+   "JPEXS is the widely used shorthand for the JPEXS Flash decompiler; unambiguous."
+  ]
+ }
+}

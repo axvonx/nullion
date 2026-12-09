@@ -69,7 +69,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Jewel Pod (auto)
 - Philips Expanium (auto)
 - IXI | IXI (digital audio player) (auto)
-- Aiwa CassetteBoy (auto)
+- Aiwa CassetteBoy | CassetteBoy (auto)
 - VAIO Pocket | Sony VAIO Pocket (auto)
 - Neuros (auto)
 - Creative Zen X-Fi (auto)
@@ -83,7 +83,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Sûrtab (auto)
 - Talkgirl (auto)
 - Notel (auto)
-- Sony Rolly (auto)
+- Sony Rolly | Rolly (auto)
 - Stereobelt (auto)
 
 ## Bit Flip

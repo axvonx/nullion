@@ -1,0 +1,121 @@
+{
+ "asked": [
+  "AOL Search",
+  "Bing Health",
+  "Bing Images",
+  "Bing News",
+  "Bing Shopping",
+  "Bing Videos",
+  "BookFinder.com",
+  "Brave Search",
+  "ChaCha Search",
+  "Clicker.com",
+  "Cốc Cốc",
+  "Dandelon.com",
+  "Daybees Search",
+  "Deja News",
+  "Direct Hit",
+  "EB-eye",
+  "Ex.plode.us",
+  "FAST Search & Transfer",
+  "Go.com",
+  "Google Blog Search",
+  "Google Books",
+  "Google Code Search",
+  "Google Dataset Search",
+  "Google Images",
+  "Google Music Search",
+  "Google News",
+  "Google Patents",
+  "Google Shopping",
+  "Google Video",
+  "Hitta.se",
+  "Indian Kanoon",
+  "Info.com",
+  "Internet Archive Scholar",
+  "Just Hear It",
+  "Leit.is",
+  "Live Search",
+  "Live Search Academic",
+  "Macroglossa Visual Search",
+  "Mamma.com",
+  "Microsoft Academic",
+  "Million Short",
+  "Mullvad Leta",
+  "Myriad Search",
+  "Najdi.si",
+  "Northern Light",
+  "Open Text Index",
+  "Otalo.com",
+  "PCH Search & Win",
+  "Petal Search",
+  "Pronto.com",
+  "Q-go",
+  "Science.gov",
+  "Search.ch",
+  "Semantic Scholar",
+  "Stock in the Channel",
+  "Torrent Project",
+  "Wikia Search",
+  "Wine-Searcher",
+  "World Wide Web Worm",
+  "Yahoo! JAPAN",
+  "You.com",
+  "Zoo.com",
+  "grep.app"
+ ],
+ "proposed": {
+  "Dandelon.com": "Dandelon",
+  "Daybees Search": "Daybees",
+  "Hitta.se": "Hitta",
+  "Indian Kanoon": "Kanoon",
+  "Leit.is": "Leit",
+  "Macroglossa Visual Search": "Macroglossa",
+  "Mullvad Leta": "Leta",
+  "Najdi.si": "Najdi",
+  "Otalo.com": "Otalo",
+  "Petal Search": "Petal"
+ },
+ "verdicts": {
+  "Dandelon.com\tDandelon": [
+   "no",
+   "Dandelon is rarely used bare; the site is known as Dandelon.com, so a bare form would surprise players."
+  ],
+  "Daybees Search\tDaybees": [
+   "yes",
+   "Daybees redirects to the search engine's article; the name is unambiguous."
+  ],
+  "Hitta.se\tHitta": [
+   "yes",
+   "Hitta is the common name for Hitta.se, and Wikipedia redirects to it."
+  ],
+  "Indian Kanoon\tKanoon": [
+   "no",
+   "Kanoon is a different Wikipedia article and a generic Hindi/Urdu word for law."
+  ],
+  "Leit.is\tLeit": [
+   "yes",
+   "Leit redirects to Leit.is and is not a well-known other thing."
+  ],
+  "Macroglossa Visual Search\tMacroglossa": [
+   "yes",
+   "Macroglossa is the distinctive name of this app; the redirect goes to a genus, but it is not a common usage."
+  ],
+  "Mullvad Leta\tLeta": [
+   "no",
+   "Leta is a disambiguation page and is ambiguous; the product is called Mullvad Leta."
+  ],
+  "Najdi.si\tNajdi": [
+   "yes",
+   "Najdi is the site's name, unambiguous in the search engine context despite the disambiguation page."
+  ],
+  "Otalo.com\tOtalo": [
+   "yes",
+   "Otalo is the distinctive name with no competing meaning."
+  ],
+  "Petal Search\tPetal": [
+   "yes",
+   "Petal Search is commonly called Petal; though Petal is a common word, in this prompt it's clear."
+  ]
+ }
+}

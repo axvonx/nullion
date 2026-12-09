@@ -1,0 +1,22 @@
+{
+ "asked": [
+  "Arm DDT",
+  "CA/EZTEST",
+  "Debugging Tools for Windows",
+  "Dr. Watson",
+  "Microsoft Script Debugger",
+  "Opera Dragonfly",
+  "Time Travel Debugging (TTD)",
+  "cuda-gdb",
+  "gdb-dashboard"
+ ],
+ "proposed": {
+  "CA/EZTEST": "EZTEST"
+ },
+ "verdicts": {
+  "CA/EZTEST\tEZTEST": [
+   "yes",
+   "EZTEST is the product's own name minus the CA/ vendor prefix; unambiguous."
+  ]
+ }
+}

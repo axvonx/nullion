@@ -296,7 +296,7 @@ id: dec-computer · domain: hardware-security-history · status: approved
 - AlphaStation 5/440 | 5/440 (auto)
 - AlphaStation 5/466 | 5/466 (auto)
 - AlphaStation 5/533 | 5/533 (auto)
-- Digital HiNote (auto)
+- Digital HiNote | HiNote (auto)
 - PDP-14 (auto)
 
 ## Bit Flip
