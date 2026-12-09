@@ -89,6 +89,26 @@ reviews with the recommendations you've set, I agree on them"):
 Archived (decided): round 3's category sheet at `design/discover/round-3-sheet-2026-12-02.md` (20 ticked, all built),
 round 2's at `design/discover/round-2-sheet-2026-12-02.md`, round 2's picks at `design/womm/picks-round2-2026-11-30.md`.
 
+## Why 8,464 Inbox lines are left (2026-12-09)
+
+`design/inbox-left/2026-12-09.md` gives each Inbox line one reason, built from the records:
+
+- **6,892 lines: Sonnet was unsure, and its reason wasn't recorded.**
+- **562 lines: the precision guard failed the whole run.**
+- **481 lines: their category is retired.**
+- **317 lines: titles left for you to name.**
+- **189 lines: the reviewer flagged them, with a reason.**
+
+Most of these lines are real items from exhaustive lists, so the open question is whether they're in scope, not whether they exist. The rulings that would clear the most lines:
+
+- penetration-testing-tool: should the whole BlackArch and Kali lists count (851 lines)?
+- win32-api-function: should ntdll `Rtl*`/`Zw*` functions and their A/W twins count?
+- serialization-format: should IANA media types count?
+- game-of-life-pattern: should Life catalogue codes (`60P312`) count?
+- The scope questions behind five categories whose precision check failed (LaTeX editors, podcast clients, circuit simulators, display marketing names, SciML symbols).
+
+The doc also lists two cleanups a script could do once you say so: the 14 clashing lines, and the chess-engine version strings.
+
 ## 0. Open decisions from the bank work
 
 - **Six categories' Inbox finds wait on a scope edge (2026-12-07).** Inbox triage after the full routing pass
