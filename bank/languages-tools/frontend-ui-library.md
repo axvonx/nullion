@@ -29,6 +29,9 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Bulma | Bulma CSS (auto)
 - Chakra UI | Chakra (auto)
 - React-Admin (auto)
+- Element Plus (auto)
+- Mantine (auto)
+- Vuetify (auto)
 
 ## Memory leak
 - Nuxt | Nuxt.js (auto)
@@ -84,6 +87,9 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - ng-admin (auto)
 - Meteor (auto)
 - Google Web Toolkit | GWT (auto)
+- DaisyUI (auto)
+- NextUI (auto)
+- PrimeReact (auto)
 
 ## Race condition
 - Inferno | Inferno.js (auto)
@@ -133,6 +139,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Onsen UI | Onsen (auto)
 - Spry Framework (auto)
 - Wink Toolkit (auto)
+- Materialize (auto)
 
 ## Bit Flip
 - Hyperapp

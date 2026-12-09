@@ -118,5 +118,269 @@
  "OpenVG": {
   "score": 0.5,
   "confidence": 0.76
+ },
+ "Three.js": {
+  "score": 1.86,
+  "confidence": 0.55
+ },
+ "Canvas 2D API": {
+  "score": 2.91,
+  "confidence": 0.39
+ },
+ "SDL": {
+  "score": 2.45,
+  "confidence": 0.55
+ },
+ "Quartz 2D": {
+  "score": 1.34,
+  "confidence": 0.74
+ },
+ "QuickDraw 3D": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "raylib": {
+  "score": 1.26,
+  "confidence": 0.76
+ },
+ "Skia": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "Java 2D": {
+  "score": 1.73,
+  "confidence": 0.62
+ },
+ "QuickDraw GX": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "SFML": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "WPF 3D": {
+  "score": 0.88,
+  "confidence": 0.77
+ },
+ "WPF": {
+  "score": 1.93,
+  "confidence": 0.64
+ },
+ "C++ AMP": {
+  "score": 0.65,
+  "confidence": 0.76
+ },
+ "D3DX": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "EGL": {
+  "score": 1.36,
+  "confidence": 0.71
+ },
+ "Java 3D": {
+  "score": 0.88,
+  "confidence": 0.78
+ },
+ "Quartz": {
+  "score": 1.74,
+  "confidence": 0.57
+ },
+ "ROCm": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "SceneKit": {
+  "score": 1.34,
+  "confidence": 0.78
+ },
+ "WGL": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "BRender": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "MiniGL": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "RenderWare": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "DirectFB": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "WebCL": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "ANGLE": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "bgfx": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "Borland Graphics Interface": {
+  "score": 0.65,
+  "confidence": 0.73
+ },
+ "Direct Rendering Infrastructure": {
+  "score": 1.42,
+  "confidence": 0.62
+ },
+ "GNMX": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "IRIS GL": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "JavaFX": {
+  "score": 1.21,
+  "confidence": 0.78
+ },
+ "KAMUI": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "LWJGL": {
+  "score": 1.09,
+  "confidence": 0.79
+ },
+ "Open Inventor": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "RenderMan": {
+  "score": 1.04,
+  "confidence": 0.78
+ },
+ "Core Image": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "Rendition Verite": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Core Animation": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "DirectX Video Acceleration": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "JOGL": {
+  "score": 1.14,
+  "confidence": 0.8
+ },
+ "M3G": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "RenderMan Interface Specification": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Sokol": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "CyberGraphX": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "MiniGLX": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "Warp3D": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "GSK": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "PHIGS": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "PSGL": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Thor Vector Graphics": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Utah GLX": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Magnum": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "Ab4d.SharpEngine": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "HOOPS 3D Graphics System": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "OpenGL Performer": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "RAMSES": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "Close to Metal": {
+  "score": 2.12,
+  "confidence": 0.23
+ },
+ "Coin3D": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Fahrenheit": {
+  "score": 0.23,
+  "confidence": 0.87
+ },
+ "Managed DirectX": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "Matrox Simple Interface": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Microsoft Talisman": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "O3D": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "OpenGL++": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "TIGA": {
+  "score": 0.23,
+  "confidence": 0.9
  }
 }

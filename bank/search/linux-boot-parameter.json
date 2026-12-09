@@ -40,6 +40,8 @@
  "audit": "Linux kernel audit= boot parameter",
  "memmap": "Linux kernel memmap= boot parameter",
  "mce": "Linux kernel mce= boot parameter",
+ "nosmp": "Linux kernel nosmp boot parameter disable SMP",
+ "vga": "Linux kernel vga boot parameter video mode",
  "noapic": "Linux kernel noapic boot parameter",
  "slab_nomerge": "Linux kernel slab_nomerge boot parameter",
  "hpet": "Linux kernel hpet= boot parameter",

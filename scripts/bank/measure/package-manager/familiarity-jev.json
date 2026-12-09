@@ -290,5 +290,369 @@
  "akku": {
   "score": 1.65,
   "confidence": 0.47
+ },
+ "Cydia": {
+  "score": 1.53,
+  "confidence": 0.7
+ },
+ "Bun": {
+  "score": 2.08,
+  "confidence": 0.72
+ },
+ "Bower": {
+  "score": 1.83,
+  "confidence": 0.69
+ },
+ "EasyInstall": {
+  "score": 1.84,
+  "confidence": 0.54
+ },
+ "Helm": {
+  "score": 2.61,
+  "confidence": 0.66
+ },
+ "Apache Ivy": {
+  "score": 1.23,
+  "confidence": 0.73
+ },
+ "LuaRocks": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "MSYS2": {
+  "score": 1.5,
+  "confidence": 0.68
+ },
+ "PEAR": {
+  "score": 1.81,
+  "confidence": 0.55
+ },
+ "Paket": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "Unity Package Manager": {
+  "score": 1.34,
+  "confidence": 0.78
+ },
+ "Cask": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "PPM": {
+  "score": 1.37,
+  "confidence": 0.6
+ },
+ "Racket Packages": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "Chromebrew": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Alire": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "APT-RPM": {
+  "score": 1.17,
+  "confidence": 0.63
+ },
+ "Shards": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Enthought Canopy": {
+  "score": 0.77,
+  "confidence": 0.77
+ },
+ "Esy": {
+  "score": 0.85,
+  "confidence": 0.78
+ },
+ "F-Droid": {
+  "score": 1.47,
+  "confidence": 0.73
+ },
+ "Hunter": {
+  "score": 1.39,
+  "confidence": 0.34
+ },
+ "Munki": {
+  "score": 1.79,
+  "confidence": 0.52
+ },
+ "Ninite": {
+  "score": 1.83,
+  "confidence": 0.57
+ },
+ "OPM": {
+  "score": 1.58,
+  "confidence": 0.48
+ },
+ "Pacstall": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Pamac": {
+  "score": 1.23,
+  "confidence": 0.78
+ },
+ "Puppy Package Manager": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "ReaPack": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "WAPT": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "ZYpp": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "apm": {
+  "score": 1.55,
+  "confidence": 0.62
+ },
+ "clib": {
+  "score": 1.28,
+  "confidence": 0.35
+ },
+ "dep": {
+  "score": 1.93,
+  "confidence": 0.41
+ },
+ "dselect": {
+  "score": 1.76,
+  "confidence": 0.53
+ },
+ "Haxelib": {
+  "score": 0.82,
+  "confidence": 0.8
+ },
+ "jspm": {
+  "score": 1.26,
+  "confidence": 0.78
+ },
+ "netpkg": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "raco": {
+  "score": 0.77,
+  "confidence": 0.75
+ },
+ "Smart": {
+  "score": 1.59,
+  "confidence": 0.22
+ },
+ "tlmgr": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "up2date": {
+  "score": 1.13,
+  "confidence": 0.45
+ },
+ "DPM": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "Mix": {
+  "score": 1.86,
+  "confidence": 0.5
+ },
+ "Equo": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "psc-package": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "smackage": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Automatix": {
+  "score": 0.56,
+  "confidence": 0.71
+ },
+ "uv": {
+  "score": 1.42,
+  "confidence": 0.71
+ },
+ "Alcatraz": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "Autopackage": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Biicode": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Corral": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "Etlas": {
+  "score": 1.68,
+  "confidence": 0.16
+ },
+ "Mason": {
+  "score": 1.22,
+  "confidence": 0.36
+ },
+ "Meta Package Manager": {
+  "score": 1.27,
+  "confidence": 0.37
+ },
+ "MoonBit": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "OpenPKG": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "PETget": {
+  "score": 1.2,
+  "confidence": 0.4
+ },
+ "PiSi": {
+  "score": 0.66,
+  "confidence": 0.76
+ },
+ "Qlot": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "RuckZuck": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "SMP/E": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Sorcery": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "Tazpkg": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Trizen": {
+  "score": 1.23,
+  "confidence": 0.73
+ },
+ "VPM": {
+  "score": 0.93,
+  "confidence": 0.53
+ },
+ "apt-cyg": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "basher": {
+  "score": 1.35,
+  "confidence": 0.3
+ },
+ "bpkg": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "jpm": {
+  "score": 0.92,
+  "confidence": 0.67
+ },
+ "rosdep": {
+  "score": 0.97,
+  "confidence": 0.76
+ },
+ "slapt-get": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "swaret": {
+  "score": 1.26,
+  "confidence": 0.36
+ },
+ "vgo": {
+  "score": 2.15,
+  "confidence": 0.34
+ },
+ "WPKG": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "zef": {
+  "score": 1.11,
+  "confidence": 0.43
+ },
+ "Upkg": {
+  "score": 1.59,
+  "confidence": 0.22
+ },
+ "elm-get": {
+  "score": 0.81,
+  "confidence": 0.8
+ },
+ "upt": {
+  "score": 1.58,
+  "confidence": 0.2
+ },
+ "apt-build": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "PBI": {
+  "score": 1.57,
+  "confidence": 0.2
+ },
+ "pacm": {
+  "score": 1.97,
+  "confidence": 0.01
+ },
+ "govendor": {
+  "score": 2.37,
+  "confidence": 0.24
+ },
+ "grt.frege": {
+  "score": 0.19,
+  "confidence": 0.94
+ },
+ "rebar3": {
+  "score": 1.05,
+  "confidence": 0.8
+ },
+ "deps.clj": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "main.actor": {
+  "score": 0.67,
+  "confidence": 0.69
+ },
+ "Listaller": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "M23 software distribution system": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "Optware": {
+  "score": 0.47,
+  "confidence": 0.78
  }
 }

@@ -310,5 +310,121 @@
  "CRT scanlines": {
   "score": 2.31,
   "confidence": 0.61
+ },
+ "Laplacian": {
+  "score": 2.27,
+  "confidence": 0.66
+ },
+ "Robinson compass mask": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "Scharr": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "Frangi filter": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Majority filter": {
+  "score": 1.85,
+  "confidence": 0.5
+ },
+ "Modal filter": {
+  "score": 2.14,
+  "confidence": 0.27
+ },
+ "Mean shift filtering": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "FXAA": {
+  "score": 2.09,
+  "confidence": 0.62
+ },
+ "Steerable filter": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Deriche edge detector": {
+  "score": 0.92,
+  "confidence": 0.72
+ },
+ "Frei–Chen operator": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Log-Gabor filter": {
+  "score": 0.73,
+  "confidence": 0.73
+ },
+ "Farid": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "Haralick edge detector": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "mean shift filter": {
+  "score": 0.9,
+  "confidence": 0.76
+ },
+ "geometric mean filter": {
+  "score": 0.98,
+  "confidence": 0.75
+ },
+ "Phase congruency": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "BM3D": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "Homomorphic filtering": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "high-pass filter": {
+  "score": 3.26,
+  "confidence": 0.33
+ },
+ "Phase stretch transform": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Meijering filter": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Sato filter": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "SUSAN": {
+  "score": 2.44,
+  "confidence": 0.0
+ },
+ "COSFIRE": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "General mn-type image filter": {
+  "score": 2.12,
+  "confidence": 0.0
+ },
+ "hqx": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "Optimum \"L\" filter": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Oriented energy filters": {
+  "score": 0.63,
+  "confidence": 0.7
  }
 }

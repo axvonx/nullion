@@ -230,5 +230,1013 @@
  "generator-based coroutine": {
   "score": 1.41,
   "confidence": 0.73
+ },
+ "Control flow": {
+  "score": 4.54,
+  "confidence": 0.45
+ },
+ "Function": {
+  "score": 5.61,
+  "confidence": 0.57
+ },
+ "Loop": {
+  "score": 5.55,
+  "confidence": 0.55
+ },
+ "Recursion": {
+  "score": 5.56,
+  "confidence": 0.69
+ },
+ "Statement": {
+  "score": 2.97,
+  "confidence": 0.26
+ },
+ "Variable": {
+  "score": 5.32,
+  "confidence": 0.16
+ },
+ "Data type": {
+  "score": 5.3,
+  "confidence": 0.52
+ },
+ "Reserved word": {
+  "score": 4.02,
+  "confidence": 0.3
+ },
+ "Array": {
+  "score": 5.51,
+  "confidence": 0.55
+ },
+ "Control structures": {
+  "score": 4.34,
+  "confidence": 0.37
+ },
+ "Object-oriented programming": {
+  "score": 4.21,
+  "confidence": 0.36
+ },
+ "Assignment operator": {
+  "score": 4.34,
+  "confidence": 0.37
+ },
+ "Global variable": {
+  "score": 4.9,
+  "confidence": 0.48
+ },
+ "Method overriding": {
+  "score": 3.99,
+  "confidence": 0.42
+ },
+ "Short-circuit evaluation": {
+  "score": 4.13,
+  "confidence": 0.46
+ },
+ "static": {
+  "score": 4.25,
+  "confidence": 0.46
+ },
+ "Static variable": {
+  "score": 4.02,
+  "confidence": 0.4
+ },
+ "String literal": {
+  "score": 3.96,
+  "confidence": 0.22
+ },
+ "Template": {
+  "score": 3.47,
+  "confidence": 0.45
+ },
+ "this": {
+  "score": 3.94,
+  "confidence": 0.17
+ },
+ "Type conversion": {
+  "score": 4.58,
+  "confidence": 0.48
+ },
+ "Access modifiers": {
+  "score": 4.51,
+  "confidence": 0.53
+ },
+ "Assignment": {
+  "score": 4.11,
+  "confidence": 0.0
+ },
+ "Block": {
+  "score": 4.11,
+  "confidence": 0.34
+ },
+ "Class": {
+  "score": 5.49,
+  "confidence": 0.66
+ },
+ "Constant": {
+  "score": 4.85,
+  "confidence": 0.37
+ },
+ "Constructor": {
+  "score": 4.72,
+  "confidence": 0.59
+ },
+ "Continue statement": {
+  "score": 4.76,
+  "confidence": 0.45
+ },
+ "Declaration": {
+  "score": 3.55,
+  "confidence": 0.12
+ },
+ "Docstring": {
+  "score": 3.21,
+  "confidence": 0.31
+ },
+ "eval": {
+  "score": 3.62,
+  "confidence": 0.24
+ },
+ "Expression": {
+  "score": 4.56,
+  "confidence": 0.2
+ },
+ "fold": {
+  "score": 2.71,
+  "confidence": 0.64
+ },
+ "Higher-order function": {
+  "score": 3.52,
+  "confidence": 0.24
+ },
+ "Include directive": {
+  "score": 3.21,
+  "confidence": 0.3
+ },
+ "lvalue": {
+  "score": 2.27,
+  "confidence": 0.55
+ },
+ "Label": {
+  "score": 2.33,
+  "confidence": 0.55
+ },
+ "Literal": {
+  "score": 3.26,
+  "confidence": 0.24
+ },
+ "Map": {
+  "score": 4.37,
+  "confidence": 0.46
+ },
+ "Operator": {
+  "score": 4.55,
+  "confidence": 0.4
+ },
+ "Parameter passing": {
+  "score": 3.78,
+  "confidence": 0.29
+ },
+ "Property": {
+  "score": 3.35,
+  "confidence": 0.27
+ },
+ "Range": {
+  "score": 3.34,
+  "confidence": 0.26
+ },
+ "Reference": {
+  "score": 4.34,
+  "confidence": 0.44
+ },
+ "Scope": {
+  "score": 5.17,
+  "confidence": 0.53
+ },
+ "Subroutine": {
+  "score": 4.7,
+  "confidence": 0.45
+ },
+ "Type alias": {
+  "score": 2.76,
+  "confidence": 0.5
+ },
+ "Variable shadowing": {
+  "score": 3.17,
+  "confidence": 0.36
+ },
+ "Variadic function": {
+  "score": 3.13,
+  "confidence": 0.37
+ },
+ "Regular expression": {
+  "score": 4.06,
+  "confidence": 0.37
+ },
+ "Symbol": {
+  "score": 2.39,
+  "confidence": 0.58
+ },
+ "Late binding": {
+  "score": 2.81,
+  "confidence": 0.48
+ },
+ "Monkey patch": {
+  "score": 2.34,
+  "confidence": 0.64
+ },
+ "Pass by reference": {
+  "score": 4.28,
+  "confidence": 0.52
+ },
+ "Pass by value": {
+  "score": 4.37,
+  "confidence": 0.52
+ },
+ "Run-time type information": {
+  "score": 2.43,
+  "confidence": 0.58
+ },
+ "Typing": {
+  "score": 5.07,
+  "confidence": 0.44
+ },
+ "Duck typing": {
+  "score": 3.48,
+  "confidence": 0.22
+ },
+ "Type safety": {
+  "score": 4.8,
+  "confidence": 0.61
+ },
+ "Concurrency": {
+  "score": 4.11,
+  "confidence": 0.48
+ },
+ "Declarative programming": {
+  "score": 3.14,
+  "confidence": 0.32
+ },
+ "Event-driven programming": {
+  "score": 3.86,
+  "confidence": 0.33
+ },
+ "Functional programming": {
+  "score": 3.53,
+  "confidence": 0.18
+ },
+ "Imperative programming": {
+  "score": 2.72,
+  "confidence": 0.36
+ },
+ "Procedural programming": {
+  "score": 3.37,
+  "confidence": 0.21
+ },
+ "Abstract type": {
+  "score": 3.17,
+  "confidence": 0.51
+ },
+ "Attribute": {
+  "score": 3.18,
+  "confidence": 0.5
+ },
+ "Augmented assignment": {
+  "score": 2.71,
+  "confidence": 0.5
+ },
+ "Blocks": {
+  "score": 3.87,
+  "confidence": 0.3
+ },
+ "C preprocessor": {
+  "score": 2.63,
+  "confidence": 0.54
+ },
+ "Callable object": {
+  "score": 2.1,
+  "confidence": 0.57
+ },
+ "Class variable": {
+  "score": 3.81,
+  "confidence": 0.34
+ },
+ "Concept": {
+  "score": 2.23,
+  "confidence": 0.32
+ },
+ "Conditional": {
+  "score": 5.06,
+  "confidence": 0.41
+ },
+ "Copy constructor": {
+  "score": 2.61,
+  "confidence": 0.6
+ },
+ "Default argument": {
+  "score": 4.18,
+  "confidence": 0.45
+ },
+ "Escape sequences in C": {
+  "score": 2.96,
+  "confidence": 0.41
+ },
+ "First-class citizen": {
+  "score": 3.05,
+  "confidence": 0.38
+ },
+ "First-class function": {
+  "score": 3.45,
+  "confidence": 0.48
+ },
+ "Friend class": {
+  "score": 1.81,
+  "confidence": 0.58
+ },
+ "Friend function": {
+  "score": 1.9,
+  "confidence": 0.68
+ },
+ "Function composition": {
+  "score": 2.46,
+  "confidence": 0.64
+ },
+ "Function pointer": {
+  "score": 3.23,
+  "confidence": 0.57
+ },
+ "Generic function": {
+  "score": 3.03,
+  "confidence": 0.56
+ },
+ "Generics in Java": {
+  "score": 3.87,
+  "confidence": 0.38
+ },
+ "Increment and decrement operators": {
+  "score": 4.13,
+  "confidence": 0.4
+ },
+ "Inline": {
+  "score": 3.1,
+  "confidence": 0.34
+ },
+ "Inner class": {
+  "score": 3.15,
+  "confidence": 0.39
+ },
+ "Java annotation": {
+  "score": 2.35,
+  "confidence": 0.63
+ },
+ "Local variable": {
+  "score": 4.49,
+  "confidence": 0.36
+ },
+ "ORDER BY": {
+  "score": 2.93,
+  "confidence": 0.43
+ },
+ "#pragma once": {
+  "score": 2.48,
+  "confidence": 0.52
+ },
+ "Relational operator": {
+  "score": 3.4,
+  "confidence": 0.2
+ },
+ "Scope resolution operator": {
+  "score": 2.4,
+  "confidence": 0.6
+ },
+ "Select": {
+  "score": 2.66,
+  "confidence": 0.32
+ },
+ "sizeof": {
+  "score": 3.42,
+  "confidence": 0.56
+ },
+ "static_cast": {
+  "score": 2.3,
+  "confidence": 0.64
+ },
+ "Ternary conditional operator": {
+  "score": 4.26,
+  "confidence": 0.49
+ },
+ "typedef": {
+  "score": 3.19,
+  "confidence": 0.54
+ },
+ "typeof": {
+  "score": 4.3,
+  "confidence": 0.46
+ },
+ "Virtual function": {
+  "score": 3.7,
+  "confidence": 0.46
+ },
+ "Void type": {
+  "score": 4.44,
+  "confidence": 0.5
+ },
+ "Arithmetic shift": {
+  "score": 2.13,
+  "confidence": 0.47
+ },
+ "Autoload": {
+  "score": 1.87,
+  "confidence": 0.46
+ },
+ "Boxing": {
+  "score": 2.75,
+  "confidence": 0.46
+ },
+ "Continuations": {
+  "score": 1.23,
+  "confidence": 0.75
+ },
+ "Forward declaration": {
+  "score": 3.13,
+  "confidence": 0.37
+ },
+ "Identifier": {
+  "score": 2.79,
+  "confidence": 0.35
+ },
+ "Keyword": {
+  "score": 3.8,
+  "confidence": 0.01
+ },
+ "Mixin": {
+  "score": 2.8,
+  "confidence": 0.65
+ },
+ "Monitor": {
+  "score": 2.39,
+  "confidence": 0.47
+ },
+ "Option type": {
+  "score": 3.08,
+  "confidence": 0.6
+ },
+ "Postcondition": {
+  "score": 1.64,
+  "confidence": 0.63
+ },
+ "Precondition": {
+  "score": 1.88,
+  "confidence": 0.5
+ },
+ "rvalue": {
+  "score": 2.22,
+  "confidence": 0.6
+ },
+ "Type class": {
+  "score": 1.93,
+  "confidence": 0.7
+ },
+ "Variable-length array": {
+  "score": 1.82,
+  "confidence": 0.56
+ },
+ "Array slicing": {
+  "score": 3.85,
+  "confidence": 0.38
+ },
+ "Assignment operators": {
+  "score": 3.67,
+  "confidence": 0.08
+ },
+ "Evaluation strategy": {
+  "score": 2.31,
+  "confidence": 0.58
+ },
+ "Here document": {
+  "score": 2.33,
+  "confidence": 0.62
+ },
+ "Immediately invoked function expression": {
+  "score": 1.77,
+  "confidence": 0.66
+ },
+ "Structured Exception Handling (SEH)": {
+  "score": 1.34,
+  "confidence": 0.73
+ },
+ "Name binding": {
+  "score": 2.41,
+  "confidence": 0.48
+ },
+ "Nominal typing": {
+  "score": 2.26,
+  "confidence": 0.62
+ },
+ "Structural typing": {
+  "score": 1.76,
+  "confidence": 0.57
+ },
+ "Strong typing": {
+  "score": 4.69,
+  "confidence": 0.6
+ },
+ "Weak typing": {
+  "score": 4.06,
+  "confidence": 0.36
+ },
+ "Hoisting": {
+  "score": 3.52,
+  "confidence": 0.23
+ },
+ "Ad hoc polymorphism": {
+  "score": 1.72,
+  "confidence": 0.56
+ },
+ "Automatic variable": {
+  "score": 2.18,
+  "confidence": 0.36
+ },
+ "CAR and CDR": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "Call-with-current-continuation": {
+  "score": 0.9,
+  "confidence": 0.79
+ },
+ "Comma operator": {
+  "score": 1.91,
+  "confidence": 0.53
+ },
+ "Command substitution": {
+  "score": 2.52,
+  "confidence": 0.66
+ },
+ "Compile-time function execution": {
+  "score": 1.36,
+  "confidence": 0.7
+ },
+ "Composite data type": {
+  "score": 3.49,
+  "confidence": 0.18
+ },
+ "Cons": {
+  "score": 1.91,
+  "confidence": 0.5
+ },
+ "constexpr": {
+  "score": 2.12,
+  "confidence": 0.68
+ },
+ "Covariant return type": {
+  "score": 1.34,
+  "confidence": 0.72
+ },
+ "decltype": {
+  "score": 1.28,
+  "confidence": 0.76
+ },
+ "Extension method": {
+  "score": 2.2,
+  "confidence": 0.69
+ },
+ "FLWOR": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Flexible array member": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "Function object": {
+  "score": 2.68,
+  "confidence": 0.49
+ },
+ "Futures and promises": {
+  "score": 3.09,
+  "confidence": 0.61
+ },
+ "Gradual typing": {
+  "score": 1.45,
+  "confidence": 0.7
+ },
+ "Guard": {
+  "score": 2.04,
+  "confidence": 0.4
+ },
+ "Indexer": {
+  "score": 1.86,
+  "confidence": 0.64
+ },
+ "Inline assembly": {
+  "score": 2.35,
+  "confidence": 0.6
+ },
+ "JSX": {
+  "score": 2.51,
+  "confidence": 0.54
+ },
+ "LINQ": {
+  "score": 1.9,
+  "confidence": 0.68
+ },
+ "Let expression": {
+  "score": 2.68,
+  "confidence": 0.5
+ },
+ "long double": {
+  "score": 2.48,
+  "confidence": 0.52
+ },
+ "Metaclass": {
+  "score": 1.83,
+  "confidence": 0.69
+ },
+ "Nested function": {
+  "score": 3.43,
+  "confidence": 0.24
+ },
+ "Null coalescing operator": {
+  "score": 2.46,
+  "confidence": 0.62
+ },
+ "Nullable type": {
+  "score": 4.0,
+  "confidence": 0.41
+ },
+ "Off-side rule": {
+  "score": 2.01,
+  "confidence": 0.43
+ },
+ "Partial application": {
+  "score": 1.88,
+  "confidence": 0.73
+ },
+ "Primitive wrapper class": {
+  "score": 1.79,
+  "confidence": 0.58
+ },
+ "Safe navigation operator": {
+  "score": 1.94,
+  "confidence": 0.7
+ },
+ "Special member functions": {
+  "score": 2.16,
+  "confidence": 0.57
+ },
+ "static import": {
+  "score": 1.86,
+  "confidence": 0.68
+ },
+ "Template Haskell": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Trait": {
+  "score": 2.92,
+  "confidence": 0.64
+ },
+ "typename": {
+  "score": 2.18,
+  "confidence": 0.58
+ },
+ "Unit type": {
+  "score": 1.86,
+  "confidence": 0.55
+ },
+ "Value semantics": {
+  "score": 2.48,
+  "confidence": 0.5
+ },
+ "Virtual thread": {
+  "score": 1.95,
+  "confidence": 0.66
+ },
+ "Wildcard": {
+  "score": 2.21,
+  "confidence": 0.31
+ },
+ "Advice": {
+  "score": 1.14,
+  "confidence": 0.44
+ },
+ "Flow-sensitive typing": {
+  "score": 1.16,
+  "confidence": 0.71
+ },
+ "Metatable": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Type introspection": {
+  "score": 2.54,
+  "confidence": 0.55
+ },
+ "Type variable": {
+  "score": 3.45,
+  "confidence": 0.05
+ },
+ "Type variance": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "Goal-directed evaluation": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "String scanning": {
+  "score": 1.85,
+  "confidence": 0.47
+ },
+ "Predeclared identifier": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "Anaphoric macro": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "Call by object reference": {
+  "score": 1.87,
+  "confidence": 0.54
+ },
+ "Dynamic variable": {
+  "score": 2.22,
+  "confidence": 0.32
+ },
+ "Occurs check": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Type punning": {
+  "score": 1.94,
+  "confidence": 0.46
+ },
+ "Aspect-oriented programming": {
+  "score": 1.4,
+  "confidence": 0.74
+ },
+ "Concatenative programming": {
+  "score": 0.89,
+  "confidence": 0.76
+ },
+ "Dataflow programming": {
+  "score": 1.38,
+  "confidence": 0.72
+ },
+ "Object-capability model": {
+  "score": 0.89,
+  "confidence": 0.72
+ },
+ "Autovivification": {
+  "score": 0.79,
+  "confidence": 0.8
+ },
+ "Bounded quantification": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Coarray Fortran": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "Common Lisp Object System": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "Cut": {
+  "score": 1.71,
+  "confidence": 0.39
+ },
+ "Dependent type": {
+  "score": 0.9,
+  "confidence": 0.79
+ },
+ "Diamond operator": {
+  "score": 1.81,
+  "confidence": 0.57
+ },
+ "Double dispatch": {
+  "score": 1.23,
+  "confidence": 0.76
+ },
+ "Effect system": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "Elvis operator": {
+  "score": 1.84,
+  "confidence": 0.66
+ },
+ "Exception chaining": {
+  "score": 1.92,
+  "confidence": 0.68
+ },
+ "External variable": {
+  "score": 3.06,
+  "confidence": 0.29
+ },
+ "Hindley–Milner type system": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "IIf": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "Magic quotes": {
+  "score": 1.35,
+  "confidence": 0.66
+ },
+ "Manifest typing": {
+  "score": 2.24,
+  "confidence": 0.49
+ },
+ "Move assignment operator": {
+  "score": 1.8,
+  "confidence": 0.54
+ },
+ "Partial template specialization": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "Placement new": {
+  "score": 1.49,
+  "confidence": 0.62
+ },
+ "P/Invoke": {
+  "score": 0.99,
+  "confidence": 0.84
+ },
+ "Pointcut": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "Polymorphic recursion": {
+  "score": 0.77,
+  "confidence": 0.72
+ },
+ "Quasi-quotation": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "Refinement type": {
+  "score": 0.82,
+  "confidence": 0.77
+ },
+ "Row polymorphism": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Session type": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Trailing return type": {
+  "score": 1.57,
+  "confidence": 0.65
+ },
+ "Type constructor": {
+  "score": 1.16,
+  "confidence": 0.75
+ },
+ "Type qualifier": {
+  "score": 2.37,
+  "confidence": 0.53
+ },
+ "Uniform function call syntax": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "Uniqueness type": {
+  "score": 0.66,
+  "confidence": 0.72
+ },
+ "Variadic macro": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "Variadic template": {
+  "score": 1.22,
+  "confidence": 0.74
+ },
+ "Virtual inheritance": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "volatile": {
+  "score": 2.72,
+  "confidence": 0.66
+ },
+ "Algebraic data types": {
+  "score": 2.58,
+  "confidence": 0.62
+ },
+ "Borrow checker": {
+  "score": 2.37,
+  "confidence": 0.6
+ },
+ "Currying": {
+  "score": 2.41,
+  "confidence": 0.66
+ },
+ "Getters and setters": {
+  "score": 4.64,
+  "confidence": 0.56
+ },
+ "Optional chaining": {
+  "score": 2.89,
+  "confidence": 0.48
+ },
+ "Spread operator": {
+  "score": 3.28,
+  "confidence": 0.34
+ },
+ "fexpr": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Join point": {
+  "score": 1.25,
+  "confidence": 0.7
+ },
+ "Tacit programming": {
+  "score": 0.71,
+  "confidence": 0.76
+ },
+ "Zahn's construct": {
+  "score": 0.34,
+  "confidence": 0.81
+ },
+ "Delimited continuation": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "COMEFROM": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "Fat comma": {
+  "score": 1.17,
+  "confidence": 0.68
+ },
+ "Explicitly typed lambda expression": {
+  "score": 1.43,
+  "confidence": 0.61
+ },
+ "Implicitly typed lambda expression": {
+  "score": 1.99,
+  "confidence": 0.42
+ },
+ "Co-expression": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Communicating event loops": {
+  "score": 1.76,
+  "confidence": 0.46
+ },
+ "Argument-dependent name lookup": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "C++/CX": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Digraphs and trigraphs": {
+  "score": 0.9,
+  "confidence": 0.7
+ },
+ "ECMAScript for XML": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Higher-order message": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "Hollerith constant": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "Method cascading": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "Ravenscar profile": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "strictfp": {
+  "score": 0.65,
+  "confidence": 0.74
+ },
+ "Void safety": {
+  "score": 3.36,
+  "confidence": 0.26
+ },
+ "XML literals": {
+  "score": 1.29,
+  "confidence": 0.76
  }
 }

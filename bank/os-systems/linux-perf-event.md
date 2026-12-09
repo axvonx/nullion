@@ -70,6 +70,8 @@ id: linux-perf-event · domain: os-systems · status: approved
 - LLC-store-misses | last level cache store misses (auto)
 - dTLB-store-misses | data TLB store misses (auto)
 - uncore_imc/cas_count_read/ (auto)
+- dTLB-loads (auto)
+- syscalls:sys_enter_read (auto)
 
 ## Bit Flip
 - dummy

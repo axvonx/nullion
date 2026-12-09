@@ -32,6 +32,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Apple IIgs | apple2gs | IIgs | 2GS (auto)
 - TRS-80 Color Computer | CoCo | Color Computer | TRS-80 CoCo | Tandy CoCo | TRS-80 Color Computer 1 | Tandy Colour Computer Model 1 | Tandy TRS-80 Color Computer (auto)
 - Amiga 1000 | A1000 (auto)
+- Apple Macintosh SE | apple mac se (auto)
 
 ## Memory leak
 - Apple I | apple1 (auto)

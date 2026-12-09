@@ -318,5 +318,97 @@
  "DSQI": {
   "score": 0.62,
   "confidence": 0.71
+ },
+ "Lines of code (LOC)": {
+  "score": 6.12,
+  "confidence": 0.79
+ },
+ "Line coverage": {
+  "score": 3.51,
+  "confidence": 0.46
+ },
+ "Technical debt": {
+  "score": 3.97,
+  "confidence": 0.24
+ },
+ "Cohesion": {
+  "score": 3.51,
+  "confidence": 0.46
+ },
+ "Coupling": {
+  "score": 4.38,
+  "confidence": 0.61
+ },
+ "Comment density": {
+  "score": 2.1,
+  "confidence": 0.6
+ },
+ "Cycle time": {
+  "score": 3.1,
+  "confidence": 0.34
+ },
+ "Defect removal rate": {
+  "score": 2.71,
+  "confidence": 0.55
+ },
+ "HIS Source Code Metrics": {
+  "score": 1.15,
+  "confidence": 0.44
+ },
+ "Comment lines": {
+  "score": 3.4,
+  "confidence": 0.21
+ },
+ "Duplicated Lines": {
+  "score": 3.68,
+  "confidence": 0.3
+ },
+ "Duplicated Lines and Blocks": {
+  "score": 3.14,
+  "confidence": 0.34
+ },
+ "Cyclomatic complexity density": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "Software package metrics": {
+  "score": 1.65,
+  "confidence": 0.56
+ },
+ "burnup chart": {
+  "score": 1.44,
+  "confidence": 0.68
+ },
+ "Executable Lines of Code (ELOC)": {
+  "score": 2.31,
+  "confidence": 0.58
+ },
+ "Cost per line of code": {
+  "score": 1.61,
+  "confidence": 0.59
+ },
+ "Karp–Flatt metric": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "Object point": {
+  "score": 1.12,
+  "confidence": 0.68
+ },
+ "Chidamber and Kemerer metrics": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "change failure rate": {
+  "score": 2.01,
+  "confidence": 0.65
+ },
+ "Corrective Commit Probability": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "Instruction path length": {
+  "score": 0.89,
+  "confidence": 0.56
  }
 }

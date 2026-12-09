@@ -36,7 +36,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - ext4 | ext4 filesystem | ext4fs | fourth extended filesystem | CONFIG_EXT4DEV_FS | CONFIG_EXT4_FS (auto)
 - FUSE | Filesystem in Userspace | userspace filesystem (auto)
 - loadable kernel module | modules | kernel modules | loadable modules | module support | LKM (auto)
-- IPv4 | IP version 4 | ipv4 support (auto)
+- IPv4 | IP version 4 | ipv4 support | CONFIG_INET (auto)
 - USB | usb support | universal serial bus (auto)
 - CONFIG_SMP | SMP | Symmetric multiprocessing (auto)
 - CONFIG_MODULES (auto)
@@ -104,6 +104,9 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - ReiserFS (auto)
 - network namespaces (auto)
 - TCP BBR (auto)
+- NVMe | CONFIG_BLK_DEV_NVME (auto)
+- PCI | CONFIG_PCI (auto)
+- PREEMPT | CONFIG_PREEMPT (auto)
 
 ## Memory leak
 - epoll (auto)

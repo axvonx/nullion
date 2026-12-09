@@ -254,6 +254,15 @@ metonymy rule) and by the alias pass's mechanical checks. 82 were dropped, each 
 
 Done-check: the game's matcher accepts all 181 exactly. `bank:near` was rerun.
 
+## Phase 1, step 3: exclusions test the property (owner, 2026-12-09: "yes")
+
+Step 3 also rewrites every scope clause that excludes a sibling category by its label (26 approved scopes have a
+not/excluding/except clause) so it tests the property instead. "Not static site generators" let the cms harvest skip
+Publii, which its maker calls a desktop CMS and an offline website builder, because the bank holds it as a static site
+generator (GitHub #9). The rewrite reads "generators that are not themselves a CMS or site builder", with Publii as an
+in example beside Hugo as an out. align's two outside reader families decide the hybrids; the owner sees only the
+veto digest.
+
 ## Cost and model choice (checked 2026-12-08)
 
 | Call | Input tokens | Notes |

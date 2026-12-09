@@ -3,7 +3,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 > Any named model that specifies the allowed orderings of memory reads and writes across processors or replicas, from hardware, language or distributed-systems literature.
 
 ## Off-by-one
-- sequential consistency | sequential memory consistency | Lamport sequential consistency | sequential consistency model (auto)
+- sequential consistency | sequential memory consistency | Lamport sequential consistency | sequential consistency model | SC (auto)
 - strict consistency (auto)
 
 ## Works on my machine
@@ -57,7 +57,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - Linux kernel memory model | LKMM | Linux memory model | kernel memory model (auto)
 - PTX memory model | PTX | NVIDIA PTX memory model | CUDA memory model (auto)
 - IBM POWER memory model | POWER memory model | PowerPC memory model | POWER (auto)
-- PRAM consistency | Pipelined RAM consistency | Pipelined RAM | PRAM (auto)
+- PRAM consistency | Pipelined RAM consistency | Pipelined RAM | PRAM | FIFO consistency (auto)
 - OpenCL memory model (auto)
 - DRF-0 (auto)
 - C# memory model (auto)

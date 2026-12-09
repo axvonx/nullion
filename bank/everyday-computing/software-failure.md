@@ -5,7 +5,7 @@ id: software-failure · domain: everyday-computing · status: approved
 ## Off-by-one
 - Y2K bug | Y2K | Millennium bug | Year 2000 problem (auto)
 - Heartbleed | CVE-2014-0160 | Heartbleed bug | OpenSSL Heartbleed (auto)
-- Log4Shell | CVE-2021-44228 (auto)
+- Log4Shell | CVE-2021-44228 | Log4j (auto)
 - Ariane 5 Flight 501 | Ariane 5 | Ariane 501 | Flight 501 | Ariane V | Ariane 5 explosion (auto)
 - Mars Climate Orbiter | MCO | Mars Climate Orbiter loss | Climate Orbiter (auto)
 
@@ -48,11 +48,12 @@ id: software-failure · domain: everyday-computing · status: approved
 - Boeing 737 MAX (auto)
 - HealthCare.gov (auto)
 - Moth in the machine (auto)
+- AT&T long-distance network crash of 1990 | AT&T 1990 (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 (auto)
 - Rowhammer (auto)
-- Year 2038 problem | the 2038 problem (auto)
+- Year 2038 problem | the 2038 problem | Y2038 | Y2K38 (auto)
 - 2018 Hawaii false missile alert | Hawaii false missile alert (auto)
 - Healthcare.gov launch failure (auto)
 - 2010 Flash Crash (auto)

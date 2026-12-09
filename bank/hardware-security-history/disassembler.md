@@ -33,6 +33,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 - Androguard (auto)
 - Recaf (auto)
 - JPEXS Free Flash Decompiler | JPEXS Flash Decompiler | JPEXS (auto)
+- Apktool (auto)
 
 ## Race condition
 - decompyle3 (auto)
@@ -95,7 +96,6 @@ id: disassembler · domain: hardware-security-history · status: approved
   note: W32Dasm (WDasm) by URSoftware was the standard disassembler of 1990s Windows software cracking and the tool used throughout the era's cracking tutorials for finding and patching serial checks.
 
 ## Inbox
-- Apktool (suggested: leak)
 - OllyDbg (suggested: npe)
 - angr (suggested: leak)
 - Cerbero Profiler (suggested: heisenbug)

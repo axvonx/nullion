@@ -3,7 +3,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 > Any named formal model of computation, such as an automaton, machine, rewriting system or calculus, from theory literature.
 
 ## Off-by-one
-- Turing machine | Turing machines | TM model | Deterministic Turing machine (auto)
+- Turing machine | Turing machines | TM model | Deterministic Turing machine | TM (auto)
 
 ## Works on my machine
 - Langton's ant

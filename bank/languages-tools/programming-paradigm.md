@@ -118,7 +118,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Linda coordination model (auto)
 - abductive logic programming (auto)
 - membrane computing (auto)
-- stack-oriented programming (auto)
+- stack-oriented programming | Stack-based (auto)
 - Agent-oriented programming | Agent | Agent-oriented (auto)
 - Automatic mutual exclusion (auto)
 - Attribute-oriented programming (auto)

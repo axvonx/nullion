@@ -12,6 +12,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - even–odd rule | even-odd fill rule | odd-even rule (auto)
 - Cohen–Sutherland algorithm | Cohen Sutherland | Cohen–Sutherland line clipping | Clipping Line clipping Cohen–Sutherland (auto)
 - winding number test | winding number algorithm (auto)
+- separating axis theorem (auto)
 
 ## Memory leak
 - Ramer–Douglas–Peucker algorithm | Douglas–Peucker | Douglas-Peucker algorithm | Ramer-Douglas-Peucker algorithm | Ramer-Douglas-Peucker | RDP (auto)

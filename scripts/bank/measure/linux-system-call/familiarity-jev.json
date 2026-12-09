@@ -2018,5 +2018,89 @@
  "subpage_prot": {
   "score": 0.75,
   "confidence": 0.64
+ },
+ "syscall": {
+  "score": 2.09,
+  "confidence": 0.31
+ },
+ "old_getrlimit": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "old_mmap": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "set_tls": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "bfin_spinlock": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "dma_memcpy": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "sram_alloc": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "sram_free": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "metag_get_tls": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "metag_set_fpu_flags": {
+  "score": 0.09,
+  "confidence": 0.98
+ },
+ "metag_set_tls": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "metag_setglobalbit": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "oldumount": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "osf_getdtablesize": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "ARM_breakpoint": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "ARM_cacheflush": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "ARM_get_tls": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "ARM_set_tls": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "ARM_usr26": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "ARM_usr32": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "sched_rr_get_interval_time64": {
+  "score": 0.26,
+  "confidence": 0.87
  }
 }

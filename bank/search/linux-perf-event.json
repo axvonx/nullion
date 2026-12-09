@@ -17,6 +17,8 @@
  "cache-references": "Linux perf cache-references event",
  "LLC-load-misses": "Linux perf LLC-load-misses last level cache",
  "cpu-clock": "Linux perf cpu-clock software event",
+ "dTLB-loads": "Linux perf dTLB-loads data TLB loads event",
+ "syscalls:sys_enter_read": "Linux perf syscalls sys_enter_read tracepoint",
  "sched:sched_waking": "Linux kernel sched_waking tracepoint",
  "kmem:kmalloc": "Linux kernel kmem kmalloc tracepoint",
  "bus-cycles": "Linux perf bus-cycles hardware event",

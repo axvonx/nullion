@@ -47,6 +47,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Zenject (auto)
 - Managed Extensibility Framework (MEF) | Managed Extensibility Framework Overview -- MSDN (auto)
 - League Container | https://github.com/thephpleague/container (auto)
+- Kodein (auto)
 
 ## Race condition
 - Boost.DI (auto)

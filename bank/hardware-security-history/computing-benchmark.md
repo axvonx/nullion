@@ -23,7 +23,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - SPEC CPU | SPECint | SPECfp | SPEC CPU2017 | SPEC CPU2006 | SPEC (auto)
 - TPC-C | TPC-C benchmark (auto)
 - PassMark | PassMark PerformanceTest | PerformanceTest (auto)
-- CrystalDiskMark | CDM (auto)
+- CrystalDiskMark | CDM | Crystal Mark (auto)
 - HPL | High Performance Linpack | HPL benchmark | High-Performance Linpack (auto)
 - Prime95 | Mersenne Prime95 | mprime (auto)
 - lmbench (auto)
@@ -79,6 +79,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - GPQA | Graduate-Level Google-Proof Q&A (auto)
 - LoadRunner (auto)
 - V-Ray Benchmark (auto)
+- FurMark (auto)
 
 ## Memory leak
 - YCSB | Yahoo Cloud Serving Benchmark | ycsb benchmark (auto)

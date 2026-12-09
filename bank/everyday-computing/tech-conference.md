@@ -7,7 +7,7 @@ id: tech-conference · domain: everyday-computing · status: approved
 - Worldwide Developers Conference | WWDC | Apple Worldwide Developers Conference (auto)
 - CES | Consumer Electronics Show (auto)
 - Game Developers Conference | GDC (auto)
-- South by Southwest | SXSW (auto)
+- South by Southwest | SXSW | SXSW Interactive (auto)
 
 ## Null pointer exception
 - Computex | Computex Taipei (auto)
@@ -89,6 +89,7 @@ id: tech-conference · domain: everyday-computing · status: approved
 - CIDR | Conference on Innovative Data Systems Research (auto)
 - PEARC (auto)
 - RAID | Symposium on Research in Attacks, Intrusions and Defenses (auto)
+- TechCrunch Disrupt (auto)
 
 ## Memory leak
 - International Symposium on Graph Drawing | Graph Drawing (auto)

@@ -100,7 +100,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - spill tree (auto)
 - CAGRA (auto)
 - KGraph (auto)
-- product quantization (auto)
+- product quantization | PQ (auto)
 - additive quantization (auto)
 - GNAT (auto)
 - nanopq (auto)

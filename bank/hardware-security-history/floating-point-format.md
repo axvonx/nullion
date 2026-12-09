@@ -19,7 +19,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - Double-extended | double-extended format (auto)
 
 ## Race condition
-- binary128 | Quadruple-precision floating-point format | quad precision | IEEE 754 binary128 | Quadruple precision | Quadruple | IEEE 754-2008 binary128 (auto)
+- binary128 | Quadruple-precision floating-point format | quad precision | IEEE 754 binary128 | Quadruple precision | Quadruple | IEEE 754-2008 binary128 | fp128 (auto)
 - MXFP8 (auto)
 - FP4 | float4 (auto)
 - s10e5 | s10e5 C++ class (auto)

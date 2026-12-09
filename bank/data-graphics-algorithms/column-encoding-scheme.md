@@ -43,7 +43,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - SIMD-BP128 | BP128 (auto)
 - BitWeaving (auto)
 - frame of reference | FOR (auto)
-- front coding | incremental encoding (auto)
+- front coding | incremental encoding | prefix encoding (auto)
 - Byte stream split (auto)
 - Delta-length byte array (auto)
 - Simple-8b (auto)

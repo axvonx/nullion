@@ -26,7 +26,7 @@ id: domain-specific-language · domain: languages-tools · status: approved
 - Puppet | Puppet manifests | Puppet DSL (auto)
 - Ansible | Ansible playbooks | Ansible YAML (auto)
 - PlantUML | PlantUML syntax (auto)
-- Make | GNU Make | make language (auto)
+- Make | GNU Make | make language | Makefile (auto)
 - Verilog | Verilog-AMS | Verilog-A | Verilog HDL (auto)
 - VHDL | VHDL-AMS | VHSIC Hardware Description Language (auto)
 - Gnuplot (auto)

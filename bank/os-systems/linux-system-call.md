@@ -533,6 +533,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - ARM_usr26 (auto)
 - ARM_usr32 (auto)
 - sched_rr_get_interval_time64 (auto)
+- old_mmap (auto)
 
 ## Bit Flip
 - tuxcall

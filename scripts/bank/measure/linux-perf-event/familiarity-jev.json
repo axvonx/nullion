@@ -246,5 +246,13 @@
  "uncore_imc/cas_count_read/": {
   "score": 0.33,
   "confidence": 0.84
+ },
+ "dTLB-loads": {
+  "score": 1.36,
+  "confidence": 0.62
+ },
+ "syscalls:sys_enter_read": {
+  "score": 1.85,
+  "confidence": 0.48
  }
 }

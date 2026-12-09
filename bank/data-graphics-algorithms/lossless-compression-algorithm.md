@@ -149,6 +149,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 - NRV2B | ucl_nrv2b 1.03 -1 (auto)
 - NRV2D | ucl_nrv2d 1.03 -1 (auto)
 - NRV2E | ucl_nrv2e 1.03 -1 (auto)
+- WebP lossless (auto)
 
 ## Bit Flip
 - LZS | LZS (Lempel-Ziv-Stac) | Lempel-Ziv-Stac

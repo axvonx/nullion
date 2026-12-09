@@ -1914,5 +1914,1053 @@
  "WiOpt": {
   "score": 0.55,
   "confidence": 0.72
+ },
+ "EuroPython": {
+  "score": 2.34,
+  "confidence": 0.66
+ },
+ "RustConf": {
+  "score": 2.25,
+  "confidence": 0.64
+ },
+ "GopherCon": {
+  "score": 2.33,
+  "confidence": 0.54
+ },
+ "JSConf": {
+  "score": 3.22,
+  "confidence": 0.38
+ },
+ "Oracle OpenWorld": {
+  "score": 2.83,
+  "confidence": 0.7
+ },
+ "Google Cloud Next": {
+  "score": 3.37,
+  "confidence": 0.62
+ },
+ "Red Hat Summit": {
+  "score": 2.45,
+  "confidence": 0.63
+ },
+ "PAX": {
+  "score": 1.73,
+  "confidence": 0.49
+ },
+ "DevOpsDays": {
+  "score": 2.85,
+  "confidence": 0.72
+ },
+ "WordCamp": {
+  "score": 2.08,
+  "confidence": 0.61
+ },
+ "CppCon": {
+  "score": 2.31,
+  "confidence": 0.6
+ },
+ "Hot Chips": {
+  "score": 2.02,
+  "confidence": 0.62
+ },
+ "BlueHat": {
+  "score": 1.95,
+  "confidence": 0.44
+ },
+ "CypherCon": {
+  "score": 1.1,
+  "confidence": 0.42
+ },
+ "European Conference on Computational Biology": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "IEEE Global Communications Conference (GLOBECOM)": {
+  "score": 1.38,
+  "confidence": 0.67
+ },
+ "NorthSec": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "SOURCE Conference": {
+  "score": 1.78,
+  "confidence": 0.43
+ },
+ "SXSW London": {
+  "score": 1.48,
+  "confidence": 0.66
+ },
+ "VidCon": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "Google Developer Day": {
+  "score": 3.1,
+  "confidence": 0.36
+ },
+ "IBM Think": {
+  "score": 2.07,
+  "confidence": 0.42
+ },
+ "Hack in the Box": {
+  "score": 3.04,
+  "confidence": 0.6
+ },
+ "QCon": {
+  "score": 2.62,
+  "confidence": 0.58
+ },
+ "DjangoCon": {
+  "score": 2.18,
+  "confidence": 0.67
+ },
+ "RubyConf": {
+  "score": 1.97,
+  "confidence": 0.66
+ },
+ "RailsConf": {
+  "score": 2.04,
+  "confidence": 0.68
+ },
+ "PyData": {
+  "score": 2.55,
+  "confidence": 0.62
+ },
+ "Adobe MAX": {
+  "score": 1.83,
+  "confidence": 0.66
+ },
+ "Meta Connect": {
+  "score": 2.84,
+  "confidence": 0.45
+ },
+ "OpenAI DevDay": {
+  "score": 2.66,
+  "confidence": 0.44
+ },
+ "Snowflake Summit": {
+  "score": 2.52,
+  "confidence": 0.62
+ },
+ "Data + AI Summit": {
+  "score": 1.77,
+  "confidence": 0.57
+ },
+ "Dell Technologies World": {
+  "score": 2.21,
+  "confidence": 0.6
+ },
+ "HPE Discover": {
+  "score": 1.55,
+  "confidence": 0.64
+ },
+ "GitHub Universe": {
+  "score": 3.15,
+  "confidence": 0.37
+ },
+ "Intel Innovation": {
+  "score": 2.1,
+  "confidence": 0.56
+ },
+ "Embedded World": {
+  "score": 1.91,
+  "confidence": 0.64
+ },
+ "MWC Shanghai": {
+  "score": 2.01,
+  "confidence": 0.64
+ },
+ "OCP Global Summit": {
+  "score": 1.25,
+  "confidence": 0.67
+ },
+ "RISC-V Summit": {
+  "score": 1.52,
+  "confidence": 0.62
+ },
+ "BarCamp": {
+  "score": 2.9,
+  "confidence": 0.46
+ },
+ "ZeroNights": {
+  "score": 1.34,
+  "confidence": 0.36
+ },
+ "Hardwear.io": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "WoLLIC": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "Global Game Jam": {
+  "score": 2.27,
+  "confidence": 0.57
+ },
+ "ALGO": {
+  "score": 2.01,
+  "confidence": 0.24
+ },
+ "BruCON": {
+  "score": 1.55,
+  "confidence": 0.63
+ },
+ "DevSecCon": {
+  "score": 1.49,
+  "confidence": 0.64
+ },
+ "DeepSec": {
+  "score": 1.48,
+  "confidence": 0.62
+ },
+ "DoD Cyber Crime Conference": {
+  "score": 1.17,
+  "confidence": 0.71
+ },
+ "Fast Software Encryption Workshop": {
+  "score": 0.93,
+  "confidence": 0.54
+ },
+ "GreHack": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "GrrCon": {
+  "score": 2.03,
+  "confidence": 0.29
+ },
+ "HackMiami": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "Hackers 2 Hackers Conference": {
+  "score": 1.25,
+  "confidence": 0.55
+ },
+ "Hackers at Large": {
+  "score": 1.2,
+  "confidence": 0.4
+ },
+ "Hack In Paris": {
+  "score": 1.9,
+  "confidence": 0.47
+ },
+ "Hackito Ergo Sum": {
+  "score": 1.14,
+  "confidence": 0.43
+ },
+ "ICISSP": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "KernelCon": {
+  "score": 1.93,
+  "confidence": 0.4
+ },
+ "Kiwicon": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "LayerOne": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "LeHack": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "Notacon": {
+  "score": 1.97,
+  "confidence": 0.45
+ },
+ "Nuit du Hack": {
+  "score": 1.18,
+  "confidence": 0.67
+ },
+ "ROOTCON": {
+  "score": 1.93,
+  "confidence": 0.44
+ },
+ "RuhrSec": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "SSTIC": {
+  "score": 2.14,
+  "confidence": 0.48
+ },
+ "Selected Areas in Cryptography": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Swiss Cyber Storm": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "The Hackers Conference": {
+  "score": 2.31,
+  "confidence": 0.25
+ },
+ "Virus Bulletin": {
+  "score": 1.51,
+  "confidence": 0.56
+ },
+ "CHES": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "Hannover Messe": {
+  "score": 1.48,
+  "confidence": 0.67
+ },
+ "Galactic Hacker Party": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "SECCON": {
+  "score": 1.76,
+  "confidence": 0.53
+ },
+ "IEEE WIFS": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Junction": {
+  "score": 1.45,
+  "confidence": 0.24
+ },
+ "Wild West Hackin' Fest": {
+  "score": 1.14,
+  "confidence": 0.69
+ },
+ "Technosearch": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "AI Expo Taiwan": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "Africa Open Data Conference": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Augmented World Expo": {
+  "score": 1.18,
+  "confidence": 0.78
+ },
+ "CommunicAsia": {
+  "score": 1.37,
+  "confidence": 0.69
+ },
+ "EVA Conferences": {
+  "score": 1.45,
+  "confidence": 0.28
+ },
+ "Esri International User Conference": {
+  "score": 0.75,
+  "confidence": 0.75
+ },
+ "GITEX AI Europe": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "GITEX Vietnam": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "Global Mobile Internet Conference": {
+  "score": 1.2,
+  "confidence": 0.66
+ },
+ "Gotland Game Conference": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Humanoids Summit": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "ITU Telecom World": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "Imagina": {
+  "score": 1.17,
+  "confidence": 0.39
+ },
+ "India Mobile Congress": {
+  "score": 1.22,
+  "confidence": 0.8
+ },
+ "India Telecom": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ "International Conference on Bioinformatics": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "International Conference on Computer and Information Technology (ICCIT)": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "ACM/IEEE International Conference on Human-Robot Interaction (HRI)": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "International ICT Expo": {
+  "score": 0.83,
+  "confidence": 0.71
+ },
+ "IEEE Conference on Local Computer Networks (LCN)": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "MEDINFO": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "Message Understanding Conference (MUC)": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "Mexican International Conference on Artificial Intelligence (MICAI)": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Office 2.0 Conference": {
+  "score": 0.84,
+  "confidence": 0.58
+ },
+ "RubyKaigi": {
+  "score": 1.28,
+  "confidence": 0.77
+ },
+ "SEMICON Taiwan": {
+  "score": 1.32,
+  "confidence": 0.66
+ },
+ "Singapore FinTech Festival": {
+  "score": 1.23,
+  "confidence": 0.8
+ },
+ "Text Retrieval Conference": {
+  "score": 1.05,
+  "confidence": 0.64
+ },
+ "TechCrunch Disrupt": {
+  "score": 4.28,
+  "confidence": 0.53
+ },
+ "CanSecWest": {
+  "score": 1.93,
+  "confidence": 0.6
+ },
+ "ToorCon": {
+  "score": 1.77,
+  "confidence": 0.5
+ },
+ "REcon": {
+  "score": 2.42,
+  "confidence": 0.48
+ },
+ "Nullcon": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "OffensiveCon": {
+  "score": 2.23,
+  "confidence": 0.56
+ },
+ "TROOPERS": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "INFILTRATE": {
+  "score": 1.49,
+  "confidence": 0.25
+ },
+ "Strange Loop": {
+  "score": 2.55,
+  "confidence": 0.56
+ },
+ "Akademy": {
+  "score": 2.55,
+  "confidence": 0.41
+ },
+ "BSDCan": {
+  "score": 1.55,
+  "confidence": 0.59
+ },
+ "EuroBSDCon": {
+  "score": 1.67,
+  "confidence": 0.6
+ },
+ "FOSS4G": {
+  "score": 1.42,
+  "confidence": 0.72
+ },
+ "Kernel Recipes": {
+  "score": 1.7,
+  "confidence": 0.54
+ },
+ "EuroRust": {
+  "score": 1.07,
+  "confidence": 0.73
+ },
+ "FOSSASIA Summit": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "Samsung Developer Conference": {
+  "score": 1.99,
+  "confidence": 0.64
+ },
+ "Snapdragon Summit": {
+  "score": 1.82,
+  "confidence": 0.53
+ },
+ "Gamescom Asia": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "CES Asia": {
+  "score": 1.69,
+  "confidence": 0.62
+ },
+ "Flash Memory Summit": {
+  "score": 1.19,
+  "confidence": 0.68
+ },
+ "SEMICON West": {
+  "score": 1.55,
+  "confidence": 0.56
+ },
+ "Arm TechCon": {
+  "score": 1.52,
+  "confidence": 0.62
+ },
+ "Hot Interconnects": {
+  "score": 1.45,
+  "confidence": 0.53
+ },
+ "Embedded Systems Conference": {
+  "score": 2.0,
+  "confidence": 0.45
+ },
+ "Hack the North": {
+  "score": 1.54,
+  "confidence": 0.67
+ },
+ "TreeHacks": {
+  "score": 1.18,
+  "confidence": 0.68
+ },
+ "PennApps": {
+  "score": 2.12,
+  "confidence": 0.62
+ },
+ "Hackaday Supercon": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "OpenInfra Summit": {
+  "score": 1.7,
+  "confidence": 0.57
+ },
+ "Vintage Computer Festival": {
+  "score": 1.0,
+  "confidence": 0.8
+ },
+ "Agile Conference": {
+  "score": 2.73,
+  "confidence": 0.47
+ },
+ "PC Expo": {
+  "score": 1.92,
+  "confidence": 0.48
+ },
+ "Gnomedex": {
+  "score": 1.53,
+  "confidence": 0.55
+ },
+ "Hackers Conference": {
+  "score": 2.93,
+  "confidence": 0.0
+ },
+ "Trenton Computer Festival": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Ubuntu Developer Summit": {
+  "score": 1.4,
+  "confidence": 0.68
+ },
+ "Storage Developer Conference": {
+  "score": 1.55,
+  "confidence": 0.54
+ },
+ "AppleFest": {
+  "score": 1.07,
+  "confidence": 0.47
+ },
+ "DECUS Symposium": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "BARGE": {
+  "score": 1.64,
+  "confidence": 0.17
+ },
+ "Superhighway Summit": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "OMR Festival": {
+  "score": 1.39,
+  "confidence": 0.51
+ },
+ "ICORES": {
+  "score": 1.12,
+  "confidence": 0.43
+ },
+ "Japan Amusement Expo": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Ludicious": {
+  "score": 1.12,
+  "confidence": 0.45
+ },
+ "Game Design Expo": {
+  "score": 1.01,
+  "confidence": 0.73
+ },
+ "SXSW V2V": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "XOXO": {
+  "score": 2.74,
+  "confidence": 0.0
+ },
+ "EuroS&P": {
+  "score": 1.82,
+  "confidence": 0.44
+ },
+ "TENCON": {
+  "score": 1.81,
+  "confidence": 0.45
+ },
+ "WASPAA": {
+  "score": 1.52,
+  "confidence": 0.22
+ },
+ "React Conf": {
+  "score": 3.33,
+  "confidence": 0.3
+ },
+ "NodeConf": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "Atlassian Team": {
+  "score": 1.34,
+  "confidence": 0.32
+ },
+ "Autodesk University": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "Slush": {
+  "score": 2.31,
+  "confidence": 0.64
+ },
+ "Microprocessor Forum": {
+  "score": 1.23,
+  "confidence": 0.58
+ },
+ "Open Hardware Summit": {
+  "score": 1.21,
+  "confidence": 0.77
+ },
+ "Spring Joint Computer Conference": {
+  "score": 0.9,
+  "confidence": 0.57
+ },
+ "Internet World": {
+  "score": 1.76,
+  "confidence": 0.52
+ },
+ "ASWEC": {
+  "score": 1.19,
+  "confidence": 0.43
+ },
+ "Beyond HOPE": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "CC": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "CactusCon": {
+  "score": 1.06,
+  "confidence": 0.5
+ },
+ "CarolinaCon": {
+  "score": 1.46,
+  "confidence": 0.5
+ },
+ "POST": {
+  "score": 2.09,
+  "confidence": 0.36
+ },
+ "WINE": {
+  "score": 1.3,
+  "confidence": 0.54
+ },
+ "Diana Initiative": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "European Computer Science Summit": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "Fri3d Camp": {
+  "score": 1.38,
+  "confidence": 0.55
+ },
+ "HOU.SEC.CON": {
+  "score": 1.52,
+  "confidence": 0.26
+ },
+ "Hackfest": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "INFOWARCON": {
+  "score": 1.95,
+  "confidence": 0.0
+ },
+ "IP EXPO Europe": {
+  "score": 1.56,
+  "confidence": 0.58
+ },
+ "IndoCrypt": {
+  "score": 0.78,
+  "confidence": 0.74
+ },
+ "BigComp": {
+  "score": 0.99,
+  "confidence": 0.69
+ },
+ "DLT": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "ICPADS": {
+  "score": 1.38,
+  "confidence": 0.58
+ },
+ "RP": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "MECO": {
+  "score": 1.16,
+  "confidence": 0.4
+ },
+ "MENA ICT Forum": {
+  "score": 0.73,
+  "confidence": 0.77
+ },
+ "RuleML Symposium": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "ShellCon": {
+  "score": 1.87,
+  "confidence": 0.33
+ },
+ "SkyDogCon": {
+  "score": 1.19,
+  "confidence": 0.41
+ },
+ "Software Engineering for Adaptive and Self-Managing Systems": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "HOTI": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "TPHOLs": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "WABI": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "WADS": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "WAE": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "WAOA": {
+  "score": 1.7,
+  "confidence": 0.19
+ },
+ "ZUM": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "PGConf": {
+  "score": 1.86,
+  "confidence": 0.53
+ },
+ "Teknofest": {
+  "score": 1.44,
+  "confidence": 0.72
+ },
+ "SAScon": {
+  "score": 1.29,
+  "confidence": 0.57
+ },
+ "Gamers' Day": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Gamercom": {
+  "score": 2.05,
+  "confidence": 0.36
+ },
+ "Startup Weekend": {
+  "score": 2.65,
+  "confidence": 0.52
+ },
+ "electronica": {
+  "score": 2.24,
+  "confidence": 0.57
+ },
+ "ISCAS": {
+  "score": 1.65,
+  "confidence": 0.51
+ },
+ "Blackhoodie": {
+  "score": 1.71,
+  "confidence": 0.13
+ },
+ "IDSECCONF": {
+  "score": 2.83,
+  "confidence": 0.3
+ },
+ "SHIFT Business Festival": {
+  "score": 0.8,
+  "confidence": 0.58
+ },
+ "NATO Software Engineering Conferences": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "CCSC": {
+  "score": 1.56,
+  "confidence": 0.5
+ },
+ "Mediterranean Conference on Embedded Computing": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "SWAT and WADS": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "Open Source Day": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "Cop CON": {
+  "score": 1.11,
+  "confidence": 0.42
+ },
+ "MLH Hackathons": {
+  "score": 2.12,
+  "confidence": 0.4
+ },
+ "Algorithms and Data Structures Symposium": {
+  "score": 1.69,
+  "confidence": 0.14
+ },
+ "European Chapter on Combinatorial Optimization": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "Scandinavian Symposium and Workshops on Algorithm Theory": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "Payload": {
+  "score": 2.46,
+  "confidence": 0.15
+ },
+ "Android Developer Lab": {
+  "score": 1.3,
+  "confidence": 0.55
+ },
+ "AofA": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Asia Source": {
+  "score": 1.29,
+  "confidence": 0.64
+ },
+ "Asian Young Researchers Conference on Computational and Omics Biology": {
+  "score": 0.12,
+  "confidence": 0.95
+ },
+ "Bioinformatics Open Source Conference": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "CSUN Assistive Technology Conference": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "ChinICT": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Computer Animation and Social Agents": {
+  "score": 0.87,
+  "confidence": 0.55
+ },
+ "Conference on Implementation and Application of Automata": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Custom Integrated Circuits Conference": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Esri Education User Conference": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "European Conference on Digital Libraries": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "Game-On": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Game Developers Session": {
+  "score": 2.15,
+  "confidence": 0.31
+ },
+ "Global Artificial Intelligence Summit & Awards": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Information Processing in Medical Imaging": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Information Systems International Conference": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "Information Systems for Crisis Response and Management": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "International Colloquium on Structural Information and Communication Complexity": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "International Conference on Advances in ICT for Emerging Regions": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Computational Intelligence Methods for Bioinformatics and Biostatistics (CIBB)": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Formal Techniques for Networked and Distributed Systems (FORTE)": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "International Conference on Information Systems Security and Privacy (ICISSP)": {
+  "score": 1.18,
+  "confidence": 0.61
+ },
+ "International Conference on Pattern Recognition and Image Analysis (IPRIA)": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "International Conference on Software Engineering and Formal Methods (SEFM)": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "International Conference on Theory and Practice of Electronic Governance (ICEGOV)": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "International Teletraffic Congress (ITC)": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "MICAD": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "Mensch und Computer": {
+  "score": 1.36,
+  "confidence": 0.6
+ },
+ "NZNOG": {
+  "score": 1.1,
+  "confidence": 0.6
+ },
+ "NetHui": {
+  "score": 1.16,
+  "confidence": 0.45
+ },
+ "SAPO Codebits": {
+  "score": 1.11,
+  "confidence": 0.7
+ },
+ "Shape Modeling International": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Stereoscopic Displays and Applications": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Storage World Conference": {
+  "score": 1.43,
+  "confidence": 0.57
+ },
+ "VRTO": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "Workshop on Information Technologies and Systems": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "World Multiconference on Systemics, Cybernetics and Informatics": {
+  "score": 0.3,
+  "confidence": 0.86
  }
 }

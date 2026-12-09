@@ -24,7 +24,7 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 
 ## Memory leak
 - NTSC | NTSC color | NTSC 1953 | National Television System Committee (auto)
-- Oklab | Oklab color space (auto)
+- Oklab | Oklab color space | OKLCH (auto)
 - HCL (auto)
 - LMS (auto)
 - Munsell color system | Munsell (auto)
@@ -192,6 +192,7 @@ id: color-space · domain: data-graphics-algorithms · status: approved
 - Log3G10 | colour.models.log_encoding_Log3G10 (auto)
 - Adams chromatic valence color space (auto)
 - Practical Color Coordinate System (auto)
+- CIELCh | LCH (auto)
 
 ## Bit Flip
 - CIE RGB | CIE 1931 RGB

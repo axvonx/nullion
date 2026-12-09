@@ -234,5 +234,117 @@
  "quantum sort": {
   "score": 0.87,
   "confidence": 0.67
+ },
+ "Hamiltonian simulation": {
+  "score": 1.4,
+  "confidence": 0.69
+ },
+ "Boson Sampling": {
+  "score": 1.08,
+  "confidence": 0.78
+ },
+ "Hadamard test": {
+  "score": 0.92,
+  "confidence": 0.74
+ },
+ "Hidden subgroup problem": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "Quantum walk": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "Solovay–Kitaev algorithm": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Quantum Convolutional Neural Network": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Adiabatic quantum optimization": {
+  "score": 1.09,
+  "confidence": 0.8
+ },
+ "Adiabatic quantum computation": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "Element distinctness": {
+  "score": 0.84,
+  "confidence": 0.76
+ },
+ "HOMFLY polynomial estimation": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "Hidden linear function problem": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "Hidden matching": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Jones polynomial approximation": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "QGAN": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Swap test": {
+  "score": 1.08,
+  "confidence": 0.78
+ },
+ "Triangle finding algorithm": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Hidden shift problem": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "Quantum Gradient Estimation": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Linear Combination of Unitaries (LCU)": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Quantum Imaginary-Time Evolution": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Quantum Semi-Definite Programming": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "quantum support vector machine": {
+  "score": 0.82,
+  "confidence": 0.78
+ },
+ "Hidden shift algorithm": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "DQC1": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "Quantum Singular-Value Decomposition": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "Grochow-Qiao group isomorphism algorithm": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "Gradient Estimation and Learning Polynomials": {
+  "score": 0.29,
+  "confidence": 0.86
  }
 }

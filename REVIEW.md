@@ -111,6 +111,12 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
 
 ## 0. Open decisions from the bank work
 
+- **align's gaps, Phase 1 step 2 (2026-12-09): veto any ruling.** `design/align/gaps-2026-12-08-full.md` lists all
+  196 names the definition said were in but the game rejected, with Sonnet's ruling on each: 77 new `(auto)` answers
+  (tiered by score.py), 58 aliases (17 of them short forms such as IE, XP, jj), 61 dropped with a reason. Sonnet
+  changed its mind on about 8 names between two runs (Frank Greene and SD card slot out; Carlos Guestrin and Ellen
+  Ullman in), so the borderline rulings are worth a glance. Strike a line in the report or tell Claude a name: it
+  removes or restores it.
 - **Six categories' Inbox finds wait on a scope edge (2026-12-07).** Inbox triage after the full routing pass
   (`docs/research/proactive-coverage.md` §5) accepted nothing in these, because its spot-check judged too many
   accepted lines out of scope. Say where each edge is and the lines go in (or out) on the next triage:

@@ -52,6 +52,8 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - RTX PRO Blackwell | RTX PRO 6000 Blackwell | RTX PRO 6000 | RTX PRO 6000 Blackwell Workstation Edition | RTX PRO 5000 Blackwell (auto)
 - GeForce GT 710 | GT 710 (auto)
 - Radeon R9 Fury X | Radeon R9 Fury X [ 84 ] [ 87 ] (auto)
+- Radeon RX 7800 XT | RX 7800 XT (auto)
+- Radeon RX 7900 XT | RX 7900 XT (auto)
 
 ## Memory leak
 - Adreno | Qualcomm Adreno | Adreno GPU (auto)
@@ -72,7 +74,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - AMD Radeon RX 6000 series | AMD Radeon RX 6000 series § Mobile (auto)
 - AMD Radeon RX 7000 series | AMD Radeon RX 7000 series § Mobile (auto)
 - AMD Radeon HD 2900 XT | HD 2900 XT (auto)
-- Radeon HD 7970 GHz Edition | HD 7970 GHz (auto)
+- Radeon HD 7970 GHz Edition | HD 7970 GHz | HD 7970 (auto)
 - Radeon Pro Duo | Radeon Pro Duo [ 88 ] [ 89 ] [ 90 ] [ 91 ] (auto)
 - Radeon RX 560 | Radeon RX 560 [ 284 ] [ 285 ] | RX 560 (auto)
 - NVIDIA Ion (auto)

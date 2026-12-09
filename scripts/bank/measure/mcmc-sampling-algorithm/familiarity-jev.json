@@ -266,5 +266,129 @@
  "preconditioned Crank–Nicolson algorithm": {
   "score": 0.32,
   "confidence": 0.85
+ },
+ "Swendsen–Wang algorithm": {
+  "score": 0.79,
+  "confidence": 0.78
+ },
+ "Preconditioned Hamiltonian Monte Carlo": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Polya-Gamma Gibbs sampler": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Adaptive Mixture Metropolis": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Adaptive Metropolis-within-Gibbs": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "Generalized Hamiltonian Monte Carlo": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Riemannian manifold Hamiltonian Monte Carlo": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Preconditioned No-U-Turn Sampler": {
+  "score": 0.77,
+  "confidence": 0.71
+ },
+ "BinaryGibbsMetropolis": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "BinaryMetropolis": {
+  "score": 0.67,
+  "confidence": 0.7
+ },
+ "Shrinkage Slice": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Slice Simplex": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Stochastic Gradient MCMC": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "Independent Metropolis-Hastings (IMH)": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "Leimkuhler–Matthews method": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "Pseudo-marginal Metropolis–Hastings algorithm": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "hit-and-run sampler": {
+  "score": 0.85,
+  "confidence": 0.78
+ },
+ "Particle Markov chain Monte Carlo": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "Binary Hamiltonian Monte Carlo": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "SNAPER Hamiltonian Monte Carlo": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "Barker proposal MCMC": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Contour stochastic gradient Langevin dynamics": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "DEMetropolisZ": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "CSGLD": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "IRMH": {
+  "score": 0.87,
+  "confidence": 0.7
+ },
+ "CategoricalGibbsMetropolis": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "KBD algorithm": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "Pivot algorithm": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Replica cluster move": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Reptation Monte Carlo": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "Transition path sampling": {
+  "score": 0.44,
+  "confidence": 0.79
  }
 }

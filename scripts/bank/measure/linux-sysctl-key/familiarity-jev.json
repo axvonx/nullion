@@ -318,5 +318,409 @@
  "net.ipv4.vs.sync_qlen_max": {
   "score": 0.22,
   "confidence": 0.9
+ },
+ "kernel.msgmax": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "kernel.shmmax": {
+  "score": 2.11,
+  "confidence": 0.52
+ },
+ "kernel.watchdog": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "dirty_background_bytes": {
+  "score": 1.81,
+  "confidence": 0.51
+ },
+ "dirty_bytes": {
+  "score": 2.25,
+  "confidence": 0.57
+ },
+ "drop_caches": {
+  "score": 2.89,
+  "confidence": 0.74
+ },
+ "printk": {
+  "score": 2.5,
+  "confidence": 0.48
+ },
+ "kernel.acct": {
+  "score": 1.56,
+  "confidence": 0.6
+ },
+ "vm.admin_reserve_kbytes": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "kernel.cap_last_cap": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "vm.memory_failure_early_kill": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "vm.memory_failure_recovery": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "vm.mmap_rnd_bits": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "vm.mmap_rnd_compat_bits": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "kernel.modprobe": {
+  "score": 1.55,
+  "confidence": 0.53
+ },
+ "kernel.msgmni": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "kernel.ngroups_max": {
+  "score": 1.27,
+  "confidence": 0.64
+ },
+ "vm.nr_hugepages_mempolicy": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "vm.nr_overcommit_hugepages": {
+  "score": 0.74,
+  "confidence": 0.71
+ },
+ "kernel.numa_balancing": {
+  "score": 1.57,
+  "confidence": 0.62
+ },
+ "kernel.osrelease": {
+  "score": 2.82,
+  "confidence": 0.47
+ },
+ "kernel.panic_on_oops": {
+  "score": 2.59,
+  "confidence": 0.66
+ },
+ "kernel.shmall": {
+  "score": 1.36,
+  "confidence": 0.6
+ },
+ "kernel.soft_watchdog": {
+  "score": 1.28,
+  "confidence": 0.6
+ },
+ "kernel.threads-max": {
+  "score": 2.12,
+  "confidence": 0.47
+ },
+ "vm.user_reserve_kbytes": {
+  "score": 1.22,
+  "confidence": 0.66
+ },
+ "kernel.watchdog_cpumask": {
+  "score": 0.89,
+  "confidence": 0.66
+ },
+ "kernel.watchdog_thresh": {
+  "score": 1.43,
+  "confidence": 0.64
+ },
+ "compact_memory": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "core_uses_pid": {
+  "score": 1.33,
+  "confidence": 0.62
+ },
+ "dentry-state": {
+  "score": 1.06,
+  "confidence": 0.62
+ },
+ "dirty_expire_centisecs": {
+  "score": 1.08,
+  "confidence": 0.63
+ },
+ "dirty_writeback_centisecs": {
+  "score": 1.13,
+  "confidence": 0.65
+ },
+ "ftrace_enabled": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "pipe-user-pages-hard": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "pipe-user-pages-soft": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "printk_delay": {
+  "score": 1.31,
+  "confidence": 0.64
+ },
+ "printk_ratelimit": {
+  "score": 1.96,
+  "confidence": 0.48
+ },
+ "protected_fifos": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "kernel.bpf_stats_enabled": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "kernel.msg_next_id": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "kernel.ns_last_pid": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "vm.numa_stat": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "vm.oom_dump_tasks": {
+  "score": 1.7,
+  "confidence": 0.56
+ },
+ "vm.overcommit_kbytes": {
+  "score": 1.78,
+  "confidence": 0.52
+ },
+ "kernel.panic_on_io_nmi": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "kernel.panic_on_stackoverflow": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "kernel.panic_on_warn": {
+  "score": 2.0,
+  "confidence": 0.46
+ },
+ "kernel.panic_print": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "kernel.perf_event_max_stack": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "kernel.shmmni": {
+  "score": 1.34,
+  "confidence": 0.65
+ },
+ "vm.stat_interval": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "kernel.tainted": {
+  "score": 1.81,
+  "confidence": 0.5
+ },
+ "kernel.auto_msgmni": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "hardlockup_all_cpu_backtrace": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "highmem_is_dirtyable": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "hugetlb_shm_group": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "hung_task_all_cpu_backtrace": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "hung_task_warnings": {
+  "score": 1.68,
+  "confidence": 0.53
+ },
+ "kexec_load_disabled": {
+  "score": 0.99,
+  "confidence": 0.69
+ },
+ "legacy_va_layout": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "perf_event_mlock_kb": {
+  "score": 1.19,
+  "confidence": 0.65
+ },
+ "printk_devkmsg": {
+  "score": 1.13,
+  "confidence": 0.62
+ },
+ "printk_ratelimit_burst": {
+  "score": 1.15,
+  "confidence": 0.65
+ },
+ "fs.protected_hardlinks": {
+  "score": 1.34,
+  "confidence": 0.66
+ },
+ "kernel.hostname": {
+  "score": 2.94,
+  "confidence": 0.64
+ },
+ "net.ipv4.ping_group_range": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "net.ipv4.tcp_fin_timeout": {
+  "score": 2.31,
+  "confidence": 0.62
+ },
+ "kernel.oops_all_cpu_backtrace": {
+  "score": 1.09,
+  "confidence": 0.66
+ },
+ "vm.page_lock_unfairness": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "kernel.panic_on_rcu_stall": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "kernel.panic_on_unrecovered_nmi": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "vm.percpu_pagelist_high_fraction": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "kernel.perf_cpu_time_max_percent": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "kernel.perf_event_max_contexts_per_stack": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "kernel.softlockup_all_cpu_backtrace": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "kernel.split_lock_mitigate": {
+  "score": 0.93,
+  "confidence": 0.68
+ },
+ "vm.stat_refresh": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "kernel.sysctl_writes_strict": {
+  "score": 1.02,
+  "confidence": 0.7
+ },
+ "kernel.task_delayacct": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "kernel.timer_migration": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "kernel.traceoff_on_warning": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "kernel.tracepoint_printk": {
+  "score": 1.01,
+  "confidence": 0.68
+ },
+ "vm.unprivileged_userfaultfd": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "kernel.warn_limit": {
+  "score": 1.59,
+  "confidence": 0.57
+ },
+ "vm.watermark_boost_factor": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "perf_user_access": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "powersave-nap": {
+  "score": 0.44,
+  "confidence": 0.81
+ },
+ "compact_unevictable_allowed": {
+  "score": 0.46,
+  "confidence": 0.75
+ },
+ "compaction_proactiveness": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "dirtytime_expire_seconds": {
+  "score": 0.91,
+  "confidence": 0.66
+ },
+ "enable_soft_offline": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "extfrag_threshold": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "hung_task_check_count": {
+  "score": 1.13,
+  "confidence": 0.63
+ },
+ "hung_task_check_interval_secs": {
+  "score": 0.96,
+  "confidence": 0.64
+ },
+ "hung_task_detect_count": {
+  "score": 1.2,
+  "confidence": 0.62
+ },
+ "hyperv_record_panic_msg": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "ignore-unaligned-usertrap": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "io_uring_group": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "kexec_load_limit_reboot": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "kernel.numa_balancing_promote_rate_limit_MBps": {
+  "score": 0.4,
+  "confidence": 0.8
  }
 }

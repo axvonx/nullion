@@ -3,8 +3,8 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 > Any named programming interface for issuing GPU rendering or compute commands, historical or current, including console-specific APIs.
 
 ## Off-by-one
-- Direct3D | D3D | Direct3D 11 | Direct3D 12 | D3D11 | D3D12 | Direct3D 9 | D3D9 | Direct3D 10 | D3D10 | Direct3D 8 | D3D8 | DirectX | Microsoft DirectX | DirectX 12 | DirectX 11 | DirectX 9 | DirectX 10 | DX10 (auto)
-- OpenGL | OpenGL 2 | OpenGL 3 | gl1 | gl2 | gl3 | OGL | OpenGL SC | Core OpenGL | OpenGL 4.6 (auto)
+- Direct3D | D3D | Direct3D 11 | Direct3D 12 | D3D11 | D3D12 | Direct3D 9 | D3D9 | Direct3D 10 | D3D10 | Direct3D 8 | D3D8 | DirectX | Microsoft DirectX | DirectX 12 | DirectX 11 | DirectX 9 | DirectX 10 | DX10 | DX11 | DX12 | DX9 (auto)
+- OpenGL | OpenGL 2 | OpenGL 3 | gl1 | gl2 | gl3 | OGL | OpenGL SC | Core OpenGL | OpenGL 4.6 | GL (auto)
 - OpenGL ES | GLES | OpenGL ES 2.0 | GLES2 | opengles2 | OpenGL for Embedded Systems | OGLES (auto)
 
 ## Works on my machine
@@ -109,6 +109,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - O3D (auto)
 - OpenGL++ (auto)
 - TIGA | Texas Instruments Graphics Architecture (auto)
+- Sokol (auto)
 
 ## Bit Flip
 - deko3d

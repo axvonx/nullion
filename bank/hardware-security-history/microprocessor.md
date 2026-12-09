@@ -38,6 +38,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Pentium 4 (auto)
 - Cell Broadband Engine | Cell microprocessor implementations (auto)
 - PowerPC G4 (auto)
+- Athlon 64 | AMD Athlon 64 (auto)
 
 ## Memory leak
 - Xtensa | Tensilica Xtensa (auto)
@@ -535,6 +536,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - UMC Green CPU (auto)
 - VEGA Microprocessors (auto)
 - X704 (auto)
+- Cortex-A72 | ARM Cortex-A72 (auto)
 
 ## Bit Flip
 - LR35902

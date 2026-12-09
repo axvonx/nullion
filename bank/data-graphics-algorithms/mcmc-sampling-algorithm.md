@@ -106,6 +106,8 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Replica cluster move (auto)
 - Reptation Monte Carlo (auto)
 - Transition path sampling (auto)
+- hit-and-run sampler | Hit and run (auto)
+- Particle Markov chain Monte Carlo | Particle MCMC (auto)
 
 ## Bit Flip
 - coupling from the past | CFTP

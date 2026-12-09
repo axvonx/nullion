@@ -41,6 +41,8 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - isolcpus (auto)
 - memtest (auto)
 - noresume (auto)
+- nosmp (auto)
+- vga | vga= (auto)
 
 ## Memory leak
 - ftrace (auto)

@@ -27,6 +27,7 @@ id: cms · domain: languages-tools · status: approved
 - Strapi (auto)
 - Alfresco (auto)
 - SharePoint (auto)
+- GoDaddy Website Builder (auto)
 
 ## Memory leak
 - Liferay (auto)

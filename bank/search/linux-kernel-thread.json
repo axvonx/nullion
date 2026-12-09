@@ -9,6 +9,7 @@
  "kjournald": "kjournald Linux kernel journal thread",
  "pdflush": "pdflush Linux kernel writeback thread",
  "watchdog": "watchdog Linux kernel watchdog thread",
+ "kdmflush": "kdmflush device-mapper flush Linux kernel thread",
  "kdamond": "kdamond Linux kernel DAMON monitoring thread",
  "bdflush": "bdflush Linux kernel buffer dirty flush thread",
  "kupdated": "kupdated Linux kernel writeback thread",

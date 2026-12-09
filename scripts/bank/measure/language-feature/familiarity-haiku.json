@@ -31,5 +31,176 @@
  },
  "assertion": {
   "score": 3.0
+ },
+ "Statement": {
+  "score": 5.0
+ },
+ "Variable": {
+  "score": 7.0
+ },
+ "Reserved word": {
+  "score": 2.0
+ },
+ "Control structures": {
+  "score": 5.0
+ },
+ "Object-oriented programming": {
+  "score": 6.0
+ },
+ "Assignment operator": {
+  "score": 4.0
+ },
+ "String literal": {
+  "score": 3.0
+ },
+ "this": {
+  "score": 4.0
+ },
+ "Assignment": {
+  "score": 5.0
+ },
+ "Block": {
+  "score": 3.0
+ },
+ "Constant": {
+  "score": 4.0
+ },
+ "Declaration": {
+  "score": 3.0
+ },
+ "Docstring": {
+  "score": 2.0
+ },
+ "eval": {
+  "score": 3.0
+ },
+ "Expression": {
+  "score": 3.0
+ },
+ "Higher-order function": {
+  "score": 3.0
+ },
+ "Include directive": {
+  "score": 3.0
+ },
+ "Literal": {
+  "score": 3.0
+ },
+ "Parameter passing": {
+  "score": 2.0
+ },
+ "Property": {
+  "score": 3.0
+ },
+ "Range": {
+  "score": 3.0
+ },
+ "Variable shadowing": {
+  "score": 1.0
+ },
+ "Variadic function": {
+  "score": 1.0
+ },
+ "Regular expression": {
+  "score": 4.0
+ },
+ "Duck typing": {
+  "score": 2.0
+ },
+ "Declarative programming": {
+  "score": 2.0
+ },
+ "Event-driven programming": {
+  "score": 2.0
+ },
+ "Functional programming": {
+  "score": 4.0
+ },
+ "Imperative programming": {
+  "score": 2.0
+ },
+ "Procedural programming": {
+  "score": 3.0
+ },
+ "Blocks": {
+  "score": 3.0
+ },
+ "Class variable": {
+  "score": 2.0
+ },
+ "Concept": {
+  "score": 1.0
+ },
+ "First-class citizen": {
+  "score": 1.0
+ },
+ "Generics in Java": {
+  "score": 1.0
+ },
+ "Inline": {
+  "score": 1.0
+ },
+ "Inner class": {
+  "score": 2.0
+ },
+ "Local variable": {
+  "score": 3.0
+ },
+ "Relational operator": {
+  "score": 3.0
+ },
+ "Select": {
+  "score": 1.0
+ },
+ "Forward declaration": {
+  "score": 1.0
+ },
+ "Identifier": {
+  "score": 2.0
+ },
+ "Keyword": {
+  "score": 3.0
+ },
+ "Array slicing": {
+  "score": 1.0
+ },
+ "Assignment operators": {
+  "score": 3.0
+ },
+ "Weak typing": {
+  "score": 1.0
+ },
+ "Hoisting": {
+  "score": 1.0
+ },
+ "Automatic variable": {
+  "score": 0.0
+ },
+ "Composite data type": {
+  "score": 1.0
+ },
+ "Nested function": {
+  "score": 2.0
+ },
+ "Wildcard": {
+  "score": 2.0
+ },
+ "Type variable": {
+  "score": 2.0
+ },
+ "Dynamic variable": {
+  "score": 1.0
+ },
+ "Cut": {
+  "score": 2.0
+ },
+ "External variable": {
+  "score": 0.0
+ },
+ "Spread operator": {
+  "score": 3.0
+ },
+ "Void safety": {
+  "score": 1.0
  }
 }

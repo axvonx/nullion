@@ -3,7 +3,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 > a named symmetric cipher that generates a keystream to encrypt data bit by bit or byte by byte.
 
 ## Off-by-one
-- RC4 | ARC4 | ARCFOUR | RC4+ (auto)
+- RC4 | ARC4 | ARCFOUR | RC4+ | WEP RC4 (auto)
 
 ## Works on my machine
 - Solitaire | Solitaire (cipher)

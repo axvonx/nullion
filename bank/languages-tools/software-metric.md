@@ -13,7 +13,7 @@ id: software-metric · domain: languages-tools · status: approved
 
 ## Null pointer exception
 - cyclomatic complexity | McCabe complexity | cyclomatic | cyclomatic number (auto)
-- function points | function point (auto)
+- function points | function point | FP (auto)
 - defect density | defects per KLOC | defect rate | bugs per KLOC (auto)
 - story points | story point | points (auto)
 - DORA metrics | DORA | DORA metric (auto)
@@ -55,6 +55,7 @@ id: software-metric · domain: languages-tools · status: approved
 - Technical debt (auto)
 - Cohesion (auto)
 - Coupling (auto)
+- change failure rate (auto)
 
 ## Memory leak
 - Comment density | Comment density [ 3 ] (auto)
@@ -113,6 +114,7 @@ id: software-metric · domain: languages-tools · status: approved
 - DSQI | design structure quality index (auto)
 - Corrective Commit Probability | Corrective Commit Probability [ 7 ] (auto)
 - Instruction path length (auto)
+- Chidamber and Kemerer metrics | CK metrics (auto)
 
 ## Bit Flip
 - Halstead effort

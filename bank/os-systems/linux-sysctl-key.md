@@ -43,6 +43,8 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - dirty_bytes (auto)
 - drop_caches | vm.drop_caches (auto)
 - printk (auto)
+- kernel.hostname (auto)
+- net.ipv4.tcp_fin_timeout (auto)
 
 ## Memory leak
 - kernel.acct | acct (auto)
@@ -190,6 +192,8 @@ id: linux-sysctl-key · domain: os-systems · status: approved
 - io_uring_group (auto)
 - kexec_load_limit_reboot (auto)
 - kernel.numa_balancing_promote_rate_limit_MBps | numa_balancing_promote_rate_limit_MBps (auto)
+- fs.protected_hardlinks (auto)
+- net.ipv4.ping_group_range (auto)
 
 ## Bit Flip
 - net.ipv4.tcp_challenge_ack_limit | /proc/sys/net/ipv4/tcp_challenge_ack_limit

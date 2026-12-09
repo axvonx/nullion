@@ -89,6 +89,7 @@ id: unix-daemon · domain: os-systems · status: approved
   note: Answers finger queries; the 1988 Morris worm got in through its gets() overflow.
 - routed (auto)
 - mongod (auto)
+- dhclient (auto)
 
 ## Memory leak
 - PipeWire (auto)

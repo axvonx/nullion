@@ -3,7 +3,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 > Any named implementation of ECMAScript or JavaScript, current or historical, that executes JavaScript code.
 
 ## Off-by-one
-- V8 | V8 JavaScript engine | Google V8 | v8 engine (auto)
+- V8 | V8 JavaScript engine | Google V8 | v8 engine | Chrome V8 (auto)
 
 ## Null pointer exception
 - SpiderMonkey | Mozilla SpiderMonkey | Firefox SpiderMonkey (auto)

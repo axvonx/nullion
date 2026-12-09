@@ -4,7 +4,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 
 ## Off-by-one
 - trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid | Composite trapezoidal rule (auto)
-- Rectangle rule (auto)
+- Rectangle rule | left Riemann sum | right Riemann sum (auto)
 
 ## Works on my machine
 - tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration

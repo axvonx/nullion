@@ -9,6 +9,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Mark Dean | Mark Dean (computer scientist) | Mark E. Dean | Dean | Mark Dean IBM (auto)
 - Timnit Gebru | Timnit Gebru AI | Gebru (auto)
 - Dorothy Vaughan | Dorothy Johnson Vaughan | Dorothy Vaughn (auto)
+- Alan Emtage (auto)
 
 ## Memory leak
 - Kelsey Hightower (auto)
@@ -63,6 +64,9 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Victoria Chibuogu Nneji (auto)
 - Valencia Koomson | Koomson (auto)
 - Nii Quaynor | Quaynor (auto)
+- John Henry Thompson (auto)
+- Marc Hannah (auto)
+- Valerie Thomas (auto)
 
 ## Bit Flip
 - Clarence Ellis | Clarence Ellis (computer scientist) | Skip Ellis

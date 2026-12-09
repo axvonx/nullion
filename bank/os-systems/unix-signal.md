@@ -4,7 +4,7 @@ id: unix-signal · domain: os-systems · status: approved
 
 ## Off-by-one
 - SIGINT | INT (auto)
-- SIGSEGV | SEGV | segmentation fault (auto)
+- SIGSEGV | SEGV | segmentation fault | segfault (auto)
 - SIGTERM | TERM (auto)
 - SIGKILL | KILL (auto)
 - SIGABRT | ABRT | SIGIOT | IOT (auto)

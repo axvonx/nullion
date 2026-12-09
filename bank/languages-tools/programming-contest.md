@@ -31,7 +31,7 @@ id: programming-contest · domain: languages-tools · status: approved
 ## Memory leak
 - Kattis (auto)
 - CSES Problem Set | CSES (auto)
-- Aizu Online Judge (auto)
+- Aizu Online Judge | AOJ (auto)
 - Exercism (auto)
 - Codility (auto)
 - CodeSignal (auto)

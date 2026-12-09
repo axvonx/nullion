@@ -11,7 +11,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 - XBM | X BitMap
 
 ## Null pointer exception
-- SVG | Scalable Vector Graphics (auto)
+- SVG | Scalable Vector Graphics | svgz (auto)
 - WebP (auto)
 - HEIC | High Efficiency Image Container | HEIF (auto)
 - ICO | Windows Icon | Icon (auto)

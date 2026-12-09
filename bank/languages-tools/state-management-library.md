@@ -39,6 +39,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - ng-redux (auto)
 - BLoC (auto)
 - React Easy State | https://github.com/solkimicreb/react-easy-state (auto)
+- Riverpod (auto)
 
 ## Race condition
 - Alt.js | Alt (auto)

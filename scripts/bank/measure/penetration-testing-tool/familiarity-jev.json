@@ -262,5 +262,7349 @@
  "SearchSploit": {
   "score": 2.87,
   "confidence": 0.64
+ },
+ "Social-Engineer Toolkit (SET)": {
+  "score": 2.34,
+  "confidence": 0.64
+ },
+ "Ncat": {
+  "score": 2.35,
+  "confidence": 0.64
+ },
+ "blindsql": {
+  "score": 1.38,
+  "confidence": 0.64
+ },
+ "Caido": {
+  "score": 1.31,
+  "confidence": 0.72
+ },
+ "evil-winrm": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "macchanger": {
+  "score": 2.27,
+  "confidence": 0.66
+ },
+ "rlogin-scanner": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Swarm": {
+  "score": 0.82,
+  "confidence": 0.57
+ },
+ "Wifiphisher": {
+  "score": 1.81,
+  "confidence": 0.69
+ },
+ "WPScan": {
+  "score": 2.28,
+  "confidence": 0.7
+ },
+ "malicious-pdf": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Crack": {
+  "score": 2.53,
+  "confidence": 0.16
+ },
+ "BeEF": {
+  "score": 1.84,
+  "confidence": 0.7
+ },
+ "FOCA": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "Windows Credentials Editor": {
+  "score": 0.82,
+  "confidence": 0.62
+ },
+ "BloodHound.py": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "Chisel": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "Donut": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "GoLismero": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "WiFi Coconut": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "hostapd-mana": {
+  "score": 1.01,
+  "confidence": 0.75
+ },
+ "Linux Exploit Suggester": {
+  "score": 1.77,
+  "confidence": 0.67
+ },
+ "MITMf": {
+  "score": 1.46,
+  "confidence": 0.68
+ },
+ "Name-That-Hash": {
+  "score": 0.95,
+  "confidence": 0.64
+ },
+ "PEASS-ng": {
+  "score": 1.8,
+  "confidence": 0.66
+ },
+ "Proxmark3": {
+  "score": 1.06,
+  "confidence": 0.78
+ },
+ "Faraday": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "Scapy": {
+  "score": 2.72,
+  "confidence": 0.68
+ },
+ "sslstrip": {
+  "score": 2.3,
+  "confidence": 0.68
+ },
+ "THC-IPv6": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "Ubertooth": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "WiFi-Pumpkin3": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "Yersinia": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "0trace.sh": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "amap": {
+  "score": 0.98,
+  "confidence": 0.54
+ },
+ "Armitage": {
+  "score": 2.18,
+  "confidence": 0.66
+ },
+ "CeWL": {
+  "score": 1.61,
+  "confidence": 0.67
+ },
+ "coWPAtty": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "dnsmap": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "dsniff": {
+  "score": 1.84,
+  "confidence": 0.64
+ },
+ "EyeWitness": {
+  "score": 1.36,
+  "confidence": 0.73
+ },
+ "ike-scan": {
+  "score": 1.71,
+  "confidence": 0.56
+ },
+ "LinPEAS": {
+  "score": 1.87,
+  "confidence": 0.69
+ },
+ "Nipper": {
+  "score": 1.03,
+  "confidence": 0.67
+ },
+ "Nping": {
+  "score": 1.67,
+  "confidence": 0.59
+ },
+ "snmp-check": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "SpiderFoot": {
+  "score": 1.64,
+  "confidence": 0.65
+ },
+ "testssl.sh": {
+  "score": 1.64,
+  "confidence": 0.64
+ },
+ "TShark": {
+  "score": 2.44,
+  "confidence": 0.62
+ },
+ "Unicornscan": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "WinPEAS": {
+  "score": 1.83,
+  "confidence": 0.7
+ },
+ "AVET": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Brakeman": {
+  "score": 1.66,
+  "confidence": 0.62
+ },
+ "EvilOSX": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Evilginx2": {
+  "score": 0.92,
+  "confidence": 0.78
+ },
+ "Fiddler": {
+  "score": 2.73,
+  "confidence": 0.52
+ },
+ "Frida": {
+  "score": 1.79,
+  "confidence": 0.66
+ },
+ "Ghidra": {
+  "score": 1.85,
+  "confidence": 0.64
+ },
+ "JWT Cracker": {
+  "score": 0.94,
+  "confidence": 0.76
+ },
+ "LaZagne": {
+  "score": 1.65,
+  "confidence": 0.63
+ },
+ "Legion": {
+  "score": 1.63,
+  "confidence": 0.6
+ },
+ "LinEnum": {
+  "score": 1.83,
+  "confidence": 0.69
+ },
+ "Lynis": {
+  "score": 1.55,
+  "confidence": 0.66
+ },
+ "Ncrack": {
+  "score": 2.1,
+  "confidence": 0.68
+ },
+ "NoSQLMap": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "OllyDbg": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "RustScan": {
+  "score": 1.93,
+  "confidence": 0.72
+ },
+ "SSLyze": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "Shellter": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "Shodan": {
+  "score": 2.79,
+  "confidence": 0.51
+ },
+ "Slowloris": {
+  "score": 2.01,
+  "confidence": 0.67
+ },
+ "USB Rubber Ducky": {
+  "score": 2.56,
+  "confidence": 0.6
+ },
+ "Veil": {
+  "score": 1.75,
+  "confidence": 0.66
+ },
+ "WhatWeb": {
+  "score": 1.93,
+  "confidence": 0.7
+ },
+ "WiFi Pineapple": {
+  "score": 2.46,
+  "confidence": 0.64
+ },
+ "Apktool": {
+  "score": 1.68,
+  "confidence": 0.63
+ },
+ "angr": {
+  "score": 1.12,
+  "confidence": 0.64
+ },
+ "arpoison": {
+  "score": 2.21,
+  "confidence": 0.62
+ },
+ "asnmap": {
+  "score": 0.97,
+  "confidence": 0.76
+ },
+ "assetfinder": {
+  "score": 1.61,
+  "confidence": 0.64
+ },
+ "AutoRecon": {
+  "score": 1.43,
+  "confidence": 0.72
+ },
+ "aws-iam-privesc": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "AWSBucketDump": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "backdoor-apk": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Belati": {
+  "score": 1.81,
+  "confidence": 0.07
+ },
+ "bluesnarfer": {
+  "score": 1.02,
+  "confidence": 0.76
+ },
+ "Brutus": {
+  "score": 1.65,
+  "confidence": 0.52
+ },
+ "cachedump": {
+  "score": 1.22,
+  "confidence": 0.66
+ },
+ "MITRE Caldera": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "Certipy": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "Creepy": {
+  "score": 1.09,
+  "confidence": 0.73
+ },
+ "Crowbar": {
+  "score": 1.43,
+  "confidence": 0.54
+ },
+ "Crunch": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "CSRF Tester": {
+  "score": 0.97,
+  "confidence": 0.74
+ },
+ "CUPP": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "Dalfox": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "DAVTest": {
+  "score": 0.87,
+  "confidence": 0.74
+ },
+ "dawnscanner": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "DirBuster": {
+  "score": 2.7,
+  "confidence": 0.64
+ },
+ "dirsearch": {
+  "score": 2.19,
+  "confidence": 0.71
+ },
+ "DMitry": {
+  "score": 1.78,
+  "confidence": 0.56
+ },
+ "dns2tcp": {
+  "score": 0.78,
+  "confidence": 0.75
+ },
+ "dnsbrute": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "dnschef": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "dnsenum": {
+  "score": 1.83,
+  "confidence": 0.68
+ },
+ "dnsrecon": {
+  "score": 1.98,
+  "confidence": 0.69
+ },
+ "driftnet": {
+  "score": 0.79,
+  "confidence": 0.71
+ },
+ "Drozer": {
+  "score": 1.69,
+  "confidence": 0.68
+ },
+ "enum4linux": {
+  "score": 2.15,
+  "confidence": 0.68
+ },
+ "Evil-SSDP": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "EvilClippy": {
+  "score": 1.07,
+  "confidence": 0.71
+ },
+ "fakeap": {
+  "score": 1.05,
+  "confidence": 0.66
+ },
+ "feroxbuster": {
+  "score": 1.72,
+  "confidence": 0.68
+ },
+ "Fierce": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "fscan": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "ftpmap": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "gau": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "Gerix WiFi Cracker": {
+  "score": 1.32,
+  "confidence": 0.62
+ },
+ "getsploit": {
+  "score": 2.46,
+  "confidence": 0.18
+ },
+ "gh-dork": {
+  "score": 1.43,
+  "confidence": 0.55
+ },
+ "GoldenEye": {
+  "score": 1.27,
+  "confidence": 0.64
+ },
+ "gpp-decrypt": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "graudit": {
+  "score": 1.31,
+  "confidence": 0.38
+ },
+ "holehe": {
+  "score": 1.07,
+  "confidence": 0.78
+ },
+ "hping3": {
+  "score": 2.17,
+  "confidence": 0.67
+ },
+ "httprint": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "httprobe": {
+  "score": 1.68,
+  "confidence": 0.63
+ },
+ "httpscreenshot": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "httpsniff": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "httpx": {
+  "score": 1.66,
+  "confidence": 0.63
+ },
+ "HULK": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "Hyperion Crypter": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "Infection Monkey": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "Invoke-Obfuscation": {
+  "score": 1.13,
+  "confidence": 0.74
+ },
+ "ipv6toolkit": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "JoomlaVS": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "JoomScan": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "kerberoast": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "Kitty": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "kube-hunter": {
+  "score": 1.02,
+  "confidence": 0.8
+ },
+ "LAPSDumper": {
+  "score": 1.16,
+  "confidence": 0.69
+ },
+ "ldapenum": {
+  "score": 0.98,
+  "confidence": 0.76
+ },
+ "ldeep": {
+  "score": 1.04,
+  "confidence": 0.46
+ },
+ "Leviathan": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "lft": {
+  "score": 1.52,
+  "confidence": 0.44
+ },
+ "linkedin2username": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "LinkFinder": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "Linux Smart Enumeration": {
+  "score": 1.25,
+  "confidence": 0.73
+ },
+ "log4j-scan": {
+  "score": 0.96,
+  "confidence": 0.75
+ },
+ "Maryam": {
+  "score": 0.43,
+  "confidence": 0.76
+ },
+ "massdns": {
+  "score": 1.38,
+  "confidence": 0.71
+ },
+ "Metafinder": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "Metagoofil": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "mitm6": {
+  "score": 0.89,
+  "confidence": 0.78
+ },
+ "mongoaudit": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "mooscan": {
+  "score": 1.81,
+  "confidence": 0.11
+ },
+ "MQTT-PWN": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "MSFPC": {
+  "score": 0.89,
+  "confidence": 0.68
+ },
+ "MSSQLPwner": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "NBTEnum": {
+  "score": 1.41,
+  "confidence": 0.68
+ },
+ "nbtscan": {
+  "score": 1.7,
+  "confidence": 0.62
+ },
+ "Netdiscover": {
+  "score": 2.03,
+  "confidence": 0.68
+ },
+ "NetStumbler": {
+  "score": 1.74,
+  "confidence": 0.61
+ },
+ "Nipper-ng": {
+  "score": 0.99,
+  "confidence": 0.72
+ },
+ "NoSQLi": {
+  "score": 1.09,
+  "confidence": 0.68
+ },
+ "o365spray": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "objection": {
+  "score": 1.19,
+  "confidence": 0.41
+ },
+ "Operative": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "Osintgram": {
+  "score": 1.24,
+  "confidence": 0.78
+ },
+ "OWTF": {
+  "score": 2.98,
+  "confidence": 0.48
+ },
+ "Pacu": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "Patator": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "pdf-parser": {
+  "score": 1.25,
+  "confidence": 0.73
+ },
+ "Peach Fuzzer": {
+  "score": 1.08,
+  "confidence": 0.76
+ },
+ "PHPGGC": {
+  "score": 0.94,
+  "confidence": 0.77
+ },
+ "PingCastle": {
+  "score": 1.27,
+  "confidence": 0.72
+ },
+ "PowerCat": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Prowler": {
+  "score": 1.52,
+  "confidence": 0.65
+ },
+ "ROPgadget": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "RainbowCrack": {
+  "score": 1.71,
+  "confidence": 0.61
+ },
+ "RATS": {
+  "score": 1.23,
+  "confidence": 0.56
+ },
+ "RedHawk": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "reGeorg": {
+  "score": 0.9,
+  "confidence": 0.77
+ },
+ "Retire.js": {
+  "score": 1.12,
+  "confidence": 0.78
+ },
+ "S3Scanner": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "ScanSSH": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "Scout2": {
+  "score": 1.49,
+  "confidence": 0.68
+ },
+ "ScoutSuite": {
+  "score": 1.39,
+  "confidence": 0.74
+ },
+ "SharpHound": {
+  "score": 1.84,
+  "confidence": 0.67
+ },
+ "Shellerator": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "ShellPop": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Sherlock": {
+  "score": 1.25,
+  "confidence": 0.36
+ },
+ "SIPVicious": {
+  "score": 1.1,
+  "confidence": 0.75
+ },
+ "smbclient-ng": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "smbmap": {
+  "score": 1.76,
+  "confidence": 0.7
+ },
+ "smtp-user-enum": {
+  "score": 1.28,
+  "confidence": 0.72
+ },
+ "ssldump": {
+  "score": 1.62,
+  "confidence": 0.64
+ },
+ "sslscan": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "Stowaway": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "subbrute": {
+  "score": 0.71,
+  "confidence": 0.76
+ },
+ "Sublist3r": {
+  "score": 1.58,
+  "confidence": 0.68
+ },
+ "Sulley": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "SuperScan": {
+  "score": 1.84,
+  "confidence": 0.56
+ },
+ "SYNScan": {
+  "score": 1.39,
+  "confidence": 0.58
+ },
+ "takeover": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "Unicorn": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "upnpscan": {
+  "score": 0.7,
+  "confidence": 0.71
+ },
+ "username-anarchy": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Villain": {
+  "score": 1.35,
+  "confidence": 0.29
+ },
+ "VNCrack": {
+  "score": 1.34,
+  "confidence": 0.67
+ },
+ "VoIP Hopper": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "vScan": {
+  "score": 2.15,
+  "confidence": 0.38
+ },
+ "waybackurls": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "Windows Credential Editor": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "WebScarab": {
+  "score": 1.18,
+  "confidence": 0.76
+ },
+ "wifijammer": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "wig": {
+  "score": 1.75,
+  "confidence": 0.16
+ },
+ "windapsearch": {
+  "score": 1.07,
+  "confidence": 0.79
+ },
+ "windows-privesc-check": {
+  "score": 1.33,
+  "confidence": 0.73
+ },
+ "X-Scan": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "Xerosploit": {
+  "score": 2.62,
+  "confidence": 0.52
+ },
+ "XSStrike": {
+  "score": 2.12,
+  "confidence": 0.68
+ },
+ "PTF": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "winexe": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Bash Bunny": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "ZoomEye": {
+  "score": 1.5,
+  "confidence": 0.67
+ },
+ "CVE-Search": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "Grype": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "Kalitorify": {
+  "score": 3.2,
+  "confidence": 0.3
+ },
+ "Katana": {
+  "score": 1.31,
+  "confidence": 0.51
+ },
+ "Web Cache Vulnerability Scanner": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "AQUATONE": {
+  "score": 1.38,
+  "confidence": 0.72
+ },
+ "DomainPasswordSpray": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "Industrial Exploitation Framework": {
+  "score": 1.54,
+  "confidence": 0.26
+ },
+ "OWASP Offensive Web Testing Framework": {
+  "score": 1.4,
+  "confidence": 0.57
+ },
+ "PRET": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "rid_enum": {
+  "score": 1.25,
+  "confidence": 0.59
+ },
+ "SPARTA": {
+  "score": 1.18,
+  "confidence": 0.44
+ },
+ "ssh-mitm": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Windows Exploit Suggester": {
+  "score": 1.74,
+  "confidence": 0.67
+ },
+ "WordPress Exploit Framework": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "AdaptixC2": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "AFL++": {
+  "score": 1.22,
+  "confidence": 0.71
+ },
+ "arp-scan": {
+  "score": 2.19,
+  "confidence": 0.68
+ },
+ "AzureHound": {
+  "score": 1.04,
+  "confidence": 0.77
+ },
+ "Backdoor Factory": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "BruteShark": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "bypass-firewall-dns-history": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "clusterd": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "creddump": {
+  "score": 1.61,
+  "confidence": 0.58
+ },
+ "cupid-hostapd": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Datasploit": {
+  "score": 0.93,
+  "confidence": 0.77
+ },
+ "dnscat2": {
+  "score": 1.72,
+  "confidence": 0.66
+ },
+ "DumpsterDiver": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "findmyhash": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "FruityWiFi": {
+  "score": 1.13,
+  "confidence": 0.72
+ },
+ "Ghost Phisher": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "HexStrike AI": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "hostapd-wpe": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "Evilgrade": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "jboss-autopwn": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "jSQL Injection": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "keimpx": {
+  "score": 3.12,
+  "confidence": 0.19
+ },
+ "King Phisher": {
+  "score": 1.37,
+  "confidence": 0.69
+ },
+ "KRACK attacks scripts": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "Ligolo-ng": {
+  "score": 1.11,
+  "confidence": 0.78
+ },
+ "Merlin": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "OSRFramework": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "passing-the-hash": {
+  "score": 0.91,
+  "confidence": 0.64
+ },
+ "pdgmail": {
+  "score": 0.64,
+  "confidence": 0.72
+ },
+ "php-vulnerability-hunter": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "plecost": {
+  "score": 0.97,
+  "confidence": 0.5
+ },
+ "PowerFuzzer": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "proxychains": {
+  "score": 2.43,
+  "confidence": 0.62
+ },
+ "ProxyStrike": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "pskracker": {
+  "score": 2.82,
+  "confidence": 0.29
+ },
+ "RouterSploit": {
+  "score": 1.59,
+  "confidence": 0.66
+ },
+ "Tinfoleak": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "unix-privesc-check": {
+  "score": 1.17,
+  "confidence": 0.74
+ },
+ "WPA2 Half Handshake Crack": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "$ 6lowpan-tester": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "SIPdump": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "asleap": {
+  "score": 1.16,
+  "confidence": 0.74
+ },
+ "berate_ap": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "chntpw": {
+  "score": 0.88,
+  "confidence": 0.75
+ },
+ "cloud_enum": {
+  "score": 1.01,
+  "confidence": 0.78
+ },
+ "Cymothoa": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "DHCPig": {
+  "score": 1.28,
+  "confidence": 0.7
+ },
+ "dnscat": {
+  "score": 2.05,
+  "confidence": 0.68
+ },
+ "edb": {
+  "score": 1.62,
+  "confidence": 0.51
+ },
+ "exe2hex": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "fcrackzip": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "$ hb_honeypot.pl": {
+  "score": 0.33,
+  "confidence": 0.83
+ },
+ "Hexinject": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "iodine": {
+  "score": 1.1,
+  "confidence": 0.62
+ },
+ "krbrelayx": {
+  "score": 1.06,
+  "confidence": 0.74
+ },
+ "ldapdomaindump": {
+  "score": 1.25,
+  "confidence": 0.74
+ },
+ "mailsnarf": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Netwox": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "Pocsuite3": {
+  "score": 1.52,
+  "confidence": 0.68
+ },
+ "PROTOS": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "proxify": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "pspy": {
+  "score": 1.21,
+  "confidence": 0.72
+ },
+ "sfuzz": {
+  "score": 1.3,
+  "confidence": 0.51
+ },
+ "SIPcrack": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "Sippts": {
+  "score": 2.09,
+  "confidence": 0.22
+ },
+ "Snaffler": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "WitnessMe": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "0trace": {
+  "score": 1.59,
+  "confidence": 0.38
+ },
+ "ACLight": {
+  "score": 1.13,
+  "confidence": 0.47
+ },
+ "Airgeddon": {
+  "score": 1.43,
+  "confidence": 0.69
+ },
+ "AutoSploit": {
+  "score": 1.31,
+  "confidence": 0.74
+ },
+ "Bully": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "CloudFail": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "CloudHunter": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "Cloudsplaining": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "DVCS Ripper": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "DeathStar": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "Debookee": {
+  "score": 1.15,
+  "confidence": 0.4
+ },
+ "DotDotPwn": {
+  "score": 0.83,
+  "confidence": 0.77
+ },
+ "ExploitPack": {
+  "score": 1.33,
+  "confidence": 0.72
+ },
+ "FiercePhish": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "Fluxion": {
+  "score": 1.8,
+  "confidence": 0.68
+ },
+ "GCPBucketBrute": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "Intrigue": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "MailSniper": {
+  "score": 1.2,
+  "confidence": 0.76
+ },
+ "Netzob": {
+  "score": 0.83,
+  "confidence": 0.74
+ },
+ "Nipe": {
+  "score": 1.56,
+  "confidence": 0.22
+ },
+ "OnionScan": {
+  "score": 0.79,
+  "confidence": 0.75
+ },
+ "PCILeech": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Packet Squirrel": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "PhpSploit": {
+  "score": 1.44,
+  "confidence": 0.71
+ },
+ "Poisontap": {
+  "score": 0.88,
+  "confidence": 0.79
+ },
+ "Pupy": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "pwntools": {
+  "score": 2.43,
+  "confidence": 0.64
+ },
+ "rarcrack": {
+  "score": 1.27,
+  "confidence": 0.7
+ },
+ "RedELK": {
+  "score": 1.13,
+  "confidence": 0.76
+ },
+ "ReelPhish": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "RsaCtfTool": {
+  "score": 0.95,
+  "confidence": 0.78
+ },
+ "Ruler": {
+  "score": 0.67,
+  "confidence": 0.67
+ },
+ "SharPyShell": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "StegCracker": {
+  "score": 1.24,
+  "confidence": 0.78
+ },
+ "TrevorC2": {
+  "score": 1.09,
+  "confidence": 0.76
+ },
+ "Tsunami": {
+  "score": 1.28,
+  "confidence": 0.64
+ },
+ "Vuls": {
+  "score": 1.36,
+  "confidence": 0.68
+ },
+ "WPSploit": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "WebReaver": {
+  "score": 0.83,
+  "confidence": 0.57
+ },
+ "WhatBreach": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "WhatWaf": {
+  "score": 0.78,
+  "confidence": 0.76
+ },
+ "WiFi-Pumpkin": {
+  "score": 1.58,
+  "confidence": 0.67
+ },
+ "WinPwn": {
+  "score": 1.02,
+  "confidence": 0.5
+ },
+ "WireEdit": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "Zarp": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "a2sv": {
+  "score": 1.15,
+  "confidence": 0.42
+ },
+ "acccheck": {
+  "score": 1.35,
+  "confidence": 0.29
+ },
+ "aclpwn.py": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "ad-ldap-enum": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "AD-Miner": {
+  "score": 0.96,
+  "confidence": 0.72
+ },
+ "ADenum": {
+  "score": 0.94,
+  "confidence": 0.73
+ },
+ "AdFind": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "AltDNS": {
+  "score": 0.88,
+  "confidence": 0.79
+ },
+ "alterx": {
+  "score": 3.15,
+  "confidence": 0.0
+ },
+ "AndroBugs": {
+  "score": 0.9,
+  "confidence": 0.79
+ },
+ "ApacheTomcatScanner": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "Astra": {
+  "score": 1.2,
+  "confidence": 0.43
+ },
+ "Attack Surface Mapper": {
+  "score": 1.25,
+  "confidence": 0.75
+ },
+ "AutoSINT": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "aws-extender-cli": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Azazel": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Aztarna": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "b374k": {
+  "score": 1.84,
+  "confidence": 0.34
+ },
+ "backdoorme": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "backdoorppt": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "BadSecrets": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Bashfuscator": {
+  "score": 0.76,
+  "confidence": 0.76
+ },
+ "beleth": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "BeRoot": {
+  "score": 1.21,
+  "confidence": 0.73
+ },
+ "BFAC": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "bfbtester": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "bfuzz": {
+  "score": 0.94,
+  "confidence": 0.53
+ },
+ "bkcrack": {
+  "score": 0.86,
+  "confidence": 0.78
+ },
+ "BlackEye": {
+  "score": 1.02,
+  "confidence": 0.66
+ },
+ "boofuzz": {
+  "score": 1.29,
+  "confidence": 0.73
+ },
+ "bopscrk": {
+  "score": 2.03,
+  "confidence": 0.0
+ },
+ "braa": {
+  "score": 1.27,
+  "confidence": 0.38
+ },
+ "bruteforce-luks": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "brutespray": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "BruteSSH": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Brutex": {
+  "score": 1.32,
+  "confidence": 0.52
+ },
+ "bsqlbf": {
+  "score": 1.2,
+  "confidence": 0.55
+ },
+ "Bsqlinjector": {
+  "score": 1.3,
+  "confidence": 0.63
+ },
+ "bt_audit": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "Btlejack": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "btscanner": {
+  "score": 1.82,
+  "confidence": 0.38
+ },
+ "cSploit": {
+  "score": 1.7,
+  "confidence": 0.63
+ },
+ "cai": {
+  "score": 2.12,
+  "confidence": 0.0
+ },
+ "Cameradar": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ "camover": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "Car Whisperer": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "certsync": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "ChameleonMini": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "changeme": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "CHIPSEC": {
+  "score": 1.16,
+  "confidence": 0.73
+ },
+ "Chiron": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "cintruder": {
+  "score": 2.62,
+  "confidence": 0.05
+ },
+ "cipherscan": {
+  "score": 1.11,
+  "confidence": 0.45
+ },
+ "Cisco Auditing Tool": {
+  "score": 1.03,
+  "confidence": 0.68
+ },
+ "cisco5crack": {
+  "score": 0.8,
+  "confidence": 0.7
+ },
+ "cisco7crack": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "CloudSploit": {
+  "score": 1.3,
+  "confidence": 0.74
+ },
+ "CMSeeK": {
+  "score": 2.24,
+  "confidence": 0.32
+ },
+ "Coercer": {
+  "score": 0.47,
+  "confidence": 0.74
+ },
+ "Cookie Cadger": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "Corsy": {
+  "score": 1.14,
+  "confidence": 0.58
+ },
+ "creddump7": {
+  "score": 1.37,
+  "confidence": 0.68
+ },
+ "credmap": {
+  "score": 0.97,
+  "confidence": 0.7
+ },
+ "CredMaster": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "CredSniper": {
+  "score": 1.08,
+  "confidence": 0.64
+ },
+ "crlf-injector": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CRLFuzz": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "CrossLinked": {
+  "score": 0.76,
+  "confidence": 0.6
+ },
+ "Cryptcat": {
+  "score": 1.45,
+  "confidence": 0.68
+ },
+ "ct-exposer": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "cupid-wpa": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "DarkArmour": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "DBPwAudit": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "dbusmap": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "DCrawl": {
+  "score": 1.17,
+  "confidence": 0.66
+ },
+ "dnscan": {
+  "score": 1.71,
+  "confidence": 0.5
+ },
+ "dnscobra": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "dnsgen": {
+  "score": 1.29,
+  "confidence": 0.75
+ },
+ "dnsprobe": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "DNSteal": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "dnstwist": {
+  "score": 1.64,
+  "confidence": 0.66
+ },
+ "dnsx": {
+  "score": 1.25,
+  "confidence": 0.75
+ },
+ "DomainHunter": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "Droopescan": {
+  "score": 1.16,
+  "confidence": 0.72
+ },
+ "DrupalScan": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "drupwn": {
+  "score": 3.03,
+  "confidence": 0.0
+ },
+ "DSXS": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Dublin Traceroute": {
+  "score": 1.06,
+  "confidence": 0.46
+ },
+ "DuffleBag": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "dwarf": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "EAPHammer": {
+  "score": 1.49,
+  "confidence": 0.7
+ },
+ "easyfuzzer": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "enum4linux-ng": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "enumerate-iam": {
+  "score": 0.95,
+  "confidence": 0.71
+ },
+ "evillimiter": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "fakedns": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "FakeNet-NG": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "FDsploit": {
+  "score": 1.73,
+  "confidence": 0.12
+ },
+ "Featherduster": {
+  "score": 0.8,
+  "confidence": 0.56
+ },
+ "filebuster": {
+  "score": 1.4,
+  "confidence": 0.56
+ },
+ "FileFuzz": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "FinalRecon": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "Findsploit": {
+  "score": 1.93,
+  "confidence": 0.31
+ },
+ "firefox_decrypt": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Firewalk": {
+  "score": 1.6,
+  "confidence": 0.62
+ },
+ "flask-unsign": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "FreeRADIUS-WPE": {
+  "score": 0.79,
+  "confidence": 0.73
+ },
+ "ftp-fuzz": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "ftp-scanner": {
+  "score": 1.07,
+  "confidence": 0.7
+ },
+ "ftp-spider": {
+  "score": 0.8,
+  "confidence": 0.72
+ },
+ "FTPScout": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Fuddly": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "Fusil": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Fuxploider": {
+  "score": 1.64,
+  "confidence": 0.51
+ },
+ "fuzzap": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "fuzzball2": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "FuzzBunch": {
+  "score": 0.83,
+  "confidence": 0.69
+ },
+ "fuzzdiff": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Fuzzowski": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "fuzztalk": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "gOSINT": {
+  "score": 1.06,
+  "confidence": 0.64
+ },
+ "gadget-inspector": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "gasmask": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "gatecrasher": {
+  "score": 0.78,
+  "confidence": 0.58
+ },
+ "GEF": {
+  "score": 1.25,
+  "confidence": 0.67
+ },
+ "GGGooglescan": {
+  "score": 0.56,
+  "confidence": 0.76
+ },
+ "Ghauri": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "GhostPack": {
+  "score": 1.43,
+  "confidence": 0.67
+ },
+ "GHunt": {
+  "score": 1.0,
+  "confidence": 0.79
+ },
+ "git-dump": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "git-dumper": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "GitHound": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "git-scanner": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "GitDorker": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "GitHack": {
+  "score": 1.21,
+  "confidence": 0.54
+ },
+ "github-dorks": {
+  "score": 1.07,
+  "confidence": 0.76
+ },
+ "Gitrob": {
+  "score": 1.09,
+  "confidence": 0.79
+ },
+ "GoMapEnum": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "GooFuzz": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "goog-mail": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "googlesub": {
+  "score": 1.34,
+  "confidence": 0.34
+ },
+ "Goohak": {
+  "score": 1.47,
+  "confidence": 0.24
+ },
+ "GooScan": {
+  "score": 0.53,
+  "confidence": 0.73
+ },
+ "Gopherus": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "gospider": {
+  "score": 1.97,
+  "confidence": 0.48
+ },
+ "gowitness": {
+  "score": 1.46,
+  "confidence": 0.71
+ },
+ "Grammarinator": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "graphql-cop": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "GraphQLmap": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "h8mail": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "hakrawler": {
+  "score": 1.19,
+  "confidence": 0.78
+ },
+ "Hamster": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "hash_extender": {
+  "score": 1.01,
+  "confidence": 0.77
+ },
+ "HashPump": {
+  "score": 0.88,
+  "confidence": 0.73
+ },
+ "hate_crack": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "Havoc": {
+  "score": 1.34,
+  "confidence": 0.69
+ },
+ "hcxtools": {
+  "score": 1.0,
+  "confidence": 0.76
+ },
+ "heartleech": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Hetty": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "HiddenEye": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "hoaxshell": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "HostHunter": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "htcap": {
+  "score": 3.18,
+  "confidence": 0.16
+ },
+ "http-put": {
+  "score": 1.01,
+  "confidence": 0.66
+ },
+ "http-traceroute": {
+  "score": 0.96,
+  "confidence": 0.73
+ },
+ "humble": {
+  "score": 1.48,
+  "confidence": 0.24
+ },
+ "Hyenae": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Hyperfox": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "iaxflood": {
+  "score": 1.4,
+  "confidence": 0.49
+ },
+ "iaxscan": {
+  "score": 2.38,
+  "confidence": 0.2
+ },
+ "iBrute": {
+  "score": 1.05,
+  "confidence": 0.78
+ },
+ "icmpquery": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "icmpsh": {
+  "score": 0.75,
+  "confidence": 0.76
+ },
+ "IIS ShortName Scanner": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "iisbruteforcer": {
+  "score": 0.82,
+  "confidence": 0.72
+ },
+ "Inception": {
+  "score": 1.26,
+  "confidence": 0.38
+ },
+ "Infoga": {
+  "score": 1.34,
+  "confidence": 0.75
+ },
+ "Inguma": {
+  "score": 1.61,
+  "confidence": 0.19
+ },
+ "InSpy": {
+  "score": 1.0,
+  "confidence": 0.67
+ },
+ "Interactsh Client": {
+  "score": 1.04,
+  "confidence": 0.78
+ },
+ "Interlace": {
+  "score": 0.91,
+  "confidence": 0.53
+ },
+ "Inundator": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "INURLBR": {
+  "score": 1.24,
+  "confidence": 0.74
+ },
+ "inviteflood": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Invoke-CradleCrafter": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "Invoke-DOSfuscation": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "IoTAudit": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "ip-https-tools": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "JBrute": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "JexBoss": {
+  "score": 1.24,
+  "confidence": 0.64
+ },
+ "JNDI-Injection-Exploit": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "Johnny": {
+  "score": 1.71,
+  "confidence": 0.16
+ },
+ "Jok3r": {
+  "score": 0.74,
+  "confidence": 0.63
+ },
+ "jsparser": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "JStillery": {
+  "score": 0.68,
+  "confidence": 0.62
+ },
+ "JuicyPotato": {
+  "score": 1.81,
+  "confidence": 0.63
+ },
+ "jwscan": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "jwt-hack": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "jwt-key-recovery": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "jwt_tool": {
+  "score": 1.23,
+  "confidence": 0.78
+ },
+ "kerbrute": {
+  "score": 1.85,
+  "confidence": 0.68
+ },
+ "Kiterunner": {
+  "score": 1.5,
+  "confidence": 0.52
+ },
+ "klar": {
+  "score": 1.41,
+  "confidence": 0.28
+ },
+ "Koadic": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "krbjack": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "KScan": {
+  "score": 1.08,
+  "confidence": 0.62
+ },
+ "ldap-brute": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "ldapconsole": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "LeakLooker": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "LFiFreak": {
+  "score": 0.97,
+  "confidence": 0.66
+ },
+ "LFImap": {
+  "score": 2.27,
+  "confidence": 0.24
+ },
+ "limelighter": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "linikatz": {
+  "score": 3.27,
+  "confidence": 0.35
+ },
+ "LinkedInt": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "Linset": {
+  "score": 1.64,
+  "confidence": 0.36
+ },
+ "linux-inject": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "littlebrother": {
+  "score": 1.5,
+  "confidence": 0.22
+ },
+ "MageScan": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "Maigret": {
+  "score": 0.65,
+  "confidence": 0.65
+ },
+ "Mallory": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "OWASP Mantra": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "MobSF": {
+  "score": 1.73,
+  "confidence": 0.68
+ },
+ "msmailprobe": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "mssqlrelay": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "mssqlscan": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "msvpwn": {
+  "score": 1.57,
+  "confidence": 0.21
+ },
+ "multiinjector": {
+  "score": 0.81,
+  "confidence": 0.72
+ },
+ "multitun": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "naabu": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "NBNSpoof": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Needle": {
+  "score": 1.14,
+  "confidence": 0.45
+ },
+ "Nemesis": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "Neo-reGeorg": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Nerva": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "net-creds": {
+  "score": 1.23,
+  "confidence": 0.67
+ },
+ "NetRipper": {
+  "score": 1.1,
+  "confidence": 0.71
+ },
+ "Nettacker": {
+  "score": 2.13,
+  "confidence": 0.54
+ },
+ "Nimbostratus": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "Nishang": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "njsscan": {
+  "score": 1.62,
+  "confidence": 0.61
+ },
+ "nsec3map": {
+  "score": 1.06,
+  "confidence": 0.5
+ },
+ "NTDSXtract": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "ntlm_theft": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "NTLMRecon": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ntp-ip-enum": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "ntpdos": {
+  "score": 0.56,
+  "confidence": 0.75
+ },
+ "nullinux": {
+  "score": 2.52,
+  "confidence": 0.08
+ },
+ "nullscan": {
+  "score": 1.23,
+  "confidence": 0.68
+ },
+ "o365enum": {
+  "score": 0.64,
+  "confidence": 0.75
+ },
+ "oat": {
+  "score": 1.15,
+  "confidence": 0.45
+ },
+ "ODAT": {
+  "score": 1.15,
+  "confidence": 0.7
+ },
+ "onesixtyone": {
+  "score": 2.28,
+  "confidence": 0.48
+ },
+ "opendoor": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "Oscanner": {
+  "score": 2.86,
+  "confidence": 0.0
+ },
+ "OSI.IG": {
+  "score": 0.71,
+  "confidence": 0.62
+ },
+ "OSINT-SPY": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "p0f": {
+  "score": 1.36,
+  "confidence": 0.72
+ },
+ "PadBuster": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "Pappy Proxy": {
+  "score": 2.06,
+  "confidence": 0.29
+ },
+ "ParamSpider": {
+  "score": 1.33,
+  "confidence": 0.74
+ },
+ "Paros": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "PCredz": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "Peirates": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "penelope": {
+  "score": 1.6,
+  "confidence": 0.18
+ },
+ "PentestGPT": {
+  "score": 1.27,
+  "confidence": 0.67
+ },
+ "Phantom-Evasion": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "Phishery": {
+  "score": 1.04,
+  "confidence": 0.48
+ },
+ "PhoneInfoga": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "PhoneSploit": {
+  "score": 1.0,
+  "confidence": 0.79
+ },
+ "Photon": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "pip3line": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "pkcrack": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "PMapper": {
+  "score": 1.14,
+  "confidence": 0.74
+ },
+ "Pompem": {
+  "score": 2.68,
+  "confidence": 0.0
+ },
+ "poracle": {
+  "score": 1.36,
+  "confidence": 0.3
+ },
+ "PoshC2": {
+  "score": 1.32,
+  "confidence": 0.74
+ },
+ "profuzz": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "promiscdetect": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "promptfoo": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "ps1encode": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "pscan": {
+  "score": 2.9,
+  "confidence": 0.34
+ },
+ "pth-toolkit": {
+  "score": 1.6,
+  "confidence": 0.64
+ },
+ "puredns": {
+  "score": 1.13,
+  "confidence": 0.78
+ },
+ "pwdump": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "Pwnagotchi": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "pwncat": {
+  "score": 1.42,
+  "confidence": 0.69
+ },
+ "pwndbg": {
+  "score": 1.43,
+  "confidence": 0.7
+ },
+ "PyADRecon": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "PyJFuzz": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Pyrasite": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "PyRDP": {
+  "score": 0.63,
+  "confidence": 0.74
+ },
+ "Pythem": {
+  "score": 1.28,
+  "confidence": 0.36
+ },
+ "QARK": {
+  "score": 1.21,
+  "confidence": 0.78
+ },
+ "qsslcaudit": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "QuickRecon": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "RapidScan": {
+  "score": 1.52,
+  "confidence": 0.62
+ },
+ "ratproxy": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "rdp-sec-check": {
+  "score": 0.91,
+  "confidence": 0.75
+ },
+ "RDPassSpray": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "Reconnoitre": {
+  "score": 1.19,
+  "confidence": 0.54
+ },
+ "ReconSpider": {
+  "score": 1.29,
+  "confidence": 0.74
+ },
+ "Recursebuster": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "RESTler": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "ROADrecon": {
+  "score": 0.89,
+  "confidence": 0.77
+ },
+ "Rogue MySQL Server": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Ropper": {
+  "score": 1.51,
+  "confidence": 0.66
+ },
+ "RouterKeygenPC": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "rpivot": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "rustbuster": {
+  "score": 0.86,
+  "confidence": 0.62
+ },
+ "RustHound": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "samdump2": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "Sergio-Proxy": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "Seth": {
+  "score": 1.21,
+  "confidence": 0.4
+ },
+ "shad0w": {
+  "score": 1.47,
+  "confidence": 0.27
+ },
+ "ShareEnum": {
+  "score": 1.02,
+  "confidence": 0.74
+ },
+ "SharpShooter": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "ShellNoob": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Shellsploit": {
+  "score": 1.22,
+  "confidence": 0.38
+ },
+ "shhgit": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "ShortScan": {
+  "score": 0.9,
+  "confidence": 0.66
+ },
+ "ShuffleDNS": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "SIDGuesser": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "SigThief": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "SILENTTRINITY": {
+  "score": 0.97,
+  "confidence": 0.73
+ },
+ "SIPp": {
+  "score": 1.23,
+  "confidence": 0.75
+ },
+ "SkyJack": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "SlowHTTPTest": {
+  "score": 1.1,
+  "confidence": 0.79
+ },
+ "Slowloris-py": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "Smalisca": {
+  "score": 0.51,
+  "confidence": 0.73
+ },
+ "smap": {
+  "score": 1.47,
+  "confidence": 0.54
+ },
+ "smbbf": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "smbspider": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "smtp-fuzz": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "smtpmap": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "smtpscan": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "smuggler": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "sniff-probe-req": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "snmp-brute": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "snmp-fuzzer": {
+  "score": 0.64,
+  "confidence": 0.72
+ },
+ "snmpenum": {
+  "score": 1.05,
+  "confidence": 0.76
+ },
+ "Social-Analyzer": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Social Mapper": {
+  "score": 0.76,
+  "confidence": 0.78
+ },
+ "SPIKE": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "sploitctl": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Spooftooph": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "spray": {
+  "score": 0.89,
+  "confidence": 0.57
+ },
+ "Spyse": {
+  "score": 1.1,
+  "confidence": 0.78
+ },
+ "sqlbrute": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "sqldict": {
+  "score": 1.28,
+  "confidence": 0.66
+ },
+ "SQLiVulScan": {
+  "score": 0.96,
+  "confidence": 0.66
+ },
+ "sqlninja": {
+  "score": 1.79,
+  "confidence": 0.68
+ },
+ "SQLPing": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "SQLPowerInjector": {
+  "score": 1.17,
+  "confidence": 0.56
+ },
+ "sqlsus": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "ssh-privkey-crack": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "sshfuzz": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "sshscan": {
+  "score": 1.13,
+  "confidence": 0.69
+ },
+ "sslmap": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "sslsniff": {
+  "score": 1.34,
+  "confidence": 0.69
+ },
+ "SSLsplit": {
+  "score": 1.54,
+  "confidence": 0.68
+ },
+ "sslstrip2": {
+  "score": 1.87,
+  "confidence": 0.65
+ },
+ "ssrf-proxy": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "SSRFmap": {
+  "score": 1.06,
+  "confidence": 0.76
+ },
+ "SSTImap": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "Striker": {
+  "score": 1.07,
+  "confidence": 0.64
+ },
+ "StripTLS": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Subjack": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "subjs": {
+  "score": 0.55,
+  "confidence": 0.7
+ },
+ "Sublert": {
+  "score": 1.84,
+  "confidence": 0.45
+ },
+ "SubOver": {
+  "score": 0.9,
+  "confidence": 0.69
+ },
+ "Subscraper": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "Subterfuge": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Subzy": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "Sucrack": {
+  "score": 2.87,
+  "confidence": 0.33
+ },
+ "svn-extractor": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "swaks": {
+  "score": 1.4,
+  "confidence": 0.69
+ },
+ "syringe": {
+  "score": 0.9,
+  "confidence": 0.52
+ },
+ "targetedKerberoast": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "tcpcontrol-fuzzer": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "tcpjunk": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "tcptraceroute": {
+  "score": 1.95,
+  "confidence": 0.52
+ },
+ "Teamsploit": {
+  "score": 2.3,
+  "confidence": 0.13
+ },
+ "TeamsUserEnum": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "tell-me-your-secrets": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "THC-PPTP-Bruter": {
+  "score": 0.85,
+  "confidence": 0.74
+ },
+ "THC-SSL-DoS": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "TheFatRat": {
+  "score": 1.66,
+  "confidence": 0.63
+ },
+ "TIDoS Framework": {
+  "score": 1.07,
+  "confidence": 0.47
+ },
+ "tinfoleak2": {
+  "score": 1.35,
+  "confidence": 0.32
+ },
+ "TLS-Attacker": {
+  "score": 0.99,
+  "confidence": 0.77
+ },
+ "tlsfuzzer": {
+  "score": 0.87,
+  "confidence": 0.78
+ },
+ "tlsx": {
+  "score": 1.1,
+  "confidence": 0.74
+ },
+ "tomcatWarDeployer": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "TorCrawl.py": {
+  "score": 0.73,
+  "confidence": 0.76
+ },
+ "Torshammer": {
+  "score": 0.83,
+  "confidence": 0.7
+ },
+ "tplmap": {
+  "score": 1.23,
+  "confidence": 0.74
+ },
+ "Trape": {
+  "score": 1.04,
+  "confidence": 0.47
+ },
+ "TrueCrack": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "TruffleHog": {
+  "score": 1.6,
+  "confidence": 0.67
+ },
+ "Tunna": {
+  "score": 0.87,
+  "confidence": 0.68
+ },
+ "uhoh365": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "Umit": {
+  "score": 1.16,
+  "confidence": 0.76
+ },
+ "uncover": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "Untwister": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "UPnP Pentest Toolkit": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Uptux": {
+  "score": 1.0,
+  "confidence": 0.53
+ },
+ "URLCrazy": {
+  "score": 1.14,
+  "confidence": 0.76
+ },
+ "v3n0m": {
+  "score": 1.38,
+  "confidence": 0.52
+ },
+ "VBScan": {
+  "score": 1.01,
+  "confidence": 0.63
+ },
+ "Venom": {
+  "score": 1.27,
+  "confidence": 0.36
+ },
+ "Vlany": {
+  "score": 2.31,
+  "confidence": 0.16
+ },
+ "VoIPER": {
+  "score": 1.34,
+  "confidence": 0.3
+ },
+ "vulnx": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "wafw00f": {
+  "score": 1.47,
+  "confidence": 0.68
+ },
+ "waybackpack": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "Webacoo": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Webanalyze": {
+  "score": 0.79,
+  "confidence": 0.62
+ },
+ "webscreenshot": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "WebSlayer": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "WebSploit": {
+  "score": 1.4,
+  "confidence": 0.72
+ },
+ "WebTech": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Weevely": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "wesng": {
+  "score": 1.71,
+  "confidence": 0.4
+ },
+ "WhatsMyName": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Whispers": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "WhiteWidow": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "wifi-autopwner": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "wifi-honey": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "wificurse": {
+  "score": 1.81,
+  "confidence": 0.45
+ },
+ "wildpwn": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "wirouter-keyrec": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "wpa-bruteforcer": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "wpbf": {
+  "score": 1.7,
+  "confidence": 0.15
+ },
+ "wpbrute-rpc": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "wpforce": {
+  "score": 1.01,
+  "confidence": 0.66
+ },
+ "wpprobe": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "WPSeku": {
+  "score": 1.96,
+  "confidence": 0.44
+ },
+ "XSpear": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "xspy": {
+  "score": 1.03,
+  "confidence": 0.58
+ },
+ "XSRFProbe": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "XSSer": {
+  "score": 1.44,
+  "confidence": 0.7
+ },
+ "XXEinjector": {
+  "score": 0.74,
+  "confidence": 0.76
+ },
+ "YAWAST": {
+  "score": 2.04,
+  "confidence": 0.43
+ },
+ "ysoserial": {
+  "score": 1.68,
+  "confidence": 0.62
+ },
+ "ZGrab": {
+  "score": 1.35,
+  "confidence": 0.72
+ },
+ "EDB Debugger": {
+  "score": 0.86,
+  "confidence": 0.75
+ },
+ "netsniff-ng": {
+  "score": 1.4,
+  "confidence": 0.68
+ },
+ "passivedns-client": {
+  "score": 0.64,
+  "confidence": 0.73
+ },
+ "proxychains-ng": {
+  "score": 2.12,
+  "confidence": 0.68
+ },
+ "secure-socket-funneling-windows-binaries": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "Xprobe2": {
+  "score": 0.92,
+  "confidence": 0.76
+ },
+ "addspn": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "afl-fuzz": {
+  "score": 1.47,
+  "confidence": 0.66
+ },
+ "fping": {
+  "score": 1.87,
+  "confidence": 0.54
+ },
+ "sslstrip3": {
+  "score": 1.7,
+  "confidence": 0.58
+ },
+ "urlsnarf": {
+  "score": 1.26,
+  "confidence": 0.68
+ },
+ "wash": {
+  "score": 1.34,
+  "confidence": 0.34
+ },
+ "wig-ng": {
+  "score": 3.88,
+  "confidence": 0.31
+ },
+ "Detectem": {
+  "score": 0.93,
+  "confidence": 0.53
+ },
+ "Evil Maid": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "LTE-Cell-Scanner": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "MagicTree": {
+  "score": 0.96,
+  "confidence": 0.53
+ },
+ "MouseJack": {
+  "score": 0.72,
+  "confidence": 0.7
+ },
+ "ntds-decode": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "ntlm-challenger": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "ntlm-scanner": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "ntlmv1-multi": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "OctoPwn Web": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "PEDA": {
+  "score": 1.21,
+  "confidence": 0.54
+ },
+ "qsreplace": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "RustHound-CE": {
+  "score": 0.54,
+  "confidence": 0.71
+ },
+ "Shellsploit Framework": {
+  "score": 2.29,
+  "confidence": 0.21
+ },
+ "smtp-vrfy": {
+  "score": 1.46,
+  "confidence": 0.62
+ },
+ "smuggler.py": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "ssh-user-enum": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "StaCoAn": {
+  "score": 1.42,
+  "confidence": 0.29
+ },
+ "tactical-exploitation": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "tcpxtract": {
+  "score": 0.98,
+  "confidence": 0.66
+ },
+ "urx": {
+  "score": 1.05,
+  "confidence": 0.5
+ },
+ "usernamer": {
+  "score": 0.95,
+  "confidence": 0.54
+ },
+ "videosnarf": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Weevely3": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "wifiscanmap": {
+  "score": 0.91,
+  "confidence": 0.68
+ },
+ "winfo": {
+  "score": 1.95,
+  "confidence": 0.44
+ },
+ "Yasca": {
+  "score": 1.5,
+  "confidence": 0.45
+ },
+ "ZGrab 2": {
+  "score": 1.17,
+  "confidence": 0.77
+ },
+ "Charles Proxy": {
+  "score": 3.18,
+  "confidence": 0.57
+ },
+ "China Chopper": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "Firesheep": {
+  "score": 1.66,
+  "confidence": 0.6
+ },
+ "HCL AppScan": {
+  "score": 1.66,
+  "confidence": 0.64
+ },
+ "L0phtCrack": {
+  "score": 1.78,
+  "confidence": 0.55
+ },
+ "SATAN": {
+  "score": 1.08,
+  "confidence": 0.71
+ },
+ "kAFL": {
+  "score": 1.0,
+  "confidence": 0.67
+ },
+ "ACSTIS": {
+  "score": 1.42,
+  "confidence": 0.28
+ },
+ "Cloud Container Attack Tool": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "PETEP": {
+  "score": 1.14,
+  "confidence": 0.45
+ },
+ "Pentest Collaboration Framework": {
+  "score": 1.11,
+  "confidence": 0.46
+ },
+ "Smart Install Exploitation Tool (SIET)": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "T50": {
+  "score": 1.33,
+  "confidence": 0.31
+ },
+ "The Pentester's Framework": {
+  "score": 1.94,
+  "confidence": 0.34
+ },
+ "apt2": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "bbqsql": {
+  "score": 2.13,
+  "confidence": 0.26
+ },
+ "BDFProxy": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "BlindElephant": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "bruteforce-salted-openssl": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "Cisco Auditing Tool (CAT)": {
+  "score": 0.73,
+  "confidence": 0.72
+ },
+ "Cisco Global Exploiter": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "deblaze": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "dploot": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "evil-winrm-py": {
+  "score": 1.15,
+  "confidence": 0.76
+ },
+ "fimap": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "Grabber": {
+  "score": 0.98,
+  "confidence": 0.52
+ },
+ "hexorbase": {
+  "score": 1.09,
+  "confidence": 0.75
+ },
+ "Intersect": {
+  "score": 1.3,
+  "confidence": 0.32
+ },
+ "KillerBee": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "MANA Toolkit": {
+  "score": 1.56,
+  "confidence": 0.6
+ },
+ "MFCUK": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "MFOC": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "mfterm": {
+  "score": 2.9,
+  "confidence": 0.35
+ },
+ "Miranda": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "neighbor-cache-fingerprinter": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "netwag": {
+  "score": 2.17,
+  "confidence": 0.0
+ },
+ "nfspy": {
+  "score": 1.45,
+  "confidence": 0.26
+ },
+ "O-Saft": {
+  "score": 1.0,
+  "confidence": 0.75
+ },
+ "RFIDIOt": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "RouterKeygen": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "sandsifter": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Smartphone Pentest Framework": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "SniffJoke": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "Sparrow-wifi": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "SprayingToolkit": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "sslcaudit": {
+  "score": 0.95,
+  "confidence": 0.76
+ },
+ "Starkiller": {
+  "score": 0.86,
+  "confidence": 0.6
+ },
+ "u3-pwn": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "ua-tester": {
+  "score": 0.96,
+  "confidence": 0.49
+ },
+ "webhandler": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "wifitap": {
+  "score": 1.1,
+  "confidence": 0.66
+ },
+ "wol-e": {
+  "score": 3.17,
+  "confidence": 0.0
+ },
+ "WPA Sycophant": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "xpire-crossdomain-scanner": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "atomizer": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "Blue Hydra": {
+  "score": 0.49,
+  "confidence": 0.75
+ },
+ "$ captiveflask": {
+  "score": 0.73,
+  "confidence": 0.62
+ },
+ "IVRE": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "ligolo-mp": {
+  "score": 0.91,
+  "confidence": 0.75
+ },
+ "mausezahn": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "pnscan": {
+  "score": 1.08,
+  "confidence": 0.7
+ },
+ "RFCat": {
+  "score": 1.23,
+  "confidence": 0.38
+ },
+ "Uniscan": {
+  "score": 1.16,
+  "confidence": 0.77
+ },
+ "$ wcvs": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "0d1n": {
+  "score": 2.43,
+  "confidence": 0.17
+ },
+ "Anevicon": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Bella": {
+  "score": 1.21,
+  "confidence": 0.36
+ },
+ "BoopSuite": {
+  "score": 1.72,
+  "confidence": 0.13
+ },
+ "BruteForce Wallet": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "Catphish": {
+  "score": 1.9,
+  "confidence": 0.03
+ },
+ "CertGraph": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Cloakify": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Fridax": {
+  "score": 1.12,
+  "confidence": 0.41
+ },
+ "GDB-PEDA": {
+  "score": 0.88,
+  "confidence": 0.76
+ },
+ "GitTools": {
+  "score": 0.96,
+  "confidence": 0.7
+ },
+ "GoCrack": {
+  "score": 1.13,
+  "confidence": 0.68
+ },
+ "GooDork": {
+  "score": 1.5,
+  "confidence": 0.52
+ },
+ "GyoiThon": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "Habu": {
+  "score": 0.95,
+  "confidence": 0.66
+ },
+ "IKEForce": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Intercepter-NG": {
+  "score": 2.08,
+  "confidence": 0.66
+ },
+ "Inveigh": {
+  "score": 0.98,
+  "confidence": 0.77
+ },
+ "Kadimus": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "LFISuite": {
+  "score": 0.88,
+  "confidence": 0.75
+ },
+ "Lair": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Lambda-Proxy": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Magic Unicorn": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "Modlishka": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "OpalOPC": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "Postenum": {
+  "score": 1.21,
+  "confidence": 0.39
+ },
+ "Praeda": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "QueenSono": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Raccoon": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "Reconmap": {
+  "score": 1.11,
+  "confidence": 0.77
+ },
+ "SCOMDecrypt": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "ScanCannon": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "SigPloit": {
+  "score": 0.98,
+  "confidence": 0.51
+ },
+ "SimplyEmail": {
+  "score": 0.84,
+  "confidence": 0.7
+ },
+ "Skiptracer": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Sn1per": {
+  "score": 2.07,
+  "confidence": 0.62
+ },
+ "SocialFish": {
+  "score": 1.03,
+  "confidence": 0.77
+ },
+ "UFONet": {
+  "score": 1.28,
+  "confidence": 0.76
+ },
+ "UniByAv": {
+  "score": 1.19,
+  "confidence": 0.41
+ },
+ "VHostScan": {
+  "score": 1.35,
+  "confidence": 0.74
+ },
+ "abuse-ssl-bypass-waf": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ace": {
+  "score": 1.85,
+  "confidence": 0.1
+ },
+ "activedirectoryenum": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "ADAPE-Script": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "ADAssault": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "ADExplorerSnapshot": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "ADFSpray": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "adidnsdump": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "admid-pack": {
+  "score": 2.05,
+  "confidence": 0.24
+ },
+ "adminpagefinder": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "admsnmp": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "adPEAS": {
+  "score": 1.84,
+  "confidence": 0.4
+ },
+ "aesfix": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "aeskeyfind": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "aesshell": {
+  "score": 1.84,
+  "confidence": 0.31
+ },
+ "agafi": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "aggroargs": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "aimap": {
+  "score": 1.55,
+  "confidence": 0.23
+ },
+ "aiodnsbrute": {
+  "score": 0.79,
+  "confidence": 0.72
+ },
+ "airflood": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "airoscript": {
+  "score": 3.07,
+  "confidence": 0.28
+ },
+ "airpwn": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "AJPfuzzer": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "albatar": {
+  "score": 1.33,
+  "confidence": 0.36
+ },
+ "allthevhosts": {
+  "score": 1.09,
+  "confidence": 0.72
+ },
+ "amber": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "AndroidPINCrack": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "angrop": {
+  "score": 2.64,
+  "confidence": 0.0
+ },
+ "anubis-netsec": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "apacket": {
+  "score": 2.17,
+  "confidence": 0.0
+ },
+ "aphopper": {
+  "score": 2.74,
+  "confidence": 0.01
+ },
+ "apkhunt": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "APKLeaks": {
+  "score": 0.78,
+  "confidence": 0.77
+ },
+ "apnbf": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "apple_bleee": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "Arjun": {
+  "score": 0.82,
+  "confidence": 0.63
+ },
+ "arpwner": {
+  "score": 2.16,
+  "confidence": 0.26
+ },
+ "asp-audit": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "atear": {
+  "score": 2.72,
+  "confidence": 0.01
+ },
+ "atscan": {
+  "score": 1.44,
+  "confidence": 0.51
+ },
+ "backcookie": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "backfuzz": {
+  "score": 1.19,
+  "confidence": 0.56
+ },
+ "backoori": {
+  "score": 1.82,
+  "confidence": 0.34
+ },
+ "bad-pdf": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "badkarma": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "badtouch": {
+  "score": 0.45,
+  "confidence": 0.77
+ },
+ "bagbak": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "bamf-framework": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "BARF": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "barmie": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "barq": {
+  "score": 0.63,
+  "confidence": 0.71
+ },
+ "bashscan": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "BBOT": {
+  "score": 0.78,
+  "confidence": 0.73
+ },
+ "BBScan": {
+  "score": 1.02,
+  "confidence": 0.71
+ },
+ "BED": {
+  "score": 1.1,
+  "confidence": 0.45
+ },
+ "bgp-md5crack": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "BillCipher": {
+  "score": 0.43,
+  "confidence": 0.76
+ },
+ "binex": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "bing-ip2hosts": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "bing-lfi-rfi": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Bingoo": {
+  "score": 0.83,
+  "confidence": 0.55
+ },
+ "binproxy": {
+  "score": 0.59,
+  "confidence": 0.73
+ },
+ "birp": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "bkhive": {
+  "score": 0.94,
+  "confidence": 0.72
+ },
+ "blackhash": {
+  "score": 1.09,
+  "confidence": 0.48
+ },
+ "bleah": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "bletchley": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "blindy": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "Blisqy": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "bloodyAD": {
+  "score": 0.96,
+  "confidence": 0.77
+ },
+ "bluebox-ng": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "BlueBugger": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "BlueDiving": {
+  "score": 0.99,
+  "confidence": 0.52
+ },
+ "bluefog": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "bluelog": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "BluePot": {
+  "score": 0.73,
+  "confidence": 0.63
+ },
+ "BlueRanger": {
+  "score": 0.39,
+  "confidence": 0.83
+ },
+ "bluescan": {
+  "score": 1.01,
+  "confidence": 0.67
+ },
+ "bluffy": {
+  "score": 1.42,
+  "confidence": 0.3
+ },
+ "bluphish": {
+  "score": 1.7,
+  "confidence": 0.15
+ },
+ "Bluto": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ "bmc-tools": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "bob-the-butcher": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "bonesi": {
+  "score": 1.97,
+  "confidence": 0.27
+ },
+ "botb": {
+  "score": 1.13,
+  "confidence": 0.45
+ },
+ "Bowcaster": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "brainstorm": {
+  "score": 2.01,
+  "confidence": 0.0
+ },
+ "brosec": {
+  "score": 1.77,
+  "confidence": 0.34
+ },
+ "brutemap": {
+  "score": 1.33,
+  "confidence": 0.57
+ },
+ "brutexss": {
+  "score": 1.05,
+  "confidence": 0.49
+ },
+ "bss": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "btcrack": {
+  "score": 1.24,
+  "confidence": 0.64
+ },
+ "btproxy-mitm": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "byepass": {
+  "score": 1.11,
+  "confidence": 0.45
+ },
+ "c5scan": {
+  "score": 1.45,
+  "confidence": 0.27
+ },
+ "c7decrypt": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "CANalyzat0r": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "cangibrina": {
+  "score": 1.6,
+  "confidence": 0.2
+ },
+ "Cansina": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CANtoolz": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "capfuzz": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "cardpwn": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "Cariddi": {
+  "score": 1.03,
+  "confidence": 0.48
+ },
+ "CCrawlDNS": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "CDPSnarf": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "cecster": {
+  "score": 2.56,
+  "confidence": 0.07
+ },
+ "celerystalk": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "cero": {
+  "score": 1.37,
+  "confidence": 0.32
+ },
+ "certi": {
+  "score": 2.42,
+  "confidence": 0.09
+ },
+ "Chankro": {
+  "score": 1.62,
+  "confidence": 0.42
+ },
+ "chaos-client": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "chaosmap": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "chaosreader": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "chapcrack": {
+  "score": 1.3,
+  "confidence": 0.57
+ },
+ "check-weak-dh-ssh": {
+  "score": 0.63,
+  "confidence": 0.67
+ },
+ "Choronzon": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "chownat": {
+  "score": 0.36,
+  "confidence": 0.8
+ },
+ "chrome-decode": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "chromefreak": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "chronoleak": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "chw00t": {
+  "score": 1.65,
+  "confidence": 0.17
+ },
+ "CIRT Fuzzer": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "cisco-ocs": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "cisco-scanner": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "cisco-snmp-enumeration": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "cisco-snmp-slap": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Cisco Torch": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "CJexploiter": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "Clairvoyance": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "cloud-audit": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "cloud-buster": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "cloudflare-enum": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "cloudlist": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "cloudmare": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "cloudunflare": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "CmosPwd": {
+  "score": 0.91,
+  "confidence": 0.72
+ },
+ "cms-explorer": {
+  "score": 1.37,
+  "confidence": 0.74
+ },
+ "cms-few": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "cmsfuzz": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "CMSmap": {
+  "score": 1.03,
+  "confidence": 0.8
+ },
+ "cmsscan": {
+  "score": 1.62,
+  "confidence": 0.52
+ },
+ "cmsscanner": {
+  "score": 2.53,
+  "confidence": 0.43
+ },
+ "cnamulator": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "CommonSpeak": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "compp": {
+  "score": 0.8,
+  "confidence": 0.58
+ },
+ "configpush": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "conpass": {
+  "score": 2.35,
+  "confidence": 0.24
+ },
+ "CORScanner": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "CORStest": {
+  "score": 0.6,
+  "confidence": 0.69
+ },
+ "Cr3dOv3r": {
+  "score": 2.61,
+  "confidence": 0.45
+ },
+ "crabstick": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "cracken": {
+  "score": 2.05,
+  "confidence": 0.34
+ },
+ "crackhor": {
+  "score": 2.05,
+  "confidence": 0.26
+ },
+ "Crackle": {
+  "score": 0.74,
+  "confidence": 0.62
+ },
+ "crackpkcs12": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "CrackQ": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "CrackQL": {
+  "score": 0.96,
+  "confidence": 0.52
+ },
+ "crawlic": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "CribDrag": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "Crozono": {
+  "score": 1.88,
+  "confidence": 0.07
+ },
+ "Cryptohaze Multiforcer": {
+  "score": 0.52,
+  "confidence": 0.77
+ },
+ "ctftool": {
+  "score": 1.11,
+  "confidence": 0.46
+ },
+ "cybercrowl": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "cyberscan": {
+  "score": 1.05,
+  "confidence": 0.6
+ },
+ "d-tect": {
+  "score": 2.49,
+  "confidence": 0.13
+ },
+ "dagon": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "daredevil": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "dark-dork-searcher": {
+  "score": 2.0,
+  "confidence": 0.28
+ },
+ "darkbing": {
+  "score": 1.54,
+  "confidence": 0.25
+ },
+ "Dark-d0rk3r": {
+  "score": 2.13,
+  "confidence": 0.27
+ },
+ "darkdump": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "darkjumper": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "DarkMySQLi": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "darkspiritz": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "datajackproxy": {
+  "score": 0.39,
+  "confidence": 0.84
+ },
+ "DAVScan": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "debinject": {
+  "score": 1.02,
+  "confidence": 0.52
+ },
+ "DEEPCE": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "Demiguise": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "depdep": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "Device Pharmer": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "dhcdrop": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "dhcpf": {
+  "score": 1.0,
+  "confidence": 0.48
+ },
+ "dhcpoptinj": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "dirble": {
+  "score": 2.15,
+  "confidence": 0.26
+ },
+ "DirBuster-ng": {
+  "score": 1.76,
+  "confidence": 0.58
+ },
+ "Dirhunt": {
+  "score": 1.47,
+  "confidence": 0.7
+ },
+ "dirscraper": {
+  "score": 1.04,
+  "confidence": 0.6
+ },
+ "dirstalk": {
+  "score": 1.35,
+  "confidence": 0.65
+ },
+ "Dizzy": {
+  "score": 0.95,
+  "confidence": 0.55
+ },
+ "DKMC": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "dnmap": {
+  "score": 3.83,
+  "confidence": 0.07
+ },
+ "dns-parallel-prober": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "dnsbf": {
+  "score": 0.98,
+  "confidence": 0.53
+ },
+ "dnsdrdos": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "dnsfilexfer": {
+  "score": 1.0,
+  "confidence": 0.67
+ },
+ "dnsgoblin": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "dnsobserver": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "dnssearch": {
+  "score": 0.93,
+  "confidence": 0.66
+ },
+ "dnsspider": {
+  "score": 0.91,
+  "confidence": 0.74
+ },
+ "dnsvalidator": {
+  "score": 0.9,
+  "confidence": 0.71
+ },
+ "docem": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "dockerscan": {
+  "score": 0.8,
+  "confidence": 0.73
+ },
+ "domain-analyzer": {
+  "score": 1.05,
+  "confidence": 0.62
+ },
+ "Domained": {
+  "score": 0.84,
+  "confidence": 0.56
+ },
+ "Domato": {
+  "score": 1.54,
+  "confidence": 0.51
+ },
+ "domi-owned": {
+  "score": 2.2,
+  "confidence": 0.0
+ },
+ "DonPAPI": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "dontgo403": {
+  "score": 0.82,
+  "confidence": 0.58
+ },
+ "doona": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "Doork": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "dork-cli": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "dorkme": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "dorknet": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "dorkscout": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "dos-over-tor": {
+  "score": 1.22,
+  "confidence": 0.38
+ },
+ "dpscan": {
+  "score": 1.6,
+  "confidence": 0.61
+ },
+ "DR. CHECKER": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "Dr0p1t Framework": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "DracNmap": {
+  "score": 0.94,
+  "confidence": 0.52
+ },
+ "dragon-backdoor": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "dripper": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "dsss": {
+  "score": 0.87,
+  "confidence": 0.58
+ },
+ "dsstore-crawler": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Dumpzilla": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "Duplicut": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "EAPeak": {
+  "score": 1.85,
+  "confidence": 0.38
+ },
+ "eapmd5pass": {
+  "score": 0.44,
+  "confidence": 0.77
+ },
+ "easy-creds": {
+  "score": 1.47,
+  "confidence": 0.54
+ },
+ "ecfs": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "eigrp-tools": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "elevate": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "elite-proxy-finder": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "email2phonenumber": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "emldump": {
+  "score": 0.85,
+  "confidence": 0.7
+ },
+ "emp3r0r": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "Enteletaor": {
+  "score": 2.73,
+  "confidence": 0.04
+ },
+ "enumiax": {
+  "score": 2.31,
+  "confidence": 0.29
+ },
+ "Enyelkm": {
+  "score": 1.83,
+  "confidence": 0.08
+ },
+ "erase-registrations": {
+  "score": 0.28,
+  "confidence": 0.84
+ },
+ "ERESI": {
+  "score": 2.98,
+  "confidence": 0.0
+ },
+ "erl-matter": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "eternal_scanner": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "etherchange": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "etherflood": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "evilize": {
+  "score": 0.52,
+  "confidence": 0.72
+ },
+ "exe2hexbat": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "ExifLooter": {
+  "score": 0.67,
+  "confidence": 0.75
+ },
+ "extended-ssrf-search": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "extractbitlockerkeys": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Eyeballer": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "eyepwn": {
+  "score": 2.37,
+  "confidence": 0.16
+ },
+ "F-Scrack": {
+  "score": 1.93,
+  "confidence": 0.29
+ },
+ "facebash": {
+  "score": 1.63,
+  "confidence": 0.18
+ },
+ "facebookosint": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "facebot": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "facebrok": {
+  "score": 0.81,
+  "confidence": 0.62
+ },
+ "facebrute": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "fakenetbios": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "fav-up": {
+  "score": 0.87,
+  "confidence": 0.55
+ },
+ "FavFreak": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "fbht": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "fernmelder": {
+  "score": 0.91,
+  "confidence": 0.53
+ },
+ "fgscanner": {
+  "score": 1.65,
+  "confidence": 0.4
+ },
+ "fi6s": {
+  "score": 1.27,
+  "confidence": 0.38
+ },
+ "fiked": {
+  "score": 1.54,
+  "confidence": 0.48
+ },
+ "filegps": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "fileintel": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "filibuster": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "Find-UncommonShares": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "firebaseenum": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "Firecat": {
+  "score": 1.15,
+  "confidence": 0.57
+ },
+ "FireProx": {
+  "score": 0.73,
+  "confidence": 0.74
+ },
+ "Firmwalker": {
+  "score": 0.72,
+  "confidence": 0.63
+ },
+ "flashscanner": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "flashsploit": {
+  "score": 0.84,
+  "confidence": 0.6
+ },
+ "Flunymous": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "forkingportscanner": {
+  "score": 1.2,
+  "confidence": 0.4
+ },
+ "formatstringexploiter": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "fortiscan": {
+  "score": 1.62,
+  "confidence": 0.55
+ },
+ "fpdns": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "fragrouter": {
+  "score": 0.9,
+  "confidence": 0.72
+ },
+ "ftester": {
+  "score": 1.96,
+  "confidence": 0.02
+ },
+ "GadgetToJScript": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "Galleta": {
+  "score": 0.46,
+  "confidence": 0.76
+ },
+ "gcat": {
+  "score": 2.31,
+  "confidence": 0.0
+ },
+ "Genisys": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "getsids": {
+  "score": 1.11,
+  "confidence": 0.47
+ },
+ "ghettotooth": {
+  "score": 1.29,
+  "confidence": 0.34
+ },
+ "ghostdelivery": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "girsh": {
+  "score": 2.48,
+  "confidence": 0.08
+ },
+ "Giskismet": {
+  "score": 1.85,
+  "confidence": 0.52
+ },
+ "git-wild-hunt": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "gitem": {
+  "score": 0.77,
+  "confidence": 0.63
+ },
+ "gitGraber": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "github-subdomains": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "githubcloner": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GitMails": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "GitMiner": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "GitRecon": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GitXRay": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "Gloom": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "glpwnme": {
+  "score": 1.5,
+  "confidence": 0.25
+ },
+ "gMSADumper": {
+  "score": 0.72,
+  "confidence": 0.72
+ },
+ "go-windapsearch": {
+  "score": 0.64,
+  "confidence": 0.73
+ },
+ "gobd": {
+  "score": 1.76,
+  "confidence": 0.36
+ },
+ "goddi": {
+  "score": 1.81,
+  "confidence": 0.42
+ },
+ "godoh": {
+  "score": 1.44,
+  "confidence": 0.29
+ },
+ "goop": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "GPOwned": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "graphinder": {
+  "score": 1.96,
+  "confidence": 0.33
+ },
+ "graphql-path-enum": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "graphw00f": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "grepforrfi": {
+  "score": 1.36,
+  "confidence": 0.35
+ },
+ "grpc-pentest-suite": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "gsmevil2": {
+  "score": 1.61,
+  "confidence": 0.16
+ },
+ "gspoof": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "gtfoblookup": {
+  "score": 1.85,
+  "confidence": 0.48
+ },
+ "gtp-scan": {
+  "score": 0.66,
+  "confidence": 0.65
+ },
+ "gwtenum": {
+  "score": 2.48,
+  "confidence": 0.5
+ },
+ "h2buster": {
+  "score": 1.64,
+  "confidence": 0.46
+ },
+ "h2csmuggler": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "h2t": {
+  "score": 1.35,
+  "confidence": 0.35
+ },
+ "hackredis": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "hakku": {
+  "score": 2.95,
+  "confidence": 0.27
+ },
+ "hakrevdns": {
+  "score": 1.38,
+  "confidence": 0.52
+ },
+ "Halberd": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "hash-buster": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "hashcatch": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "hatcloud": {
+  "score": 1.61,
+  "confidence": 0.2
+ },
+ "hbad": {
+  "score": 1.75,
+  "confidence": 0.13
+ },
+ "hcraft": {
+  "score": 2.93,
+  "confidence": 0.0
+ },
+ "hekatomb": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "hellraiser": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "hexhttp": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "hidattack": {
+  "score": 2.61,
+  "confidence": 0.06
+ },
+ "hikpwn": {
+  "score": 1.83,
+  "confidence": 0.11
+ },
+ "hodor": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "homepwn": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "hsecscan": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ "htexploit": {
+  "score": 2.52,
+  "confidence": 0.0
+ },
+ "htpwdscan": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "htrosbif": {
+  "score": 2.98,
+  "confidence": 0.0
+ },
+ "http2smugl": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "httpbog": {
+  "score": 0.97,
+  "confidence": 0.54
+ },
+ "httpforge": {
+  "score": 0.74,
+  "confidence": 0.73
+ },
+ "httpgrep": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "httppwnly": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "httprecon": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "httpsscanner": {
+  "score": 1.07,
+  "confidence": 0.6
+ },
+ "hubbit-sniffer": {
+  "score": 1.39,
+  "confidence": 0.3
+ },
+ "Hungry-Interceptor": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "hurl-encoder": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "hwk": {
+  "score": 1.48,
+  "confidence": 0.29
+ },
+ "Hyde": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "ibombshell": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "iCloudBrutter": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "icmptx": {
+  "score": 1.39,
+  "confidence": 0.32
+ },
+ "id-entify": {
+  "score": 1.88,
+  "confidence": 0.29
+ },
+ "idb": {
+  "score": 1.15,
+  "confidence": 0.4
+ },
+ "ident-user-enum": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "identYwaf": {
+  "score": 1.0,
+  "confidence": 0.51
+ },
+ "idswakeup": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "ifuzz": {
+  "score": 1.19,
+  "confidence": 0.57
+ },
+ "ikecrack": {
+  "score": 1.75,
+  "confidence": 0.49
+ },
+ "ikeprobe": {
+  "score": 0.82,
+  "confidence": 0.57
+ },
+ "ikeprober": {
+  "score": 2.47,
+  "confidence": 0.18
+ },
+ "ilo4-toolbox": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "Infernal Twin": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "injectus": {
+  "score": 0.91,
+  "confidence": 0.58
+ },
+ "Inquisitor": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "InstagramOSINT": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "InstaShell": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "intrace": {
+  "score": 1.3,
+  "confidence": 0.5
+ },
+ "ipmipwn": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "IPv666": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "IRPAS": {
+  "score": 1.87,
+  "confidence": 0.28
+ },
+ "ISR-Evilgrade": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "issniff": {
+  "score": 0.97,
+  "confidence": 0.66
+ },
+ "jackdaw": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "Jaeles": {
+  "score": 0.85,
+  "confidence": 0.75
+ },
+ "JavaSnoop": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "JBroFuzz": {
+  "score": 0.91,
+  "confidence": 0.79
+ },
+ "jdwp-knife": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "jomplug": {
+  "score": 1.76,
+  "confidence": 0.11
+ },
+ "jooforce": {
+  "score": 2.53,
+  "confidence": 0.12
+ },
+ "joomlascan": {
+  "score": 1.11,
+  "confidence": 0.78
+ },
+ "JSP File Browser": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "juumla": {
+  "score": 0.52,
+  "confidence": 0.73
+ },
+ "jwtcat": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "Jynx2": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "kacak": {
+  "score": 2.55,
+  "confidence": 0.1
+ },
+ "Kamerka": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "katana-framework": {
+  "score": 1.14,
+  "confidence": 0.75
+ },
+ "katsnoop": {
+  "score": 1.53,
+  "confidence": 0.22
+ },
+ "kautilya": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Kekeo": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "Kerbcrack": {
+  "score": 1.64,
+  "confidence": 0.61
+ },
+ "kernelpop": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "keyhound": {
+  "score": 0.91,
+  "confidence": 0.78
+ },
+ "KickThemOut": {
+  "score": 1.68,
+  "confidence": 0.55
+ },
+ "knxmap": {
+  "score": 2.44,
+  "confidence": 0.1
+ },
+ "kubesploit": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "KubeStriker": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "kwetza": {
+  "score": 0.34,
+  "confidence": 0.81
+ },
+ "lazydroid": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "lbd": {
+  "score": 0.79,
+  "confidence": 0.59
+ },
+ "lbmap": {
+  "score": 2.42,
+  "confidence": 0.07
+ },
+ "ldapmonitor": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "ldapwordlistharvester": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "LethalHTA": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "levye": {
+  "score": 1.01,
+  "confidence": 0.52
+ },
+ "lfi-autopwn": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "lfi-exploiter": {
+  "score": 0.7,
+  "confidence": 0.73
+ },
+ "lfi-fuzzploit": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "lfi-image-helper": {
+  "score": 0.19,
+  "confidence": 0.93
+ },
+ "lfi-scanner": {
+  "score": 0.91,
+  "confidence": 0.73
+ },
+ "lfi-sploiter": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "lhf": {
+  "score": 1.17,
+  "confidence": 0.39
+ },
+ "Liffy": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "lisa.py": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "littleblackbox": {
+  "score": 1.49,
+  "confidence": 0.25
+ },
+ "locasploit": {
+  "score": 3.43,
+  "confidence": 0.31
+ },
+ "lodowep": {
+  "score": 2.42,
+  "confidence": 0.14
+ },
+ "log4j-bypass": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "logmepwn": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "lorg": {
+  "score": 1.33,
+  "confidence": 0.34
+ },
+ "lsrtunnel": {
+  "score": 2.68,
+  "confidence": 0.07
+ },
+ "LulzBuster": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "maligno": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "malybuzz": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "mando.me": {
+  "score": 1.0,
+  "confidence": 0.5
+ },
+ "MANSPIDER": {
+  "score": 2.41,
+  "confidence": 0.12
+ },
+ "marshalsec": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "massbleed": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "massexpconsole": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "matahari": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "mbenum": {
+  "score": 1.32,
+  "confidence": 0.52
+ },
+ "MDCrack": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "MDK3": {
+  "score": 1.81,
+  "confidence": 0.66
+ },
+ "mdns-recon": {
+  "score": 0.82,
+  "confidence": 0.8
+ },
+ "meg": {
+  "score": 1.45,
+  "confidence": 0.31
+ },
+ "Melkor": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "Mentalist": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Metabigor": {
+  "score": 0.8,
+  "confidence": 0.68
+ },
+ "meterssh": {
+  "score": 3.58,
+  "confidence": 0.43
+ },
+ "Metoscan": {
+  "score": 1.93,
+  "confidence": 0.31
+ },
+ "MFSniffer": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "Microsploit": {
+  "score": 1.45,
+  "confidence": 0.54
+ },
+ "Middler": {
+  "score": 1.81,
+  "confidence": 0.37
+ },
+ "mimipenguin": {
+  "score": 2.1,
+  "confidence": 0.41
+ },
+ "minimysqlator": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "mitmap": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "mitmer": {
+  "score": 2.88,
+  "confidence": 0.3
+ },
+ "mkbrutus": {
+  "score": 1.09,
+  "confidence": 0.46
+ },
+ "monsoon": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "moonwalk": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "morxbrute": {
+  "score": 1.4,
+  "confidence": 0.28
+ },
+ "morxbtcrack": {
+  "score": 1.81,
+  "confidence": 0.09
+ },
+ "morxcrack": {
+  "score": 1.72,
+  "confidence": 0.4
+ },
+ "morxtraversal": {
+  "score": 2.05,
+  "confidence": 0.29
+ },
+ "mosca": {
+  "score": 1.41,
+  "confidence": 0.29
+ },
+ "mrkaplan": {
+  "score": 0.37,
+  "confidence": 0.8
+ },
+ "mrsip": {
+  "score": 1.76,
+  "confidence": 0.08
+ },
+ "mtscan": {
+  "score": 1.03,
+  "confidence": 0.66
+ },
+ "Muraena": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "mybff": {
+  "score": 1.11,
+  "confidence": 0.43
+ },
+ "myjwt": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "naft": {
+  "score": 1.91,
+  "confidence": 0.04
+ },
+ "nasnum": {
+  "score": 1.77,
+  "confidence": 0.14
+ },
+ "nbname": {
+  "score": 1.08,
+  "confidence": 0.7
+ },
+ "netattack": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "netscan2": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Netsed": {
+  "score": 2.76,
+  "confidence": 0.0
+ },
+ "Nexfil": {
+  "score": 1.34,
+  "confidence": 0.34
+ },
+ "nextnet": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "nfsshell": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "nili": {
+  "score": 1.29,
+  "confidence": 0.36
+ },
+ "nimrm": {
+  "score": 0.91,
+  "confidence": 0.57
+ },
+ "NmapSI4": {
+  "score": 1.97,
+  "confidence": 0.38
+ },
+ "nmbscan": {
+  "score": 1.82,
+  "confidence": 0.36
+ },
+ "nosqlattack": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "nox-framework": {
+  "score": 1.14,
+  "confidence": 0.45
+ },
+ "nsec3walker": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "nxcrypt": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "obexstress": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ofp-sniffer": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "OkAdminFinder": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "OMEN": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "one-lin3r": {
+  "score": 1.08,
+  "confidence": 0.48
+ },
+ "OneTwoPunch": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "Osinterator": {
+  "score": 2.59,
+  "confidence": 0.12
+ },
+ "Osueta": {
+  "score": 1.99,
+  "confidence": 0.03
+ },
+ "Otori": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "outlook-webapp-brute": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "OWASP BywAF": {
+  "score": 2.36,
+  "confidence": 0.24
+ },
+ "OWASP ZSC": {
+  "score": 2.57,
+  "confidence": 0.43
+ },
+ "pack": {
+  "score": 1.85,
+  "confidence": 0.31
+ },
+ "Packit": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "pagodo": {
+  "score": 2.0,
+  "confidence": 0.32
+ },
+ "Paketto": {
+  "score": 1.18,
+  "confidence": 0.4
+ },
+ "Panoptic": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "parameth": {
+  "score": 1.89,
+  "confidence": 0.36
+ },
+ "parampampam": {
+  "score": 0.66,
+  "confidence": 0.65
+ },
+ "paranoic": {
+  "score": 1.71,
+  "confidence": 0.35
+ },
+ "Parsero": {
+  "score": 1.35,
+  "confidence": 0.32
+ },
+ "PasteJacker": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "payloadmask": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "pblind": {
+  "score": 0.79,
+  "confidence": 0.64
+ },
+ "pbscan": {
+  "score": 2.32,
+  "confidence": 0.47
+ },
+ "pcapteller": {
+  "score": 1.74,
+  "confidence": 0.41
+ },
+ "pdfgrab": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "PeepingTom": {
+  "score": 0.81,
+  "confidence": 0.59
+ },
+ "pemcrack": {
+  "score": 1.54,
+  "confidence": 0.54
+ },
+ "PenBox": {
+  "score": 0.69,
+  "confidence": 0.64
+ },
+ "pencode": {
+  "score": 0.87,
+  "confidence": 0.68
+ },
+ "PenTBox": {
+  "score": 1.82,
+  "confidence": 0.34
+ },
+ "pentestly": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "PentMenu": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "PhanTap": {
+  "score": 1.55,
+  "confidence": 0.24
+ },
+ "PhantomCollect": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "php_mt_seed": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "phpstress": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "Phrasendrescher": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "PivotSuite": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "pixload": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "PKINITtools": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "plcscan": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "plown": {
+  "score": 2.04,
+  "confidence": 0.27
+ },
+ "pmdump": {
+  "score": 0.97,
+  "confidence": 0.52
+ },
+ "PowerLessShell": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "PowerShdll": {
+  "score": 2.18,
+  "confidence": 0.52
+ },
+ "PowerStager": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "pown": {
+  "score": 1.42,
+  "confidence": 0.55
+ },
+ "ppfuzz": {
+  "score": 1.04,
+  "confidence": 0.64
+ },
+ "ppmap": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "ppscan": {
+  "score": 1.36,
+  "confidence": 0.5
+ },
+ "pr0cks": {
+  "score": 1.05,
+  "confidence": 0.45
+ },
+ "pre2k": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "PRINCE Processor": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "PROTOS SIP": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "protosint": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "proxenet": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "proxyscan": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "pshitt": {
+  "score": 0.87,
+  "confidence": 0.57
+ },
+ "PStoreView": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "punter": {
+  "score": 1.38,
+  "confidence": 0.28
+ },
+ "pureblood": {
+  "score": 0.48,
+  "confidence": 0.8
+ },
+ "pwdlogy": {
+  "score": 1.57,
+  "confidence": 0.21
+ },
+ "pwnat": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "pwndora": {
+  "score": 1.27,
+  "confidence": 0.36
+ },
+ "pwndrop": {
+  "score": 1.03,
+  "confidence": 0.72
+ },
+ "pwnedOrNot": {
+  "score": 0.91,
+  "confidence": 0.55
+ },
+ "pwnloris": {
+  "score": 1.47,
+  "confidence": 0.5
+ },
+ "pybozocrack": {
+  "score": 0.77,
+  "confidence": 0.64
+ },
+ "Pydictor": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "pyersinia": {
+  "score": 2.26,
+  "confidence": 0.22
+ },
+ "PyExfil": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "pyfiscan": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Pyfuscation": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "pyGPOAbuse": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "pykek": {
+  "score": 1.06,
+  "confidence": 0.45
+ },
+ "PyMiniFakeDNS": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "pyssltest": {
+  "score": 1.45,
+  "confidence": 0.55
+ },
+ "pytacle": {
+  "score": 1.88,
+  "confidence": 0.29
+ },
+ "Pytbull": {
+  "score": 1.93,
+  "confidence": 0.38
+ },
+ "trackerjacker": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "QRLJacker": {
+  "score": 0.65,
+  "confidence": 0.73
+ },
+ "rdesktop-brute": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "recollapse": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "reconscan": {
+  "score": 1.13,
+  "confidence": 0.62
+ },
+ "redeye": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "Redfang": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "redirectpoison": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RedSnarf": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "relay-scanner": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "remot3d": {
+  "score": 1.13,
+  "confidence": 0.44
+ },
+ "Remote Method Guesser": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "Reptor": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "reverseip": {
+  "score": 1.04,
+  "confidence": 0.65
+ },
+ "revsh": {
+  "score": 0.71,
+  "confidence": 0.66
+ },
+ "rext": {
+  "score": 2.14,
+  "confidence": 0.21
+ },
+ "rfcrack": {
+  "score": 1.08,
+  "confidence": 0.46
+ },
+ "rfidtool": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "richsploit": {
+  "score": 1.41,
+  "confidence": 0.28
+ },
+ "rickshell": {
+  "score": 1.49,
+  "confidence": 0.27
+ },
+ "ridrelay": {
+  "score": 0.83,
+  "confidence": 0.56
+ },
+ "ripdc": {
+  "score": 1.51,
+  "confidence": 0.24
+ },
+ "riwifshell": {
+  "score": 1.23,
+  "confidence": 0.37
+ },
+ "RMIscout": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "ROADtx": {
+  "score": 0.77,
+  "confidence": 0.58
+ },
+ "roguehostapd": {
+  "score": 1.22,
+  "confidence": 0.75
+ },
+ "rombuster": {
+  "score": 2.54,
+  "confidence": 0.13
+ },
+ "rootbrute": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "ROPMe": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "roputils": {
+  "score": 2.18,
+  "confidence": 0.22
+ },
+ "routerhunter": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "rpcsniffer": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "rshijack": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "rspet": {
+  "score": 1.96,
+  "confidence": 0.25
+ },
+ "rtp-flood": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "RTPBreak": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "rupture": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "rww-attack": {
+  "score": 0.8,
+  "confidence": 0.56
+ },
+ "S3Fuzzer": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "s3enum": {
+  "score": 0.78,
+  "confidence": 0.72
+ },
+ "s7scan": {
+  "score": 1.24,
+  "confidence": 0.53
+ },
+ "sambascan": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "Sandmap": {
+  "score": 1.33,
+  "confidence": 0.32
+ },
+ "sawef": {
+  "score": 1.59,
+  "confidence": 0.22
+ },
+ "sb0x": {
+  "score": 1.71,
+  "confidence": 0.43
+ },
+ "sbd": {
+  "score": 1.12,
+  "confidence": 0.43
+ },
+ "scanless": {
+  "score": 0.65,
+  "confidence": 0.66
+ },
+ "scavenger": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "SCCMHunter": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "schnappi-dhcp": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "scrape-dns": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Scrying": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "sctpscan": {
+  "score": 2.23,
+  "confidence": 0.19
+ },
+ "sdnpwn": {
+  "score": 2.25,
+  "confidence": 0.3
+ },
+ "SecretFinder": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "see-surf": {
+  "score": 1.64,
+  "confidence": 0.17
+ },
+ "Seeker": {
+  "score": 0.77,
+  "confidence": 0.6
+ },
+ "seekr": {
+  "score": 0.92,
+  "confidence": 0.51
+ },
+ "SerialBrute": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "SerializationDumper": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "sh00t": {
+  "score": 1.24,
+  "confidence": 0.38
+ },
+ "SharpFuzz": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "shellfire $": {
+  "score": 0.87,
+  "confidence": 0.56
+ },
+ "shosubgo": {
+  "score": 1.19,
+  "confidence": 0.4
+ },
+ "shreder": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "sickle": {
+  "score": 0.91,
+  "confidence": 0.53
+ },
+ "simple-ducky": {
+  "score": 0.99,
+  "confidence": 0.5
+ },
+ "simpleemailspoofer": {
+  "score": 0.98,
+  "confidence": 0.7
+ },
+ "SIMtrace 2": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "SinFP": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "SIPArmyKnife": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "SIPBrute": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "sipffer": {
+  "score": 2.74,
+  "confidence": 0.0
+ },
+ "sipsak": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "sipscan": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "sipshock": {
+  "score": 0.74,
+  "confidence": 0.65
+ },
+ "Sitadel": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "sjet": {
+  "score": 1.73,
+  "confidence": 0.36
+ },
+ "skype-dump": {
+  "score": 0.2,
+  "confidence": 0.91
+ },
+ "skypefreak": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "SlackPirate": {
+  "score": 0.8,
+  "confidence": 0.78
+ },
+ "sleuthql": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "slipit": {
+  "score": 0.89,
+  "confidence": 0.54
+ },
+ "sloth-fuzzer": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "slurp-scanner": {
+  "score": 0.62,
+  "confidence": 0.72
+ },
+ "smali-cfgs": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "smbsr": {
+  "score": 0.83,
+  "confidence": 0.62
+ },
+ "smod": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "smtptester": {
+  "score": 1.14,
+  "confidence": 0.64
+ },
+ "sn00p": {
+  "score": 1.65,
+  "confidence": 0.5
+ },
+ "sn0int": {
+  "score": 1.03,
+  "confidence": 0.74
+ },
+ "snallygaster": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "snapception": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "snarf-mitm": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "sniffglue": {
+  "score": 0.99,
+  "confidence": 0.73
+ },
+ "snmpscan": {
+  "score": 1.26,
+  "confidence": 0.74
+ },
+ "snoopbrute": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Snoopy-NG": {
+  "score": 0.7,
+  "confidence": 0.64
+ },
+ "Sobelow": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "social-vuln-scanner": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "socialpwned": {
+  "score": 0.88,
+  "confidence": 0.7
+ },
+ "socialscan": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "socketfuzz": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "sourcemapper": {
+  "score": 0.18,
+  "confidence": 0.94
+ },
+ "Sparty": {
+  "score": 1.83,
+  "confidence": 0.09
+ },
+ "speedpwn": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "spfmap": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "spiderpig-pdffuzzer": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "SPIKE Proxy": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "spipscan": {
+  "score": 1.89,
+  "confidence": 0.37
+ },
+ "Sploitego": {
+  "score": 1.44,
+  "confidence": 0.5
+ },
+ "Sploitscan": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "spoofcheck": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "Spoofy": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "Spookflare": {
+  "score": 0.21,
+  "confidence": 0.88
+ },
+ "spray365": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "SprayCharles": {
+  "score": 0.72,
+  "confidence": 0.62
+ },
+ "SprayHound": {
+  "score": 0.43,
+  "confidence": 0.81
+ },
+ "Spraykatz": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "sqid": {
+  "score": 1.59,
+  "confidence": 0.44
+ },
+ "sqlpat": {
+  "score": 1.82,
+  "confidence": 0.39
+ },
+ "sshatter": {
+  "score": 1.17,
+  "confidence": 0.43
+ },
+ "sshprank": {
+  "score": 0.71,
+  "confidence": 0.67
+ },
+ "sshtrix": {
+  "score": 1.33,
+  "confidence": 0.34
+ },
+ "sslnuke": {
+  "score": 1.49,
+  "confidence": 0.57
+ },
+ "starttls-mitm": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "sticky-keys-hunter": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "strutscan": {
+  "score": 1.26,
+  "confidence": 0.34
+ },
+ "subdomainer": {
+  "score": 1.49,
+  "confidence": 0.63
+ },
+ "suid3num": {
+  "score": 0.96,
+  "confidence": 0.54
+ },
+ "Swap Digger": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "SWFIntruder": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "sylkie": {
+  "score": 1.31,
+  "confidence": 0.31
+ },
+ "tachyon-scanner": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "taof": {
+  "score": 1.01,
+  "confidence": 0.49
+ },
+ "tchunt-ng": {
+  "score": 3.31,
+  "confidence": 0.19
+ },
+ "Termineter": {
+  "score": 1.25,
+  "confidence": 0.34
+ },
+ "tftp-bruteforce": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "tftp-fuzz": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "tgcd": {
+  "score": 0.71,
+  "confidence": 0.62
+ },
+ "thc-keyfinder": {
+  "score": 1.03,
+  "confidence": 0.76
+ },
+ "thc-smartbrute": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "thcrut": {
+  "score": 2.52,
+  "confidence": 0.15
+ },
+ "themole": {
+  "score": 1.35,
+  "confidence": 0.56
+ },
+ "tinja": {
+  "score": 0.97,
+  "confidence": 0.69
+ },
+ "titus": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "tls-map": {
+  "score": 0.7,
+  "confidence": 0.71
+ },
+ "tls-prober": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "tlsenum": {
+  "score": 1.01,
+  "confidence": 0.62
+ },
+ "TLSPretense": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "TLSSLed": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "token-hunter": {
+  "score": 0.42,
+  "confidence": 0.82
+ },
+ "token-reverser": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "topera": {
+  "score": 1.62,
+  "confidence": 0.17
+ },
+ "traxss": {
+  "score": 1.02,
+  "confidence": 0.48
+ },
+ "TrevorProxy": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "TREVORspray": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Trixd00r": {
+  "score": 1.44,
+  "confidence": 0.52
+ },
+ "Truegaze": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "truehunter": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "trusttrees": {
+  "score": 0.34,
+  "confidence": 0.81
+ },
+ "ttpassgen": {
+  "score": 1.28,
+  "confidence": 0.58
+ },
+ "tweets-analyzer": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "tweetshell": {
+  "score": 0.56,
+  "confidence": 0.74
+ },
+ "twofi": {
+  "score": 1.52,
+  "confidence": 0.24
+ },
+ "Typo3scan": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "uberfile": {
+  "score": 0.84,
+  "confidence": 0.62
+ },
+ "udork": {
+  "score": 1.31,
+  "confidence": 0.34
+ },
+ "udp-hunter": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "ufo-wardriving": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "umap": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "unibrute": {
+  "score": 0.95,
+  "confidence": 0.72
+ },
+ "unifuzzer": {
+  "score": 0.61,
+  "confidence": 0.68
+ },
+ "uniofuzz": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "urlextractor": {
+  "score": 1.18,
+  "confidence": 0.69
+ },
+ "userrecon": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "uw-udpscan": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "vault-scanner": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "vbrute": {
+  "score": 0.92,
+  "confidence": 0.53
+ },
+ "VCSmap": {
+  "score": 0.15,
+  "confidence": 0.95
+ },
+ "Viproy VoIP Kit": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "visql": {
+  "score": 1.09,
+  "confidence": 0.44
+ },
+ "vmap": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "volana": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "vpnpivot": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "vsaudit": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Vulmap": {
+  "score": 1.97,
+  "confidence": 0.41
+ },
+ "vulnerabilities-spider": {
+  "score": 1.19,
+  "confidence": 0.38
+ },
+ "w13scan": {
+  "score": 1.93,
+  "confidence": 0.36
+ },
+ "WAFNinja": {
+  "score": 0.66,
+  "confidence": 0.67
+ },
+ "wafp": {
+  "score": 3.14,
+  "confidence": 0.31
+ },
+ "wafpass": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "waidps": {
+  "score": 1.96,
+  "confidence": 0.03
+ },
+ "WAScan": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "waymore": {
+  "score": 1.58,
+  "confidence": 0.22
+ },
+ "wayparam": {
+  "score": 2.02,
+  "confidence": 0.38
+ },
+ "wePWNise": {
+  "score": 1.01,
+  "confidence": 0.5
+ },
+ "webborer": {
+  "score": 1.82,
+  "confidence": 0.49
+ },
+ "webenum": {
+  "score": 1.05,
+  "confidence": 0.73
+ },
+ "webkiller": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "webpwn3r": {
+  "score": 0.91,
+  "confidence": 0.71
+ },
+ "webrute": {
+  "score": 1.26,
+  "confidence": 0.66
+ },
+ "Webshag": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "webxploiter": {
+  "score": 0.71,
+  "confidence": 0.63
+ },
+ "Weeman": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "WeirdAAL": {
+  "score": 0.48,
+  "confidence": 0.75
+ },
+ "wepbuster": {
+  "score": 1.84,
+  "confidence": 0.47
+ },
+ "Whapa": {
+  "score": 0.97,
+  "confidence": 0.51
+ },
+ "whichcdn": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "wifibroot": {
+  "score": 1.73,
+  "confidence": 0.5
+ },
+ "wmat": {
+  "score": 1.48,
+  "confidence": 0.24
+ },
+ "wordbrutepress": {
+  "score": 1.44,
+  "confidence": 0.28
+ },
+ "wordpresscan": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "wpbullet": {
+  "score": 1.45,
+  "confidence": 0.56
+ },
+ "wpintel": {
+  "score": 1.53,
+  "confidence": 0.47
+ },
+ "wpsik": {
+  "score": 2.68,
+  "confidence": 0.31
+ },
+ "wpsweep": {
+  "score": 1.51,
+  "confidence": 0.64
+ },
+ "wreckuests": {
+  "score": 1.89,
+  "confidence": 0.3
+ },
+ "ws-attacker": {
+  "score": 1.7,
+  "confidence": 0.53
+ },
+ "WSFuzzer": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "wssip": {
+  "score": 1.2,
+  "confidence": 0.4
+ },
+ "WSUSpect Proxy": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "wups": {
+  "score": 1.29,
+  "confidence": 0.34
+ },
+ "x8": {
+  "score": 2.64,
+  "confidence": 0.0
+ },
+ "XCAT": {
+  "score": 1.07,
+  "confidence": 0.49
+ },
+ "xfltreat": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "xmlrpc-bruteforcer": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "xorbruteforcer": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "xpl-search": {
+  "score": 0.86,
+  "confidence": 0.58
+ },
+ "xrop": {
+  "score": 2.01,
+  "confidence": 0.26
+ },
+ "XSS-Freak": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "XSSCon": {
+  "score": 0.92,
+  "confidence": 0.69
+ },
+ "XSScrapy": {
+  "score": 1.94,
+  "confidence": 0.06
+ },
+ "xssless": {
+  "score": 0.89,
+  "confidence": 0.58
+ },
+ "xsspy": {
+  "score": 1.11,
+  "confidence": 0.74
+ },
+ "xsss": {
+  "score": 1.86,
+  "confidence": 0.31
+ },
+ "xssscan": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "XSSniper": {
+  "score": 1.02,
+  "confidence": 0.79
+ },
+ "XSSTracer": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "xssya": {
+  "score": 0.94,
+  "confidence": 0.49
+ },
+ "xwaf": {
+  "score": 1.95,
+  "confidence": 0.28
+ },
+ "xxexploiter": {
+  "score": 1.27,
+  "confidence": 0.38
+ },
+ "xxxpwn": {
+  "score": 1.17,
+  "confidence": 0.42
+ },
+ "yasat": {
+  "score": 0.94,
+  "confidence": 0.51
+ },
+ "yinjector": {
+  "score": 2.56,
+  "confidence": 0.13
+ },
+ "zackattack": {
+  "score": 2.33,
+  "confidence": 0.19
+ },
+ "zeratool": {
+  "score": 2.98,
+  "confidence": 0.15
+ },
+ "zeus-scanner": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "zirikatu": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Zizzania": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "$ statsgen": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "unhide": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "usufy": {
+  "score": 3.15,
+  "confidence": 0.0
+ },
+ "webmitm": {
+  "score": 2.24,
+  "confidence": 0.32
+ },
+ "webspy": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "wesside-ng": {
+  "score": 2.86,
+  "confidence": 0.6
+ },
+ "wmis": {
+  "score": 1.39,
+  "confidence": 0.64
+ },
+ "$ wp3": {
+  "score": 1.93,
+  "confidence": 0.03
+ },
+ "$ xplico": {
+  "score": 1.74,
+  "confidence": 0.56
+ },
+ "Beelogger": {
+  "score": 0.99,
+  "confidence": 0.49
+ },
+ "Athena SSL Scanner": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "Canari": {
+  "score": 0.85,
+  "confidence": 0.59
+ },
+ "davoset": {
+  "score": 2.53,
+  "confidence": 0.08
+ },
+ "detect-sniffer": {
+  "score": 0.98,
+  "confidence": 0.5
+ },
+ "dff-scanner": {
+  "score": 1.19,
+  "confidence": 0.39
+ },
+ "directorytraversalscan": {
+  "score": 0.86,
+  "confidence": 0.57
+ },
+ "dirscanner": {
+  "score": 1.14,
+  "confidence": 0.62
+ },
+ "dnspredict": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "Dorkbot": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "drupal-module-enum": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "dtp-spoof": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "eggshell": {
+  "score": 0.99,
+  "confidence": 0.49
+ },
+ "evilpdf": {
+  "score": 0.68,
+  "confidence": 0.72
+ },
+ "fockcache": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "htshells": {
+  "score": 1.11,
+  "confidence": 0.47
+ },
+ "jira-scan": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "LyricPass": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "mailcat": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "nacker": {
+  "score": 2.68,
+  "confidence": 0.01
+ },
+ "nsoq": {
+  "score": 1.76,
+  "confidence": 0.14
+ },
+ "ntp-fingerprint": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "objdump2shellcode": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "orakelcrackert": {
+  "score": 2.11,
+  "confidence": 0.34
+ },
+ "OSfooler-ng": {
+  "score": 1.86,
+  "confidence": 0.38
+ },
+ "OWABF": {
+  "score": 0.78,
+  "confidence": 0.64
+ },
+ "padoracle": {
+  "score": 1.75,
+  "confidence": 0.1
+ },
+ "panhunt": {
+  "score": 1.25,
+  "confidence": 0.37
+ },
+ "PassGAN": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "peCloakCapstone": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "peach-fuzz": {
+  "score": 1.79,
+  "confidence": 0.14
+ },
+ "pemcracker": {
+  "score": 1.64,
+  "confidence": 0.48
+ },
+ "rbndr": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "rdp-cipher-checker": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "smap-scanner": {
+  "score": 1.12,
+  "confidence": 0.44
+ },
+ "smbcrunch": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "snmpattack": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "snscan": {
+  "score": 1.51,
+  "confidence": 0.48
+ },
+ "spartan": {
+  "score": 0.8,
+  "confidence": 0.62
+ },
+ "ssdp-scanner": {
+  "score": 0.79,
+  "confidence": 0.73
+ },
+ "ssl-hostname-resolver": {
+  "score": 0.49,
+  "confidence": 0.78
+ },
+ "stews": {
+  "score": 1.57,
+  "confidence": 0.22
+ },
+ "Syborg": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "taipan": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "talon": {
+  "score": 0.91,
+  "confidence": 0.56
+ },
+ "tnscmd10g": {
+  "score": 0.68,
+  "confidence": 0.73
+ },
+ "urldigger": {
+  "score": 1.45,
+  "confidence": 0.55
+ },
+ "user-scanner": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "userrecon-py": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "vane": {
+  "score": 0.98,
+  "confidence": 0.49
+ },
+ "vnak": {
+  "score": 2.09,
+  "confidence": 0.0
+ },
+ "vnc_bypauth": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "VoIPong": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "wdict": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "webhunter": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "webspa": {
+  "score": 2.35,
+  "confidence": 0.22
+ },
+ "XXEserv": {
+  "score": 0.82,
+  "confidence": 0.6
+ },
+ "xxxpwn-smart": {
+  "score": 0.88,
+  "confidence": 0.55
+ },
+ "ZDNS": {
+  "score": 0.93,
+  "confidence": 0.68
+ },
+ "Dradis Framework": {
+  "score": 1.21,
+  "confidence": 0.76
+ },
+ "KisMAC": {
+  "score": 1.51,
+  "confidence": 0.7
+ },
+ "Kon-Boot": {
+  "score": 1.37,
+  "confidence": 0.7
+ },
+ "SAINT": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "SoftWare Hash IDentifier": {
+  "score": 0.92,
+  "confidence": 0.54
+ },
+ "tcpkill": {
+  "score": 1.7,
+  "confidence": 0.58
+ },
+ "ToneLoc": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "WarVOX": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "ZmEu": {
+  "score": 0.74,
+  "confidence": 0.64
  }
 }

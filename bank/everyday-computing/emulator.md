@@ -193,6 +193,7 @@ id: emulator · domain: everyday-computing · status: approved
 - CherryOS (auto)
 - Q (auto)
 - VirtualAcorn (auto)
+- BizHawk (auto)
 
 ## Bit Flip
 - PearPC

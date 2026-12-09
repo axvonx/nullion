@@ -6,6 +6,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 - sepia | sepia filter | sepia tone | sepia toning (auto)
 - motion blur (auto)
 - pixelate (auto)
+- high-pass filter | high pass (auto)
 
 ## Null pointer exception
 - Gaussian blur | Gaussian filter | Gaussian smoothing | Gaussian blurring (auto)

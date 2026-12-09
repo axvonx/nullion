@@ -103,6 +103,7 @@ id: logging-library · domain: languages-tools · status: approved
 - Loggifier (auto)
 - phuslu/log (auto)
 - zkits-logger (auto)
+- Timber (auto)
 
 ## Bit Flip
 - NanoLog

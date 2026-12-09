@@ -242,5 +242,317 @@
  "concent": {
   "score": 1.24,
   "confidence": 0.4
+ },
+ "Svelte stores": {
+  "score": 1.88,
+  "confidence": 0.72
+ },
+ "ng-redux": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "BLoC": {
+  "score": 2.46,
+  "confidence": 0.68
+ },
+ "React Easy State": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Remx": {
+  "score": 3.36,
+  "confidence": 0.21
+ },
+ "TanStack Store": {
+  "score": 1.39,
+  "confidence": 0.72
+ },
+ "wepy-redux": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "AgileTS": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "Freezer": {
+  "score": 0.72,
+  "confidence": 0.66
+ },
+ "React Tracked": {
+  "score": 0.77,
+  "confidence": 0.78
+ },
+ "Zedux": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "reactn": {
+  "score": 1.93,
+  "confidence": 0.29
+ },
+ "Koota": {
+  "score": 1.17,
+  "confidence": 0.4
+ },
+ "LiveStore": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "TinyBase": {
+  "score": 0.74,
+  "confidence": 0.79
+ },
+ "Fish Redux": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "MobX.dart": {
+  "score": 1.12,
+  "confidence": 0.78
+ },
+ "Apollo Link State": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "alien-signals": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Hox": {
+  "score": 1.05,
+  "confidence": 0.74
+ },
+ "tiny-atom": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "mp-store": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "react-sweet-state": {
+  "score": 1.24,
+  "confidence": 0.72
+ },
+ "reactObservableStore": {
+  "score": 1.02,
+  "confidence": 0.63
+ },
+ "vue-reactive-store": {
+  "score": 0.51,
+  "confidence": 0.73
+ },
+ "wxMiniStore": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "wxappStore": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "Riverpod": {
+  "score": 1.92,
+  "confidence": 0.74
+ },
+ "Microstates": {
+  "score": 0.88,
+  "confidence": 0.79
+ },
+ "Undux": {
+  "score": 2.56,
+  "confidence": 0.0
+ },
+ "DerivableJS": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "dob": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "dob-react": {
+  "score": 1.15,
+  "confidence": 0.42
+ },
+ "Eventrix": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Freactal": {
+  "score": 0.46,
+  "confidence": 0.8
+ },
+ "react-3ducks": {
+  "score": 1.02,
+  "confidence": 0.49
+ },
+ "react-automata": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "redux-box": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Teaful": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "use-between": {
+  "score": 0.64,
+  "confidence": 0.7
+ },
+ "Vuet": {
+  "score": 1.01,
+  "confidence": 0.49
+ },
+ "Westore": {
+  "score": 1.52,
+  "confidence": 0.58
+ },
+ "xoid": {
+  "score": 1.53,
+  "confidence": 0.43
+ },
+ "react-recollect": {
+  "score": 1.2,
+  "confidence": 0.68
+ },
+ "flutter_provide": {
+  "score": 1.39,
+  "confidence": 0.72
+ },
+ "rebloc": {
+  "score": 2.03,
+  "confidence": 0.43
+ },
+ "Dragonbinder": {
+  "score": 0.18,
+  "confidence": 0.91
+ },
+ "cycle-onionify": {
+  "score": 0.78,
+  "confidence": 0.7
+ },
+ "doux": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "flutter-native-state": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "clearx": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "parket": {
+  "score": 0.21,
+  "confidence": 0.91
+ },
+ "Controllerim": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "refnux": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "react-copy-write": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "stator": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "laco": {
+  "score": 0.22,
+  "confidence": 0.91
+ },
+ "Stockroom": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "pure-store": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "dakpan": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "react-recontext": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "reworm": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "react-recomponent": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "Prodo": {
+  "score": 0.39,
+  "confidence": 0.81
+ },
+ "statty": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "IceStore": {
+  "score": 0.75,
+  "confidence": 0.8
+ },
+ "Microstate": {
+  "score": 0.85,
+  "confidence": 0.78
+ },
+ "minii": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "outstated": {
+  "score": 1.32,
+  "confidence": 0.34
+ },
+ "react-connect-context": {
+  "score": 2.31,
+  "confidence": 0.24
+ },
+ "react-context-connector": {
+  "score": 0.76,
+  "confidence": 0.63
+ },
+ "react-context-global-state": {
+  "score": 1.58,
+  "confidence": 0.56
+ },
+ "react-contextual": {
+  "score": 1.07,
+  "confidence": 0.6
+ },
+ "react-hooks-global-state": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "react-nano-state": {
+  "score": 0.64,
+  "confidence": 0.74
+ },
+ "redux-lightweight": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "rex-state": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "stamen": {
+  "score": 0.63,
+  "confidence": 0.68
  }
 }

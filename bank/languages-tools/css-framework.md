@@ -3,7 +3,7 @@ id: css-framework · domain: languages-tools · status: approved
 > Any named published stylesheet library or utility system for styling web pages with predefined components or classes.
 
 ## Off-by-one
-- Bootstrap | Twitter Bootstrap | Bootstrap CSS | Bootstrap 5 (auto)
+- Bootstrap | Twitter Bootstrap | Bootstrap CSS | Bootstrap 5 | Bootstrap4 (auto)
 - Tailwind CSS | Tailwind (auto)
 
 ## Works on my machine

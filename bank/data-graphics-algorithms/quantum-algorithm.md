@@ -99,6 +99,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Quantum Singular-Value Decomposition | QSVD Q. Singular-Value Decomposition (auto)
 - Grochow-Qiao group isomorphism algorithm | group isomorphism (auto)
 - Gradient Estimation and Learning Polynomials (auto)
+- quantum support vector machine | Quantum SVM (auto)
 
 ## Bit Flip
 - Aharonov–Jones–Landau algorithm | AJL algorithm

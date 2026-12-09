@@ -18,7 +18,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 ## Null pointer exception
 - model–view–presenter | MVP (auto)
 - model–view–viewmodel | MVVM (auto)
-- publish–subscribe | Publish–subscribe pattern | Publisher-Subscriber (auto)
+- publish–subscribe | Publish–subscribe pattern | Publisher-Subscriber | Pub-Sub (auto)
 - pipe and filter | Pipes and Filters (auto)
 - CQRS | command query responsibility segregation (auto)
 - Clean architecture (auto)

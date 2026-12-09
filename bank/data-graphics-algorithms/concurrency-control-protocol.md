@@ -11,7 +11,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 ## Null pointer exception
 - optimistic concurrency control | OCC | optimistic concurrency (auto)
 - snapshot isolation (auto)
-- timestamp ordering | timestamp-based concurrency control (auto)
+- timestamp ordering | timestamp-based concurrency control | T/O (auto)
 - strict two-phase locking | strict 2PL | S2PL (auto)
 - wait-die (auto)
 - Calvin (auto)

@@ -27,6 +27,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 - Differential Evolution (auto)
 - Harmony Search (auto)
 - Evolution strategies (auto)
+- Evolutionary Algorithm (auto)
 
 ## Memory leak
 - Ant Lion Optimizer (auto)
@@ -208,7 +209,6 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
   note: Minton, Johnston, Philips and Laird (1990) derived it from the neural network used to schedule Hubble Space Telescope observations and showed it solving the million-queens problem in minutes.
 
 ## Inbox
-- Evolutionary Algorithm (suggested: npe)
 - Dujiangyan Irrigation System (suggested: heisenbug)
 - Best-fit bin packing (suggested: leak)
 - Espresso heuristic | Espresso heuristic logic minimizer (suggested: heisenbug)

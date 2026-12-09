@@ -189,6 +189,7 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 - TriX (auto)
 - URDF (auto)
 - XML Telemetric and Command Exchange (XTCE) | XML Telemetric and Command Exchange (auto)
+- RON (auto)
 
 ## Bit Flip
 - Data Interchange Format | DIF

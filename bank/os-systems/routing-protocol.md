@@ -3,7 +3,7 @@ id: routing-protocol · domain: os-systems · status: approved
 > Any named protocol that exchanges routing information to build forwarding tables, wired, wireless, mesh or historic.
 
 ## Off-by-one
-- RIP | Routing Information Protocol | RIPv2 (auto)
+- RIP | Routing Information Protocol | RIPv2 | RIPv1 | routing info protocol (auto)
 - OSPF | Open Shortest Path First | OSPFv2 | OSPF routing (auto)
 
 ## Works on my machine

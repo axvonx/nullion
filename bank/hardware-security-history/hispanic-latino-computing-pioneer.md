@@ -59,6 +59,7 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Fernando Pérez (auto)
 - M. Angélica Salazar Aguilar (auto)
 - Alejandro López-Ortiz (auto)
+- Carlos Guestrin (auto)
 
 ## Bit Flip
 - Manuel Sadosky

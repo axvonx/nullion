@@ -45,7 +45,9 @@ id: monitoring-system · domain: os-systems · status: approved
 - CiscoWorks (auto)
 - ThousandEyes | ThousandEyes 1 (auto)
 - UptimeRobot (auto)
-- System Center Operations Manager (auto)
+- System Center Operations Manager | scom (auto)
+- Azure Monitor (auto)
+- PRTG Network Monitor | PRTG Traffic Grapher | PRTG (auto)
 
 ## Memory leak
 - Scrutiny (auto)
@@ -271,6 +273,7 @@ id: monitoring-system · domain: os-systems · status: approved
 - SignalFx (auto)
 - Sun Management Center (auto)
 - XorMon (auto)
+- Auvik (auto)
 
 ## Bit Flip
 - Xymon | Hobbit
@@ -298,7 +301,6 @@ id: monitoring-system · domain: os-systems · status: approved
 - Observer (suggested: leak)
 - Orion IP SLA Monitor (suggested: heisenbug)
 - Orion VoIP Monitor (suggested: heisenbug)
-- PRTG Network Monitor | PRTG Traffic Grapher (suggested: leak)
 - PingPlotter (suggested: race)
 - Raritan PowerIQ (suggested: leak)
 - Sematext Logs (suggested: heisenbug)

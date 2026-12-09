@@ -40,6 +40,7 @@ id: package-manager · domain: languages-tools · status: approved
 - nix | Nix package manager (auto)
 - Cydia (auto)
 - Bun (auto)
+- uv (auto)
 
 ## Memory leak
 - Spack (auto)

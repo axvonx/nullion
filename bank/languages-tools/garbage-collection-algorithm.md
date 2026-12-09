@@ -3,7 +3,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 > Any named garbage collection algorithm or collector scheme described in the GC literature or a runtime's documentation, such as mark-sweep, copying, or incremental collection.
 
 ## Off-by-one
-- reference counting | refcounting | RC (auto)
+- reference counting | refcounting | RC | Refcount (auto)
 
 ## Works on my machine
 - Epsilon GC | Epsilon | Epsilon Garbage Collector | no-op GC

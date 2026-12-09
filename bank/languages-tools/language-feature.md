@@ -48,6 +48,7 @@ id: language-feature · domain: languages-tools · status: approved
 - Template (auto)
 - this (auto)
 - Type conversion (auto)
+- Getters and setters (auto)
 
 ## Null pointer exception
 - list comprehension | list comprehensions (auto)
@@ -156,6 +157,11 @@ id: language-feature · domain: languages-tools · status: approved
 - typeof (auto)
 - Virtual function (auto)
 - Void type (auto)
+- Algebraic data types (auto)
+- Borrow checker (auto)
+- Currying (auto)
+- Optional chaining (auto)
+- Spread operator (auto)
 
 ## Memory leak
 - static polymorphism (auto)
@@ -312,7 +318,7 @@ id: language-feature · domain: languages-tools · status: approved
 - Method cascading (auto)
 - Ravenscar profile (auto)
 - strictfp (auto)
-- Void safety (auto)
+- Void safety | null safety (auto)
 - XML literals (auto)
 
 ## Bit Flip

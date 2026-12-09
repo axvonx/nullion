@@ -318,6 +318,7 @@ id: compiler · domain: languages-tools · status: approved
 - WATFIV (auto)
 - Z88DK (auto)
 - ZBasic (auto)
+- SWC (auto)
 
 ## Bit Flip
 - mrustc

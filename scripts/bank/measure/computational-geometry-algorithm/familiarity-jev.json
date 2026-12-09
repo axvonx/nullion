@@ -310,5 +310,121 @@
  "Bykat's algorithm": {
   "score": 0.78,
   "confidence": 0.7
+ },
+ "marching cubes": {
+  "score": 2.05,
+  "confidence": 0.7
+ },
+ "Kabsch algorithm": {
+  "score": 0.86,
+  "confidence": 0.8
+ },
+ "Catmull–Clark subdivision": {
+  "score": 1.11,
+  "confidence": 0.76
+ },
+ "Greiner–Hormann clipping": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "Iterative closest point": {
+  "score": 1.53,
+  "confidence": 0.68
+ },
+ "Loop subdivision": {
+  "score": 1.17,
+  "confidence": 0.76
+ },
+ "Progressive meshes": {
+  "score": 1.01,
+  "confidence": 0.76
+ },
+ "marching squares": {
+  "score": 1.65,
+  "confidence": 0.64
+ },
+ "Sweep and prune": {
+  "score": 1.72,
+  "confidence": 0.62
+ },
+ "Monotone polygon triangulation": {
+  "score": 1.65,
+  "confidence": 0.64
+ },
+ "Snap Rounding": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "Bitonic tour": {
+  "score": 1.48,
+  "confidence": 0.7
+ },
+ "Kirkpatrick's point location algorithm": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Newell's algorithm": {
+  "score": 1.39,
+  "confidence": 0.62
+ },
+ "Boustrophedon cell decomposition": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "Delaunay refinement": {
+  "score": 1.23,
+  "confidence": 0.75
+ },
+ "Greedy triangulation": {
+  "score": 1.17,
+  "confidence": 0.78
+ },
+ "separating axis theorem": {
+  "score": 2.09,
+  "confidence": 0.7
+ },
+ "Nicholl–Lee–Nicholl algorithm": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "marching tetrahedra": {
+  "score": 0.85,
+  "confidence": 0.76
+ },
+ "Jump-and-Walk algorithm": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "Graham–Yao algorithm": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "Kirkpatrick–Seidel convex hull algorithm": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "Best bin first": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "Kinetic closest pair": {
+  "score": 0.64,
+  "confidence": 0.69
+ },
+ "Kinetic convex hull": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Kinetic smallest enclosing disk": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "Newest vertex bisection": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Tutte embedding": {
+  "score": 0.5,
+  "confidence": 0.76
  }
 }

@@ -21,7 +21,7 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - CreateProcess | CreateProcessW | CreateProcessA (auto)
 - GetProcAddress (auto)
 - VirtualAlloc (auto)
-- CreateWindowEx | CreateWindowExW | CreateWindowExA (auto)
+- CreateWindowEx | CreateWindowExW | CreateWindowExA | CreateWindow (auto)
 - SendMessage | SendMessageW | SendMessageA (auto)
 - GetMessage | GetMessageW (auto)
 - RegOpenKeyEx | RegOpenKeyExW | RegOpenKeyExA (auto)
@@ -98,6 +98,10 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 - ZwWaitForSingleObject (auto)
 - lstrcatA (auto)
 - lstrcpyA (auto)
+- DispatchMessage (auto)
+- GetModuleHandle (auto)
+- PostMessage (auto)
+- VirtualProtect (auto)
 
 ## Memory leak
 - getaddrinfo (auto)

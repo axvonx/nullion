@@ -80,6 +80,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Kelips (auto)
 - OpenStack Swift ring (auto)
 - Simple Sloppy Semantic Database (auto)
+- Vuze DHT (auto)
 
 ## Bit Flip
 - Overnet

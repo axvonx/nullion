@@ -842,5 +842,365 @@
  "Pascal-P": {
   "score": 0.7,
   "confidence": 0.74
+ },
+ "g++": {
+  "score": 4.19,
+  "confidence": 0.54
+ },
+ "CodeWarrior": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "Intel C++ Compiler Classic": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "VAX BASIC": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "Watcom C": {
+  "score": 1.08,
+  "confidence": 0.72
+ },
+ "GCJ": {
+  "score": 1.63,
+  "confidence": 0.54
+ },
+ "Xojo": {
+  "score": 1.02,
+  "confidence": 0.86
+ },
+ "MIT/GNU Scheme": {
+  "score": 0.86,
+  "confidence": 0.79
+ },
+ "PyPy": {
+  "score": 2.27,
+  "confidence": 0.68
+ },
+ "MinGW": {
+  "score": 2.52,
+  "confidence": 0.63
+ },
+ "XLA": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "Borland C++": {
+  "score": 1.9,
+  "confidence": 0.53
+ },
+ "TDM-GCC": {
+  "score": 1.65,
+  "confidence": 0.64
+ },
+ "Tandem Ada": {
+  "score": 0.45,
+  "confidence": 0.8
+ },
+ "ACK": {
+  "score": 0.88,
+  "confidence": 0.56
+ },
+ "AOCC": {
+  "score": 0.43,
+  "confidence": 0.78
+ },
+ "Acorn C": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "C++Builder": {
+  "score": 1.5,
+  "confidence": 0.73
+ },
+ "GDC": {
+  "score": 0.97,
+  "confidence": 0.77
+ },
+ "Intel Fortran Compiler Classic": {
+  "score": 1.12,
+  "confidence": 0.76
+ },
+ "Intel oneAPI DPC++/C++ Compiler": {
+  "score": 0.81,
+  "confidence": 0.77
+ },
+ "Oracle Developer Studio": {
+  "score": 0.98,
+  "confidence": 0.78
+ },
+ "PGI": {
+  "score": 1.29,
+  "confidence": 0.71
+ },
+ "PathScale": {
+  "score": 0.75,
+  "confidence": 0.73
+ },
+ "RealView Compilation Tools": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "Synergy DBL": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "GPC": {
+  "score": 1.86,
+  "confidence": 0.38
+ },
+ "Persistent S-algol": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "High Level Assembly": {
+  "score": 0.94,
+  "confidence": 0.7
+ },
+ "Mercury": {
+  "score": 0.77,
+  "confidence": 0.62
+ },
+ "Oracle C++ Compiler": {
+  "score": 0.91,
+  "confidence": 0.76
+ },
+ "EiffelStudio": {
+  "score": 1.05,
+  "confidence": 0.8
+ },
+ "GFA BASIC": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "IronPython": {
+  "score": 0.92,
+  "confidence": 0.79
+ },
+ "IronRuby": {
+  "score": 0.68,
+  "confidence": 0.74
+ },
+ "MCP COBOL": {
+  "score": 0.9,
+  "confidence": 0.56
+ },
+ "OS 2200 COBOL": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "Oracle C": {
+  "score": 1.26,
+  "confidence": 0.72
+ },
+ "Silverfrost": {
+  "score": 0.94,
+  "confidence": 0.8
+ },
+ "Liberty BASIC": {
+  "score": 0.69,
+  "confidence": 0.78
+ },
+ "mruby": {
+  "score": 1.09,
+  "confidence": 0.78
+ },
+ "JRuby": {
+  "score": 1.47,
+  "confidence": 0.69
+ },
+ "A-0 System": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Clipper": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "Deep Blue C": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "Excelsior JET": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "GNU Prolog": {
+  "score": 0.83,
+  "confidence": 0.78
+ },
+ "IBM XL C/C++ Compilers": {
+  "score": 0.99,
+  "confidence": 0.78
+ },
+ "Norcroft C compiler": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "PascalABC.NET": {
+  "score": 0.79,
+  "confidence": 0.8
+ },
+ "PlaidML": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Rakudo": {
+  "score": 0.9,
+  "confidence": 0.81
+ },
+ "Visual J++": {
+  "score": 0.85,
+  "confidence": 0.75
+ },
+ "SWC": {
+  "score": 1.71,
+  "confidence": 0.54
+ },
+ "Tandem C": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Cray C/C++": {
+  "score": 0.83,
+  "confidence": 0.71
+ },
+ "Algol68toC": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "Delphi Prism": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "FutureBASIC": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "HP-C": {
+  "score": 1.14,
+  "confidence": 0.43
+ },
+ "IronScheme": {
+  "score": 0.72,
+  "confidence": 0.76
+ },
+ "LispWorks": {
+  "score": 0.92,
+  "confidence": 0.8
+ },
+ "Megamax C": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "SAS/C": {
+  "score": 0.69,
+  "confidence": 0.72
+ },
+ "Digital Mars C/C++": {
+  "score": 0.7,
+  "confidence": 0.76
+ },
+ "EDG C++ Front End": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "gc": {
+  "score": 3.06,
+  "confidence": 0.0
+ },
+ "Odra ALGOL 68": {
+  "score": 0.09,
+  "confidence": 0.96
+ },
+ "SCM": {
+  "score": 1.17,
+  "confidence": 0.44
+ },
+ "Tandem C++": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "XPL": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "STklos": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "ciforth": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Atari Pascal": {
+  "score": 0.46,
+  "confidence": 0.77
+ },
+ "DAP FORTRAN": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "HLSL2GLSL": {
+  "score": 0.66,
+  "confidence": 0.69
+ },
+ "IP Pascal": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "JAL": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "JRT Pascal": {
+  "score": 1.37,
+  "confidence": 0.57
+ },
+ "KOMPILER": {
+  "score": 0.99,
+  "confidence": 0.46
+ },
+ "Laning and Zierler system": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "ORCA/Modula-2": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "Pascal/MT+": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "shc": {
+  "score": 0.68,
+  "confidence": 0.67
+ },
+ "TenDRA Compiler": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Turbo51": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "VAX Common Lisp": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "WATFIV": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "Z88DK": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "ZBasic": {
+  "score": 0.75,
+  "confidence": 0.76
  }
 }

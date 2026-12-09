@@ -482,5 +482,2265 @@
  "AddSIDToBoundaryDescriptor": {
   "score": 0.2,
   "confidence": 0.9
+ },
+ "ExitProcess": {
+  "score": 3.32,
+  "confidence": 0.5
+ },
+ "GetExitCodeProcess": {
+  "score": 2.21,
+  "confidence": 0.52
+ },
+ "NtQuerySystemInformation": {
+  "score": 1.34,
+  "confidence": 0.62
+ },
+ "ZwReadFile": {
+  "score": 0.91,
+  "confidence": 0.54
+ },
+ "AllocConsole": {
+  "score": 1.9,
+  "confidence": 0.66
+ },
+ "Beep": {
+  "score": 2.9,
+  "confidence": 0.38
+ },
+ "CoTaskMemAlloc": {
+  "score": 2.13,
+  "confidence": 0.62
+ },
+ "CoUninitialize": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "CreateFiber": {
+  "score": 1.4,
+  "confidence": 0.66
+ },
+ "CreatePipe": {
+  "score": 2.85,
+  "confidence": 0.68
+ },
+ "FindClose": {
+  "score": 2.13,
+  "confidence": 0.64
+ },
+ "FreeLibrary": {
+  "score": 2.53,
+  "confidence": 0.6
+ },
+ "GetFileSizeEx": {
+  "score": 2.25,
+  "confidence": 0.64
+ },
+ "GetFileTime": {
+  "score": 2.4,
+  "confidence": 0.6
+ },
+ "GetFileType": {
+  "score": 1.81,
+  "confidence": 0.53
+ },
+ "HeapDestroy": {
+  "score": 1.9,
+  "confidence": 0.5
+ },
+ "HeapFree": {
+  "score": 2.35,
+  "confidence": 0.59
+ },
+ "IsDebuggerPresent": {
+  "score": 2.63,
+  "confidence": 0.6
+ },
+ "RaiseException": {
+  "score": 1.83,
+  "confidence": 0.5
+ },
+ "SetFilePointer": {
+  "score": 2.52,
+  "confidence": 0.6
+ },
+ "SetLastError": {
+  "score": 2.69,
+  "confidence": 0.48
+ },
+ "SetUnhandledExceptionFilter": {
+  "score": 1.53,
+  "confidence": 0.66
+ },
+ "VirtualQuery": {
+  "score": 2.26,
+  "confidence": 0.55
+ },
+ "DbgPrint": {
+  "score": 1.34,
+  "confidence": 0.53
+ },
+ "GlobalUnlock": {
+  "score": 1.33,
+  "confidence": 0.66
+ },
+ "RtlCaptureContext": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "RtlCaptureStackBackTrace": {
+  "score": 0.88,
+  "confidence": 0.67
+ },
+ "RtlCopyUnicodeString": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "RtlCreateHeap": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "RtlFillMemory": {
+  "score": 1.57,
+  "confidence": 0.51
+ },
+ "RtlGetVersion": {
+  "score": 1.5,
+  "confidence": 0.57
+ },
+ "RtlInitializeSid": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "RtlMoveMemory": {
+  "score": 1.94,
+  "confidence": 0.4
+ },
+ "RtlRandom": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "RtlUnwind": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "ZwAllocateVirtualMemory": {
+  "score": 1.08,
+  "confidence": 0.64
+ },
+ "ZwOpenFile": {
+  "score": 1.02,
+  "confidence": 0.65
+ },
+ "ZwOpenProcess": {
+  "score": 1.39,
+  "confidence": 0.58
+ },
+ "ZwQueryInformationProcess": {
+  "score": 0.81,
+  "confidence": 0.61
+ },
+ "ZwSetEvent": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "ZwSetInformationFile": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "ZwSetInformationProcess": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "ZwWaitForSingleObject": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "lstrcatA": {
+  "score": 1.25,
+  "confidence": 0.69
+ },
+ "lstrcpyA": {
+  "score": 1.68,
+  "confidence": 0.59
+ },
+ "AddVectoredExceptionHandler": {
+  "score": 0.95,
+  "confidence": 0.69
+ },
+ "AssignProcessToJobObject": {
+  "score": 1.1,
+  "confidence": 0.7
+ },
+ "AttachConsole": {
+  "score": 1.57,
+  "confidence": 0.64
+ },
+ "CLSIDFromString": {
+  "score": 0.9,
+  "confidence": 0.73
+ },
+ "CancelWaitableTimer": {
+  "score": 0.76,
+  "confidence": 0.71
+ },
+ "CheckRemoteDebuggerPresent": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "CoCreateGuid": {
+  "score": 2.2,
+  "confidence": 0.58
+ },
+ "CoFreeUnusedLibraries": {
+  "score": 0.74,
+  "confidence": 0.66
+ },
+ "CoInitializeSecurity": {
+  "score": 0.77,
+  "confidence": 0.74
+ },
+ "CoTaskMemRealloc": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "CompareStringEx": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "ConnectNamedPipe": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "ConvertThreadToFiber": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CreateConsoleScreenBuffer": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "CreateFiberEx": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "CreateRemoteThreadEx": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "CreateStreamOnHGlobal": {
+  "score": 0.79,
+  "confidence": 0.76
+ },
+ "CreateThreadpool": {
+  "score": 1.25,
+  "confidence": 0.72
+ },
+ "CreateTimerQueue": {
+  "score": 0.82,
+  "confidence": 0.74
+ },
+ "DeleteFiber": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "DisableThreadLibraryCalls": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "FileTimeToLocalFileTime": {
+  "score": 1.59,
+  "confidence": 0.64
+ },
+ "FlushFileBuffers": {
+  "score": 2.1,
+  "confidence": 0.64
+ },
+ "FlushViewOfFile": {
+  "score": 1.47,
+  "confidence": 0.64
+ },
+ "GetFileInformationByHandleEx": {
+  "score": 1.03,
+  "confidence": 0.73
+ },
+ "GetLocaleInfoEx": {
+  "score": 1.34,
+  "confidence": 0.7
+ },
+ "GetNumberFormatEx": {
+  "score": 0.63,
+  "confidence": 0.69
+ },
+ "GetProcessHeap": {
+  "score": 2.08,
+  "confidence": 0.6
+ },
+ "GetQueuedCompletionStatus": {
+  "score": 0.86,
+  "confidence": 0.71
+ },
+ "GetSystemDefaultLocaleName": {
+  "score": 0.86,
+  "confidence": 0.74
+ },
+ "GetTimeFormatEx": {
+  "score": 1.2,
+  "confidence": 0.72
+ },
+ "GetUserDefaultLocaleName": {
+  "score": 1.4,
+  "confidence": 0.7
+ },
+ "HeapCompact": {
+  "score": 0.98,
+  "confidence": 0.74
+ },
+ "HeapReAlloc": {
+  "score": 2.38,
+  "confidence": 0.6
+ },
+ "HeapSetInformation": {
+  "score": 0.85,
+  "confidence": 0.72
+ },
+ "HeapSize": {
+  "score": 1.67,
+  "confidence": 0.54
+ },
+ "IsThreadAFiber": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "IsValidCodePage": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "IsValidLocaleName": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "LockFileEx": {
+  "score": 1.19,
+  "confidence": 0.72
+ },
+ "PostQueuedCompletionStatus": {
+  "score": 0.85,
+  "confidence": 0.68
+ },
+ "ReadFileEx": {
+  "score": 1.91,
+  "confidence": 0.49
+ },
+ "SetEndOfFile": {
+  "score": 2.02,
+  "confidence": 0.63
+ },
+ "SetFilePointerEx": {
+  "score": 1.73,
+  "confidence": 0.58
+ },
+ "SetThreadErrorMode": {
+  "score": 1.04,
+  "confidence": 0.7
+ },
+ "StringFromCLSID": {
+  "score": 1.26,
+  "confidence": 0.7
+ },
+ "SwitchToFiber": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "UnmapViewOfFile": {
+  "score": 1.78,
+  "confidence": 0.54
+ },
+ "VirtualFree": {
+  "score": 2.38,
+  "confidence": 0.52
+ },
+ "WriteFileEx": {
+  "score": 1.52,
+  "confidence": 0.62
+ },
+ "DbgBreakPoint": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "DbgPrintEx": {
+  "score": 1.13,
+  "confidence": 0.59
+ },
+ "DebugBreakProcess": {
+  "score": 0.95,
+  "confidence": 0.69
+ },
+ "DeleteAtom": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "GetCurrentApplicationUserModelId": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "GetCurrentPackageFamilyName": {
+  "score": 0.63,
+  "confidence": 0.72
+ },
+ "GetCurrentPackageFullName": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "GetCurrentPackageId": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "GetCurrentPackageInfo": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "GetCurrentPackagePath": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "GetMailslotInfo": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "GetPackageFamilyName": {
+  "score": 0.68,
+  "confidence": 0.71
+ },
+ "GetPackageFullName": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "GlobalDeleteAtom": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "GlobalMemoryStatus": {
+  "score": 2.36,
+  "confidence": 0.61
+ },
+ "GlobalReAlloc": {
+  "score": 1.86,
+  "confidence": 0.5
+ },
+ "IsBadCodePtr": {
+  "score": 1.21,
+  "confidence": 0.64
+ },
+ "IsBadReadPtr": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "IsBadWritePtr": {
+  "score": 1.4,
+  "confidence": 0.62
+ },
+ "RtlAbsoluteToSelfRelativeSD": {
+  "score": 0.23,
+  "confidence": 0.89
+ },
+ "RtlAddAccessAllowedAce": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "RtlAddAccessAllowedAceEx": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "RtlCompareMemory": {
+  "score": 1.04,
+  "confidence": 0.5
+ },
+ "RtlCreateAcl": {
+  "score": 0.96,
+  "confidence": 0.68
+ },
+ "RtlCreateRegistryKey": {
+  "score": 0.78,
+  "confidence": 0.61
+ },
+ "RtlCreateSecurityDescriptor": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "RtlDowncaseUnicodeString": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "RtlFindLeastSignificantBit": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "RtlFindMostSignificantBit": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "RtlFindSetBits": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "RtlFreeAnsiString": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "RtlFreeHeap": {
+  "score": 1.21,
+  "confidence": 0.59
+ },
+ "RtlFreeOemString": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "RtlFreeSid": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "RtlFreeUnicodeString": {
+  "score": 0.62,
+  "confidence": 0.69
+ },
+ "RtlInitAnsiString": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "RtlInitString": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "RtlInitUnicodeString": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "RtlInsertElementGenericTable": {
+  "score": 0.28,
+  "confidence": 0.84
+ },
+ "RtlInstallFunctionTableCallback": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "RtlIntegerToUnicodeString": {
+  "score": 0.44,
+  "confidence": 0.76
+ },
+ "RtlIpv4AddressToStringA": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "RtlIpv4AddressToStringW": {
+  "score": 0.79,
+  "confidence": 0.61
+ },
+ "RtlIpv4StringToAddressA": {
+  "score": 0.51,
+  "confidence": 0.73
+ },
+ "RtlIpv4StringToAddressW": {
+  "score": 0.57,
+  "confidence": 0.71
+ },
+ "RtlIpv6AddressToStringA": {
+  "score": 0.51,
+  "confidence": 0.75
+ },
+ "RtlIpv6AddressToStringW": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "RtlIpv6StringToAddressA": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "RtlIpv6StringToAddressW": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "RtlIsGenericTableEmpty": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "RtlLookupElementGenericTable": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "RtlLookupFunctionEntry": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RtlNtStatusToDosError": {
+  "score": 0.83,
+  "confidence": 0.58
+ },
+ "RtlNumberOfClearBits": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "RtlNumberOfSetBits": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "RtlOemStringToUnicodeString": {
+  "score": 0.58,
+  "confidence": 0.71
+ },
+ "RtlOemToUnicodeN": {
+  "score": 0.69,
+  "confidence": 0.65
+ },
+ "RtlPrefixUnicodeString": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "RtlRandomEx": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "RtlSecondsSince1970ToTime": {
+  "score": 0.5,
+  "confidence": 0.75
+ },
+ "RtlTestBit": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "RtlUnwindEx": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "RtlUpcaseUnicodeString": {
+  "score": 0.76,
+  "confidence": 0.62
+ },
+ "RtlVerifyVersionInfo": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "RtlZeroMemory": {
+  "score": 1.52,
+  "confidence": 0.54
+ },
+ "SetProcessWorkingSetSize": {
+  "score": 1.13,
+  "confidence": 0.67
+ },
+ "SetThreadToken": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "VerSetConditionMask": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "ZwClearEvent": {
+  "score": 0.45,
+  "confidence": 0.76
+ },
+ "ZwCreateSection": {
+  "score": 0.94,
+  "confidence": 0.64
+ },
+ "ZwFreeVirtualMemory": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "ZwLoadDriver": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "ZwMapViewOfSection": {
+  "score": 0.71,
+  "confidence": 0.65
+ },
+ "ZwOpenDirectoryObject": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "ZwOpenProcessToken": {
+  "score": 1.04,
+  "confidence": 0.64
+ },
+ "ZwQueryDirectoryFile": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "ZwQueryInformationFile": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "ZwQueryInformationThread": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "ZwSetInformationKey": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "ZwSetInformationThread": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "ZwTerminateProcess": {
+  "score": 1.1,
+  "confidence": 0.65
+ },
+ "ZwUnmapViewOfSection": {
+  "score": 0.58,
+  "confidence": 0.7
+ },
+ "ZwWriteFile": {
+  "score": 0.89,
+  "confidence": 0.55
+ },
+ "CryptGenRandom": {
+  "score": 2.02,
+  "confidence": 0.61
+ },
+ "AcquireSRWLockExclusive": {
+  "score": 1.0,
+  "confidence": 0.69
+ },
+ "AcquireSRWLockShared": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "AddDllDirectory": {
+  "score": 1.4,
+  "confidence": 0.68
+ },
+ "AddVectoredContinueHandler": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "AllocateUserPhysicalPages": {
+  "score": 0.41,
+  "confidence": 0.81
+ },
+ "ApplicationRecoveryFinished": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "ApplicationRecoveryInProgress": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "AreFileApisANSI": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "BackupRead": {
+  "score": 0.95,
+  "confidence": 0.68
+ },
+ "BackupWrite": {
+  "score": 1.11,
+  "confidence": 0.68
+ },
+ "CancelIo": {
+  "score": 1.36,
+  "confidence": 0.66
+ },
+ "CancelIoEx": {
+  "score": 1.24,
+  "confidence": 0.68
+ },
+ "CancelSynchronousIo": {
+  "score": 0.85,
+  "confidence": 0.71
+ },
+ "ClosePrivateNamespace": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "CloseThreadpool": {
+  "score": 0.86,
+  "confidence": 0.72
+ },
+ "CloseThreadpoolCleanupGroup": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "CloseThreadpoolIo": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "CloseThreadpoolTimer": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "CloseThreadpoolWait": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "CloseThreadpoolWork": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "CoCreateFreeThreadedMarshaler": {
+  "score": 0.18,
+  "confidence": 0.92
+ },
+ "CoCreateInstanceFromApp": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "CoDisconnectObject": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "CoFreeUnusedLibrariesEx": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "CoGetApartmentType": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "CoGetContextToken": {
+  "score": 0.54,
+  "confidence": 0.74
+ },
+ "CoGetCurrentLogicalThreadId": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "CoGetInterfaceAndReleaseStream": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "CoGetMarshalSizeMax": {
+  "score": 0.29,
+  "confidence": 0.87
+ },
+ "CoGetObjectContext": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "CoGetStandardMarshal": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "CoMarshalInterface": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "CoRegisterClassObject": {
+  "score": 1.01,
+  "confidence": 0.74
+ },
+ "CoRevokeClassObject": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "CompareFileTime": {
+  "score": 1.5,
+  "confidence": 0.67
+ },
+ "CompareStringOrdinal": {
+  "score": 0.96,
+  "confidence": 0.74
+ },
+ "ContinueDebugEvent": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "ConvertFiberToThread": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "CopyFile2": {
+  "score": 1.75,
+  "confidence": 0.57
+ },
+ "CreateFile2": {
+  "score": 1.92,
+  "confidence": 0.5
+ },
+ "CreateFileMappingFromApp": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "CreateIoCompletionPort": {
+  "score": 1.32,
+  "confidence": 0.65
+ },
+ "CreateTapePartition": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "CreateThreadpoolCleanupGroup": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "CreateThreadpoolIo": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "CreateThreadpoolTimer": {
+  "score": 0.87,
+  "confidence": 0.75
+ },
+ "CreateThreadpoolWait": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "CreateThreadpoolWork": {
+  "score": 0.93,
+  "confidence": 0.74
+ },
+ "DiscardVirtualMemory": {
+  "score": 0.9,
+  "confidence": 0.69
+ },
+ "FlsAlloc": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "FlsFree": {
+  "score": 0.49,
+  "confidence": 0.74
+ },
+ "FlsGetValue": {
+  "score": 0.57,
+  "confidence": 0.7
+ },
+ "FlsSetValue": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "GetCPInfo": {
+  "score": 1.05,
+  "confidence": 0.68
+ },
+ "GetDurationFormatEx": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "GetNLSVersionEx": {
+  "score": 0.67,
+  "confidence": 0.66
+ },
+ "GetOverlappedResultEx": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "GetQueuedCompletionStatusEx": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "GetThreadErrorMode": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "GetUserGeoID": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "GetWriteWatch": {
+  "score": 0.49,
+  "confidence": 0.77
+ },
+ "IIDFromString": {
+  "score": 0.82,
+  "confidence": 0.7
+ },
+ "IdnToAscii": {
+  "score": 0.81,
+  "confidence": 0.74
+ },
+ "IdnToUnicode": {
+  "score": 0.86,
+  "confidence": 0.76
+ },
+ "InitializeSListHead": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "InterlockedFlushSList": {
+  "score": 0.2,
+  "confidence": 0.9
+ },
+ "InterlockedPopEntrySList": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "InterlockedPushEntrySList": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "IsNormalizedString": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "LCIDToLocaleName": {
+  "score": 0.74,
+  "confidence": 0.74
+ },
+ "LCMapStringEx": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "LocalFileTimeToFileTime": {
+  "score": 1.2,
+  "confidence": 0.71
+ },
+ "LocaleNameToLCID": {
+  "score": 1.02,
+  "confidence": 0.75
+ },
+ "MulDiv": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "NormalizeString": {
+  "score": 0.77,
+  "confidence": 0.73
+ },
+ "PropVariantClear": {
+  "score": 0.88,
+  "confidence": 0.74
+ },
+ "PropVariantCopy": {
+  "score": 0.81,
+  "confidence": 0.76
+ },
+ "RaiseFailFastException": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "ReadClassStg": {
+  "score": 0.71,
+  "confidence": 0.74
+ },
+ "SetFileTime": {
+  "score": 2.18,
+  "confidence": 0.64
+ },
+ "StgCreateDocfile": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "StgCreatePropSetStg": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "StgCreatePropStg": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "StgCreateStorageEx": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "StgIsStorageFile": {
+  "score": 0.53,
+  "confidence": 0.75
+ },
+ "StgOpenPropStg": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "StgOpenStorage": {
+  "score": 0.72,
+  "confidence": 0.74
+ },
+ "StgOpenStorageEx": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "StgSetTimes": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "StringFromGUID2": {
+  "score": 1.29,
+  "confidence": 0.71
+ },
+ "StringFromIID": {
+  "score": 1.43,
+  "confidence": 0.64
+ },
+ "UnlockFileEx": {
+  "score": 1.0,
+  "confidence": 0.72
+ },
+ "UnmapViewOfFileEx": {
+  "score": 0.88,
+  "confidence": 0.72
+ },
+ "WriteClassStg": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "AppPolicyGetWindowingModel": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "DebugSetProcessKillOnExit": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "GetPackagePathByFullName": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "GlobalFlags": {
+  "score": 1.18,
+  "confidence": 0.67
+ },
+ "InitOnceBeginInitialize": {
+  "score": 0.75,
+  "confidence": 0.72
+ },
+ "InitOnceComplete": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "InitOnceExecuteOnce": {
+  "score": 0.83,
+  "confidence": 0.72
+ },
+ "IsBadHugeReadPtr": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "IsBadHugeWritePtr": {
+  "score": 0.4,
+  "confidence": 0.82
+ },
+ "LdrRegisterDllNotification": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RtlAddAce": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "RtlAddFunctionTable": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "RtlDecompressBuffer": {
+  "score": 0.91,
+  "confidence": 0.65
+ },
+ "RtlDecompressBufferEx": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "RtlDeleteRegistryValue": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "RtlDuplicateUnicodeString": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "RtlEnumerateGenericTable": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "RtlEqualSid": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "RtlEqualString": {
+  "score": 0.85,
+  "confidence": 0.57
+ },
+ "RtlEqualUnicodeString": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "RtlExtendedIntegerMultiply": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "RtlExtendedLargeIntegerDivide": {
+  "score": 0.28,
+  "confidence": 0.87
+ },
+ "RtlFindClearBits": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "RtlGUIDFromString": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "RtlGetDaclSecurityDescriptor": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "RtlGetElementGenericTable": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "RtlGetGroupSecurityDescriptor": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "RtlGetNtProductType": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "RtlGetOwnerSecurityDescriptor": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "RtlInitUnicodeStringEx": {
+  "score": 0.41,
+  "confidence": 0.79
+ },
+ "RtlInitializeBitMap": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "RtlInitializeGenericTable": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "RtlInsertElementGenericTableAvl": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "RtlInsertElementGenericTableFull": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "RtlInt64ToUnicodeString": {
+  "score": 0.47,
+  "confidence": 0.78
+ },
+ "RtlIoDecodeMemIoResource": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "RtlIpv4AddressToStringExA": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "RtlIpv4AddressToStringExW": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "RtlIpv4StringToAddressExA": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "RtlIpv4StringToAddressExW": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "RtlIpv6AddressToStringExA": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "RtlIpv6AddressToStringExW": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "RtlIpv6StringToAddressExA": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "RtlIpv6StringToAddressExW": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "RtlIsGenericTableEmptyAvl": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "RtlIsNameInExpression": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "RtlIsNameLegalDOS8Dot3": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "RtlIsRangeAvailable": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "RtlLengthSid": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "RtlLocalTimeToSystemTime": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "RtlLookupElementGenericTableAvl": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "RtlMapGenericMask": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "RtlMultiByteToUnicodeN": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "RtlMultiByteToUnicodeSize": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "RtlNumberGenericTableElements": {
+  "score": 0.28,
+  "confidence": 0.88
+ },
+ "RtlNumberOfClearBitsInRange": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "RtlNumberOfSetBitsInRange": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "RtlQueryRegistryValues": {
+  "score": 1.02,
+  "confidence": 0.65
+ },
+ "RtlRestoreContext": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "RtlSelfRelativeToAbsoluteSD": {
+  "score": 0.29,
+  "confidence": 0.88
+ },
+ "RtlSetAllBits": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "RtlSetBit": {
+  "score": 0.69,
+  "confidence": 0.68
+ },
+ "RtlSetBits": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "RtlSetOwnerSecurityDescriptor": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RtlSetSaclSecurityDescriptor": {
+  "score": 0.35,
+  "confidence": 0.83
+ },
+ "RtlTimeFieldsToTime": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "RtlTimeToSecondsSince1970": {
+  "score": 0.86,
+  "confidence": 0.59
+ },
+ "RtlTimeToSecondsSince1980": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "RtlTimeToTimeFields": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "RtlUnicodeStringToAnsiString": {
+  "score": 0.89,
+  "confidence": 0.56
+ },
+ "RtlUnicodeStringToInteger": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "RtlUnicodeStringToOemString": {
+  "score": 0.56,
+  "confidence": 0.73
+ },
+ "RtlUnicodeToMultiByteN": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "RtlUpcaseUnicodeChar": {
+  "score": 0.69,
+  "confidence": 0.66
+ },
+ "RtlUpperString": {
+  "score": 0.84,
+  "confidence": 0.59
+ },
+ "RtlValidAcl": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "RtlValidSecurityDescriptor": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "RtlValidSid": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "RtlValidateUnicodeString": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "RtlVirtualUnwind": {
+  "score": 0.26,
+  "confidence": 0.88
+ },
+ "RtlWriteRegistryValue": {
+  "score": 0.68,
+  "confidence": 0.68
+ },
+ "SetMailslotInfo": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "ZwCommitTransaction": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "ZwCreateTransaction": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "ZwDeleteFile": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "ZwFlushBuffersFile": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "ZwFsControlFile": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "ZwIsProcessInJob": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "ZwOpenKeyEx": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "ZwOpenSection": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "ZwOpenThreadToken": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ZwPrepareComplete": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "ZwPrepareEnlistment": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "ZwQueryInformationToken": {
+  "score": 0.51,
+  "confidence": 0.74
+ },
+ "ZwQuerySecurityObject": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "ZwQuerySymbolicLinkObject": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "ZwQueryVolumeInformationFile": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "ZwRollbackTransaction": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "ZwSetEaFile": {
+  "score": 0.36,
+  "confidence": 0.83
+ },
+ "ZwSetSecurityObject": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "ZwSetVolumeInformationFile": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "ZwUnloadDriver": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "DispatchMessage": {
+  "score": 2.47,
+  "confidence": 0.56
+ },
+ "GetModuleHandle": {
+  "score": 2.81,
+  "confidence": 0.6
+ },
+ "PostMessage": {
+  "score": 3.65,
+  "confidence": 0.52
+ },
+ "VirtualProtect": {
+  "score": 2.67,
+  "confidence": 0.65
+ },
+ "ActivateActCtx": {
+  "score": 0.76,
+  "confidence": 0.7
+ },
+ "AddIntegrityLabelToBoundaryDescriptor": {
+  "score": 0.18,
+  "confidence": 0.91
+ },
+ "AddRefActCtx": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "AddResourceAttributeAce": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "AddScopedPolicyIDAce": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "AddSecureMemoryCacheCallback": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "AllocateUserPhysicalPagesNuma": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "BackupSeek": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "BindIoCompletionCallback": {
+  "score": 0.42,
+  "confidence": 0.81
+ },
+ "CallbackMayRunLong": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "CalloutOnFiberStack": {
+  "score": 0.19,
+  "confidence": 0.9
+ },
+ "CancelDeviceWakeupRequest": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CancelThreadpoolIo": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "CancelTimerQueueTimer": {
+  "score": 0.55,
+  "confidence": 0.73
+ },
+ "ChangeTimerQueueTimer": {
+  "score": 0.61,
+  "confidence": 0.72
+ },
+ "CheckTokenCapability": {
+  "score": 0.88,
+  "confidence": 0.68
+ },
+ "CheckTokenMembershipEx": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "ClearCommBreak": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "ClearCommError": {
+  "score": 1.18,
+  "confidence": 0.7
+ },
+ "ClosePackageInfo": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "CloseThreadpoolCleanupGroupMembers": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "CoMarshalInterThreadInterfaceInStream": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "CoReleaseMarshalData": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "CoResumeClassObjects": {
+  "score": 0.19,
+  "confidence": 0.92
+ },
+ "CoSuspendClassObjects": {
+  "score": 0.13,
+  "confidence": 0.94
+ },
+ "CoSwitchCallContext": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "CoUnmarshalInterface": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "CompareObjectHandles": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "ConvertCalDateTimeToSystemTime": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "ConvertDefaultLocale": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "ConvertNLSDayOfWeekToWin32DayOfWeek": {
+  "score": 0.34,
+  "confidence": 0.83
+ },
+ "ConvertThreadToFiberEx": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "CopyContext": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "CopyLZFile": {
+  "score": 1.01,
+  "confidence": 0.72
+ },
+ "CreateILockBytesOnHGlobal": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "CreateJobSet": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "CreateMemoryResourceNotification": {
+  "score": 0.3,
+  "confidence": 0.87
+ },
+ "EnumCalendarInfoExEx": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "EnumDateFormatsExEx": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "EnumSystemGeoID": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "EnumSystemLocalesEx": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "EnumTimeFormatsEx": {
+  "score": 0.62,
+  "confidence": 0.71
+ },
+ "FindNLSStringEx": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "FindStringOrdinal": {
+  "score": 0.44,
+  "confidence": 0.78
+ },
+ "FmtIdToPropStgName": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "FreePropVariantArray": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "GetCalendarInfoEx": {
+  "score": 0.84,
+  "confidence": 0.74
+ },
+ "GetConvertStg": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "GetCurrencyFormatEx": {
+  "score": 0.82,
+  "confidence": 0.73
+ },
+ "GetDateFormatEx": {
+  "score": 1.21,
+  "confidence": 0.74
+ },
+ "GetHGlobalFromILockBytes": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "GetHGlobalFromStream": {
+  "score": 0.73,
+  "confidence": 0.7
+ },
+ "IdnToNameprepUnicode": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "InterlockedPushListSListEx": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "IsValidNLSVersion": {
+  "score": 0.42,
+  "confidence": 0.8
+ },
+ "LoadPackagedLibrary": {
+  "score": 0.91,
+  "confidence": 0.71
+ },
+ "MapViewOfFileFromApp": {
+  "score": 0.7,
+  "confidence": 0.65
+ },
+ "OfferVirtualMemory": {
+  "score": 0.79,
+  "confidence": 0.6
+ },
+ "OpenFileMappingFromApp": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "PropStgNameToFmtId": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "QueryDepthSList": {
+  "score": 0.27,
+  "confidence": 0.87
+ },
+ "QueryOptionalDelayLoadedAPI": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "ReadClassStm": {
+  "score": 0.71,
+  "confidence": 0.72
+ },
+ "ReclaimVirtualMemory": {
+  "score": 1.19,
+  "confidence": 0.65
+ },
+ "ResetWriteWatch": {
+  "score": 0.4,
+  "confidence": 0.8
+ },
+ "ResolveDelayLoadedAPI": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "ResolveDelayLoadsFromDll": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "ResolveLocaleName": {
+  "score": 0.7,
+  "confidence": 0.74
+ },
+ "RoGetAgileReference": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "SetFileInformationByHandle": {
+  "score": 1.37,
+  "confidence": 0.67
+ },
+ "SetProcessValidCallTargets": {
+  "score": 0.17,
+  "confidence": 0.93
+ },
+ "StgCreateDocfileOnILockBytes": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "StgIsStorageILockBytes": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "StgOpenStorageOnILockBytes": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "VirtualAllocFromApp": {
+  "score": 0.61,
+  "confidence": 0.7
+ },
+ "VirtualProtectFromApp": {
+  "score": 0.42,
+  "confidence": 0.78
+ },
+ "WriteClassStm": {
+  "score": 0.7,
+  "confidence": 0.72
+ },
+ "AppPolicyGetMediaFoundationCodecLoading": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "DbgPrintReturnControlC": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "DbgQueryDebugFilterState": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "DbgSetDebugFilterState": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "GetPackagesByPackageFamily": {
+  "score": 0.34,
+  "confidence": 0.85
+ },
+ "InitAtomTable": {
+  "score": 0.48,
+  "confidence": 0.77
+ },
+ "InvalidateNLSCache": {
+  "score": 0.45,
+  "confidence": 0.78
+ },
+ "LdrUnregisterDllNotification": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "RtlAddAtomToAtomTable": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "RtlAddGrowableFunctionTable": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "RtlCreateHashTable": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "RtlCreateHashTableEx": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "RtlCreateServiceSid": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "RtlDecompressFragment": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "RtlDeleteElementGenericTable": {
+  "score": 0.38,
+  "confidence": 0.81
+ },
+ "RtlDeleteElementGenericTableAvl": {
+  "score": 0.25,
+  "confidence": 0.86
+ },
+ "RtlDeleteElementGenericTableAvlEx": {
+  "score": 0.22,
+  "confidence": 0.92
+ },
+ "RtlDeleteFunctionTable": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "RtlDeleteHashTable": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "RtlEndEnumerationHashTable": {
+  "score": 0.11,
+  "confidence": 0.95
+ },
+ "RtlEnlargedUnsignedDivide": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "RtlEnlargedUnsignedMultiply": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "RtlEnumerateEntryHashTable": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "RtlEnumerateGenericTableAvl": {
+  "score": 0.36,
+  "confidence": 0.82
+ },
+ "RtlEnumerateGenericTableWithoutSplaying": {
+  "score": 0.26,
+  "confidence": 0.89
+ },
+ "RtlEnumerateGenericTableWithoutSplayingAvl": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "RtlEqualPrefixSid": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "RtlEthernetAddressToStringA": {
+  "score": 0.55,
+  "confidence": 0.72
+ },
+ "RtlEthernetStringToAddressA": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "RtlExtendedMagicDivide": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "RtlFindClearBitsAndSet": {
+  "score": 0.35,
+  "confidence": 0.85
+ },
+ "RtlFindLastBackwardRunClear": {
+  "score": 0.13,
+  "confidence": 0.95
+ },
+ "RtlFindLongestRunClear": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "RtlFindNextForwardRunClear": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "RtlFindSetBitsAndClear": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "RtlGetCompressionWorkSpaceSize": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "RtlGetCurrentTransaction": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "RtlGetElementGenericTableAvl": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "RtlGetFirstRange": {
+  "score": 0.16,
+  "confidence": 0.92
+ },
+ "RtlGetNextEntryHashTable": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "RtlGetNextRange": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "RtlGetSaclSecurityDescriptor": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "RtlHashUnicodeString": {
+  "score": 0.33,
+  "confidence": 0.84
+ },
+ "RtlInitWeakEnumerationHashTable": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "RtlInitializeGenericTableAvl": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "RtlInsertElementGenericTableFullAvl": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "RtlInsertEntryHashTable": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "RtlLengthRequiredSid": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "RtlLengthSecurityDescriptor": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "RtlNumberGenericTableElementsAvl": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "RtlPinAtomInAtomTable": {
+  "score": 0.23,
+  "confidence": 0.9
+ },
+ "RtlQueryAtomInAtomTable": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "RtlQueryDepthSList": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "RtlRbInsertNodeEx": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "RtlRbRemoveNode": {
+  "score": 0.3,
+  "confidence": 0.85
+ },
+ "RtlRealPredecessor": {
+  "score": 0.17,
+  "confidence": 0.94
+ },
+ "RtlRealSuccessor": {
+  "score": 0.25,
+  "confidence": 0.89
+ },
+ "RtlRemoveEntryHashTable": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "RtlSetControlSecurityDescriptor": {
+  "score": 0.25,
+  "confidence": 0.88
+ },
+ "RtlSetDaclSecurityDescriptor": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "RtlSetGroupSecurityDescriptor": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "RtlStringFromGUID": {
+  "score": 0.78,
+  "confidence": 0.62
+ },
+ "RtlStronglyEnumerateEntryHashTable": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ "RtlSubAuthorityCountSid": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "RtlSubAuthoritySid": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "RtlTestProtectedAccess": {
+  "score": 0.15,
+  "confidence": 0.94
+ },
+ "RtlUnicodeToMultiByteSize": {
+  "score": 0.59,
+  "confidence": 0.7
+ },
+ "RtlUshortByteSwap": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "RtlValidRelativeSecurityDescriptor": {
+  "score": 0.22,
+  "confidence": 0.9
+ },
+ "RtlWalkFrameChain": {
+  "score": 0.37,
+  "confidence": 0.81
+ },
+ "RtlWeaklyEnumerateEntryHashTable": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "ZwCommitComplete": {
+  "score": 0.2,
+  "confidence": 0.92
+ },
+ "ZwCommitEnlistment": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "ZwCreateEnlistment": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "ZwCreateKeyTransacted": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "ZwCreateResourceManager": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "ZwCreateTransactionManager": {
+  "score": 0.19,
+  "confidence": 0.91
+ },
+ "ZwFlushBuffersFileEx": {
+  "score": 0.31,
+  "confidence": 0.85
+ },
+ "ZwOpenEnlistment": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "ZwOpenKeyTransacted": {
+  "score": 0.21,
+  "confidence": 0.9
+ },
+ "ZwOpenKeyTransactedEx": {
+  "score": 0.12,
+  "confidence": 0.96
+ },
+ "ZwOpenProcessTokenEx": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "ZwOpenResourceManager": {
+  "score": 0.13,
+  "confidence": 0.93
+ },
+ "ZwOpenThreadTokenEx": {
+  "score": 0.22,
+  "confidence": 0.89
+ },
+ "ZwOpenTransaction": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "ZwOpenTransactionManager": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ZwPrePrepareComplete": {
+  "score": 0.13,
+  "confidence": 0.93
+ },
+ "ZwPrePrepareEnlistment": {
+  "score": 0.05,
+  "confidence": 0.98
+ },
+ "ZwPropagationComplete": {
+  "score": 0.18,
+  "confidence": 0.93
+ },
+ "ZwPropagationFailed": {
+  "score": 0.17,
+  "confidence": 0.92
+ },
+ "ZwQueryEaFile": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "ZwQueryInformationEnlistment": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "ZwQueryInformationResourceManager": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "ZwQueryInformationTransaction": {
+  "score": 0.15,
+  "confidence": 0.93
+ },
+ "ZwQueryInformationTransactionManager": {
+  "score": 0.1,
+  "confidence": 0.96
+ },
+ "ZwReadOnlyEnlistment": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "ZwRecoverEnlistment": {
+  "score": 0.07,
+  "confidence": 0.98
+ },
+ "ZwRecoverResourceManager": {
+  "score": 0.11,
+  "confidence": 0.96
+ },
+ "ZwRecoverTransactionManager": {
+  "score": 0.06,
+  "confidence": 0.98
+ },
+ "ZwRenameTransactionManager": {
+  "score": 0.08,
+  "confidence": 0.98
+ },
+ "ZwRollbackComplete": {
+  "score": 0.15,
+  "confidence": 0.92
+ },
+ "ZwRollbackEnlistment": {
+  "score": 0.13,
+  "confidence": 0.96
+ },
+ "ZwRollforwardTransactionManager": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "ZwSetInformationEnlistment": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "ZwSetInformationResourceManager": {
+  "score": 0.1,
+  "confidence": 0.97
+ },
+ "ZwSetInformationTransaction": {
+  "score": 0.14,
+  "confidence": 0.94
+ },
+ "ZwSetInformationTransactionManager": {
+  "score": 0.09,
+  "confidence": 0.97
+ },
+ "ZwSinglePhaseReject": {
+  "score": 0.12,
+  "confidence": 0.94
+ },
+ "vDbgPrintExWithPrefix": {
+  "score": 0.37,
+  "confidence": 0.83
  }
 }

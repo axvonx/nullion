@@ -15,7 +15,7 @@ id: cpu-socket · domain: hardware-security-history · status: approved
 - Socket 7 (auto)
 - Socket 478 | mPGA478 (auto)
 - AM5 | Socket AM5 | AM5 socket (auto)
-- LGA 1700 | Socket 1700 (auto)
+- LGA 1700 | Socket 1700 | Intel LGA1700 (auto)
 - LGA 775 | Socket 775 | Socket T (auto)
 - LGA 1200 | Socket 1200 (auto)
 - AM2 | Socket AM2 (auto)

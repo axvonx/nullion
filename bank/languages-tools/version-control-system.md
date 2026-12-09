@@ -11,7 +11,7 @@ id: version-control-system · domain: languages-tools · status: approved
 ## Null pointer exception
 - CVS | Concurrent Versions System (auto)
 - Subversion | svn | Apache Subversion (auto)
-- Mercurial | Mercurial SCM (auto)
+- Mercurial | Mercurial SCM | hg (auto)
 
 ## Memory leak
 - PVCS | Polytron Version Control System (auto)
@@ -29,7 +29,7 @@ id: version-control-system · domain: languages-tools · status: approved
 
 ## Race condition
 - Surround SCM (auto)
-- Jujutsu (auto)
+- Jujutsu | jj (auto)
 - Perforce | Helix Core | Perforce Helix | Perforce Helix Core | Perforce P4 (auto)
 - Fossil | Fossil (software) | Fossil SCM (auto)
 - BitKeeper | BitKeeper SCM (auto)

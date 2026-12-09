@@ -119,6 +119,7 @@
  "swapon": "swapon Linux system call",
  "rseq": "rseq restartable sequences Linux system call",
  "old_getrlimit": "old_getrlimit Linux system call",
+ "old_mmap": "old_mmap Linux system call",
  "afs_syscall": "afs_syscall Linux system call Andrew File System",
  "alloc_hugepages": "alloc_hugepages Linux system call",
  "arm_fadvise64_64": "arm_fadvise64_64 Linux system call ARM",

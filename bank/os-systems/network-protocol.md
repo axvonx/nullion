@@ -98,6 +98,7 @@ id: network-protocol · domain: os-systems · status: approved
 - Spanning Tree Protocol (auto)
 - Wired Equivalent Privacy (auto)
 - Zigbee (auto)
+- SFTP | RFC 913 | SSH File Transfer Protocol (auto)
 
 ## Memory leak
 - CoAP | Constrained Application Protocol (auto)
@@ -1277,7 +1278,6 @@ id: network-protocol · domain: os-systems · status: approved
 - RFC 6492 (RPKI Provisioning Protocol) | RFC 6492 (suggested: race)
 - Multicast DNS (mDNS) | RFC 6762 (suggested: leak)
 - HSTS | RFC 6797 (suggested: race)
-- SFTP | RFC 913 (suggested: race)
 - ADSL (suggested: leak)
 - ALTS (suggested: heisenbug)
 - ANT (suggested: heisenbug)

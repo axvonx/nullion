@@ -4,7 +4,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - Year 2000 problem | Y2K | Millennium bug | Y2K bug | Y2K problem (auto)
-- Year 2038 problem | Y2038 | Y2038 problem | 2038 problem | Y2K38 | Epochalypse | 2038 bug (auto)
+- Year 2038 problem | Y2038 | Y2038 problem | 2038 problem | Y2K38 | Epochalypse | 2038 bug | 32-bit timestamp overflow | Unix epoch overflow (auto)
 - Patriot missile failure at Dhahran | Patriot missile Dhahran failure | Patriot missile bug (auto)
 
 ## Null pointer exception
@@ -37,6 +37,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - NTP era rollover (auto)
 - HFS+ 2040 date rollover | HFS+ (auto)
 - Years 32,768 and 65,536 problems (auto)
+- iOS 1970 brick bug (auto)
 
 ## Bit Flip
 - Windows NT 49.7-day rollover

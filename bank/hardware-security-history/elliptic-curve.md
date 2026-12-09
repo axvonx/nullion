@@ -13,6 +13,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - P-224 | secp224r1 (auto)
 - P-384 | secp384r1 | NIST P384 (auto)
 - Curve41417 (auto)
+- edwards25519 (auto)
 
 ## Memory leak
 - NIST P-224 (auto)
@@ -62,7 +63,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - E-521 (auto)
 - M-221 (auto)
 - brainpoolP512t1 (auto)
-- sect283r1 (auto)
+- sect283r1 | B-283 (auto)
 - secp224k1 (auto)
 - secp192k1 (auto)
 - Curve383187 (auto)

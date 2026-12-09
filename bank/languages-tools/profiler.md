@@ -42,6 +42,7 @@ id: profiler · domain: languages-tools · status: approved
 - dotTrace (auto)
 - Unity Profiler (auto)
 - Chrome DevTools | Chrome profiler (auto)
+- YourKit Java Profiler | YourKit (auto)
 
 ## Memory leak
 - SystemTap (auto)

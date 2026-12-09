@@ -10,7 +10,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 ## Null pointer exception
 - CRC64 (auto)
 - Rabin-Karp rolling hash | rolling hash | polynomial rolling hash (auto)
-- xxHash | xxh3 | XXH64 | XXH32 (auto)
+- xxHash | xxh3 | XXH64 | XXH32 | xxHash3 (auto)
 - SHA-1 (auto)
 - FNV-1a | FNV | Fowler-Noll-Vo | Fowler–Noll–Vo hash function | FNV1a_YT | FNV-64 (auto)
 - djb2 | Bernstein hash | djb2 hash (auto)

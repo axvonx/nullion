@@ -10,7 +10,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 
 ## Null pointer exception
 - Cholesky decomposition | Cholesky factorization | Cholesky factorisation | Block Cholesky decomposition | Pivoted Cholesky decomposition | Cholesky (auto)
-- QR decomposition | QR factorization | QR factorisation | Householder QR decomposition | Householder QR | Givens QR | givens (auto)
+- QR decomposition | QR factorization | QR factorisation | Householder QR decomposition | Householder QR | Givens QR | givens | QR (auto)
 - eigendecomposition | Eigendecomposition of a matrix | eigenvalue decomposition | diagonalization | spectral decomposition | Generalized eigendecomposition | GeneralizedEigen (auto)
 - non-negative matrix factorization | NMF | Sparse NMF (auto)
 - truncated SVD | truncated singular value decomposition | randomized SVD | block Krylov SVD (auto)

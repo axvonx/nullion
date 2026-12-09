@@ -3,7 +3,7 @@ id: dec-computer · domain: hardware-security-history · status: approved
 > a computer model made by Digital Equipment Corporation (DEC).
 
 ## Off-by-one
-- PDP-11 | Digital PDP-11 (auto)
+- PDP-11 | Digital PDP-11 | Micro PDP-11 (auto)
 - VAX | vax11 | VAX-11/780 | Digital VAX | DEC VAX (auto)
 
 ## Null pointer exception

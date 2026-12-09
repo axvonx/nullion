@@ -1914,6 +1914,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 - ToneLoc (auto)
 - WarVOX (auto)
 - ZmEu (auto)
+- kAFL (auto)
 
 ## Bit Flip
 - Garak

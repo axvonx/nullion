@@ -25,7 +25,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - boundary value analysis | BVA (auto)
 - equivalence partitioning | equivalence class partitioning (auto)
 - decision table testing | decision table (auto)
-- A/B testing | split testing (auto)
+- A/B testing | split testing | a/b (auto)
 - random testing (auto)
 - test-driven development | TDD | test-first development (auto)
 - robustness testing (auto)

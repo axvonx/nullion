@@ -68,6 +68,7 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - rcu_bh (auto)
 - events (auto)
 - kpsmoused (auto)
+- kdmflush (auto)
 
 ## Bit Flip
 - idle_inject | idle injection thread

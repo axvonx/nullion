@@ -5,7 +5,7 @@ id: web-browser · domain: everyday-computing · status: approved
 ## Off-by-one
 - Safari | Safari (web browser) | Apple Safari | Mobile Safari (auto)
 - Microsoft Edge | MS Edge | Project Spartan | Edge | Microsoft Edge Legacy | Edge Legacy (auto)
-- Internet Explorer | MSIE | Windows Internet Explorer | Microsoft Internet Explorer | Internet Explorer 10 | IE10 | Internet Explorer 9 | IE9 | Internet Explorer 1 | Internet Explorer 11 | Internet Explorer 2 | Internet Explorer 3 | Internet Explorer 4 | Internet Explorer 5 | Internet Explorer 5 for Macintosh | Internet Explorer for UNIX (auto)
+- Internet Explorer | MSIE | Windows Internet Explorer | Microsoft Internet Explorer | Internet Explorer 10 | IE10 | Internet Explorer 9 | IE9 | Internet Explorer 1 | Internet Explorer 11 | Internet Explorer 2 | Internet Explorer 3 | Internet Explorer 4 | Internet Explorer 5 | Internet Explorer 5 for Macintosh | Internet Explorer for UNIX | IE (auto)
 - Google Chrome | Chrome (auto)
 - Firefox | MozillaFirefox | Phoenix | Bon Echo | www.mozilla.org/projects/bonecho/ | Firebird | www.mozilla.org/projects/firebird/ | Minefield | www.mozilla.org/projects/minefield/ | Firefox Portable | Firefox for Android (auto)
 

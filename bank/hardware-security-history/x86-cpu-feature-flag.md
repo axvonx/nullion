@@ -3,7 +3,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 > a CPU feature flag reported by CPUID or listed in Linux /proc/cpuinfo for x86 processors.
 
 ## Off-by-one
-- Hyper-threading | SMT | Simultaneous Multithreading | Hyper-Threading Technology (auto)
+- Hyper-threading | SMT | Simultaneous Multithreading | Hyper-Threading Technology | HT (auto)
 - hypervisor (auto)
 
 ## Null pointer exception
@@ -17,7 +17,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - SSE4 (auto)
 - SSE | Streaming SIMD Extensions (auto)
 - BMI | X86 Bit manipulation instruction set (auto)
-- NX bit | no-execute | XD bit | Execute Disable (auto)
+- NX bit | no-execute | XD bit | Execute Disable | NX (auto)
 - VMX | VT-x | Intel VT-x | Virtual Machine Extensions | Intel VT-x / AMD-V | Intel VT-x or AMD-v virtualization (auto)
 - SVM | AMD-V | Secure Virtual Machine | AMD SVM (auto)
 - x87 | FPU (auto)

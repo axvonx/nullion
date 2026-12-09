@@ -55,6 +55,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - FuzzGen (auto)
 - Kelinci | AFL-based Fuzzing for Java with Kelinci (auto)
 - autofz (auto)
+- Echidna (auto)
 
 ## Heisenbug
 - EcoFuzz (auto)
