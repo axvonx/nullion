@@ -21,6 +21,7 @@ import json
 import os
 import pathlib
 import re
+import unicodedata
 import sys
 import urllib.error
 import urllib.request
@@ -86,12 +87,26 @@ NAV = {"contents", "current events", "random article", "about wikipedia", "conta
        "jump to search", "see also", "references", "external links", "index", "modules", "faq", "sign in", "article"}
 
 
+def strip_legend(t: str) -> str:
+    """Drop symbols and invisible characters at the edges: list legends ("🎉 Corange", "⭐ FWK" on awesome lists) and
+    zero-width spaces are page decoration, not part of the name. Other symbol (So), format (Cf) and combining marks (M,
+    the emoji variation selector) only; a math symbol (⊕SAC^0) or punctuation (%SystemRoot%) stays."""
+    edge = lambda c: c.isspace() or unicodedata.category(c) in ("So", "Cf") or unicodedata.category(c).startswith("M")
+    i, j = 0, len(t)
+    while i < j and edge(t[i]):
+        i += 1
+    while j > i and edge(t[j - 1]):
+        j -= 1
+    return t[i:j]
+
+
 def furniture(t: str, numeric: bool = False) -> tuple[str | None, str | None]:
     """(the item as a candidate answer, None) or (None, why it is page furniture): navigation words, citations,
     numbered headings, language links (no Latin letters); a man page's "(2)" section suffix is dropped. In a `numeric`
     category (some answer is a bare number: IEEE 802.18, HTTP 418) an item that starts with a digit is kept: the
     headings and no-letters rules dropped "802.18 – Radio Regulatory TAG" unjudged (owner's miss, 2026-12-06), and
     a non-numeric category's bare numbers (row numbers, years) are dropped by the no-letters rule."""
+    t = strip_legend(t)
     t = re.sub(r"\(\d[a-z]?\)$", "", t).strip()
     t = re.split(r"\s+[–—-]\s+|\s*\(|,\s|:\s|;\s", t)[0].strip(" .")  # "ext3 – A journaled ext2" -> "ext3"
     if t.lower().strip("()") in NAV:
