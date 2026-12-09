@@ -1,0 +1,626 @@
+{
+ "subkinds": [
+  {
+   "name": "CPU and chip errata",
+   "answers": [
+    {
+     "name": "Pentium FDIV bug",
+     "aliases": [
+      "FDIV bug",
+      "Pentium division bug",
+      "Pentium floating point bug",
+      "FDIV"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Pentium F00F bug",
+     "aliases": [
+      "F00F",
+      "F00F bug",
+      "F0 0F bug"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Cyrix coma bug",
+     "aliases": [
+      "Cyrix 6x86 coma bug",
+      "coma bug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cougar Point SATA bug",
+     "aliases": [
+      "Intel 6-series SATA bug",
+      "Cougar Point",
+      "Sandy Bridge SATA bug",
+      "Intel 6 series chipset bug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Raptor Lake Vmin instability",
+     "aliases": [
+      "13th/14th gen instability",
+      "Raptor Lake instability",
+      "Intel 13th gen instability",
+      "Intel 14th gen instability",
+      "Vmin shift"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AMD Ryzen segfault bug",
+     "aliases": [
+      "Ryzen segfault",
+      "Ryzen segmentation fault bug",
+      "Ryzen kill-ryzen bug",
+      "Ryzen compile segfault"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intel Skylake hyper-threading erratum",
+     "aliases": [
+      "Skylake hyperthreading bug",
+      "Skylake SKL150",
+      "Skylake HT bug",
+      "Kaby Lake hyper-threading bug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AMD Barcelona TLB bug",
+     "aliases": [
+      "Phenom TLB bug",
+      "AMD TLB erratum",
+      "Barcelona bug",
+      "Phenom TLB erratum"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Atom C2000 clock-signal failure",
+     "aliases": [
+      "Atom C2000 bug",
+      "Atom C2000 LPC clock failure",
+      "Avoton bug",
+      "C2000 clock degradation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Sandy Bridge-E VT-d erratum",
+     "aliases": [
+      "Sandy Bridge-E VT-d bug",
+      "SNB-E VT-d erratum",
+      "Sandy Bridge-E VT-d"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Haswell TSX erratum",
+     "aliases": [
+      "Haswell TSX bug",
+      "TSX erratum",
+      "Haswell transactional memory bug",
+      "Broadwell TSX bug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Pentium III 1.13 GHz recall",
+     "aliases": [
+      "Pentium III 1.13GHz recall",
+      "Pentium III 1133 recall",
+      "Coppermine 1.13 GHz"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel 820 Memory Translator Hub recall",
+     "aliases": [
+      "Intel 820 MTH",
+      "Memory Translator Hub",
+      "820 chipset recall",
+      "Intel Camino recall"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel 80386 32-bit multiply bug",
+     "aliases": [
+      "386 multiply bug",
+      "80386 multiplication bug",
+      "early 386 multiply bug"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MOS 6502 ROR bug",
+     "aliases": [
+      "6502 ROR bug",
+      "6502 rotate right bug",
+      "early 6502 ROR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ARM Cortex-A53 erratum 843419",
+     "aliases": [
+      "A53 erratum 843419",
+      "Cortex-A53 843419",
+      "erratum 843419"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel i225-V Ethernet bug",
+     "aliases": [
+      "i225-V bug",
+      "Intel 2.5G Ethernet bug",
+      "i225 2.5GbE bug",
+      "I225-V disconnect bug"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Hardware bugs",
+     "why": "Wikipedia category of named hardware bugs and errata"
+    },
+    {
+     "kind": "local",
+     "ref": "src/linux",
+     "path": "arch/x86/kernel/cpu",
+     "why": "CPU quirk and erratum handling code naming affected chips"
+    }
+   ]
+  },
+  {
+   "name": "Solder, packaging and thermal failures",
+   "answers": [
+    {
+     "name": "Red Ring of Death",
+     "aliases": [
+      "RROD",
+      "Xbox 360 red ring",
+      "Xbox 360 overheating",
+      "Xbox 360 three red lights",
+      "Xbox 360 red ring of death"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Yellow Light of Death",
+     "aliases": [
+      "YLOD",
+      "PS3 yellow light of death",
+      "PS3 yellow light",
+      "PlayStation 3 YLOD"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nvidia GeForce 8 bumpgate",
+     "aliases": [
+      "bumpgate",
+      "Nvidia bumpgate",
+      "Nvidia solder bump failure",
+      "GeForce 8 bumpgate",
+      "Nvidia 8400M failure",
+      "Nvidia GPU solder bumps"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple 2011 MacBook Pro GPU failures",
+     "aliases": [
+      "2011 MacBook Pro GPU failure",
+      "MacBook Pro 2011 AMD GPU",
+      "MacBook Pro AMD Radeon failure",
+      "MacBook Pro 2011 graphics failure"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pentium 4 Prescott thermal throttling",
+     "aliases": [
+      "Prescott overheating",
+      "Prescott heat problem",
+      "Pentium 4 Prescott overheating",
+      "Prescott throttling"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Xbox 360 E74 error",
+     "aliases": [
+      "E74",
+      "Xbox 360 E74",
+      "E74 error"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PS4 Blue Light of Death",
+     "aliases": [
+      "BLOD",
+      "PS4 blue light",
+      "PlayStation 4 blue light of death"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nexus 5X bootloop",
+     "aliases": [
+      "Nexus 5X bootloop of death",
+      "Nexus 5X boot loop",
+      "Nexus 6P bootloop",
+      "5X bootloop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iBook G4 logic board failure",
+     "aliases": [
+      "iBook G4 video failure",
+      "iBook G4 solder failure",
+      "iBook G4 logic board"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Xbox_360_technical_problems",
+     "why": "Lists Xbox 360 hardware failure modes and error codes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hardware bugs",
+     "why": "Includes bumpgate-style packaging faults"
+    }
+   ]
+  },
+  {
+   "name": "Battery and power faults",
+   "answers": [
+    {
+     "name": "Galaxy Note 7 fires",
+     "aliases": [
+      "Samsung Galaxy Note 7",
+      "Note 7 explosions",
+      "Galaxy Note 7 battery",
+      "exploding Note 7",
+      "Note 7 recall",
+      "Galaxy Note 7"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Nvidia 12VHPWR melting connector",
+     "aliases": [
+      "12VHPWR",
+      "RTX 4090 melting connector",
+      "melting 12VHPWR",
+      "16-pin connector melting",
+      "RTX 4090 melting"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Capacitor plague",
+     "aliases": [
+      "bad capacitors",
+      "Taiwanese capacitor scandal",
+      "exploding capacitors",
+      "leaky capacitors"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dell laptop battery recall 2006",
+     "aliases": [
+      "Sony battery recall 2006",
+      "Dell battery fires",
+      "Sony laptop battery recall",
+      "Dell exploding laptop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AMD Ryzen 7000X3D burnout",
+     "aliases": [
+      "Ryzen 7000 burnout",
+      "Ryzen 7800X3D burnout",
+      "Ryzen 7000 SoC voltage burnout",
+      "7800X3D burning"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MacBook Pro 15-inch battery recall 2019",
+     "aliases": [
+      "MacBook Pro battery recall",
+      "2015 MacBook Pro battery recall",
+      "MacBook Pro swollen battery"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "iPhone 6s unexpected shutdown",
+     "aliases": [
+      "iPhone 6s shutdown",
+      "iPhone 6s battery shutdown program",
+      "iPhone 6s unexpected shutdowns"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nvidia GTX 590 blowups",
+     "aliases": [
+      "GTX 590 explosion",
+      "GTX 590 failure",
+      "GTX 590 VRM failure"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Radeon RX 480 PCIe power draw",
+     "aliases": [
+      "RX 480 PCIe slot power",
+      "RX 480 overdraw",
+      "RX 480 power issue"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Product recalls",
+     "why": "Recall articles, including battery and power defects"
+    }
+   ]
+  },
+  {
+   "name": "Mechanical and structural flaws",
+   "answers": [
+    {
+     "name": "Joy-Con drift",
+     "aliases": [
+      "Joycon drift",
+      "Joy Con drift",
+      "analog stick drift",
+      "stick drift",
+      "Switch drift"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Bendgate",
+     "aliases": [
+      "iPhone 6 bending",
+      "iPhone 6 Plus bend",
+      "iPhone 6 bendgate",
+      "bent iPhone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MacBook butterfly keyboard failures",
+     "aliases": [
+      "butterfly keyboard",
+      "butterfly keyboard failures",
+      "Apple butterfly keyboard",
+      "MacBook keyboard problem",
+      "butterfly switch keyboard"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Flexgate",
+     "aliases": [
+      "MacBook Pro Flexgate",
+      "MacBook Pro display cable",
+      "stage light effect",
+      "MacBook flex cable"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iPhone 6 Plus Touch Disease",
+     "aliases": [
+      "Touch Disease",
+      "iPhone touch disease",
+      "iPhone 6 Plus flickering touch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samsung Galaxy Fold screen failure",
+     "aliases": [
+      "Galaxy Fold screen",
+      "Galaxy Fold defect",
+      "Galaxy Fold broken screen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sony PSP yellow-screen defect",
+     "aliases": [
+      "PSP yellow screen",
+      "PSP yellow tint",
+      "PSP yellowing screen"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PS2 Disc Read Error",
+     "aliases": [
+      "PS2 disc read error",
+      "PlayStation 2 disc read error",
+      "PS2 laser failure",
+      "DRE"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple III overheating chips",
+     "aliases": [
+      "Apple III chip unseating",
+      "Apple III design flaw",
+      "Apple III failures"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Atari 5200 controller flaw",
+     "aliases": [
+      "Atari 5200 joystick",
+      "Atari 5200 controllers",
+      "Atari 5200 joystick failure"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wii remote strap breakage",
+     "aliases": [
+      "Wii strap breaking",
+      "Wiimote strap",
+      "Wii remote wrist strap",
+      "Wii strap recall"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": []
+  },
+  {
+   "name": "Radio and antenna design flaws",
+   "answers": [
+    {
+     "name": "Antennagate",
+     "aliases": [
+      "iPhone 4 antenna",
+      "death grip",
+      "iPhone 4 death grip",
+      "iPhone 4 antenna problem",
+      "iPhone 4 reception"
+     ],
+     "depth": "off-by-one"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Antennagate",
+     "why": "Article on the iPhone 4 antenna flaw"
+    }
+   ]
+  },
+  {
+   "name": "Memory and storage cell flaws",
+   "answers": [
+    {
+     "name": "Rowhammer",
+     "aliases": [
+      "Row hammer",
+      "row hammer bug",
+      "DRAM Rowhammer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IBM Deskstar Deathstar",
+     "aliases": [
+      "Deathstar",
+      "IBM Deathstar",
+      "Deskstar 75GXP",
+      "IBM Deskstar 75GXP",
+      "IBM Deskstar",
+      "Deskstar"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Iomega Click of Death",
+     "aliases": [
+      "click of death",
+      "Zip drive click of death",
+      "Iomega Zip click of death"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Seagate ST3000DM001 failures",
+     "aliases": [
+      "Seagate 3TB failures",
+      "ST3000DM001",
+      "Seagate Barracuda 3TB failure"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Seagate 7200.11 firmware-and-drive failures",
+     "aliases": [
+      "Seagate Barracuda 7200.11",
+      "Seagate 7200.11 bricking",
+      "Seagate 7200.11",
+      "Barracuda 7200.11"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samsung 840 EVO read slowdown",
+     "aliases": [
+      "840 EVO slow read",
+      "840 EVO performance bug",
+      "Samsung 840 EVO slowdown"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samsung eMMC sudden death",
+     "aliases": [
+      "Galaxy S3 sudden death",
+      "Galaxy Note 2 sudden death",
+      "Exynos 4412 eMMC bug",
+      "sudden death syndrome",
+      "Samsung sudden death syndrome"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "WD Green head parking bug",
+     "aliases": [
+      "WD Green load cycle count",
+      "Western Digital Green head parking",
+      "WD Green head parking",
+      "Load_Cycle_Count problem"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Row_hammer",
+     "why": "Article on the DRAM disturbance flaw and its variants"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Hardware bugs",
+     "why": "May include memory and storage flaws"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

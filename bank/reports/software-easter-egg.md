@@ -203,23 +203,64 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/software-easter-egg.md: 6.
 - Left for you in the Inbox: 83 (82 unsure, 1 titles to name, 0 clash with a tiered name).
 
+## software-easter-egg
+_Name a software Easter egg_
+
+Works on my machine:
+- [ ] Konami Code
+- [ ] Chrome Dino
+- [ ] Diablo II cow level
+- [ ] Emacs M-x doctor
+- [ ] Diablo II secret cow level
+- [ ] other: 
+
+Bit Flip:
+- [ ] The Book of Mozilla
+- [ ] Android Honeycomb Tron bumblebee
+- [ ] Emacs M-x doctor
+- [ ] Emacs M-x zone
+- [ ] Emacs M-x spook
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 22 |
+| harvest | done | 14 |
+| filter | done | 13 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 33 |
+| aliases | done | 7 |
+| recall | failed | 201 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
 ## Pipeline report
 
-Generated 2026-12-07 15:22 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-09 16:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage recall failed: sonnet failed after 2 attempts: ValueError: expected a JSON list of 3 to 7 answer groups**
+**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 5/8 well-known probe answers playable (62%, bar 80% for claude-sonnet-5-5); all depths 14/50 (28%); 2 Inbox-only, 34 added to the Inbox; misses: Emacs M-x dunnet, Emacs M-x zone, Doom id Software developer room, Warcraft III hidden jokes, Mortal Kombat Toasty, Doom 2 s**
 
 Needs a human look:
 - scripts/bank/plans/software-easter-egg.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
 - Bit Flip / Works on my machine are PRELIMINARY (The Book of Mozilla; Emacs M-x doctor): the owner confirms or swaps them (reasons and contenders in the report)
+- scripts/bank/obvious-draft/software-easter-egg.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
 | filter kept | PASS | pass A kept 8, pass B kept 12 of 770 harvested lines |
-| answer count | WARN | 15 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | internet-meme: 2/15 (13%) already score there, e.g. diablo ii cow level, do a barrel roll |
+| obvious coverage | PASS | 10/10 obvious answers accepted |
+| head recall | FAIL | head 5/8 well-known probe answers playable (62%, bar 80% for claude-sonnet-5-5); all depths 14/50 (28%); 2 Inbox-only, 34 added to the Inbox; misses: Emacs M-x dunnet, Emacs M-x zone, Doom id Software developer room, Warcraft III hidden jokes, Mortal Kombat Toasty, Doom 2 secret level Grosse, Doom II Wolfenstein secret level, Doom II Icon of Sin John Romero head, Photoshop hidden splash screens, Word 97 Pinball, Excel 95 Hall of Tortured Souls, Excel 2000 Spy Hunter ... (design/recall/software-easter-egg-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| answer count | WARN | 19 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | internet-meme: 2/19 (11%) already score there, e.g. diablo ii cow level, do a barrel roll |
 | picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
@@ -228,13 +269,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 3 | 3 |
 | Works on my machine | 1 | 0 |
-| Null pointer exception | 5 | 5 |
+| Null pointer exception | 9 | 9 |
 | Memory leak | 1 | 1 |
 | Race condition | 3 | 3 |
 | Heisenbug | 1 | 1 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 83.
+Inbox (never accepted in play): 120.
+
+Source gaps (report only, adopting a source is the owner's call): 40 listed answers the bank lacks; 7 proposed sources exist (design/source-audit/software-easter-egg.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -284,7 +327,7 @@ Bit Flip:
 | escalate | done | 11 |
 | merge | done | 33 |
 | aliases | done | 7 |
-| recall | failed | 201 |
+| recall | failed | 146 |
 | links | pending |  |
 | precision | pending |  |
 | search | pending |  |

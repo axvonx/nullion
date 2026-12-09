@@ -1,0 +1,117 @@
+[
+ {
+  "name": "Pentium FDIV bug",
+  "aliases": [
+   "FDIV bug",
+   "Pentium division bug",
+   "Pentium floating point bug",
+   "FDIV"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Pentium F00F bug",
+  "aliases": [
+   "F00F",
+   "F00F bug",
+   "F0 0F bug"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Red Ring of Death",
+  "aliases": [
+   "RROD",
+   "Xbox 360 red ring",
+   "Xbox 360 overheating",
+   "Xbox 360 three red lights",
+   "Xbox 360 red ring of death"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Yellow Light of Death",
+  "aliases": [
+   "YLOD",
+   "PS3 yellow light of death",
+   "PS3 yellow light",
+   "PlayStation 3 YLOD"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Galaxy Note 7 fires",
+  "aliases": [
+   "Samsung Galaxy Note 7",
+   "Note 7 explosions",
+   "Galaxy Note 7 battery",
+   "exploding Note 7",
+   "Note 7 recall",
+   "Galaxy Note 7"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Nvidia 12VHPWR melting connector",
+  "aliases": [
+   "12VHPWR",
+   "RTX 4090 melting connector",
+   "melting 12VHPWR",
+   "16-pin connector melting",
+   "RTX 4090 melting"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Joy-Con drift",
+  "aliases": [
+   "Joycon drift",
+   "Joy Con drift",
+   "analog stick drift",
+   "stick drift",
+   "Switch drift"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Bendgate",
+  "aliases": [
+   "iPhone 6 bending",
+   "iPhone 6 Plus bend",
+   "iPhone 6 bendgate",
+   "bent iPhone"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "MacBook butterfly keyboard failures",
+  "aliases": [
+   "butterfly keyboard",
+   "butterfly keyboard failures",
+   "Apple butterfly keyboard",
+   "MacBook keyboard problem",
+   "butterfly switch keyboard"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Antennagate",
+  "aliases": [
+   "iPhone 4 antenna",
+   "death grip",
+   "iPhone 4 death grip",
+   "iPhone 4 antenna problem",
+   "iPhone 4 reception"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Rowhammer",
+  "aliases": [
+   "Row hammer",
+   "row hammer bug",
+   "DRAM Rowhammer"
+  ],
+  "tier": "npe"
+ }
+]
