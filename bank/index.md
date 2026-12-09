@@ -152,7 +152,7 @@
 | smartphone-line | Name a smartphone line | everyday-computing | draft | 0 | 0 | 0 |
 | social-network | Name a social network, current or dead | everyday-computing | approved | 553 | 551 | 69 |
 | software-company | Name a software company, current or defunct | everyday-computing | draft | 0 | 0 | 0 |
-| software-easter-egg | Name a software Easter egg | everyday-computing | draft | 15 | 13 | 83 |
+| software-easter-egg | Name a software Easter egg | everyday-computing | draft | 19 | 17 | 120 |
 | software-failure | Name a software failure | everyday-computing | approved | 103 | 101 | 13 |
 | spreadsheet-function | Name a spreadsheet function | everyday-computing | approved | 502 | 500 | 4 |
 | streaming-device | Name a TV streaming box or media player device | everyday-computing | draft | 85 | 84 | 12 |
@@ -218,7 +218,7 @@
 | graphics-card | Name a graphics card | hardware-security-history | approved | 364 | 363 | 4 |
 | hacker-group | Name a hacker group | hardware-security-history | draft | 197 | 196 | 12 |
 | hardware-description-language | Name a hardware description language | hardware-security-history | approved | 86 | 85 | 15 |
-| hardware-flaw | Name a hardware defect or design flaw | hardware-security-history | draft | 5 | 5 | 4 |
+| hardware-flaw | Name a hardware defect or design flaw | hardware-security-history | draft | 11 | 11 | 3 |
 | hispanic-latino-computing-pioneer | Name a Hispanic or Latino computing pioneer | hardware-security-history | approved | 51 | 50 | 38 |
 | historical-cipher | Name a historical cipher | hardware-security-history | approved | 151 | 150 | 119 |
 | home-computer-1980s | Name a home computer from the 1980s | hardware-security-history | approved | 249 | 247 | 54 |
