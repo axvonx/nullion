@@ -236,7 +236,7 @@ Needs a human look:
 | link coverage | PASS | 20/40 answers have a verified link (50%); prompt link yes |
 | precision | PASS | 19/20 sampled answers are members (95%), 9/20 with acceptable tier |
 | answer count | WARN | 37 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

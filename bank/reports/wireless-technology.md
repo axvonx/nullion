@@ -117,7 +117,7 @@ Needs a human look:
 | precision | PASS | 20/20 sampled answers are members (100%), 16/20 with acceptable tier |
 | answer count | PASS | 57 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | ieee-802-standard: 6/57 (11%) already score there, e.g. bluetooth, wi-fi, zigbee, wigig, wimax; network-protocol: 6/57 (11%) already score there, e.g. bluetooth, wi-fi, zigbee, z-wave, 6lowpan |
-| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

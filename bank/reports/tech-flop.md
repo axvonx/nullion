@@ -528,7 +528,7 @@ Needs a human look:
 | precision | PASS | 20/20 sampled answers are members (100%), 14/20 with acceptable tier |
 | answer count | PASS | 196 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | video-game-console: 39/196 (20%) already score there, e.g. virtual boy, wii u, dreamcast, ouya, sega saturn; killed-by-google: 23/196 (12%) already score there, e.g. google+, google glass, google stadia, google allo, google tv; video-game-console-1990s: 21/196 (11%) already score there, e.g. virtual boy, dreamcast, sega saturn, atari jaguar, playdia |
-| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

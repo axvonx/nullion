@@ -158,7 +158,7 @@ Needs a human look:
 | head recall | FAIL | head 20/35 common and mid probe answers playable (57%); all depths 27/60 (45%); 26 Inbox-only, 7 added to the Inbox; misses: Kleene's recursion theorem, Rice-Shapiro theorem, Immerman-Szelepcsényi theorem, Ladner's theorem, Baker-Gill-Solovay theorem, Shannon's circuit lower bound, Dilworth's theorem, Kleene's theorem, Chomsky-Schützenberger theorem, Rabin-Scott theorem, Two Generals problem, PACELC theorem ... (design/recall/cs-theorem-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
 | answer count | PASS | 58 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
-| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

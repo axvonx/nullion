@@ -357,7 +357,7 @@ Needs a human look:
 | precision | PASS | 20/20 sampled answers are members (100%), 9/20 with acceptable tier |
 | answer count | PASS | 145 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | sql-keyword: 30/145 (21%) already score there, e.g. for, if, then, input, next; common-password: 28/145 (19%) already score there, e.g. loop, call, sound, list, load; windows-command: 16/145 (11%) already score there, e.g. goto, print, for, if, rem |
-| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

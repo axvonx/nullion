@@ -243,7 +243,7 @@ Needs a human look:
 | link coverage | WARN | 18/82 answers have an article (0 found now) (22%); score.py looks up the rest itself |
 | precision | PASS | 19/20 sampled answers are members (95%), 17/20 with acceptable tier |
 | answer count | PASS | 82 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

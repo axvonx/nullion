@@ -93,7 +93,7 @@ Needs a human look:
 | precision | PASS | 20/20 sampled answers are members (100%), 17/20 with acceptable tier |
 | answer count | PASS | 51 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | go-stdlib-package: 8/51 (16%) already score there, e.g. os, path, http, net, crypto; python-stdlib-module: 7/51 (14%) already score there, e.g. os, http, zlib, readline, tty; java-stdlib-class: 6/51 (12%) already score there, e.g. process, path, stream, console, url |
-| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

@@ -184,7 +184,7 @@ Needs a human look:
 | precision | PASS | 20/20 sampled answers are members (100%), 15/20 with acceptable tier |
 | answer count | PASS | 141 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | javascript-builtin: 18/141 (13%) already score there, e.g. len, bool, max, min, abs |
-| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

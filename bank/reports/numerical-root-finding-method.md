@@ -178,7 +178,7 @@ Generated 2026-11-29 08:01 UTC by scripts/bank/pipeline.py. Status stays `draft`
 | link coverage | PASS | 30/57 answers have a verified link (53%); prompt link yes |
 | precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
 | answer count | PASS | 57 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

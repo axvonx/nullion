@@ -150,7 +150,7 @@ Needs a human look:
 | obvious coverage | PASS | 32/32 obvious answers accepted |
 | head recall | FAIL | 44/56 real probe answers playable (79%); 11 Inbox-only, 1 added to the Inbox; misses: Mercury, Gwydion Dylan, erlc, ecj, fsc, Koka, Plan 9's 8c, Zortech C++, MesCC, Digital Mars DMC, Pascal P-compiler, Clean (design/recall/compiler-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
 | answer count | PASS | 157 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | WARN | 1 Bit Flip, 4 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

@@ -83,7 +83,7 @@ Needs a human look:
 | precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
 | answer count | WARN | 38 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | common-password: 7/38 (18%) already score there, e.g. word, access, project, binder, loop |
-| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

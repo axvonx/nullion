@@ -44,7 +44,7 @@ Generated 2026-11-30 06:28 UTC by scripts/bank/pipeline.py (stages built by pipe
 | filter kept | PASS | pass A kept 23, pass B kept 28 of 113 harvested lines |
 | link coverage | PASS | 31/67 answers have an article (2 found now) (46%); score.py looks up the rest itself |
 | answer count | PASS | 67 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

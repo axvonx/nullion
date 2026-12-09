@@ -92,7 +92,7 @@ Generated 2026-11-30 16:49 UTC by scripts/bank/pipeline.py (stages built by pipe
 | filter kept | PASS | pass A kept 410, pass B kept 397 of 2071 harvested lines |
 | link coverage | PASS | 1153/1914 answers have an article (1027 found now) (60%); score.py looks up the rest itself |
 | answer count | PASS | 1914 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

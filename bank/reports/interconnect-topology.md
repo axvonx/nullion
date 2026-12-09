@@ -150,7 +150,7 @@ Needs a human look:
 | obvious coverage | PASS | 8/8 obvious answers accepted |
 | head recall | FAIL | 18/59 real probe answers playable (31%); 41 Inbox-only, 0 added to the Inbox; misses: torus, full mesh, complete graph, unidirectional ring, bidirectional ring, chordal ring, Intel ring-stop interconnect, coaxial Ethernet bus, folded torus, Omega network, banyan network, Benes network ... (design/recall/interconnect-topology-probe.md): below 85%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
 | answer count | WARN | 28 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

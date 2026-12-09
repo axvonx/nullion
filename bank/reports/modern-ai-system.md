@@ -220,7 +220,7 @@ Needs a human look:
 | precision | PASS | 19/20 sampled answers are members (95%), 16/20 with acceptable tier |
 | answer count | PASS | 175 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | chatbot: 41/175 (23%) already score there, e.g. alexa, chatgpt, claude, gemini, microsoft copilot; common-password: 18/175 (10%) already score there, e.g. alexa, claude, gemini, bert, whisper |
-| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

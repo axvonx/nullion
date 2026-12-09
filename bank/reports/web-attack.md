@@ -119,7 +119,7 @@ Needs a human look:
 | link coverage | WARN | 27/76 answers have a verified link (36%); prompt link yes |
 | precision | PASS | 18/20 sampled answers are members (90%), 15/20 with acceptable tier |
 | answer count | PASS | 76 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 

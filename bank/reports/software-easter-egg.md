@@ -220,7 +220,7 @@ Needs a human look:
 | filter kept | PASS | pass A kept 8, pass B kept 12 of 770 harvested lines |
 | answer count | WARN | 15 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | internet-meme: 2/15 (13%) already score there, e.g. diablo ii cow level, do a barrel roll |
-| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
 
