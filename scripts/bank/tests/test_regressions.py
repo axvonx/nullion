@@ -3163,3 +3163,64 @@ class AlignForms(unittest.TestCase):
         self.assertEqual(AF.mechanical("xq", first.name, b, words), "shorter than 3 characters")
         self.assertIsNone(AF.mechanical("Totally new spelling", first.name, b, words))
 
+
+
+SF = load("short_forms", "scripts/bank/short-forms.py")
+
+
+class ShortFormChecks(unittest.TestCase):
+    """short-forms.py: a short form must name one answer only, or a guess would score the wrong one."""
+    TEXT = """# Name an ODE solver
+id: ode · domain: test · status: approved
+> Anything.
+
+## Off-by-one
+- Graham scan (auto)
+- Rosenbrock (auto)
+
+## Heisenbug
+- Exponential Rosenbrock methods (auto)
+- Lobatto IIIA (auto)
+- Lobatto IIIB (auto)
+- quick sort engine (auto)
+- Cannon.js (auto)
+
+## Bit Flip
+- Flip
+
+## Inbox
+- Verner (suggested: race)
+"""
+
+    def drop(self, alias: str, name: str, by: dict | None = None) -> str | None:
+        b = BE.Bank(pathlib.Path("ode.md"), self.TEXT)
+        by = by or {MS.norm(alias): {name}}
+        return SF.mechanical(alias, name, b, "Name an ODE solver", by, {"graham", "cannon", "quick"})
+
+    def test_another_answers_key_is_dropped(self):
+        self.assertIn("another answer's key", self.drop("Rosenbrock", "Exponential Rosenbrock methods"))
+
+    def test_a_word_shared_with_a_sibling_is_dropped(self):
+        self.assertIn("a part of another name too", self.drop("Lobatto", "Lobatto IIIA"))
+
+    def test_an_inbox_key_is_dropped(self):
+        self.assertIn("Inbox", self.drop("Verner", "Graham scan"))
+
+    def test_the_prompts_noun_and_generic_tails_are_dropped(self):
+        self.assertIn("generic", self.drop("engine", "quick sort engine"))
+
+    def test_a_proper_noun_that_is_also_a_dictionary_word_goes_on(self):
+        self.assertIsNone(self.drop("Graham", "Graham scan"))
+
+    def test_a_dictionary_word_lowercase_in_the_name_is_dropped(self):
+        self.assertEqual(self.drop("quick", "quick sort engine"), "a common English word")
+
+    def test_proposed_for_two_answers_is_dropped(self):
+        by = {"graham": {"Graham scan", "Cannon.js"}}
+        self.assertIn("several answers", self.drop("Graham", "Graham scan", by))
+
+    def test_lowercase_words_keeps_only_lowercase_dictionary_entries(self):
+        common = SF.lowercase_words()
+        self.assertIn("cannon", common)
+        self.assertNotIn("Rosenbrock", common)
+        self.assertTrue(all(w.islower() for w in list(common)[:500]))
