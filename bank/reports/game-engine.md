@@ -177,6 +177,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/game-engine.md: 1.
 - Left for you in the Inbox: 45 (45 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-09 16:31 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): DOME, Dark Basic, Flowlab.io, G3D Innovation Engine, Jake2, Mach, PICO-8, Pyxel, HypeHype, Mini Micro, Renzora Engine, RoniTech Engine, FWK, OSRE, CHASM, Falling Everything Engine, HARFANG 3D, MOLEK-SYNTEZ, Microsoft MakeCode Arcade, Ursina, Action Game Maker, BennuGD, Episode Engine, Fancade, ParaEngine, XnGine.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/game-engine.md: 1.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `approved`: approval is the owner's call.

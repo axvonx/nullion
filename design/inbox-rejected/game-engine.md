@@ -90,3 +90,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Octeract Engine (suggested: heisenbug) — Octeract Engine is a global optimization solver, not a game engine.
+
+## 2026-12-09
+
+- IW 7.0 (suggested: race) — IW 7.0 is an engine version; IW engine is the answer.

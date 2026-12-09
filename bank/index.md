@@ -31,7 +31,7 @@
 | fft-algorithm | Name an FFT algorithm | data-graphics-algorithms | approved | 62 | 61 | 2 |
 | fractal | Name a fractal | data-graphics-algorithms | draft | 87 | 85 | 1 |
 | game-ai-technique | Name a game AI technique | data-graphics-algorithms | approved | 124 | 122 | 33 |
-| game-engine | Name a game engine | data-graphics-algorithms | approved | 290 | 288 | 45 |
+| game-engine | Name a game engine | data-graphics-algorithms | approved | 314 | 312 | 19 |
 | game-of-life-pattern | Name a Game of Life pattern | data-graphics-algorithms | draft | 65 | 64 | 117 |
 | gradient-based-optimizer | Name a gradient-based optimizer | data-graphics-algorithms | approved | 82 | 81 | 6 |
 | graph-algorithm | Name a graph algorithm | data-graphics-algorithms | approved | 134 | 133 | 76 |

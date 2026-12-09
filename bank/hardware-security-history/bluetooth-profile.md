@@ -96,7 +96,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - Mesh Configuration Database Profile (auto)
 - Tire Pressure Monitoring System Profile (auto)
 - Voice Assistant Profile (auto)
-- ​​HVAC Integration NLC Profile​ (auto)
+- HVAC Integration NLC Profile (auto)
 - Extended Service Discovery Profile (auto)
 
 ## Bit Flip
