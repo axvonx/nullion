@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- **Phones: the tier list no longer covers the reveal:** under the right-hand stack it is a column of icons, like the stack itself, so the tier name and frame count stay clear. (patch)
+
 ## 0.19.0-alpha — 2026-12-09
 
 - **How to play, in the game's own look:** the tutorial drops its cyan skin and glows for the debugger chrome every other panel wears. The spotlight is the cursor's corner brackets jumping from target to target in steps, each beat is numbered like a backtrace frame (#2 / 7), the world dims in a pixel dither, and lines type in. The dive now goes as deep as the game would take your answer (5 frames is Runtime, not Kernel), with the next layer down shown greyed out. (minor)

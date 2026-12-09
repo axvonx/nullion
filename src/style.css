@@ -2428,6 +2428,18 @@ html.kb-open .still .console.low { animation: none; }
   .ls-tip {
     max-width: min(210px, calc(calc(100vw / var(--ui, 1)) - 72px));
   }
+  /* The tier gauge follows the spine: a column of icons at the right edge, names kept for screen readers only,
+     so it never covers the reveal's tier name and frame count. */
+  .lr-row { gap: 0; padding: 2px 4px; }
+  .lr-list::before { left: 19px; }
+  .lr-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
   /* The right-hand stack is a spine of icons here, so the reveal's reached layers are icons from the start (a row,
      named for hover and screen readers), and what flies into the spine is an icon too. */
   .rv-reached-list { flex-direction: row; flex-wrap: wrap; justify-content: center; }
