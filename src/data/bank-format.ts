@@ -26,7 +26,7 @@ import { TIERS, TIER_IDS, isTierId, type TierId } from '../core/tiers';
  *   - qspinlock (suggested: race)
  *
  * Blank lines and <!-- comment --> lines are ignored anywhere. An approved category must have exactly one
- * Bit Flip answer; Works on my machine is optional: the one clever pick, a second only when equally iconic.
+ * Bit Flip answer; Works on my machine is optional: the clever picks, as many as are equally good.
  */
 
 import { DOMAINS, type Domain } from '../core/topics';

@@ -3,7 +3,7 @@
 
   python3 -I scripts/bank/picks-review.py [<id> ...]     default: every draft with a scripts/bank/mined/<id>/pins.json
 
-Reads the pipeline's preliminary picks (pipeline.choose_pins: one Bit Flip, 0-2 Works on my machine after the Sonnet
+Reads the pipeline's preliminary picks (pipeline.choose_pins: one Bit Flip, 0 or more Works on my machine after the Sonnet
 sceptic, contenders, each with a reason) and the bank file's current pins (an owner or repin edit may have moved them).
 Format: docs/review-sheets.md. Order: the order given, else by fewest open gate warnings, so the categories closest to
 approval come first. A category whose bank pins disagree with pins.json says so on the item: the bank file wins.

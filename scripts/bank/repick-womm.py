@@ -2,10 +2,10 @@
 """Re-pick Works on my machine under the owner's rule (pipeline.WOMM_RULE: intent, two kinds, none by default) with
 pipeline.womm_sceptic's check. Stdlib + the lean Claude CLI (llm.py).
 
-Usage: python3 -I scripts/bank/repick-womm.py --all | --drafts | --approved-over | <id>... [--dry-run] [--no-edit]
+Usage: python3 -I scripts/bank/repick-womm.py --all | --drafts | <id>... [--dry-run] [--no-edit]
                                               [--out FILE] [--jobs J]
 
-Sonnet sees every answer of the category by tier (Bit Flip excluded; blind: not the current picks) and proposes 0-2 picks,
+Sonnet sees every answer of the category by tier (Bit Flip excluded; blind: not the current picks) and proposes 0 or more picks,
 each with its kind (joke or insider) and who would type it; the Sonnet sceptic then argues against each and drops the
 weak ones. A draft is edited:
   - a kept pick moves to ## Works on my machine, its `(auto)` dropped (picks are never auto);
@@ -47,15 +47,14 @@ Every answer in the category, by its current tier (choose from these names, spel
 {by_tier}
 
 Reply with ONLY JSON: {{"womm": [{{"name": "<name>", "kind": "joke|insider", "why": "who types it to seem clever, and the reputation that makes it the clever answer"}}],
-"none": "<only when womm is empty: one sentence on why nothing passes>"}}. "womm" has 0, 1 or (only when two are equally
-iconic) 2 picks."""
+"none": "<only when womm is empty: one sentence on why nothing passes>"}}. "womm" usually has 0 or 1 picks; more only when
+they are equally good."""
 
     def check(o):
         w = o.get("womm") if isinstance(o, dict) else None
-        if not (isinstance(w, list) and len(w) <= pipeline.WOMM_MAX and all(pipeline.womm_pick_ok(x, names) for x in w)
+        if not (isinstance(w, list) and all(pipeline.womm_pick_ok(x, names) for x in w)
                 and len({x["name"] for x in w}) == len(w)):
-            raise ValueError(f'need "womm": 0-{pipeline.WOMM_MAX} distinct {{name (an answer name exactly as listed), '
-                             f'kind (joke|insider), why}}')
+            raise ValueError('need "womm": distinct {name (an answer name exactly as listed), kind (joke|insider), why}')
         if not w and not (isinstance(o.get("none"), str) and o["none"].strip()):
             raise ValueError('no pick: say why in "none"')
 
@@ -108,15 +107,12 @@ def main() -> int:
     jobs = int(argv[argv.index("--jobs") + 1]) if "--jobs" in argv else 8
     ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] not in ("--jobs", "--out"))]
     files = list(BE.bank_files().values())
-    propose_only = "--approved-over" in argv or "--no-edit" in argv  # --no-edit: proposals only, whatever the status
+    propose_only = "--no-edit" in argv  # --no-edit: proposals only, whatever the status
     out = pathlib.Path(argv[argv.index("--out") + 1]) if "--out" in argv else OUT
     if "--all" in argv:  # every live category: drafts edited, approved ones proposed (run() decides per status)
         ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] in ("draft", "approved") and b["tiers"]]
     elif "--drafts" in argv:
         ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] == "draft" and b["tiers"]]
-    elif "--approved-over" in argv:
-        ids = [p.stem for p in files if (b := pipeline.parse_bank(p))["status"] == "approved"
-               and len(b["tiers"].get(WOMM, [])) > pipeline.WOMM_MAX]
     if not ids:
         raise SystemExit(__doc__)
     saved = json.loads(out.read_text()) if out.exists() else {}

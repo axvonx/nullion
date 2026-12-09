@@ -378,6 +378,15 @@ class Pins(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "only when"):
             self.run_pins({**self.GOOD, "womm_none": "contradiction"})
 
+    def test_womm_has_no_cap(self):  # owner, 2026-12-09: as many as are equally good (it was at most two)
+        three = [{"name": n, "kind": "joke", "why": n} for n in "BEF"]
+        pins, _ = self.run_pins({**self.GOOD, "womm": three, "contenders": {**self.GOOD["contenders"], "womm": []}})
+        self.assertEqual([w["name"] for w in pins["womm"]], ["B", "E", "F"])
+        with self.assertRaisesRegex(ValueError, "distinct"):
+            self.run_pins({**self.GOOD, "womm": three + three[:1]})
+        self.assertEqual(P.picks_gate(1, 4)["level"], "pass")  # compiler.md's 4 picks warned under the cap
+        self.assertEqual(P.picks_gate(0, 0)["level"], "warn")
+
     def test_report_shows_the_bank_pick_after_a_repin(self):  # it showed the rejected preliminary pick as current
         cands = [{"name": n} for n in "ABCDEFG"]
 

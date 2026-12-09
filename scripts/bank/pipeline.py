@@ -1081,7 +1081,7 @@ def stage_escalate(run: Run) -> None:
 # ---------------------------------------------------------------- stage: merge (+ score + index)
 
 # Works on my machine is the "clever" pick (krillion's Too Clever). Owner rulings: 2026-11-29 one per question, a second
-# only when two are equally iconic, never three; 2026-11-30 picks were handed out too freely: the pick needs player
+# only when two are equally iconic (lifted 2026-12-09: as many as are equally good, no cap); 2026-11-30 picks were handed out too freely: the pick needs player
 # intent (said to seem smart), and none is the default (people categories almost always). The examples are the owner's
 # own picks, split into the two kinds a calibration on them showed (joke picks are what the web jokes about; insider
 # picks are not joked about at all, so no web count finds them: the rule and the sceptic below carry the judgement).
@@ -1106,9 +1106,8 @@ the category is known for. It must pass ALL THREE tests:
     use or recommend is not enough; being an obscure fact only specialists know is not enough. No nameable
     reputation, no pick.
 NONE IS THE DEFAULT. Most categories have no answer that passes all three: say none rather than settle. People
-categories (pioneers, founders, figures) get none: naming a person shows knowledge, not a clever move. One pick; a
-second only when two are equally iconic; never three."""
-WOMM_MAX = 2
+categories (pioneers, founders, figures) get none: naming a person shows knowledge, not a clever move. Usually one
+pick; more only when they are equally good (bogosort and sleep sort)."""
 WOMM_KINDS = ("joke", "insider")
 
 
@@ -1238,7 +1237,7 @@ with one verdict per pick."""
 
 def choose_pins(run: Run, data: dict) -> None:
     """Fresh draft: preliminary picks WITH REASONS for the owner to confirm or swap (owner, 2026-11-30): exactly one
-    Bit Flip (always), 0-2 Works on my machine (WOMM_RULE; none, with the reason, when nothing is a real clever pick),
+    Bit Flip (always), 0 or more Works on my machine (WOMM_RULE; none, with the reason, when nothing is a real clever pick),
     and 2-3 contenders for each, each with a one-line reason. Haiku, from the two passes' proposals; written to
     mined/<id>/pins.json and the report, pinned in the bank file, flagged for the owner."""
     picks = json.loads((run.mined / "picks.json").read_text()) if (run.mined / "picks.json").exists() else {}
@@ -1252,7 +1251,7 @@ Always pick exactly one Bit Flip.
 Proposed Bit Flip: {picks.get('bitflip_candidates', [])}
 Proposed Works on my machine: {picks.get('womm_candidates', [])}
 All candidate names: {sorted(names)}
-Choose exactly ONE bitflip and 0 to 2 womm (none is the default: then say why in womm_none), plus 2-3 bitflip
+Choose exactly ONE bitflip and 0 or more womm (none is the default; more than one only when equally good: then say why in womm_none), plus 2-3 bitflip
 contenders: the runners-up the owner should weigh, and 0-3 womm contenders (only names that nearly pass both tests;
 usually empty). Every womm pick and contender has "kind": "joke" or "insider", and its "why" says who would type it to
 seem clever and why. A sceptic reviews every womm pick next. Every name spelled exactly as in
@@ -1268,8 +1267,9 @@ Reply with ONLY JSON: {{"bitflip": {{"name": "<name>", "why": "..."}}, "womm": [
         if not isinstance(o, dict) or not pick(o.get("bitflip")):
             raise ValueError('need "bitflip": {name: <candidate name>, why: <reason>}')
         womm, con = o.get("womm"), o.get("contenders")
-        if not (isinstance(womm, list) and len(womm) <= WOMM_MAX and all(womm_pick_ok(w, names) for w in womm)):
-            raise ValueError(f'"womm" must be 0-{WOMM_MAX} {{name, kind (joke|insider), why}} with candidate names')
+        if not (isinstance(womm, list) and all(womm_pick_ok(w, names) for w in womm)
+                and len({w["name"] for w in womm}) == len(womm)):
+            raise ValueError('"womm" must be a list of distinct {name, kind (joke|insider), why} with candidate names')
         if not womm and not (isinstance(o.get("womm_none"), str) and o["womm_none"].strip()):
             raise ValueError('no womm pick: say why in "womm_none"')
         if womm and o.get("womm_none"):
@@ -2183,6 +2183,13 @@ def stage_precision(run: Run) -> None:
 
 # ---------------------------------------------------------------- stage: report
 
+def picks_gate(bit: int, womm: int) -> dict:
+    """The report's "picks (owner)" gate: exactly one Bit Flip; Works on my machine any number (none is the default)."""
+    return {"level": "pass" if bit == 1 else "warn",
+            "detail": f"{bit} Bit Flip, {womm} Works on my machine in the file; approval needs exactly 1 Bit Flip "
+                      f"(Works on my machine: none or more): choose from the shortlists below"}
+
+
 def stage_report(run: Run, partial: str | None = None) -> None:
     b = parse_bank(run.bank)
     st = run.state
@@ -2198,8 +2205,7 @@ def stage_report(run: Run, partial: str | None = None) -> None:
                    + (" (a near-duplicate day: keep it only as a deliberate narrower or sibling category)" if o_v == "near-duplicate" else ""))
                   or "no existing category shares 10% of its answers"}
     bit, womm = len(b["tiers"].get("Bit Flip", [])), len(b["tiers"].get("Works on my machine", []))
-    gates["picks (owner)"] = {"level": "pass" if bit == 1 and womm <= WOMM_MAX else "warn",
-                              "detail": f"{bit} Bit Flip, {womm} Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to {WOMM_MAX} Works on my machine: choose from the shortlists below"}
+    gates["picks (owner)"] = picks_gate(bit, womm)
     mark = {"pass": "PASS", "warn": "WARN", "fail": "FAIL"}
     lines = ["## Pipeline report", "",
              f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} by scripts/bank/pipeline.py "
