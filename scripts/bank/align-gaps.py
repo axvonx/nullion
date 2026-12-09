@@ -112,9 +112,12 @@ def short_ok(alias: str) -> bool:
 def place_new(b: BE.Bank, name: str, guess: str) -> tuple[str | None, str]:
     """Add a new (auto) line in the provisional tier, or promote the Inbox line that holds it. Returns (why not, or
     None; the line's first name)."""
-    names = [name] + ([guess] if BE.norm(guess) != BE.norm(name) else [])
+    names: list[str] = []
+    for n in [*name.split("|"), guess]:  # a judge may write a name with its alias ("E | RV32E"): split, once each
+        if n.strip() and BE.norm(n) not in {BE.norm(x) for x in names}:
+            names.append(n.strip())
     if not all(BE.game_key(n) for n in names):
-        return "the matcher cannot key it", name
+        return "the matcher cannot key it", names[0]
     tiered = {BE.norm(k): e.name for _, e in b.tiered() for k in e.names}
     if (hit := next((tiered[BE.norm(n)] for n in names if BE.norm(n) in tiered), None)):
         return f"already a name of {hit}", name
@@ -129,7 +132,7 @@ def place_new(b: BE.Bank, name: str, guess: str) -> tuple[str | None, str]:
             b.add_aliases(e.name, missing)
         return None, e.name
     b.sections.setdefault(PROVISIONAL, []).append(BE.Entry(names, auto=True))
-    return None, name
+    return None, names[0]
 
 
 def matcher(probes: dict[str, list[str]]) -> dict[str, dict[str, str]]:
