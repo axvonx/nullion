@@ -2130,6 +2130,17 @@ class SourceFindingWholeLists(unittest.TestCase):
                                                             "no Latin letter", "numbered heading", "over 60 characters"])
 
 
+    def test_page_reader_strips_list_legend_symbols(self):
+        """2026-12-09: awesome-game-engine-dev marks entries with legend emoji; "🎉 Corange" reached game-engine's Inbox
+        as its own line beside the tiered Corange, and "🔒 Enigma" went live. Zero-width spaces did the same in
+        bluetooth-profile. Symbols at a name's edges are page decoration; symbols inside a name stay (⊕SAC^0, C#)."""
+        self.assertEqual(DA.clean_item("🎉 Corange"), "Corange")
+        self.assertEqual(DA.clean_item("⭐️ FWK 🔒"), "FWK")  # emoji + variation selector, trailing legend
+        self.assertEqual(DA.clean_item("\u200b\u200bHVAC Integration NLC Profile\u200b"), "HVAC Integration NLC Profile")
+        self.assertEqual(DA.clean_item("⊕SAC^0"), "⊕SAC^0")  # a math symbol is part of the name
+        self.assertEqual(DA.clean_item("%SystemRoot%"), "%SystemRoot%")
+        self.assertEqual(DA.furniture("🎉")[1], "no Latin letter")
+
 def ev_store(sb) -> dict:
     f = sb.root / "measure" / sb.cid / BE.EVIDENCE
     return json.loads(f.read_text()) if f.exists() else {}
