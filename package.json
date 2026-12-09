@@ -17,6 +17,7 @@
     "naming": "node scripts/naming-desk.mjs",
     "review": "vite --config review/vite.config.ts",
     "writing:report": "node scripts/writing-report.mjs",
+    "bump": "node scripts/bump.mjs",
     "bank:build": "python3 -I scripts/bank/build.py"
   },
   "devDependencies": {
