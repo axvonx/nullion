@@ -17,6 +17,7 @@ import { DEFAULT_BRACKET, mountPlayerIcon, type Cosmetics } from '../ui/player-i
 import { PlayerMenu, type DataSource, type PlayerProfile } from '../ui/player-menu';
 import { openSampleAchievements, sampleExtras, sampleProfile } from './player-sample';
 import { enforce } from '../core/enforce';
+import { TIERS, type TierId } from '../core/tiers';
 import { makeDemos } from './demos';
 import { DEFAULT_PINS, debugEntries, playFinale, statusLine } from './entries';
 import { scrollFinale } from './scroll-finale';
@@ -90,6 +91,19 @@ export function mountDebugMenu(h: DebugHooks) {
   // `?endcard=1` goes straight to the sample day's end card (for looking at it without the three-minute demo),
   // after the first frame has picked a console form and the day's categories have loaded.
   if (new URLSearchParams(location.search).has('endcard')) window.setTimeout(() => demos.endCard(), 800);
+  // `?tier=<id>` plays one tier's dive, reaction and reveal (Events → the tier demos), for screenshots: once the title
+  // is gone (press its start button), so the reveal isn't under it.
+  const tierParam = new URLSearchParams(location.search).get('tier');
+  if (tierParam) {
+    enforce(tierParam in TIERS, `?tier=${tierParam}: no such tier`);
+    const title = document.querySelector<HTMLElement>('[data-el="titleScreen"]');
+    enforce(title, '?tier: no title screen');
+    const wait = window.setInterval(() => {
+      if (!title.hidden) return;
+      window.clearInterval(wait);
+      window.setTimeout(() => demos.tier(tierParam as TierId), 1200);
+    }, 200);
+  }
 }
 
 /**

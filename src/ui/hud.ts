@@ -460,6 +460,7 @@ ${REVEAL_HTML}`;
   bind(scene: Scene, now: () => number) {
     this.scene = scene;
     this.clock = now;
+    scene.onDive = (tier, from, to) => this.layerStack.showRarity(tier, from, to);
     // Entering a layer (on a dive, in the replay, at boot) shows its name card.
     const submitGuess = () => {
       if (this.tutorial.handleSubmit(this.input.value, now())) return;
@@ -1025,6 +1026,7 @@ ${REVEAL_HTML}`;
     this.updateMotion(now, depthShown);
     this.mirrorReaction(now);
     this.reveal.update(now);
+    this.layerStack.tickRarity(depthShown);
     this.layerStack.setRightReserve(this.scene?.uiReserveRightCss ?? 0);
     this.layerStack.setTopOffset(this.barBottomCss > 0 ? Math.max(50, this.barBottomCss + 6) : 52);
     this.layerStack.setVisible(!this.titleOpen && look('layerStack') === 'on');

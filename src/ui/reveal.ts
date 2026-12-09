@@ -6,7 +6,7 @@ import { TIERS, type TierId } from '../core/tiers';
 import type { Game, Round } from '../game/game';
 import { manualStore } from '../game/manual';
 import { sound } from '../audio/sound';
-import { reducedMotion } from '../looks';
+import { look, reducedMotion } from '../looks';
 import { text } from '../text';
 import type { Scene } from '../render/scene';
 import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
@@ -38,12 +38,16 @@ const PIPS_LIT: Record<TierId, number> = {
   bitflip: 7,
 };
 
+/** The depth gauge's rungs, shallow to deep (Works on my machine is a side notch beside the first). */
+const GAUGE_RUNGS: readonly TierId[] = ['off-by-one', 'npe', 'leak', 'race', 'heisenbug', 'bitflip'];
+
 /**
  * The reveal's markup: the tier name above the cursor and the details below it. The console's two reveal buttons
  * (`rvNext`, `rvShow`) live in the console form, where they take the entry box's place; the controller wires them.
  */
 export const REVEAL_HTML = `
       <div class="reveal" data-el="reveal" hidden role="status" aria-live="polite">
+        <div class="rv-gauge" data-el="rvGauge" aria-hidden="true" hidden></div>
         <div class="rv-name" data-el="rvName"></div><div class="rv-name-fx" data-el="rvNameFx" aria-hidden="true"></div>
         <div class="rv-body"><div class="rv-pips" data-el="rvPips" aria-hidden="true"></div><div class="rv-answer" data-el="rvAnswer"></div><div class="rv-line" data-el="rvLine"></div><div class="rv-reached" data-el="rvReached" hidden><span class="rv-reached-label">Reached</span><div class="rv-reached-list" data-el="rvReachedList"></div></div><button type="button" class="ui-key ui-key--quiet rv-hide" data-el="rvHide" hidden aria-label="Hide the reveal to look around and collect props">hide ▾</button></div>
       </div>`;
@@ -77,6 +81,7 @@ export class Reveal {
   private readonly answer: HTMLElement;
   private readonly line: HTMLElement;
   private readonly pips: HTMLElement;
+  private readonly gauge: HTMLElement;
   private readonly reached: HTMLElement;
   private readonly reachedList: HTMLElement;
   private readonly hideBtn: HTMLElement;
@@ -116,6 +121,7 @@ export class Reveal {
     this.answer = q('rvAnswer');
     this.line = q('rvLine');
     this.pips = q('rvPips');
+    this.gauge = q('rvGauge');
     this.reached = q('rvReached');
     this.reachedList = q('rvReachedList');
     this.hideBtn = q('rvHide');
@@ -262,6 +268,7 @@ export class Reveal {
   private openFor(kind: TierId | 'timeout') {
     const el = this.el;
     this.renderPips(kind);
+    this.host.layerStack.landRarity();
     // The tier's name sits just above the cursor's bracket mark and the details just below it, so the mascot,
     // mid-reaction, is framed between them; sizes step down where they'd meet the header chips or the console.
     // The maths is pure and unit-tested (reveal-layout.ts).
@@ -359,6 +366,8 @@ export class Reveal {
   /** Fly any pending "Reached" badges from their reveal positions into the RHS stack in order. `direct`: join the stack without a flight (the last round, or the reveal folded away). */
   private launchReachedFlight(direct: boolean) {
     const items = this.pendingReached;
+    // The stack's tier list gives up its room as the reached layers fly in (760 ms each, 260 ms apart).
+    this.host.layerStack.closeRarity(direct || !items.length || reducedMotion() ? 260 : 760 + (items.length - 1) * 260);
     this.pendingReached = [];
     const demoDepth = this.demoReachedDepth;
     this.demoReachedDepth = undefined;
@@ -402,6 +411,18 @@ export class Reveal {
       wrap.hidden = true;
       return;
     }
+    if (look('rarity') === 'stack') {
+      // The RHS stack's tier list carries the rarity (LayerStack.showRarity).
+      wrap.hidden = true;
+      this.gauge.hidden = true;
+      return;
+    }
+    if (look('rarity') === 'gauge') {
+      wrap.hidden = true;
+      this.renderGauge(kind);
+      return;
+    }
+    this.gauge.hidden = true;
     const lit = PIPS_LIT[kind];
     wrap.hidden = false;
     // The tier's rarity icon sits left of the ladder: the hand-drawn 16 px cut, in scale with the pips (it doesn't animate).
@@ -414,6 +435,45 @@ export class Reveal {
       pip.className = i < lit ? 'rv-pip on' : 'rv-pip';
       wrap.append(pip);
     }
+  }
+
+  /**
+   * Draft (look `rarity: gauge`): a depth gauge at the screen's left edge, the RHS layer stack's mirror. The six
+   * scoring rungs run shallow (top) to deep (bottom), each its tier's icon; Works on my machine is a side notch beside
+   * Off-by-one, a sidestep worth the same frame. A bracket drops from above to the answer's rung, falling further the
+   * rarer it is, and that rung lights. The end words are placeholder copy: if kept, they move to writing/.
+   */
+  private renderGauge(kind: TierId) {
+    const g = this.gauge;
+    g.replaceChildren();
+    const rail = document.createElement('div');
+    rail.className = 'rg-rail';
+    const at = kind === 'womm' ? 0 : GAUGE_RUNGS.indexOf(kind);
+    enforce(at >= 0, `renderGauge: tier '${kind}' has no rung`);
+    const notch = (id: TierId, i: number, side: boolean) => {
+      const n = document.createElement('div');
+      n.className = `rg-notch${side ? ' side' : ''}${id === kind ? ' hit' : ''}`;
+      n.style.setProperty('--i', String(i));
+      n.dataset.tier = id;
+      n.append(tierIconSmall(id, 2));
+      rail.append(n);
+    };
+    GAUGE_RUNGS.forEach((id, i) => notch(id, i, false));
+    notch('womm', 0, true);
+    const mark = document.createElement('i');
+    mark.className = `rg-mark${kind === 'womm' ? ' side' : ''}`;
+    mark.style.setProperty('--to', String(at));
+    g.style.setProperty('--to-ms', `${at * 110}ms`);
+    rail.append(mark);
+    const end = (txt: string, cls: string) => {
+      const e = document.createElement('span');
+      e.className = `rg-end ${cls}`;
+      e.textContent = txt;
+      return e;
+    };
+    g.append(end('common', 'top'), rail, end('rare', 'bottom'));
+    g.dataset.tier = kind;
+    g.hidden = false;
   }
 
   /**

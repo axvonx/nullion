@@ -1244,6 +1244,97 @@ html.kb-open .still .console.low { animation: none; }
 .reveal[data-tier='heisenbug'] .rv-pip.on { background: var(--t-heisenbug); }
 .reveal[data-tier='bitflip'] .rv-pip.on { background: var(--t-bitflip); box-shadow: 0 0 4px rgba(255, 226, 90, 0.6); }
 .rv-pips.is-womm .rv-pip:nth-child(2) { background: rgba(255, 159, 67, 0.22); transform: translateY(-1px); }
+/*
+ * Draft (look `rarity: gauge`): the depth gauge at the screen's left edge, mirroring the RHS layer stack. Rungs run
+ * shallow to deep, 40 px apart; the bracket drops to the answer's rung (further and longer the rarer), then it lights.
+ */
+.rv-gauge {
+  position: absolute;
+  left: calc(20px + env(safe-area-inset-left));
+  top: 50%;
+  translate: 0 -50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px 10px 14px;
+  /* Its own panel, like the RHS stack's badges: it sits outside the vignette's dark core, over the busy world. */
+  background: rgba(16, 14, 24, 0.94);
+  border: 1px solid #000;
+  box-shadow: inset 0 0 0 1px rgba(235, 230, 214, 0.18), 2px 2px 0 rgba(0, 0, 0, 0.55);
+  --rung: 40px;
+  --drop: calc(380ms + var(--to-ms, 0ms));
+}
+.rv-gauge[hidden] { display: none; }
+.rg-end { font-family: var(--display); font-size: 10px; letter-spacing: 1px; color: rgba(235, 230, 214, 0.7); padding-left: 2px; }
+.rg-rail { position: relative; width: 84px; height: calc(var(--rung) * 6); }
+/* The rail itself: a dotted line the rungs hang on. */
+.rg-rail::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: repeating-linear-gradient(rgba(235, 230, 214, 0.28) 0 2px, transparent 2px 6px);
+}
+.rg-notch {
+  position: absolute;
+  left: 0;
+  top: calc(var(--i) * var(--rung) + 4px);
+  width: 32px;
+  height: 32px;
+  opacity: 0.6;
+  filter: grayscale(1) brightness(1.15);
+}
+.rg-notch.side { left: 40px; }
+.rg-notch img { display: block; width: 32px; height: 32px; image-rendering: pixelated; }
+.rg-notch.hit { animation: rg-light 1ms linear var(--drop) both; }
+@keyframes rg-light { to { opacity: 1; filter: none; } }
+/* The bracket: corner ticks like the cursor's, in the answer's tier colour. */
+.rg-mark {
+  position: absolute;
+  left: -4px;
+  top: calc(var(--to) * var(--rung));
+  width: 40px;
+  height: 40px;
+  --c: var(--ink);
+  background:
+    linear-gradient(var(--c) 0 0) 0 0 / 10px 3px, linear-gradient(var(--c) 0 0) 0 0 / 3px 10px,
+    linear-gradient(var(--c) 0 0) 100% 0 / 10px 3px, linear-gradient(var(--c) 0 0) 100% 0 / 3px 10px,
+    linear-gradient(var(--c) 0 0) 0 100% / 10px 3px, linear-gradient(var(--c) 0 0) 0 100% / 3px 10px,
+    linear-gradient(var(--c) 0 0) 100% 100% / 10px 3px, linear-gradient(var(--c) 0 0) 100% 100% / 3px 10px;
+  background-repeat: no-repeat;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.9));
+  animation: rg-drop var(--drop) cubic-bezier(0.55, 0, 0.75, 0.4) both;
+}
+.rg-mark.side { left: 36px; }
+@keyframes rg-drop {
+  0% { top: calc(var(--rung) * -1.2); opacity: 0; }
+  12% { opacity: 1; }
+  88% { top: calc(var(--to) * var(--rung) + 4px); }
+  100% { top: calc(var(--to) * var(--rung)); }
+}
+.rv-gauge[data-tier='off-by-one'] .rg-mark { --c: var(--t-offbyone); }
+.rv-gauge[data-tier='womm'] .rg-mark { --c: var(--t-womm); }
+.rv-gauge[data-tier='npe'] .rg-mark { --c: var(--t-npe); }
+.rv-gauge[data-tier='leak'] .rg-mark { --c: var(--t-leak); }
+.rv-gauge[data-tier='race'] .rg-mark { --c: var(--t-race); }
+.rv-gauge[data-tier='heisenbug'] .rg-mark { --c: var(--t-heisenbug); }
+.rv-gauge[data-tier='bitflip'] .rg-mark { --c: var(--t-bitflip); }
+.rv-gauge[data-tier='bitflip'] .rg-notch.hit img { filter: drop-shadow(0 0 4px rgba(255, 226, 90, 0.7)); }
+.still .rg-mark, .still .rg-notch.hit { animation-duration: 1ms; animation-delay: 0ms; }
+.reveal.stowed .rv-gauge { opacity: 0; transition: opacity 180ms steps(4, end); }
+.reveal.in .rv-gauge .rg-end, .reveal.in .rg-rail::before { animation: fade-in 260ms linear; }
+@media (max-width: 720px) {
+  .rv-gauge { left: calc(8px + env(safe-area-inset-left)); --rung: 30px; gap: 6px; }
+  .rg-notch, .rg-notch img { width: 24px; height: 24px; }
+  .rg-rail { width: 60px; }
+  .rg-rail::before { left: 11px; }
+  .rg-notch.side { left: 30px; }
+  .rg-mark { width: 32px; height: 32px; }
+  .rg-mark.side { left: 26px; }
+}
 /* Sizes and line heights match src/ui/reveal-layout.ts, which places these boxes. */
 .rv-answer { font-size: var(--answer-px); line-height: 1.15; color: var(--ink); overflow-wrap: anywhere; }
 .rv-answer:empty { display: none; }
@@ -1875,6 +1966,106 @@ html.kb-open .still .console.low { animation: none; }
   gap: 2px;
 }
 
+/*
+ * The tier gauge (look `rarity: stack`, the default): the tiers, icon and name, under the stack's blocks (LayerStack.showRarity).
+ * It opens when an answer is accepted; a box with the cursor's corners follows the dive down the rows, its corners
+ * easing into the colour of the row it is over, and the tier lights as the reveal pops. On Unwind it shuts as the
+ * reached layers fly in (--lr-shut-ms) and stays shut until the next answer.
+ */
+@property --lrc { syntax: '<color>'; inherits: false; initial-value: #c9c4b4; }
+.ls-rarity {
+  display: grid;
+  grid-template-rows: 0fr;
+  margin-top: 0;
+  /* Opening and closing share one smooth curve; closing runs as long as the reached layers take to fly in. */
+  transition: grid-template-rows var(--lr-shut-ms, 260ms) cubic-bezier(0.4, 0, 0.2, 1), margin-top var(--lr-shut-ms, 260ms) cubic-bezier(0.4, 0, 0.2, 1);
+}
+.ls-rarity.open { grid-template-rows: 1fr; margin-top: 2px; transition-duration: 260ms; }
+.lr-clip { overflow: hidden; min-height: 0; }
+.lr-list {
+  position: relative;
+  padding: 4px 0;
+  background: rgba(14, 12, 20, 0.92);
+  border: 1px solid #000;
+  box-shadow: inset 0 0 0 1px rgba(235, 230, 214, 0.14), 2px 2px 0 rgba(0, 0, 0, 0.45);
+  text-shadow: none;
+}
+/* The rail the rungs hang on, through the icons' centres. */
+.lr-list::before {
+  content: '';
+  position: absolute;
+  left: 25px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: repeating-linear-gradient(rgba(235, 230, 214, 0.22) 0 2px, transparent 2px 6px);
+}
+.lr-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 2px 8px 2px 10px;
+}
+.lr-icon {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  image-rendering: pixelated;
+  opacity: 0.5;
+  filter: grayscale(1);
+  transition: opacity 120ms linear, filter 120ms linear;
+}
+.lr-name {
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 0.95;
+  color: color-mix(in srgb, var(--tc) 30%, #4a4458);
+  transition: color 120ms linear;
+}
+.lr-row.passed .lr-icon { opacity: 0.75; filter: grayscale(0.6); }
+.lr-row.passed .lr-name { color: color-mix(in srgb, var(--tc) 55%, #4a4458); }
+.lr-row.lit .lr-icon { opacity: 1; filter: none; }
+.lr-row.lit .lr-name { color: var(--tc); text-shadow: 0 0 6px color-mix(in srgb, var(--tc) 50%, transparent); }
+.lr-row[data-tier='bitflip'].lit .lr-icon { filter: drop-shadow(0 0 4px rgba(255, 226, 90, 0.7)); }
+.lr-row[data-tier='off-by-one'], .lr-box[data-tier='off-by-one'] { --tc: var(--t-offbyone); }
+.lr-row[data-tier='womm'], .lr-box[data-tier='womm'] { --tc: var(--t-womm); }
+.lr-row[data-tier='npe'], .lr-box[data-tier='npe'] { --tc: var(--t-npe); }
+.lr-row[data-tier='leak'], .lr-box[data-tier='leak'] { --tc: var(--t-leak); }
+.lr-row[data-tier='race'], .lr-box[data-tier='race'] { --tc: var(--t-race); }
+.lr-row[data-tier='heisenbug'], .lr-box[data-tier='heisenbug'] { --tc: var(--t-heisenbug); }
+.lr-row[data-tier='bitflip'], .lr-box[data-tier='bitflip'] { --tc: var(--t-bitflip); }
+.lr-box {
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  top: 0;
+  pointer-events: none;
+  --k: 8px;
+  --lrc: var(--tc);
+  background:
+    linear-gradient(var(--lrc) 0 0) 0 0 / var(--k) 3px, linear-gradient(var(--lrc) 0 0) 0 0 / 3px var(--k),
+    linear-gradient(var(--lrc) 0 0) 100% 0 / var(--k) 3px, linear-gradient(var(--lrc) 0 0) 100% 0 / 3px var(--k),
+    linear-gradient(var(--lrc) 0 0) 0 100% / var(--k) 3px, linear-gradient(var(--lrc) 0 0) 0 100% / 3px var(--k),
+    linear-gradient(var(--lrc) 0 0) 100% 100% / var(--k) 3px, linear-gradient(var(--lrc) 0 0) 100% 100% / 3px var(--k);
+  background-repeat: no-repeat;
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.9));
+  transition: --lrc 200ms linear;
+}
+.lr-box.landed::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  animation: lr-land 260ms steps(4, end) both;
+}
+@keyframes lr-land {
+  0% { transform: scale(1.1, 1.35); opacity: 1; }
+  100% { transform: none; opacity: 0; }
+}
+.still .ls-rarity { transition: none; }
+.still .lr-box.landed::after { animation: none; display: none; }
 .ls-depth {
   margin-top: 5px;
   text-align: center;

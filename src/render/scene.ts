@@ -1079,8 +1079,13 @@ export class Scene {
     const pop = { text: `+${frames} frame${frames === 1 ? '' : 's'}`, tier };
     const now = performance.now();
     if (react) this.react(tier);
-    this.startDive({ from: this.depth, to, start: now + (react ? diveLeadMs(tier) : 0), dur: diveMs(frames), react: react ? tier : undefined, pop, onLand });
+    const from = this.depth;
+    this.startDive({ from, to, start: now + (react ? diveLeadMs(tier) : 0), dur: diveMs(frames), react: react ? tier : undefined, pop, onLand });
+    this.onDive?.(tier, from, to);
   }
+
+  /** Told of every accepted answer's dive: its tier and the depths it runs between (the HUD's tier list follows it). */
+  onDive: ((tier: TierId, from: number, to: number) => void) | undefined;
 
   /**
    * The end-of-day replay: from the top, a fast dive through each stop, each popping its label as the cursor

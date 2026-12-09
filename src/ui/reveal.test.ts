@@ -3,6 +3,7 @@ import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from 'vite
 import type { Scene } from '../render/scene';
 import type { LayerStack } from './layer-stack';
 import { REVEAL_HTML, Reveal, TIER_QUIPS } from './reveal';
+import { looks } from '../looks';
 
 /** The reveal controller on its own: a stand-in scene, no game, the console's two buttons stubbed in. */
 
@@ -41,7 +42,7 @@ function setup() {
   const reveal = new Reveal(root, {
     scene: () => scene as unknown as Scene,
     game: () => undefined,
-    layerStack: {} as LayerStack,
+    layerStack: { landRarity() {}, closeRarity() {} } as unknown as LayerStack,
     isDemo: () => false,
     isScrollMode: () => false,
     clock: () => now,
@@ -58,7 +59,7 @@ afterEach(() => {
 });
 
 describe('Reveal', () => {
-  it('opens on a tier: name, answer, pips, vignette and hold, and the console becomes Unwind further', () => {
+  it('opens on a tier: name, answer, vignette and hold, and the console becomes Unwind further', () => {
     const t = setup();
     t.reveal.showTier('bitflip', 'Mercator', 13);
     expect(t.reveal.isOpen).toBe(true);
@@ -67,7 +68,8 @@ describe('Reveal', () => {
     expect(t.q('.rv-name').textContent).toBe('Bit Flip');
     expect(t.q('.rv-answer').textContent).toBe('Mercator+13 stack frames');
     expect(t.q('.rv-answer .sq-sep')).not.toBeNull();
-    expect(t.q('.rv-pips').querySelectorAll('.rv-pip.on')).toHaveLength(7);
+    // The rarity is the RHS stack's tier gauge (LayerStack.showRarity), so the reveal shows no pips of its own.
+    expect(t.q('.rv-pips').hidden).toBe(true);
     expect(t.root.classList.contains('unwinding')).toBe(true);
     expect(t.scene.vignette.at(-1)).toBe(true);
     expect(t.scene.holds.at(-1)?.on).toBe(true);
@@ -92,11 +94,23 @@ describe('Reveal', () => {
     expect(css.indexOf('.rv-hide[hidden]')).toBeGreaterThan(css.indexOf('.ui-key[hidden]'));
   });
 
-  it('lights one pip, in the odd colour, for Works on my machine, and rotates its quips', () => {
+  it('under the old pips look, lights all 7 for Bit Flip and one, in the odd colour, for Works on my machine', () => {
+    looks.set({ rarity: 'pips' });
+    try {
+      const t = setup();
+      t.reveal.showTier('bitflip', 'Mercator', 13);
+      expect(t.q('.rv-pips').querySelectorAll('.rv-pip.on')).toHaveLength(7);
+      t.reveal.showTier('womm', 'x', 1);
+      expect(t.q('.rv-pips').querySelectorAll('.rv-pip.on')).toHaveLength(1);
+      expect(t.q('.rv-pips').classList.contains('is-womm')).toBe(true);
+    } finally {
+      looks.set({ rarity: 'stack' });
+    }
+  });
+
+  it('rotates the quips for Works on my machine, and a note replaces them', () => {
     const t = setup();
     t.reveal.showTier('womm', 'x', 1);
-    expect(t.q('.rv-pips').querySelectorAll('.rv-pip.on')).toHaveLength(1);
-    expect(t.q('.rv-pips').classList.contains('is-womm')).toBe(true);
     const first = t.q('.rv-line').textContent;
     expect(TIER_QUIPS.womm).toContain(first);
     t.reveal.showTier('womm', 'x', 1);

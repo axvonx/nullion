@@ -3,6 +3,10 @@ import { layerIndexAt, layersFor } from '../core/modes';
 import { LAYER_ART } from '../layers';
 import { GLYPH_H, GLYPH_W, SPACE_W, WATERMARK_GLYPHS, lineWidth } from '../render/v4/watermark';
 import { toCss } from './ui-scale';
+import { enforce } from '../core/enforce';
+import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
+import { look, reducedMotion } from '../looks';
+import { tierIcon } from './tier-icons';
 
 /**
  * RHS top-down application stack indicator.
@@ -464,6 +468,14 @@ export class LayerStack {
   private tipTimer = 0;
   private onCrunch: ((id: LayerId) => void) | undefined;
   private blurbs: Partial<Record<LayerId, string>>;
+  /**
+   * The tier gauge (the reveal's rarity, look `rarity: stack`): the tiers, icon and name, in a region under the
+   * stack's blocks. It opens when an answer is accepted; a box with the cursor's corners follows the dive down the
+   * rows and the answer's tier lights as the reveal pops. On Unwind it shuts as the reached layers fly in.
+   */
+  private readonly rarityEl: HTMLElement;
+  /** The dive the box is following, from the answer until Unwind. */
+  private rarityDive: { tier: TierId; from: number; to: number; row: number } | undefined;
 
   constructor(onCrunch?: (id: LayerId) => void, blurbs: Partial<Record<LayerId, string>> = {}) {
     this.onCrunch = onCrunch;
@@ -476,8 +488,12 @@ export class LayerStack {
     const depth = document.createElement('div');
     depth.className = 'ls-depth';
     depth.dataset.el = 'depth';
-    nav.append(ol, depth);
+    const rarity = document.createElement('div');
+    rarity.className = 'ls-rarity';
+    rarity.setAttribute('aria-hidden', 'true');
+    nav.append(ol, rarity, depth);
     this.el = nav;
+    this.rarityEl = rarity;
     this.depthEl = depth;
     this.list = ol;
 
@@ -508,6 +524,7 @@ export class LayerStack {
       this.mode = mode;
       this.currentIdx = -1;
       this.list.replaceChildren();
+      this.closeRarity();
     }
     if (idx === this.currentIdx) return;
 
@@ -517,6 +534,7 @@ export class LayerStack {
     if (idx < prev) {
       // Scrolled back up or reset: trim excess blocks cleanly.
       this.clearTimers();
+      if (idx === 0) this.closeRarity();
       while (this.list.children.length > idx + 1) {
         this.list.lastElementChild?.remove();
       }
@@ -729,6 +747,103 @@ export class LayerStack {
       if (opts.showTip && this.blurbs[layer.id]) this.scheduleAutoTip(block, TIP_SHOW_DELAY_MS);
     }, delayMs + flightMs);
     this.timers.push(tLand);
+  }
+
+  /**
+   * An answer was accepted and its dive is starting: open the tier list and follow the dive from `from` to `to`
+   * (tickRarity moves the box with the cursor, frame by frame). Only under the look `rarity: stack` (the default).
+   */
+  showRarity(tier: TierId, from: number, to: number) {
+    if (look('rarity') !== 'stack') return;
+    const el = this.rarityEl;
+    if (!el.firstChild) this.buildRarity();
+    this.rarityDive = { tier, from, to, row: TIER_IDS.indexOf(tier) };
+    for (const r of this.rarityRows()) r.classList.remove('lit', 'passed');
+    this.rarityBox().classList.remove('landed');
+    el.style.removeProperty('--lr-shut-ms');
+    el.classList.add('open');
+    this.placeRarity(0);
+    if (reducedMotion()) this.landRarity();
+  }
+
+  /** Each frame: put the box where the cursor is in its dive (the same eased progress, overshoot and all). */
+  tickRarity(depthShown: number) {
+    const d = this.rarityDive;
+    if (!d || this.rarityEl.querySelector('.lr-box.landed')) return;
+    const span = d.to - d.from;
+    const p = span > 0 ? (depthShown - d.from) / span : 1;
+    this.placeRarity(Math.max(0, Math.min(TIER_IDS.length - 1, p * d.row)));
+  }
+
+  /** The reveal is opening: the box sits on its tier and the tier lights. */
+  landRarity() {
+    const d = this.rarityDive;
+    if (!d) return;
+    this.placeRarity(d.row);
+    this.rarityRows()[d.row]!.classList.add('lit');
+    this.rarityBox().classList.add('landed');
+  }
+
+  /**
+   * Unwind: the list shuts, over `ms` (as long as the reached layers take to fly in, so it gives up its room as
+   * they arrive), and stays shut until the next answer.
+   */
+  closeRarity(ms = 260) {
+    this.rarityDive = undefined;
+    this.rarityEl.style.setProperty('--lr-shut-ms', `${ms}ms`);
+    this.rarityEl.classList.remove('open');
+  }
+
+  /** The tier rows and the box, built the first time the list opens (only the draft look shows it). */
+  private buildRarity() {
+    const rarity = this.rarityEl;
+    const list = document.createElement('div');
+    list.className = 'lr-list';
+    for (const id of TIER_IDS) {
+      const row = document.createElement('div');
+      row.className = 'lr-row';
+      row.dataset.tier = id;
+      const icon = tierIcon(id);
+      icon.classList.add('lr-icon');
+      const name = document.createElement('span');
+      name.className = 'lr-name';
+      name.textContent = TIERS[id].name;
+      row.append(icon, name);
+      list.append(row);
+    }
+    const box = document.createElement('i');
+    box.className = 'lr-box';
+    list.append(box);
+    const clip = document.createElement('div');
+    clip.className = 'lr-clip';
+    clip.append(list);
+    rarity.append(clip);
+  }
+
+  private rarityRows(): HTMLElement[] {
+    const rows = [...this.rarityEl.querySelectorAll<HTMLElement>('.lr-row')];
+    enforce(rows.length === TIER_IDS.length, 'tier list: a row is missing');
+    return rows;
+  }
+
+  private rarityBox(): HTMLElement {
+    const box = this.rarityEl.querySelector<HTMLElement>('.lr-box');
+    enforce(box, 'tier list: the box is missing');
+    return box;
+  }
+
+  /** The box at `pos` rows down (fractional between rows), its corners in the colour of the row it is mostly over. */
+  private placeRarity(pos: number) {
+    const rows = this.rarityRows();
+    const box = this.rarityBox();
+    const i = Math.floor(pos);
+    const f = pos - i;
+    const a = rows[i]!;
+    const b = rows[Math.min(rows.length - 1, i + 1)]!;
+    box.style.transform = `translateY(${a.offsetTop + (b.offsetTop - a.offsetTop) * f}px)`;
+    box.style.height = `${a.offsetHeight}px`;
+    box.dataset.tier = (f < 0.5 ? a : b).dataset.tier;
+    rows.forEach((r, k) => r.classList.toggle('passed', k <= pos + 0.5));
   }
 
   /** Cancel any in-flight badges and snap the stack cleanly to `depth`. */

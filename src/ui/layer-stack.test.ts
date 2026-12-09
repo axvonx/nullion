@@ -163,3 +163,44 @@ describe('LayerStack', () => {
     }
   });
 });
+
+describe('LayerStack tier gauge (the reveal rarity)', () => {
+  // happy-dom has no canvas: the tier icons draw on one.
+  const ctx = new Proxy({}, { get: () => () => undefined, set: () => true });
+  HTMLCanvasElement.prototype.getContext = (() => ctx) as never;
+  HTMLCanvasElement.prototype.toDataURL = () => 'data:,';
+
+  it('stays shut until an answer, follows the dive down the tiers, lights on landing and shuts on unwind', () => {
+    const stack = new LayerStack();
+    stack.sync(0, 'daily', { animate: false, reduced: false });
+    const el = stack.el.querySelector<HTMLElement>('.ls-rarity')!;
+    expect(el.classList.contains('open')).toBe(false);
+    expect(el.querySelectorAll('.lr-row')).toHaveLength(0);
+
+    // Race condition, from depth 0 to 5: row 4 of 7.
+    stack.showRarity('race', 0, 5);
+    expect(el.classList.contains('open')).toBe(true);
+    const rows = [...el.querySelectorAll<HTMLElement>('.lr-row')];
+    expect(rows.map((r) => r.dataset.tier)).toEqual(['off-by-one', 'womm', 'npe', 'leak', 'race', 'heisenbug', 'bitflip']);
+    expect(rows.every((r) => r.querySelector('img.lr-icon'))).toBe(true);
+    const box = el.querySelector<HTMLElement>('.lr-box')!;
+    expect(box.dataset.tier).toBe('off-by-one');
+    // Half way down the dive the box is half way to its row.
+    stack.tickRarity(2.5);
+    expect(box.dataset.tier).toBe('npe');
+    stack.tickRarity(5);
+    expect(box.dataset.tier).toBe('race');
+    expect(rows[4]!.classList.contains('lit')).toBe(false);
+
+    stack.landRarity();
+    expect(rows[4]!.classList.contains('lit')).toBe(true);
+    expect(rows.filter((r) => r.classList.contains('lit'))).toHaveLength(1);
+
+    stack.closeRarity(1020);
+    expect(el.classList.contains('open')).toBe(false);
+    expect(el.style.getPropertyValue('--lr-shut-ms')).toBe('1020ms');
+    // Shut, it no longer follows anything.
+    stack.tickRarity(0);
+    expect(box.dataset.tier).toBe('race');
+  });
+});
