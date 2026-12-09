@@ -204,6 +204,11 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 
 ## 2. Smaller decisions
 
+- **Five short forms for confirmed lines (2026-12-09):** the short-forms pass (`scripts/bank/short-forms.py`) added
+  714 one-word aliases to (auto) lines; it never edits a confirmed line, so these five wait for you. Sonnet said yes
+  to each: SE/30 → Macintosh SE/30, Genaille → Genaille–Lucas rulers, tanh–sinh → tanh–sinh quadrature, WELL → The
+  WELL, Susning → Susning.nu. Add the ones you agree with by hand; the reasons are in `design/aliases/short-forms.md`.
+
 - **Live answer judging (2026-12-05), four proposals left open:** the design is decided
   (`docs/research/live-answer-judging.md`). Still yours to start, each on its own yes: (a) the matcher fixes. Today
   316 of 1,321 first names land on a real answer somewhere by typo correction, 70% of them at Race condition or
