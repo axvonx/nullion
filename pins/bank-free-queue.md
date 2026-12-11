@@ -41,4 +41,8 @@ modifying the bank. In order:
    answers); the subtitle ships when the subtitles sheet takes the cards' lines. Items 3 and 6 are card Rulings too
    (2026-12-09); their prompt reword and the Intel 5810 still wait.
 
+9. **`xr-headset`: add OQPNVG** (owner, 2026-12-11: "yes"; Palmer Luckey's 2022 NerveGear tribute, a Quest Pro
+   with explosive charges, press-only). The card ruling is written (2026-12-11). Through bankedit, at the tier the
+   owner picks (`REVIEW.md`, Smaller decisions: Works on my machine or Bit Flip in place of Sega VR) (#8).
+
 `proof-system` needs no item: its reword is `REVIEW-prompts.md` item 5, waiting for the owner's tick.

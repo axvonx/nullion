@@ -44,6 +44,7 @@ A head-worn display device that provides virtual, augmented or mixed reality, so
 
 ## Rulings
 - 2026-12-09 · Oculus is a brand, not one answer: out until the redirect exists · by: align · owner may veto
+- 2026-12-11 · one-off builds and art pieces documented only in press count as devices ("prototype and unreleased devices documented in papers or press"), so Palmer Luckey's OQPNVG is in · by: owner (pin bank-free-queue item 9, GitHub #8)
 
 ## Levels
 - Oculus: brand → redirect (not built yet; no guess spent)

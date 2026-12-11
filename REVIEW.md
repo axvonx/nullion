@@ -218,6 +218,11 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 
 ## 2. Smaller decisions
 
+- **OQPNVG's tier in "Name a VR or AR headset" (2026-12-11, GitHub #8):** you ruled it in (press-only one-offs
+  count). Pick its tier: Works on my machine (the joke pick a player types to be cute) or Bit Flip in place of Sega
+  VR (storied: Palmer Luckey's NerveGear tribute, a Quest Pro with explosive charges). It enters with pin
+  bank-free-queue item 9.
+
 - **Five short forms for confirmed lines (2026-12-09):** the short-forms pass (`scripts/bank/short-forms.py`) added
   714 one-word aliases to (auto) lines; it never edits a confirmed line, so these five wait for you. Sonnet said yes
   to each: SE/30 → Macintosh SE/30, Genaille → Genaille–Lucas rulers, tanh–sinh → tanh–sinh quadrature, WELL → The
