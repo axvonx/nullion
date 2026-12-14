@@ -66,7 +66,7 @@ id: ode-solver · domain: data-graphics-algorithms · status: approved
 - ode113 | MATLABDiffEq.ode113 (auto)
 - ode78 | ODE.ode78 (auto)
 - BS3 | OrdinaryDiffEqLowOrderRK.BS3 (auto)
-- Newmark-beta | OrdinaryDiffEqNewmark | Newmark-beta method (auto)
+- Newmark-beta | OrdinaryDiffEqNewmark | Newmark-beta method | Newmark (auto)
 - Nordsieck | OrdinaryDiffEqNordsieck (auto)
 - SDIRK | OrdinaryDiffEqSDIRK | SDIRK methods (auto)
 - SSPRK | OrdinaryDiffEqSSPRK (auto)
