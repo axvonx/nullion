@@ -3227,6 +3227,41 @@ class AlignForms(unittest.TestCase):
 SF = load("short_forms", "scripts/bank/short-forms.py")
 
 
+class ReportsKeepOtherCategories(unittest.TestCase):
+    """2026-12-14: a one-category short-forms run rewrote design/aliases/short-forms.md (2,555 lines of the full run
+    gone), and a one-category samename --apply rewrote design/merge/applied.md (188 lines of earlier merges gone)."""
+    OLD = ("# Short forms (scripts/bank/short-forms.py)\n\n> a note\n\nold totals\n\n| category | x |\n\n"
+           "## alpha\n\n- **added** A → Alpha one\n- dropped B → Beta: why\n\n## beta\n\n- guard: no, C → Ceta: why\n")
+
+    def test_a_run_replaces_only_its_own_categories(self):
+        md = SF.report(self.OLD, {"beta": ["- dropped D → Delta: why"]}, "Last run: beta", [])
+        self.assertIn("## alpha\n\n- **added** A → Alpha one\n- dropped B → Beta: why", md)
+        self.assertIn("## beta\n\n- dropped D → Delta: why", md)
+        self.assertNotIn("C → Ceta", md)
+        self.assertIn("| alpha | 1 | 0 | 0 | 1 |", md)
+        self.assertIn("| beta | 0 | 0 | 0 | 1 |", md)
+        self.assertIn("> a note", md)
+        self.assertIn("All categories: 1 applied to (auto) lines, 0 proposed for confirmed lines (add by hand if right), "
+                      "0 rejected by the Sonnet guard, 2 dropped", md)
+
+    def test_a_category_with_nothing_left_to_say_leaves(self):
+        md = SF.report(self.OLD, {"beta": []}, "Last run: beta", [])
+        self.assertNotIn("## beta", md)
+        self.assertIn("## alpha", md)
+
+    def test_samename_apply_appends_to_the_log(self):
+        sn = load("samename_log", "scripts/bank/samename.py")
+        with tempfile.TemporaryDirectory() as td:
+            f = pathlib.Path(td) / "applied.md"
+            sn.append_applied(f, ["## a (2026-01-01)", "", "- merged X ← Y", ""])
+            sn.append_applied(f, ["## b (2026-01-02)", "", "- merged P ← Q", ""])
+            text = f.read_text()
+        self.assertTrue(text.startswith("# Same-answer fixes applied"))
+        self.assertIn("- merged X ← Y", text)
+        self.assertIn("- merged P ← Q", text)
+        self.assertLess(text.index("X ← Y"), text.index("P ← Q"))
+
+
 class ShortFormChecks(unittest.TestCase):
     """short-forms.py: a short form must name one answer only, or a guess would score the wrong one."""
     TEXT = """# Name an ODE solver
@@ -3248,6 +3283,9 @@ id: ode · domain: test · status: approved
 - Quokkas (auto)
 - Microsoft WebMatrix (auto)
 - Watara Bezier (auto)
+- Tomy Tutor (auto)
+- Mealy machine (auto)
+- 3Dlabs GLINT (auto)
 
 ## Bit Flip
 - Flip
@@ -3257,10 +3295,10 @@ id: ode · domain: test · status: approved
 - Zebras (suggested: race)
 """
 
-    def drop(self, alias: str, name: str, by: dict | None = None) -> str | None:
+    def drop(self, alias: str, name: str, by: dict | None = None, prompt: str = "Name an ODE solver") -> str | None:
         b = BE.Bank(pathlib.Path("ode.md"), self.TEXT)
         by = by or {MS.norm(alias): {name}}
-        return SF.mechanical(alias, name, b, "Name an ODE solver", by, {"graham", "cannon", "quick"})
+        return SF.mechanical(alias, name, b, prompt, by, {"graham", "cannon", "quick", "tutor", "mealy", "glint", "moler"})
 
     def test_another_answers_key_is_dropped(self):
         self.assertIn("another answer's key", self.drop("Rosenbrock", "Exponential Rosenbrock methods"))
@@ -3322,6 +3360,26 @@ id: ode · domain: test · status: approved
 
     def test_a_proper_noun_that_is_also_a_dictionary_word_goes_on(self):
         self.assertIsNone(self.drop("Graham", "Graham scan"))
+
+    def test_a_title_case_dictionary_word_ending_a_product_name_is_dropped(self):
+        # Owner, 2026-12-14: the guard had passed Tutor (Tomy Tutor), Trial (Twisted Trial), Stretch (IBM Stretch).
+        self.assertEqual(self.drop("Tutor", "Tomy Tutor"),
+                         "a dictionary word ending a product name (it reads as the plain word)")
+
+    def test_a_dictionary_word_leading_its_name_goes_on(self):
+        self.assertIsNone(self.drop("Mealy", "Mealy machine"))
+
+    def test_an_all_capitals_dictionary_word_ending_a_name_goes_on(self):
+        self.assertIsNone(self.drop("GLINT", "3Dlabs GLINT"))
+
+    def test_a_surname_in_a_people_category_goes_on(self):
+        text = "# Name a programming language designer\nid: d · domain: test · status: approved\n> Anyone.\n\n" \
+               "## Off-by-one\n- Cleve Moler (auto)\n\n## Bit Flip\n- Flip\n"
+        b = BE.Bank(pathlib.Path("d.md"), text)
+        self.assertIsNone(SF.mechanical("Moler", "Cleve Moler", b, "Name a programming language designer",
+                                        {"moler": {"Cleve Moler"}}, {"moler"}))
+        self.assertIsNotNone(SF.mechanical("Moler", "Cleve Moler", b, "Name a programming language",
+                                           {"moler": {"Cleve Moler"}}, {"moler"}))
 
     def test_a_dictionary_word_lowercase_in_the_name_is_dropped(self):
         self.assertEqual(self.drop("quick", "quick sort engine"), "a common English word")

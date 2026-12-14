@@ -461,6 +461,14 @@ def approved_ids() -> list[str]:
     return [cid for cid, p in BE.bank_files().items() if BE.Bank(p).status == "approved"]
 
 
+def append_applied(path: pathlib.Path, sections: list[str]) -> None:
+    """applied.md is the log of every fix applied: a run adds its dated sections under the earlier ones. Before
+    2026-12-14 each --apply rewrote the file, and a one-category run erased 188 lines of earlier merges."""
+    head = ["# Same-answer fixes applied", "", "(auto) lines only. Lines marked for the owner are confirmed lines or picks.", ""]
+    old = path.read_text().rstrip("\n").split("\n") + [""] if path.exists() else head
+    path.write_text("\n".join(old + sections).rstrip("\n") + "\n")
+
+
 def main() -> int:
     """--audit scores and reports; --vet adds Haiku's verdicts on the uncertain band; --apply fixes (auto) lines from a
     vetted audit (design/merge/audit-<id>.json) and lists what needs the owner in design/merge/applied.md."""
@@ -484,17 +492,17 @@ def main() -> int:
         write_audit([r], summary_too=False)  # per category as it goes: a long run keeps what it paid for
     write_audit(recs, summary_too=set(ids) == set(approved_ids()))
     if "--apply" in flags:
-        md = ["# Same-answer fixes applied", "", "(auto) lines only. Lines marked for the owner are confirmed lines or picks.", ""]
+        md = []
         for r in recs:
             if any("vetted" not in d for d in r["dups"]):
                 raise SystemExit(f"{r['cid']}: the audit is not vetted (run --vet first): unvetted pairs never merge")
             done = apply_audit(r)
-            md += [f"## {r['cid']}", ""] + [f"- merged {m}" for m in done["merged"]]
+            md += [f"## {r['cid']} ({time.strftime('%Y-%m-%d')})", ""] + [f"- merged {m}" for m in done["merged"]]
             md += [f"- dropped from {k}: {', '.join(v)}" for k, v in done["dropped"].items()]
             md += [f"- OWNER: {o}" for o in done["owner"]] + [""]
             print(f"{r['cid']}: {len(done['merged'])} merges, {sum(map(len, done['dropped'].values()))} aliases dropped, "
                   f"{len(done['owner'])} for the owner", flush=True)
-        (OUT / "applied.md").write_text("\n".join(md) + "\n")
+        append_applied(OUT / "applied.md", md)
         BE.reindex()  # the index counts answers per tier: a merge changes them
     return 0
 
