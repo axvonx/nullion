@@ -18,7 +18,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Isabelle/HOL | Isabelle | HOL (auto)
 - Cubical type theory (auto)
 - Principia Mathematica (auto)
-- Homotopy type theory (auto)
+- Homotopy type theory | HoTT (auto)
 - ACL2 (auto)
 - Prototype Verification System (PVS) | Prototype Verification System (auto)
 

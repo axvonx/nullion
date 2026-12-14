@@ -119,6 +119,26 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
 
 ## 0. Open decisions from the bank work
 
+- **Aliases for confirmed lines (2026-12-14): add the ones you agree with by hand.** The alias pass over the approved
+  categories proposed 66 aliases for confirmed lines; scripts may only propose there. The game's matcher and the
+  Sonnet guard (Wikipedia evidence) kept 26: Mac XL → Macintosh XL (apple-macintosh-model); Mozilla Tinderbox →
+  Tinderbox (ci-service); inverted file → inverted index (data-structure); CFG → control flow graph (data-structure);
+  HLL → HyperLogLog (data-structure); IDT → interrupt descriptor table (data-structure); vtbl → virtual table
+  (data-structure); EPT → extended page table (data-structure); MDL → memory descriptor list (data-structure); LCT →
+  link-cut tree (data-structure); ETT → Euler tour tree (data-structure); BTT → block translation table
+  (data-structure); IDS → Integrated Data Store (database); 80-bit extended → x87 extended (floating-point-format);
+  anticipatory I/O scheduler → anticipatory scheduling (linux-kernel-config-option); PMEM → persistent memory
+  (memory-technology); GBZ80 → LR35902 (microprocessor); FBSD → FreeBSD (operating-system); cabal-install → Cabal
+  (package-manager); MCA DiscoVision → DiscoVision (removable-storage); physically based shading → physically based
+  rendering (shading-technique); theglobe → theglobe.com (social-network); Shell's method → shell sort
+  (sorting-algorithm); 49.7-day bug → Windows NT 49.7-day rollover (timekeeping-bug); Panasonic 3DO → 3DO
+  (video-game-console-1990s); JavaScript hijacking → JSON hijacking (web-attack). Watch one: "49.7-day bug" → Windows
+  NT 49.7-day rollover, which the guard notes Windows 95/98 shared. Each with its reason, and the 36 refused and 4
+  dropped, in `design/aliases/confirmed-guarded-2026-12-14.md`.
+- **web-attack's prompt injection (2026-12-14): veto the ruling if wrong.** align had it split (Sonnet: borderline
+  twice), so Opus decided from the card, by align's route for a split: **out**, under the Out line "Generic attacks
+  that are not web-specific": it targets an LLM's instructions in any channel, not websites or HTTP (OWASP lists it
+  in the LLM Top 10). The card's Rulings line records it; a playtester typed it, and subtitle 48 doesn't say so.
 - **top-level-domain's two confirmed undotted names (2026-12-14): `su` → `.su`, `tp` → `.tp`?** The page reader
   had stripped leading dots, so 656 `(auto)` names and 7 Inbox lines are re-dotted (`.com`, `.io`). These two are
   confirmed lines, and only you can rename them. Matching is the same either way: the game's key drops the dot. The

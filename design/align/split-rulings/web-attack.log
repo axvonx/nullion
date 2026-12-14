@@ -1,0 +1,3 @@
+--- opus call, 5s, exit 0, prompt 3980 chars, stdout 295 chars
+{"verdict": "out", "line": "Generic attacks that are not web-specific (buffer overflow, man-in-the-middle, brute force, ransomware).", "reason": "Prompt injection targets LLM instructions in any channel (documents, email, CLI agents), not websites or HTTP; its OWASP listing is the LLM Top 10."}
+stderr: usage: 3219 in, 317 out

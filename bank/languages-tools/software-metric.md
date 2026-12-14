@@ -52,7 +52,7 @@ id: software-metric · domain: languages-tools · status: approved
 - burndown (auto)
 - requests per second (auto)
 - Line coverage | LC = covered lines = lines_to_cover (auto)
-- Technical debt (auto)
+- Technical debt | tech debt (auto)
 - Cohesion (auto)
 - Coupling (auto)
 - change failure rate (auto)

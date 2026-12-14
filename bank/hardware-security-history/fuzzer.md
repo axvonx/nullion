@@ -103,7 +103,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - FairFuzz (auto)
 - LibAFL (auto)
 - MOpt | MOpt-AFL (auto)
-- Go native fuzzing (auto)
+- Go native fuzzing | Go fuzzing (auto)
 - AFLGo (auto)
 - Atheris (auto)
 - SQLsmith (auto)

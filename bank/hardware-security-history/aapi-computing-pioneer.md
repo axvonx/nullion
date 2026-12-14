@@ -5,14 +5,14 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 ## Off-by-one
 - Jensen Huang | Jen-Hsun Huang | Huang Jensen (auto)
 - Jerry Yang | Yang Jerry | Jerry Chih-Yuan Yang (auto)
-- Satya Nadella | Nadella Satya | Nadella (auto)
+- Satya Nadella | Nadella Satya | Nadella | Satya Narayana Nadella (auto)
 
 ## Null pointer exception
 - Steve Chen | Chen Steve (auto)
 - Amit Singhal | Singhal Amit (auto)
 - Sabeer Bhatia | Bhatia Sabeer (auto)
 - Theodore Ts'o | Ted Ts'o | Tytso (auto)
-- Kai-Fu Lee | Lee Kai-Fu (auto)
+- Kai-Fu Lee | Lee Kai-Fu | Li Kaifu (auto)
 - Lisa Su | Su Lisa (auto)
 - Alexandr Wang (auto)
 - Andrew Ng | Andrew Yan-Tak Ng | Ng Andrew (auto)
@@ -28,7 +28,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Peter Chen | Peter Pin-Shan Chen (auto)
 - Lixia Zhang (auto)
 - Sanjay Ghemawat | Ghemawat Sanjay | Ghemawat (auto)
-- Lov Grover | Lov K. Grover (auto)
+- Lov Grover | Lov K. Grover | Lov Kumar Grover (auto)
 - Quoc V. Le (auto)
 - Andrew Yao | Andrew Chi-Chih Yao | Yao Qizhi (auto)
 - Chenming Hu (auto)
@@ -37,7 +37,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 
 ## Memory leak
 - Charles B. Wang (auto)
-- Harry Shum (auto)
+- Harry Shum | Heung-Yeung Shum (auto)
 
 ## Race condition
 - Frances Yao (auto)
@@ -50,7 +50,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 - Ping Fu (auto)
 - Steve Sanghi (auto)
 - Teresa H. Meng (auto)
-- C. Mohan (auto)
+- C. Mohan | Chandrasekaran Mohan (auto)
 - Anant Agarwal (auto)
 - Anirudh Devgan (auto)
 - Bobby Murphy (auto)

@@ -12,7 +12,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - even–odd rule | even-odd fill rule | odd-even rule (auto)
 - Cohen–Sutherland algorithm | Cohen Sutherland | Cohen–Sutherland line clipping | Clipping Line clipping Cohen–Sutherland (auto)
 - winding number test | winding number algorithm (auto)
-- separating axis theorem (auto)
+- separating axis theorem | separating axis test (auto)
 
 ## Memory leak
 - Ramer–Douglas–Peucker algorithm | Douglas–Peucker | Douglas-Peucker algorithm | Ramer-Douglas-Peucker algorithm | Ramer-Douglas-Peucker | RDP (auto)
@@ -20,7 +20,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Kabsch algorithm (auto)
 - Catmull–Clark subdivision | Catmull–Clark subdivision surface (auto)
 - Greiner–Hormann clipping | Greiner–Hormann clipping algorithm (auto)
-- Iterative closest point (auto)
+- Iterative closest point | ICP (auto)
 - Loop subdivision | Loop subdivision surface (auto)
 - Progressive meshes (auto)
 
@@ -45,7 +45,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Badouel intersection algorithm (auto)
 - greedy geometric spanner | greedy spanner (auto)
 - marching triangles (auto)
-- farthest-first traversal (auto)
+- farthest-first traversal | Gonzalez's algorithm (auto)
 - Delaunay tessellation field estimator | DTFE (auto)
 - prune and search (auto)
 - geometric hashing (auto)
@@ -103,7 +103,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - incremental Delaunay insertion (auto)
 - Greiner–Hormann | Greiner–Hormann algorithm (auto)
 - rotating calipers (auto)
-- Cox–de Boor algorithm (auto)
+- Cox–de Boor algorithm | de Boor–Cox (auto)
 - Minkowski sum collision test (auto)
 - Bykat's algorithm (auto)
 - Nicholl–Lee–Nicholl algorithm | Nicholl–Lee–Nicholl (auto)
@@ -111,12 +111,12 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Jump-and-Walk algorithm (auto)
 - Graham–Yao algorithm | Graham & Yao (auto)
 - Kirkpatrick–Seidel convex hull algorithm | ultimate convex hull algorithm (auto)
-- Best bin first (auto)
+- Best bin first | BBF (auto)
 - Kinetic closest pair (auto)
 - Kinetic convex hull (auto)
 - Kinetic smallest enclosing disk (auto)
 - Newest vertex bisection (auto)
-- Tutte embedding (auto)
+- Tutte embedding | Tutte's barycentric embedding (auto)
 
 ## Bit Flip
 - Chazelle's triangulation

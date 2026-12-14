@@ -38,3 +38,6 @@ A named attack on a website, a web application, or the protocols a browser uses 
 - leak: dangling markup, cookie tossing, server-side template injection, prototype pollution, LDAP injection
 - race: DNS rebinding, HTTP request smuggling, web cache deception, XS-Leaks, credential stuffing
 - heisenbug: CRIME, BREACH, BEAST, mutation XSS, host header injection
+
+## Rulings
+- 2026-12-14 · prompt injection is out: it targets an LLM's instructions in any channel (documents, email, agents), not websites or HTTP; OWASP lists it in its LLM Top 10 · by: align (Opus, the split route; deciding line: Out, "Generic attacks that are not web-specific") · owner may veto

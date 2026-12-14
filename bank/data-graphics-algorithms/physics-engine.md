@@ -78,7 +78,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - RaiSim (auto)
 - Jitter Physics (auto)
 - Box2D Lite (auto)
-- Newton Game Dynamics (auto)
+- Newton Game Dynamics | Newton Dynamics (auto)
 - Open Dynamics Engine | ODE (auto)
 - Dojo (auto)
 - Project Chrono | Chrono (auto)
