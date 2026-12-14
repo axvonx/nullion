@@ -3373,20 +3373,21 @@ class AliasPassApproved(unittest.TestCase):
     """2026-12-14: in an approved category the alias pass only proposed, so 3,632 proposals for (auto) lines never
     reached the bank (ReDoS for web-attack's Regular expression denial of service), and a line inbox-triage promoted
     got none from the aliases stage it reruns. Now an approved category's (auto) lines take what the matcher leaves
-    free and the Sonnet guard says yes to; confirmed lines still only get proposals."""
+    free and the Sonnet guard says yes to, checked again on the bank as written; confirmed lines only get proposals."""
 
     PROPOSED = {"Swift": ["Swift-X"], "Plain": ["Plain-Q"], "Echo-ish": ["Echoish Taken"], "Alpha": ["Alpha-Z"]}
 
-    def fake_sf(self, verdicts: dict, now: dict | None = None, after: dict | None = None):
-        """short-forms.py's matcher and guard, stubbed: `now` answers the first matcher call, `after` the verify."""
-        calls = {"match": 0}
+    def fake_sf(self, verdicts: dict, now=None, before=None, after=None, after2=None, real_siblings=False):
+        """short-forms.py stubbed. The matcher answers its calls in run()'s order: the check before the guard (`now`),
+        the other answers' words before the write (`before`, only when there are sibling probes), the check after the
+        write (`after`) and, after a drop, the second check (`after2`, default `after`). Unlisted guesses: rejected."""
+        tables = [now or {}] + ([before or {}] if real_siblings else []) + [after or {}, after2 if after2 is not None else (after or {})]
 
         class SF:
             @staticmethod
             def match(probes):
-                calls["match"] += 1
                 (cid, gs), = probes.items()
-                table = (now or {}) if calls["match"] == 1 else (after or {})
+                table = tables.pop(0)
                 return {cid: {g: table.get(g, "rejected") for g in gs}}
 
             @staticmethod
@@ -3396,7 +3397,8 @@ class AliasPassApproved(unittest.TestCase):
 
             links_of = staticmethod(lambda cid: {})
             lowercase_words = staticmethod(lambda: set())
-            sibling_probes = staticmethod(lambda bank, aliases: {})
+            sibling_probes = staticmethod(load("short_forms_sib", "scripts/bank/short-forms.py").sibling_probes
+                                          if real_siblings else (lambda bank, aliases: {}))
         return SF
 
     def alias_pass(self, sb, sf, bare=False):
@@ -3410,8 +3412,7 @@ class AliasPassApproved(unittest.TestCase):
     def test_an_approved_auto_line_gets_what_the_guard_says_yes_to(self):
         with Sandbox() as sb:
             sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "invented"]},
-                              now={"Echoish Taken": "accepted:Alpha"},
-                              after={"Swift-X": "accepted:Swift"})
+                              now={"Echoish Taken": "accepted:Alpha"}, after={"Swift-X": "accepted:Swift"})
             got, text, report = self.alias_pass(sb, sf)
         self.assertIn("- Swift | Swift-X (auto)\n", text)
         self.assertIn("- Plain (auto)\n", text)  # the guard's no
@@ -3435,11 +3436,47 @@ class AliasPassApproved(unittest.TestCase):
             _, text, _ = self.alias_pass(sb, sf, bare=True)
         self.assertIn("- Zeta | Zeta-Q (auto)", text)
 
-    def test_an_alias_the_matcher_does_not_resolve_after_the_write_fails_the_run(self):
+    def test_an_alias_the_matcher_does_not_resolve_after_the_write_is_dropped(self):
         with Sandbox() as sb:
-            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "x"], "Echoish Taken": ["no", "x"]}, after={"Swift-X": "accepted:Plain"})
-            with self.assertRaisesRegex(ValueError, "Swift-X -> accepted:Plain, meant Swift"):
+            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "x"], "Echoish Taken": ["no", "x"]},
+                              after={"Swift-X": "accepted:Plain"})
+            got, text, report = self.alias_pass(sb, sf)
+        self.assertIn("- Swift (auto)\n", text)
+        self.assertEqual(got["applied"], 0)
+        self.assertIn("Swift | Swift-X: the matcher gives it accepted:Plain after the write (written, then dropped)", report)
+
+    def test_a_failure_that_survives_the_drop_fails_the_run(self):
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Swift-X": ["yes", "x"], "Plain-Q": ["yes", "x"], "Echoish Taken": ["no", "x"]},
+                              after={"Swift-X": "accepted:Plain", "Plain-Q": "accepted:Plain"},
+                              after2={"Plain-Q": "accepted:Swift"})
+            with self.assertRaisesRegex(ValueError, "still fail the matcher"):
                 self.alias_pass(sb, sf)
+
+    def test_an_alias_that_captures_another_answers_own_word_is_dropped(self):
+        # Review of 2026-12-14: the sibling probes were built from {answer: alias}, so of an answer's two aliases only
+        # the last was probed. "Plainy" (one edit from Plain's own name) comes first here and must still be caught.
+        self.PROPOSED = {"Swift": ["Plainy", "Swift-X"]}
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Plainy": ["yes", "x"], "Swift-X": ["yes", "x"]}, real_siblings=True,
+                              before={"Plain": "accepted:Plain"},
+                              after={"Plainy": "accepted:Swift", "Swift-X": "accepted:Swift", "Plain": "corrected:Swift"},
+                              after2={"Plain": "accepted:Plain"})
+            got, text, report = self.alias_pass(sb, sf)
+        self.assertIn("- Swift (auto)\n", text)  # both of Swift's new aliases go: one of them takes Plain's word
+        self.assertIn("'Swift' would take 'Plain', a word of Plain (was accepted:Plain)", report)
+
+    def test_an_answers_own_word_moving_to_it_is_no_capture(self):
+        # 2026-12-14 run: "ECC" (a word of ECC memory) went from rejected to ECC memory itself; that failed 35 categories.
+        # Swift's "Plainy" brings Plain's own word in as a probe; Plain itself also gets an alias.
+        self.PROPOSED = {"Swift": ["Plainy"], "Plain": ["Plainz"]}
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Plainy": ["yes", "x"], "Plainz": ["yes", "x"]}, real_siblings=True,
+                              before={"Plain": "rejected"},
+                              after={"Plainy": "accepted:Swift", "Plainz": "accepted:Plain", "Plain": "accepted:Plain"})
+            got, text, _ = self.alias_pass(sb, sf)
+        self.assertEqual(got["applied"], 2)
+        self.assertIn("- Plain | Plainz (auto)", text)
 
     def test_a_draft_still_applies_without_the_guard(self):
         with Sandbox() as sb:
@@ -3451,23 +3488,3 @@ class AliasPassApproved(unittest.TestCase):
             got, text, _ = self.alias_pass(sb, NoSF())
         self.assertIn("- Swift | Swift-X (auto)", text)
         self.assertEqual(got["refused"], 0)
-
-    def test_an_alias_that_captures_another_answers_own_word_fails_the_run(self):
-        # Review of 2026-12-14: the sibling probes were built from {answer: alias}, so of an answer's two aliases only
-        # the last was probed. "Plainy" (one edit from Plain's own name) comes first here and must still be caught.
-        self.PROPOSED = {"Swift": ["Plainy", "Swift-X"]}
-        real = load("short_forms_sib", "scripts/bank/short-forms.py")
-        with Sandbox() as sb:
-            sf = self.fake_sf({"Plainy": ["yes", "x"], "Swift-X": ["yes", "x"]},
-                              after={"Plainy": "accepted:Swift", "Swift-X": "accepted:Swift", "Plain": "corrected:Swift"})
-            sf.sibling_probes = staticmethod(real.sibling_probes)
-            before = {"Plain": "accepted:Plain"}
-            match = sf.match
-
-            def staged(probes):  # the before-write probe call answers from `before`
-                (cid, gs), = probes.items()
-                return {cid: {g: before[g] for g in gs}} if set(gs) <= set(before) else match(probes)
-            sf.match = staticmethod(staged)
-            with self.assertRaisesRegex(ValueError, "'Plain' \\(from Plain\\) was accepted:Plain, now corrected:Swift"):
-                self.alias_pass(sb, sf)
-
