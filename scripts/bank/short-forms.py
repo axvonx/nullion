@@ -280,6 +280,15 @@ KINDS = (("- **added** ", "applied"), ("- proposed ", "proposed (confirmed)"), (
          ("- dropped ", "dropped"))
 
 
+def run_sections(ids, failed, applied, proposed, rejected, drops) -> dict[str, list[str]]:
+    """This run's report lines per category. A failed category ("<id>: <stage>: <error>" in `failed`) has none, so
+    report() keeps its old section: a failure must not erase what an earlier run added (review, 2026-12-14)."""
+    failed_ids = {x.split(": ", 1)[0] for x in failed}
+    return {c: [f"- **added** {a} → {n}" for n, a in applied.get(c, [])] + [f"- proposed {x}" for x in proposed.get(c, [])]
+            + [f"- guard: no, {x}" for x in rejected.get(c, [])] + [f"- dropped {x}" for x in drops.get(c, [])]
+            for c in ids if c not in failed_ids}
+
+
 def report(old: str, sections: dict[str, list[str]], run_line: str, failed: list[str]) -> str:
     """The report, one `## <id>` section per category ever run: this run's categories replace their old sections
     (one with nothing to say leaves), every other category keeps its own, the table and totals are counted from the
@@ -550,9 +559,7 @@ def main() -> None:
             raise SystemExit("applied aliases capture other answers' own words (the aliases are written; drop them "
                              "with bankedit.drop_aliases):\n" + "\n".join(stolen))
 
-    sections = {c: [f"- **added** {a} → {n}" for n, a in applied.get(c, [])] + [f"- proposed {x}" for x in proposed.get(c, [])]
-                + [f"- guard: no, {x}" for x in rejected.get(c, [])] + [f"- dropped {x}" for x in drops.get(c, [])]
-                for c in ids}
+    sections = run_sections(ids, failed, applied, proposed, rejected, drops)
     run_line = (f"Last run ({time.strftime('%Y-%m-%d')}, {len(ids)} categories): {sum(map(len, applied.values()))} applied "
                 f"to (auto) lines, {sum(map(len, proposed.values()))} proposed for confirmed lines, "
                 f"{sum(map(len, rejected.values()))} rejected by the guard, {sum(map(len, drops.values()))} dropped by "

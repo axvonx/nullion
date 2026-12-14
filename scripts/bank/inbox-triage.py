@@ -128,7 +128,7 @@ Reply with only JSON: {{"verdicts": [{{"n": <line number>, "v": "accept"|"alias"
     return {rows[k]["i"]: got[k] for k in range(len(rows))}
 
 
-LOG = "inbox-triage.json"  # scripts/bank/measure/<id>/: every judged line's verdict, reason and outcome, per run
+LOG = BE.TRIAGE_LOG  # scripts/bank/measure/<id>/: every judged line's verdict, reason and outcome, per run
 
 
 def record(cid: str, rows: list[dict], verdicts: dict[int, dict], outcome: dict[int, str], note: str) -> None:
@@ -279,7 +279,6 @@ def triage(cid: str, dry: bool) -> str:
     outcome |= {r["i"]: "accepted" for r in acc if r not in clashed and r not in unkeyable}
     outcome |= {r["i"]: f"aliased to {r['target']}" for r in by["alias"]}
     outcome |= {r["i"]: "rejected" for r in by["reject"]}
-    record(cid, rows, verdicts, outcome, note)
     report = REPO / "bank" / "reports" / f"{cid}.md"
     text = report.read_text() if report.exists() else f"# Scoring report\n\nNo scoring report was written for {cid}.\n"
     acc_names = [r["names"][0] for r in acc if r not in clashed and r not in unkeyable]
@@ -297,6 +296,7 @@ def triage(cid: str, dry: bool) -> str:
     else:
         text = text.rstrip("\n") + "\n\n## Inbox triage\n\nscripts/bank/inbox-triage.py, newest last.\n\n" + entry
     report.write_text(text)  # before the names stages: a failure there must not lose the record of what moved
+    record(cid, rows, verdicts, outcome, note)  # after the report: if it raises, the report still says what moved
     if acc_names:
         for st in NAME_STAGES:
             run.state["stages"].pop(st, None)

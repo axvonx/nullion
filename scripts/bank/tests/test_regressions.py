@@ -3158,7 +3158,10 @@ class TriageRecordsEveryLine(unittest.TestCase):
             f = sb.root / "measure" / "thing" / BE.EVIDENCE
             f.write_text(json.dumps({**json.loads(f.read_text()), "Zeta": EV}))
             with mock.patch.object(P, "run_stages", lambda *a, **k: None):
-                TR.triage("thing", False)
+                try:
+                    TR.triage("thing", False)
+                finally:
+                    self.report = (sb.root / "bank" / "reports" / "thing.md").read_text()
                 TR.triage("thing", False)  # a second run adds to each remaining line's history
             return json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
 
@@ -3177,8 +3180,37 @@ class TriageRecordsEveryLine(unittest.TestCase):
         with self.assertRaises(TR.TriageError):
             TR.record("thing", [{"i": 0, "names": ["X"]}], {}, {}, "")
 
-    def test_a_rename_carries_the_record(self):
-        self.assertIn("inbox-triage.json", BE.RUN_BY_NAME)
+    REC = staticmethod(lambda when, out: {"when": when, "verdict": "unsure", "why": "w", "outcome": out, "run": "r"})
+
+    def log_after(self, log: dict, fn) -> dict:
+        with Sandbox() as sb:
+            f = sb.root / "measure" / sb.cid / BE.TRIAGE_LOG
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps(log))
+            ev = sb.root / "measure" / sb.cid / BE.EVIDENCE
+            ev.write_text(json.dumps({"Zeta": EV}))
+            BE.edit(sb.cid, fn)
+            return json.loads(f.read_text())
+
+    def test_a_tier_rename_onto_a_name_with_history_joins_both(self):
+        # Review of fedf3fbd: carried as a measurement, the renamed line's history replaced the target's.
+        a, b = self.REC("2026-01-01", "aliased to Swift"), self.REC("2026-02-01", "accepted")
+        got = self.log_after({"Zed": [a], "Swift": [b]}, lambda bk: bk.rename("Swift", "Zed"))
+        self.assertEqual(got, {"Zed": [a, b]})
+
+    def test_an_inbox_rename_carries_the_history(self):
+        # Review of fedf3fbd: Inbox renames went only to the evidence store, and the history stayed under the old name.
+        a = self.REC("2026-01-01", "left: unsure")
+        got = self.log_after({"Zeta": [a]}, lambda bk: bk.rename("Zeta", "Zeta One"))
+        self.assertEqual(got, {"Zeta One": [a]})
+
+    def test_a_record_failure_leaves_the_report_written(self):
+        # Review of fedf3fbd: record() ran before the report, so a failure there lost both records of what moved.
+        def boom(*a, **k):
+            raise TR.TriageError("boom")
+        with mock.patch.object(TR, "record", boom), self.assertRaises(TR.TriageError):
+            self.run_triage()
+        self.assertIn("Accepted into their suggested tiers as (auto), no source names them (1): Zeta", self.report)
 
 
 class MissesScoredAs(unittest.TestCase):
@@ -3301,6 +3333,14 @@ class ReportsKeepOtherCategories(unittest.TestCase):
         self.assertIn("> a note", md)
         self.assertIn("All categories: 1 applied to (auto) lines, 0 proposed for confirmed lines (add by hand if right), "
                       "0 rejected by the Sonnet guard, 2 dropped", md)
+
+    def test_a_failed_category_keeps_its_old_section(self):
+        # Review of a92f98b2: a category whose guard or proposal step failed got an empty section, erasing the old.
+        secs = SF.run_sections(["alpha", "beta"], ["alpha: guard: timed out"], {}, {}, {}, {"alpha": ["x → y: why"]})
+        self.assertEqual(secs, {"beta": []})
+        md = SF.report(self.OLD, secs, "Last run", ["alpha: guard: timed out"])
+        self.assertIn("## alpha\n\n- **added** A → Alpha one", md)
+        self.assertIn("## Failed\n\n- alpha: guard: timed out", md)
 
     def test_a_category_with_nothing_left_to_say_leaves(self):
         md = SF.report(self.OLD, {"beta": []}, "Last run: beta", [])
