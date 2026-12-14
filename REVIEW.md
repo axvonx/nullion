@@ -187,9 +187,10 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
   Windows CE, Mobile, Phone and RT, such as Windows CE 4.2), 12 kept out (Hugo-style generators in cms, Xdebug, Fail Whale, 8051,
   StrongARM). Each card's Out line now tests the property, not the label (`…-hybrids-outlines.md`, old text kept in a
   Rulings line; two fixed by hand). A fresh Sonnet reading only the cards rules all 284 as ruled
-  (`…-hybrids-check.md`). Five subtitles changed (4 you had ticked): unticked on `REVIEW-subtitles.md`. **Look at
-  system-on-chip:** Opus decided 25 of its 39, and it took in microcontroller families (PIC, AVR, MSP430) while its
-  subtitle keeps families out. Ports (`design/align/gaps-2026-12-14-ports.md`): 30 protocols that only
+  (`…-hybrids-check.md`). Five subtitles changed (4 you had ticked): unticked on `REVIEW-subtitles.md`. system-on-chip:
+  Opus decided 25 of its 39 and took in microcontroller families (PIC, AVR, MSP430), as the card's own In line lets
+  families in (Snapdragon, STM32); the subtitle's "family (XScale)" became "a CPU core (XScale)" instead (owner,
+  2026-12-14; rerun 0 misaligned, `design/align/2026-12-14-soc-subtitle/`). Ports (`design/align/gaps-2026-12-14-ports.md`): 30 protocols that only
   well-known-port had become network-protocol answers (XNS, AppleTalk, SUPDUP), 20 service names became aliases (SMTP
   submission → SMTP), 12 dropped. Align recheck (`design/align/2026-12-14-hybrids-recheck/`): 0 misaligned in 10 of the 12; software-failure
   0 after its subtitle was redone to keep attacks out; mobile-operating-system's skins (MIUI, EMUI) turned misaligned

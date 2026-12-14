@@ -1,6 +1,6 @@
 # Scope: Name a system on a chip
 id: system-on-chip · by: claude (draft: the owner may veto any line)
-subtitle: The chip itself, not a board or device (Raspberry Pi), family (XScale), or 8051
+subtitle: The chip itself, not a board or device (Raspberry Pi), a CPU core (XScale), or 8051
 
 A named integrated circuit design or product line that puts a processor and most of a computer's other subsystems (memory controllers, I/O, graphics, radios, accelerators) on one die or package, in any era, architecture or market: phones, PCs, servers, microcontrollers, embedded and FPGA boards, and open-source research cores. The answer is the SoC's name, either a specific chip (Apple M1, Exynos 2400) or a named family or kind (Snapdragon, Raspberry Pi's BCM2711, OMAP, RISC-V Rocket Chip). It is not a bare CPU core, a board, a device that uses the chip, or a software platform.
 

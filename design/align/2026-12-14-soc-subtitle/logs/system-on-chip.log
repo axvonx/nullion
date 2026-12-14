@@ -1,0 +1,21 @@
+--- haiku call, 3s, exit 0, prompt 11473 chars, stdout 1084 chars
+{"7c": ["out", "Bare CPU cores and ISAs with no system around them"], "ARM SoC": ["borderline", "A named integrated circuit design or product line"], "CPU and GPU": ["out", "Standalone CPUs, GPUs or memory with no other system blocks on the die"], "Intel Core": ["borderline", "Standalone CPUs, GPUs or memory with no other system blocks on the die"], "Microcontroller": ["out", "A named integrated circuit design or product line"], "Motherboard": ["out", "Boards, devices and products that merely use a SoC"], "Qualcomm": ["out", "A named integrated circuit design or product line"], "RISC-V": ["out", "Bare CPU cores and ISAs with no system around them"], "Raspberry Pi": ["out", "Boards, devices and products that merely use a SoC"], "Raspberry Pi Pico": ["out", "Boards, devices and products that merely use a SoC"], "Ryzen": ["borderline", "Standalone CPUs, GPUs or memory with no other system blocks on the die"], "SoC": ["borderline", "A named integrated circuit design or product line"], "Tensor G3": ["in", "mobile application processors: Snapdragon 8 Gen 3, Apple A17 Pro"]}
+stderr: usage: 7351 in, 445 out
+--- haiku call, 6s, exit 0, prompt 545 chars, stdout 254 chars
+{"7c":"borderline","ARM SoC":"borderline","CPU and GPU":"out","Intel Core":"out","Microcontroller":"out","Motherboard":"out","Qualcomm":"out","RISC-V":"out","Raspberry Pi":"out","Raspberry Pi Pico":"out","Ryzen":"out","SoC":"borderline","Tensor G3":"in"}
+stderr: usage: 2211 in, 1085 out
+--- haiku call, 7s, exit 0, prompt 545 chars, stdout 256 chars
+{"7c": "out", "ARM SoC": "in", "CPU and GPU": "out", "Intel Core": "out", "Microcontroller": "out", "Motherboard": "out", "Qualcomm": "out", "RISC-V": "out", "Raspberry Pi": "out", "Raspberry Pi Pico": "out", "Ryzen": "out", "SoC": "in", "Tensor G3": "in"}
+stderr: usage: 10207 in, 1091 out
+--- haiku call, 14s, exit 0, prompt 11473 chars, stdout 872 chars
+{"7c": ["out", "Fictional or unannounced chips with no public docs"], "ARM SoC": ["out", "made by many vendors with no single chip"], "CPU and GPU": ["out", "Standalone CPUs, GPUs or memory"], "Intel Core": ["out", "core families rather than one specific chip"], "Microcontroller": ["out", "named integrated circuit design or product line"], "Motherboard": ["out", "Boards, devices and products that merely use a SoC"], "Qualcomm": ["out", "named integrated circuit design or product line"], "RISC-V": ["out", "Bare CPU cores and ISAs with no system around them"], "Raspberry Pi": ["out", "Boards, devices and products that merely use a SoC"], "Raspberry Pi Pico": ["out", "Boards, devices and products that merely use a SoC"], "Ryzen": ["borderline", "AMD Ryzen APUs"], "SoC": ["out", "The answer is the SoC's name"], "Tensor G3": ["in", "mobile application processors"]}
+stderr: usage: 15347 in, 3060 out
+--- sonnet call, 2s, exit 0, prompt 424 chars, stdout 89 chars
+{"7c": "out", "ARM SoC": "out", "Intel Core": "out", "Ryzen": "borderline", "SoC": "out"}
+stderr: usage: 2120 in, 52 out
+--- sonnet call, 5s, exit 0, prompt 11352 chars, stdout 378 chars
+{"7c":["out","Fictional or unannounced chips with no public docs, datasheet or paper"],"ARM SoC":["out","The answer is the SoC's name"],"Intel Core":["out","Standalone CPUs, GPUs or memory with no other system blocks on the die"],"Ryzen":["borderline","Chiplet or multi-die packages sold as one SoC (Apple M1 Ultra, AMD Ryzen APUs"],"SoC":["out","The answer is the SoC's name"]}
+stderr: usage: 7260 in, 478 out
+--- haiku call, 3s, exit 0, prompt 581 chars, stdout 33 chars
+{"Tensor G3": "Google Tensor G3"}
+stderr: usage: 2188 in, 347 out
