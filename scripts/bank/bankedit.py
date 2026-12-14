@@ -45,7 +45,8 @@ _held = threading.local()
 # What else is stored under an answer's exact name (2026-12-04: a rename used to orphan all of it, silently: a
 # namesake's article or tag counted again, a recency lift was lost, and every measurement was paid for again).
 DENY_LISTS = (HERE / "not-this-article.json", HERE / "not-this-tag.json")  # category -> answer -> titles or tags
-RUN_BY_NAME = ("evidence-queries.json", "familiarity-jev.json", "familiarity-haiku.json", "link-judge.json")  # answer -> ...
+RUN_BY_NAME = ("evidence-queries.json", "familiarity-jev.json", "familiarity-haiku.json", "link-judge.json",
+               "inbox-triage.json")  # answer -> ...
 # Where each Inbox line was found (2026-12-06; scripts/bank/provenance.py has the record format): answer -> [records].
 # write() keeps it: a line new to the Inbox needs a record, and a rename, merge or alias fold carries it.
 EVIDENCE = "inbox-evidence.json"

@@ -3134,6 +3134,53 @@ class TriageUnkeyable(unittest.TestCase):
         self.assertIn("Zeta", tiers, inbox)
 
 
+class TriageRecordsEveryLine(unittest.TestCase):
+    """2026-12-14 (owner, (5) yes): the logs kept only the last 1,500 characters of each reply, so 6,892 lines left in
+    the Inboxes had no recorded reason. Every Inbox line now gets its verdict, reason and outcome in
+    measure/<id>/inbox-triage.json, newest last."""
+
+    VERDICTS = {"Zeta": ("accept", "a clear member"), "Omega": ("unsure", "can't tell if it ships"),
+                "Kappa": ("reject", "a company, not a thing"), "::": ("accept", "the unspecified address"),
+                "Alpha two": ("alias", "a spelling of Alpha")}
+
+    def run_triage(self):
+        def fake_call(model, prompt, check, **kw):
+            if "You sort answers" in prompt:
+                lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M)
+                return check({"verdicts": [{"n": int(n), "v": self.VERDICTS[name][0], "why": self.VERDICTS[name][1],
+                                            **({"of": "Alpha"} if self.VERDICTS[name][0] == "alias" else {})}
+                                           for n, name in lines]})
+            return check({x: {"member": True, "tier_ok": True, "why": "t"} for x in ("Zeta", "::")})
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call):
+            for n in ("::", "Omega", "Kappa", "Alpha two"):
+                BE.edit("thing", lambda b, n=n: b.add_inbox([n], "race", [PV.record("https://e.org", "test", text=n)]))
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.write_text(json.dumps({**json.loads(f.read_text()), "Zeta": EV}))
+            with mock.patch.object(P, "run_stages", lambda *a, **k: None):
+                TR.triage("thing", False)
+                TR.triage("thing", False)  # a second run adds to each remaining line's history
+            return json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
+
+    def test_every_line_has_its_verdict_reason_and_outcome(self):
+        d = self.run_triage()
+        self.assertEqual(set(d), {"Zeta", "Omega", "Kappa", "::", "Alpha two"})
+        self.assertEqual({k: v[0]["outcome"] for k, v in d.items()},
+                         {"Zeta": "accepted", "Omega": "left: unsure", "Kappa": "rejected",
+                          "::": "left: the game's matcher can't key it", "Alpha two": "aliased to Alpha"})
+        self.assertEqual(d["Omega"][0]["why"], "can't tell if it ships")
+        self.assertEqual(d["Alpha two"][0]["of"], "Alpha")
+        self.assertEqual([r["verdict"] for r in d["Omega"]], ["unsure", "unsure"])  # both runs, newest last
+        self.assertEqual(len(d["Zeta"]), 1)  # promoted by the first run: the second never saw it
+
+    def test_a_line_without_an_outcome_is_a_bug(self):
+        with self.assertRaises(TR.TriageError):
+            TR.record("thing", [{"i": 0, "names": ["X"]}], {}, {}, "")
+
+    def test_a_rename_carries_the_record(self):
+        self.assertIn("inbox-triage.json", BE.RUN_BY_NAME)
+
+
 class MissesScoredAs(unittest.TestCase):
     """GitHub #10 (2026-12-07): the game now logs typo corrections as `- <guess> · ×<n> · scored as <answer>`, so a
     wrong correction (StreamOS scored as SteamOS) reaches the pipeline. The parser used to refuse the whole paste."""
