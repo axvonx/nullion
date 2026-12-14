@@ -494,6 +494,8 @@ body {
 .ts-list { gap: 2px 14px; }
 .ts-group + .ts-group { margin-top: 6px; }
 .ts-group-head { color: var(--dim); }
+/* A tier named in a heading, tooltip or line leads with its 16px icon. */
+:is(.ts-tip, .ts-head, .ts-group-head, .pm-rarest) > .tier-icon { margin-right: 6px; vertical-align: -3px; }
 .ts-empty { color: var(--dim); margin: 0; }
 .ts-empty[hidden] { display: none; }
 
@@ -2490,34 +2492,43 @@ html.kb-open .still .console.low { animation: none; }
 .result-manual {
   margin-top: 18px;
 }
-.fm-end-btn {
-  width: 100%;
+/* No bar: the HUD's book with its unread badge, the logged count beside it, and specimen photos under it. */
+.fm-end {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
-  gap: 12px;
-  padding: 10px 14px;
-  text-align: left;
-  text-transform: none;
-  letter-spacing: normal;
+  gap: 10px;
+  width: 100%;
+  padding: 6px 4px;
+  font: inherit;
   color: var(--ink);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
 }
-.fm-end-btn.has-unread {
-  box-shadow:
-    inset 0 0 0 1px var(--signal),
-    0 2px 0 0 #000,
-    0 4px 0 0 #8f6314,
-    0 6px 0 0 #000,
-    0 0 14px rgba(255, 176, 0, 0.25);
+.fm-end:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+.fm-end-top { display: flex; align-items: center; gap: 12px; max-width: 100%; text-align: left; }
+.fm-end-book {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 36px;
+  filter: drop-shadow(0 3px 0 #000);
+  transition: transform 65ms steps(2), filter 65ms steps(2);
 }
+.fm-end:hover .fm-end-book { transform: translateY(-2px) rotate(-3deg); filter: drop-shadow(0 5px 0 #000); }
+.fm-end:active .fm-end-book { transform: translateY(2px); filter: drop-shadow(0 1px 0 #000); }
+.still .fm-end-book { transition: none; transform: none !important; }
 .fm-end-text {
   display: flex;
   flex-direction: column;
-  flex: 1;
   min-width: 0;
 }
 .fm-end-text strong {
   font-family: var(--display);
+  font-weight: normal;
   font-size: 11px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -2529,20 +2540,23 @@ html.kb-open .still .console.low { animation: none; }
   color: var(--dim);
   line-height: 1.15;
 }
-.fm-end-badge {
-  flex: none;
-  padding: 2px 6px;
-  font-family: var(--display);
-  font-size: 9px;
-  color: #16141c;
-  background: var(--signal);
-  box-shadow: 0 0 8px rgba(255, 176, 0, 0.65);
+.fm-end:hover .fm-end-sub { color: var(--ink); }
+/* Specimen photos: still frames of the latest logged pages, each on a small print with a deeper bottom margin. */
+.fm-end-photos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.fm-end-photos[hidden] { display: none; }
+.fm-photo {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 42px;
+  padding: 3px;
+  box-sizing: content-box;
+  background: #0d0b12;
+  border: 3px solid #d8d2c0;
+  border-bottom-width: 9px;
+  box-shadow: 2px 2px 0 #000;
 }
-.fm-end-badge[hidden] { display: none; }
-.fm-book-icon {
-  flex: none;
-  image-rendering: pixelated;
-}
+.fm-photo canvas { display: block; image-rendering: pixelated; }
 
 /* The build's version at the foot of Title, Settings & End Card (Silkscreen 9px; docs/ui-style.md §8). */
 .build-tag {

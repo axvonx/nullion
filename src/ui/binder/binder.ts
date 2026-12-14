@@ -188,6 +188,16 @@ function spriteFor(s: ManualSighting): Sprite | undefined {
   return undefined;
 }
 
+/** A still "photo" of a logged appearance (its frame at t = 0), fitting maxW × maxH CSS px: the end card's strip. */
+export function specimenPhoto(entryId: string, layer: LayerId, maxW: number, maxH: number): HTMLCanvasElement {
+  const entry = manualEntryById(entryId);
+  enforce(entry, `specimenPhoto: unknown entry ${entryId}`);
+  const s = entry.sightings.find((x) => x.layer === layer);
+  enforce(s, `specimenPhoto: ${entryId} has no appearance in ${layer}`);
+  enforce(spriteFor(s), `specimenPhoto: ${entryId} in ${layer} has nothing to draw`);
+  return plateCanvas(s, maxW, maxH, 'sprite', new Set());
+}
+
 /** A canvas showing `s` at an integer scale that fits maxW × maxH CSS px; silhouettes are flat ink. */
 function plateCanvas(s: ManualSighting, maxW: number, maxH: number, mode: 'sprite' | 'silhouette', live: Set<() => void>): HTMLCanvasElement {
   const sp = spriteFor(s);

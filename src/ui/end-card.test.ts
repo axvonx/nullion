@@ -5,6 +5,7 @@ import { bankTestSet } from '../test-support/bank-set';
 import { Game } from '../game/game';
 import type { StatsOutcome } from '../game/stats';
 import { looks } from '../looks';
+import { manualStore } from '../game/manual';
 import { END_CARD_HTML, EndCard, type RecordRow , type EndlessHook } from './end-card';
 
 /** The end card on its own: its rows, headline, stats and countdown, with a stand-in host. */
@@ -13,7 +14,12 @@ const SET = await bankTestSet();
 const T0 = new Date(2026, 10, 26, 22, 30, 0).getTime();
 
 beforeAll(() => {
-  const ctx = new Proxy({}, { get: () => () => undefined, set: () => true });
+  // Pixel reads (the specimen photos' sprite outlines) get real buffers; everything else is a no-op.
+  const pixels = (w: number, h: number) => ({ width: w, height: h, data: new Uint8ClampedArray(w * h * 4) });
+  const ctx = new Proxy({}, {
+    get: (_, k) => (k === 'getImageData' ? (_x: number, _y: number, w: number, h: number) => pixels(w, h) : k === 'createImageData' ? pixels : () => undefined),
+    set: () => true,
+  });
   HTMLCanvasElement.prototype.getContext = (() => ctx) as never;
   HTMLCanvasElement.prototype.toDataURL = () => 'data:,';
 });
@@ -38,6 +44,23 @@ const ROWS: RecordRow[] = [{ kind: 'answer', tier: 'race', name: 'mutex', pushed
 const stats = { played: 4, streak: 3, bestStreak: 5, avgDepth: 33, bestDepth: 61, tiers: Object.fromEntries(TIER_IDS.map((t, i) => [t, i])) } as never;
 
 describe('EndCard', () => {
+  it('the Field Manual block shows the book, its unread count and a photo per recently logged page', () => {
+    manualStore.reset();
+    try {
+      const t = setup();
+      expect(t.q('[data-el="manualEndPhotos"]').hidden).toBe(true);
+      expect(t.q('[data-el="manualEndBadge"]').hidden).toBe(true);
+      expect(t.q('[data-el="manualEndBook"] svg')).not.toBeNull();
+      manualStore.log('small-ben', 'ring-2');
+      expect(t.q('[data-el="manualEndPhotos"]').hidden).toBe(false);
+      expect(t.q('[data-el="manualEndPhotos"]').querySelectorAll('.fm-photo canvas')).toHaveLength(1);
+      expect(t.q('[data-el="manualEndBadge"]').textContent).toBe('1');
+      expect(t.q('[data-el="manualEndBtn"]').getAttribute('aria-label')).toBe('Field Manual (1 new)');
+    } finally {
+      manualStore.reset();
+    }
+  });
+
   it('lists the backtrace most recent first, with frame spans and a timeout row', () => {
     const t = setup();
     t.card.show(ROWS, 18, 7);

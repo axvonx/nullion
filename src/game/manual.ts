@@ -281,6 +281,25 @@ export class ManualStore {
     this.emit();
   }
 
+  /** Up to `n` logged entries, newest first, each by its most recently logged appearance (stamps without a time,
+   *  from a v1 save, count as oldest). Under debug unlock-all, the registry's first `n` entries at their first layer. */
+  recentSightings(n: number): { entryId: string; layer: LayerId }[] {
+    if (this.debugUnlockAll) return MANUAL_ENTRIES.slice(0, n).map((e) => ({ entryId: e.id, layer: e.sightings[0]!.layer }));
+    const latest: { entryId: string; layer: LayerId; at: number }[] = [];
+    for (const [entryId, layers] of this.found) {
+      let best: { layer: LayerId; at: number } | undefined;
+      for (const [layer, stamp] of layers) {
+        const at = stamp.at ?? -Infinity;
+        if (!best || at > best.at) best = { layer, at };
+      }
+      if (best) latest.push({ entryId, ...best });
+    }
+    return latest
+      .sort((a, b) => b.at - a.at)
+      .slice(0, n)
+      .map(({ entryId, layer }) => ({ entryId, layer }));
+  }
+
   /** Entries with any wet stamp. */
   unreadCount(): number {
     return new Set([...this.wet].map((w) => w.slice(0, w.indexOf('|')))).size;

@@ -558,7 +558,7 @@ Phone (≤ 480px):
 ```
 
 - **Retired from Header:** `.meta` (green LED + `#puzzle` chip) and standalone `.sound-btn` (Mute chip). Puzzle number continues to live on the End Card (`nullion #n`) and Share text; Mute lives inside Settings (`Sound: MUTE | SFX | FULL`).
-- **Title Screen cleanup:** Because the Standalone Book is always visible top-left, remove the duplicate `Field Manual` button from `.title-foot`. Title Screen stays focused on: Tagline → `UNWIND THE STACK ▾` → `How to play` → quiet build tag. The End Card keeps its rich Field Manual summary bar (fixed VT323 subtext!) so players discover what they logged after finishing.
+- **Title Screen cleanup:** Because the Standalone Book is always visible top-left, remove the duplicate `Field Manual` button from `.title-foot`. Title Screen stays focused on: Tagline → `UNWIND THE STACK ▾` → `How to play` → quiet build tag. The End Card keeps a Field Manual block (the HUD's book and badge, the VT323 logged count, specimen photos; `.fm-end`, owner 2026-12-14: no bar) so players discover what they logged after finishing.
 - **`?` Help Key:** Placed next to `⚙` on the top-right using `.ui-key--icon`, opening the unified How-to-Play modal at any point during play (players can check tier names/frame counts mid-run without losing their spot).
 
 ### 7.2 Standalone Pixel Binder/Book Icon (`src/ui/manual-icon.ts`)
@@ -670,7 +670,7 @@ Strictly enforce 5 font lanes across the entire codebase and remove the stray un
   - End Card outer panel: **L2 Double-Frame Stack** (`0 3px 0 #000, 0 6px 0 var(--stack-slice-1), 0 8px 0 #000`).
   - `SHARE RESULT`: full-width **L3 `.ui-key--primary`**.
   - `ENTER ENDLESS ▾`: full-width **L4 `.ui-key--endless`** (exaggerated 3-slice plunging emerald stack!).
-  - `Field Manual` card button: `.ui-key--secondary`-based full-width card with crisp VT323 `18px` `.fm-end-sub` (fixing the Silkscreen cascade bug).
+  - `Field Manual` block: superseded 2026-12-14 by the unframed `.fm-end` (book, VT323 `18px` `.fm-end-sub`, specimen photos).
   - `HIDE ▾` & `+N more`: **L1 `.ui-key--quiet`**.
 
 ### 9.2 Notice Toast Bar (`src/style.css:1129`)

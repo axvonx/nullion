@@ -9,6 +9,8 @@ import { layerAt, layerIndexAt, layersFor, rulesFor } from '../core/modes';
 import { TIER_IDS, TIERS, type TierId } from '../core/tiers';
 import type { Game, Round } from '../game/game';
 import { manualStore } from '../game/manual';
+import { specimenPhoto } from './binder/binder';
+import { hudBookSvg } from './manual-icon';
 import { buildShareText, deliverShare, glyphLine, siteUrl } from '../game/share';
 import type { StatsOutcome } from '../game/stats';
 import { SHEET_COLUMN, answerSheet, openingTier, questionQuery, searchSheet, tierAnswers, tierCounts, type SheetGroup } from './answer-sheet';
@@ -60,6 +62,9 @@ function shareLabel(): string {
   return typeof navigator.share === 'function' ? text('end-card.share.share') : text('end-card.share.copy');
 }
 
+/** How many specimen photos the end card's Field Manual block shows. */
+const MANUAL_PHOTOS = 5;
+
 /** The end card's markup: it sits inside the console panel and replaces the prompt when the game is done. */
 export const END_CARD_HTML = `
         <div class="result" data-el="result" hidden>
@@ -74,7 +79,7 @@ export const END_CARD_HTML = `
           <ol class="record" data-el="record"></ol>
           <div class="result-share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy"></button><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless true-endless-btn is-disabled" data-el="trueEndlessBtn" aria-disabled="true" hidden></button><div class="true-endless-note" data-el="trueEndlessNote" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
           <div class="stats" data-el="stats" hidden></div>
-          <div class="result-manual"><button type="button" class="ui-key ui-key--secondary fm-end-btn" data-el="manualEndBtn"><span class="fm-end-text"><strong data-el="manualEndTitle">Field Manual</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span><span class="fm-end-badge" data-el="manualEndBadge" hidden></span></button></div>
+          <div class="result-manual"><button type="button" class="fm-end" data-el="manualEndBtn"><span class="fm-end-top"><span class="fm-end-book" data-el="manualEndBook"><span class="hud-book-badge" data-el="manualEndBadge" hidden></span></span><span class="fm-end-text"><strong data-el="manualEndTitle">Field Manual</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span></span><span class="fm-end-photos" data-el="manualEndPhotos" hidden></span></button></div>
           <div class="result-links" data-el="resultLinks"></div>
           <button type="button" class="ui-key ui-key--quiet eod-hide" data-el="eodHide" aria-label="Hide this card to look at the world behind it">hide ▾</button>
           <div class="build-tag" data-el="buildTag"><span class="build-wm" data-wm="nullion">nullion</span> v${VERSION} · ${BANK_LABEL}</div>
@@ -200,7 +205,9 @@ const CARD_ELS = [
   'eodStack',
   'headline',
   'manualEndBadge',
+  'manualEndBook',
   'manualEndBtn',
+  'manualEndPhotos',
   'manualEndSub',
   'nextDay',
   'puzzleNo',
@@ -234,14 +241,27 @@ export class EndCard {
     this.els.nextDay.textContent = text('end-card.next.waiting');
     // The word "nullion" is always the title's pixel face; the puzzle number joins it in build().
     for (const w of el.querySelectorAll<HTMLElement>('[data-wm]')) w.replaceChildren(wordmarkCanvas(w.dataset.wm!, w.classList.contains('build-wm') ? 1 : 3));
+    // The Field Manual: the HUD's own book (and its unread badge), the logged count beside it, and still photos of
+    // the most recently logged specimens under it.
+    this.els.manualEndBook.prepend(hudBookSvg(32));
     this.els.manualEndBtn.addEventListener('click', () => host.openManual());
     const syncManualBadges = () => {
       const unread = manualStore.unreadCount();
       const found = manualStore.foundCount();
       setSqText(this.els.manualEndSub, found > 0 ? text('end-card.manual.found', { found }) : text('end-card.manual.none'));
-      this.els.manualEndBadge.textContent = `${unread} NEW`;
+      this.els.manualEndBadge.textContent = String(unread);
       this.els.manualEndBadge.hidden = unread === 0;
-      this.els.manualEndBtn.classList.toggle('has-unread', unread > 0);
+      this.els.manualEndBtn.setAttribute('aria-label', unread > 0 ? `Field Manual (${unread} new)` : 'Field Manual');
+      const recent = manualStore.recentSightings(MANUAL_PHOTOS);
+      this.els.manualEndPhotos.replaceChildren(
+        ...recent.map(({ entryId, layer }) => {
+          const frame = document.createElement('span');
+          frame.className = 'fm-photo';
+          frame.append(specimenPhoto(entryId, layer, 44, 34));
+          return frame;
+        }),
+      );
+      this.els.manualEndPhotos.hidden = recent.length === 0;
     };
     syncManualBadges();
     manualStore.subscribe(syncManualBadges);
@@ -807,7 +827,7 @@ export class EndCard {
     const showTip = (t: TierId, linger?: number) => {
       const tab = tabs.get(t)!;
       window.clearTimeout(tipTimer);
-      tip.textContent = TIERS[t].name;
+      tip.replaceChildren(tierIconSmall(t), TIERS[t].name);
       tip.dataset.tier = t;
       tip.style.top = `${tab.offsetTop + tab.offsetHeight / 2}px`;
       tip.style.left = `${tab.offsetLeft + tab.offsetWidth + 8}px`;
@@ -847,7 +867,7 @@ export class EndCard {
           name.className = 'bt-tier';
           name.dataset.tier = t;
           name.textContent = TIERS[t].name;
-          h.append(name, sqSep(), String(mine.length));
+          h.append(tierIconSmall(t), name, sqSep(), String(mine.length));
           const ul = document.createElement('ul');
           ul.className = 'sheet-list ts-list';
           ul.append(...mine.map((x) => this.sheetItem(x.entry, qid, x.via, x.entry.name === own?.name)));
@@ -870,7 +890,7 @@ export class EndCard {
       name.className = 'bt-tier';
       name.dataset.tier = current;
       name.textContent = TIERS[current].name;
-      paneHead.replaceChildren(name, sqSep(), String(counts.get(current)));
+      paneHead.replaceChildren(tierIconSmall(current), name, sqSep(), String(counts.get(current)));
       const answers = tierAnswers(entries, current);
       const ul = document.createElement('ul');
       ul.className = 'sheet-list ts-list';

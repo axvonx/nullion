@@ -76,6 +76,22 @@ describe('Field Manual registry & store', () => {
     expect(store.isFound('crit-mote')).toBe(false);
   });
 
+  it('lists the most recently logged entries, one photo each, newest first', () => {
+    let clock = 0;
+    const store = new ManualStore(openStore(null, true), { now: () => ++clock, migrateV1: false });
+    const mote = MANUAL_ENTRIES.find((e) => e.id === 'crit-mote')!.sightings[0]!.layer;
+    expect(store.recentSightings(3)).toEqual([]);
+    store.log('small-ben', 'ring-2');
+    store.log('crit-mote', mote);
+    store.log('small-ben', 'application');
+    // Small Ben's newest appearance stands for him; he is not listed twice.
+    expect(store.recentSightings(5)).toEqual([
+      { entryId: 'small-ben', layer: 'application' },
+      { entryId: 'crit-mote', layer: mote },
+    ]);
+    expect(store.recentSightings(1)).toEqual([{ entryId: 'small-ben', layer: 'application' }]);
+  });
+
   it('resolves entity, critter, and topic lookups cleanly', () => {
     expect(entryForEntity('r2-clocktower', 'ring-2')?.entry.id).toBe('small-ben');
     expect(entryForEntity('r3-ringosc', 'ring-3')?.entry.id).toBe('lock-ness');

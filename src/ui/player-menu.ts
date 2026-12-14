@@ -294,7 +294,11 @@ export class PlayerMenu {
     const words = el('div');
     words.append(el('div', 'pm-kicker', text('player.you.kicker')));
     words.append(el('div', 'pm-big', deepest.name));
-    if (rare) words.append(el('div', 'pm-dim', text('player.you.rarest', { tier: TIERS[rare].name })));
+    if (rare) {
+      const line = el('div', 'pm-dim pm-rarest');
+      line.append(tierIconSmall(rare), text('player.you.rarest', { tier: TIERS[rare].name }));
+      words.append(line);
+    }
     hero.append(words);
     root.append(hero);
     root.append(
