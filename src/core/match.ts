@@ -199,6 +199,39 @@ const GENERIC_TAILS = [
 ];
 
 /**
+ * Short forms players type for a prompt's noun ("Lua VM" for "Lua virtual machine"): when a suffix of the prompt's
+ * subject is one of these phrases, its short form is a tail too (GitHub #5: "Parrot VM" was rejected for "Name a
+ * bytecode virtual machine" while "Parrot virtual machine" was accepted).
+ */
+// Only "vm" (measured 2026-12-14 over the approved bank): "db" for database made "java" an answer through "Java DB";
+// "fs" and "os" are generic tails already.
+const NOUN_SHORT: Readonly<Record<string, string>> = { 'virtual machine': 'vm' };
+
+/** Two-letter words a player types as words, never as an answer's short form ("IS lock" is not "is"). */
+const WORDS_2: ReadonlySet<string> = new Set([
+  'am', 'an', 'as', 'at', 'be', 'by', 'do', 'go', 'he', 'hi', 'if', 'in', 'is', 'it', 'me', 'my', 'no', 'of', 'oh', 'ok',
+  'on', 'or', 'ox', 're', 'so', 'to', 'up', 'us', 'we', 'ye', 'yo', 'xx',
+]);
+
+/**
+ * The prompt's noun as tails, longest first: every trailing run of the subject's words ("bytecode virtual machine",
+ * "virtual machine", "machine"), each with its NOUN_SHORT form. Before 2026-12-14 only the whole subject and its last
+ * word were tails, so "Lua virtual machine" kept "lua virtual" (GitHub #5).
+ */
+export function subjectTails(prompt: string | undefined): string[] {
+  if (!prompt) return [];
+  const ws = promptSubject(prompt).toLowerCase().split(/\s+/).filter(Boolean);
+  const out = new Set<string>();
+  for (let i = 0; i < ws.length; i++) {
+    const t = ws.slice(i).join(' ');
+    out.add(t);
+    const sh = NOUN_SHORT[t];
+    if (sh) out.add(sh);
+  }
+  return [...out];
+}
+
+/**
  * Words a word-order match ignores: function words only. Dropping more (the prompt's noun, generic tails) made it a
  * loose word-subset match: "B*-tree" scored as Btrfs and "bloom filter" as the Bloom join (measured 2026-12-08).
  */
@@ -309,10 +342,9 @@ export class CategoryIndex {
     refuse: readonly string[] = [],
   ) {
     this.refuse = new Set(refuse);
-    const subject = prompt ? promptSubject(prompt).toLowerCase() : undefined;
-    const head = subject?.split(/\s+/).at(-1);
+    const own = subjectTails(prompt);
     // Longest first, so "memory allocator" is tried before "allocator".
-    this.tails = [...new Set([...(subject ? [subject] : []), ...(head ? [head] : []), ...GENERIC_TAILS, ...strip])].sort((a, b) => b.length - a.length);
+    this.tails = [...new Set([...own, ...GENERIC_TAILS, ...strip])].sort((a, b) => b.length - a.length);
     for (const e of entries) {
       enforce(e.keys.length > 0, `entry ${e.name} has no keys`);
       for (const k of e.keys) {
@@ -322,6 +354,9 @@ export class CategoryIndex {
         this.byKey.set(k, e);
       }
     }
+    // A category whose answers are letters (RISC-V's M, V, Q) takes a one-letter short form ("P" for "P extension");
+    // elsewhere a single letter is no answer ("v" for the V operating system, "z" for Z shell).
+    const letterNamed = entries.filter((e) => normalize(e.name).length === 1).length >= 2;
     for (const e of entries) {
       for (const form of e.forms ?? []) {
         // A multi-word name ending in a plural also answers to its singular ("Wieferich prime" for "Wieferich primes",
@@ -330,8 +365,13 @@ export class CategoryIndex {
         // Wikipedia titles are singular and the typo step had corrected them (2026-12-08).
         const ws = form.toLowerCase().trim().split(/\s+/);
         const singulars = ws.length > 1 ? singular(ws[ws.length - 1]!).map((s) => normalize([...ws.slice(0, -1), s].join(' '))) : [];
+        // A short form under 3 characters only when it is a name minus the prompt's own noun ("LU" for "LU
+        // factorization" in "Name a matrix factorization", GitHub #5), never minus a generic tail or a strip: noun
+        // ("P system" -> "p" is junk in a category that strips "system"); never a common two-letter word; one letter
+        // only in a letter-named category.
+        const viaOwn = new Set(phrasings(form, own)[1]);
         for (const k of [...phrasings(form, this.tails)[1], ...singulars]) {
-          if (k.length < 3 || this.byKey.has(k)) continue;
+          if ((k.length < 3 && !(viaOwn.has(k) && (k.length === 2 ? !WORDS_2.has(k) : letterNamed))) || this.byKey.has(k)) continue;
           const prior = this.byShort.get(k);
           this.byShort.set(k, prior === undefined || prior === e ? e : null);
         }

@@ -8,6 +8,7 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Matching: an answer's name minus any trailing part of the prompt's noun counts ("Lua virtual machine", "Parrot VM"), and a one- or two-letter short form counts when it is a name minus the prompt's noun ("P" for P extension, "LU"), except common two-letter words and single letters outside letter-named categories (GitHub #5) (minor)
 - Each prompt shows its scope in one dim line under it from the start (`bank/subtitles.json`, the 157 subtitles ticked on `REVIEW-subtitles.md`), instead of only in the hint after two misses (GitHub #6) (minor)
 - End card panel loses its stacked slice; stowed, the panel goes and only the show key is left (patch)
 

@@ -150,6 +150,33 @@ describe('matching', () => {
     expect(idx.check('deez lock').kind).toBe('rejected');
   });
 
+  describe('short forms by the prompt\'s own noun (GitHub #5, 2026-12-14)', () => {
+    const e = (name: string, ...aliases: string[]) => ({ name, tier: 'npe' as const, keys: [name, ...aliases].map(normalize), forms: [name, ...aliases] });
+    const riscv = new CategoryIndex([e('M'), e('V'), e('P extension'), e('Zicsr')], 'Name a RISC-V extension');
+    const mats = new CategoryIndex([e('LU decomposition', 'LU factorization'), e('QR decomposition', 'QR factorization')], 'Name a matrix factorization');
+    const locks = new CategoryIndex([e('shared lock', 'S lock'), e('IS lock'), e('IX lock'), e('mutex')], 'Name a type of lock');
+    const vms = new CategoryIndex([e('Lua'), e('Parrot virtual machine'), e('Dalvik', 'Dalvik VM')], 'Name a bytecode virtual machine');
+    const oses = new CategoryIndex([e('V operating system'), e('Linux')], 'Name an operating system');
+    const name = (idx: CategoryIndex, g: string) => { const r = idx.check(g); return r.kind === 'accepted' ? r.entry.name : 'rejected'; };
+    it('takes a letter in a letter-named category and a two-letter form minus the prompt noun', () => {
+      expect(name(riscv, 'P')).toBe('P extension');
+      expect(name(mats, 'LU')).toBe('LU decomposition');
+      expect(name(mats, 'qr')).toBe('QR decomposition');
+      expect(name(locks, 'IX')).toBe('IX lock');
+    });
+    it('never takes a letter elsewhere, a common two-letter word, or a form minus a generic tail', () => {
+      expect(name(locks, 's')).toBe('rejected');
+      expect(name(locks, 'is')).toBe('rejected');
+      expect(name(oses, 'v')).toBe('rejected');
+    });
+    it('strips any trailing run of the prompt noun, and VM for virtual machine', () => {
+      expect(name(vms, 'Lua virtual machine')).toBe('Lua');
+      expect(name(vms, 'Lua VM')).toBe('Lua');
+      expect(name(vms, 'Parrot VM')).toBe('Parrot virtual machine');
+      expect(name(vms, 'Dalvik virtual machine')).toBe('Dalvik');
+    });
+  });
+
   describe('other phrasings of the same answer are exact, not typos', () => {
     const locks = new CategoryIndex(
       [
