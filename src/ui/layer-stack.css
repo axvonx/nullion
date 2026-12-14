@@ -1,0 +1,8 @@
+/* The right-hand layer stack (src/ui/layer-stack.ts). Its main rules live in src/style.css; this file holds fixes
+   kept out of that shared sheet. */
+
+@media (max-width: 640px) {
+  /* Phones: the tier gauge hugs its icon column at the right edge. Stretched, it took the width of the stack's widest
+     child (the "N stack frames" line), a box about twice as wide as its icons (owner, 2026-12-14). */
+  .layer-stack .ls-rarity { width: fit-content; margin-left: auto; }
+}

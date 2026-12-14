@@ -7,6 +7,7 @@ import { enforce } from '../core/enforce';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
 import { look, reducedMotion } from '../looks';
 import { tierIcon } from './tier-icons';
+import './layer-stack.css';
 
 /**
  * RHS top-down application stack indicator.
