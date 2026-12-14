@@ -19,7 +19,7 @@ describe('answer bank files', () => {
   it('every approved category builds an answer set (one Bit Flip, no ambiguous keys)', async () => {
     const terms = await loadBankTerms(BANK_QUESTIONS.map((q) => q.id));
     expect(() => buildAnswerSet('bank', 'Bank', terms, BANK_QUESTIONS)).not.toThrow();
-  });
+  }, 30_000); // loads the whole bank: ~3-4 s under the full suite, over the 5 s default when the machine is busy
 
   it('keeps the deep answers the user named', async () => {
     const qs = BANK_QUESTIONS.filter((q) => q.id === 'lock' || q.id === 'data-structure');
