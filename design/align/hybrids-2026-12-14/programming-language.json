@@ -1,0 +1,68 @@
+{
+ "id": "programming-language",
+ "excluded": [
+  "6502-instruction",
+  "arm-instruction",
+  "build-tool",
+  "c-stdlib-function",
+  "compiler",
+  "cpp-stdlib-name",
+  "css-framework",
+  "dependency-injection-framework",
+  "executable-format",
+  "frontend-ui-library",
+  "go-stdlib-package",
+  "hardware-description-language",
+  "ide",
+  "java-stdlib-class",
+  "logging-library",
+  "markup-language",
+  "nodejs-core-module",
+  "parser-generator",
+  "python-stdlib-module",
+  "ruby-gem",
+  "rust-crate",
+  "serialization-format",
+  "sql-keyword",
+  "state-management-library",
+  "text-editor",
+  "web-framework",
+  "x86-instruction"
+ ],
+ "hybrids": {
+  "build-tool": {
+   "icmake": "Scripts are written in a C-like procedural language that icmake compiles and executes."
+  },
+  "compiler": {
+   "Idris 2": "Both a dependently typed programming language and its compiler",
+   "Vyper": "A Python-like smart-contract programming language, also named for its compiler",
+   "Koka": "A programming language in its own right, not merely an implementation",
+   "Persistent S-algol": "A persistent-programming language variant, defined and implemented as its own language",
+   "Mezzo": "An ML-family programming language with its own syntax and semantics"
+  },
+  "hardware-description-language": {
+   "Dahlia": "Described as a programming language for accelerator design, compiled by its own compiler.",
+   "DSLX": "Standalone Rust-like language compiled by the XLS toolchain.",
+   "Clash": "Haskell-subset language compiled by its own compiler.",
+   "SpecC": "ANSI C-based language with its own compiler."
+  },
+  "ide": {
+   "Turbo Prolog": "Distinct Prolog dialect with its own syntax and semantics, compiled by the product.",
+   "GLBasic": "A BASIC dialect with its own compiler; counts as a programming language.",
+   "CA-Realizer": "Realizer is a BASIC dialect, a language bundled with its environment.",
+   "Interlisp-D": "Implementation of the Interlisp language, which answers as that Lisp dialect."
+  },
+  "markup-language": {
+   "Typst": "Typst's markup embeds a scripting language that the compiler executes"
+  },
+  "parser-generator": {
+   "Rascal": "Rascal is a metaprogramming language with its own syntax and semantics, so it is a programming language."
+  },
+  "ruby-gem": {
+   "puppet": "Includes the Puppet declarative language, which the Puppet agent compiles and executes."
+  },
+  "text-editor": {
+   "SciTECO": "A TECO dialect: a macro programming language that is also the editor's command language."
+  }
+ }
+}

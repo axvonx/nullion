@@ -223,8 +223,12 @@
  ],
  "Radau IIA": [
   [
-   "radau iia",
+   "radau5",
    null
+  ],
+  [
+   "radau",
+   "stiff"
   ]
  ],
  "IDA": [
@@ -367,7 +371,7 @@
    "imex"
   ]
  ],
- "RKF45": [
+ "Runge–Kutta–Fehlberg method": [
   [
    "rkf45",
    null
@@ -527,16 +531,6 @@
   [
    "lsode",
    null
-  ]
- ],
- "RADAU": [
-  [
-   "radau5",
-   null
-  ],
-  [
-   "radau",
-   "stiff"
   ]
  ],
  "Cash-Karp": [

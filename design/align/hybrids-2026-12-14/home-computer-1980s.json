@@ -1,0 +1,23 @@
+{
+ "id": "home-computer-1980s",
+ "excluded": [
+  "computer-component",
+  "defunct-computer-company",
+  "emulator",
+  "ide",
+  "microprocessor",
+  "operating-system",
+  "personal-computer-1970s",
+  "video-game-console"
+ ],
+ "hybrids": {
+  "personal-computer-1970s": {
+   "NEC PC-8001": "Japanese personal/home micro sold from 1979 well into the 1980s."
+  },
+  "video-game-console": {
+   "XEGS": "Same Atari XE-based 1987 machine; works as a full 8-bit home computer with keyboard",
+   "CreatiVision": "Console with BASIC keyboard add-on, sold as a home computer in the early 1980s",
+   "VTech CreatiVision": "Same machine; the keyboard version was marketed as a 1980s home computer"
+  }
+ }
+}

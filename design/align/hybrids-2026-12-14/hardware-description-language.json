@@ -1,0 +1,12 @@
+{
+ "id": "hardware-description-language",
+ "excluded": [
+  "cad-software",
+  "ide"
+ ],
+ "hybrids": {
+  "cad-software": {
+   "atopile": "A declarative language for describing electronic circuits and boards as code, compiled to PCB designs."
+  }
+ }
+}

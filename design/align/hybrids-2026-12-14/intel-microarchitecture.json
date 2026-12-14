@@ -1,0 +1,11 @@
+{
+ "id": "intel-microarchitecture",
+ "excluded": [
+  "amd-microarchitecture",
+  "cpu-socket",
+  "gpu-microarchitecture",
+  "simd-extension",
+  "x86-cpu-feature-flag"
+ ],
+ "hybrids": {}
+}

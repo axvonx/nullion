@@ -1,0 +1,23 @@
+{
+ "id": "frontend-ui-library",
+ "excluded": [
+  "build-tool",
+  "gui-toolkit",
+  "programming-language",
+  "typeface"
+ ],
+ "hybrids": {
+  "gui-toolkit": {
+   "Uno Platform": "C# UI framework that compiles to WebAssembly and renders web apps in the browser."
+  },
+  "programming-language": {
+   "Hyperscript": "_hyperscript is a front-end DOM-scripting library, htmx/Alpine-style, for web interactivity",
+   "Flapjax": "Reactive JavaScript library for building browser-side web interfaces",
+   "Imba": "Language bundled with a UI framework and DOM rendering for web front ends",
+   "LZX": "OpenLaszlo's UI markup and component framework for browser rich internet apps"
+  },
+  "typeface": {
+   "Font Awesome": "Icon toolkit with JS SVG library and official React, Vue, Angular components."
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "linux-network-interface-type",
+ "excluded": [
+  "bus-standard",
+  "etc-file",
+  "network-protocol",
+  "routing-protocol",
+  "unix-command"
+ ],
+ "hybrids": {
+  "bus-standard": {
+   "FireWire": "Linux firewire-net creates IP-over-1394 interfaces with their own ARPHRD_IEEE1394 link type.",
+   "IrDA": "Linux IrDA stack provided irda0 network devices with ARPHRD_IRDA, though since removed.",
+   "HIPPI": "Linux has a HIPPI link-layer device type (hip0, ARPHRD_HIPPI) used by the RoadRunner driver."
+  },
+  "network-protocol": {
+   "IEEE 1394": "Linux firewire-net creates ieee1394 link-type interfaces",
+   "IEEE 802.1Q": "Linux vlan interface type is 802.1Q",
+   "CAIF": "Linux kernel has caif network device type"
+  },
+  "routing-protocol": {
+   "B.A.T.M.A.N.": "batman-adv creates bat0 interfaces, created with `ip link add type batadv`; a mesh routing protocol and a device type."
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "game-engine",
+ "excluded": [
+  "3d-modeling-software",
+  "dos-game",
+  "emulator",
+  "graphics-api",
+  "physics-engine",
+  "programming-language"
+ ],
+ "hybrids": {
+  "dos-game": {
+   "Forgotten Realms: Unlimited Adventures": "Game-creation system running the Gold Box engine, like RPG Maker.",
+   "3D Construction Kit": "Game-creation system with its own runtime, like RPG Maker or GameMaker."
+  },
+  "programming-language": {
+   "KiriKiri Z": "KiriKiri is a well-known visual novel engine, and this is a version of it.",
+   "NScripter2": "NScripter is a visual novel engine and runtime.",
+   "Suika2": "Visual novel engine that runs scripted games.",
+   "Light.vn": "Visual novel engine used to build and run VN games."
+  }
+ }
+}

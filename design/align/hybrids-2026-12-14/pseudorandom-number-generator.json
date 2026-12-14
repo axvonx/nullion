@@ -1,0 +1,13 @@
+{
+ "id": "pseudorandom-number-generator",
+ "excluded": [
+  "non-cryptographic-hash-function",
+  "probability-distribution"
+ ],
+ "hybrids": {
+  "non-cryptographic-hash-function": {
+   "mx3": "Described by its author as a bit mixer, PRNG, and hash; ships a PRNG.",
+   "prvhash": "Pseudo-random-value hash whose core is a PRNG; the author documents it as a generator."
+  }
+ }
+}

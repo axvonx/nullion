@@ -1,5 +1,6 @@
 # Scope: Name an elliptic curve
 id: elliptic-curve · by: claude (draft: the owner may veto any line)
+subtitle: A specific named curve, not a general model or signature or key-exchange scheme built on it
 
 A named elliptic curve over a finite field, as standardized, implemented or published: the name a standard, library or paper gives the curve, including its common alias. The answer is the curve itself, not a scheme, protocol, coordinate form or implementation built on it. Covers curves from NIST, SEC, ANSI, Brainpool, RFCs, pairing and zero-knowledge systems, and research catalogues such as SafeCurves, from current use and history.
 

@@ -1,0 +1,20 @@
+{
+ "id": "cryptographic-hash-function",
+ "excluded": [
+  "block-cipher",
+  "error-code",
+  "java-stdlib-class",
+  "key-derivation-function",
+  "non-cryptographic-hash-function",
+  "python-stdlib-module",
+  "unix-command"
+ ],
+ "hybrids": {
+  "block-cipher": {
+   "EnRUPT": "Same-named SHA-3 competition candidate hash function with published specification, alongside its cipher mode."
+  },
+  "non-cryptographic-hash-function": {
+   "Edon-R": "SHA-3 competition candidate with published specification, designed for preimage and collision resistance."
+  }
+ }
+}

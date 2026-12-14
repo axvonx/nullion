@@ -7,7 +7,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - P-256 | secp256r1 | prime256v1 | NIST P256 (auto)
 
 ## Null pointer exception
-- secp256k1 | K-256 (auto)
+- secp256k1 | K-256 | y^2 = x^3 + 7 (auto)
 - P-521 | secp521r1 | NIST P521 (auto)
 - P-192 | secp192r1 | prime192v1 (auto)
 - P-224 | secp224r1 (auto)

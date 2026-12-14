@@ -1,0 +1,18 @@
+{
+ "id": "cryptographic-attack",
+ "excluded": [
+  "block-cipher",
+  "cryptographic-hash-function",
+  "data-breach",
+  "historical-cipher",
+  "network-protocol",
+  "penetration-testing-tool",
+  "public-key-encryption-scheme",
+  "web-attack"
+ ],
+ "hybrids": {
+  "penetration-testing-tool": {
+   "sslstrip": "Names the SSL stripping HTTPS-downgrade attack on TLS deployment, as well as the tool."
+  }
+ }
+}

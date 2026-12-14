@@ -1,0 +1,24 @@
+{
+ "id": "process-vm",
+ "excluded": [
+  "compiler",
+  "emulator",
+  "executable-format",
+  "hypervisor",
+  "programming-language"
+ ],
+ "hybrids": {
+  "compiler": {
+   "GCJ": "libgcj includes a Java bytecode interpreter alongside the compiler.",
+   "Excelsior JET": "A full JVM implementation that runs Java bytecode, with AOT and JIT.",
+   "GNU Compiler for Java": "Same as GCJ: libgcj runtime interprets JVM bytecode.",
+   "STklos": "Scheme implementation built around a bytecode virtual machine."
+  },
+  "programming-language": {
+   "AngelScript": "An embeddable scripting engine that compiles to bytecode and runs it on its own VM.",
+   "Little Smalltalk": "A classic bytecode virtual machine implementation of Smalltalk.",
+   "Gauche": "Scheme implementation that compiles to VM instructions executed by its bytecode VM.",
+   "Chibi Scheme": "A small embeddable Scheme implementation that compiles to and runs bytecode on its own VM."
+  }
+ }
+}

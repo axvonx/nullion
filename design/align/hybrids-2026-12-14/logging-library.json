@@ -1,0 +1,11 @@
+{
+ "id": "logging-library",
+ "excluded": [
+  "debugger",
+  "environment-variable",
+  "linux-tracing-tool",
+  "profiler",
+  "unix-daemon"
+ ],
+ "hybrids": {}
+}

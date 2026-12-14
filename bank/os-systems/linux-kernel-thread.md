@@ -69,6 +69,8 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 - events (auto)
 - kpsmoused (auto)
 - kdmflush (auto)
+- irq thread | irq/9-acpi (auto)
+- swapper (auto)
 
 ## Bit Flip
 - idle_inject | idle injection thread

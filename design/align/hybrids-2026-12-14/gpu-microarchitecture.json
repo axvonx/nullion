@@ -1,0 +1,23 @@
+{
+ "id": "gpu-microarchitecture",
+ "excluded": [
+  "amd-microarchitecture",
+  "bus-standard",
+  "graphics-api",
+  "graphics-card",
+  "intel-microarchitecture",
+  "memory-technology"
+ ],
+ "hybrids": {
+  "graphics-api": {
+   "Rendition Verite": "Vérité is Rendition's own graphics chip family, a named legacy GPU design generation.",
+   "Microsoft Talisman": "Talisman was a hardware reference architecture for tiled, layer-compositing 3D graphics, not just software."
+  },
+  "graphics-card": {
+   "Apple AGX": "Apple's GPU architecture family behind its G13 to G16 generations."
+  },
+  "intel-microarchitecture": {
+   "Knights Mill": "Xeon Phi many-core accelerator, a GPU-like parallel design like Knights Corner/Landing, aimed at deep learning."
+  }
+ }
+}

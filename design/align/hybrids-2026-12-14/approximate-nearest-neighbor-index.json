@@ -1,0 +1,14 @@
+{
+ "id": "approximate-nearest-neighbor-index",
+ "excluded": [
+  "clustering-algorithm",
+  "data-structure",
+  "database"
+ ],
+ "hybrids": {
+  "data-structure": {
+   "cover tree": "Metric-space nearest-neighbour index with (1+ε) approximate queries, same family as vp-tree.",
+   "M-tree": "Metric-space similarity-search index, a tree-based sibling of vp-tree and ball tree."
+  }
+ }
+}

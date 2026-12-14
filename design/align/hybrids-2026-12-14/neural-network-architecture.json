@@ -1,0 +1,13 @@
+{
+ "id": "neural-network-architecture",
+ "excluded": [
+  "clustering-algorithm",
+  "computing-benchmark",
+  "gradient-based-optimizer"
+ ],
+ "hybrids": {
+  "clustering-algorithm": {
+   "growing neural gas": "Fritzke's unsupervised neural network that grows nodes and edges; a named neural architecture."
+  }
+ }
+}

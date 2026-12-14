@@ -12,6 +12,7 @@ A real, documented failure of software or computer systems that has its own name
 - Failures with a name or a documented story, whether the cause was software, firmware, or a hardware flaw that software exposed.
 - Failures of historical or current systems, in any domain: aerospace, medical, finance, consumer electronics, telecoms.
 - Named vulnerabilities that became a failure with a documented story, such as Heartbleed.
+- 2024 CrowdStrike incident (align 2026-12-14: Named defective-update failure with a famous story; bank already includes AT&T 1990 crash.)
 
 ## Out
 - Bug types in general, such as off-by-one, null pointer, race condition, memory leak, heisenbug. These are the Examples, not answers.
@@ -26,3 +27,6 @@ A real, documented failure of software or computer systems that has its own name
 - leak: Heartbleed
 - race: Therac-25
 - heisenbug: Mars Pathfinder priority inversion
+
+## Rulings
+- 2026-12-14 · 2024 CrowdStrike incident is in · by: align (Opus tie-break) · owner may veto

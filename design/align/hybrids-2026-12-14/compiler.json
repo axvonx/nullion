@@ -1,0 +1,22 @@
+{
+ "id": "compiler",
+ "excluded": [
+  "build-tool",
+  "disassembler",
+  "parser-generator",
+  "static-analysis-tool"
+ ],
+ "hybrids": {
+  "build-tool": {
+   "esbuild": "Compiles TypeScript/JSX to JavaScript and lowers modern syntax; a source-to-source translator."
+  },
+  "parser-generator": {
+   "TMG": "Language whose translator compiles TMG programs to machine code; it is a compiler-writing language",
+   "TREE-META": "Compiles its own language into target code, a META II descendant that builds trees",
+   "META II": "Compiles its rule-based language into code for a stack-machine VM"
+  },
+  "static-analysis-tool": {
+   "Oxc": "Includes a transformer that transpiles TypeScript/JSX to JavaScript; its name stands for JavaScript Oxidation Compiler."
+  }
+ }
+}

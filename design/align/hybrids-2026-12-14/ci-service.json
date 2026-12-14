@@ -1,0 +1,9 @@
+{
+ "id": "ci-service",
+ "excluded": [
+  "build-tool",
+  "git-hosting-service",
+  "test-framework"
+ ],
+ "hybrids": {}
+}

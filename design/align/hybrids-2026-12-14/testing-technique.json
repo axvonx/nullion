@@ -1,0 +1,13 @@
+{
+ "id": "testing-technique",
+ "excluded": [
+  "bug",
+  "software-metric",
+  "test-framework"
+ ],
+ "hybrids": {
+  "software-metric": {
+   "MC/DC coverage": "MC/DC is a named coverage criterion, explicitly listed in C's coverage criteria."
+  }
+ }
+}

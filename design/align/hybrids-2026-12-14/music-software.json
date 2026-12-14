@@ -1,0 +1,14 @@
+{
+ "id": "music-software",
+ "excluded": [
+  "audio-format",
+  "educational-software",
+  "media-player",
+  "music-streaming-service"
+ ],
+ "hybrids": {
+  "audio-format": {
+   "AHX": "Tracker program for composing chiptune-style music."
+  }
+ }
+}

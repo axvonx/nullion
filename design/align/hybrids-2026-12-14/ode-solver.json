@@ -1,0 +1,8 @@
+{
+ "id": "ode-solver",
+ "excluded": [
+  "numerical-quadrature-rule",
+  "numerical-root-finding-method"
+ ],
+ "hybrids": {}
+}

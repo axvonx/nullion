@@ -1,0 +1,18 @@
+{
+ "id": "classic-ai-program",
+ "excluded": [
+  "modern-ai-system",
+  "programming-language"
+ ],
+ "hybrids": {
+  "programming-language": {
+   "GNU Prolog": "Prolog system (1999), a logic-programming AI language",
+   "Visual Prolog": "Commercial Prolog AI-oriented system, pre-2012",
+   "2APL": "Multi-agent programming platform for BDI agents, pre-2012",
+   "Poplog": "AI development environment with POP-11, from the 1980s",
+   "GOLOG": "Robot action and planning language from the 1990s",
+   "AgentSpeak": "BDI agent language, 1990s, with the Jason implementation",
+   "CRM114": "Statistical classifier and spam filter language, early 2000s"
+  }
+ }
+}

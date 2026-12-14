@@ -1,0 +1,13 @@
+{
+ "id": "file-sharing",
+ "excluded": [
+  "cdn",
+  "cloud-storage",
+  "email-client"
+ ],
+ "hybrids": {
+  "cloud-storage": {
+   "Peergos": "Peer-to-peer encrypted filesystem built on IPFS, used to share files."
+  }
+ }
+}

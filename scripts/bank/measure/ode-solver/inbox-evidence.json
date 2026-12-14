@@ -493,7 +493,7 @@
    "when": "2026-12-07"
   }
  ],
- "Gauss-Legendre IRK": [
+ "Gauss–Legendre method": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "IRKGaussLegendre",
@@ -985,14 +985,6 @@
    "when": "2026-12-06"
   }
  ],
- "RADAU": [
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
-   "text": "deSolveDiffEq.radau",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "RK44": [
   {
    "source": "https://math.ivanovo.ac.ru/dalgebra/Khashin/rk/sh_rk.html",
@@ -1097,20 +1089,6 @@
    "when": "2026-12-07"
   }
  ],
- "RKF45": [
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
-   "text": "FEHLBERG_6_4_5",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
-   "text": "Runge–Kutta–Fehlberg method",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ROS34PW1a": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -1133,6 +1111,14 @@
    "text": "GIRadauIA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "Radau IIA": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
+   "text": "deSolveDiffEq.radau",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Ralston's second-order method": [
@@ -1267,6 +1253,20 @@
    "when": "2026-12-07"
   }
  ],
+ "Runge–Kutta–Fehlberg method": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
+   "text": "FEHLBERG_6_4_5",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
+   "text": "Runge–Kutta–Fehlberg method",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "SAYFY_ABURUB_6_3_4": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -1307,20 +1307,6 @@
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "SDIRK_2_1_2",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SDIRK_5_3_4": [
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
-   "text": "SDIRK_5_3_4",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
-   "text": "ZONNEVELD_5_3_4",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1541,6 +1527,20 @@
   {
    "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
    "text": "Yoshida",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zonneveld 5(3)4": [
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
+   "text": "SDIRK_5_3_4",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
+   "text": "ZONNEVELD_5_3_4",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

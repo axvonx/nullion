@@ -1,0 +1,26 @@
+{
+ "id": "character-encoding",
+ "excluded": [
+  "block-cipher",
+  "cryptographic-hash-function",
+  "historical-cipher",
+  "keyboard-layout",
+  "lossless-compression-algorithm",
+  "serialization-format",
+  "stream-cipher",
+  "typeface"
+ ],
+ "hybrids": {
+  "historical-cipher": {
+   "Polybius square": "Maps each letter to a pair of numbers, a coded character set.",
+   "Baconian cipher": "Maps each letter to a fixed 5-bit binary group, effectively a 5-bit character code.",
+   "Tap code": "Maps letters to numbered tap pairs, a telegraph-style character code."
+  },
+  "keyboard-layout": {
+   "ISIRI 2901": "ISIRI 2901 is also an Iranian 8-bit Farsi coded character set standard."
+  },
+  "typeface": {
+   "Zawgyi": "Zawgyi is a non-standard Burmese character encoding, widely used on Myanmar devices, as well as a font."
+  }
+ }
+}

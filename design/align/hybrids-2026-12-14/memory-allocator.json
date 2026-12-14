@@ -1,0 +1,24 @@
+{
+ "id": "memory-allocator",
+ "excluded": [
+  "c-stdlib-function",
+  "cpp-stdlib-name",
+  "data-structure",
+  "debugger",
+  "garbage-collection-algorithm",
+  "linux-system-call",
+  "profiler",
+  "win32-api-function"
+ ],
+ "hybrids": {
+  "cpp-stdlib-name": {
+   "monotonic_buffer_resource": "Arena/region allocator that hands out blocks from a buffer and releases them all at once."
+  },
+  "data-structure": {
+   "lookaside list": "Windows kernel cache of fixed-size blocks that hands out and reclaims them on request, a pool allocator."
+  },
+  "profiler": {
+   "gperftools": "Bundles TCMalloc, a named general-purpose heap allocator, alongside its profilers."
+  }
+ }
+}

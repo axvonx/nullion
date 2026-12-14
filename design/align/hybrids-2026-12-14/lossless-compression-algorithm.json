@@ -1,0 +1,11 @@
+{
+ "id": "lossless-compression-algorithm",
+ "excluded": [
+  "archive-file-format",
+  "character-encoding",
+  "cryptographic-hash-function",
+  "error-code",
+  "non-cryptographic-hash-function"
+ ],
+ "hybrids": {}
+}

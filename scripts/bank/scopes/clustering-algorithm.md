@@ -18,6 +18,8 @@ A named algorithm that partitions or groups unlabeled data points by similarity,
 - Named variants and extensions of the above (bisecting k-means, OPTICS-xi, DBSCAN++).
 - Algorithms named by their authors or by a short project name (Ward, Shi–Malik, Chameleon).
 - Co-clustering algorithms that group rows and columns together (spectral co-clustering).
+- Leiden algorithm (align 2026-12-14: Players call it graph clustering; Chinese whispering and MCL already count.)
+- Louvain method (align 2026-12-14: Players call it graph clustering; Chinese whispering and MCL already count.)
 
 ## Out
 - Supervised classifiers and nearest-neighbour methods (k-NN, SVM, decision trees).
@@ -34,3 +36,7 @@ A named algorithm that partitions or groups unlabeled data points by similarity,
 - leak: HDBSCAN, k-medoids, CLIQUE, STING, Chameleon
 - race: BIRCH, Mean Shift, CURE, DENCLUE, self-organising maps
 - heisenbug: WaveCluster, COBWEB, ROCK, adaptive resonance theory, PROCLUS
+
+## Rulings
+- 2026-12-14 · Leiden algorithm is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Louvain method is in · by: align (two Sonnet calls agreed) · owner may veto

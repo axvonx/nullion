@@ -1,5 +1,6 @@
 # Scope: Name a physics engine
 id: physics-engine · by: claude (draft: the owner may veto any line)
+subtitle: The physics library itself, not a game engine, robot simulator, or a binding/wrapper
 
 A named software library or program that steps a physics simulation (rigid bodies, collisions, joints, cloth, particles or fluids) under its own project name, as people say it in games, robotics, web work or research. Current or historical, open or proprietary, in any language or platform. The engine is the simulator itself, not the game, the robot or the scene it runs.
 

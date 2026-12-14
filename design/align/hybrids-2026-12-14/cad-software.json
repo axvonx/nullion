@@ -1,0 +1,21 @@
+{
+ "id": "cad-software",
+ "excluded": [
+  "3d-model-file-format",
+  "3d-modeling-software",
+  "game-engine",
+  "hardware-description-language"
+ ],
+ "hybrids": {
+  "3d-model-file-format": {
+   "3DM": "Rhino 3D is a conceptual NURBS CAD program, and OpenNURBS is a CAD library.",
+   "Generative Modelling Language": "A scripting language and environment for precise procedural shape modeling, like OpenSCAD."
+  },
+  "3d-modeling-software": {
+   "Geomagic Freeform": "Haptic freeform modeling used for engineered, manufacturable product design; direct-modeling CAD.",
+   "Alias PowerAnimator": "Alias surfacing system used for industrial and automotive design; NURBS CAD.",
+   "solidThinking Evolve": "NURBS industrial design modeler, a conceptual CAD tool for product design.",
+   "Gravity Sketch": "Conceptual 3D design tool used for industrial and automotive product design."
+  }
+ }
+}

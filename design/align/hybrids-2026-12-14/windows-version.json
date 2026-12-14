@@ -1,0 +1,13 @@
+{
+ "id": "windows-version",
+ "excluded": [
+  "antivirus",
+  "file-manager",
+  "graphics-api",
+  "ide",
+  "office-program",
+  "web-browser",
+  "windows-service"
+ ],
+ "hybrids": {}
+}

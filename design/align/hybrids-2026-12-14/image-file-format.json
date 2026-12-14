@@ -1,0 +1,21 @@
+{
+ "id": "image-file-format",
+ "excluded": [
+  "3d-model-file-format",
+  "archive-file-format",
+  "color-space",
+  "file-extension",
+  "lossless-compression-algorithm",
+  "typeface",
+  "video-codec"
+ ],
+ "hybrids": {
+  "lossless-compression-algorithm": {
+   "WebP lossless": "Lossless mode of the WebP raster image format, stored in .webp image files."
+  },
+  "video-codec": {
+   "BRender Pixel": "BRender's .pix pixelmap is a single-image raster file format.",
+   "Alias PIX": "Alias Research's .pix raster image format, a single-picture file."
+  }
+ }
+}

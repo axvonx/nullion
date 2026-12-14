@@ -1,0 +1,26 @@
+{
+ "id": "mobile-operating-system",
+ "excluded": [
+  "apple-framework",
+  "macos-version",
+  "wearable",
+  "windows-version"
+ ],
+ "hybrids": {
+  "windows-version": {
+   "Windows CE 4.2": "Windows CE, base of Windows Mobile 2003, named in card",
+   "Windows Mobile 5": "Windows Mobile PDA/phone OS",
+   "Windows Mobile 6": "Windows Mobile PDA/phone OS",
+   "Windows Pocket PC 2000": "Pocket PC PDA OS, named in card",
+   "Windows Pocket PC 2002": "Pocket PC PDA OS, named in card",
+   "Windows RT 8.1": "ARM tablet OS",
+   "Windows CE 1.0": "Windows CE, handheld PC/PDA OS, named in card",
+   "Windows CE 2.0": "Windows CE, handheld PC/PDA OS, named in card",
+   "Windows CE 3.0": "Windows CE, base of Pocket PC 2000, named in card",
+   "Windows Phone 7.8": "Smartphone OS, Windows Phone line",
+   "Windows CE 2.1": "Windows CE, handheld/PDA OS, named in card",
+   "Windows CE 2.11": "Windows CE, handheld/PDA OS, named in card",
+   "Windows CE 2.12": "Windows CE, handheld/PDA OS, named in card"
+  }
+ }
+}

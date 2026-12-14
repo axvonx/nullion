@@ -1,0 +1,64 @@
+{
+ "id": "computational-model",
+ "excluded": [
+  "arm-core",
+  "clustering-algorithm",
+  "collision-detection-algorithm",
+  "complexity-class",
+  "computational-geometry-algorithm",
+  "cpu-scheduling-algorithm",
+  "cs-theorem",
+  "data-structure",
+  "fft-algorithm",
+  "garbage-collection-algorithm",
+  "graph-algorithm",
+  "instruction-set-architecture",
+  "join-algorithm",
+  "lossless-compression-algorithm",
+  "mcmc-sampling-algorithm",
+  "mesh-simplification-algorithm",
+  "microprocessor",
+  "multiplication-algorithm",
+  "parsing-algorithm",
+  "programming-language",
+  "programming-paradigm",
+  "riscv-extension",
+  "scheduling-algorithm",
+  "sorting-algorithm",
+  "string-matching-algorithm",
+  "system-on-chip",
+  "tcp-congestion-control-algorithm"
+ ],
+ "hybrids": {
+  "clustering-algorithm": {
+   "self-organizing map": "Kohonen's neural network model, comparable to the Hopfield network and perceptron listed under neural models."
+  },
+  "complexity-class": {
+   "DQC1": "One-clean-qubit model is a named restricted quantum computation model, not just a class.",
+   "AuxPDA": "Auxiliary pushdown automaton is itself a named machine model, an automaton with work tape."
+  },
+  "data-structure": {
+   "binary decision diagram": "Branching programs are a recognized non-uniform computation model; BDDs are their restricted form.",
+   "Ordered Binary Decision Diagram": "OBDDs are a studied restricted branching-program model of computation, like Boolean circuits."
+  },
+  "programming-language": {
+   "SUBLEQ": "One-instruction machine, a minimal universal register/counter-style computation model.",
+   "Iota and Jot": "Based on a single universal combinator, so effectively a combinatory-logic model.",
+   "Programming Computable Functions": "PCF is a typed lambda calculus with fixed points, used as a core calculus in semantics.",
+   "Linda": "Tuple-space coordination model, a named concurrency model."
+  },
+  "programming-paradigm": {
+   "reversible programming": "Reversible computing is a formal model (reversible circuits, reversible Turing machines).",
+   "Production system": "Rule-based formal model, a rewriting system (Post production systems).",
+   "concurrent constraint programming": "Concurrent constraint programming is a process calculus, a named concurrency model.",
+   "chemical programming model": "Gamma and the chemical abstract machine model computation as chemical reactions.",
+   "flow-based programming": "Networks of processes over channels, akin to Kahn process networks."
+  },
+  "sorting-algorithm": {
+   "pairwise sorting network": "A sorting network by definition, which the card lists as a circuit model."
+  },
+  "string-matching-algorithm": {
+   "Levenshtein automaton": "A named finite automaton accepting strings within edit distance k; an automaton model itself."
+  }
+ }
+}

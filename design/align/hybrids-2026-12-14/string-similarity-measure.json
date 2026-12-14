@@ -1,0 +1,13 @@
+{
+ "id": "string-similarity-measure",
+ "excluded": [
+  "approximate-nearest-neighbor-index",
+  "c-stdlib-function",
+  "cpp-stdlib-name",
+  "non-cryptographic-hash-function",
+  "php-function",
+  "python-stdlib-module",
+  "string-matching-algorithm"
+ ],
+ "hybrids": {}
+}

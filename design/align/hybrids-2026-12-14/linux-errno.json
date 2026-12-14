@@ -1,0 +1,11 @@
+{
+ "id": "linux-errno",
+ "excluded": [
+  "c-stdlib-function",
+  "http-status-code",
+  "linux-kernel-config-option",
+  "linux-system-call",
+  "unix-signal"
+ ],
+ "hybrids": {}
+}

@@ -1,5 +1,6 @@
 # Scope: Name an Asian American or Pacific Islander computing pioneer
 id: aapi-computing-pioneer · by: claude (draft: the owner may veto any line)
+subtitle: Founders, executives and researchers all count; Japanese-born only if Asian American
 
 A real person who is an Asian American or Pacific Islander, as Wikipedia classifies them, and who is notable for work in computing: hardware, software, networking, AI, theory, or founding a computing company. Asian American includes East, Southeast, and South Asian American people, and Pacific Islander includes Native Hawaiian and other Pacific Islander people. The person may be born anywhere, but Wikipedia must classify them as Asian American or Pacific Islander. Answers name people, not companies, products, or inventions.
 

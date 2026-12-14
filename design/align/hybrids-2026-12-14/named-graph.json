@@ -1,0 +1,12 @@
+{
+ "id": "named-graph",
+ "excluded": [
+  "database",
+  "graph-algorithm"
+ ],
+ "hybrids": {
+  "graph-algorithm": {
+   "Gomory-Hu tree": "A named weighted tree encoding all pairwise minimum cuts; a tree kind in its own right."
+  }
+ }
+}

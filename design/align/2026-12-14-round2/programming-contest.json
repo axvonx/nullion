@@ -1,0 +1,294 @@
+{
+ "id": "programming-contest",
+ "prompt": "Name a programming contest or online judge (not a national or regional olympiad)",
+ "subtitle": "Worldwide contests and judges, not just algorithm puzzle sites; no series like Codeforces Round",
+ "has_spec": true,
+ "probes": 44,
+ "accepted": {
+  "ACM ICPC": "accepted:ICPC",
+  "AOJ": "accepted:Aizu Online Judge",
+  "Advent of Code": "accepted:Advent of Code",
+  "Aizu Online Judge": "accepted:Aizu Online Judge",
+  "AtCoder": "accepted:AtCoder",
+  "CF": "accepted:Codeforces",
+  "CSES": "accepted:CSES Problem Set",
+  "CodeChef": "accepted:CodeChef",
+  "Codeforces": "accepted:Codeforces",
+  "Codeforces.com": "accepted:Codeforces",
+  "Coderbyte": "accepted:Coderbyte",
+  "Codewars": "accepted:Codewars",
+  "CodinGame": "accepted:CodinGame",
+  "DMOJ": "accepted:DMOJ",
+  "Exercism": "accepted:Exercism",
+  "Facebook Hacker Cup": "accepted:Meta Hacker Cup",
+  "Google Code Jam": "accepted:Google Code Jam",
+  "Google Kick Start": "accepted:Kick Start",
+  "HackerEarth": "accepted:HackerEarth",
+  "HackerRank": "accepted:HackerRank",
+  "ICPC": "accepted:ICPC",
+  "ICPC World Finals": "accepted:ICPC",
+  "IOI": "accepted:IOI",
+  "Kattis": "accepted:Kattis",
+  "Kick Start": "accepted:Kick Start",
+  "LeetCode": "accepted:LeetCode",
+  "LightOJ": "accepted:LightOJ",
+  "Meta Hacker Cup": "accepted:Meta Hacker Cup",
+  "Project Euler": "accepted:Project Euler",
+  "Project Euler.net": "accepted:Project Euler",
+  "SPOJ": "accepted:SPOJ",
+  "Sphere Online Judge": "accepted:SPOJ",
+  "Timus": "accepted:Timus",
+  "TopCoder": "accepted:Topcoder",
+  "Topcoder SRM": "accepted:Topcoder",
+  "UVa": "accepted:UVa Online Judge",
+  "UVa Online Judge": "accepted:UVa Online Judge",
+  "Yandex Algorithm": "accepted:Yandex Algorithm",
+  "e-olymp": "accepted:E-Olymp"
+ },
+ "origin": {
+  "ACM ICPC": [
+   "prior"
+  ],
+  "Advent of Code": [
+   "prior"
+  ],
+  "Aizu Online Judge": [
+   "prior"
+  ],
+  "AtCoder": [
+   "prior"
+  ],
+  "CF": [
+   "prior"
+  ],
+  "CodeChef": [
+   "prior"
+  ],
+  "Codeforces": [
+   "prior"
+  ],
+  "Coderbyte": [
+   "prior"
+  ],
+  "Codewars": [
+   "prior"
+  ],
+  "CodinGame": [
+   "prior"
+  ],
+  "DMOJ": [
+   "prior"
+  ],
+  "Exercism": [
+   "prior"
+  ],
+  "Facebook Hacker Cup": [
+   "prior"
+  ],
+  "Google Code Jam": [
+   "prior"
+  ],
+  "HackerEarth": [
+   "prior"
+  ],
+  "HackerRank": [
+   "prior"
+  ],
+  "ICPC": [
+   "prior"
+  ],
+  "ICPC World Finals": [
+   "prior"
+  ],
+  "IOI": [
+   "prior"
+  ],
+  "Kattis": [
+   "prior"
+  ],
+  "Kick Start": [
+   "prior"
+  ],
+  "LeetCode": [
+   "prior"
+  ],
+  "LightOJ": [
+   "prior"
+  ],
+  "Meta Hacker Cup": [
+   "prior"
+  ],
+  "Project Euler": [
+   "prior"
+  ],
+  "Project Euler.net": [
+   "prior"
+  ],
+  "SPOJ": [
+   "prior"
+  ],
+  "Sphere Online Judge": [
+   "prior"
+  ],
+  "Timus": [
+   "prior"
+  ],
+  "TopCoder": [
+   "prior"
+  ],
+  "Topcoder SRM": [
+   "prior"
+  ],
+  "UVa": [
+   "prior"
+  ],
+  "UVa Online Judge": [
+   "prior"
+  ],
+  "Yandex Algorithm": [
+   "prior"
+  ],
+  "e-olymp": [
+   "prior"
+  ],
+  "ABC": [
+   "haiku"
+  ],
+  "AOJ": [
+   "haiku"
+  ],
+  "CSES": [
+   "haiku",
+   "gemini"
+  ],
+  "Codeforces Round": [
+   "haiku"
+  ],
+  "Codeforces.com": [
+   "haiku"
+  ],
+  "Google Kick Start": [
+   "haiku",
+   "gemini"
+  ],
+  "Hackerrank contests": [
+   "haiku"
+  ],
+  "TC": [
+   "haiku"
+  ],
+  "USACO": [
+   "haiku",
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "ABC",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "in"
+   ],
+   "clause": "no series like Codeforces Round",
+   "jev": 1.1,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "Single rounds, problems or editions"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Codeforces Round",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "no series like Codeforces Round",
+   "jev": 0.03,
+   "cost": 1
+  },
+  {
+   "guess": "Hackerrank contests",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "The name should be the contest, series, platform or judge itself",
+   "jev": 1.49,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "HackerRank"
+   ]
+  },
+  {
+   "guess": "TC",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "TCO (TopCoder Open)",
+   "jev": 1.2,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "TCO (TopCoder Open)"
+   ]
+  },
+  {
+   "guess": "USACO",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "National and regional olympiads and regional rounds (USACO",
+   "jev": 0.45,
+   "cost": 2
+  }
+ ]
+}

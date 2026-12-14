@@ -1,0 +1,14 @@
+{
+ "id": "code-formatter",
+ "excluded": [
+  "lossless-compression-algorithm",
+  "static-analysis-tool"
+ ],
+ "hybrids": {
+  "static-analysis-tool": {
+   "rumdl": "Markdown linter that is also a formatter, rewriting layout of files.",
+   "Mago": "PHP toolchain with a dedicated code formatter alongside linter and analyzer.",
+   "Oxc": "Toolchain includes oxfmt, a code formatter, alongside its linter and parser."
+  }
+ }
+}

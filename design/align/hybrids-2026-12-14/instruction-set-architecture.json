@@ -1,0 +1,39 @@
+{
+ "id": "instruction-set-architecture",
+ "excluded": [
+  "6502-instruction",
+  "amd-microarchitecture",
+  "arm-core",
+  "arm-instruction",
+  "cpu-register",
+  "emulator",
+  "gpu-microarchitecture",
+  "intel-microarchitecture",
+  "microprocessor",
+  "process-vm",
+  "riscv-extension",
+  "semiconductor-company",
+  "simd-extension",
+  "x86-instruction"
+ ],
+ "hybrids": {
+  "gpu-microarchitecture": {
+   "RDNA 2": "Generation of the RDNA GPU instruction set, documented ISA",
+   "RDNA 3": "Generation of the RDNA GPU instruction set, documented ISA",
+   "RDNA 3.5": "Generation of the RDNA GPU instruction set, documented ISA",
+   "RDNA 4": "Generation of the RDNA GPU instruction set, documented ISA",
+   "R700": "TeraScale generation with a published ISA manual",
+   "Evergreen": "TeraScale 2 generation with a published ISA manual",
+   "Northern Islands": "TeraScale generation with a published ISA manual",
+   "Southern Islands": "GCN generation with its own published ISA manual",
+   "Volcanic Islands": "GCN generation with its own published ISA manual",
+   "Graphcore IPU": "Processor with its own documented instruction set"
+  },
+  "microprocessor": {
+   "RISC-I": "Berkeley RISC-I defined a named research RISC instruction set",
+   "RISC-II": "Berkeley RISC-II is a named research RISC instruction set architecture",
+   "Stanford MIPS": "Original MIPS research ISA, the root of the MIPS architecture",
+   "National Semiconductor NS32000": "NS32000 is a named instruction set architecture family"
+  }
+ }
+}

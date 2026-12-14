@@ -1,0 +1,21 @@
+{
+ "id": "graphics-card",
+ "excluded": [
+  "computer-port",
+  "display-resolution",
+  "gpu-microarchitecture",
+  "graphics-api",
+  "semiconductor-company",
+  "shading-technique"
+ ],
+ "hybrids": {
+  "gpu-microarchitecture": {
+   "PowerVR Series6": "Named PowerVR GPU product family",
+   "PowerVR Series8": "Named PowerVR GPU product family",
+   "PowerVR Rogue": "Named PowerVR GPU product family",
+   "Flipper": "GameCube's named ATI graphics chip, a historical GPU",
+   "Graphics Synthesizer": "PlayStation 2's named graphics chip, a historical GPU",
+   "Latte": "Wii U's named AMD graphics chip, a historical GPU"
+  }
+ }
+}

@@ -48,11 +48,19 @@ queue current").
    need you contain a phrase the game's matcher accepts. Most of those are contradictions, not giveaways: "not
    PowerShell" while PowerShell is a Unix shell answer, "not Base64", "not network filesystems" while NFS is
    accepted. Read it beside sheet 3: where you take a reword, say whether the subtitle still applies. Tick, then tell
-   Claude: it moves the ticked ones into the game (a player-visible change, so a version line).
+   Claude: it moves the ticked ones into the game (a player-visible change, so a version line). **2026-12-14:** align's
+   step 3 rewrote 34 of them so the card's out-rules show (each item says what it replaced); they are unticked for
+   you, and 7 name an accepted answer.
 6. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
    a bank note only on a Bit Flip or Works on my machine answer; these sit on other tiers, mostly old picks a re-pick
    moved down with their note (ZGC). Untick to keep one (`owner: womm` makes that answer the pick, `owner: keep`
    leaves it), then tell Claude: it drops the ticked notes and makes a note outside the picks a load-time error.
+
+7. **`REVIEW-short-forms.md`: 53 one-word aliases that are dictionary words (2026-12-14), 9 recommended drops.**
+   The short-forms pass added them to `(auto)` lines, and a player who types the plain word scores that answer
+   ("tutor" scores the Tomy Tutor). Claude recommends dropping 9 (Tutor, Trial, Tach, Che, Chopper, Slingshot, Valley,
+   Poly, Retire) and keeping 44 that are the names people use (Impala, Geode, Seam). Those reads are guessed, not
+   sourced. A tick keeps and an untick drops; then tell Claude, and it drops them through bankedit.
 
 ## Three drafts just under the recall bar (2026-12-07)
 
@@ -111,6 +119,16 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
 
 ## 0. Open decisions from the bank work
 
+- **top-level-domain's two confirmed undotted names (2026-12-14): `su` → `.su`, `tp` → `.tp`?** The page reader
+  had stripped leading dots, so 656 `(auto)` names and 7 Inbox lines are re-dotted (`.com`, `.io`). These two are
+  confirmed lines, and only you can rename them. Matching is the same either way: the game's key drops the dot. The
+  name shows on the reveal, and typing the other spelling asks for a correction. Say yes, and Claude renames both.
+  Left as they are: 58 names written as brands (Audi, Abu Dhabi, AAA), 5 capitalised Inbox lines (Microsoft, NEC,
+  AlSaudiah) and Inbox `volvo` (it clashes with the tiered `.volvo`, one of the 14 clash lines).
+- **software-easter-egg can be approved (2026-12-14) once you confirm its picks.** Its Inbox triage and rerun took head
+  recall from 62% to 88% (bar 80%), and the run is complete. Its Bit Flip (The Book of Mozilla) and Works on my
+  machine (Emacs M-x doctor) are the pipeline's preliminary picks (reasons and contenders are in
+  `bank/reports/software-easter-egg.md`). Confirm or swap them, and Claude approves it.
 - **hardware-flaw's Bit Flip (2026-12-14): pick one.** The draft (`bank/hardware-security-history/hardware-flaw.md`,
   11 answers plus 3 in the Inbox) can't advance without exactly one Bit Flip, and its rerun stopped there. The three
   candidates come from the filter's shortlist (`bank/reports/hardware-flaw.md`). Claude wrote the stories from memory and
@@ -131,7 +149,11 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
   categories; on the cards' `subtitle:` lines, not shipped until the subtitles sheet takes them), 14 redirects
   (series and families such as PowerBook, ARM11), 26 the calls disagreed on (unchanged). Strike a line or tell
   Claude a name. Recheck: 87 of the 164 are now accepted and 45 are out by the player's own text; 43 misaligned
-  remain (`design/align/2026-12-09-step3/README.md`).
+  remain (`design/align/2026-12-09-step3/README.md`). **Round 2 (2026-12-14)** on those 43, with Opus deciding where
+  the two Sonnet calls split and subtitles keeping their examples: `design/align/misaligned-2026-12-09-step3.md` (4
+  aliases, 10 widened such as Apple M1, LIFO, CrowdStrike (also an it-outage answer); 17 subtitle rules; 9 redirects such as Pentium and OSS-Fuzz).
+  6 misaligned remain (`design/align/2026-12-14-round2/README.md`): goto fail, lattice problems, Ogre3D, Alchemist,
+  /dev/shm, acpi_thermal_pm. The hardness-assumption subtitle was reworded by hand (its colon read P≠NP as an example).
 - **align's gaps, Phase 1 step 2 (2026-12-09): veto any ruling.** `design/align/gaps-2026-12-08-full.md` lists all
   196 names the definition said were in but the game rejected, with Sonnet's ruling on each: 77 new `(auto)` answers
   (tiered by score.py), 58 aliases (17 of them short forms such as IE, XP, jj), 61 dropped with a reason. Sonnet

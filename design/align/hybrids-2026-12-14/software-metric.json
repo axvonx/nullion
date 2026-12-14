@@ -1,0 +1,9 @@
+{
+ "id": "software-metric",
+ "excluded": [
+  "ci-service",
+  "monitoring-system",
+  "static-analysis-tool"
+ ],
+ "hybrids": {}
+}

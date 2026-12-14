@@ -1,0 +1,27 @@
+{
+ "id": "static-analysis-tool",
+ "excluded": [
+  "code-formatter",
+  "compiler",
+  "debugger",
+  "fuzzer",
+  "profiler",
+  "test-framework"
+ ],
+ "hybrids": {
+  "code-formatter": {
+   "verible": "SystemVerilog toolkit including a static style linter alongside its formatter.",
+   "tombi": "TOML toolkit combining formatter, linter and language server.",
+   "sqruff": "SQL linter as well as formatter; flags rule violations statically.",
+   "buildifier": "Bazel formatter that also lints BUILD files for unused, deprecated or problematic constructs.",
+   "mbake": "Makefile formatter and linter that statically flags problems.",
+   "vhdl-style-guide": "VHDL linter that reports rule violations and can fix them."
+  },
+  "compiler": {
+   "Roslyn": "Compiler platform whose analyzer API powers Roslyn analyzers, which inspect code without running it."
+  },
+  "profiler": {
+   "DevPartner": "Compuware DevPartner Studio includes a static Code Review analyzer alongside its profiling tools."
+  }
+ }
+}

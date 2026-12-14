@@ -1,0 +1,16 @@
+{
+ "id": "version-control-system",
+ "excluded": [
+  "backup-tool",
+  "cloud-storage",
+  "filesystem",
+  "git-hosting-service",
+  "git-subcommand",
+  "wiki"
+ ],
+ "hybrids": {
+  "backup-tool": {
+   "FSVS": "Versions system file trees, storing history in a Subversion repository; a version control tool."
+  }
+ }
+}

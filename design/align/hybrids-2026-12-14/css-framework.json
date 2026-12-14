@@ -1,0 +1,13 @@
+{
+ "id": "css-framework",
+ "excluded": [
+  "build-tool",
+  "frontend-ui-library"
+ ],
+ "hybrids": {
+  "frontend-ui-library": {
+   "Framework7": "Ships its own iOS and Material-styled CSS for HTML app layouts, usable as a stylesheet toolkit.",
+   "iUI": "A CSS-and-JS toolkit that styles web pages to look like native iPhone UI."
+  }
+ }
+}

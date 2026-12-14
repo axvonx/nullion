@@ -1,0 +1,13 @@
+{
+ "id": "column-encoding-scheme",
+ "excluded": [
+  "character-encoding",
+  "lossless-compression-algorithm",
+  "serialization-format"
+ ],
+ "hybrids": {
+  "lossless-compression-algorithm": {
+   "dictionary coder": "Dictionary coder is the generic name for dictionary encoding, a core column encoding (Parquet, Arrow)."
+  }
+ }
+}

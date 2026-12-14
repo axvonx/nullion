@@ -1,0 +1,30 @@
+{
+ "id": "linux-tracing-tool",
+ "excluded": [
+  "debugger",
+  "profiler"
+ ],
+ "hybrids": {
+  "debugger": {
+   "VOGL": "Records and replays OpenGL call traces on Linux, like apitrace.",
+   "Pernosco": "Records rr execution traces and analyses them for replay on Linux.",
+   "Omniscient Debugger": "Records full execution history of Java programs for analysis."
+  },
+  "profiler": {
+   "heaptrack": "Records allocation stack traces of Linux user-space programs",
+   "Hotspot": "Viewer and analyser of Linux perf traces",
+   "memray": "Traces every allocation call in Python programs on Linux",
+   "Xdebug": "PHP extension with function-call tracing",
+   "ROCProfiler": "Traces HIP/HSA API calls and kernels on Linux",
+   "Bytehound": "Linux memory tracer recording every allocation event",
+   "Vampir": "Trace viewer for OTF2 execution traces",
+   "Paraver": "Viewer and analyser of execution trace files",
+   "Extrae": "Instrumenting tracer producing execution trace files on Linux",
+   "Scalasca": "Analyses recorded execution traces of parallel programs",
+   "Score-P": "Instruments programs to record execution traces on Linux",
+   "magic-trace": "Linux tracer recording control flow via Intel PT",
+   "Palanteer": "Instrumentation tracer recording C++/Python execution events",
+   "VizTracer": "Traces Python function calls, a user-space call tracer"
+  }
+ }
+}

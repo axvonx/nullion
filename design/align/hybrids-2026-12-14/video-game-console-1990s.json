@@ -1,0 +1,16 @@
+{
+ "id": "video-game-console-1990s",
+ "excluded": [
+  "arcade-system-board",
+  "console-accessory",
+  "emulator",
+  "game-company",
+  "home-computer-1980s",
+  "microprocessor"
+ ],
+ "hybrids": {
+  "arcade-system-board": {
+   "CPS Changer": "Capcom's 1994 Japanese home console that ran CPS-1 arcade games on its own."
+  }
+ }
+}

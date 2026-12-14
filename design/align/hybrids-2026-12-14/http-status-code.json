@@ -1,0 +1,8 @@
+{
+ "id": "http-status-code",
+ "excluded": [
+  "http-header",
+  "linux-errno"
+ ],
+ "hybrids": {}
+}

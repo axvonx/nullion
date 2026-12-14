@@ -1,0 +1,408 @@
+{
+ "id": "portable-media-player",
+ "prompt": "Name a portable media player",
+ "subtitle": "Product lines or firmware, not single models, phones or consoles",
+ "has_spec": true,
+ "probes": 42,
+ "accepted": {
+  "Archos": "accepted:Archos",
+  "Astell&Kern": "accepted:Astell&Kern",
+  "Cowon": "accepted:Cowon iAudio",
+  "Creative Zen": "accepted:Creative Zen",
+  "Discman": "accepted:Discman",
+  "Diskman": "corrected:Discman",
+  "Fiio": "accepted:FiiO",
+  "MP3 player": "accepted:MP3 player",
+  "MiniDisc": "accepted:MiniDisc player",
+  "Minidisc player": "accepted:MiniDisc player",
+  "Nomad Jukebox": "accepted:Creative Nomad",
+  "Pono": "accepted:PonoPlayer",
+  "Portable CD player": "accepted:Discman",
+  "Rio PMP300": "accepted:Diamond Rio",
+  "Rockbox": "accepted:Rockbox",
+  "SanDisk Sansa": "accepted:Sansa",
+  "Sansa Clip": "accepted:Sansa Clip",
+  "Sony Discman": "accepted:Discman",
+  "Sony MZ-R": "accepted:Walkman",
+  "Sony NW-A": "accepted:Walkman",
+  "Sony Walkman": "accepted:Walkman",
+  "Walkman": "accepted:Walkman",
+  "Walkman Cassette": "accepted:Walkman",
+  "Zune": "accepted:Zune",
+  "Zune HD": "accepted:Zune HD",
+  "iPod": "accepted:iPod",
+  "iPod Classic": "accepted:iPod Classic",
+  "iPod Nano": "accepted:iPod Nano",
+  "iPod Shuffle": "accepted:iPod Shuffle",
+  "iPod Touch": "accepted:iPod Touch",
+  "iRiver": "accepted:iRiver"
+ },
+ "origin": {
+  "Archos": [
+   "prior"
+  ],
+  "Astell&Kern": [
+   "prior"
+  ],
+  "Cowon": [
+   "prior"
+  ],
+  "Creative Zen": [
+   "prior"
+  ],
+  "Discman": [
+   "prior"
+  ],
+  "Diskman": [
+   "prior"
+  ],
+  "Fiio": [
+   "prior"
+  ],
+  "MP3 player": [
+   "prior"
+  ],
+  "Nomad Jukebox": [
+   "prior"
+  ],
+  "Pono": [
+   "prior"
+  ],
+  "Portable CD player": [
+   "prior"
+  ],
+  "Rio PMP300": [
+   "prior"
+  ],
+  "Rockbox": [
+   "prior"
+  ],
+  "SanDisk Sansa": [
+   "prior"
+  ],
+  "Sansa Clip": [
+   "prior"
+  ],
+  "Sony Discman": [
+   "prior"
+  ],
+  "Sony Walkman": [
+   "prior"
+  ],
+  "Walkman": [
+   "prior"
+  ],
+  "Zune": [
+   "prior"
+  ],
+  "Zune HD": [
+   "prior"
+  ],
+  "iPod": [
+   "prior"
+  ],
+  "iPod Classic": [
+   "prior"
+  ],
+  "iPod Nano": [
+   "prior"
+  ],
+  "iPod Shuffle": [
+   "prior"
+  ],
+  "iPod Touch": [
+   "prior"
+  ],
+  "iRiver": [
+   "prior"
+  ],
+  "Atari Lynx": [
+   "haiku"
+  ],
+  "CD player": [
+   "gemini"
+  ],
+  "Game Boy": [
+   "haiku",
+   "gemini"
+  ],
+  "Hi-Res player": [
+   "haiku"
+  ],
+  "MiniDisc": [
+   "haiku",
+   "gemini"
+  ],
+  "Minidisc player": [
+   "haiku"
+  ],
+  "Nintendo DS": [
+   "gemini"
+  ],
+  "PSP": [
+   "haiku",
+   "gemini"
+  ],
+  "Sony MZ-R": [
+   "haiku"
+  ],
+  "Sony NW-A": [
+   "haiku"
+  ],
+  "Tape player": [
+   "haiku"
+  ],
+  "Walkman Cassette": [
+   "haiku"
+  ],
+  "Zen Stone": [
+   "haiku"
+  ],
+  "boombox": [
+   "gemini"
+  ],
+  "cassette player": [
+   "gemini"
+  ],
+  "iPhone": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "Atari Lynx",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Handheld game consoles",
+   "jev": 0.18,
+   "cost": 1
+  },
+  {
+   "guess": "CD player",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "CD and optical players",
+   "jev": 1.16,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Portable CD player; stationary hi-fi out"
+   ]
+  },
+  {
+   "guess": "Game Boy",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Handheld game consoles",
+   "jev": 0.22,
+   "cost": 2
+  },
+  {
+   "guess": "Hi-Res player",
+   "from": [
+    "haiku"
+   ],
+   "class": "gap",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "high-resolution audio players",
+   "jev": 0.59,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "in",
+    "high-resolution audio players"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Nintendo DS",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Nintendo DS",
+   "jev": 0.15,
+   "cost": 1
+  },
+  {
+   "guess": "PSP",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "PSP as a console",
+   "jev": 0.24,
+   "cost": 2
+  },
+  {
+   "guess": "Tape player",
+   "from": [
+    "haiku"
+   ],
+   "class": "split",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "cassette and minidisc players",
+   "jev": 0.72,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "Walkman cassette players; no portability stated"
+   ]
+  },
+  {
+   "guess": "Zen Stone",
+   "from": [
+    "haiku"
+   ],
+   "class": "form",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "in",
+    "borderline"
+   ],
+   "clause": "a sub-line counts when it is sold as its own line",
+   "jev": 0.71,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "in",
+    "a sub-line counts when it is sold as its own line"
+   ],
+   "by": "sonnet",
+   "form_of": "Creative Zen"
+  },
+  {
+   "guess": "boombox",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "pocketable device",
+   "jev": 0.55,
+   "cost": 1,
+   "sonnet": [
+    "out",
+    "out",
+    "portable radios with no stored-media playback"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "cassette player",
+   "from": [
+    "gemini"
+   ],
+   "class": "gap",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "in"
+   ],
+   "clause": "cassette and minidisc players",
+   "jev": 0.91,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "in",
+    "cassette and minidisc players"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "iPhone",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "the iPhone does not",
+   "jev": 0.08,
+   "cost": 1
+  }
+ ]
+}

@@ -18,9 +18,11 @@ async function run(input: Record<string, string[]>): Promise<Results> {
   expect(missing, 'align-match: not approved categories').toEqual([]);
   const terms = await loadBankTerms(ids);
   const set = buildAnswerSet('bank', 'bank', terms, withBankStrip(qs));
-  const out: Results = {};
+  // Prototype-less objects: on a plain {} an answer named "__proto__" (a JavaScript one) set the prototype instead of a
+  // key and vanished from the output (hybrids.py, 2026-12-14).
+  const out: Results = Object.create(null) as Results;
   for (const id of ids) {
-    const row: Record<string, string> = (out[id] = {});
+    const row: Record<string, string> = (out[id] = Object.create(null) as Record<string, string>);
     for (const g of input[id]!) {
       const v = set.check(id, g);
       row[g] = v.kind === 'accepted' ? `${v.corrected ? 'corrected' : 'accepted'}:${v.entry.name}` : 'rejected';
@@ -35,7 +37,7 @@ describe('align matcher entry point', () => {
     expect(out, 'ALIGN_OUT must name the output file').toBeTruthy();
     const input = JSON.parse(readFileSync(process.env.ALIGN_MATCH!, 'utf8')) as Record<string, string[]>;
     writeFileSync(out!, JSON.stringify(await run(input), null, 1) + '\n');
-  });
+  }, 600_000); // a script's batch (hybrids.py: every sibling answer of every pair) outruns vitest's 5 s default
 
   it('reports accepted, corrected and rejected guesses', async () => {
     const id = 'web-attack';
@@ -43,5 +45,10 @@ describe('align matcher entry point', () => {
     expect(r['SQL injection']).toMatch(/^accepted:/);
     expect(r['SQL injectoin']).toMatch(/^corrected:/);
     expect(r['Phishing']).toBe('rejected');
+  });
+
+  it('keeps a guess named like an Object prototype key (a JavaScript answer, __proto__)', async () => {
+    const r = (await run({ 'web-attack': ['__proto__', 'constructor'] }))['web-attack']!;
+    expect(Object.keys(r).sort()).toEqual(['__proto__', 'constructor']);
   });
 });

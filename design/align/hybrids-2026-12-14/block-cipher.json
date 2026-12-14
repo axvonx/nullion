@@ -1,0 +1,10 @@
+{
+ "id": "block-cipher",
+ "excluded": [
+  "cryptographic-attack",
+  "cryptographic-hash-function",
+  "public-key-encryption-scheme",
+  "stream-cipher"
+ ],
+ "hybrids": {}
+}

@@ -1,0 +1,24 @@
+{
+ "id": "linux-kernel-thread",
+ "excluded": [
+  "linux-kernel-config-option",
+  "linux-sysctl-key",
+  "unix-daemon"
+ ],
+ "hybrids": {
+  "unix-daemon": {
+   "ksmbd": "In-kernel SMB server runs as kernel threads (ksmbd).",
+   "ktimers": "PREEMPT_RT per-CPU kernel timer-softirq thread; family ktimers.",
+   "f2fs_discard": "F2FS discard kernel thread.",
+   "jffs2_gcd_mtd": "JFFS2 garbage-collector kernel thread.",
+   "kbnepd": "Bluetooth BNEP kernel thread.",
+   "khidpd": "Bluetooth HIDP kernel thread.",
+   "kmmpd": "ext4 multi-mount protection kernel thread.",
+   "kpktgend": "pktgen's kernel thread, named kpktgend_N per CPU.",
+   "krfcommd": "Bluetooth RFCOMM kernel thread.",
+   "krxrpcio": "rxrpc I/O kernel thread.",
+   "ksmbd-durable-scavenger": "ksmbd kernel thread that scavenges expired durable handles.",
+   "hwlatd": "Kernel hwlat tracer thread, named hwlatd."
+  }
+ }
+}

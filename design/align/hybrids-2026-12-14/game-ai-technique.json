@@ -1,0 +1,12 @@
+{
+ "id": "game-ai-technique",
+ "excluded": [
+  "chess-engine",
+  "game-engine"
+ ],
+ "hybrids": {
+  "game-engine": {
+   "Virtual Theatre": "Revolution's engine gave NPCs autonomous schedules and reactions, a named NPC behaviour architecture."
+  }
+ }
+}

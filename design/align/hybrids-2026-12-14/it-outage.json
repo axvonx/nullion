@@ -1,0 +1,22 @@
+{
+ "id": "it-outage",
+ "excluded": [
+  "data-breach",
+  "malware-family",
+  "software-failure"
+ ],
+ "hybrids": {
+  "data-breach": {
+   "Ticketfly": "2018 hack took the ticketing site offline for about a week.",
+   "British Library cyberattack": "2023 ransomware took its catalogue and online services down for months."
+  },
+  "malware-family": {
+   "Slammer": "2003 worm flooded networks, downing South Korean internet, ATMs and 911 centers."
+  },
+  "software-failure": {
+   "Healthcare.gov launch failure": "Site buckled under launch traffic in 2013; listed overload outage.",
+   "London Ambulance Service CAD system failure": "Dispatch system overloaded and crashed in 1992, going down in service.",
+   "London Ambulance Service CAD failure": "Dispatch system overloaded and crashed in 1992, going down in service."
+  }
+ }
+}

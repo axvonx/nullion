@@ -1,5 +1,6 @@
 # Scope: Name a programming contest or online judge (not a national or regional olympiad)
 id: programming-contest · by: claude (draft: the owner may veto any line)
+subtitle: Worldwide contests and judges, not just algorithm puzzle sites; no series like Codeforces Round
 
 A named competition, contest series, or online judge/practice platform where people solve programming or algorithmic problems that are checked automatically or scored by a ranking. It covers school olympiads, university contests, company-run challenges, online judge sites and the judging systems behind them, on any platform and in any era. The name should be the contest, series, platform or judge itself, not a single round, problem or participant.
 
@@ -37,3 +38,9 @@ A named competition, contest series, or online judge/practice platform where peo
 - leak: Kattis, Project Euler, Meta Hacker Cup, UVa Online Judge, DOMjudge
 - race: Timus, DMOJ, Codewars, Kick Start, CEOI, PC^2, Mooshak
 - heisenbug: e-olymp, ejudge, Stanford Local, Underhanded C Contest, CMS, APIO
+
+## Rulings
+- 2026-12-14 · Codeforces Round is a series, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- Codeforces Round: series → redirect (not built yet; no guess spent)

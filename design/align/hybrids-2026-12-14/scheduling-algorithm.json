@@ -1,0 +1,13 @@
+{
+ "id": "scheduling-algorithm",
+ "excluded": [
+  "compiler-optimization",
+  "job-scheduler"
+ ],
+ "hybrids": {
+  "job-scheduler": {
+   "Maui": "Cluster scheduler best known for its backfill and fairshare algorithms.",
+   "Moab": "Cluster scheduler applying backfill, priority and fairshare to pick the next job."
+  }
+ }
+}

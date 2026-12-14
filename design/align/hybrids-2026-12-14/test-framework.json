@@ -1,0 +1,15 @@
+{
+ "id": "test-framework",
+ "excluded": [
+  "benchmarking-tool",
+  "build-tool",
+  "ci-service",
+  "fuzzer"
+ ],
+ "hybrids": {
+  "fuzzer": {
+   "Echidna": "Property-based testing tool for smart contracts; runs declared property tests and reports pass/fail.",
+   "JQF": "QuickCheck-style property-based testing framework for Java; discovers @Property tests, runs them, reports pass/fail."
+  }
+ }
+}

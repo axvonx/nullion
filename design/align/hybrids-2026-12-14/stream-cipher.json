@@ -1,0 +1,14 @@
+{
+ "id": "stream-cipher",
+ "excluded": [
+  "block-cipher",
+  "cryptographic-hash-function",
+  "pseudorandom-number-generator",
+  "public-key-encryption-scheme"
+ ],
+ "hybrids": {
+  "block-cipher": {
+   "PC1": "Pukall Cipher 1 is a byte-wise stream cipher, not a block cipher."
+  }
+ }
+}

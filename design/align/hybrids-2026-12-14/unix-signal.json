@@ -1,0 +1,9 @@
+{
+ "id": "unix-signal",
+ "excluded": [
+  "keyboard-key",
+  "linux-errno",
+  "unix-command"
+ ],
+ "hybrids": {}
+}

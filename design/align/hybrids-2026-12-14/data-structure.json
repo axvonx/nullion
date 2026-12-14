@@ -1,0 +1,35 @@
+{
+ "id": "data-structure",
+ "excluded": [
+  "3d-model-file-format",
+  "archive-file-format",
+  "audio-format",
+  "compiler",
+  "cpp-stdlib-name",
+  "executable-format",
+  "graph-algorithm",
+  "image-file-format",
+  "network-protocol",
+  "parser-generator",
+  "serialization-format",
+  "sorting-algorithm"
+ ],
+ "hybrids": {
+  "3d-model-file-format": {
+   "Q3BSP": "Quake 3 map format whose lumps store a BSP tree, a named spatial tree structure."
+  },
+  "cpp-stdlib-name": {
+   "forward_list": "Singly linked list, a textbook linear structure.",
+   "flat_map": "Sorted-array associative container, a recognized flat map design.",
+   "flat_set": "Sorted contiguous-array set, a recognized flat set design."
+  },
+  "graph-algorithm": {
+   "Hub labeling": "Distance-label index storing per-vertex hub sets to answer shortest-path queries; a data structure.",
+   "Gomory-Hu tree": "Named weighted tree storing all-pairs minimum cuts; a tree structure in its own right."
+  },
+  "serialization-format": {
+   "S-expressions": "Nested-list/tree structure underlying Lisp code and data, a recognized linked-list/tree design.",
+   "HDT": "Described as a compact data structure for RDF, with header, dictionary and triples indexes."
+  }
+ }
+}

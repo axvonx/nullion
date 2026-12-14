@@ -55,6 +55,14 @@
    "when": "2026-12-06"
   }
  ],
+ ".able": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "able",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".about": [
   {
    "source": "https://domaindetails.com/kb/technical-guides/deprecated-retired-tlds",
@@ -91,6 +99,28 @@
    "when": "2026-12-06"
   }
  ],
+ ".aco": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "aco",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "aco",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".active": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "active",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".actor": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -104,6 +134,14 @@
    "source": "https://www.iana.org/domains/root/db",
    "text": "adac",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".ads": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ads",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -259,6 +297,48 @@
    "when": "2026-12-06"
   }
  ],
+ ".alibaba": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "alibaba",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "alibaba",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".alipay": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "alipay",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "alipay",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".allfinanz": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "allfinanz",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "allfinanz",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".allstate": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -329,6 +409,14 @@
    "when": "2026-12-06"
   }
  ],
+ ".americanfamily": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "americanfamily",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".amica": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -371,6 +459,172 @@
    "when": "2026-12-06"
   }
  ],
+ ".apartments": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "apartments",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".apple": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "apple",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "apple",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".arab": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "arab",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "arab",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".aramco": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "aramco",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "aramco",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".archi": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "archi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".army": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "army",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".associates": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "associates",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".athleta": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "athleta",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".attorney": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "attorney",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".auction": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "auction",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".audible": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "audible",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "audible",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".audio": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "audio",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".auspost": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "auspost",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "auspost",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".author": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "author",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".auto": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "auto",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".autos": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "autos",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".avianca": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "avianca",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".aws": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -381,6 +635,326 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "aws",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".azure": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "azure",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "Azure",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".baby": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "baby",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".baidu": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "baidu",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "baidu",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".banamex": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "banamex",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bananarepublic": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bananarepublic",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bananarepublic",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".band": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "band",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bangla": [
+  {
+   "source": "https://en.wikipedia.org/wiki/.bangla",
+   "text": "Internationalized country code top-level domain of Bangladesh",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".barclaycard": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "barclaycard",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "barclaycard",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".barefoot": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "barefoot",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bargains": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bargains",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".baseball": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "baseball",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".basketball": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "basketball",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "basketball",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bauhaus": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bauhaus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bauhaus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bayern": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bayern",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bayern",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bazaar": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bazaar",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bbt": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bbt",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bbt",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bbva": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bbva",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bbva",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bcg": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bcg",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bcg",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".beats": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "beats",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".beauty": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "beauty",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".beer": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "beer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bentley": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bentley",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bentley",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".best": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "best",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bet": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bet",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bharti": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bharti",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bharti",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bid": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bid",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bike": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bike",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bingo": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bingo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bio": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bio",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".black": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "black",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".blackfriday": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "blackfriday",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -481,6 +1055,20 @@
    "when": "2026-12-06"
   }
  ],
+ ".bosch": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bosch",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "bosch",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".bostik": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -561,6 +1149,36 @@
    "when": "2026-12-06"
   }
  ],
+ ".broker": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "broker",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".brother": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "brother",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "brother",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".budapest": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "budapest",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".bugatti": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -575,10 +1193,162 @@
    "when": "2026-12-06"
   }
  ],
+ ".build": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "build",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".builders": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "builders",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".business": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "business",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".buy": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "buy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".buzz": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "buzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".bv": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "bv",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 52",
+   "text": ".bv",
+   "under": "Wikipedia Category:Top-level domains (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 568",
+   "text": ".bv",
+   "under": "Wikipedia Category:Country codes (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".cab": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "cab",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".cafe": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "cafe",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".cal": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "cal",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "cal",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".calendar": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "Calendar",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".call": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "call",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".calvinklein": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "calvinklein",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "calvinklein",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".cam": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "cam",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "cam",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".camera": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "camera",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".camp": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "camp",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".cancerresearch": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "cancerresearch",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -593,6 +1363,36 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "canon",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".capetown": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "capetown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "capetown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".capital": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "capital",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".car": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "car",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -766,6 +1566,14 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "cern",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".cfd": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "cfd",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -1709,6 +2517,14 @@
    "when": "2026-12-06"
   }
  ],
+ ".fast": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "fast",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".fedex": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -1745,6 +2561,20 @@
    "when": "2026-12-06"
   }
  ],
+ ".ferrero": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ferrero",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "ferrero",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".fiat": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -1773,11 +2603,27 @@
    "when": "2026-12-06"
   }
  ],
+ ".fido": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "fido",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".film": [
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "film",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".final": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "final",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -1816,6 +2662,28 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "firestone",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".firmdale": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "firmdale",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "firmdale",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".fish": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "fish",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -1865,6 +2733,52 @@
    "when": "2026-12-06"
   }
  ],
+ ".florist": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "florist",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".flowers": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "flowers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".flsmidth": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "flsmidth",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "flsmidth",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".foo": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "foo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".food": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "food",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".football": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -1875,6 +2789,138 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "Football",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".ford": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ford",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "ford",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".forsale": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "forsale",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".forum": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "forum",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".foundation": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "foundation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".fox": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "fox",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "fox",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".free": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "free",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".fresenius": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "fresenius",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "fresenius",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".frontier": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "frontier",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "frontier",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".fujitsu": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "fujitsu",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "fujitsu",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".fujixerox": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "fujixerox",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "fujixerox",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".fund": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "fund",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".fur": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "fur",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2539,6 +3585,20 @@
    "when": "2026-12-06"
   }
  ],
+ ".ifm": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ifm",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "ifm",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".immo": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -2703,6 +3763,128 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "itv",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".jaguar": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "jaguar",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "jaguar",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".jeep": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "jeep",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "jeep",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".jetzt": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "jetzt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "jetzt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".jewelry": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "jewelry",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".jio": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "jio",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "jio",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".joburg": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "joburg",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "joburg",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".jot": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "jot",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".joy": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "joy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".juegos": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "juegos",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "juegos",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".kerryhotels": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "kerryhotels",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "kerryhotels",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2984,6 +4166,20 @@
    "source": "https://www.iana.org/domains/root/db",
    "text": "live",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".lixil": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "lixil",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "lixil",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -3451,6 +4647,60 @@
    "when": "2026-12-06"
   }
  ],
+ ".network": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "network",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".new": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "new",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".news": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "news",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".nextdirect": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "nextdirect",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".nexus": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "nexus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".nfl": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "nfl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "nfl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".ngo and .ong": [
   {
    "source": "https://en.wikipedia.org/wiki/.ngo_and_.ong",
@@ -3459,11 +4709,135 @@
    "when": "2026-12-07"
   }
  ],
+ ".nissay": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "nissay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "nissay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".norton": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "norton",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "norton",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".now": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "now",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".ntt": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ntt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "ntt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".obi": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "obi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "obi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".observer": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "observer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".ooo": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ooo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "ooo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".open": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "open",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".organic": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "organic",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".otsuka": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "otsuka",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "otsuka",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".party": [
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "party",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".pay": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "pay",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -3486,6 +4860,28 @@
    "source": "https://www.iana.org/domains/root/db",
    "text": "phd",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".philips": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "philips",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "philips",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".phone": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "phone",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -3513,11 +4909,47 @@
    "when": "2026-12-06"
   }
  ],
+ ".physio": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "physio",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".piaget": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "piaget",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "piaget",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".pics": [
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "pics",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".pictet": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "pictet",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "pictet",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -3575,6 +5007,14 @@
    "text": "porn",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ ".pramerica": [
+  {
+   "source": "https://snapshot.internetx.com/en/these-tlds-do-not-exist-anymore/",
+   "text": "pramerica",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  ".press": [
@@ -3669,6 +5109,20 @@
    "when": "2026-12-06"
   }
  ],
+ ".quebec": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "quebec",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "quebec",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".quest": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -3737,12 +5191,28 @@
    "when": "2026-12-06"
   }
  ],
+ ".redstone": [
+  {
+   "source": "https://snapshot.internetx.com/en/these-tlds-do-not-exist-anymore/",
+   "text": "redstone",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".redumbrella": [
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "redumbrella",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ ".register": [
+  {
+   "source": "https://snapshot.internetx.com/en/these-tlds-do-not-exist-anymore/",
+   "text": "Register",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  ".rehab": [
@@ -3833,6 +5303,14 @@
    "when": "2026-12-06"
   }
  ],
+ ".report": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "report",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".republican": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -3881,6 +5359,20 @@
    "when": "2026-12-06"
   }
  ],
+ ".ricoh": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ricoh",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "ricoh",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".rmit": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -3892,6 +5384,20 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "rmit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".rocher": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "rocher",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "rocher",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -3911,11 +5417,39 @@
    "when": "2026-12-06"
   }
  ],
+ ".rogers": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "rogers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "rogers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".room": [
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "room",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".rsvp": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "rsvp",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "rsvp",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -3931,6 +5465,80 @@
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "run",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".rwe": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "rwe",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "rwe",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".ryukyu": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ryukyu",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "ryukyu",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".safe": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "safe",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sakura": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "sakura",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "sakura",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sale": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "sale",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".salon": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "salon",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".samsclub": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "samsclub",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -3963,6 +5571,20 @@
    "when": "2026-12-06"
   }
  ],
+ ".sandvikcoromant": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "sandvikcoromant",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "sandvikcoromant",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".sanofi": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -3973,6 +5595,192 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "sanofi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sap": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "sap",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "sap",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sarl": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "sarl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "sarl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sas": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "sas",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".save": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "save",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".saxo": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "saxo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "saxo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sbi": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "sbi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "sbi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sbs": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "sbs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "sbs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sca": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "sca",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "sca",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".scb": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "scb",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "scb",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".schaeffler": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "schaeffler",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "schaeffler",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".schmidt": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "schmidt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "schmidt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".scholarships": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "scholarships",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".school": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "school",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".schule": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "schule",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "schule",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".schwarz": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "schwarz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "schwarz",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -4597,6 +6405,22 @@
    "when": "2026-12-06"
   }
  ],
+ ".tours": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "tours",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".town": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "town",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  ".toyota": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -4607,6 +6431,60 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "toyota",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".toys": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "toys",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".trade": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "trade",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".trading": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "trading",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".training": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "training",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".travelchannel": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "travelchannel",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".travelers": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "travelers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "travelers",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -4625,6 +6503,88 @@
    "when": "2026-12-07"
   }
  ],
+ ".trust": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "trust",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".trv": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "trv",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".tube": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "tube",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".tui": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "tui",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "tui",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".tunes": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "tunes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".tushu": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "tushu",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "tushu",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".tvs": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "tvs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "tvs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".ubank": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ubank",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".ubs": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -4635,6 +6595,86 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "ubs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".uconnect": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "uconnect",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".unicom": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "unicom",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "unicom",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".university": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "university",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".uno": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "uno",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "uno",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".uol": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "uol",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "uol",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".ups": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ups",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "ups",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".vacations": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "vacations",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -4688,6 +6728,14 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "versicherung",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".vet": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "vet",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -4757,11 +6805,39 @@
    "when": "2026-12-06"
   }
  ],
+ ".visa": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "visa",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "visa",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".vision": [
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "vision",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".vista": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "vista",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "vista",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -4776,6 +6852,28 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "vistaprint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".viva": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "viva",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".vivo": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "vivo",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "vivo",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -4895,6 +6993,20 @@
    "when": "2026-12-06"
   }
  ],
+ ".wanggou": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "wanggou",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "wanggou",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".watch": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -4982,6 +7094,20 @@
    "source": "https://www.iana.org/domains/root/db",
    "text": "wedding",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".weibo": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "weibo",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "weibo",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -5145,6 +7271,38 @@
    "when": "2026-12-06"
   }
  ],
+ ".xn--fzys8d69uvgm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--fzys8d69uvgm",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".xn--kcrx77d1x4a": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--kcrx77d1x4a",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".xn--w4r85el8fhu5dnra": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--w4r85el8fhu5dnra",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".xn--w4rs40l": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--w4rs40l",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".yachts": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -5164,6 +7322,20 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "yamaxun",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".yandex": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "yandex",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "yandex",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -5189,6 +7361,22 @@
    "when": "2026-12-06"
   }
  ],
+ ".yun": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "yun",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ ".zero": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "zero",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  ".zone": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -5197,10 +7385,138 @@
    "when": "2026-12-06"
   }
  ],
+ ".δοκιμή": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "δοκιμή Greek xn--jxalpdlp",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".ελ": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ελ Greek xn--qxam",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".ευ": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ευ Greek xn--qxa6a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".дети": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--d1acj3b [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".ею": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ею Cyrillic xn--e1a4c",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".испытание": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "испытание Cyrillic xn--80akhbyknj4f",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".католик": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--80aqecdr1a [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".ком": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--j1aef [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".москва": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "москва Cyrillic xn--80adxhks",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".московский": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--80adxhks [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".онлайн": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--80asehdb [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".орг": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--c1avg [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".сайт": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--80aswg [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".טעסט": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏טעסט.‎ Hebrew xn--deba0ad",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".קום": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--9dbq2a [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".آزمایشی": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏آزمایشی.‎ Arabic xn--hgbk6aj7f53bba",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".إختبار": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏إختبار.‎ Arabic xn--kgbechtv",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5229,6 +7545,78 @@
    "when": "2026-12-06"
   }
  ],
+ ".الاردن": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏الاردن.‎ Arabic xn--mgbayh7gpa",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".البحرين": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏البحرين.‎ Arabic xn--mgbcpq6gpa1a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".الجزائر": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏الجزائر.‎ Arabic xn--lgbbat1ad8j",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".السعودية": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏السعودية.‎ Arabic xn--mgberp4a5d4ar",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".العليان": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏العليان.‎ Arabic xn--mgba7c0bbn0a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".المغرب": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏المغرب.‎ Arabic xn--mgbc0a9azcg",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".امارات": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏امارات.‎ Arabic xn--mgbaam7a8h",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".ایران": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏ایران.‎ Arabic xn--mgba3a4f16a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".بارت": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏بارت.‎ Arabic xn--mgbbh1a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".بازار": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
@@ -5245,10 +7633,50 @@
    "when": "2026-12-07"
   }
  ],
+ ".بھارت": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏بھارت.‎ Arabic xn--mgbbh1a71e",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".تونس": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏تونس.‎ Arabic xn--pgbs0dh",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".سودان": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏سودان.‎ Arabic xn--mgbpl2fh",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".سورية": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏سورية.‎ Arabic xn--ogbpf8fl",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".شبكة": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--ngbc5azd [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".عراق": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏عراق.‎ Arabic xn--mgbtx2b",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5261,10 +7689,50 @@
    "when": "2026-12-07"
   }
  ],
+ ".عمان": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏عمان.‎ Arabic xn--mgb9awbf",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".فلسطين": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏فلسطين.‎ Arabic xn--ygbi2ammx",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".قطر": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏قطر.‎ Arabic xn--wgbl6a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".كاثوليك": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--mgbi4ecexp [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".كوم": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--fhbei [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".مليسيا": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏مليسيا.‎ Arabic xn--mgbx4cd0ab",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5277,6 +7745,46 @@
    "when": "2026-12-07"
   }
  ],
+ ".موريتانيا": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏موريتانيا.‎ Arabic xn--mgbah1a3hjkrd",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".موقع": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--4gbrim [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".همراه": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏همراه.‎ Arabic xn--mgbt3dhd",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".پاکستان": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏پاکستان.‎ Arabic xn--mgbai9azgqp6j",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".ڀارت": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "‏ڀارت.‎ Arabic xn--mgbgu82a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".कॉम": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
@@ -5285,10 +7793,26 @@
    "when": "2026-12-07"
   }
  ],
+ ".नेट": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--c2br7g [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".परीक्षा": [
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "परीक्षा Devanagari xn--11b5bs3a9aj6g",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".भारत": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn‑‑h2brj9c [ 21 ]",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5305,6 +7829,14 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--i1b6b1a6a2e [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".বাংলা": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--54b7fta0cc [ 20 ]",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5345,6 +7877,14 @@
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "ଭାରତ Oriya xn--3hcrj9c",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".அமைப்பு": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--bck1b9a5dre4c [ 16 ]",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5421,6 +7961,14 @@
    "when": "2026-12-07"
   }
  ],
+ ".ร้าน": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--42c2d9a [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".ไทย": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -5477,6 +8025,46 @@
    "when": "2026-12-07"
   }
  ],
+ ".ストア": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--cck2b3b [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".セール": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "セール Katakana xn--1ck2e1b",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".テスト": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "テスト Katakana xn--zckzah",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".ファッション": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "ファッション Katakana xn--bck1b9a5dre4c",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".ポイント": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--eckvdtc9d [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".世界": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
@@ -5493,12 +8081,36 @@
    "when": "2026-12-06"
   }
  ],
+ ".中国": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "中国 Han xn--fiqs8s",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".中国联通": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--8y0a063a",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ ".中國": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "中國 Han xn--fiqz9s",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".中文网": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--fiq228c5hs [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  ".亚马逊": [
@@ -5509,6 +8121,14 @@
    "when": "2026-12-06"
   }
  ],
+ ".企业": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "企业 Han xn--vhquv",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".佛山": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
@@ -5517,10 +8137,122 @@
    "when": "2026-12-07"
   }
  ],
+ ".信息": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--45q11c [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".健康": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "健康 Han xn--nyqy26a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".八卦": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "八卦 Han xn--45q11c",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".公司": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--55qx5d [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".公益": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--55qw42g [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".商城": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--czru2d [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".商店": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "商店 Han xn--czrs0t",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".商标": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--czr694b [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".嘉里": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "嘉里 Han xn--w4rs40l",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".嘉里大酒店": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "嘉里大酒店 Han xn--w4r85el8fhu5dnra",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".在线": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--3ds443g [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".大众汽车": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "大众汽车 Han xn--3oq18vl8pn36a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".大拿": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "大拿 Han xn--pssy2u",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".天主教": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "天主教 Han xn--tiq49xqyj",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".娱乐": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "娱乐 Han xn--fjq720a",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5541,6 +8273,14 @@
    "when": "2026-12-06"
   }
  ],
+ ".广东": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--xhq521b [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".微博": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -5559,6 +8299,14 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--30rr7y [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".我爱你": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--6qq986b3xl [ 16 ]",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5723,10 +8471,42 @@
    "when": "2026-12-07"
   }
  ],
+ ".网店": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "网店 Han xn--hxt814e",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".网站": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--5tzm5g [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".网络": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--io0a7i [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".联通": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "联通 Han xn--8y0a063a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".诺基亚": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "诺基亚 Han xn--jlq61u9w7b",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5747,6 +8527,14 @@
    "when": "2026-12-07"
   }
  ],
+ ".通販": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "通販 Han xn--gk3at1e",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".集团": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
@@ -5755,10 +8543,66 @@
    "when": "2026-12-07"
   }
  ],
+ ".電訊盈科": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "電訊盈科 Han xn--fzys8d69uvgm",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".飞利浦": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "飞利浦 Han xn--kcrx77d1x4a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".食品": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "食品 Han xn--jvr189m",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".餐厅": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "餐厅 Han xn--imr513n",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".香格里拉": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "text": "xn--5su34j936bgsg",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".香港": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "香港 Han xn--j6w193g",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  ".닷넷": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--t60b56a [ 16 ]",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".닷컴": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "닷컴 Hangul xn--mk1bu44c",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -5777,6 +8621,14 @@
    "text": "xn--cg4bki",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ ".테스트": [
+  {
+   "source": "https://www.iana.org/domains/root/db",
+   "text": "테스트 Hangul xn--9t4b11yi5a",
+   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "AAA": [
@@ -6607,2104 +9459,6 @@
    "when": "2026-12-06"
   }
  ],
- "able": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "able",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "aco": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "aco",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "aco",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "active": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "active",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "ads": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ads",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "alibaba": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "alibaba",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "alibaba",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "alipay": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "alipay",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "alipay",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "allfinanz": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "allfinanz",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "allfinanz",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "americanfamily": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "americanfamily",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "apartments": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "apartments",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "apple": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "apple",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "apple",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "arab": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "arab",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "arab",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "aramco": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "aramco",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "aramco",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "archi": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "archi",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "army": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "army",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "associates": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "associates",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "athleta": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "athleta",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "attorney": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "attorney",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "auction": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "auction",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "audible": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "audible",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "audible",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "audio": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "audio",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "auspost": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "auspost",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "auspost",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "author": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "author",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "auto": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "auto",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "autos": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "autos",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "avianca": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "avianca",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "azure": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "azure",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "Azure",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "baby": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "baby",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "baidu": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "baidu",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "baidu",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "banamex": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "banamex",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "bananarepublic": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bananarepublic",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bananarepublic",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "band": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "band",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bangla": [
-  {
-   "source": "https://en.wikipedia.org/wiki/.bangla",
-   "text": "Internationalized country code top-level domain of Bangladesh",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "barclaycard": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "barclaycard",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "barclaycard",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "barefoot": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "barefoot",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bargains": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bargains",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "baseball": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "baseball",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "basketball": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "basketball",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "basketball",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bauhaus": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bauhaus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bauhaus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bayern": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bayern",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bayern",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bazaar": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bazaar",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "bbt": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bbt",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bbt",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "bbva": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bbva",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bbva",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bcg": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bcg",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bcg",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "beats": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "beats",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "beauty": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "beauty",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "beer": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "beer",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bentley": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bentley",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bentley",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "best": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "best",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bet": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bet",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bharti": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bharti",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bharti",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bid": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bid",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bike": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bike",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bingo": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bingo",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bio": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bio",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "black": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "black",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "blackfriday": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "blackfriday",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bosch": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bosch",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "bosch",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "broker": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "broker",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "brother": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "brother",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "brother",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "budapest": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "budapest",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "build": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "build",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "builders": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "builders",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "business": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "business",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "buy": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "buy",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "buzz": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "buzz",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bv": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "bv",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 52",
-   "text": ".bv",
-   "under": "Wikipedia Category:Top-level domains (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 568",
-   "text": ".bv",
-   "under": "Wikipedia Category:Country codes (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "cab": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "cab",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "cafe": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "cafe",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "cal": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "cal",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "cal",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "call": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "call",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "calvinklein": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "calvinklein",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "calvinklein",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "cam": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "cam",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "cam",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "camera": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "camera",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "camp": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "camp",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "cancerresearch": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "cancerresearch",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "capetown": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "capetown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "capetown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "capital": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "capital",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "car": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "car",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "cfd": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "cfd",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "fast": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "fast",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "ferrero": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ferrero",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "ferrero",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "fido": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "fido",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "final": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "final",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "firmdale": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "firmdale",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "firmdale",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "fish": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "fish",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "florist": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "florist",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "flowers": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "flowers",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "flsmidth": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "flsmidth",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "flsmidth",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "foo": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "foo",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "food": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "food",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ford": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ford",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "ford",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "forsale": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "forsale",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "forum": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "forum",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "foundation": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "foundation",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "fox": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "fox",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "fox",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "free": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "free",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "fresenius": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "fresenius",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "fresenius",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "frontier": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "frontier",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "frontier",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "fujitsu": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "fujitsu",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "fujitsu",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "fujixerox": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "fujixerox",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "fujixerox",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "fund": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "fund",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "fur": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "fur",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ifm": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ifm",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "ifm",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "jaguar": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "jaguar",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "jaguar",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "jeep": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "jeep",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "jeep",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "jetzt": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "jetzt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "jetzt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "jewelry": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "jewelry",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "jio": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "jio",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "jio",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "joburg": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "joburg",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "joburg",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "jot": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "jot",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "joy": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "joy",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "juegos": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "juegos",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "juegos",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "kerryhotels": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "kerryhotels",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "kerryhotels",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "lixil": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "lixil",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "lixil",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "network": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "network",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "new": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "new",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "news": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "news",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "nextdirect": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "nextdirect",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "nexus": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "nexus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "nfl": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "nfl",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "nfl",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "nissay": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "nissay",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "nissay",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "norton": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "norton",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "norton",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "now": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "now",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ntt": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ntt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "ntt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "obi": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "obi",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "obi",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "observer": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "observer",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ooo": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ooo",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "ooo",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "open": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "open",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "organic": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "organic",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "otsuka": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "otsuka",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "otsuka",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "pay": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "pay",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "philips": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "philips",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "philips",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "phone": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "phone",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "physio": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "physio",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "piaget": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "piaget",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "piaget",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "pictet": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "pictet",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "pictet",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "pramerica": [
-  {
-   "source": "https://snapshot.internetx.com/en/these-tlds-do-not-exist-anymore/",
-   "text": "pramerica",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "quebec": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "quebec",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "quebec",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "redstone": [
-  {
-   "source": "https://snapshot.internetx.com/en/these-tlds-do-not-exist-anymore/",
-   "text": "redstone",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "register": [
-  {
-   "source": "https://snapshot.internetx.com/en/these-tlds-do-not-exist-anymore/",
-   "text": "Register",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "report": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "report",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "ricoh": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ricoh",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "ricoh",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "rocher": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "rocher",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "rocher",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "rogers": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "rogers",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "rogers",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "rsvp": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "rsvp",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "rsvp",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "rwe": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "rwe",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "rwe",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "ryukyu": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ryukyu",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "ryukyu",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "safe": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "safe",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "sakura": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "sakura",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "sakura",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "sale": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "sale",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "salon": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "salon",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "samsclub": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "samsclub",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "sandvikcoromant": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "sandvikcoromant",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "sandvikcoromant",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "sap": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "sap",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "sap",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "sarl": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "sarl",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "sarl",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "sas": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "sas",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "save": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "save",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "saxo": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "saxo",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "saxo",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "sbi": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "sbi",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "sbi",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "sbs": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "sbs",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "sbs",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "sca": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "sca",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "sca",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "scb": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "scb",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "scb",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "schaeffler": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "schaeffler",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "schaeffler",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "schmidt": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "schmidt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "schmidt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "scholarships": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "scholarships",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "school": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "school",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "schule": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "schule",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "schule",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "schwarz": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "schwarz",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "schwarz",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "tours": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "tours",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "town": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "town",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "toys": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "toys",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "trade": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "trade",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "trading": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "trading",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "training": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "training",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "travelchannel": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "travelchannel",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "travelers": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "travelers",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "travelers",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "trust": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "trust",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "trv": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "trv",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "tube": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "tube",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "tui": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "tui",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "tui",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "tunes": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "tunes",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "tushu": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "tushu",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "tushu",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "tvs": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "tvs",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "tvs",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ubank": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ubank",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "uconnect": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "uconnect",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "unicom": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "unicom",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "unicom",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "university": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "university",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "uno": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "uno",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "uno",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "uol": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "uol",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "uol",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ups": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ups",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "ups",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "vacations": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "vacations",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "vet": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "vet",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "visa": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "visa",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "visa",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "vista": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "vista",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "vista",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "viva": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "viva",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "vivo": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "vivo",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "vivo",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "volvo": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -8717,760 +9471,6 @@
    "text": "volvo",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "wanggou": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "wanggou",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "wanggou",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "weibo": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "weibo",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "weibo",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "xn--fzys8d69uvgm": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--fzys8d69uvgm",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "xn--kcrx77d1x4a": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--kcrx77d1x4a",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "xn--w4r85el8fhu5dnra": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--w4r85el8fhu5dnra",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "xn--w4rs40l": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--w4rs40l",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "yandex": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "yandex",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "yandex",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "yun": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "yun",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "zero": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "zero",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "δοκιμή": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "δοκιμή Greek xn--jxalpdlp",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ελ": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ελ Greek xn--qxam",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ευ": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ευ Greek xn--qxa6a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "дети": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--d1acj3b [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ею": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ею Cyrillic xn--e1a4c",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "испытание": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "испытание Cyrillic xn--80akhbyknj4f",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "католик": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--80aqecdr1a [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "москва": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "москва Cyrillic xn--80adxhks",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "московский": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--80adxhks [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "онлайн": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--80asehdb [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "орг": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--c1avg [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "сайт": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--80aswg [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "טעסט": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏טעסט.‎ Hebrew xn--deba0ad",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "קום": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--9dbq2a [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "آزمایشی": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏آزمایشی.‎ Arabic xn--hgbk6aj7f53bba",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "إختبار": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏إختبار.‎ Arabic xn--kgbechtv",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "الاردن": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏الاردن.‎ Arabic xn--mgbayh7gpa",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "البحرين": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏البحرين.‎ Arabic xn--mgbcpq6gpa1a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "الجزائر": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏الجزائر.‎ Arabic xn--lgbbat1ad8j",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "السعودية": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏السعودية.‎ Arabic xn--mgberp4a5d4ar",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "العليان": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏العليان.‎ Arabic xn--mgba7c0bbn0a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "المغرب": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏المغرب.‎ Arabic xn--mgbc0a9azcg",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "امارات": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏امارات.‎ Arabic xn--mgbaam7a8h",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ایران": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏ایران.‎ Arabic xn--mgba3a4f16a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "بارت": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏بارت.‎ Arabic xn--mgbbh1a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "بھارت": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏بھارت.‎ Arabic xn--mgbbh1a71e",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "تونس": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏تونس.‎ Arabic xn--pgbs0dh",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "سودان": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏سودان.‎ Arabic xn--mgbpl2fh",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "سورية": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏سورية.‎ Arabic xn--ogbpf8fl",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "عراق": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏عراق.‎ Arabic xn--mgbtx2b",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "عمان": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏عمان.‎ Arabic xn--mgb9awbf",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "فلسطين": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏فلسطين.‎ Arabic xn--ygbi2ammx",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "قطر": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏قطر.‎ Arabic xn--wgbl6a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "كوم": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--fhbei [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "مليسيا": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏مليسيا.‎ Arabic xn--mgbx4cd0ab",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "موريتانيا": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏موريتانيا.‎ Arabic xn--mgbah1a3hjkrd",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "موقع": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--4gbrim [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "همراه": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏همراه.‎ Arabic xn--mgbt3dhd",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "پاکستان": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏پاکستان.‎ Arabic xn--mgbai9azgqp6j",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ڀارت": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "‏ڀارت.‎ Arabic xn--mgbgu82a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "नेट": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--c2br7g [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "भारत": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn‑‑h2brj9c [ 21 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "বাংলা": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--54b7fta0cc [ 20 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "அமைப்பு": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--bck1b9a5dre4c [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ร้าน": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--42c2d9a [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ストア": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--cck2b3b [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "セール": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "セール Katakana xn--1ck2e1b",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "テスト": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "テスト Katakana xn--zckzah",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ファッション": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "ファッション Katakana xn--bck1b9a5dre4c",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ポイント": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--eckvdtc9d [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "中国": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "中国 Han xn--fiqs8s",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "中國": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "中國 Han xn--fiqz9s",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "中文网": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--fiq228c5hs [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "企业": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "企业 Han xn--vhquv",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "信息": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--45q11c [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "健康": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "健康 Han xn--nyqy26a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "八卦": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "八卦 Han xn--45q11c",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "公司": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--55qx5d [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "公益": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--55qw42g [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "商城": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--czru2d [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "商店": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "商店 Han xn--czrs0t",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "商标": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--czr694b [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "嘉里": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "嘉里 Han xn--w4rs40l",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "嘉里大酒店": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "嘉里大酒店 Han xn--w4r85el8fhu5dnra",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "大众汽车": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "大众汽车 Han xn--3oq18vl8pn36a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "大拿": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "大拿 Han xn--pssy2u",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "天主教": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "天主教 Han xn--tiq49xqyj",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "娱乐": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "娱乐 Han xn--fjq720a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "广东": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--xhq521b [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "我爱你": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--6qq986b3xl [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "网店": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "网店 Han xn--hxt814e",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "网站": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--5tzm5g [ 16 ]",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "联通": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "联通 Han xn--8y0a063a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "诺基亚": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "诺基亚 Han xn--jlq61u9w7b",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "通販": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "通販 Han xn--gk3at1e",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "電訊盈科": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "電訊盈科 Han xn--fzys8d69uvgm",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "飞利浦": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "飞利浦 Han xn--kcrx77d1x4a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "食品": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "食品 Han xn--jvr189m",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "餐厅": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "餐厅 Han xn--imr513n",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "香格里拉": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "xn--5su34j936bgsg",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "香港": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "香港 Han xn--j6w193g",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "닷컴": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "닷컴 Hangul xn--mk1bu44c",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "테스트": [
-  {
-   "source": "https://www.iana.org/domains/root/db",
-   "text": "테스트 Hangul xn--9t4b11yi5a",
-   "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

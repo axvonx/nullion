@@ -1,0 +1,16 @@
+{
+ "id": "database",
+ "excluded": [
+  "backup-tool",
+  "orm",
+  "search-engine",
+  "storage-engine"
+ ],
+ "hybrids": {
+  "storage-engine": {
+   "hamsterdb": "Standalone embedded key-value database, later renamed upscaledb",
+   "Gorilla": "Facebook's named in-memory time series database from a research paper",
+   "Berkeley DB Java Edition": "Full embedded transactional database from the Berkeley DB family"
+  }
+ }
+}

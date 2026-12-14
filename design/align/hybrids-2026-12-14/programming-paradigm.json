@@ -1,0 +1,30 @@
+{
+ "id": "programming-paradigm",
+ "excluded": [
+  "architectural-pattern",
+  "cpp-stdlib-name",
+  "design-pattern",
+  "frontend-ui-library",
+  "graphics-api",
+  "javascript-builtin",
+  "language-feature",
+  "microsoft-api",
+  "programming-language",
+  "web-api",
+  "win32-api-function"
+ ],
+ "hybrids": {
+  "architectural-pattern": {
+   "Erlang process model": "Essentially the actor model: isolated processes communicating by message passing.",
+   "Data, Context and Interaction": "DCI is described as a programming paradigm for communicating objects.",
+   "tuple space": "Linda tuple spaces are a coordination and concurrent programming model."
+  },
+  "language-feature": {
+   "Communicating event loops": "Actor-style concurrency model from the E language, a message-passing model of computation."
+  },
+  "programming-language": {
+   "Linda": "Tuple-space coordination model, named in the card's concurrent sub-kind.",
+   "nonprocedural language": "A generic term for the declarative style rather than a particular language."
+  }
+ }
+}

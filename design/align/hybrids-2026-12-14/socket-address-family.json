@@ -1,0 +1,18 @@
+{
+ "id": "socket-address-family",
+ "excluded": [
+  "network-protocol"
+ ],
+ "hybrids": {
+  "network-protocol": {
+   "ISDN": "AF_ISDN is a socket address family.",
+   "AppleTalk": "AF_APPLETALK is a socket address family.",
+   "IPX/SPX": "AF_IPX is Novell's socket address family.",
+   "CAN bus": "AF_CAN is the socket family for CAN buses.",
+   "Datakit": "BSD defined AF_DATAKIT as a socket address family.",
+   "CAIF": "Linux has AF_CAIF as a socket address family.",
+   "X.25 PLP": "AF_X25 sockets carry the X.25 packet layer.",
+   "LLC": "Linux has AF_LLC for LLC sockets."
+  }
+ }
+}

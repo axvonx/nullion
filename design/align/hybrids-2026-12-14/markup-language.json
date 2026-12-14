@@ -1,0 +1,37 @@
+{
+ "id": "markup-language",
+ "excluded": [
+  "documentation-generator",
+  "programming-language",
+  "serialization-format",
+  "static-site-generator",
+  "template-engine"
+ ],
+ "hybrids": {
+  "documentation-generator": {
+   "scdoc": "Defines its own Markdown-like man page markup format, not just a converter.",
+   "QuickBook": "Boost's WikiWiki-style documentation markup language, and the tool that processes it."
+  },
+  "programming-language": {
+   "Curl": "Web content language mixing HTML-like markup with code",
+   "SATySFi": "Typesetting language with markup-style document syntax, comparable to LaTeX",
+   "Skribe": "Document authoring language descended from Scribe, used for markup and typesetting",
+   "LZX": "OpenLaszlo's XML-based markup vocabulary for UI"
+  },
+  "serialization-format": {
+   "WDDX": "XML vocabulary for exchanging data structures",
+   "XML-RPC": "XML vocabulary encoding remote procedure calls",
+   "3MF": "XML-based vocabulary for 3D model data",
+   "NZB": "XML-based file vocabulary indexing Usenet binaries",
+   "OIOXML": "Danish public-sector XML vocabularies",
+   "TriX": "XML vocabulary serializing RDF graphs",
+   "URDF": "XML vocabulary describing robots"
+  },
+  "static-site-generator": {
+   "Pollen": "Racket publishing system whose Pollen markup is its own named markup language"
+  },
+  "template-engine": {
+   "Haml": "Maker describes it as a markup language that describes the HTML of any web document."
+  }
+ }
+}

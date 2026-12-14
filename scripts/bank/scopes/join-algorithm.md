@@ -1,5 +1,6 @@
 # Scope: Name a join algorithm
 id: join-algorithm · by: claude (draft: the owner may veto any line)
+subtitle: How rows get matched, not join types like inner or left; a bare family like Hash won't do
 
 A method a database, query engine, stream processor or research paper names for combining rows from two or more relations on a key or condition. It covers the classic families (nested-loop, hash, sort-merge), their named variants, the adaptive and streaming joins, and the worst-case-optimal multiway joins. Sources are database internals texts, DBMS and engine documentation, Spark, Pig and Hadoop docs, and the join papers themselves. A join type or SQL keyword is not an algorithm, and neither is a query plan node that only names a generic method.
 
@@ -32,3 +33,9 @@ A method a database, query engine, stream processor or research paper names for 
 - leak: symmetric hash join, ripple join, XJoin, band join, zig-zag join
 - race: Leapfrog triejoin, Generic Join, NPRR, radix hash join, fragment-replicate join
 - heisenbug: Free Join, hash-merge join, double pipelined hash join, Yannakakis algorithm, progressive merge join
+
+## Rulings
+- 2026-12-14 · Hash is a family, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- Hash: family → redirect (not built yet; no guess spent)

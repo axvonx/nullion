@@ -44,8 +44,13 @@ MEASURE = HERE / "measure"
 _held = threading.local()
 # What else is stored under an answer's exact name (2026-12-04: a rename used to orphan all of it, silently: a
 # namesake's article or tag counted again, a recency lift was lost, and every measurement was paid for again).
-DENY_LISTS = (HERE / "not-this-article.json", HERE / "not-this-tag.json")  # category -> answer -> titles or tags
+# category -> answer -> titles, tags or phrases. not-this-phrase.json joined 2026-12-14: top-level-domain's re-dot
+# left 7 answers' denied phrases under their old names, because renames never carried this list.
+DENY_LISTS = (HERE / "not-this-article.json", HERE / "not-this-tag.json", HERE / "not-this-phrase.json")
 RUN_BY_NAME = ("evidence-queries.json", "familiarity-jev.json", "familiarity-haiku.json", "link-judge.json")  # answer -> ...
+# inbox-triage.py's per-line history (2026-12-14): line -> [records], newest last. Tier and Inbox renames both carry it,
+# and where the new name already has a history the two are joined (a measurement is replaced; a history is not).
+TRIAGE_LOG = "inbox-triage.json"
 # Where each Inbox line was found (2026-12-06; scripts/bank/provenance.py has the record format): answer -> [records].
 # write() keeps it: a line new to the Inbox needs a record, and a rename, merge or alias fold carries it.
 EVIDENCE = "inbox-evidence.json"
@@ -736,6 +741,10 @@ def write(path: pathlib.Path, before: str, after: str, *, renames: dict[str, str
                 raise BankEditError(f"{path.name}: rename {o!r} -> {n!r} does not match the edit")
         cid = path.stem
         texts = {path: after, **carry_renames(cid, renames)}  # every file worked out before anything is written
+        tl, both = MEASURE / cid / TRIAGE_LOG, {**renames, **(inbox_renames or {})}
+        if both and tl.exists() and any(o in (log := json.loads(tl.read_text())) for o in both):
+            joined = {k: sorted(v, key=lambda r: r["when"]) for k, v in _carried(log, both).items()}  # oldest first
+            texts[tl] = json.dumps(joined, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
         ev = MEASURE / cid / EVIDENCE
         orphans: dict = {}
         ev_text = evidence_text(cid, Bank(path, before), Bank(path, after),

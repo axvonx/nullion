@@ -19,6 +19,7 @@ A named rule for choosing which entry a full cache drops to make room for a new 
 - Kernel page-replacement designs that have their own name, such as CLOCK and MGLRU (Multi-Gen LRU in Linux).
 - Plain bindings of a generic name, such as `functools.lru_cache` or Java's LinkedHashMap in access-order mode, count as LRU.
 - Belady's MIN (align 2026-12-09: Famously called the optimal replacement policy; fair players count it, and no owner ruling blocks it.)
+- LIFO (align 2026-12-14: Named eviction rule, the mirror of FIFO; Pseudo-LIFO is already accepted.)
 
 ## Out
 - Cache APIs, library classes and config keys (`maxsize`, `expireAfterAccess`, `vm.vfs_cache_pressure`, Redis's `allkeys-lru`): they name a setting, not a policy.
@@ -38,3 +39,4 @@ A named rule for choosing which entry a full cache drops to make room for a new 
 
 ## Rulings
 - 2026-12-09 · Belady's MIN is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · LIFO is in · by: align (two Sonnet calls agreed) · owner may veto

@@ -1,0 +1,21 @@
+{
+ "id": "package-manager",
+ "excluded": [
+  "app-store",
+  "archive-file-format",
+  "build-tool",
+  "npm-command",
+  "vim-plugin"
+ ],
+ "hybrids": {
+  "app-store": {
+   "Ubuntu Software Center": "GUI front end to apt/dpkg; installs, upgrades, removes and tracks packages with dependencies."
+  },
+  "build-tool": {
+   "Dune": "Recent versions fetch, build and install package dependencies, with built-in package management.",
+   "xmake": "Has an integrated package manager (xrepo) that installs and manages C/C++ dependencies.",
+   "EasyBuild": "Installs, tracks and resolves dependencies of scientific software, like Spack.",
+   "build2": "Toolchain includes bpkg, a package manager that installs, upgrades and removes packages."
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "id": "supercomputer-pre-2000",
+ "excluded": [
+  "dec-computer",
+  "ibm-computer",
+  "microprocessor",
+  "operating-system",
+  "personal-computer-1970s",
+  "volunteer-computing"
+ ],
+ "hybrids": {
+  "ibm-computer": {
+   "Deep Blue": "Name for the upgraded 1997 Deep Blue supercomputer",
+   "IBM 7950 Harvest": "1962 Stretch-based NSA machine, a supercomputer of its era",
+   "System/360 Model 95": "Model 91 variant built for NASA Goddard; literature calls it a supercomputer",
+   "System/370 Model 195": "Card names the Model 195 as in; fastest 370, 1970s supercomputer",
+   "IBM RP3": "1980s IBM research parallel supercomputer prototype, like the NYU Ultracomputer"
+  }
+ }
+}

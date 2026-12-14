@@ -1,0 +1,11 @@
+{
+ "id": "state-management-library",
+ "excluded": [
+  "database"
+ ],
+ "hybrids": {
+  "database": {
+   "DataScript": "In-memory immutable database used as ClojureScript app-state store for UI components."
+  }
+ }
+}

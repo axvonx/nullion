@@ -1,0 +1,11 @@
+{
+ "id": "parser-generator",
+ "excluded": [
+  "parsing-algorithm"
+ ],
+ "hybrids": {
+  "parsing-algorithm": {
+   "Marpa": "Names the Marpa project, which compiles a grammar into a parser, like Nearley."
+  }
+ }
+}

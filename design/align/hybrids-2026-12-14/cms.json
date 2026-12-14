@@ -1,0 +1,48 @@
+{
+ "id": "cms",
+ "excluded": [
+  "database",
+  "documentation-generator",
+  "online-shopping-site",
+  "programming-language",
+  "social-network",
+  "static-site-generator",
+  "template-engine",
+  "web-framework",
+  "web-server",
+  "wiki"
+ ],
+ "hybrids": {
+  "online-shopping-site": {
+   "Storenvy": "Hosted e-commerce platform where merchants build and customize their own branded online stores."
+  },
+  "programming-language": {
+   "Bubble": "Hosted no-code platform for visually building and publishing websites and web apps."
+  },
+  "social-network": {
+   "Ning": "Hosted platform for building and publishing custom branded community websites",
+   "About.me": "Hosted personal landing-page builder for publishing a profile site",
+   "Soup.io": "Hosted tumblelog blogging service, like Tumblr",
+   "Skyrock": "Hosted blog-publishing platform for creating and publishing blogs",
+   "Open Diary": "Early hosted blogging service for publishing diary entries",
+   "Piczo": "Hosted website builder where teens designed and published their own sites",
+   "Diary.ru": "Russian hosted blog and diary publishing platform",
+   "PIXNET": "Taiwanese blog-hosting and publishing platform",
+   "Diary-X": "Hosted online diary and blog publishing service"
+  },
+  "static-site-generator": {
+   "Lektor": "Static CMS with built-in web admin panel for editing content",
+   "Publii": "Self-described desktop CMS and offline website builder with a GUI editor",
+   "Primo": "Visual website builder with CMS-style content editing",
+   "Enduro.js": "Describes itself as a headless CMS with static generation",
+   "Simplified Saaze": "Flat-file CMS that also generates static sites",
+   "Gridea": "Static blog client with GUI for writing and publishing",
+   "HubPress": "Ghost-style blogging platform on GitHub Pages"
+  },
+  "wiki": {
+   "PmWiki": "Self-described wiki-based system for creating and maintaining websites; works as a CMS.",
+   "SnipSnap": "Java application combining wiki and weblog publishing, so it is also a blog engine.",
+   "YesWiki": "Wiki-based toolkit for building collaborative websites; self-described as a wiki-CMS."
+  }
+ }
+}

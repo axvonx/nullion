@@ -1,0 +1,10 @@
+{
+ "id": "linux-system-call",
+ "excluded": [
+  "c-stdlib-function",
+  "linux-errno",
+  "linux-ioctl-request",
+  "linux-tracing-tool"
+ ],
+ "hybrids": {}
+}

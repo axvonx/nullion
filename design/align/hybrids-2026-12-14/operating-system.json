@@ -1,0 +1,29 @@
+{
+ "id": "operating-system",
+ "excluded": [
+  "bootloader",
+  "file-manager",
+  "filesystem",
+  "hypervisor",
+  "linux-kernel-thread",
+  "mac-bundled-app",
+  "process-vm",
+  "unix-command",
+  "unix-daemon",
+  "unix-shell",
+  "windows-version"
+ ],
+ "hybrids": {
+  "bootloader": {
+   "Little Kernel": "Small embedded OS kernel with threads, scheduling and synchronization, also used as a bootloader."
+  },
+  "hypervisor": {
+   "VMware ESX Server": "Runs on its own proprietary VMkernel, a complete bare-metal OS kernel.",
+   "User Mode Linux": "A port of the Linux kernel that runs as a user process.",
+   "Cooperative Linux": "A Linux kernel port that runs cooperatively alongside Windows.",
+   "NOVA microhypervisor": "A microkernel research OS kernel that also works as a hypervisor.",
+   "Muen": "An Ada separation kernel, a standalone research kernel.",
+   "VM/XA": "IBM's mainframe operating system, which also hosts virtual machines."
+  }
+ }
+}

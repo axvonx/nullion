@@ -1,0 +1,12 @@
+{
+ "id": "error-code",
+ "excluded": [
+  "character-encoding",
+  "cryptographic-hash-function",
+  "image-file-format",
+  "lossless-compression-algorithm",
+  "non-cryptographic-hash-function",
+  "x86-instruction"
+ ],
+ "hybrids": {}
+}

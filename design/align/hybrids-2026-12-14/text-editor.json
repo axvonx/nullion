@@ -1,0 +1,15 @@
+{
+ "id": "text-editor",
+ "excluded": [
+  "ide",
+  "vim-plugin"
+ ],
+ "hybrids": {
+  "ide": {
+   "Cursor": "VS Code-fork code editor; source-code editing is its main job",
+   "Rapid PHP Editor": "Code editor for PHP source files, as its name says",
+   "TeXnicCenter": "Editor for plain-text LaTeX source on Windows, with build helpers",
+   "TeXstudio": "Editor for plain-text LaTeX source, with compile helpers"
+  }
+ }
+}

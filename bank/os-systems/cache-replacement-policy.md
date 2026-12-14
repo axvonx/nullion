@@ -17,6 +17,7 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - NRU | Not Recently Used (auto)
 - LFRU | Least Frequently Recently Used (auto)
 - Belady's MIN | Belady's | Bélády's algorithm (auto)
+- LIFO | Last In First Out (auto)
 
 ## Race condition
 - LFU with dynamic aging (auto)
@@ -84,6 +85,5 @@ id: cache-replacement-policy · domain: os-systems · status: approved
   note: PostgreSQL 8.0.2 replaced its ARC buffer replacement with 2Q because IBM held a patent on ARC, and 8.1 then moved to clock sweep.
 
 ## Inbox
-- LIFO (suggested: leak)
 - SizeProbabilistic (suggested: heisenbug)
 - Working Set (suggested: leak)

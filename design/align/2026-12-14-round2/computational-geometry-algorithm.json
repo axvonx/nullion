@@ -1,0 +1,800 @@
+{
+ "id": "computational-geometry-algorithm",
+ "prompt": "Name a computational geometry algorithm",
+ "subtitle": "Named algorithms, not problems, formulas, data structures or shapes",
+ "has_spec": true,
+ "probes": 47,
+ "accepted": {
+  "Andrew's algorithm": "accepted:Andrew's monotone chain",
+  "Bentley-Ottmann": "accepted:Bentley–Ottmann algorithm",
+  "Chan's algorithm": "accepted:Chan's algorithm",
+  "Douglas-Peucker": "accepted:Ramer–Douglas–Peucker algorithm",
+  "Ear clipping": "accepted:ear clipping",
+  "Fortune's algorithm": "accepted:Fortune's algorithm",
+  "Gift wrapping": "accepted:gift wrapping algorithm",
+  "Graham scan": "accepted:Graham scan",
+  "Jarvis march": "accepted:gift wrapping algorithm",
+  "Monotone chain": "accepted:Andrew's monotone chain",
+  "Quickhull": "accepted:Quickhull",
+  "Ray casting": "accepted:crossing number test",
+  "Rotating calipers": "accepted:rotating calipers",
+  "Sweep line": "accepted:sweep line algorithm",
+  "marching cubes": "accepted:marching cubes",
+  "separating axis theorem": "accepted:separating axis theorem"
+ },
+ "origin": {
+  "Andrew's algorithm": [
+   "prior"
+  ],
+  "Bentley-Ottmann": [
+   "prior"
+  ],
+  "Chan's algorithm": [
+   "prior"
+  ],
+  "Douglas-Peucker": [
+   "prior"
+  ],
+  "Ear clipping": [
+   "prior"
+  ],
+  "Fortune's algorithm": [
+   "prior"
+  ],
+  "Gift wrapping": [
+   "prior"
+  ],
+  "Graham scan": [
+   "prior"
+  ],
+  "Jarvis march": [
+   "prior"
+  ],
+  "Monotone chain": [
+   "prior"
+  ],
+  "Quickhull": [
+   "prior"
+  ],
+  "Ray casting": [
+   "prior"
+  ],
+  "Rotating calipers": [
+   "prior"
+  ],
+  "Sweep line": [
+   "prior"
+  ],
+  "marching cubes": [
+   "prior"
+  ],
+  "2D Alpha Shapes": [
+   "obvious-rejected"
+  ],
+  "2D Arrangements": [
+   "obvious-rejected"
+  ],
+  "2D Mesh Generator": [
+   "obvious-rejected"
+  ],
+  "2D and 3D Fast Intersection and Distance Computation": [
+   "obvious-rejected"
+  ],
+  "Bresenham's line algorithm": [
+   "obvious-rejected"
+  ],
+  "Closest pair of points": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Convex hull": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Convex hull algorithms": [
+   "obvious-rejected"
+  ],
+  "Delaunay triangulation": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "Dijkstra": [
+   "haiku"
+  ],
+  "K-d tree": [
+   "haiku"
+  ],
+  "Line segment intersection": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Line–line intersection": [
+   "obvious-rejected"
+  ],
+  "Minkowski sum": [
+   "haiku",
+   "gemini"
+  ],
+  "Nearest neighbor search": [
+   "obvious-rejected"
+  ],
+  "Point in polygon": [
+   "haiku",
+   "gemini"
+  ],
+  "Polygon triangulation": [
+   "obvious-rejected"
+  ],
+  "Polyline simplification": [
+   "obvious-rejected"
+  ],
+  "Range tree": [
+   "haiku"
+  ],
+  "Ray tracing": [
+   "obvious-rejected"
+  ],
+  "Shoelace formula": [
+   "haiku"
+  ],
+  "Triangulation": [
+   "haiku",
+   "obvious-rejected"
+  ],
+  "Voronoi diagram": [
+   "haiku",
+   "gemini",
+   "obvious-rejected"
+  ],
+  "big": [
+   "playtest"
+  ],
+  "bit": [
+   "playtest"
+  ],
+  "bsp tree": [
+   "gemini"
+  ],
+  "closest pair problem": [
+   "obvious-rejected"
+  ],
+  "kd-tree": [
+   "gemini"
+  ],
+  "octree": [
+   "gemini"
+  ],
+  "quadtree": [
+   "gemini"
+  ],
+  "r-tree": [
+   "gemini"
+  ],
+  "separating axis theorem": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "2D Alpha Shapes",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Geometric objects named without a method: ... alpha shape",
+   "jev": 0.55,
+   "cost": 0
+  },
+  {
+   "guess": "2D Arrangements",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Geometric objects named without a method",
+   "jev": 0.14,
+   "cost": 0
+  },
+  {
+   "guess": "2D Mesh Generator",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Library and product names",
+   "jev": 0.31,
+   "cost": 0
+  },
+  {
+   "guess": "2D and 3D Fast Intersection and Distance Computation",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Library and product names",
+   "jev": 0.37,
+   "cost": 0
+  },
+  {
+   "guess": "Bresenham's line algorithm",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Raster and shading algorithms: Bresenham's line",
+   "jev": 1.85,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Raster and shading algorithms: Bresenham's line"
+   ]
+  },
+  {
+   "guess": "Closest pair of points",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepts a method by the name experts use",
+   "jev": 0.29,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Any named method that computes something from points"
+   ]
+  },
+  {
+   "guess": "Convex hull",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Does not accept the objects those methods produce (a hull, a Voronoi diagram) when named alone",
+   "jev": 0.25,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "out",
+    "Geometric objects named without a method: convex hull"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Convex hull algorithms",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Accepts a method by the name experts use",
+   "jev": 0.79,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Geometric objects named without a method"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Delaunay triangulation",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Delaunay triangulation is a problem, not one answer",
+   "jev": 0.93,
+   "cost": 2,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Delaunay triangulation is a problem, not one answer: out until the redirect exists"
+   ]
+  },
+  {
+   "guess": "Dijkstra",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named method for computing with points, lines, polygons and shapes",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "K-d tree",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures: kd-tree",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "Line segment intersection",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepts a method by the name experts use",
+   "jev": 0.24,
+   "cost": 1
+  },
+  {
+   "guess": "Line–line intersection",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Plain API calls, function names and one-off instances of a method",
+   "jev": 0.37,
+   "cost": 0
+  },
+  {
+   "guess": "Minkowski sum",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "Minkowski-sum collision tests",
+   "jev": 0.27,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "Minkowski-sum collision tests"
+   ]
+  },
+  {
+   "guess": "Nearest neighbor search",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Named searches over them ... only when the search has its own name",
+   "jev": 0.33,
+   "cost": 0
+  },
+  {
+   "guess": "Point in polygon",
+   "from": [
+    "haiku",
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "crossing-number and winding-number point-in-polygon tests",
+   "jev": 0.18,
+   "cost": 2,
+   "sonnet": [
+    "out",
+    "borderline",
+    "crossing-number and winding-number point-in-polygon tests"
+   ]
+  },
+  {
+   "guess": "Polygon triangulation",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepts a method by the name experts use",
+   "jev": 0.43,
+   "cost": 0
+  },
+  {
+   "guess": "Polyline simplification",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "out"
+   ],
+   "clause": "simplifying",
+   "jev": 0.98,
+   "cost": 0,
+   "sonnet": [
+    "out",
+    "out",
+    "Plain API calls, function names and one-off instances of a method"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "Range tree",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures: kd-tree, quadtree, R-tree, BSP tree",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "Ray tracing",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "borderline"
+   ],
+   "clause": "Raster and shading algorithms",
+   "jev": 0.94,
+   "cost": 0,
+   "sonnet": [
+    "borderline",
+    "out",
+    "Raster and shading algorithms"
+   ]
+  },
+  {
+   "guess": "Shoelace formula",
+   "from": [
+    "haiku"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Formulas and identities: shoelace formula",
+   "jev": 0.21,
+   "cost": 1
+  },
+  {
+   "guess": "Triangulation",
+   "from": [
+    "haiku",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepts a method by the name experts use",
+   "jev": 0.39,
+   "cost": 1
+  },
+  {
+   "guess": "Voronoi diagram",
+   "from": [
+    "haiku",
+    "gemini",
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Geometric objects named without a method: ... Voronoi diagram",
+   "jev": 0.06,
+   "cost": 2
+  },
+  {
+   "guess": "big",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named method for computing with points, lines, polygons and shapes",
+   "jev": 0.26,
+   "cost": 1
+  },
+  {
+   "guess": "bit",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "A named method for computing with points, lines, polygons and shapes",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "bsp tree",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures: ... BSP tree",
+   "jev": 0.28,
+   "cost": 1
+  },
+  {
+   "guess": "closest pair problem",
+   "from": [
+    "obvious-rejected"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Accepts a method by the name experts use",
+   "jev": 0.09,
+   "cost": 0
+  },
+  {
+   "guess": "kd-tree",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures: kd-tree",
+   "jev": 0.17,
+   "cost": 1
+  },
+  {
+   "guess": "octree",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures",
+   "jev": 0.11,
+   "cost": 1
+  },
+  {
+   "guess": "quadtree",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures: ... quadtree",
+   "jev": 0.12,
+   "cost": 1
+  },
+  {
+   "guess": "r-tree",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Data structures: ... R-tree",
+   "jev": 0.11,
+   "cost": 1
+  }
+ ]
+}

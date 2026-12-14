@@ -1,6 +1,6 @@
 # Scope: Name a cryptographic hardness assumption
 id: cryptographic-hardness-assumption · by: claude (draft: the owner may veto any line)
-subtitle: A specific hard problem a proof relies on, not a family, P≠NP or one-way functions
+subtitle: A specific hard problem a proof relies on; P≠NP, one-way functions and goals don't count
 
 A named computational or decisional problem, taken to be hard, that a cryptographic construction's security proof or documentation relies on, in any cryptographic system: classical number-theoretic, elliptic-curve and pairing-based, lattice, code-based, multivariate, isogeny, and historical. Only the assumption counts, not the scheme that uses it. Named problems from standards, papers, and library docs all count.
 

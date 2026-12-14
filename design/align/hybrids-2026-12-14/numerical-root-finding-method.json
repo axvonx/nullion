@@ -1,0 +1,13 @@
+{
+ "id": "numerical-root-finding-method",
+ "excluded": [
+  "gradient-based-optimizer",
+  "numerical-quadrature-rule",
+  "ode-solver"
+ ],
+ "hybrids": {
+  "gradient-based-optimizer": {
+   "Levenberg-Marquardt": "Solves nonlinear systems of equations; SciPy's root offers method 'lm' (MINPACK) for this."
+  }
+ }
+}

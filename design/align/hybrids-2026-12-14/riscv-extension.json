@@ -1,0 +1,10 @@
+{
+ "id": "riscv-extension",
+ "excluded": [
+  "compiler",
+  "cpu-register",
+  "emulator",
+  "instruction-set-architecture"
+ ],
+ "hybrids": {}
+}

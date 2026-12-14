@@ -17,7 +17,8 @@ subtitle, the scope spec, the category's answers and how the guess was found:
             rewrites the category's subtitle once, covering every such rule, onto the card's `subtitle:` line;
   redirect  another level (a series, family, problem, program) that maps to several answers -> stays out; a Levels
             row records it for the redirect that costs no guess (not built yet), and the subtitle must say it.
-Both calls must agree; a disagreement changes nothing and goes to the report for the owner's veto digest.
+Where the two calls disagree, Opus decides from both verdicts (owner, 2026-12-14: the doc's route for a split); the report
+marks those rows, for the owner's veto digest.
 Report: design/align/misaligned-<run>.md (+ .json with every verdict).
 """
 import concurrent.futures
@@ -77,7 +78,8 @@ SUBTITLE = """A computing trivia game asks "{p}". Today's subtitle under it: "{s
 and players cannot infer it from that text:
 {rules}
 Write ONE new subtitle line (under 90 characters, plain, no quotes, the register of the current one) that keeps what
-the current subtitle says and adds these rules where they matter most. Reply with ONLY a JSON object:
+the current subtitle says, keeps every example it gives (a name such as Ryzen or Snapdragon tells players where a line
+is), and adds these rules where they matter most. Reply with ONLY a JSON object:
 {{"subtitle": "<line>"}}"""
 
 
@@ -86,13 +88,20 @@ def hot(r: dict) -> bool:
     return r.get("cost", 0) >= 2 or "playtest" in r.get("from", [])
 
 
-def judge(cid: str, c: dict, entries: list[list[str]], k: int) -> dict[str, list[str]]:
+def judge(cid: str, c: dict, entries: list[list[str]], k: int, model: str = "sonnet",
+          earlier: dict[str, list[list[str]]] | None = None) -> dict[str, list[str]]:
+    """k: 0 and 1 are the two Sonnet calls; 2 is the Opus tie-break, given only the rows they disagreed on
+    (`earlier`: guess -> both verdicts), the doc's route for a split (docs/category-card.md)."""
+    if earlier is not None:
+        c = {**c, "rows": [r for r in c["rows"] if r["guess"] in earlier]}
     guesses = {r["guess"] for r in c["rows"]}
     firsts = {n[0] for n in entries}
     card, _ = AL.card_text(cid, c["prompt"])
     rows = c["rows"] if k == 0 else list(reversed(c["rows"]))  # the second call sees them in the other order
     items = "\n".join(f"- {json.dumps(r['guess'], ensure_ascii=False)}{' (NAMED-UNPROMPTED)' if hot(r) else ''}: "
-                      f"clause cited: {r.get('clause') or 'none'}" for r in rows)
+                      f"clause cited: {r.get('clause') or 'none'}"
+                      + (f"; two earlier judges disagreed: {json.dumps(earlier[r['guess']], ensure_ascii=False)}"
+                         if earlier else "") for r in rows)
 
     def ok(o):
         if not isinstance(o, dict) or set(o) != guesses:
@@ -112,7 +121,9 @@ def judge(cid: str, c: dict, entries: list[list[str]], k: int) -> dict[str, list
     sub = f' with the subtitle "{c["subtitle"]}"' if c.get("subtitle") else ""
     prompt = JUDGE.format(p=c["prompt"], sub=sub, card=card, entries="\n".join(" | ".join(n) for n in entries) or "(none)",
                           items=items)
-    return llm.call("sonnet", prompt, ok, log=log)
+    if earlier:
+        prompt += "\nTwo earlier judges disagreed on these guesses; their verdicts are shown. Decide each yourself."
+    return llm.call(model, prompt, ok, log=log)
 
 
 def agreed(a: list[str], b: list[str]) -> bool:
@@ -130,7 +141,7 @@ def new_subtitle(cid: str, prompt: str, sub: str, rules: list[str]) -> str:
                     ok, log=log)
 
 
-def card_edit(cid: str, today: str, subtitle: str | None, widened: list[tuple[str, str]],
+def card_edit(cid: str, today: str, subtitle: str | None, widened: list[tuple[str, str, str]],
               levels: list[tuple[str, str]]) -> None:
     """The scope spec gains its card parts: `subtitle:`, In lines and Rulings for widenings, Levels rows."""
     f = HERE / "scopes" / f"{cid}.md"
@@ -161,8 +172,8 @@ def card_edit(cid: str, today: str, subtitle: str | None, widened: list[tuple[st
             t = t[:m.end(1)].rstrip("\n") + "\n" + "\n".join(lines) + "\n" + t[m.end(1):]
         else:
             t = t.rstrip("\n") + f"\n\n## {section}\n" + "\n".join(lines) + "\n"
-    add("In", [f"- {name} (align {today}: {why})" for name, why in widened])
-    add("Rulings", [f"- {today} · {name} is in · by: align (two Sonnet calls agreed) · owner may veto" for name, _ in widened]
+    add("In", [f"- {name} (align {today}: {why})" for name, why, _ in widened])
+    add("Rulings", [f"- {today} · {name} is in · by: align ({by}) · owner may veto" for name, _, by in widened]
         + [f"- {today} · {g} is a {lvl}, not one answer: out until the redirect exists · by: align · owner may veto"
            for g, lvl in levels])
     add("Levels", [f"- {g}: {lvl} → redirect (not built yet; no guess spent)" for g, lvl in levels])
@@ -190,6 +201,10 @@ def main() -> None:
                 for cid, c in by_cat.items() for k in (0, 1)}
         for cid in by_cat:
             votes[cid] = [futs[(cid, 0)].result(), futs[(cid, 1)].result()]
+        split = {cid: {g: [v[0][g], v[1][g]] for g in v[0] if not agreed(v[0][g], v[1][g])} for cid, v in votes.items()}
+        tie = {cid: ex.submit(judge, cid, by_cat[cid], [e.names for _, e in BE.Bank(files[cid]).tiered()], 2, "opus", d)
+               for cid, d in split.items() if d}
+        opus = {cid: f.result() for cid, f in tie.items()}
 
     dictionary = AG.AF.AP.words()
     out: dict[str, list[dict]] = {}
@@ -203,8 +218,10 @@ def main() -> None:
             a, bb = votes[cid][0][g], votes[cid][1][g]
             row = {"guess": g, "hot": hot(r), "clause": r.get("clause"), "votes": [a, bb]}
             if not agreed(a, bb):
-                row["outcome"] = "disagreed: no change"
-            elif a[0] == "alias":
+                a = opus[cid][g]
+                row["votes"].append(a)
+                row["by"] = "Opus tie-break"
+            if a[0] == "alias":
                 m = AG.AF.mechanical(g, a[1], b, dictionary)
                 if m == "shorter than 3 characters" and AG.short_ok(g):
                     m = None
@@ -230,7 +247,7 @@ def main() -> None:
                 else:
                     row["outcome"], row["name"] = "widened: new answer", first
                     new_lines.setdefault(cid, []).append(first)
-                    widened.append((first, a[2]))
+                    widened.append((first, a[2], row.get("by", "two Sonnet calls agreed")))
             elif a[0] == "subtitle":
                 row["outcome"] = "subtitle"
                 rules.append(a[1])
@@ -269,7 +286,7 @@ def main() -> None:
             counts[key] = counts.get(key, 0) + 1
     rep = [f"# Misaligned rows from align's full run ({run.name})", "",
            "`scripts/bank/align-misaligned.py` (owner, 2026-12-09: \"yes\" to step 3). Two Sonnet calls per category judged "
-           "each guess (alias / widen / subtitle / redirect); only rows both calls agreed on changed anything. "
+           "each guess (alias / widen / subtitle / redirect); where they disagreed, Opus decided (the doc's route for a split). "
            "**Veto any line**: strike it or tell Claude the name.", "",
            ", ".join(f"{v} {k}" for k, v in sorted(counts.items())) + (" (dry run: nothing written)" if dry else "") + ".", ""]
     unmatched = []
@@ -282,8 +299,8 @@ def main() -> None:
             if m is not None and not m.startswith("accepted"):
                 unmatched.append(f"{cid}: {x['guess']} -> {m}")
             tier = tiers.get(cid, {}).get(x.get("name", ""))
-            v1, v2 = x["votes"]
-            why = v1[2] if agreed(v1, v2) else f"call 1: {v1[0]} ({v1[2]}); call 2: {v2[0]} ({v2[2]})"
+            v1, v2 = x["votes"][:2]
+            why = v1[2] if agreed(v1, v2) else (f"Opus tie-break: {x['votes'][2][2]} (Sonnet: {v1[0]}, then {v2[0]})")
             rep.append(f"- {x['guess']}{' ★' if x['hot'] else ''}: **{x['outcome']}**{f' ({tier})' if tier else ''} — {why}")
         rep.append("")
     rep.append("★ named by both reader families unprompted, or missed by a real player.")
