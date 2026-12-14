@@ -15,7 +15,7 @@ inbox-evidence-backfill.py on it first.
           in the Inbox, and below 90% a second sample decides; a second fail accepts nothing.
   reject  clearly not a member -> design/inbox-rejected/<id>.md with the reason (not deleted: rescue by hand).
   alias   another name or version of one answer already tiered (Salsa20/20 -> Salsa20): appended to that line as an
-          alias (the curated edit merge-mined also makes: aliases only, never a move or delete).
+          alias when it is (auto); for a confirmed line it stays in the Inbox as a proposal in the report (owner, 2026-12-14).
   unsure  stays in the Inbox for the owner.
 Lines the owner must name stay without a call: a disambiguated title whose bare name is taken (merge-mined's PAREN).
 An accepted line that clashes with a tiered key stays too. After moving lines it reruns the names stages (aliases,
@@ -172,13 +172,22 @@ def triage(cid: str, dry: bool) -> str:
     outcome |= {r["i"]: "left: a title for the owner to name (not asked)" for r in owner_names}
 
     # An alias needs a tiered answer to attach to: the line that holds that name (else the owner decides).
+    # A confirmed line takes aliases from the owner only (owner, 2026-12-14: scripts propose, the owner applies): the
+    # Inbox line stays, listed in the report as a proposal.
     line_of = alias_targets(run.bank.read_text())
+    confirmed = {e.name for _, e in BE.Bank(run.bank).tiered() if not e.auto}
+    proposed: list[str] = []
     for r in list(by["alias"]):
         t = line_of.get(misses.norm(verdicts[r["i"]]["of"]))
         if t is None:
             by["alias"].remove(r)
             by["unsure"].append(r)
             outcome[r["i"]] = f"left: alias of {verdicts[r['i']]['of']!r}, which is no tiered answer"
+        elif t in confirmed:
+            by["alias"].remove(r)
+            by["unsure"].append(r)
+            outcome[r["i"]] = f"left: proposed as an alias of {t} (a confirmed line: the owner applies)"
+            proposed.append(f"{r['names'][0]} -> {t}")
         else:
             r["target"] = t
 
@@ -285,6 +294,8 @@ def triage(cid: str, dry: bool) -> str:
     entry = (f"### {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} (Sonnet; {note or 'nothing accepted'})\n\n"
              f"- Accepted into their suggested tiers as (auto), no source names them ({len(acc_names)}): {', '.join(acc_names) or 'none'}.\n"
              f"- Folded into an existing answer as an alias ({len(aliased)}): {', '.join(aliased) or 'none'}.\n"
+             f"- Proposed as aliases of confirmed lines, left in the Inbox for you to apply ({len(proposed)}): "
+             f"{', '.join(proposed) or 'none'}.\n"
              f"- Rejected to design/inbox-rejected/{cid}.md: {len(by['reject'])}.\n"
              f"- Left for you in the Inbox: {len(by['unsure']) + len(owner_names) + len(clashed) + len(unkeyable)} "
              f"({len(by['unsure'])} unsure, {len(owner_names)} titles to name, {len(clashed)} clash with a tiered name, "

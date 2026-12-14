@@ -15,8 +15,8 @@ Approved categories only. Phases:
      name, is a run of whole words of another answer's or Inbox line's names, compared through the game's normalize
      ("WebMatrix" is a part of "Web Matrix": it could mean that one too), was proposed for two answers, is under 3
      characters, is the prompt's noun or a generic tail, is a common English word written lowercase in the answer's
-     own name (a capitalised one, "Graham", is a proper noun there and goes to the guard), is a Title Case dictionary
-     word that ends the answer's name ("Tutor" for Tomy Tutor; not in people categories, `PEOPLE_PROMPT`), or when the matcher
+     own name (a capitalised one, "Graham", is a proper noun there and goes to the guard; so does one that ends a
+     product name, "Tutor" for Tomy Tutor: a mechanical drop there also took Switch and Impala, owner 2026-12-14), or when the matcher
      already resolves it to any answer (another one: it would steal that guess; this one: nothing to add).
   3. guard (Sonnet, with evidence): per proposal, what the bare word is on English Wikipedia (an article, a redirect
      to which article, a disambiguation page, or nothing) against the answer's own linked article, whether it is a
@@ -213,31 +213,10 @@ def mechanical(alias: str, name: str, bank: BE.Bank, prompt: str, proposed_by: d
     if (why := clash(alias, name, bank)):
         return why
     if len(toks) == 1 and toks[0] in common:
-        names = bank_entry(bank, name).names
-        written = [t for n in names for t in TOK.findall(n) if t.lower() == toks[0]]
+        written = [t for n in bank_entry(bank, name).names for t in TOK.findall(n) if t.lower() == toks[0]]
         if not written or all(t.islower() for t in written):
             return "a common English word"
-        if not PEOPLE_PROMPT.search(prompt) and ends_a_name(toks[0], names):
-            return "a dictionary word ending a product name (it reads as the plain word)"
     return None
-
-
-# Owner, 2026-12-14 ("(1) yes"): a Title Case dictionary word that ends a product name (Tomy Tutor, Twisted Trial,
-# IBM Stretch) is the plain word to a player, not the product, so it is dropped here instead of reaching the guard,
-# which had passed 54 such words. Eponyms lead their names (Mealy machine, Graham scan) and go on; in a people
-# category the last word is a surname (Cleve Moler), so those go on too. All-capitals (3Dlabs GLINT) and mixed case
-# (WebSphere sMash) are written as names and go on to the guard.
-PEOPLE_PROMPT = re.compile(r"\b(pioneers?|designers?|cryptographers?|hackers?|programmers?|developers?|founders?|"
-                           r"CEOs?|winners?|wom[ae]n|persons?|people)\b", re.I)
-
-
-def ends_a_name(word: str, names: list[str]) -> bool:
-    """The word, written Title Case, is the last word of some name of the answer that has two or more words."""
-    for n in names:
-        ws = TOK.findall(n)
-        if len(ws) >= 2 and ws[-1].lower() == word and ws[-1][0].isupper() and ws[-1][1:].islower():
-            return True
-    return False
 
 
 def near(x: str, y: str, k: int = 2) -> bool:

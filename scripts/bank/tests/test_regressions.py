@@ -3146,19 +3146,19 @@ class TriageRecordsEveryLine(unittest.TestCase):
 
     VERDICTS = {"Zeta": ("accept", "a clear member"), "Omega": ("unsure", "can't tell if it ships"),
                 "Kappa": ("reject", "a company, not a thing"), "::": ("accept", "the unspecified address"),
-                "Alpha two": ("alias", "a spelling of Alpha")}
+                "Alpha two": ("alias", "a spelling of Alpha"), "Swift two": ("alias", "a spelling of Swift")}
 
     def run_triage(self):
         def fake_call(model, prompt, check, **kw):
             if "You sort answers" in prompt:
                 lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M)
                 return check({"verdicts": [{"n": int(n), "v": self.VERDICTS[name][0], "why": self.VERDICTS[name][1],
-                                            **({"of": "Alpha"} if self.VERDICTS[name][0] == "alias" else {})}
+                                            **({"of": name.split()[0]} if self.VERDICTS[name][0] == "alias" else {})}
                                            for n, name in lines]})
             return check({x: {"member": True, "tier_ok": True, "why": "t"} for x in ("Zeta", "::")})
         with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
                 mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call):
-            for n in ("::", "Omega", "Kappa", "Alpha two"):
+            for n in ("::", "Omega", "Kappa", "Alpha two", "Swift two"):
                 BE.edit("thing", lambda b, n=n: b.add_inbox([n], "race", [PV.record("https://e.org", "test", text=n)]))
             f = sb.root / "measure" / "thing" / BE.EVIDENCE
             f.write_text(json.dumps({**json.loads(f.read_text()), "Zeta": EV}))
@@ -3172,12 +3172,17 @@ class TriageRecordsEveryLine(unittest.TestCase):
 
     def test_every_line_has_its_verdict_reason_and_outcome(self):
         d = self.run_triage()
-        self.assertEqual(set(d), {"Zeta", "Omega", "Kappa", "::", "Alpha two"})
+        self.assertEqual(set(d), {"Zeta", "Omega", "Kappa", "::", "Alpha two", "Swift two"})
         self.assertEqual({k: v[0]["outcome"] for k, v in d.items()},
                          {"Zeta": "accepted", "Omega": "left: unsure", "Kappa": "rejected",
-                          "::": "left: the game's matcher can't key it", "Alpha two": "aliased to Alpha"})
+                          "::": "left: the game's matcher can't key it", "Swift two": "aliased to Swift",
+                          "Alpha two": "left: proposed as an alias of Alpha (a confirmed line: the owner applies)"})
         self.assertEqual(d["Omega"][0]["why"], "can't tell if it ships")
         self.assertEqual(d["Alpha two"][0]["of"], "Alpha")
+        # Owner, 2026-12-14: scripts propose aliases for confirmed lines; the line stays and the report lists it.
+        self.assertEqual(len(d["Alpha two"]), 2)
+        self.assertIn("Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): Alpha two -> Alpha",
+                      self.report)
         self.assertEqual([r["verdict"] for r in d["Omega"]], ["unsure", "unsure"])  # both runs, newest last
         self.assertEqual(len(d["Zeta"]), 1)  # promoted by the first run: the second never saw it
 
@@ -3464,25 +3469,12 @@ id: ode · domain: test · status: approved
     def test_a_proper_noun_that_is_also_a_dictionary_word_goes_on(self):
         self.assertIsNone(self.drop("Graham", "Graham scan"))
 
-    def test_a_title_case_dictionary_word_ending_a_product_name_is_dropped(self):
-        # Owner, 2026-12-14: the guard had passed Tutor (Tomy Tutor), Trial (Twisted Trial), Stretch (IBM Stretch).
-        self.assertEqual(self.drop("Tutor", "Tomy Tutor"),
-                         "a dictionary word ending a product name (it reads as the plain word)")
-
-    def test_a_dictionary_word_leading_its_name_goes_on(self):
+    def test_a_title_case_dictionary_word_ending_a_product_name_goes_to_the_guard(self):
+        # Owner, 2026-12-14: a mechanical drop here (one day in a92f98b2) also took real short forms (Switch for
+        # Nintendo Switch, Impala for Apache Impala); the guard judges these, and the owner's sheet reviews them.
+        self.assertIsNone(self.drop("Tutor", "Tomy Tutor"))
         self.assertIsNone(self.drop("Mealy", "Mealy machine"))
-
-    def test_an_all_capitals_dictionary_word_ending_a_name_goes_on(self):
         self.assertIsNone(self.drop("GLINT", "3Dlabs GLINT"))
-
-    def test_a_surname_in_a_people_category_goes_on(self):
-        text = "# Name a programming language designer\nid: d · domain: test · status: approved\n> Anyone.\n\n" \
-               "## Off-by-one\n- Cleve Moler (auto)\n\n## Bit Flip\n- Flip\n"
-        b = BE.Bank(pathlib.Path("d.md"), text)
-        self.assertIsNone(SF.mechanical("Moler", "Cleve Moler", b, "Name a programming language designer",
-                                        {"moler": {"Cleve Moler"}}, {"moler"}))
-        self.assertIsNotNone(SF.mechanical("Moler", "Cleve Moler", b, "Name a programming language",
-                                           {"moler": {"Cleve Moler"}}, {"moler"}))
 
     def test_a_dictionary_word_lowercase_in_the_name_is_dropped(self):
         self.assertEqual(self.drop("quick", "quick sort engine"), "a common English word")
