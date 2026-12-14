@@ -1,0 +1,11 @@
+{
+ "id": "simd-extension",
+ "excluded": [
+  "arm-core",
+  "arm-instruction",
+  "instruction-set-architecture",
+  "microprocessor",
+  "x86-instruction"
+ ],
+ "hybrids": {}
+}

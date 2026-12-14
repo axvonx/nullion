@@ -1,0 +1,23 @@
+{
+ "id": "monitoring-system",
+ "excluded": [
+  "benchmarking-tool",
+  "debugger",
+  "linux-tracing-tool",
+  "network-protocol",
+  "profiler",
+  "storage-engine",
+  "time-series-database"
+ ],
+ "hybrids": {
+  "linux-tracing-tool": {
+   "sysdig": "Sysdig Monitor is a commercial container monitoring product with metrics, alerts and dashboards."
+  },
+  "profiler": {
+   "Pixie": "Kubernetes observability platform collecting metrics, traces and logs automatically, with dashboards"
+  },
+  "time-series-database": {
+   "Monarch": "Google's internal monitoring system backing Cloud Monitoring: collects metrics, stores, queries, alerts."
+  }
+ }
+}

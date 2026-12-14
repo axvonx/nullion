@@ -1,0 +1,12 @@
+{
+ "id": "spreadsheet-function",
+ "excluded": [
+  "chart-type",
+  "domain-specific-language"
+ ],
+ "hybrids": {
+  "chart-type": {
+   "sparkline": "Same thing as SPARKLINE, a built-in Google Sheets function that draws a mini chart."
+  }
+ }
+}

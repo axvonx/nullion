@@ -1,0 +1,16 @@
+{
+ "id": "copy-protection",
+ "excluded": [
+  "block-cipher",
+  "cryptographic-hash-function",
+  "emulator",
+  "public-key-encryption-scheme",
+  "software-license",
+  "tech-law"
+ ],
+ "hybrids": {
+  "block-cipher": {
+   "Cryptomeria": "C2 cipher designed for CPRM/CPPM content protection on DVD-Audio and SD cards."
+  }
+ }
+}

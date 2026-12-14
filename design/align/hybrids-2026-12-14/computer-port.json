@@ -1,0 +1,19 @@
+{
+ "id": "computer-port",
+ "excluded": [
+  "bus-standard",
+  "cpu-socket",
+  "ieee-802-standard",
+  "linux-device-node",
+  "linux-network-interface-type",
+  "well-known-port",
+  "wireless-technology"
+ ],
+ "hybrids": {
+  "bus-standard": {
+   "SCSI Parallel Interface": "Covers SCSI 50-pin and related physical connectors on drives and cables",
+   "Parallel SCSI": "Parallel SCSI is defined by physical 50/68-pin connectors, like SCSI 50-pin",
+   "Atari SIO": "Proprietary 13-pin serial I/O port on Atari 8-bit computers"
+  }
+ }
+}

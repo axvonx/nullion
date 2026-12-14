@@ -1,0 +1,11 @@
+{
+ "id": "sorting-algorithm",
+ "excluded": [
+  "c-stdlib-function",
+  "data-structure",
+  "javascript-builtin",
+  "python-builtin",
+  "unix-command"
+ ],
+ "hybrids": {}
+}

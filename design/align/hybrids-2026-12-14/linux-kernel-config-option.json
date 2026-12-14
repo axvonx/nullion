@@ -1,0 +1,26 @@
+{
+ "id": "linux-kernel-config-option",
+ "excluded": [
+  "linux-boot-parameter",
+  "linux-sysctl-key"
+ ],
+ "hybrids": {
+  "linux-boot-parameter": {
+   "iommu": "IOMMU hardware support is a Kconfig subsystem",
+   "efi": "EFI runtime support is a Kconfig feature",
+   "nfsroot": "Root filesystem on NFS is a Kconfig feature",
+   "randomize_kstack_offset": "Kernel stack offset randomization is a Kconfig security feature",
+   "bootconfig": "Boot config support is a Kconfig feature",
+   "page_poison": "Page poisoning is a Kconfig debug feature",
+   "swiotlb": "Software IO TLB is a Kconfig option",
+   "kgdboc": "KGDB over serial console is a Kconfig feature",
+   "ima_appraise": "IMA appraisal is a Kconfig integrity feature",
+   "debug_pagealloc": "DEBUG_PAGEALLOC is a Kconfig debugging feature",
+   "earlyprintk": "Early printk is a Kconfig debugging feature",
+   "slub_debug": "SLUB debugging is a Kconfig feature"
+  },
+  "linux-sysctl-key": {
+   "printk": "printk support is a Kconfig feature (CONFIG_PRINTK) that can be switched off"
+  }
+ }
+}

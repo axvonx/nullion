@@ -1,0 +1,22 @@
+{
+ "id": "profiler",
+ "excluded": [
+  "benchmarking-tool",
+  "debugger",
+  "monitoring-system"
+ ],
+ "hybrids": {
+  "benchmarking-tool": {
+   "poop": "Zig tool comparing commands via perf_event hardware counters (cycles, cache and branch misses).",
+   "derailed benchmarks": "Ruby tools that profile memory allocations and CPU hotspots, using memory_profiler and stackprof."
+  },
+  "debugger": {
+   "Opera Dragonfly": "Included a JavaScript profiler alongside its debugger.",
+   "Ozone": "SEGGER's debugger is also a performance analyzer with code profiling.",
+   "Venkman": "Mozilla's JavaScript debugger had built-in profiling mode."
+  },
+  "monitoring-system": {
+   "Sentry": "Ships Sentry Profiling, a sampling profiler showing function-level hot spots."
+  }
+ }
+}

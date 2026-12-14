@@ -1,0 +1,12 @@
+{
+ "id": "emulator",
+ "excluded": [
+  "hypervisor",
+  "process-vm"
+ ],
+ "hybrids": {
+  "hypervisor": {
+   "Virtual PC 7 for Mac": "Emulates an x86 PC in software on PowerPC Macs"
+  }
+ }
+}

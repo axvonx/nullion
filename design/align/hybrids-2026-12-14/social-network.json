@@ -1,0 +1,16 @@
+{
+ "id": "social-network",
+ "excluded": [
+  "instant-messenger",
+  "network-protocol",
+  "software-company"
+ ],
+ "hybrids": {
+  "instant-messenger": {
+   "Zalo": "Vietnamese platform with profiles, friend links and a timeline feed.",
+   "Momo": "Chinese location-based social network with profiles, follows and shared content.",
+   "Tango": "Profiles, followers and live-stream sharing make it a social network.",
+   "MXit": "South African social network with profiles, contacts and community features."
+  }
+ }
+}

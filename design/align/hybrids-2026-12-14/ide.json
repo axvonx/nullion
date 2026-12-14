@@ -1,0 +1,33 @@
+{
+ "id": "ide",
+ "excluded": [
+  "build-tool",
+  "compiler",
+  "debugger",
+  "game-engine",
+  "git-hosting-service",
+  "package-manager",
+  "text-editor",
+  "vim-plugin"
+ ],
+ "hybrids": {
+  "compiler": {
+   "Visual C#": "Visual C# was an IDE edition of Visual Studio with editor, build and debug tools",
+   "Corman Common Lisp": "Windows Lisp product bundling an IDE with editor, debugger and project tools",
+   "Turbo Pascal for Windows": "Borland's Turbo Pascal IDE, which bundled editor, compiler and debugger"
+  },
+  "game-engine": {
+   "microStudio": "Browser-based workspace with code editor, run and project tools.",
+   "Dark Basic": "BASIC language product with an integrated editor, compiler and runner.",
+   "Microsoft MakeCode Arcade": "Browser-based editor with build, simulator run and debug tools.",
+   "AppGameKit": "Ships an IDE with editor, compile, run and debug for its BASIC."
+  },
+  "package-manager": {
+   "Enthought Canopy": "Scientific Python IDE with code editor, IPython console and package manager, like Spyder."
+  },
+  "text-editor": {
+   "Leo": "Describes itself as an IDE, outliner and PIM; editor with scripting and project tools.",
+   "VSCodium": "Community build of VS Code, which is an editor-based IDE."
+  }
+ }
+}

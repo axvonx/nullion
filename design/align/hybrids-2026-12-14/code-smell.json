@@ -1,0 +1,18 @@
+{
+ "id": "code-smell",
+ "excluded": [
+  "bug",
+  "design-pattern",
+  "design-principle",
+  "refactoring",
+  "software-metric"
+ ],
+ "hybrids": {
+  "bug": {
+   "Double-checked locking": "Wikipedia calls it an anti-pattern; it is a named poor design idiom, not just a bug."
+  },
+  "design-pattern": {
+   "service locator": "Commonly called an anti-pattern; hides dependencies and couples code to the locator."
+  }
+ }
+}

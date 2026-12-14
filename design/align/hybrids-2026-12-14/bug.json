@@ -1,0 +1,36 @@
+{
+ "id": "bug",
+ "excluded": [
+  "build-tool",
+  "code-smell",
+  "compiler",
+  "debugger",
+  "fuzzer",
+  "java-exception",
+  "linux-errno",
+  "online-scam",
+  "parser-generator",
+  "programming-language",
+  "software-failure",
+  "static-analysis-tool",
+  "unix-signal",
+  "web-attack"
+ ],
+ "hybrids": {
+  "code-smell": {
+   "Busy waiting": "Spinning on a condition is a named concurrency defect that wastes CPU.",
+   "input kludge": "Failing to handle invalid input is a named defect class.",
+   "Input Kluge": "Same defect as input kludge: unhandled invalid input."
+  },
+  "java-exception": {
+   "ArrayIndexOutOfBoundsException": "Alias 'array index out of bounds' names a classic out-of-bounds memory defect."
+  },
+  "software-failure": {
+   "Rowhammer": "DRAM disturbance defect causing bit flips; a named hardware failure pattern, like bit flip."
+  },
+  "web-attack": {
+   "Regular expression denial of service": "Catastrophic regex backtracking is a named algorithmic-complexity defect in code, a kind of bug.",
+   "Execution After Redirect": "Named logic bug: code fails to halt after redirect; documented in research papers."
+  }
+ }
+}

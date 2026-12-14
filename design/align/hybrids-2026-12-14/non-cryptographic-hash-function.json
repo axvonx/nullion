@@ -1,0 +1,17 @@
+{
+ "id": "non-cryptographic-hash-function",
+ "excluded": [
+  "cryptographic-hash-function",
+  "data-structure",
+  "error-code",
+  "python-builtin"
+ ],
+ "hybrids": {
+  "error-code": {
+   "CRC-16-CCITT": "CRC checksum, widely used as a hash/digest function",
+   "CRC-5": "CRC checksum, a CRC-family hash-like function",
+   "CRC-10": "CRC checksum, a CRC-family hash-like function",
+   "CRC-12": "CRC checksum, a CRC-family hash-like function"
+  }
+ }
+}

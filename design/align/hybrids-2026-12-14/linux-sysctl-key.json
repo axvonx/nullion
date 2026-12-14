@@ -1,0 +1,16 @@
+{
+ "id": "linux-sysctl-key",
+ "excluded": [
+  "etc-file",
+  "linux-boot-parameter",
+  "linux-ioctl-request",
+  "linux-system-call",
+  "unix-command"
+ ],
+ "hybrids": {
+  "linux-boot-parameter": {
+   "disable_ipv6": "net.ipv6.conf.all.disable_ipv6 is a real sysctl key; this is its leaf name.",
+   "softlockup_panic": "kernel.softlockup_panic is a real sysctl key controlling panic on soft lockup."
+  }
+ }
+}

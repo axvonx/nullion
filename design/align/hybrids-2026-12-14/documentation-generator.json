@@ -1,0 +1,28 @@
+{
+ "id": "documentation-generator",
+ "excluded": [
+  "markup-language",
+  "static-site-generator",
+  "wiki"
+ ],
+ "hybrids": {
+  "markup-language": {
+   "Halibut": "Simon Tatham's documentation system; builds man, info, HTML and PDF from its source files.",
+   "Scribble": "Racket's documentation tool; generates API references and manuals from Scribble source and code."
+  },
+  "static-site-generator": {
+   "VuePress": "Vue-powered generator built for technical documentation sites, used for Vue's own docs",
+   "Jupyter Book": "Builds documentation books and sites from Markdown and notebooks, on Sphinx",
+   "Codedoc": "Documentation site generator for TypeScript projects",
+   "Docnado": "Rapid documentation tool that builds docs sites from Markdown",
+   "Docpress": "Generates documentation sites from Markdown files in a project",
+   "GrazeDocs": "Named purpose is generating documentation sites from Markdown",
+   "Teedoc": "Documentation website generator from Markdown and reStructuredText",
+   "Starlight": "Astro's documentation site framework",
+   "Rspress": "Documentation site generator built on Rsbuild",
+   "Couscous": "Generates project documentation websites from Markdown files",
+   "MarkBind": "Generates software project documentation sites from Markdown",
+   "Orchid": "Kotlin documentation engine producing documentation sites from source and Markdown"
+  }
+ }
+}

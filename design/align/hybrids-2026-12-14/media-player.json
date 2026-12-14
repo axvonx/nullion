@@ -1,0 +1,18 @@
+{
+ "id": "media-player",
+ "excluded": [
+  "audio-format",
+  "music-streaming-service",
+  "portable-media-player",
+  "streaming-device",
+  "video-codec"
+ ],
+ "hybrids": {
+  "music-streaming-service": {
+   "Apple Music": "Refers to iTunes, a desktop audio player listed in C."
+  },
+  "portable-media-player": {
+   "Cowon JetAudio": "jetAudio is a Windows desktop media player application."
+  }
+ }
+}

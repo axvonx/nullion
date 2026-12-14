@@ -1,0 +1,41 @@
+{
+ "id": "storage-engine",
+ "excluded": [
+  "data-structure",
+  "database",
+  "filesystem"
+ ],
+ "hybrids": {
+  "database": {
+   "Krati": "Embedded persistent hash-based data store library for Java",
+   "Shore": "Shore storage manager, an embeddable storage engine for research",
+   "Sparkey": "Spotify's embedded constant key-value storage library",
+   "UnQLite": "Embedded key-value and document storage engine library",
+   "libmdbx": "Embedded B-tree key-value storage library, an LMDB derivative",
+   "redb": "Embedded copy-on-write B-tree key-value store library in Rust",
+   "Chronicle Map": "Embedded off-heap persistent key-value store library for Java",
+   "Metakit": "Embedded database library storing records in its own file format",
+   "BabuDB": "Embedded LSM-tree key-value store library in Java",
+   "BuntDB": "Embedded in-memory key-value store library with persistence",
+   "DBreeze": "Embedded transactional key-value storage engine library for .NET",
+   "EmbedDB": "Embedded storage engine library for sensor devices",
+   "IonDB": "Embedded key-value storage engine for microcontrollers",
+   "LeanStore": "Research storage engine with buffer manager and B-trees",
+   "MDBM": "Yahoo's memory-mapped hash key-value storage library",
+   "NutsDB": "Embedded Bitcask-style key-value storage engine in Go",
+   "SlateDB": "Embedded LSM storage engine writing to object storage",
+   "SplinterDB": "Embedded key-value store library, a high-performance storage engine",
+   "TidesDB": "Self-described LSM storage engine library",
+   "Tonbo": "Embedded LSM-tree storage engine library in Rust",
+   "upscaledb": "Embedded B-tree key-value database library",
+   "Vedis": "Embedded key-value datastore library from the UnQLite author",
+   "nessDB": "Embedded LSM-tree key-value storage engine",
+   "FlashDB": "Embedded key-value and time-series store library for microcontrollers",
+   "HanoiDB": "Erlang LSM-tree key-value storage engine",
+   "Pogreb": "Embedded hash-indexed key-value store library for Go"
+  },
+  "filesystem": {
+   "Soup": "Newton OS's persistent object store, a database-like storage layer for indexed entries rather than a plain file system."
+  }
+ }
+}

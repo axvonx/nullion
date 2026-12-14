@@ -1,0 +1,17 @@
+{
+ "id": "unix-daemon",
+ "excluded": [
+  "etc-file",
+  "unix-command",
+  "windows-service"
+ ],
+ "hybrids": {
+  "etc-file": {
+   "udev": "udev is the device manager daemon (udevd), named in C's hardware sub-kind."
+  },
+  "unix-command": {
+   "usbhidaction": "Daemonizes by default and runs continuously, acting on USB HID control events.",
+   "ldattach": "Man page calls it a daemon: attaches a line discipline, then backgrounds itself to hold the device open."
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "web-browser",
+ "excluded": [
+  "apache-project",
+  "browser-extension",
+  "file-manager",
+  "search-engine",
+  "web-server"
+ ],
+ "hybrids": {}
+}

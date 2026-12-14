@@ -1,0 +1,25 @@
+{
+ "id": "time-series-database",
+ "excluded": [
+  "database",
+  "monitoring-system",
+  "web-api"
+ ],
+ "hybrids": {
+  "database": {
+   "ClickHouse Cloud": "Managed ClickHouse, which the card lists as a columnar time-series store.",
+   "tsink": "Embedded time-series database.",
+   "Alibaba Cloud TSDB": "Managed time-series database service on Alibaba Cloud.",
+   "CnosDB": "Open-source distributed time-series database.",
+   "IBM Db2 Event Store": "Store for high-volume IoT time-series and event data.",
+   "NSDb": "Natural Series Database, built for time-series data and real-time aggregation.",
+   "ReductStore": "Time-series object store for sensor and robotics data.",
+   "HoraeDB": "Cloud-native time-series database, formerly CeresDB.",
+   "Machbase Neo": "Time-series database for IoT and sensor data."
+  },
+  "monitoring-system": {
+   "Wavefront": "Includes its own managed time-series store for ingesting and querying metrics",
+   "Hawkular": "Hawkular Metrics is a time-series metrics store on Cassandra"
+  }
+ }
+}

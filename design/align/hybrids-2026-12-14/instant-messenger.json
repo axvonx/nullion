@@ -1,0 +1,22 @@
+{
+ "id": "instant-messenger",
+ "excluded": [
+  "email-client",
+  "email-standard",
+  "social-network",
+  "video-calling"
+ ],
+ "hybrids": {
+  "email-client": {
+   "Thunderbird": "Built-in Chat supports IRC, XMPP and other networks, so it is a multi-network IM client.",
+   "Betterbird": "Thunderbird fork that keeps the built-in multi-protocol chat client.",
+   "Spike": "Turns email into chat-style conversations with real-time group messaging."
+  },
+  "social-network": {
+   "Snapchat": "Core use is private real-time chat with friends, so it is a messenger.",
+   "IMVU": "Name stands for Instant Messaging Virtual Universe; began as a 3D IM client.",
+   "Migme": "Grew from mig33, a mobile instant messenger with chat across networks.",
+   "Emojli": "Emoji-only messaging app, so it is a messenger."
+  }
+ }
+}

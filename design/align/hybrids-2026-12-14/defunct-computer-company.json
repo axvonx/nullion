@@ -1,0 +1,17 @@
+{
+ "id": "defunct-computer-company",
+ "excluded": [
+  "apple-macintosh-model",
+  "bus-standard",
+  "dec-computer",
+  "home-computer-1980s",
+  "instruction-set-architecture",
+  "software-company",
+  "tech-business-person"
+ ],
+ "hybrids": {
+  "home-computer-1980s": {
+   "DAI Personal Computer": "Alias Data Applications International is the defunct Belgian hardware company itself, absorbed after bankruptcy."
+  }
+ }
+}

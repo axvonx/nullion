@@ -1,0 +1,58 @@
+{
+ "id": "software-failure",
+ "excluded": [
+  "bug",
+  "cpu-side-channel-attack",
+  "cryptographic-attack",
+  "data-breach",
+  "debugger",
+  "error-code",
+  "fuzzer",
+  "it-outage",
+  "java-exception",
+  "linux-errno",
+  "monitoring-system",
+  "static-analysis-tool",
+  "web-attack"
+ ],
+ "hybrids": {
+  "bug": {
+   "Scunthorpe problem": "Documented 1996 AOL filter blocking Scunthorpe residents; a famous, named filtering failure.",
+   "Halloween Problem": "Named update anomaly found in IBM System R in 1976, with a documented story.",
+   "Cupertino effect": "Spellchecker changed 'cooperation' to 'Cupertino' in official documents; a well-known named failure."
+  },
+  "cpu-side-channel-attack": {
+   "Spectre-PHT": "Spectre v1 variant name; same famous CPU flaw",
+   "Spectre v1": "Famous named CPU flaw with documented story, like Heartbleed",
+   "Spectre v2": "Famous named CPU flaw with documented story, like Heartbleed",
+   "Zenbleed": "Named AMD hardware bug corrupting registers; Heartbleed-like documented story"
+  },
+  "cryptographic-attack": {
+   "MDS attack": "Named CPU microarchitectural flaw (ZombieLoad family) exposed by software",
+   "TAA attack": "Named Intel TSX CPU flaw with documented disclosure",
+   "VMSCAPE attack": "Named CPU speculative-execution flaw with documented disclosure",
+   "Plundervolt": "Named Intel SGX voltage-fault CPU vulnerability",
+   "GoFetch": "Named Apple silicon prefetcher flaw with documented disclosure",
+   "TLBleed": "Named CPU hyperthreading side-channel flaw with documented disclosure",
+   "FREAK": "Named flaw forcing weak export-grade RSA in TLS stacks",
+   "Dragonblood": "Named WPA3 handshake flaws with documented disclosure"
+  },
+  "it-outage": {
+   "Fail Whale": "Fail Whale error, a named failure",
+   "AT&T long-distance crash": "1990 switch software bug, famous documented failure",
+   "2012 Azure leap day outage": "Leap day certificate bug, a named defect",
+   "GitLab database deletion": "Famous accidental production database deletion with public postmortem",
+   "Southwest meltdown 2022": "Crew-scheduling software failure with a well-known story",
+   "TSB outage 2018": "Botched IT migration with a well-documented story",
+   "McAfee update outage 2010": "Faulty antivirus update crashed Windows XP machines, documented",
+   "Leap second outage 2012": "Leap second Linux kernel bug, documented story",
+   "2012 RBS Group outage": "Batch scheduler software upgrade failure, well documented",
+   "AS 7007 incident": "Named BGP routing leak caused by a router software bug",
+   "ARPANET routing collapse": "1980 network collapse from a software bug, documented"
+  },
+  "web-attack": {
+   "FREAK": "Named TLS implementation flaw (export-RSA downgrade bug in OpenSSL and Apple's TLS stack), like Heartbleed.",
+   "Logjam": "Named TLS/Diffie-Hellman flaw with documented history, a named defect like Heartbleed."
+  }
+ }
+}

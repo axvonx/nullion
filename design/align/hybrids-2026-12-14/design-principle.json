@@ -1,0 +1,14 @@
+{
+ "id": "design-principle",
+ "excluded": [
+  "architectural-pattern",
+  "code-smell",
+  "cs-book",
+  "design-pattern"
+ ],
+ "hybrids": {
+  "design-pattern": {
+   "data locality": "Same idea as the principle of locality: arrange data for cache-friendly access, stated as performance design guidance."
+  }
+ }
+}

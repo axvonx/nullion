@@ -1,0 +1,11 @@
+{
+ "id": "terminal-emulator",
+ "excluded": [
+  "linux-device-node",
+  "unix-command",
+  "unix-shell",
+  "vim-command",
+  "windows-system-file"
+ ],
+ "hybrids": {}
+}

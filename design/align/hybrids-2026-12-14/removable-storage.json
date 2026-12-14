@@ -1,0 +1,10 @@
+{
+ "id": "removable-storage",
+ "excluded": [
+  "bus-standard",
+  "filesystem",
+  "image-file-format",
+  "memory-technology"
+ ],
+ "hybrids": {}
+}

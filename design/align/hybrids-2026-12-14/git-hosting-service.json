@@ -1,0 +1,14 @@
+{
+ "id": "git-hosting-service",
+ "excluded": [
+  "bug-tracker",
+  "cloud-storage",
+  "network-protocol",
+  "wiki"
+ ],
+ "hybrids": {
+  "bug-tracker": {
+   "Jira Studio": "Atlassian's hosted suite included hosted git repositories"
+  }
+ }
+}

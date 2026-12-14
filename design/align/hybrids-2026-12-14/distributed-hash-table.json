@@ -1,0 +1,13 @@
+{
+ "id": "distributed-hash-table",
+ "excluded": [
+  "cryptographic-hash-function",
+  "data-structure",
+  "non-cryptographic-hash-function"
+ ],
+ "hybrids": {
+  "data-structure": {
+   "distributed hash table": "It is the DHT itself: decentralized key-to-node lookup by hashing, with no central index."
+  }
+ }
+}

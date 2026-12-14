@@ -1,0 +1,8 @@
+{
+ "id": "linux-device-node",
+ "excluded": [
+  "unix-command",
+  "unix-daemon"
+ ],
+ "hybrids": {}
+}

@@ -1,0 +1,12 @@
+{
+ "id": "linux-perf-event",
+ "excluded": [
+  "linux-system-call",
+  "linux-tracing-tool"
+ ],
+ "hybrids": {
+  "linux-tracing-tool": {
+   "Intel PT": "perf list exposes it as the intel_pt// hardware tracing PMU event."
+  }
+ }
+}

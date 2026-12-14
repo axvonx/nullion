@@ -1,0 +1,18 @@
+{
+ "id": "penetration-testing-tool",
+ "excluded": [
+  "debugger",
+  "fuzzer"
+ ],
+ "hybrids": {
+  "debugger": {
+   "x64dbg": "Open-source Windows debugger used in exploit development and malware work, like Immunity Debugger, which the card lists."
+  },
+  "fuzzer": {
+   "Radamsa": "General-purpose fuzzer widely used in security testing toolkits to find exploitable bugs.",
+   "Defensics": "Commercial protocol fuzzer used by security testers to probe network services for vulnerabilities.",
+   "Mutiny Fuzzing Framework": "Cisco Talos network protocol fuzzer that penetration testers use against services.",
+   "Mutiny": "Cisco Talos network protocol fuzzer that penetration testers use against services."
+  }
+ }
+}

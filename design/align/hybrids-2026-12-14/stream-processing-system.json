@@ -1,0 +1,13 @@
+{
+ "id": "stream-processing-system",
+ "excluded": [
+  "database"
+ ],
+ "hybrids": {
+  "database": {
+   "TDengine": "Time-series database with built-in stream computing (continuous queries and stream processing).",
+   "Hazelcast": "Hazelcast Jet is a distributed stream processing engine inside the Hazelcast platform.",
+   "kdb+": "kdb+ tick is a real-time streaming analytics system alongside the time-series database."
+  }
+ }
+}

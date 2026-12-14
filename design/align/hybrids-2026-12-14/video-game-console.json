@@ -1,0 +1,25 @@
+{
+ "id": "video-game-console",
+ "excluded": [
+  "arcade-system-board",
+  "console-accessory",
+  "emulator",
+  "game-company",
+  "home-computer-1980s",
+  "microprocessor",
+  "pre-iphone-phone",
+  "smartphone-line"
+ ],
+ "hybrids": {
+  "arcade-system-board": {
+   "CPS Changer": "Capcom's 1994 Japanese home console that played CPS-1 arcade boards on a TV."
+  },
+  "console-accessory": {
+   "VMU": "Has own LCD, CPU and buttons; runs standalone minigames as a mini handheld."
+  },
+  "home-computer-1980s": {
+   "VideoBrain Family Computer": "Cartridge-based second-generation home video game console, despite 'Computer' in its name",
+   "MAX Machine": "Commodore's cartridge-based Ultimax/MAX Machine was sold as a game console in Japan"
+  }
+ }
+}

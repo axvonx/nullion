@@ -1,0 +1,23 @@
+{
+ "id": "web-server",
+ "excluded": [
+  "apache-project",
+  "aws-service",
+  "cdn",
+  "nodejs-core-module",
+  "web-browser",
+  "web-framework"
+ ],
+ "hybrids": {
+  "apache-project": {
+   "TomEE": "Tomcat-based Java EE server; serves HTTP by design like Tomcat."
+  },
+  "web-framework": {
+   "Sanic": "Docs describe it as both a web server and a web framework",
+   "Zope 2": "Application server with its own built-in HTTP server (ZServer), serving requests directly",
+   "Wizzardo HTTP": "Self-described Java HTTP server that serves requests directly",
+   "MuServer": "Java web server library, named as a server, serving HTTP/HTTPS directly",
+   "Rapidoid": "Describes itself as a high-performance HTTP server as well as a web framework"
+  }
+ }
+}

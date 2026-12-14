@@ -1,0 +1,1210 @@
+{
+ "3d-model-file-format": [
+  "3d-modeling-software",
+  "archive-file-format",
+  "data-structure",
+  "image-file-format",
+  "texture-compression-format"
+ ],
+ "aapi-computing-pioneer": [],
+ "acpi-table": [],
+ "apple-macintosh-model": [
+  "apple-product",
+  "computer-component",
+  "macos-version",
+  "microprocessor",
+  "product-codename"
+ ],
+ "approximate-nearest-neighbor-index": [
+  "clustering-algorithm",
+  "data-structure",
+  "database"
+ ],
+ "architectural-pattern": [
+  "aws-service",
+  "dependency-injection-framework",
+  "design-pattern",
+  "design-principle",
+  "web-framework"
+ ],
+ "arm-core": [
+  "cpu-register",
+  "gpu-microarchitecture",
+  "instruction-set-architecture",
+  "microprocessor",
+  "semiconductor-company",
+  "simd-extension",
+  "single-board-computer",
+  "system-on-chip"
+ ],
+ "assistive-technology": [
+  "console-accessory"
+ ],
+ "black-computing-pioneer": [
+  "fictional-hacker"
+ ],
+ "block-cipher": [
+  "cryptographic-attack",
+  "cryptographic-hash-function",
+  "public-key-encryption-scheme",
+  "stream-cipher"
+ ],
+ "bluetooth-profile": [
+  "audio-format",
+  "network-protocol",
+  "video-codec"
+ ],
+ "bootloader": [],
+ "bug": [
+  "build-tool",
+  "code-smell",
+  "compiler",
+  "debugger",
+  "fuzzer",
+  "java-exception",
+  "linux-errno",
+  "online-scam",
+  "parser-generator",
+  "programming-language",
+  "software-failure",
+  "static-analysis-tool",
+  "unix-signal",
+  "web-attack"
+ ],
+ "bug-tracker": [
+  "collaboration-tool"
+ ],
+ "build-tool": [
+  "ci-service",
+  "compiler",
+  "hypervisor",
+  "ide",
+  "package-manager",
+  "test-framework",
+  "version-control-system"
+ ],
+ "bus-standard": [],
+ "cache-replacement-policy": [
+  "data-structure",
+  "linux-sysctl-key"
+ ],
+ "cad-software": [
+  "3d-model-file-format",
+  "3d-modeling-software",
+  "game-engine",
+  "hardware-description-language"
+ ],
+ "character-encoding": [
+  "block-cipher",
+  "cryptographic-hash-function",
+  "historical-cipher",
+  "keyboard-layout",
+  "lossless-compression-algorithm",
+  "serialization-format",
+  "stream-cipher",
+  "typeface"
+ ],
+ "chatbot": [],
+ "ci-service": [
+  "build-tool",
+  "git-hosting-service",
+  "test-framework"
+ ],
+ "classic-ai-program": [
+  "modern-ai-system",
+  "programming-language"
+ ],
+ "clustering-algorithm": [],
+ "cms": [
+  "database",
+  "documentation-generator",
+  "online-shopping-site",
+  "programming-language",
+  "social-network",
+  "static-site-generator",
+  "template-engine",
+  "web-framework",
+  "web-server",
+  "wiki"
+ ],
+ "code-formatter": [
+  "lossless-compression-algorithm",
+  "static-analysis-tool"
+ ],
+ "code-smell": [
+  "bug",
+  "design-pattern",
+  "design-principle",
+  "refactoring",
+  "software-metric"
+ ],
+ "collision-detection-algorithm": [],
+ "color-space": [],
+ "column-encoding-scheme": [
+  "character-encoding",
+  "lossless-compression-algorithm",
+  "serialization-format"
+ ],
+ "combinatorial-optimization-heuristic": [],
+ "compiler": [
+  "build-tool",
+  "disassembler",
+  "parser-generator",
+  "static-analysis-tool"
+ ],
+ "compiler-optimization": [
+  "build-tool",
+  "compiler",
+  "javascript-engine"
+ ],
+ "complexity-class": [
+  "cs-theorem",
+  "quantum-algorithm"
+ ],
+ "computational-geometry-algorithm": [
+  "data-structure",
+  "shading-technique"
+ ],
+ "computational-model": [
+  "arm-core",
+  "clustering-algorithm",
+  "collision-detection-algorithm",
+  "complexity-class",
+  "computational-geometry-algorithm",
+  "cpu-scheduling-algorithm",
+  "cs-theorem",
+  "data-structure",
+  "fft-algorithm",
+  "garbage-collection-algorithm",
+  "graph-algorithm",
+  "instruction-set-architecture",
+  "join-algorithm",
+  "lossless-compression-algorithm",
+  "mcmc-sampling-algorithm",
+  "mesh-simplification-algorithm",
+  "microprocessor",
+  "multiplication-algorithm",
+  "parsing-algorithm",
+  "programming-language",
+  "programming-paradigm",
+  "riscv-extension",
+  "scheduling-algorithm",
+  "sorting-algorithm",
+  "string-matching-algorithm",
+  "system-on-chip",
+  "tcp-congestion-control-algorithm"
+ ],
+ "computer-port": [
+  "bus-standard",
+  "cpu-socket",
+  "ieee-802-standard",
+  "linux-device-node",
+  "linux-network-interface-type",
+  "well-known-port",
+  "wireless-technology"
+ ],
+ "computing-benchmark": [],
+ "concurrency-control-protocol": [
+  "consensus-protocol",
+  "lock",
+  "sql-keyword"
+ ],
+ "conflict-free-replicated-data-type": [
+  "concurrency-control-protocol",
+  "consensus-protocol",
+  "database",
+  "memory-consistency-model"
+ ],
+ "consensus-protocol": [
+  "cs-theorem"
+ ],
+ "copy-protection": [
+  "block-cipher",
+  "cryptographic-hash-function",
+  "emulator",
+  "public-key-encryption-scheme",
+  "software-license",
+  "tech-law"
+ ],
+ "cpu-side-channel-attack": [
+  "cryptographic-attack",
+  "exploit-mitigation",
+  "static-analysis-tool"
+ ],
+ "cpu-socket": [],
+ "cryptographic-attack": [
+  "block-cipher",
+  "cryptographic-hash-function",
+  "data-breach",
+  "historical-cipher",
+  "network-protocol",
+  "penetration-testing-tool",
+  "public-key-encryption-scheme",
+  "web-attack"
+ ],
+ "cryptographic-hardness-assumption": [
+  "block-cipher",
+  "cryptographic-attack",
+  "elliptic-curve",
+  "public-key-encryption-scheme",
+  "quantum-algorithm"
+ ],
+ "cryptographic-hash-function": [
+  "block-cipher",
+  "error-code",
+  "java-stdlib-class",
+  "key-derivation-function",
+  "non-cryptographic-hash-function",
+  "python-stdlib-module",
+  "unix-command"
+ ],
+ "css-framework": [
+  "build-tool",
+  "frontend-ui-library"
+ ],
+ "data-structure": [
+  "3d-model-file-format",
+  "archive-file-format",
+  "audio-format",
+  "compiler",
+  "cpp-stdlib-name",
+  "executable-format",
+  "graph-algorithm",
+  "image-file-format",
+  "network-protocol",
+  "parser-generator",
+  "serialization-format",
+  "sorting-algorithm"
+ ],
+ "database": [
+  "backup-tool",
+  "orm",
+  "search-engine",
+  "storage-engine"
+ ],
+ "debugger": [
+  "disassembler",
+  "ide",
+  "linux-system-call",
+  "linux-tracing-tool",
+  "profiler",
+  "text-editor"
+ ],
+ "dec-computer": [
+  "microprocessor",
+  "operating-system"
+ ],
+ "defunct-computer-company": [
+  "apple-macintosh-model",
+  "bus-standard",
+  "dec-computer",
+  "home-computer-1980s",
+  "instruction-set-architecture",
+  "software-company",
+  "tech-business-person"
+ ],
+ "dependency-injection-framework": [
+  "design-pattern",
+  "package-manager"
+ ],
+ "design-pattern": [],
+ "design-principle": [
+  "architectural-pattern",
+  "code-smell",
+  "cs-book",
+  "design-pattern"
+ ],
+ "disassembler": [
+  "emulator"
+ ],
+ "display-technology": [
+  "bus-standard",
+  "color-space",
+  "computer-port",
+  "display-resolution",
+  "e-reader",
+  "gpu-microarchitecture",
+  "graphics-card",
+  "pre-iphone-phone",
+  "smartphone-line"
+ ],
+ "distributed-hash-table": [
+  "cryptographic-hash-function",
+  "data-structure",
+  "non-cryptographic-hash-function"
+ ],
+ "dns-record-type": [],
+ "documentation-generator": [
+  "markup-language",
+  "static-site-generator",
+  "wiki"
+ ],
+ "domain-specific-language": [
+  "orm",
+  "programming-language",
+  "serialization-format"
+ ],
+ "dynamic-programming-problem": [],
+ "elf-section": [],
+ "elliptic-curve": [],
+ "emulator": [
+  "hypervisor",
+  "process-vm"
+ ],
+ "error-code": [
+  "character-encoding",
+  "cryptographic-hash-function",
+  "image-file-format",
+  "lossless-compression-algorithm",
+  "non-cryptographic-hash-function",
+  "x86-instruction"
+ ],
+ "exploit-mitigation": [
+  "bug",
+  "cpu-side-channel-attack",
+  "fuzzer",
+  "hardware-flaw",
+  "linux-kernel-config-option",
+  "static-analysis-tool"
+ ],
+ "fft-algorithm": [],
+ "file-sharing": [
+  "cdn",
+  "cloud-storage",
+  "email-client"
+ ],
+ "filesystem": [
+  "archive-file-format",
+  "file-manager"
+ ],
+ "floating-point-format": [],
+ "frontend-ui-library": [
+  "build-tool",
+  "gui-toolkit",
+  "programming-language",
+  "typeface"
+ ],
+ "fuzzer": [
+  "penetration-testing-tool",
+  "test-framework",
+  "testing-technique"
+ ],
+ "game-ai-technique": [
+  "chess-engine",
+  "game-engine"
+ ],
+ "game-engine": [
+  "3d-modeling-software",
+  "dos-game",
+  "emulator",
+  "graphics-api",
+  "physics-engine",
+  "programming-language"
+ ],
+ "garbage-collection-algorithm": [
+  "memory-allocator",
+  "profiler"
+ ],
+ "git-hosting-service": [
+  "bug-tracker",
+  "cloud-storage",
+  "network-protocol",
+  "wiki"
+ ],
+ "git-subcommand": [
+  "environment-variable"
+ ],
+ "gpu-microarchitecture": [
+  "amd-microarchitecture",
+  "bus-standard",
+  "graphics-api",
+  "graphics-card",
+  "intel-microarchitecture",
+  "memory-technology"
+ ],
+ "gradient-based-optimizer": [],
+ "graph-algorithm": [
+  "compiler",
+  "data-structure",
+  "database",
+  "neural-network-architecture"
+ ],
+ "graphics-api": [],
+ "graphics-card": [
+  "computer-port",
+  "display-resolution",
+  "gpu-microarchitecture",
+  "graphics-api",
+  "semiconductor-company",
+  "shading-technique"
+ ],
+ "hardware-description-language": [
+  "cad-software",
+  "ide"
+ ],
+ "hispanic-latino-computing-pioneer": [
+  "aapi-computing-pioneer",
+  "black-computing-pioneer",
+  "fictional-hacker"
+ ],
+ "historical-cipher": [
+  "block-cipher",
+  "character-encoding",
+  "cryptographic-attack",
+  "cryptographic-hash-function",
+  "public-key-encryption-scheme",
+  "stream-cipher"
+ ],
+ "home-computer-1980s": [
+  "computer-component",
+  "defunct-computer-company",
+  "emulator",
+  "ide",
+  "microprocessor",
+  "operating-system",
+  "personal-computer-1970s",
+  "video-game-console"
+ ],
+ "http-status-code": [
+  "http-header",
+  "linux-errno"
+ ],
+ "hypervisor": [
+  "linux-device-node",
+  "microsoft-api",
+  "x86-cpu-feature-flag"
+ ],
+ "ide": [
+  "build-tool",
+  "compiler",
+  "debugger",
+  "game-engine",
+  "git-hosting-service",
+  "package-manager",
+  "text-editor",
+  "vim-plugin"
+ ],
+ "ieee-802-standard": [
+  "computer-port"
+ ],
+ "image-file-format": [
+  "3d-model-file-format",
+  "archive-file-format",
+  "color-space",
+  "file-extension",
+  "lossless-compression-algorithm",
+  "typeface",
+  "video-codec"
+ ],
+ "image-filter": [
+  "image-file-format"
+ ],
+ "instant-messenger": [
+  "email-client",
+  "email-standard",
+  "social-network",
+  "video-calling"
+ ],
+ "instruction-set-architecture": [
+  "6502-instruction",
+  "amd-microarchitecture",
+  "arm-core",
+  "arm-instruction",
+  "cpu-register",
+  "emulator",
+  "gpu-microarchitecture",
+  "intel-microarchitecture",
+  "microprocessor",
+  "process-vm",
+  "riscv-extension",
+  "semiconductor-company",
+  "simd-extension",
+  "x86-instruction"
+ ],
+ "integer-sequence": [
+  "c-stdlib-function",
+  "data-structure",
+  "python-builtin"
+ ],
+ "intel-microarchitecture": [
+  "amd-microarchitecture",
+  "cpu-socket",
+  "gpu-microarchitecture",
+  "simd-extension",
+  "x86-cpu-feature-flag"
+ ],
+ "it-outage": [
+  "data-breach",
+  "malware-family",
+  "software-failure"
+ ],
+ "javascript-engine": [
+  "web-browser"
+ ],
+ "join-algorithm": [
+  "data-structure",
+  "sorting-algorithm",
+  "sql-keyword",
+  "unix-command"
+ ],
+ "keyboard-layout": [
+  "vim-command"
+ ],
+ "kubernetes-resource-kind": [
+  "unix-daemon"
+ ],
+ "language-designer": [
+  "cs-book",
+  "programming-language",
+  "programming-paradigm"
+ ],
+ "language-feature": [],
+ "lgbtq-person-in-computing": [
+  "fictional-hacker"
+ ],
+ "linux-boot-parameter": [
+  "linux-kernel-config-option",
+  "linux-sysctl-key"
+ ],
+ "linux-capability": [
+  "linux-system-call",
+  "unix-command"
+ ],
+ "linux-device-node": [
+  "unix-command",
+  "unix-daemon"
+ ],
+ "linux-errno": [
+  "c-stdlib-function",
+  "http-status-code",
+  "linux-kernel-config-option",
+  "linux-system-call",
+  "unix-signal"
+ ],
+ "linux-kernel-config-option": [
+  "linux-boot-parameter",
+  "linux-sysctl-key"
+ ],
+ "linux-kernel-thread": [
+  "linux-kernel-config-option",
+  "linux-sysctl-key",
+  "unix-daemon"
+ ],
+ "linux-network-interface-type": [
+  "bus-standard",
+  "etc-file",
+  "network-protocol",
+  "routing-protocol",
+  "unix-command"
+ ],
+ "linux-perf-event": [
+  "linux-system-call",
+  "linux-tracing-tool"
+ ],
+ "linux-sysctl-key": [
+  "etc-file",
+  "linux-boot-parameter",
+  "linux-ioctl-request",
+  "linux-system-call",
+  "unix-command"
+ ],
+ "linux-system-call": [
+  "c-stdlib-function",
+  "linux-errno",
+  "linux-ioctl-request",
+  "linux-tracing-tool"
+ ],
+ "linux-tracing-tool": [
+  "debugger",
+  "profiler"
+ ],
+ "lock": [
+  "linux-system-call",
+  "unix-command"
+ ],
+ "logging-library": [
+  "debugger",
+  "environment-variable",
+  "linux-tracing-tool",
+  "profiler",
+  "unix-daemon"
+ ],
+ "lossless-compression-algorithm": [
+  "archive-file-format",
+  "character-encoding",
+  "cryptographic-hash-function",
+  "error-code",
+  "non-cryptographic-hash-function"
+ ],
+ "malware-family": [
+  "antivirus",
+  "device-jailbreak",
+  "hacker-group",
+  "malware-type",
+  "sysinternals-tool",
+  "windows-command"
+ ],
+ "map-software": [
+  "cad-software"
+ ],
+ "markup-language": [
+  "documentation-generator",
+  "programming-language",
+  "serialization-format",
+  "static-site-generator",
+  "template-engine"
+ ],
+ "matrix-factorization": [],
+ "mcmc-sampling-algorithm": [],
+ "media-player": [
+  "audio-format",
+  "music-streaming-service",
+  "portable-media-player",
+  "streaming-device",
+  "video-codec"
+ ],
+ "memory-allocator": [
+  "c-stdlib-function",
+  "cpp-stdlib-name",
+  "data-structure",
+  "debugger",
+  "garbage-collection-algorithm",
+  "linux-system-call",
+  "profiler",
+  "win32-api-function"
+ ],
+ "memory-consistency-model": [
+  "hardware-flaw",
+  "lock"
+ ],
+ "memory-technology": [
+  "removable-storage"
+ ],
+ "microprocessor": [
+  "dec-computer",
+  "gpu-microarchitecture",
+  "home-computer-1980s",
+  "instruction-set-architecture",
+  "personal-computer-1970s",
+  "semiconductor-company",
+  "single-board-computer",
+  "system-on-chip"
+ ],
+ "mobile-operating-system": [
+  "apple-framework",
+  "macos-version",
+  "wearable",
+  "windows-version"
+ ],
+ "monitoring-system": [
+  "benchmarking-tool",
+  "debugger",
+  "linux-tracing-tool",
+  "network-protocol",
+  "profiler",
+  "storage-engine",
+  "time-series-database"
+ ],
+ "multiplication-algorithm": [
+  "non-cryptographic-hash-function",
+  "x86-instruction"
+ ],
+ "music-software": [
+  "audio-format",
+  "educational-software",
+  "media-player",
+  "music-streaming-service"
+ ],
+ "named-graph": [
+  "database",
+  "graph-algorithm"
+ ],
+ "network-protocol": [
+  "block-cipher",
+  "http-status-code",
+  "image-file-format",
+  "microsoft-api",
+  "public-key-encryption-scheme",
+  "serialization-format",
+  "tcp-congestion-control-algorithm",
+  "unix-command",
+  "unix-daemon",
+  "web-server",
+  "well-known-port"
+ ],
+ "neural-network-architecture": [
+  "clustering-algorithm",
+  "computing-benchmark",
+  "gradient-based-optimizer"
+ ],
+ "non-cryptographic-hash-function": [
+  "cryptographic-hash-function",
+  "data-structure",
+  "error-code",
+  "python-builtin"
+ ],
+ "numerical-quadrature-rule": [
+  "ode-solver"
+ ],
+ "numerical-root-finding-method": [
+  "gradient-based-optimizer",
+  "numerical-quadrature-rule",
+  "ode-solver"
+ ],
+ "ode-solver": [
+  "numerical-quadrature-rule",
+  "numerical-root-finding-method"
+ ],
+ "operating-system": [
+  "bootloader",
+  "file-manager",
+  "filesystem",
+  "hypervisor",
+  "linux-kernel-thread",
+  "mac-bundled-app",
+  "process-vm",
+  "unix-command",
+  "unix-daemon",
+  "unix-shell",
+  "windows-version"
+ ],
+ "orm": [
+  "database",
+  "storage-engine"
+ ],
+ "package-manager": [
+  "app-store",
+  "archive-file-format",
+  "build-tool",
+  "npm-command",
+  "vim-plugin"
+ ],
+ "parser-generator": [
+  "parsing-algorithm"
+ ],
+ "parsing-algorithm": [
+  "parser-generator"
+ ],
+ "payment-system": [],
+ "penetration-testing-tool": [
+  "debugger",
+  "fuzzer"
+ ],
+ "physics-engine": [
+  "game-engine",
+  "ode-solver"
+ ],
+ "portable-media-player": [
+  "audio-format",
+  "media-player",
+  "smartphone-line",
+  "streaming-device"
+ ],
+ "post-quantum-signature-scheme": [
+  "cryptographic-hash-function",
+  "public-key-encryption-scheme"
+ ],
+ "procedural-noise-function": [
+  "image-filter",
+  "non-cryptographic-hash-function",
+  "pseudorandom-number-generator"
+ ],
+ "process-vm": [
+  "compiler",
+  "emulator",
+  "executable-format",
+  "hypervisor",
+  "programming-language"
+ ],
+ "profiler": [
+  "benchmarking-tool",
+  "debugger",
+  "monitoring-system"
+ ],
+ "programming-contest": [
+  "programming-language"
+ ],
+ "programming-language": [
+  "6502-instruction",
+  "arm-instruction",
+  "build-tool",
+  "c-stdlib-function",
+  "compiler",
+  "cpp-stdlib-name",
+  "css-framework",
+  "dependency-injection-framework",
+  "executable-format",
+  "frontend-ui-library",
+  "go-stdlib-package",
+  "hardware-description-language",
+  "ide",
+  "java-stdlib-class",
+  "logging-library",
+  "markup-language",
+  "nodejs-core-module",
+  "parser-generator",
+  "python-stdlib-module",
+  "ruby-gem",
+  "rust-crate",
+  "serialization-format",
+  "sql-keyword",
+  "state-management-library",
+  "text-editor",
+  "web-framework",
+  "x86-instruction"
+ ],
+ "programming-paradigm": [
+  "architectural-pattern",
+  "cpp-stdlib-name",
+  "design-pattern",
+  "frontend-ui-library",
+  "graphics-api",
+  "javascript-builtin",
+  "language-feature",
+  "microsoft-api",
+  "programming-language",
+  "web-api",
+  "win32-api-function"
+ ],
+ "proof-system": [
+  "cs-theorem"
+ ],
+ "pseudorandom-number-generator": [
+  "non-cryptographic-hash-function",
+  "probability-distribution"
+ ],
+ "python-stdlib-module": [],
+ "quantum-algorithm": [
+  "error-code",
+  "post-quantum-signature-scheme",
+  "public-key-encryption-scheme"
+ ],
+ "refactoring": [
+  "code-smell",
+  "design-pattern",
+  "ide"
+ ],
+ "removable-storage": [
+  "bus-standard",
+  "filesystem",
+  "image-file-format",
+  "memory-technology"
+ ],
+ "riscv-extension": [
+  "compiler",
+  "cpu-register",
+  "emulator",
+  "instruction-set-architecture"
+ ],
+ "routing-protocol": [
+  "distributed-hash-table",
+  "graph-algorithm"
+ ],
+ "rust-crate": [],
+ "scheduling-algorithm": [
+  "compiler-optimization",
+  "job-scheduler"
+ ],
+ "search-engine": [],
+ "serialization-format": [
+  "lossless-compression-algorithm",
+  "parser-generator",
+  "storage-engine"
+ ],
+ "shading-technique": [
+  "game-engine",
+  "graphics-api",
+  "texture-compression-format"
+ ],
+ "sigint-codename": [
+  "hacker-group",
+  "malware-family"
+ ],
+ "simd-extension": [
+  "arm-core",
+  "arm-instruction",
+  "instruction-set-architecture",
+  "microprocessor",
+  "x86-instruction"
+ ],
+ "social-network": [
+  "instant-messenger",
+  "network-protocol",
+  "software-company"
+ ],
+ "socket-address-family": [
+  "network-protocol"
+ ],
+ "software-failure": [
+  "bug",
+  "cpu-side-channel-attack",
+  "cryptographic-attack",
+  "data-breach",
+  "debugger",
+  "error-code",
+  "fuzzer",
+  "it-outage",
+  "java-exception",
+  "linux-errno",
+  "monitoring-system",
+  "static-analysis-tool",
+  "web-attack"
+ ],
+ "software-license": [],
+ "software-metric": [
+  "ci-service",
+  "monitoring-system",
+  "static-analysis-tool"
+ ],
+ "sorting-algorithm": [
+  "c-stdlib-function",
+  "data-structure",
+  "javascript-builtin",
+  "python-builtin",
+  "unix-command"
+ ],
+ "spreadsheet-function": [
+  "chart-type",
+  "domain-specific-language"
+ ],
+ "state-management-library": [
+  "database"
+ ],
+ "static-analysis-tool": [
+  "code-formatter",
+  "compiler",
+  "debugger",
+  "fuzzer",
+  "profiler",
+  "test-framework"
+ ],
+ "static-site-generator": [
+  "cms",
+  "web-server"
+ ],
+ "storage-engine": [
+  "data-structure",
+  "database",
+  "filesystem"
+ ],
+ "stream-cipher": [
+  "block-cipher",
+  "cryptographic-hash-function",
+  "pseudorandom-number-generator",
+  "public-key-encryption-scheme"
+ ],
+ "stream-processing-system": [
+  "database"
+ ],
+ "string-matching-algorithm": [
+  "c-stdlib-function",
+  "cpp-stdlib-name",
+  "data-structure",
+  "javascript-builtin",
+  "string-similarity-measure",
+  "unix-command"
+ ],
+ "string-similarity-measure": [
+  "approximate-nearest-neighbor-index",
+  "c-stdlib-function",
+  "cpp-stdlib-name",
+  "non-cryptographic-hash-function",
+  "php-function",
+  "python-stdlib-module",
+  "string-matching-algorithm"
+ ],
+ "supercomputer-pre-2000": [
+  "dec-computer",
+  "ibm-computer",
+  "microprocessor",
+  "operating-system",
+  "personal-computer-1970s",
+  "volunteer-computing"
+ ],
+ "system-on-chip": [
+  "amd-microarchitecture",
+  "apple-product",
+  "arm-core",
+  "bootloader",
+  "bus-standard",
+  "gpu-microarchitecture",
+  "graphics-card",
+  "instruction-set-architecture",
+  "memory-technology",
+  "microprocessor",
+  "mobile-operating-system",
+  "operating-system",
+  "single-board-computer",
+  "smartphone-line"
+ ],
+ "systemd-directive": [
+  "environment-variable"
+ ],
+ "tcp-congestion-control-algorithm": [
+  "benchmarking-tool",
+  "linux-sysctl-key"
+ ],
+ "tech-conference": [
+  "programming-contest"
+ ],
+ "template-engine": [
+  "build-tool",
+  "cms",
+  "file-extension",
+  "markup-language",
+  "static-site-generator",
+  "web-framework"
+ ],
+ "terminal-emulator": [
+  "linux-device-node",
+  "unix-command",
+  "unix-shell",
+  "vim-command",
+  "windows-system-file"
+ ],
+ "test-framework": [
+  "benchmarking-tool",
+  "build-tool",
+  "ci-service",
+  "fuzzer"
+ ],
+ "testing-technique": [
+  "bug",
+  "software-metric",
+  "test-framework"
+ ],
+ "text-editor": [
+  "ide",
+  "vim-plugin"
+ ],
+ "texture-compression-format": [
+  "image-file-format",
+  "lossless-compression-algorithm"
+ ],
+ "time-series-database": [
+  "database",
+  "monitoring-system",
+  "web-api"
+ ],
+ "timekeeping-bug": [
+  "bug",
+  "c-stdlib-function",
+  "job-scheduler"
+ ],
+ "top-level-domain": [
+  "dns-record-type",
+  "file-extension"
+ ],
+ "turing-award-winner": [],
+ "typeface": [],
+ "unix-command": [
+  "compiler",
+  "git-subcommand",
+  "linux-device-node",
+  "parser-generator",
+  "unix-daemon",
+  "unix-shell"
+ ],
+ "unix-daemon": [
+  "etc-file",
+  "unix-command",
+  "windows-service"
+ ],
+ "unix-shell": [
+  "etc-file",
+  "terminal-emulator",
+  "unix-command"
+ ],
+ "unix-signal": [
+  "keyboard-key",
+  "linux-errno",
+  "unix-command"
+ ],
+ "version-control-system": [
+  "backup-tool",
+  "cloud-storage",
+  "filesystem",
+  "git-hosting-service",
+  "git-subcommand",
+  "wiki"
+ ],
+ "video-codec": [],
+ "video-game-console": [
+  "arcade-system-board",
+  "console-accessory",
+  "emulator",
+  "game-company",
+  "home-computer-1980s",
+  "microprocessor",
+  "pre-iphone-phone",
+  "smartphone-line"
+ ],
+ "video-game-console-1990s": [
+  "arcade-system-board",
+  "console-accessory",
+  "emulator",
+  "game-company",
+  "home-computer-1980s",
+  "microprocessor"
+ ],
+ "web-attack": [
+  "hacker-group",
+  "http-header",
+  "malware-family",
+  "penetration-testing-tool"
+ ],
+ "web-browser": [
+  "apache-project",
+  "browser-extension",
+  "file-manager",
+  "search-engine",
+  "web-server"
+ ],
+ "web-framework": [],
+ "web-server": [
+  "apache-project",
+  "aws-service",
+  "cdn",
+  "nodejs-core-module",
+  "web-browser",
+  "web-framework"
+ ],
+ "wiki": [
+  "cms"
+ ],
+ "win32-api-function": [
+  "dotnet-class",
+  "powershell-cmdlet",
+  "windows-command"
+ ],
+ "window-manager": [],
+ "windows-version": [
+  "antivirus",
+  "file-manager",
+  "graphics-api",
+  "ide",
+  "office-program",
+  "web-browser",
+  "windows-service"
+ ],
+ "woman-in-computing": [
+  "fictional-hacker"
+ ],
+ "x86-cpu-feature-flag": [
+  "amd-microarchitecture",
+  "cpu-register",
+  "cpu-socket",
+  "gpu-microarchitecture",
+  "instruction-set-architecture",
+  "intel-microarchitecture",
+  "linux-boot-parameter",
+  "riscv-extension",
+  "x86-instruction"
+ ],
+ "x86-instruction": [],
+ "xr-headset": [
+  "apple-framework",
+  "system-on-chip",
+  "wearable"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "string-matching-algorithm",
+ "excluded": [
+  "c-stdlib-function",
+  "cpp-stdlib-name",
+  "data-structure",
+  "javascript-builtin",
+  "string-similarity-measure",
+  "unix-command"
+ ],
+ "hybrids": {}
+}

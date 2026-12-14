@@ -1,0 +1,9 @@
+{
+ "id": "win32-api-function",
+ "excluded": [
+  "dotnet-class",
+  "powershell-cmdlet",
+  "windows-command"
+ ],
+ "hybrids": {}
+}

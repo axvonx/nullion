@@ -1,0 +1,16 @@
+{
+ "id": "template-engine",
+ "excluded": [
+  "build-tool",
+  "cms",
+  "file-extension",
+  "markup-language",
+  "static-site-generator",
+  "web-framework"
+ ],
+ "hybrids": {
+  "web-framework": {
+   "Duel": "Dual-side Embedded Language: a client/server view engine that renders templates with data."
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": "fuzzer",
+ "excluded": [
+  "penetration-testing-tool",
+  "test-framework",
+  "testing-technique"
+ ],
+ "hybrids": {
+  "penetration-testing-tool": {
+   "PowerFuzzer": "Web application fuzzer",
+   "PROTOS": "Protocol robustness test suite, a protocol fuzzer",
+   "sfuzz": "Simple fuzzer for network protocols",
+   "Netzob": "Protocol modeling tool with fuzzing engine",
+   "bfbtester": "Brute-force binary tester that fuzzes program inputs",
+   "easyfuzzer": "General-purpose fuzzer",
+   "FileFuzz": "File-format fuzzer for Windows",
+   "ftp-fuzz": "FTP server fuzzer",
+   "Fuddly": "Fuzzing and data-manipulation framework",
+   "Fusil": "Python fuzzing framework that finds crashes in programs",
+   "fuzzap": "Fuzzes Wi-Fi access-point frames to crash clients",
+   "fuzzball2": "TCP/IP stack fuzzer",
+   "Fuzzowski": "Network protocol fuzzer",
+   "fuzztalk": "XML-driven fuzzing framework",
+   "PyJFuzz": "JSON fuzzing framework",
+   "sshfuzz": "SSH protocol fuzzer",
+   "tlsfuzzer": "TLS test suite and fuzzer",
+   "VoIPER": "VoIP fuzzing toolkit",
+   "WebSlayer": "Web application fuzzer",
+   "sandsifter": "Fuzzes x86 CPU instructions to find hidden ones",
+   "AJPfuzzer": "Fuzzer for AJP protocol",
+   "backfuzz": "Multi-protocol network fuzzer",
+   "capfuzz": "Fuzzer built on captured web traffic",
+   "CIRT Fuzzer": "Fuzzer for network protocols",
+   "Dizzy": "Protocol fuzzing framework",
+   "doona": "Network daemon fuzzer, fork of bed",
+   "JBroFuzz": "OWASP web protocol fuzzer",
+   "malybuzz": "Network protocol fuzzer",
+   "PROTOS SIP": "SIP protocol fuzzing test suite",
+   "spiderpig-pdffuzzer": "PDF file-format fuzzer",
+   "taof": "The Art of Fuzzing, a proxy-based network fuzzer",
+   "tftp-fuzz": "TFTP server fuzzer",
+   "uniofuzz": "Fuzzer by name and purpose",
+   "WSFuzzer": "Web services SOAP fuzzer",
+   "peach-fuzz": "Peach, a named fuzzing framework"
+  },
+  "test-framework": {
+   "Go testing": "Go's native coverage-guided fuzzing (testing.F, go test -fuzz) is built into its testing package."
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "build-tool",
+ "excluded": [
+  "ci-service",
+  "compiler",
+  "hypervisor",
+  "ide",
+  "package-manager",
+  "test-framework",
+  "version-control-system"
+ ],
+ "hybrids": {
+  "ci-service": {
+   "Earthly CI": "Built on Earthly, a Earthfile build tool with caching that rebuilds only what changed.",
+   "Dagger": "Programmable pipeline engine running containerized build steps with caching, working like a build system."
+  },
+  "compiler": {
+   "Zig": "Ships a build system (zig build, build.zig) that runs project builds and tracks rebuilds."
+  },
+  "ide": {
+   "Project Builder": "Apple's Xcode predecessor, with its own build system driving compilers and packaging."
+  },
+  "package-manager": {
+   "nix": "nix-build builds outputs from derivations; a build system itself",
+   "Bun": "Bundler via bun build, plus runtime and package manager",
+   "SwiftPM": "swift build is Swift's native build system",
+   "Guix": "guix build runs reproducible builds from package definitions, like Nix",
+   "Nimble": "nimble build and its tasks build Nim projects",
+   "Alire": "alr build builds Ada projects, driving gprbuild",
+   "Esy": "esy build runs sandboxed, cached project builds for OCaml/Reason",
+   "Etlas": "Eta's Cabal-based build tool and package manager",
+   "jpm": "Janet's project manager; jpm build compiles projects"
+  },
+  "version-control-system": {
+   "ClearCase": "Includes clearmake, a make-compatible build tool with build auditing and derived-object sharing.",
+   "DVC": "Pipelines declare stage dependencies and rebuild only stale outputs, like make.",
+   "Apollo DSEE": "Included a build facility with automatic dependency tracking and system models.",
+   "Vesta": "Integrates a functional-language build system that builds reproducibly and caches results."
+  }
+ }
+}

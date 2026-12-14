@@ -1,0 +1,31 @@
+{
+ "id": "x86-cpu-feature-flag",
+ "excluded": [
+  "amd-microarchitecture",
+  "cpu-register",
+  "cpu-socket",
+  "gpu-microarchitecture",
+  "instruction-set-architecture",
+  "intel-microarchitecture",
+  "linux-boot-parameter",
+  "riscv-extension",
+  "x86-instruction"
+ ],
+ "hybrids": {
+  "x86-instruction": {
+   "CLFLUSH": "Linux /proc/cpuinfo flag 'clflush', a CPUID feature bit",
+   "VMFUNC": "VMX capability shown as vmfunc in /proc/cpuinfo",
+   "HRESET": "CPUID feature bit HRESET, Linux flag hreset",
+   "INVPCID": "CPUID feature flag, Linux flag invpcid",
+   "MOVBE": "CPUID feature flag movbe",
+   "PCONFIG": "CPUID feature bit PCONFIG, Linux flag pconfig",
+   "PREFETCHW": "CPUID feature bit PREFETCHW (Linux 3dnowprefetch)",
+   "PTWRITE": "CPUID feature bit PTWRITE, Linux flag ptwrite",
+   "RDTSCP": "Linux /proc/cpuinfo flag rdtscp, CPUID feature bit",
+   "WBNOINVD": "CPUID feature bit, Linux flag wbnoinvd",
+   "XSAVEC": "Linux flag xsavec, CPUID feature bit",
+   "PREFETCHWT1": "CPUID feature bit PREFETCHWT1",
+   "PCOMMIT": "Intel CPUID feature bit PCOMMIT (deprecated)"
+  }
+ }
+}

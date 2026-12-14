@@ -1,0 +1,17 @@
+{
+ "id": "concurrency-control-protocol",
+ "excluded": [
+  "consensus-protocol",
+  "lock",
+  "sql-keyword"
+ ],
+ "hybrids": {
+  "lock": {
+   "next-key lock": "Next-key locking is a named key-range concurrency control protocol.",
+   "key-range lock": "Key-range locking is a named protocol in C's predicate and key-range sub-kind."
+  },
+  "sql-keyword": {
+   "SNAPSHOT": "Names snapshot isolation, a multiversion concurrency control protocol listed in C."
+  }
+ }
+}

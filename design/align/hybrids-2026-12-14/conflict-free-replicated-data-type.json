@@ -1,0 +1,10 @@
+{
+ "id": "conflict-free-replicated-data-type",
+ "excluded": [
+  "concurrency-control-protocol",
+  "consensus-protocol",
+  "database",
+  "memory-consistency-model"
+ ],
+ "hybrids": {}
+}

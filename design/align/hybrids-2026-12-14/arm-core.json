@@ -1,0 +1,18 @@
+{
+ "id": "arm-core",
+ "excluded": [
+  "cpu-register",
+  "gpu-microarchitecture",
+  "instruction-set-architecture",
+  "microprocessor",
+  "semiconductor-company",
+  "simd-extension",
+  "single-board-computer",
+  "system-on-chip"
+ ],
+ "hybrids": {
+  "microprocessor": {
+   "Arm Cortex-A75": "Named Arm Cortex-A application core, listed in C's Cortex-A sub-kind."
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "system-on-chip",
+ "excluded": [
+  "amd-microarchitecture",
+  "apple-product",
+  "arm-core",
+  "bootloader",
+  "bus-standard",
+  "gpu-microarchitecture",
+  "graphics-card",
+  "instruction-set-architecture",
+  "memory-technology",
+  "microprocessor",
+  "mobile-operating-system",
+  "operating-system",
+  "single-board-computer",
+  "smartphone-line"
+ ],
+ "hybrids": {
+  "gpu-microarchitecture": {
+   "Graphcore IPU": "Accelerator chip integrating many cores, on-chip memory and I/O links, like Hailo-8"
+  },
+  "graphics-card": {
+   "GH200": "NVIDIA Grace Hopper Superchip: Arm Grace CPU and Hopper GPU in one coherent package, a server SoC.",
+   "GB200": "Grace Blackwell Superchip: Grace CPU plus Blackwell GPUs in one package, a data-center SoC."
+  },
+  "instruction-set-architecture": {
+   "8051": "Microcontroller family integrating CPU, memory, timers and I/O",
+   "MSP430": "TI microcontroller family with integrated memory, analog and peripherals",
+   "AVR": "AVR microcontroller line, whole computer on one chip",
+   "ColdFire": "Freescale microcontroller/processor line with integrated peripherals",
+   "PIC": "PIC microcontroller series with integrated memory and peripherals",
+   "H8": "Microcontroller family with integrated memory and peripherals",
+   "Renesas RL78": "Microcontroller family with on-chip flash, RAM, peripherals",
+   "Renesas RX": "Microcontroller family integrating CPU, memory and peripherals",
+   "M16C": "Renesas microcontroller family with on-chip memory and peripherals",
+   "Z8": "Zilog microcontroller with on-chip memory and peripherals",
+   "R8C": "Renesas microcontroller family with on-chip memory and peripherals",
+   "RH850": "Renesas automotive microcontroller family with integrated peripherals",
+   "eZ8": "Zilog Z8 Encore microcontrollers with integrated flash and peripherals",
+   "eZ80": "Zilog microcontroller line with integrated flash, RAM, peripherals",
+   "Infineon C166": "Microcontroller family with integrated memory and peripherals",
+   "C166": "Infineon microcontroller family with on-chip memory and peripherals",
+   "NEC V850": "Microcontroller family with integrated memory and peripherals",
+   "MCS-48": "Intel single-chip microcontroller with on-chip ROM, RAM, timer, I/O",
+   "Intel MCS-48": "Single-chip microcontroller with on-chip ROM, RAM, timer, I/O",
+   "Motorola 6805": "Microcontroller family with on-chip memory and I/O",
+   "Freescale HC11": "Microcontroller with on-chip memory, timers and I/O",
+   "Intel MCS-96": "Intel microcontroller family with integrated memory and peripherals"
+  },
+  "microprocessor": {
+   "StrongARM": "Family includes the SA-1100/SA-1110 SoCs, which the card names as SoCs.",
+   "NEORV32": "Documented as a customizable RISC-V microcontroller-like SoC with memory and peripherals.",
+   "Ricoh 2A03": "NES chip combining a 6502 core, sound unit, DMA and controller I/O.",
+   "Elkhart Lake": "Intel Atom embedded SoC with integrated graphics, I/O and memory controller.",
+   "Panther Lake": "Intel Core Ultra multi-tile package sold as one SoC.",
+   "XScale": "ARM family of PXA application-processor SoCs and IXP network SoCs.",
+   "NEC V25": "V-series microcontroller with on-chip ROM/RAM, serial, timers and DMA.",
+   "Ricoh 5A22": "SNES chip combining a 65816 core with DMA, multiplier and joypad I/O.",
+   "Apollo Lake": "Intel Atom/Celeron SoC with integrated graphics, memory controller and I/O.",
+   "Tunnel Creek": "Intel Atom E6xx embedded SoC with integrated memory controller, graphics and I/O.",
+   "Wildcat Lake": "Intel low-power client SoC with integrated graphics and I/O.",
+   "Cloverview": "Intel Atom Z2760 tablet SoC.",
+   "Avoton": "Intel Atom C2000 server SoC with integrated I/O and Ethernet.",
+   "Cherry Trail": "Intel Atom x5/x7 tablet SoC with integrated graphics and I/O.",
+   "Penwell": "Intel Atom Z2460 (Medfield) smartphone SoC.",
+   "Twin Lake-N": "Intel low-power N-series SoC with integrated graphics and I/O.",
+   "LR35902": "Game Boy's single chip: CPU plus sound, timers, serial I/O and boot ROM."
+  },
+  "single-board-computer": {
+   "Jetson TX2": "Module is the Tegra X2 SoC family, a Jetson chip line",
+   "NVIDIA Jetson AGX Xavier": "Named Xavier SoC, with CPU, GPU and accelerators on one chip",
+   "Jetson Xavier NX": "Xavier-family SoC integrating CPU, GPU and DLA accelerators",
+   "Jetson AGX Orin": "Orin SoC, explicitly named in the card's SBC SoC examples",
+   "NVIDIA Jetson TX1": "Tegra X1 SoC, named in the card",
+   "Jetson TK1": "Built on the Tegra K1 SoC, a named SoC line"
+  }
+ }
+}

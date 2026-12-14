@@ -1,0 +1,31 @@
+{
+ "id": "debugger",
+ "excluded": [
+  "disassembler",
+  "ide",
+  "linux-system-call",
+  "linux-tracing-tool",
+  "profiler",
+  "text-editor"
+ ],
+ "hybrids": {
+  "disassembler": {
+   "Ghidra": "Has an integrated debugger that runs, pauses, and steps targets.",
+   "IDA Pro": "Includes a built-in debugger for stepping and inspecting live processes.",
+   "JEB": "Includes a debugger for Android apps and native code.",
+   "dnSpy": "Well-known .NET debugger that steps through assemblies, even without source.",
+   "Hopper": "Includes an integrated debugger for stepping and inspecting processes.",
+   "Binary Ninja": "Includes a built-in debugger with breakpoints, stepping, and memory inspection.",
+   "rizin": "Reverse-engineering framework with a built-in debugger for stepping and registers.",
+   "Cutter": "GUI front end with an integrated debugger for breakpoints and stepping.",
+   "WDasm": "W32Dasm includes a debugger for stepping through running code."
+  },
+  "ide": {
+   "Decoda": "Lua IDE and debugger, known as a Lua debugger that steps through and inspects running scripts.",
+   "Script Debugger": "Mac AppleScript environment whose defining feature is a debugger that runs, pauses, steps and inspects scripts."
+  },
+  "profiler": {
+   "Chrome DevTools": "Includes a JavaScript debugger with breakpoints, stepping, and state inspection; it is a browser debugger."
+  }
+ }
+}

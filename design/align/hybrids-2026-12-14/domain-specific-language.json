@@ -1,0 +1,54 @@
+{
+ "id": "domain-specific-language",
+ "excluded": [
+  "orm",
+  "programming-language",
+  "serialization-format"
+ ],
+ "hybrids": {
+  "programming-language": {
+   "XACML": "Access-control policy language",
+   "FXML": "JavaFX UI markup language",
+   "ShaderLab": "Unity's declarative shader notation, a graphics DSL",
+   "ladder logic": "PLC programming language for relay-style control",
+   "Kaitai Struct": "Declarative language for describing binary formats",
+   "SMT-LIB": "Standard input language for SMT solvers",
+   "CFEngine": "Configuration management policy language",
+   "SATySFi": "Typesetting language, a document markup system",
+   "Logica": "Datalog-style logic query language compiling to SQL",
+   "EdgeQL": "Database query language",
+   "Sequential Function Chart": "IEC 61131-3 PLC language for control sequences",
+   "TTCN-3": "Standardized language for specifying tests",
+   "GNU Awk": "AWK implementation, a pattern and text language",
+   "DATATRIEVE": "Database query and report language",
+   "XUpdate": "Update language for XML databases",
+   "Continuous Function Chart": "PLC graphical control language",
+   "EasyLanguage": "Trading strategy language for charting platforms",
+   "Digital Asset Modeling Language (DAML)": "Language for modelling financial contracts",
+   "DatalogZ": "Datalog variant, a query language",
+   "Business Intelligence Markup Language": "Markup language for BI and data analysis",
+   "page description markup language": "Markup language for describing pages",
+   "Table Producing Language": "Language for producing statistical tables",
+   "SassScript": "Stylesheet scripting language of Sass",
+   "ANSYS Parametric Design Language": "Scripting language for ANSYS finite element modelling",
+   "Eltron Programming Language": "Printer command language for labels",
+   "SPARQL-Generate": "SPARQL extension for generating RDF, a query language",
+   "CRN++": "Language for chemical reaction networks",
+   "ZetaSQL": "SQL dialect and query language",
+   "Mosel language": "Optimization modelling language",
+   "Publicodes": "Declarative language for modelling rules and calculations",
+   "linear Datalog": "Datalog fragment, a query language",
+   "guarded Datalog": "Datalog fragment, a query language",
+   "frontier-guarded Datalog": "Datalog fragment, a query language",
+   "Yarn Spinner": "Dialogue scripting language for games",
+   "IDQL": "Identity query language",
+   "Instruction list": "IEC 61131-3 PLC language",
+   "Grap": "Language for typesetting graphs in troff pic",
+   "Easytrieve Plus": "Report-generation and data-retrieval language",
+   "POV-Ray SDL": "Scene description language for ray tracing"
+  },
+  "serialization-format": {
+   "Notation3": "N3 is a logic language with rules and inference, like Datalog, not just data."
+  }
+ }
+}

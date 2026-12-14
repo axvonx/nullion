@@ -1,0 +1,11 @@
+{
+ "id": "parsing-algorithm",
+ "excluded": [
+  "parser-generator"
+ ],
+ "hybrids": {
+  "parser-generator": {
+   "SDF/SGLR": "Bundles SGLR, a named scannerless GLR parsing algorithm that builds parse trees."
+  }
+ }
+}

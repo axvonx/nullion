@@ -1,0 +1,28 @@
+{
+ "id": "linux-boot-parameter",
+ "excluded": [
+  "linux-kernel-config-option",
+  "linux-sysctl-key"
+ ],
+ "hybrids": {
+  "linux-kernel-config-option": {
+   "debugfs": "debugfs= (on/off/no-mount) is a documented boot parameter",
+   "high memory": "highmem= is a documented boot parameter",
+   "PREEMPT": "preempt= is a documented boot parameter choosing preemption mode",
+   "dynamic debug": "dyndbg= is a documented boot parameter",
+   "CMA": "cma= is a documented boot parameter sizing the contiguous memory area"
+  },
+  "linux-sysctl-key": {
+   "kernel.watchdog_thresh": "watchdog_thresh= is a documented boot parameter.",
+   "kernel.panic_on_warn": "panic_on_warn is a documented boot parameter.",
+   "kernel.panic_print": "panic_print= is a documented boot parameter.",
+   "kernel.softlockup_panic": "softlockup_panic= is a documented boot parameter.",
+   "kernel.ftrace_dump_on_oops": "ftrace_dump_on_oops is a documented boot parameter.",
+   "kernel.hardlockup_panic": "hardlockup_panic= is a documented boot parameter.",
+   "kernel.unknown_nmi_panic": "unknown_nmi_panic is a documented x86 boot parameter.",
+   "kernel.softlockup_all_cpu_backtrace": "softlockup_all_cpu_backtrace= is a documented boot parameter.",
+   "kernel.traceoff_on_warning": "traceoff_on_warning is a documented boot parameter.",
+   "kernel.tracepoint_printk": "tracepoint_printk is a documented boot parameter."
+  }
+ }
+}

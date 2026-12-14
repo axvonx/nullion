@@ -1,0 +1,16 @@
+{
+ "id": "static-site-generator",
+ "excluded": [
+  "cms",
+  "web-server"
+ ],
+ "hybrids": {
+  "cms": {
+   "Movable Type": "Publishes blogs as static HTML files from templates by default.",
+   "Bricolage": "Perl CMS that publishes static output from templates via Mason.",
+   "Greymatter": "Perl blog tool that generated static HTML pages from templates.",
+   "Radio UserLand": "Desktop blogging tool rendering static HTML pages and uploading them.",
+   "Blosxom": "Perl blog engine with a static mode that renders flat files into HTML."
+  }
+ }
+}

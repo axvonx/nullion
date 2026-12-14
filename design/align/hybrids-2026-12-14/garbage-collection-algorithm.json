@@ -1,0 +1,12 @@
+{
+ "id": "garbage-collection-algorithm",
+ "excluded": [
+  "memory-allocator",
+  "profiler"
+ ],
+ "hybrids": {
+  "memory-allocator": {
+   "Memory Pool System": "Ravenbrook MPS is a memory manager with incremental, generational, copying and mark-sweep tracing collectors for unreachable objects."
+  }
+ }
+}

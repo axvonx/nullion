@@ -1,0 +1,11 @@
+{
+ "id": "cryptographic-hardness-assumption",
+ "excluded": [
+  "block-cipher",
+  "cryptographic-attack",
+  "elliptic-curve",
+  "public-key-encryption-scheme",
+  "quantum-algorithm"
+ ],
+ "hybrids": {}
+}

@@ -1,0 +1,22 @@
+{
+ "id": "orm",
+ "excluded": [
+  "database",
+  "storage-engine"
+ ],
+ "hybrids": {
+  "database": {
+   "ObjectDB": "Java object database implementing JPA/JDO, used as an ORM-style persistence layer",
+   "Db4o": "Object database persisting native Java/.NET objects directly, an object-persistence framework",
+   "Nitrite": "Embedded store with ObjectRepository mapping Java objects, ODM-like",
+   "BrightstarDB": ".NET NoSQL store with entity-framework-style object mapping to POCOs",
+   "Perst": "Object-oriented embedded database persisting Java/.NET objects directly",
+   "Siaqodb": "Embedded .NET object database storing objects directly, like mobile object stores",
+   "VelocityDB": "Object database persisting .NET objects directly",
+   "MarcelloDB": ".NET object persistence database storing C# objects directly"
+  },
+  "storage-engine": {
+   "Berkeley DB Java Edition": "Its Direct Persistence Layer maps annotated Java classes to stored entities, an object-persistence framework."
+  }
+ }
+}

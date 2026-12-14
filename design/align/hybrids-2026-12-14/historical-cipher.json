@@ -1,0 +1,12 @@
+{
+ "id": "historical-cipher",
+ "excluded": [
+  "block-cipher",
+  "character-encoding",
+  "cryptographic-attack",
+  "cryptographic-hash-function",
+  "public-key-encryption-scheme",
+  "stream-cipher"
+ ],
+ "hybrids": {}
+}

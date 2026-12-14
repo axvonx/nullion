@@ -1,0 +1,21 @@
+{
+ "id": "unix-command",
+ "excluded": [
+  "compiler",
+  "git-subcommand",
+  "linux-device-node",
+  "parser-generator",
+  "unix-daemon",
+  "unix-shell"
+ ],
+ "hybrids": {
+  "compiler": {
+   "g++": "GNU C++ driver command, standard on Unix-likes with a man page",
+   "Portable C Compiler": "pcc is a historical Unix/BSD C compiler command with a man page"
+  },
+  "unix-daemon": {
+   "init": "Admins run init 0 or init 6 to change runlevel; it has a man page",
+   "dhclient": "Users run dhclient eth0 to get a DHCP lease; it has a man page"
+  }
+ }
+}

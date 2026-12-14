@@ -1,0 +1,17 @@
+{
+ "id": "web-attack",
+ "excluded": [
+  "hacker-group",
+  "http-header",
+  "malware-family",
+  "penetration-testing-tool"
+ ],
+ "hybrids": {
+  "hacker-group": {
+   "Magecart": "Names web skimming: injecting JavaScript card skimmers into e-commerce sites, also used as an attack-type name."
+  },
+  "penetration-testing-tool": {
+   "sslstrip": "Names the SSL stripping attack, downgrading HTTPS to HTTP in browser-server traffic."
+  }
+ }
+}

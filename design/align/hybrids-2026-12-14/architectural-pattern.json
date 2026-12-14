@@ -1,0 +1,19 @@
+{
+ "id": "architectural-pattern",
+ "excluded": [
+  "aws-service",
+  "dependency-injection-framework",
+  "design-pattern",
+  "design-principle",
+  "web-framework"
+ ],
+ "hybrids": {
+  "design-pattern": {
+   "pipeline": "Alias of pipe and filter, a data-flow architecture",
+   "presentation model": "UI structure pattern, precursor of MVVM",
+   "Naked Objects": "Architecture where the UI is generated from domain objects",
+   "Message Broker": "Broker topology: components communicate via a central message broker",
+   "Model 2": "Web variant of MVC, a component and UI structure"
+  }
+ }
+}
