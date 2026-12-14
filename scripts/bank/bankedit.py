@@ -665,6 +665,32 @@ def load_evidence(cid: str) -> dict[str, list[dict]]:
     return json.loads(f.read_text()) if f.exists() else {}
 
 
+def add_inbox_evidence(cid: str, found: dict[str, list[dict]]) -> list[str]:
+    """Where a guess was found again, for guesses already in the category's Inbox (by the game's key): their records
+    join the Inbox line's (a sweep that meets a known Inbox name used to drop the find, so a line both inbox-triage
+    judges left unsure never gained the new evidence that asks them again; review of f64a9609, 2026-12-14). Under the
+    bank lock. Returns the Inbox lines (first names) that gained a record."""
+    with bank_lock():
+        bank = Bank(bank_file(cid))
+        line_of = {norm(n): e.name for e in bank.sections.get("Inbox", []) for n in e.names}
+        store = load_evidence(cid)
+        gained: list[str] = []
+        for guess, records in found.items():
+            name = line_of.get(norm(guess))
+            if name is None:
+                continue
+            records = bank._checked(name, records)
+            joined = _joined(store.get(name, []), records)
+            if joined != store.get(name, []):
+                store[name] = joined
+                gained.append(name)
+        if gained:
+            f = MEASURE / cid / EVIDENCE
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps(store, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+        return gained
+
+
 def reindex() -> None:
     """npm run bank:index (bank/index.md is the game's manifest), under the bank lock (it reads every bank file);
     its output is the error when it fails."""

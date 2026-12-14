@@ -52,4 +52,10 @@ modifying the bank. In order:
    its source before splitting (whether Famelix and Serbian GNU/Linux are distinct was not checked). Then rerun
    `npm run bank:near`.
 
+11. **`process-vm`: a bare language name counts as its VM** (owner, 2026-12-14: "(1) yes"; GitHub #5). The matcher
+   (`fix/matcher`, merged) accepts "java" → JVM, "ruby" → YARV, "erlang" → BEAM through the entries' "<language>
+   virtual machine" aliases, while the card says "not … languages". Add a Ruling to `scripts/bank/scopes/process-vm.md`
+   saying a language's name means its reference VM, and reword the Out line to "languages as such (a spec or a
+   grammar)"; then "Python VM" needs `Python VM | Python virtual machine` as aliases of CPython through bankedit.
+
 `proof-system` needs no item: its reword is `REVIEW-prompts.md` item 5, waiting for the owner's tick.

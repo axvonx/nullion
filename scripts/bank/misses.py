@@ -27,7 +27,6 @@ import datetime
 import importlib.util
 import json
 import os
-from typing import NamedTuple
 import pathlib
 import re
 import subprocess
@@ -180,13 +179,18 @@ if JUDGE_JOBS < 1:
 
 
 
-class Triaged(NamedTuple):
+class Triaged:
     """triage()'s result: `added` counts sure members only; `unsure` the lines the judge could not decide, which went
-    to the Inbox too (recall must not count them as real answers)."""
-    report: list[str]
-    added: int
-    aliased: int
-    unsure: int
+    to the Inbox too (recall must not count them as real answers). It unpacks as (report, added, aliased, unsure);
+    `regained` (not unpacked) names the Inbox lines that gained a record of where they were found, so a sweep drains
+    their category too."""
+
+    def __init__(self, report: list[str], added: int, aliased: int, unsure: int, regained: list[str] | None = None):
+        self.report, self.added, self.aliased, self.unsure = report, added, aliased, unsure
+        self.regained = regained or []
+
+    def __iter__(self):
+        return iter((self.report, self.added, self.aliased, self.unsure))
 
 def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, log: pathlib.Path,
            scope: str = "", *, evidence: dict[str, list[dict]]) -> Triaged:
@@ -205,8 +209,10 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
     report = [f"- {g} (×{n}): already in the bank" if norm(g) in playable else
               f"- {g} (×{n}): **in the Inbox only: still rejected in play until promoted**"
               for g, n in guesses if norm(g) in known]
+    regained = [] if no_llm else BE.add_inbox_evidence(  # a find of an Inbox name adds its record: inbox-triage asks again
+        cid, {g: evidence[g] for g, _ in guesses if norm(g) in known and norm(g) not in playable})
     if not fresh:
-        return Triaged(report, 0, 0, 0)
+        return Triaged(report, 0, 0, 0, regained)
     if no_llm:
         return Triaged(report + [f"- {g} (×{n}): not in the bank (not judged: --no-llm)" for g, n in fresh], 0, 0, 0)
     # Batches are judged JUDGE_JOBS at a time (owner, 2026-12-07: a 14,608-item category took hours one call at a
@@ -219,7 +225,9 @@ def triage(cid: str, prompt: str, guesses: list[tuple[str, int]], no_llm: bool, 
     # the copy read at the start was refused as stale, losing every verdict (penetration-testing-tool, 2026-12-07).
     # The verdicts are applied to the file as it is now, under the bank lock.
     with BE.bank_lock():
-        return _apply(cid, path, fresh, verdicts, report, evidence)
+        t = _apply(cid, path, fresh, verdicts, report, evidence)
+    t.regained = regained
+    return t
 
 
 def _apply(cid: str, path: pathlib.Path, fresh: list[tuple[str, int]], verdicts: list[dict], report: list[str],
@@ -300,16 +308,20 @@ def paste_evidence(src: pathlib.Path, cats: dict[str, dict]) -> dict[str, dict[s
     return out
 
 
-def drain(cids: list[str]) -> list[str]:
+def drain(cids: list[str], skip: bool) -> list[str]:
     """Triage the Inbox of every category a sweep just added lines to (inbox-triage.py, Sonnet then Opus on the unsure),
     so a find reaches play instead of waiting in the Inbox (GitHub #3: every route ended at the Inbox, and nothing ran
-    inbox-triage after a sweep). `--no-drain` on the calling script skips it. Returns the failures, one line each:
-    the caller ends non-zero naming them (the sweep's own additions are already written)."""
-    if "--no-drain" in sys.argv or "--no-llm" in sys.argv or not cids:
+    inbox-triage after a sweep). `skip`: the caller's --no-drain or --no-llm. Each drain triages the category's whole
+    Inbox, not only the new lines: the first drain of a category with a backlog judges all of it (lines both judges
+    left unsure are skipped until they gain evidence). Returns the failures, one line each: the caller ends non-zero
+    naming them (the sweep's own additions are already written). A missing Wikipedia index stops it before any call."""
+    if skip or not cids:
         return []
     spec = importlib.util.spec_from_file_location("inbox_triage", HERE / "inbox-triage.py")
     it = importlib.util.module_from_spec(spec)  # loaded here, not at import: inbox-triage imports this module
     spec.loader.exec_module(it)  # pyright: ignore[reportOptionalMemberAccess]
+    it.WL.db()  # the second judge's lookup needs the index: fail here, not after some categories drained
+    print(f"drain: inbox-triage on {len(set(cids))} categories (their whole Inboxes)", flush=True)
     fails = []
     for cid in sorted(set(cids)):
         try:
@@ -338,8 +350,11 @@ def main() -> None:
         # One category's bad model reply must not cost the others their triage: it is recorded, the rest run,
         # and the run ends non-zero listing every failure (its guesses stay untriaged; rerun to retry them).
         try:
-            lines, n, _, u = triage(cid, c["prompt"], c["guesses"], no_llm, log, evidence=found[cid])
+            t = triage(cid, c["prompt"], c["guesses"], no_llm, log, evidence=found[cid])
+            lines, n, _, u = t
             n += u
+            if t.regained:
+                grew.append(cid)
         except llm.LLMError as e:
             failed.append(f"{cid}: {e}")
             report += [f"## {cid} · {c['prompt']}", "", f"FAILED, nothing added: {e}", ""]
@@ -353,7 +368,7 @@ def main() -> None:
     if added:
         bank_index()
     print(f"{added} candidates added to Inboxes; report: {out.relative_to(REPO) if out.is_relative_to(REPO) else out}")
-    failed += drain(grew)
+    failed += drain(grew, "--no-drain" in sys.argv or no_llm)
     if failed:
         raise SystemExit(f"{len(failed)} categories FAILED (rerun to retry):\n" + "\n".join(failed))
 

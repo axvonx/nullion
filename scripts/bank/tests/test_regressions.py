@@ -90,7 +90,9 @@ class Sandbox:
                         mock.patch.object(PV, "MINED", self.root / "mined"), mock.patch.object(PV, "MEASURE", self.root / "measure"),
                         mock.patch.object(PV, "DISCOVERY", self.root / "discovery"),
                         mock.patch.object(PV, "CALIBRATION", self.root / "calibration"),
-                        mock.patch.object(TR, "wiki_lookup", lambda names: [])]  # no Wikipedia index in tests
+                        mock.patch.object(TR, "wiki_lookup", lambda names: []),  # no Wikipedia index in tests
+                        # rejected lines go to the sandbox, not the repo's design/inbox-rejected (a test wrote there)
+                        mock.patch.object(TR, "REJECTED", self.root / "design" / "inbox-rejected")]
 
     def __enter__(self):
         for p in self.patches:
@@ -2268,7 +2270,7 @@ class InboxProvenance(unittest.TestCase):
         GS = load("gap_sweep", "scripts/bank/gap-sweep.py")
         seen = {}
         fake = mock.Mock()
-        fake.triage.side_effect = lambda *a, **k: (seen.update(k), ([], 0, 0, 0))[1]
+        fake.triage.side_effect = lambda *a, **k: (seen.update(k), MS.Triaged([], 0, 0, 0))[1]
         with Sandbox() as sb, mock.patch.object(GS, "CAL", sb.root / "cal"), \
                 mock.patch.object(GS.P, "load_module", lambda name, path: fake):
             (sb.root / "cal" / "w").mkdir(parents=True)
@@ -3168,7 +3170,7 @@ class TriageSecondJudge(unittest.TestCase):
             got = TR.triage("thing", False)
             text = sb.bank.read_text()
             d = json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
-        self.assertIn("Opus decided 2 of 3 unsure", got)
+        self.assertIn("Opus answered 2 of 3 unsure", got)
         second = [p for m, p in calls if "You are the second judge" in p]
         self.assertEqual([m for m, p in calls if "You are the second judge" in p], ["opus"])
         self.assertIn("lookup: a Wikipedia article 'Zeta' exists", second[0])
@@ -3204,10 +3206,70 @@ class TriageSettledNotReasked(unittest.TestCase):
             TR.triage("thing", False)  # nothing new: not asked
             self.assertEqual(asked, [])
             d = json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
-            self.assertEqual(d["Zeta"][-1]["outcome"], "left: unsure (both judges; not asked again until it has new evidence)")
+            self.assertEqual(d["Zeta"][-1]["outcome"], "left: both judges saw it (unsure); not asked again until it has new evidence")
             f.write_text(json.dumps({"Zeta": EV + [{"source": "https://e.org/new", "via": "test", "when": "2026-12-14"}]}))
             TR.triage("thing", False)  # a new record: both judges again
             self.assertEqual(asked, [("sonnet", "Zeta"), ("opus", "Zeta")])
+
+
+class SettledReopensOnASweepsFind(unittest.TestCase):
+    """Review of f64a9609 (2026-12-14): a settled line woke only on new evidence, but misses.triage dropped any guess
+    already in the Inbox without recording the find, so no sweep could wake it. The find now joins the line's
+    records, triage() reports it as regained, and the next inbox-triage asks both judges again."""
+
+    def test_a_refound_inbox_name_gains_its_record_and_is_asked_again(self):
+        asked = []
+
+        def fake_call(model, prompt, check, **kw):
+            lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M)
+            asked.extend((model, name) for _, name in lines)
+            return check({"verdicts": [{"n": int(n), "v": "unsure", "why": "w"} for n, _ in lines]})
+        new = [{"source": "https://e.org/list", "via": "a sweep", "when": "2026-12-14"}]
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call), \
+                mock.patch.object(P, "run_stages", lambda *a, **k: None):
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps({"Zeta": EV}))
+            TR.triage("thing", False)
+            asked.clear()
+            t = MS.triage("thing", "Name a test thing", [("zeta", 1)], False, sb.root / "log", evidence={"zeta": new})
+            self.assertEqual((t.added, t.regained), (0, ["Zeta"]))
+            self.assertEqual(json.loads(f.read_text())["Zeta"], EV + new)
+            again = MS.triage("thing", "Name a test thing", [("zeta", 1)], False, sb.root / "log", evidence={"zeta": new})
+            self.assertEqual(again.regained, [])  # the same record twice is no new evidence
+            TR.triage("thing", False)
+        self.assertEqual(asked, [("sonnet", "Zeta"), ("opus", "Zeta")])
+
+
+class SettledCoversEveryLeftOutcome(unittest.TestCase):
+    """Review of f64a9609: only an Opus "unsure" was settled, so an Opus accept the precision guard flagged went back to
+    both judges on every drain. Any line Opus saw that stayed in the Inbox is settled until new evidence."""
+
+    def test_a_flagged_opus_accept_is_not_reasked(self):
+        asked = []
+
+        def fake_call(model, prompt, check, **kw):
+            if "Lines:\n" in prompt:
+                lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M)
+                asked.extend((model, name) for _, name in lines)
+                v = "unsure" if "You sort answers" in prompt else "accept"
+                return check({"verdicts": [{"n": int(n), "v": v, "why": "w"} for n, _ in lines]})
+            return check({"Zeta": {"member": False, "tier_ok": True, "why": "flagged"}})
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call), \
+                mock.patch.object(P, "run_stages", lambda *a, **k: None):
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps({"Zeta": EV}))
+            TR.triage("thing", False)
+            self.assertEqual(asked, [("sonnet", "Zeta"), ("opus", "Zeta")])
+            asked.clear()
+            TR.triage("thing", False)
+            d = json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
+        self.assertEqual(asked, [])
+        self.assertEqual(d["Zeta"][0]["outcome"], "left: the precision guard flagged it (flagged)")
+        self.assertEqual(d["Zeta"][1]["outcome"], "left: both judges saw it (accept); not asked again until it has new evidence")
 
 
 class SweepsDrain(unittest.TestCase):
@@ -3220,7 +3282,7 @@ class SweepsDrain(unittest.TestCase):
         drained = []
 
         def fake_triage(cid, prompt, guesses, no_llm, log, *a, **k):
-            return ([f"- {g}" for g, _ in guesses], 1 if cid == "thing" else 0, 0, 0)
+            return MS.Triaged([f"- {g}" for g, _ in guesses], 1 if cid == "thing" else 0, 0, 0)
         with tempfile.TemporaryDirectory() as t:
             src = pathlib.Path(t) / "paste.md"
             src.write_text(self.PASTE)
@@ -3239,6 +3301,24 @@ class SweepsDrain(unittest.TestCase):
 
     def test_no_drain_skips_it(self):
         self.assertEqual(self.run_main(["--no-drain"]), [])
+
+    def test_a_failed_drain_ends_the_run_non_zero(self):
+        fake_it = mock.MagicMock()
+        fake_it.triage.side_effect = RuntimeError("judge broke")
+        with mock.patch.object(MS.importlib.util, "module_from_spec", lambda spec: fake_it), \
+                mock.patch.object(MS.importlib.util, "spec_from_file_location", lambda *a: mock.MagicMock()), \
+                mock.patch("builtins.print"):
+            fails = MS.drain(["thing"], False)
+        self.assertEqual(fails, ["thing: inbox-triage FAILED: RuntimeError: judge broke"])
+
+    def test_a_missing_wikipedia_index_stops_before_any_category(self):
+        fake_it = mock.MagicMock()
+        fake_it.WL.db.side_effect = SystemExit("no index")
+        with mock.patch.object(MS.importlib.util, "module_from_spec", lambda spec: fake_it), \
+                mock.patch.object(MS.importlib.util, "spec_from_file_location", lambda *a: mock.MagicMock()), \
+                mock.patch("builtins.print"), self.assertRaises(SystemExit):
+            MS.drain(["thing", "other"], False)
+        fake_it.triage.assert_not_called()
 
 
 class TriagePrecisionPerLine(unittest.TestCase):

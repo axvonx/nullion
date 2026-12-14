@@ -119,7 +119,19 @@ Most of these lines are real items from exhaustive lists, so the open question i
 
 The doc also lists two cleanups a script could do once you say so: the 14 clashing lines, and the chess-engine version strings.
 
+**2026-12-14 (GitHub #2, #3):** inbox-triage now sends Sonnet's unsure lines to Opus with a Wikipedia lookup, and a
+failed precision sample reviews every line instead of failing the run; sweeps run it on what they add. That covers the
+first two groups above. Nothing has run it yet over the approved bank: that run is the next pipeline step once the bank
+is free, and the rulings above still decide the lines Opus is unsure of.
+
 ## 0. Open decisions from the bank work
+
+- **How a scope's promised source kinds are enforced (2026-12-14, GitHub #8 fix 3): built, reviewed, parked on
+  branch `fix/source-kinds`.** Reading "documented in papers or press" out of scope prose missed about 35 scopes and
+  matched "paper tape"; and since a plan declared which of its sources is press, labelling a Wikipedia category as
+  press passed. Recommended instead: each scope card states its source kinds in one explicit line, a source's kind
+  comes from its type (no plan type is press, papers or datasheets yet), and the check reports the gaps rather than
+  blocking the plan stage until a press or paper source type exists.
 
 - **Aliases for confirmed lines (2026-12-14): add the ones you agree with by hand.** The alias pass over the approved
   categories proposed 66 aliases for confirmed lines; scripts may only propose there. The game's matcher and the

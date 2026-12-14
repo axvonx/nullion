@@ -173,7 +173,7 @@ def reference(cid: str, prompt: str, accepts: str, no_llm: bool) -> list[str] | 
     return kept
 
 
-def check(cid: str, no_llm: bool) -> tuple[str, float | None, int, int]:
+def check(cid: str, no_llm: bool) -> tuple[str, float | None, int, int, int]:
     """(id, recall or None without a reference, covered, real). Without the LLM, recall is the raw share of the
     reference (noisy: references hold concepts, tools and companies too); with it, the missing members are judged
     (misses.triage: the real ones go to the Inbox) and recall is covered / (covered + real missing)."""
@@ -211,8 +211,9 @@ def check(cid: str, no_llm: bool) -> tuple[str, float | None, int, int]:
         real = len(pages)
         line = f"{len(covered)} of {len(pages)} reference articles covered (raw, unjudged: {share:.0%})"
     else:
-        judged, added, aliased, _ = misses.triage(cid, prompt, [(bare(p), 0) for p in missing], False, OUT / f"{cid}.llm.log",
-                                               evidence=found)
+        t = misses.triage(cid, prompt, [(bare(p), 0) for p in missing], False, OUT / f"{cid}.llm.log", evidence=found)
+        judged, added, aliased, _ = t
+        regained = len(t.regained)
         real = len(covered) + aliased + added
         share = (len(covered) + aliased) / real if real else 0.0
         line = (f"{len(covered) + aliased} of {real} real reference members covered ({share:.0%}); "
@@ -225,7 +226,8 @@ def check(cid: str, no_llm: bool) -> tuple[str, float | None, int, int]:
         [f"# nullion missed guesses (recall reference for {cid})", "", f"## {cid} · {prompt}",
          *[f"- {bare(p)} · ×0" for p in missing], ""]))
     misses.sidecar(MISSES / f"recall-{cid}.md").write_text(json.dumps({cid: found}, indent=1, ensure_ascii=False) + "\n")
-    return cid, share, len(covered), real, (0 if no_llm else added)
+    # The last value: Inbox lines added or given new evidence, so main drains this category (GitHub #3).
+    return cid, share, len(covered), real, (0 if no_llm else added + regained)
 
 
 def main() -> None:
@@ -251,7 +253,7 @@ def main() -> None:
             low.append(f"{cid} {share:.0%}")
     if not no_llm:
         misses.bank_index()
-    drained = misses.drain(grew)
+    drained = misses.drain(grew, no_llm or "--no-drain" in sys.argv)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "summary.md").write_text("\n".join(["# Recall summary (this run)", "", "| category | recall | covered | reference |",
                                                "|---|---|---|---|", *rows, ""]))
