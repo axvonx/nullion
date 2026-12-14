@@ -203,6 +203,13 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/software-easter-egg.md: 6.
 - Left for you in the Inbox: 83 (82 unsure, 1 titles to name, 0 clash with a tiered name).
 
+### 2026-12-14 05:07 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (33): Doom id Software developer room, Warcraft III hidden jokes, Mortal Kombat Toasty, Doom II Icon of Sin John Romero head, Photoshop hidden splash screens, Word 97 Pinball, Excel 95 Hall of Tortured Souls, Excel 2000 Spy Hunter, Mac Finder's hidden Macintosh Classic Easter eggs, Android Lollipop Flappy Bird, Windows 3.1 developer credits, Windows 95 rolling credits, Android Ice Cream Sandwich Nyandroid, Windows 98 hidden developer credits, Android Jelly Bean Beans, Android Marshmallow Mallow Land, aptitude moo, Python import this, Python import antigravity, Redis LOLWUT, Python from __future__ import braces, Python barry_as_FLUFL, Python import __hello__, Emacs M-x butterfly, Emacs M-x psychoanalyze-pinhead, Vim :help 42, Vim :help holy-grail, Google recursion, Google Atari Breakout, Google Thanos snap, Google askew, Google anagram, Firefox about:robots.
+- Folded into an existing answer as an alias (2): Adventure -> Adventure's secret room, flight simulator -> Excel 97 flight simulator.
+- Rejected to design/inbox-rejected/software-easter-egg.md: 1.
+- Left for you in the Inbox: 84 (83 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## software-easter-egg
 _Name a software Easter egg_
 
@@ -241,16 +248,55 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## software-easter-egg
+_Name a software Easter egg_
+
+Works on my machine:
+- [ ] Konami Code
+- [ ] Chrome Dino
+- [ ] Diablo II cow level
+- [ ] Emacs M-x doctor
+- [ ] Diablo II secret cow level
+- [ ] other: 
+
+Bit Flip:
+- [ ] The Book of Mozilla
+- [ ] Android Honeycomb Tron bumblebee
+- [ ] Emacs M-x doctor
+- [ ] Emacs M-x zone
+- [ ] Emacs M-x spook
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 22 |
+| harvest | done | 14 |
+| filter | done | 13 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 33 |
+| aliases | done | 7 |
+| recall | failed | 146 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: gingerbread man (Listed on the Google Easter eggs page but it is too generic a name; it describes an Android version/Gingerbread statue rather than a clearly named egg, so it's a fragment.).
+
 ## Pipeline report
 
-Generated 2026-12-09 16:36 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 5/8 well-known probe answers playable (62%, bar 80% for claude-sonnet-5-5); all depths 14/50 (28%); 2 Inbox-only, 34 added to the Inbox; misses: Emacs M-x dunnet, Emacs M-x zone, Doom id Software developer room, Warcraft III hidden jokes, Mortal Kombat Toasty, Doom 2 s**
+Generated 2026-12-14 05:08 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/software-easter-egg.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
 - Bit Flip / Works on my machine are PRELIMINARY (The Book of Mozilla; Emacs M-x doctor): the owner confirms or swaps them (reasons and contenders in the report)
-- scripts/bank/obvious-draft/software-easter-egg.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
@@ -258,9 +304,11 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 8, pass B kept 12 of 770 harvested lines |
 | obvious coverage | PASS | 10/10 obvious answers accepted |
-| head recall | FAIL | head 5/8 well-known probe answers playable (62%, bar 80% for claude-sonnet-5-5); all depths 14/50 (28%); 2 Inbox-only, 34 added to the Inbox; misses: Emacs M-x dunnet, Emacs M-x zone, Doom id Software developer room, Warcraft III hidden jokes, Mortal Kombat Toasty, Doom 2 secret level Grosse, Doom II Wolfenstein secret level, Doom II Icon of Sin John Romero head, Photoshop hidden splash screens, Word 97 Pinball, Excel 95 Hall of Tortured Souls, Excel 2000 Spy Hunter ... (design/recall/software-easter-egg-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | WARN | 19 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | internet-meme: 2/19 (11%) already score there, e.g. diablo ii cow level, do a barrel roll |
+| head recall | PASS | head 7/8 well-known probe answers playable (88%, bar 80% for claude-sonnet-5-5); all depths 47/53 (89%); 6 Inbox-only, 0 added to the Inbox; misses: Doom 2 secret level Grosse, Doom II Wolfenstein secret level, Android 11 Cat Controls, Emacs M-x dunnet, Emacs M-x zone, Edge Surf game (design/recall/software-easter-egg-probe.md) |
+| link coverage | WARN | 4/52 answers have an article (0 found now) (8%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 18/20 with acceptable tier |
+| answer count | PASS | 52 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
 
 ### Tiers
@@ -269,15 +317,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 3 | 3 |
 | Works on my machine | 1 | 0 |
-| Null pointer exception | 9 | 9 |
-| Memory leak | 1 | 1 |
-| Race condition | 3 | 3 |
-| Heisenbug | 1 | 1 |
+| Null pointer exception | 12 | 12 |
+| Memory leak | 11 | 11 |
+| Race condition | 19 | 19 |
+| Heisenbug | 5 | 5 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 120.
+Inbox (never accepted in play): 84.
 
-Source gaps (report only, adopting a source is the owner's call): 40 listed answers the bank lacks; 7 proposed sources exist (design/source-audit/software-easter-egg.md).
+Source gaps (report only, adopting a source is the owner's call): 7 listed answers the bank lacks; 7 proposed sources exist (design/source-audit/software-easter-egg.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -326,9 +374,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 11 |
 | merge | done | 33 |
-| aliases | done | 7 |
-| recall | failed | 146 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 22 |
+| recall | done | 10 |
+| links | done | 0 |
+| precision | done | 10 |
+| search | done | 1 |
+| report | running |  |

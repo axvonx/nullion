@@ -10,3 +10,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - SkiFree (suggested: leak) — Openly bundled game, not an egg itself
 - Work of Art Easter Eggs (suggested: race) — Collection heading, not a specific egg
 - debug room (suggested: heisenbug) — Generic concept, not a specific egg
+
+## 2026-12-14
+
+- Python (suggested: leak) — Bare language name, not a specific named egg.

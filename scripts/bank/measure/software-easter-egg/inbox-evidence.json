@@ -7,7 +7,7 @@
    "when": "2026-12-07"
   }
  ],
- "Adventure": [
+ "Adventure's secret room": [
   {
    "source": "https://en.wikipedia.org/wiki/Easter_egg_(media)",
    "text": "Adventure",
@@ -249,6 +249,20 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-09"
+  }
+ ],
+ "Excel 97 flight simulator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Easter_eggs_in_Microsoft_products",
+   "text": "flight simulator",
+   "via": "authority-finds.py (software-easter-egg.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Easter_egg_(media)",
+   "text": "flight simulator",
+   "via": "authority-finds.py (software-easter-egg.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Fantastic Adventures scandal": [
@@ -620,14 +634,6 @@
    "when": "2026-12-07"
   }
  ],
- "Python": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Easter_egg_(media)",
-   "text": "Python",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Python barry_as_FLUFL": [
   {
    "source": "model memory",
@@ -962,20 +968,6 @@
    "source": "model memory",
    "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
    "when": "2026-12-09"
-  }
- ],
- "flight simulator": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Easter_eggs_in_Microsoft_products",
-   "text": "flight simulator",
-   "via": "authority-finds.py (software-easter-egg.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Easter_egg_(media)",
-   "text": "flight simulator",
-   "via": "authority-finds.py (software-easter-egg.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "gingerbread man": [
