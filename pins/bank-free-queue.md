@@ -45,4 +45,11 @@ modifying the bank. In order:
    with explosive charges, press-only). The card ruling is written (2026-12-11). Through bankedit, at the tier the
    owner picks (`REVIEW.md`, Smaller decisions: Works on my machine or Bit Flip in place of Sega VR) (#8).
 
+10. **`operating-system`: two alias bugs that merge distinct systems** (owner, 2026-12-14: "(3) yes"; #10). Line
+   `Haiku | beos` makes BeOS an alias of Haiku, so "BeeOS" is corrected to Haiku; BeOS gets its own line or joins
+   `BeOS R5`, not Haiku. Line `BRLix | Famelix | Famelix GNU/Linux | Serbian GNU/Linux` folds other distros into
+   BRLix, so "Debian GNU/Linux" is corrected to BRLix (2 edits from "Serbian GNU/Linux"). Check each alias against
+   its source before splitting (whether Famelix and Serbian GNU/Linux are distinct was not checked). Then rerun
+   `npm run bank:near`.
+
 `proof-system` needs no item: its reword is `REVIEW-prompts.md` item 5, waiting for the owner's tick.
