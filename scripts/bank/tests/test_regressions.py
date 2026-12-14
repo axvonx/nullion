@@ -2725,7 +2725,7 @@ class OneBankReader(unittest.TestCase):
         # Review of R5: Bank raises on a file the old lenient parser read anyway; alias-pass and discover-authorities
         # caught only LLM, OS and value errors, so one bad file ended the whole batch (and its summary).
         AP = load("alias_pass_r5", "scripts/bank/alias-pass.py")
-        ok = {"cid": "b", "applied": 0, "proposed": 0, "dropped": 0}
+        ok = {"cid": "b", "applied": 0, "proposed": 0, "refused": 0, "dropped": 0}
 
         def fake(c, *a):
             if c == "a":
@@ -3367,3 +3367,88 @@ class AlignFormJudge(unittest.TestCase):
 
     def test_none_means_no_form(self):
         self.assertEqual(self.run_forms({"BC1 SRGB": None}), {})
+
+
+class AliasPassApproved(unittest.TestCase):
+    """2026-12-14: in an approved category the alias pass only proposed, so 3,632 proposals for (auto) lines never
+    reached the bank (ReDoS for web-attack's Regular expression denial of service), and a line inbox-triage promoted
+    got none from the aliases stage it reruns. Now an approved category's (auto) lines take what the matcher leaves
+    free and the Sonnet guard says yes to; confirmed lines still only get proposals."""
+
+    PROPOSED = {"Swift": ["Swift-X"], "Plain": ["Plain-Q"], "Echo-ish": ["Echoish Taken"], "Alpha": ["Alpha-Z"]}
+
+    def fake_sf(self, verdicts: dict, now: dict | None = None, after: dict | None = None):
+        """short-forms.py's matcher and guard, stubbed: `now` answers the first matcher call, `after` the verify."""
+        calls = {"match": 0}
+
+        class SF:
+            @staticmethod
+            def match(probes):
+                calls["match"] += 1
+                (cid, gs), = probes.items()
+                table = (now or {}) if calls["match"] == 1 else (after or {})
+                return {cid: {g: table.get(g, "rejected") for g in gs}}
+
+            @staticmethod
+            def guard(cid, prompt, rows, bank, links, common, log, template, label):
+                assert label == "other name" and "OTHER NAME" in template
+                return {f"{r['name']}\t{r['alias']}": verdicts[r["alias"]] for r in rows}
+
+            links_of = staticmethod(lambda cid: {})
+            lowercase_words = staticmethod(lambda: set())
+            sibling_probes = staticmethod(lambda bank, aliases: {})
+        return SF
+
+    def alias_pass(self, sb, sf, bare=False):
+        AP = load("alias_pass_approved", "scripts/bank/alias-pass.py")
+        with mock.patch.object(AP, "ask", lambda cid, b, chunk, q=None: {"aliases": {
+                e["name"]: self.PROPOSED[e["name"]] for e in chunk if e["name"] in self.PROPOSED}}), \
+                mock.patch.object(AP, "short_forms", lambda: sf), mock.patch.object(AP, "OUT", sb.root / "aliases"):
+            got = AP.run(sb.cid, False, set(), bare)
+        return got, sb.bank.read_text(), (sb.root / "aliases" / f"{sb.cid}.md").read_text()
+
+    def test_an_approved_auto_line_gets_what_the_guard_says_yes_to(self):
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "invented"]},
+                              now={"Echoish Taken": "accepted:Alpha"},
+                              after={"Swift-X": "accepted:Swift"})
+            got, text, report = self.alias_pass(sb, sf)
+        self.assertIn("- Swift | Swift-X (auto)\n", text)
+        self.assertIn("- Plain (auto)\n", text)  # the guard's no
+        self.assertIn("- Echo-ish (auto)\n", text)  # the matcher gives it to another answer
+        self.assertIn("- Alpha | alpha-alias\n", text)  # a confirmed line: proposal only
+        self.assertEqual((got["applied"], got["refused"], got["proposed"]), (1, 1, 1))
+        self.assertIn("Plain | Plain-Q: invented", report)
+        self.assertIn("Alpha: + Alpha-Z (confirmed line)", report)
+        self.assertIn("gives it to another answer today (accepted:Alpha)", report)
+
+    def test_a_promoted_line_gets_aliases_from_the_names_stage(self):
+        # inbox-triage reruns the pipeline's aliases stage (alias-pass --bare-only) after promoting: an approved
+        # category's newly promoted (auto) line, which has no alias yet, must come out with one.
+        self.assertIn("aliases", TR.NAME_STAGES)
+        self.assertIn('"bank/alias-pass.py", run.cid, "--bare-only"', (ROOT / "scripts/bank/pipeline.py").read_text())
+        with Sandbox() as sb:
+            BE.write(sb.bank, sb.bank.read_text(), sb.bank.read_text().replace("- Zeta (suggested: race)\n", "")
+                     .replace("## Bit Flip", "- Zeta (auto)\n\n## Bit Flip"), index=False)
+            self.PROPOSED = {"Zeta": ["Zeta-Q"]}
+            sf = self.fake_sf({"Zeta-Q": ["yes", "real"]}, after={"Zeta-Q": "accepted:Zeta"})
+            _, text, _ = self.alias_pass(sb, sf, bare=True)
+        self.assertIn("- Zeta | Zeta-Q (auto)", text)
+
+    def test_an_alias_the_matcher_does_not_resolve_after_the_write_fails_the_run(self):
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "x"], "Echoish Taken": ["no", "x"]}, after={"Swift-X": "accepted:Plain"})
+            with self.assertRaisesRegex(ValueError, "Swift-X -> accepted:Plain, meant Swift"):
+                self.alias_pass(sb, sf)
+
+    def test_a_draft_still_applies_without_the_guard(self):
+        with Sandbox() as sb:
+            sb.bank.write_text(sb.bank.read_text().replace("status: approved", "status: draft"))
+
+            class NoSF:
+                def __getattr__(self, k):
+                    raise AssertionError(f"a draft must not reach short-forms.{k}")
+            got, text, _ = self.alias_pass(sb, NoSF())
+        self.assertIn("- Swift | Swift-X (auto)", text)
+        self.assertEqual(got["refused"], 0)
+

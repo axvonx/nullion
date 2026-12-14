@@ -2,7 +2,7 @@
 """Alias pass: ask Haiku for the other names players type for answers already in a category, then filter the
 proposals mechanically. Entries that name the same thing (DXT5 / BC3) are samename.py's job, not this pass's. Stdlib + the lean Claude CLI (llm.py).
 
-Usage: python3 -I scripts/bank/alias-pass.py <id>... | --drafts | --all [--dry-run] [--bare-only] [--with-search] [--jobs J]
+Usage: python3 -I scripts/bank/alias-pass.py <id>... | --drafts | --approved | --all [--dry-run] [--bare-only] [--with-search] [--jobs J]
 
 --bare-only asks only about entries with no aliases yet (the pipeline's aliases stage: the filter already gave the rest
 theirs). --with-search also writes bank/search/<id>.json queries for answers that have none, in the same calls
@@ -17,8 +17,13 @@ an acronym's expansion or an expansion's acronym. Every proposal is then checked
     proposed the same alias (an ambiguous alias would make a guess score as the wrong answer);
   - dropped when it contains another entry's name as whole words ("S3TC DXT5" on BC3 while DXT5 is its own entry);
   - dropped when it is shorter than 3 characters normalized, or a single common English word (/usr/share/dict/words).
-What survives is applied directly to an `(auto)` line in a draft category (owner decision, 2026-11-29). A confirmed
-line, or any line of an approved category, only gets a proposal in the report: scripts never edit confirmed lines.
+What survives is applied directly to an `(auto)` line in a draft category (owner decision, 2026-11-29). In an approved
+category (owner, 2026-12-14: "your recommendations for all") an `(auto)` line's survivors go on, as short-forms.py's
+do: the game's matcher (dropped when it already accepts the alias or gives it to another answer), then a Sonnet guard
+with evidence (what the name is on English Wikipedia against the answer's own article: Haiku invents names, RGBE9995),
+then the write, then the matcher on the bank as written (each alias resolves to its answer, and no other answer's own
+words move to it), or the run fails. So a line inbox-triage promotes gets its aliases from the aliases stage it reruns.
+A confirmed line only gets a proposal in the report: scripts never edit confirmed lines.
 Each call sees only its chunk of entries; collisions with the rest of the category are caught by the checks above.
 
 Reports: design/aliases/<id>.md per category (applied, proposed, dropped with the reason) and
@@ -127,6 +132,71 @@ def embedded(alias: str, name: str, owner_of: dict[str, str]) -> str | None:
     return None
 
 
+ALIAS_GUARD = """A computing trivia game's prompt is "{prompt}". Each line below proposes an OTHER NAME as an extra
+accepted name for one answer: a player who types it would score that answer. Answer "yes" only if working programmers
+and enthusiasts really use this name, typed for this prompt, for exactly that answer and no other answer or well-known
+thing. Evidence per line: what the name is on English Wikipedia, the answer's own article, whether it is a common
+English word, other answers in the category that share a word with it.
+- yes: "ReDoS" for Regular expression denial of service (Wikipedia: ReDoS redirects to that answer's article).
+- no: a name you cannot confirm is in real use (an invented initialism), a broader, narrower or sibling thing, a
+  version or variant, a person or company behind several things, or a name a player would mean as something else;
+  when unsure, no.
+Reply with ONLY a JSON object mapping each line's id to [verdict, reason]: verdict "yes" or "no", reason under 15 words.
+{items}"""
+
+
+def short_forms():
+    """short-forms.py (the matcher, the Sonnet guard, sibling probes), loaded on first use: it loads this file too."""
+    spec = importlib.util.spec_from_file_location("short_forms", HERE / "short-forms.py")
+    mod = importlib.util.module_from_spec(spec)  # pyright: ignore[reportArgumentType]
+    spec.loader.exec_module(mod)  # pyright: ignore[reportOptionalMemberAccess]
+    return mod
+
+
+def guarded(cid: str, prompt: str, path: pathlib.Path, rows: list[dict], dropped: list[str],
+            refused: list[str]) -> list[dict]:
+    """An approved category's (auto)-line proposals ({name, alias}) that the matcher leaves free and the guard says
+    yes to. Drops go to `dropped`, the guard's no to `refused`, each with its reason."""
+    SF = short_forms()
+    now = SF.match({cid: [r["alias"] for r in rows]})[cid]
+    free = []
+    for r in rows:
+        v = now[r["alias"]]
+        if v == "rejected" or v == f"corrected:{r['name']}":
+            free.append(r)
+        elif v == f"accepted:{r['name']}":
+            dropped.append(f"{r['name']} | {r['alias']}: the matcher already accepts it")
+        else:
+            dropped.append(f"{r['name']} | {r['alias']}: the matcher gives it to another answer today ({v})")
+    if not free:
+        return []
+    log = REPO / "scripts" / "bank" / "runs" / cid / "logs" / "aliases.log"
+    verdicts = SF.guard(cid, prompt, free, BE.Bank(path), SF.links_of(cid), SF.lowercase_words(), log,
+                        template=ALIAS_GUARD, label="other name")
+    yes = []
+    for r in free:
+        verdict, why = verdicts[f"{r['name']}\t{r['alias']}"]
+        if verdict == "yes":
+            yes.append(r)
+        else:
+            refused.append(f"{r['name']} | {r['alias']}: {why}")
+    return yes
+
+
+def verify(cid: str, applied: list[tuple[str, str]], before: dict[str, str], sib: dict[str, set[str]]) -> None:
+    """The matcher on the bank as written: each applied alias resolves to its answer, and no other answer's own words
+    (sibling probes, resolved in `before`) now go to an answer that just got one."""
+    SF = short_forms()
+    got = SF.match({cid: sorted({a for _, a in applied} | set(sib))})[cid]
+    wrong = [f"{a} -> {got[a]}, meant {n}" for n, a in applied if got[a] != f"accepted:{n}"]
+    mine = {f"{k}:{n}" for n, _ in applied for k in ("accepted", "corrected")}
+    stolen = [f"{g!r} (from {', '.join(sorted(sib[g]))}) was {before[g]}, now {got[g]}"
+              for g in sib if got[g] != before[g] and got[g] in mine]
+    if wrong or stolen:
+        raise ValueError(f"{cid}: applied aliases fail the matcher (they are written: drop them with "
+                         f"bankedit.drop_aliases):\n" + "\n".join(wrong + stolen))
+
+
 def plural_of(a: str, keys: set[str]) -> bool:
     return any(a == k + s for k in keys for s in ("s", "es")) or any(k == a + s for k in keys for s in ("s", "es"))
 
@@ -191,29 +261,46 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
                 keep.setdefault(name, []).append(a)
 
     bank = BE.Bank(path)
-    applied, report_only = [], []
+    applied, report_only, refused = [], [], []
+    yes: set[tuple[str, str]] = set()
+    if approved:
+        rows = [{"name": e["name"], "alias": a} for e in es if e["auto"] for a in keep.get(e["name"], [])]
+        yes = {(r["name"], r["alias"]) for r in guarded(cid, b["prompt"], path, rows, dropped, refused)} if rows else set()
+    pairs: list[tuple[str, str]] = []
     for e in es:
         new = keep.get(e["name"])
         if not new:
             continue
-        if e["auto"] and not approved:
-            got = bank.add_aliases(e["name"], new)
+        if e["auto"]:
+            new = [a for a in new if (e["name"], a) in yes] if approved else new
+            got = bank.add_aliases(e["name"], new) if new else []
             if got:
                 applied.append(f"{e['name']}: + {', '.join(got)}")
+                pairs += [(e["name"], a) for a in got]
         else:
-            report_only.append(f"{e['name']}: + {', '.join(new)} ({'approved category' if approved else 'confirmed line'})")
+            report_only.append(f"{e['name']}: + {', '.join(new)} (confirmed line)")
     if applied and not dry:
+        if approved:  # the other answers' own words, resolved before the write, for verify() to compare
+            SF = short_forms()
+            sib = SF.sibling_probes(BE.Bank(path), {n: a for n, a in pairs})
+            before = SF.match({cid: sorted(sib)})[cid] if sib else {}
         BE.write(path, bank.text, bank.render(), index=False)
+        if approved:
+            verify(cid, pairs, before, sib)
 
     md = [f"# Alias pass: {cid} ({b['prompt']})", "",
-          f"Status {b['status']}. Generated by scripts/bank/alias-pass.py (Haiku, then mechanical checks).", ""]
+          f"Status {b['status']}. Generated by scripts/bank/alias-pass.py (Haiku, then mechanical checks"
+          + ("; in an approved category, the matcher and a Sonnet guard" if approved else "") + ").", ""]
     md += ["## Applied to (auto) lines" + (" (dry run: not written)" if dry else ""), "", *([f"- {x}" for x in applied] or ["- none"]), ""]
-    md += ["## Proposed (confirmed lines or an approved category: add by hand if right)", "",
+    if approved:
+        md += ["## Refused by the Sonnet guard", "", *([f"- {x}" for x in refused] or ["- none"]), ""]
+    md += ["## Proposed (confirmed lines: add by hand if right)", "",
            *([f"- {x}" for x in report_only] or ["- none"]), ""]
     md += ["## Dropped by the checks", "", *([f"- {x}" for x in dropped] or ["- none"]), ""]
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{cid}.md").write_text("\n".join(md))
-    return {"cid": cid, "applied": len(applied), "proposed": len(report_only), "dropped": len(dropped)}
+    return {"cid": cid, "applied": len(applied), "proposed": len(report_only), "refused": len(refused),
+            "dropped": len(dropped)}
 
 
 def main() -> int:
@@ -221,14 +308,14 @@ def main() -> int:
     dry = "--dry-run" in argv
     bare = "--bare-only" in argv
     with_search = "--with-search" in argv
-    whole = "--all" in argv or "--drafts" in argv
+    whole = "--all" in argv or "--drafts" in argv or "--approved" in argv
     jobs = int(argv[argv.index("--jobs") + 1]) if "--jobs" in argv else 6
     ids = [a for i, a in enumerate(argv) if not a.startswith("--") and (i == 0 or argv[i - 1] != "--jobs")]
     files = list(BE.bank_files().values())
-    if "--all" in argv or "--drafts" in argv:
+    if whole:
         if ids:
             raise SystemExit(__doc__)
-        want = "draft" if "--drafts" in argv else None
+        want = "draft" if "--drafts" in argv else "approved" if "--approved" in argv else None
         ids = [p.stem for p in files if want is None or pipeline.parse_bank(p)["status"] == want]
     if not ids:
         raise SystemExit(__doc__)
@@ -246,8 +333,8 @@ def main() -> int:
                 failed.append(f"{c}: {e}")
                 print(f"{c}: FAILED: {e}", file=sys.stderr, flush=True)
     rows = sorted((r for r in results if "skipped" not in r), key=lambda r: r["cid"])
-    md = ["# Alias pass summary", "", "| category | applied | proposed | dropped |", "|---|---|---|---|"]
-    md += [f"| [{r['cid']}]({r['cid']}.md) | {r['applied']} | {r['proposed']} | {r['dropped']} |" for r in rows]
+    md = ["# Alias pass summary", "", "| category | applied | proposed | guard refused | dropped |", "|---|---|---|---|---|"]
+    md += [f"| [{r['cid']}]({r['cid']}.md) | {r['applied']} | {r['proposed']} | {r['refused']} | {r['dropped']} |" for r in rows]
     if failed:
         md += ["", "Failed:", *[f"- {x}" for x in failed]]
     if whole:
@@ -256,7 +343,7 @@ def main() -> int:
     if not dry and any(r.get("applied") for r in rows):
         BE.reindex()  # bankedit: its output is the error, not swallowed
     print(f"{len(rows)} categories: {sum(r['applied'] for r in rows)} entries got aliases, "
-          f"{sum(r['proposed'] for r in rows)} proposals"
+          f"{sum(r['proposed'] for r in rows)} proposals, {sum(r['refused'] for r in rows)} refused by the guard"
           + (f"; FAILED {len(failed)}: {failed}" if failed else ""))
     return 1 if failed else 0
 

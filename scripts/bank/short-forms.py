@@ -282,7 +282,9 @@ def wiki(alias: str) -> str:
 
 
 def guard(cid: str, prompt: str, rows: list[dict], bank: BE.Bank, links: dict, common: set[str],
-          log: pathlib.Path) -> dict[str, list[str]]:
+          log: pathlib.Path, template: str = GUARD, label: str = "short form") -> dict[str, list[str]]:
+    """Sonnet's yes/no per {name, alias} row, keyed "name\talias". alias-pass.py passes its own template and label
+    (an other name, not a short form) and the same evidence."""
     out: dict[str, list[str]] = {}
     allnames = [e.names for _, e in bank.tiered()]
     for i in range(0, len(rows), GUARD_CHUNK):
@@ -292,8 +294,8 @@ def guard(cid: str, prompt: str, rows: list[dict], bank: BE.Bank, links: dict, c
             toks = {w for w in (misses.norm(t) for t in TOK.findall(r["alias"])) if w} | {misses.norm(r["alias"])}
             share = [ns[0] for ns in allnames if ns[0] != r["name"] and toks & {k for n in ns for k in word_runs(n)}]
             items.append(json.dumps({
-                "id": str(j), "short form": r["alias"], "answer": " | ".join(bank_entry(bank, r["name"]).names),
-                "wikipedia for the short form": wiki(r["alias"]),
+                "id": str(j), label: r["alias"], "answer": " | ".join(bank_entry(bank, r["name"]).names),
+                f"wikipedia for the {label}": wiki(r["alias"]),
                 "answer's article": links.get(r["name"], "none recorded"),
                 "common English word": any(t in common for t in toks),
                 "answers sharing a word": share[:8] or "none"}, ensure_ascii=False))
@@ -306,7 +308,7 @@ def guard(cid: str, prompt: str, rows: list[dict], bank: BE.Bank, links: dict, c
                 if not (isinstance(v, list) and len(v) == 2 and v[0] in ("yes", "no") and isinstance(v[1], str)):
                     raise ValueError(f'{k}: expected ["yes"|"no", reason]')
             return o
-        got = llm.call("sonnet", GUARD.format(prompt=prompt, items="\n".join(items)), counted("sonnet", ok), log=log)
+        got = llm.call("sonnet", template.format(prompt=prompt, items="\n".join(items)), counted("sonnet", ok), log=log)
         for j, r in enumerate(chunk):
             out[f"{r['name']}\t{r['alias']}"] = got[str(j)]
     return out
