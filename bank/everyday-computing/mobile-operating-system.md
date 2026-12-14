@@ -11,13 +11,13 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 
 ## Null pointer exception
 - iPadOS | iPadOS 27 (auto)
-- Windows Mobile | Windows Mobile 2003 | Windows Mobile 5.0 | Windows Mobile 6.0 | Windows Mobile 6.1 | Windows Mobile 6.5 | WinMo | Windows Embedded Handheld (auto)
+- Windows Mobile | Windows Mobile 2003 | Windows Mobile 5.0 | Windows Mobile 6.0 | Windows Mobile 6.1 | Windows Mobile 6.5 | WinMo | Windows Embedded Handheld | Windows Mobile 5 | Windows Mobile 6 (auto)
 - Tizen | Samsung Tizen | Tizen OS (auto)
 - LineageOS | CyanogenMod (auto)
-- Windows Phone | Windows Phone 7 | Windows Phone 8 | Windows Phone 8.1 | Windows Phone 8.x | WP7 (auto)
+- Windows Phone | Windows Phone 7 | Windows Phone 8 | Windows Phone 8.1 | Windows Phone 8.x | WP7 | Windows Phone 7.8 (auto)
 - BlackBerry 10 | BB10 (auto)
 - HarmonyOS | HarmonyOS 5 | Huawei HarmonyOS (auto)
-- Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 | Pocket PC | Pocket PC 2000 | Pocket PC 2002 | Windows Embedded CE (auto)
+- Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 | Pocket PC | Pocket PC 2000 | Pocket PC 2002 | Windows Embedded CE | Windows CE 4.2 | Windows Pocket PC 2000 | Windows Pocket PC 2002 | Windows CE 1.0 | Windows CE 2.0 | Windows CE 3.0 | Windows CE 2.1 | Windows CE 2.11 | Windows CE 2.12 (auto)
 - /e/ | /e/ (operating system) | eelo (auto)
 
 ## Memory leak
@@ -37,7 +37,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Nokia X platform | Nokia X (auto)
 - Nura | Nura (operating system) (auto)
 - Series 40 | S40 | Nokia S40 (auto)
-- Windows RT (auto)
+- Windows RT | Windows RT 8.1 (auto)
 - postmarketOS | pmOS (auto)
 - HarmonyOS NEXT (auto)
 - Series 60 (auto)

@@ -1,0 +1,436 @@
+{
+ "id": "domain-specific-language",
+ "prompt": "Name a domain-specific language",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "XACML",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Access-control policy language"
+  },
+  {
+   "guess": "FXML",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "JavaFX UI markup language"
+  },
+  {
+   "guess": "ShaderLab",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Unity's declarative shader notation, a graphics DSL"
+  },
+  {
+   "guess": "ladder logic",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "PLC programming language for relay-style control"
+  },
+  {
+   "guess": "Kaitai Struct",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Declarative language for describing binary formats"
+  },
+  {
+   "guess": "SMT-LIB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Standard input language for SMT solvers"
+  },
+  {
+   "guess": "CFEngine",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Configuration management policy language"
+  },
+  {
+   "guess": "SATySFi",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Typesetting language, a document markup system"
+  },
+  {
+   "guess": "Logica",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Datalog-style logic query language compiling to SQL"
+  },
+  {
+   "guess": "EdgeQL",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Database query language"
+  },
+  {
+   "guess": "Sequential Function Chart",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "IEC 61131-3 PLC language for control sequences"
+  },
+  {
+   "guess": "TTCN-3",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Standardized language for specifying tests"
+  },
+  {
+   "guess": "GNU Awk",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "AWK implementation, a pattern and text language"
+  },
+  {
+   "guess": "DATATRIEVE",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Database query and report language"
+  },
+  {
+   "guess": "XUpdate",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Update language for XML databases"
+  },
+  {
+   "guess": "Continuous Function Chart",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "PLC graphical control language"
+  },
+  {
+   "guess": "EasyLanguage",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Trading strategy language for charting platforms"
+  },
+  {
+   "guess": "Digital Asset Modeling Language (DAML)",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Language for modelling financial contracts"
+  },
+  {
+   "guess": "DatalogZ",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Datalog variant, a query language"
+  },
+  {
+   "guess": "Business Intelligence Markup Language",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Markup language for BI and data analysis"
+  },
+  {
+   "guess": "page description markup language",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Markup language for describing pages"
+  },
+  {
+   "guess": "Table Producing Language",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Language for producing statistical tables"
+  },
+  {
+   "guess": "SassScript",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Stylesheet scripting language of Sass"
+  },
+  {
+   "guess": "ANSYS Parametric Design Language",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Scripting language for ANSYS finite element modelling"
+  },
+  {
+   "guess": "Eltron Programming Language",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Printer command language for labels"
+  },
+  {
+   "guess": "SPARQL-Generate",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "SPARQL extension for generating RDF, a query language"
+  },
+  {
+   "guess": "CRN++",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Language for chemical reaction networks"
+  },
+  {
+   "guess": "ZetaSQL",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "SQL dialect and query language"
+  },
+  {
+   "guess": "Mosel language",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Optimization modelling language"
+  },
+  {
+   "guess": "Publicodes",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Declarative language for modelling rules and calculations"
+  },
+  {
+   "guess": "linear Datalog",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Datalog fragment, a query language"
+  },
+  {
+   "guess": "guarded Datalog",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Datalog fragment, a query language"
+  },
+  {
+   "guess": "frontier-guarded Datalog",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Datalog fragment, a query language"
+  },
+  {
+   "guess": "Yarn Spinner",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Dialogue scripting language for games"
+  },
+  {
+   "guess": "IDQL",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Identity query language"
+  },
+  {
+   "guess": "Instruction list",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "IEC 61131-3 PLC language"
+  },
+  {
+   "guess": "Grap",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Language for typesetting graphs in troff pic"
+  },
+  {
+   "guess": "Easytrieve Plus",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Report-generation and data-retrieval language"
+  },
+  {
+   "guess": "POV-Ray SDL",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+   "cost": 0,
+   "sibling": "programming-language",
+   "hybrid_why": "Scene description language for ray tracing"
+  }
+ ]
+}

@@ -36,7 +36,8 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - OProfile (auto)
 - function | Function Tracer | Function Tracer Design Introduction
 - function_graph | funcgraph | ftrace function graph tracer | Dynamic ftrace with the function graph tracer | function graph tracer
-- USDT (auto)
+- USDT | User Statically Defined Tracing (auto)
+- magic-trace (auto)
 
 ## Race condition
 - Tracee (auto)
@@ -57,6 +58,9 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - mtrace (auto)
 - Kernel markers (auto)
 - usbmon (auto)
+- heaptrack (auto)
+- Bytehound (auto)
+- Palanteer (auto)
 
 ## Heisenbug
 - biolatpcts (auto)
@@ -228,9 +232,17 @@ id: linux-tracing-tool · domain: os-systems · status: approved
   note: An eBPF/bcc tool that tracks long preemption-off and interrupt-disabled kernel sections.
 - fatrace (auto)
 - rtla hwnoise | hwnoise (auto)
-- System Trace Module (auto)
+- System Trace Module | STM (auto)
 - HiSilicon PCIe Tune and Trace (PTT) | HiSilicon PTT (auto)
 - DProbes | Dynamic Probes (auto)
+- memray (auto)
+- ROCProfiler | rocprof (auto)
+- Vampir (auto)
+- Paraver (auto)
+- Extrae (auto)
+- Scalasca (auto)
+- Score-P (auto)
+- VizTracer (auto)
 
 ## Bit Flip
 - mmiotrace
@@ -254,7 +266,6 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - Hardware Trace Macro | HTM (Hardware Trace Macro) (suggested: heisenbug)
 - ACPICA Trace Facility (suggested: leak)
 - ETMv4 (suggested: race)
-- Scalasca (suggested: race)
 - ftrace histogram triggers | 2. Histogram Trigger Command (suggested: race)
 - CoreSight Embedded Cross Trigger (suggested: heisenbug)
 - CoreSight System Configuration Manager (suggested: heisenbug)

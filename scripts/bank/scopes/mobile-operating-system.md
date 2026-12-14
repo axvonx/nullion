@@ -21,7 +21,7 @@ An operating system made for phones, PDAs or tablets, current or dead, named by 
 - Launchers and custom skins: One UI, MIUI, EMUI, Nova Launcher, Launcher3.
 - Wearable OSes: Wear OS, watchOS, Tizen for watches.
 - TV, car and embedded builds: Android TV, Android Automotive, webOS TV, Tizen TV.
-- Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.
+- Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions. Excluded only if it is a general-purpose desktop/laptop OS; Windows builds made for handhelds, phones, or tablets (Windows CE, Pocket PC, Windows Mobile, Windows Phone, Windows RT) are mobile OSes and count here.
 - Kernels and components: the Linux kernel, XNU, Darwin.
 - App platforms and SDKs: Android SDK, Cocoa Touch, Xamarin.
 
@@ -31,3 +31,6 @@ An operating system made for phones, PDAs or tablets, current or dead, named by 
 - leak: Firefox OS, KaiOS, Bada, MeeGo, HarmonyOS
 - race: EPOC, Maemo, Ubuntu Touch, Plasma Mobile, Newton OS
 - heisenbug: Mer, Series 40, GEOS, Windows CE
+
+## Rulings
+- 2026-12-14 · the Out line on windows-version tests the property, not the label (GitHub #9; was: "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.") · by: align (Sonnet, from the hybrids' rulings) · owner may veto

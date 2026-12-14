@@ -1,0 +1,5618 @@
+{
+ "rows": {
+  "cms": [
+   {
+    "guess": "Lektor",
+    "hot": false,
+    "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+    "votes": [
+     [
+      "widen",
+      "Lektor",
+      "Self-describes as a static CMS with a web admin panel."
+     ],
+     [
+      "widen",
+      "Lektor",
+      "Self-described static content management system with an admin UI."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Lektor"
+   },
+   {
+    "guess": "Publii",
+    "hot": false,
+    "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+    "votes": [
+     [
+      "widen",
+      "Publii",
+      "Markets itself as a desktop CMS for static sites."
+     ],
+     [
+      "widen",
+      "Publii",
+      "Self-describes as a CMS with a GUI editor; players count it."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Publii"
+   },
+   {
+    "guess": "Primo",
+    "hot": false,
+    "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+    "votes": [
+     [
+      "widen",
+      "Primo",
+      "Visual website builder with CMS editing; fair reading includes it."
+     ],
+     [
+      "widen",
+      "Primo",
+      "Visual site builder with CMS editing; fits website builder."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Primo"
+   },
+   {
+    "guess": "Enduro.js",
+    "hot": false,
+    "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+    "votes": [
+     [
+      "subtitle",
+      "no static site generators",
+      "Mainly a static site generator; players can't infer exclusion."
+     ],
+     [
+      "subtitle",
+      "no static site generators",
+      "Generator-framework identity; the exclusion is not inferable from the prompt."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Simplified Saaze",
+    "hot": false,
+    "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+    "votes": [
+     [
+      "subtitle",
+      "no static site generators",
+      "Flat-file static site generator; exclusion must be stated."
+     ],
+     [
+      "subtitle",
+      "no static site generators",
+      "Flat-file static generator; the player cannot infer this exclusion."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Gridea",
+    "hot": false,
+    "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+    "votes": [
+     [
+      "subtitle",
+      "no static site generators",
+      "Static blog generator with a writing client; exclusion must be stated."
+     ],
+     [
+      "widen",
+      "Gridea",
+      "Desktop blog writing and publishing client; fair blog engine or builder."
+     ],
+     [
+      "subtitle",
+      "no static site generators",
+      "Static blog generator client; the SSG split is principled but invisible to players."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "HubPress",
+    "hot": false,
+    "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+    "votes": [
+     [
+      "widen",
+      "HubPress",
+      "Blog engine with a web admin on GitHub Pages; a fair CMS guess."
+     ],
+     [
+      "widen",
+      "HubPress",
+      "Blogging platform with a web editor; a blog engine, not a bare generator."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "HubPress"
+   }
+  ],
+  "documentation-generator": [
+   {
+    "guess": "VuePress",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "VuePress",
+      "Docs-focused site builder, like VitePress."
+     ],
+     [
+      "widen",
+      "VuePress",
+      "Built for documentation, VitePress's predecessor"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "VuePress"
+   },
+   {
+    "guess": "Jupyter Book",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "Jupyter Book",
+      "Sphinx-based builder of documentation and books from notebooks."
+     ],
+     [
+      "widen",
+      "Jupyter Book",
+      "Builds documentation sites from notebooks and Markdown, Sphinx-based"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Jupyter Book"
+   },
+   {
+    "guess": "Codedoc",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "Codedoc",
+      "Named purpose is building technical documentation sites."
+     ],
+     [
+      "widen",
+      "Codedoc",
+      "Documentation site generator by name and purpose"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Codedoc"
+   },
+   {
+    "guess": "Docnado",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "Docnado",
+      "Documentation site builder from Markdown, by name and purpose."
+     ],
+     [
+      "widen",
+      "Docnado",
+      "Documentation site tool, purpose-built for docs"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Docnado"
+   },
+   {
+    "guess": "Docpress",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "Docpress",
+      "Builds documentation sites from Markdown; docs is its purpose."
+     ],
+     [
+      "widen",
+      "Docpress",
+      "Builds documentation sites from Markdown, purpose-built"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Docpress"
+   },
+   {
+    "guess": "GrazeDocs",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "GrazeDocs",
+      "Documentation generator by name and purpose."
+     ],
+     [
+      "widen",
+      "GrazeDocs",
+      "Documentation generator by name and purpose"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "GrazeDocs"
+   },
+   {
+    "guess": "Teedoc",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "Teedoc",
+      "Documentation website generator by stated purpose."
+     ],
+     [
+      "widen",
+      "Teedoc",
+      "Documentation site generator by name and purpose"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Teedoc"
+   },
+   {
+    "guess": "Starlight",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "Starlight",
+      "Astro's documentation site framework; docs is its purpose."
+     ],
+     [
+      "widen",
+      "Starlight",
+      "Astro's documentation site framework"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Starlight"
+   },
+   {
+    "guess": "Rspress",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "Rspress",
+      "Documentation site generator, comparable to VitePress."
+     ],
+     [
+      "widen",
+      "Rspress",
+      "Documentation site generator, like VitePress"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Rspress"
+   },
+   {
+    "guess": "Couscous",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "Couscous",
+      "Builds project documentation sites from Markdown files."
+     ],
+     [
+      "widen",
+      "Couscous",
+      "Generates documentation websites from Markdown files"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Couscous"
+   },
+   {
+    "guess": "MarkBind",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "MarkBind",
+      "Builds software project documentation sites from Markdown."
+     ],
+     [
+      "widen",
+      "MarkBind",
+      "Builds software project documentation sites from Markdown"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "MarkBind"
+   },
+   {
+    "guess": "Orchid",
+    "hot": false,
+    "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+    "votes": [
+     [
+      "widen",
+      "Orchid",
+      "Documentation engine for building project docs sites."
+     ],
+     [
+      "widen",
+      "Orchid",
+      "Kotlin site generator aimed at documentation sites"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Orchid"
+   }
+  ],
+  "domain-specific-language": [
+   {
+    "guess": "XACML",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "XACML",
+      "Named access-control policy language; fits DSL like ALFA, EPAL already in."
+     ],
+     [
+      "widen",
+      "XACML",
+      "Named access-control policy language."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "XACML"
+   },
+   {
+    "guess": "FXML",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "FXML",
+      "UI markup language like XAML, QML, Glade XML already in."
+     ],
+     [
+      "widen",
+      "FXML",
+      "Named XML-based UI markup, like XAML and QML."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "FXML"
+   },
+   {
+    "guess": "ShaderLab",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "ShaderLab",
+      "Unity shader declaration language; shading languages already in."
+     ],
+     [
+      "widen",
+      "ShaderLab",
+      "Named Unity shader language, like HLSL and GLSL."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "ShaderLab"
+   },
+   {
+    "guess": "ladder logic",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "IEC 61131-3",
+      "PLC graphical language defined by IEC 61131-3 standard."
+     ],
+     [
+      "widen",
+      "Ladder Diagram",
+      "Named PLC language, like Structured Text."
+     ],
+     [
+      "widen",
+      "Ladder Diagram",
+      "Best-known PLC language; siblings Structured Text and FBD are listed."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Ladder Diagram"
+   },
+   {
+    "guess": "Kaitai Struct",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Kaitai Struct",
+      "Binary format description language like Binary Format Description language, DFDL."
+     ],
+     [
+      "widen",
+      "Kaitai Struct",
+      "Named binary-format description language."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Kaitai Struct"
+   },
+   {
+    "guess": "SMT-LIB",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "SMT-LIB",
+      "Domain-specific solver input language like MiniZinc, PDDL."
+     ],
+     [
+      "widen",
+      "SMT-LIB",
+      "Named standard language for SMT solvers."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "SMT-LIB"
+   },
+   {
+    "guess": "CFEngine",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "CFEngine",
+      "Configuration language like Puppet, Pan already in."
+     ],
+     [
+      "widen",
+      "CFEngine",
+      "Named configuration-management policy language, like Puppet."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "CFEngine"
+   },
+   {
+    "guess": "SATySFi",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "SATySFi",
+      "Typesetting language like LaTeX, Typst, TeX already in."
+     ],
+     [
+      "widen",
+      "SATySFi",
+      "Named typesetting language, like LaTeX and Typst."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "SATySFi"
+   },
+   {
+    "guess": "Logica",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Logica",
+      "Datalog-style logic query language like Datalog, Soufflé."
+     ],
+     [
+      "widen",
+      "Logica",
+      "Named Datalog-style query language compiling to SQL."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Logica"
+   },
+   {
+    "guess": "EdgeQL",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "EdgeQL",
+      "Query language like Cypher, GraphQL, SQL."
+     ],
+     [
+      "widen",
+      "EdgeQL",
+      "Named query language, like SQL and Cypher."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "EdgeQL"
+   },
+   {
+    "guess": "Sequential Function Chart",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "IEC 61131-3",
+      "One of the IEC 61131-3 PLC languages."
+     ],
+     [
+      "widen",
+      "Sequential Function Chart",
+      "Named IEC 61131-3 PLC notation, like Structured Text."
+     ],
+     [
+      "widen",
+      "Sequential Function Chart",
+      "Named IEC 61131-3 PLC notation, like listed Function Block Diagram."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Sequential Function Chart"
+   },
+   {
+    "guess": "TTCN-3",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "TTCN",
+      "Version of Testing and Test Control Notation."
+     ],
+     [
+      "alias",
+      "TTCN",
+      "TTCN-3 is the current version of TTCN."
+     ]
+    ],
+    "outcome": "alias of TTCN"
+   },
+   {
+    "guess": "GNU Awk",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "AWK",
+      "gawk is already an alias of AWK."
+     ],
+     [
+      "alias",
+      "AWK",
+      "gawk is already an AWK alias."
+     ]
+    ],
+    "outcome": "alias of AWK"
+   },
+   {
+    "guess": "DATATRIEVE",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "DATATRIEVE",
+      "DEC query and report language like Easytrieve, FOCUS."
+     ],
+     [
+      "widen",
+      "DATATRIEVE",
+      "Named query and reporting language."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "DATATRIEVE"
+   },
+   {
+    "guess": "XUpdate",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "XUpdate",
+      "XML update language like XQuery, XSLT already in."
+     ],
+     [
+      "widen",
+      "XUpdate",
+      "Named XML update language, like XQuery and XSLT."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "XUpdate"
+   },
+   {
+    "guess": "Continuous Function Chart",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Continuous Function Chart",
+      "Graphical process-control notation like Function Block Diagram."
+     ],
+     [
+      "widen",
+      "Continuous Function Chart",
+      "Named IEC 61131-3 PLC notation, like Structured Text."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Continuous Function Chart"
+   },
+   {
+    "guess": "EasyLanguage",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "EasyLanguage",
+      "Trading strategy language; domain-specific like MetaTrader-style notations."
+     ],
+     [
+      "widen",
+      "EasyLanguage",
+      "Named TradeStation language for trading strategies."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "EasyLanguage"
+   },
+   {
+    "guess": "Digital Asset Modeling Language (DAML)",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Digital Asset Modeling Language",
+      "Smart contract DSL like Solidity, Vyper already in."
+     ],
+     [
+      "widen",
+      "Daml",
+      "Named smart-contract DSL for contract modelling."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Digital Asset Modeling Language"
+   },
+   {
+    "guess": "DatalogZ",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "Datalog",
+      "Datalog variant, same notation family."
+     ],
+     [
+      "alias",
+      "Datalog",
+      "An extension of Datalog."
+     ]
+    ],
+    "outcome": "alias of Datalog"
+   },
+   {
+    "guess": "Business Intelligence Markup Language",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Business Intelligence Markup Language",
+      "Markup DSL like other XML-based domain languages."
+     ],
+     [
+      "widen",
+      "Business Intelligence Markup Language",
+      "Named Biml DSL for BI and ETL."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Business Intelligence Markup Language"
+   },
+   {
+    "guess": "page description markup language",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "redirect",
+      "other",
+      "Generic category phrase, not a specific language."
+     ],
+     [
+      "redirect",
+      "family",
+      "Generic category of languages, not one named language."
+     ]
+    ],
+    "outcome": "redirect (other)"
+   },
+   {
+    "guess": "Table Producing Language",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Table Producing Language",
+      "Report/table DSL like SQR, Easytrieve."
+     ],
+     [
+      "widen",
+      "Table Producing Language",
+      "Named SAS-adjacent table-reporting language, domain-specific."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Table Producing Language"
+   },
+   {
+    "guess": "SassScript",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "Less",
+      "Sass is a CSS-extension sibling; closest is CSS."
+     ],
+     [
+      "widen",
+      "SassScript",
+      "Named stylesheet scripting language, like Less."
+     ],
+     [
+      "widen",
+      "Sass",
+      "Stylesheet DSL sibling of Less and Stylus, both already listed."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Sass"
+   },
+   {
+    "guess": "ANSYS Parametric Design Language",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "ANSYS Parametric Design Language",
+      "Simulation scripting DSL like Abaqus, NASTRAN."
+     ],
+     [
+      "widen",
+      "ANSYS Parametric Design Language",
+      "Named scripting language for ANSYS finite-element modelling."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "ANSYS Parametric Design Language"
+   },
+   {
+    "guess": "Eltron Programming Language",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Eltron Programming Language",
+      "Printer language like ZPL, Printer Command Language."
+     ],
+     [
+      "widen",
+      "Eltron Programming Language",
+      "Named printer language, like ZPL and ESC/P."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Eltron Programming Language"
+   },
+   {
+    "guess": "SPARQL-Generate",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "SPARQL",
+      "Extension of SPARQL."
+     ],
+     [
+      "alias",
+      "SPARQL",
+      "An extension of SPARQL."
+     ]
+    ],
+    "outcome": "alias of SPARQL"
+   },
+   {
+    "guess": "CRN++",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "CRN++",
+      "Chemical reaction network DSL, domain-specific."
+     ],
+     [
+      "widen",
+      "CRN++",
+      "Named language for chemical reaction networks."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "CRN++"
+   },
+   {
+    "guess": "ZetaSQL",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "SQL",
+      "ZetaSQL is GoogleSQL's former name, an SQL dialect."
+     ],
+     [
+      "alias",
+      "SQL",
+      "ZetaSQL is the former name of GoogleSQL, an SQL dialect."
+     ]
+    ],
+    "outcome": "alias of SQL"
+   },
+   {
+    "guess": "Mosel language",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Mosel",
+      "Optimization modeling language like AMPL, GAMS."
+     ],
+     [
+      "widen",
+      "Mosel",
+      "Named optimization modelling language, like AMPL and GAMS."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Mosel"
+   },
+   {
+    "guess": "Publicodes",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Publicodes",
+      "Declarative domain-specific rules language."
+     ],
+     [
+      "widen",
+      "Publicodes",
+      "Named declarative DSL for modelling rules and calculations."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Publicodes"
+   },
+   {
+    "guess": "linear Datalog",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "Datalog",
+      "Restricted fragment of Datalog."
+     ],
+     [
+      "alias",
+      "Datalog",
+      "A fragment of Datalog."
+     ]
+    ],
+    "outcome": "alias of Datalog"
+   },
+   {
+    "guess": "guarded Datalog",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "Datalog",
+      "Restricted fragment of Datalog."
+     ],
+     [
+      "alias",
+      "Datalog",
+      "A fragment of Datalog."
+     ]
+    ],
+    "outcome": "alias of Datalog"
+   },
+   {
+    "guess": "frontier-guarded Datalog",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "Datalog",
+      "Restricted fragment of Datalog."
+     ],
+     [
+      "alias",
+      "Datalog",
+      "A fragment of Datalog."
+     ]
+    ],
+    "outcome": "alias of Datalog"
+   },
+   {
+    "guess": "Yarn Spinner",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Yarn Spinner",
+      "Dialogue scripting language for games, domain-specific."
+     ],
+     [
+      "widen",
+      "Yarn Spinner",
+      "Named dialogue-scripting language for games."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Yarn Spinner"
+   },
+   {
+    "guess": "IDQL",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "IDQL",
+      "Identity query language, a query DSL."
+     ],
+     [
+      "widen",
+      "Identity Query Language",
+      "Named query language for identity data."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "IDQL"
+   },
+   {
+    "guess": "Instruction list",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "IEC 61131-3",
+      "One of the IEC 61131-3 PLC languages."
+     ],
+     [
+      "widen",
+      "Instruction List",
+      "Named PLC language, like Structured Text, which is already listed."
+     ],
+     [
+      "widen",
+      "Instruction List",
+      "Named IEC 61131-3 PLC language; Structured Text and FBD already listed."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Instruction List"
+   },
+   {
+    "guess": "Grap",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "widen",
+      "Grap",
+      "Graph-drawing language like pic, Gnuplot."
+     ],
+     [
+      "widen",
+      "Grap",
+      "Named troff graph-typesetting language, clearly domain-specific."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Grap"
+   },
+   {
+    "guess": "Easytrieve Plus",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "Easytrieve",
+      "Version of Easytrieve."
+     ],
+     [
+      "alias",
+      "Easytrieve",
+      "Easytrieve Plus is a version of Easytrieve."
+     ]
+    ],
+    "outcome": "alias of Easytrieve"
+   },
+   {
+    "guess": "POV-Ray SDL",
+    "hot": false,
+    "clause": "General-purpose languages: Python, C, Java, Rust, Go, even when used for one domain (R for statistics, MATLAB for signal processing).",
+    "votes": [
+     [
+      "alias",
+      "POV-Ray",
+      "POV-Ray's scene description language, same thing."
+     ],
+     [
+      "alias",
+      "POV-Ray",
+      "POV-Ray's scene description language is the POV-Ray answer."
+     ]
+    ],
+    "outcome": "alias dropped: holds another entry's name (SDL)"
+   }
+  ],
+  "fuzzer": [
+   {
+    "guess": "PowerFuzzer",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "PowerFuzzer",
+      "A named fuzzer, not a scanner or proxy."
+     ],
+     [
+      "widen",
+      "PowerFuzzer",
+      "A named web fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "PowerFuzzer"
+   },
+   {
+    "guess": "PROTOS",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "PROTOS",
+      "Named protocol fuzzing project; not a scanner or proxy."
+     ],
+     [
+      "widen",
+      "PROTOS",
+      "A named fuzzing project and test-suite toolkit."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "PROTOS"
+   },
+   {
+    "guess": "sfuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "sfuzz",
+      "Named network protocol fuzzer."
+     ],
+     [
+      "widen",
+      "sfuzz",
+      "A named network fuzzer (Simple Fuzzer)."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "sfuzz"
+   },
+   {
+    "guess": "Netzob",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "Netzob",
+      "Protocol modeling tool with a fuzzer; fair guess."
+     ],
+     [
+      "subtitle",
+      "Not protocol reverse-engineering tools",
+      "Primarily a reverse-engineering tool; fuzzing is a side feature."
+     ],
+     [
+      "widen",
+      "Netzob",
+      "Self-described protocol modeling and fuzzing tool; not a scanner or proxy."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Netzob"
+   },
+   {
+    "guess": "bfbtester",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "bfbtester",
+      "Named brute-force binary tester fuzzer."
+     ],
+     [
+      "widen",
+      "bfbtester",
+      "A named brute-force binary tester fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "bfbtester"
+   },
+   {
+    "guess": "easyfuzzer",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "easyfuzzer",
+      "Named fuzzer by tool name."
+     ],
+     [
+      "widen",
+      "EasyFuzzer",
+      "A named general-purpose fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "easyfuzzer"
+   },
+   {
+    "guess": "FileFuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "FileFuzz",
+      "Named file format fuzzer."
+     ],
+     [
+      "widen",
+      "FileFuzz",
+      "A named file-format fuzzer for Windows."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "FileFuzz"
+   },
+   {
+    "guess": "ftp-fuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "ftp-fuzz",
+      "Named FTP protocol fuzzer."
+     ],
+     [
+      "widen",
+      "ftp-fuzz",
+      "A named FTP protocol fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "ftp-fuzz"
+   },
+   {
+    "guess": "Fuddly",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "Fuddly",
+      "Named fuzzing framework."
+     ],
+     [
+      "widen",
+      "Fuddly",
+      "A named fuzzing and data-manipulation framework."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Fuddly"
+   },
+   {
+    "guess": "Fusil",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "Fusil",
+      "Named fuzzing framework."
+     ],
+     [
+      "widen",
+      "Fusil",
+      "A named fuzzing framework in Python."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Fusil"
+   },
+   {
+    "guess": "fuzzap",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "fuzzap",
+      "Named Wi-Fi access point fuzzer."
+     ],
+     [
+      "widen",
+      "fuzzap",
+      "A named Wi-Fi access point fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "fuzzap"
+   },
+   {
+    "guess": "fuzzball2",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "fuzzball2",
+      "Named TCP/IP stack fuzzer."
+     ],
+     [
+      "widen",
+      "fuzzball2",
+      "A named TCP/IP stack fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "fuzzball2"
+   },
+   {
+    "guess": "Fuzzowski",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "Fuzzowski",
+      "Named network protocol fuzzer."
+     ],
+     [
+      "widen",
+      "Fuzzowski",
+      "A named network protocol fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Fuzzowski"
+   },
+   {
+    "guess": "fuzztalk",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "fuzztalk",
+      "Named fuzzer by tool name."
+     ],
+     [
+      "widen",
+      "fuzztalk",
+      "A named XML-driven fuzzing framework."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "fuzztalk"
+   },
+   {
+    "guess": "PyJFuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "PyJFuzz",
+      "Named JSON fuzzer."
+     ],
+     [
+      "widen",
+      "PyJFuzz",
+      "A named JSON fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "PyJFuzz"
+   },
+   {
+    "guess": "sshfuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "sshfuzz",
+      "Named SSH protocol fuzzer."
+     ],
+     [
+      "widen",
+      "sshfuzz",
+      "A named SSH protocol fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "sshfuzz"
+   },
+   {
+    "guess": "tlsfuzzer",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "tlsfuzzer",
+      "Named TLS test and fuzzing tool."
+     ],
+     [
+      "widen",
+      "tlsfuzzer",
+      "A named TLS fuzzer and test tool."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "tlsfuzzer"
+   },
+   {
+    "guess": "VoIPER",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "VoIPER",
+      "Named VoIP fuzzing toolkit."
+     ],
+     [
+      "widen",
+      "VoIPER",
+      "A named VoIP protocol fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "VoIPER"
+   },
+   {
+    "guess": "WebSlayer",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "WebSlayer",
+      "Named web fuzzer, same as wfuzz/ffuf kind."
+     ],
+     [
+      "widen",
+      "WebSlayer",
+      "A named web fuzzer in the same class as wfuzz."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "WebSlayer"
+   },
+   {
+    "guess": "sandsifter",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "sandsifter",
+      "Named x86 instruction fuzzer."
+     ],
+     [
+      "widen",
+      "sandsifter",
+      "A named x86 instruction fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "sandsifter"
+   },
+   {
+    "guess": "AJPfuzzer",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "AJPfuzzer",
+      "Named AJP protocol fuzzer."
+     ],
+     [
+      "widen",
+      "AJPfuzzer",
+      "A named AJP protocol fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AJPfuzzer"
+   },
+   {
+    "guess": "backfuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "backfuzz",
+      "Named protocol fuzzer."
+     ],
+     [
+      "widen",
+      "backfuzz",
+      "A named protocol fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "backfuzz"
+   },
+   {
+    "guess": "capfuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "capfuzz",
+      "Named web API fuzzer; not a scanner or proxy."
+     ],
+     [
+      "widen",
+      "CapFuzz",
+      "A named web fuzzer built on capture and replay."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "capfuzz"
+   },
+   {
+    "guess": "CIRT Fuzzer",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "CIRT Fuzzer",
+      "Named protocol fuzzer."
+     ],
+     [
+      "widen",
+      "CIRT Fuzzer",
+      "A named protocol fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "CIRT Fuzzer"
+   },
+   {
+    "guess": "Dizzy",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "Dizzy",
+      "Named protocol fuzzing framework."
+     ],
+     [
+      "widen",
+      "Dizzy",
+      "A named protocol fuzzing framework."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Dizzy"
+   },
+   {
+    "guess": "doona",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "doona",
+      "Named network fuzzer, fork of bed."
+     ],
+     [
+      "widen",
+      "doona",
+      "A named network protocol fuzzer (a Bruteforce Exploit Detector fork)."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "doona"
+   },
+   {
+    "guess": "JBroFuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "JBroFuzz",
+      "Named web protocol fuzzer."
+     ],
+     [
+      "widen",
+      "JBroFuzz",
+      "A named web fuzzer, like wfuzz and ffuf."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "JBroFuzz"
+   },
+   {
+    "guess": "malybuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "malybuzz",
+      "Named network protocol fuzzer."
+     ],
+     [
+      "widen",
+      "malybuzz",
+      "A named protocol fuzzer."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "malybuzz"
+   },
+   {
+    "guess": "PROTOS SIP",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "PROTOS",
+      "Test suite of the named PROTOS fuzzing project."
+     ],
+     [
+      "widen",
+      "PROTOS",
+      "A suite from the PROTOS fuzzing project; same tool family."
+     ]
+    ],
+    "outcome": "alias of PROTOS (widened to an answer it already is)"
+   },
+   {
+    "guess": "spiderpig-pdffuzzer",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "spiderpig-pdffuzzer",
+      "Named PDF fuzzer."
+     ],
+     [
+      "widen",
+      "SpiderPig PDF Fuzzer",
+      "A named file-format fuzzer for PDFs."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "spiderpig-pdffuzzer"
+   },
+   {
+    "guess": "taof",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "taof",
+      "Named network protocol fuzzer."
+     ],
+     [
+      "widen",
+      "The Art of Fuzzing (TAOF)",
+      "A named proxy-style protocol fuzzer; it fuzzes, not scans."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "taof"
+   },
+   {
+    "guess": "tftp-fuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "tftp-fuzz",
+      "Named TFTP protocol fuzzer."
+     ],
+     [
+      "widen",
+      "tftp-fuzz",
+      "A named protocol fuzzer for TFTP."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "tftp-fuzz"
+   },
+   {
+    "guess": "uniofuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "uniofuzz",
+      "Named fuzzer by tool name."
+     ],
+     [
+      "widen",
+      "uniofuzz",
+      "A named fuzzer, not a scanner or proxy."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "uniofuzz"
+   },
+   {
+    "guess": "WSFuzzer",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "widen",
+      "WSFuzzer",
+      "Named web services fuzzer."
+     ],
+     [
+      "widen",
+      "WSFuzzer",
+      "A web-service fuzzer by name; fair player would count it."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "WSFuzzer"
+   },
+   {
+    "guess": "peach-fuzz",
+    "hot": false,
+    "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+    "votes": [
+     [
+      "alias",
+      "Peach",
+      "Another name for the Peach fuzzer."
+     ],
+     [
+      "alias",
+      "Peach",
+      "Another name for the Peach fuzzer."
+     ]
+    ],
+    "outcome": "alias of Peach"
+   }
+  ],
+  "linux-tracing-tool": [
+   {
+    "guess": "heaptrack",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "heaptrack",
+      "Records allocation backtraces as a trace on Linux; not a sampling-only profiler."
+     ],
+     [
+      "widen",
+      "heaptrack",
+      "Traces every allocation call; comparable to mtrace and ltrace."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "heaptrack"
+   },
+   {
+    "guess": "Hotspot",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "Hotspot",
+      "GUI viewer for perf trace data; viewers are in scope."
+     ],
+     [
+      "subtitle",
+      "tracers, not sampling profilers",
+      "Viewer for sampled perf profiles, not recorded traces."
+     ],
+     [
+      "subtitle",
+      "tracers, not sampling profilers",
+      "GUI for sampled perf profiles; the profiler line holds."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "memray",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "memray",
+      "Records every allocation as a trace; fair Linux tracing answer."
+     ],
+     [
+      "widen",
+      "memray",
+      "Records every allocation as a trace, like mtrace and heaptrack."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "memray"
+   },
+   {
+    "guess": "Xdebug",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "subtitle",
+      "not language-level debuggers",
+      "PHP debugger; its tracing is secondary and not Linux-specific."
+     ],
+     [
+      "subtitle",
+      "tracers, not sampling profilers",
+      "Primarily a PHP debugger/profiler; line stands, player can't infer."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "ROCProfiler",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "ROCProfiler",
+      "Traces GPU kernels and API calls on Linux ROCm; fair answer."
+     ],
+     [
+      "subtitle",
+      "tracers, not sampling profilers",
+      "Mainly a GPU profiler; the pure-profiler line is right."
+     ],
+     [
+      "widen",
+      "ROCProfiler",
+      "Records HIP/HSA API and GPU kernel dispatch traces on Linux; not sampling-only."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "ROCProfiler"
+   },
+   {
+    "guess": "Bytehound",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "Bytehound",
+      "Linux-only memory tracer recording allocation events."
+     ],
+     [
+      "widen",
+      "Bytehound",
+      "Records every allocation event as a trace, like mtrace."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Bytehound"
+   },
+   {
+    "guess": "Vampir",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "Vampir",
+      "Trace viewer for execution traces, commonly run on Linux."
+     ],
+     [
+      "widen",
+      "Vampir",
+      "Trace viewer; viewers that read traces are in scope."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Vampir"
+   },
+   {
+    "guess": "Paraver",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "Paraver",
+      "Trace viewer and analyser for execution traces; viewers count."
+     ],
+     [
+      "widen",
+      "Paraver",
+      "Trace viewer; viewers that read traces are in scope."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Paraver"
+   },
+   {
+    "guess": "Extrae",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "Extrae",
+      "Generates execution trace files on Linux HPC systems."
+     ],
+     [
+      "widen",
+      "Extrae",
+      "Records execution traces of programs, for Paraver."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Extrae"
+   },
+   {
+    "guess": "Scalasca",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "Scalasca",
+      "Analyses execution traces on Linux HPC systems; analysers count."
+     ],
+     [
+      "widen",
+      "Scalasca",
+      "Analyses recorded execution traces of parallel programs."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Scalasca"
+   },
+   {
+    "guess": "Score-P",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "Score-P",
+      "Measurement infrastructure that records execution traces on Linux."
+     ],
+     [
+      "widen",
+      "Score-P",
+      "Instrumentation records execution traces (OTF2) on Linux HPC systems."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Score-P"
+   },
+   {
+    "guess": "magic-trace",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "magic-trace",
+      "Intel PT-based execution tracer for Linux; clearly a tracing tool."
+     ],
+     [
+      "widen",
+      "magic-trace",
+      "Linux tool recording execution traces via Intel PT."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "magic-trace"
+   },
+   {
+    "guess": "Palanteer",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "Palanteer",
+      "Records execution traces with instrumentation and viewer; runs on Linux."
+     ],
+     [
+      "widen",
+      "Palanteer",
+      "Records instrumented execution event traces; not a sampling profiler."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Palanteer"
+   },
+   {
+    "guess": "VizTracer",
+    "hot": false,
+    "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+    "votes": [
+     [
+      "widen",
+      "VizTracer",
+      "Python tracer recording execution traces; fair tracing answer."
+     ],
+     [
+      "widen",
+      "VizTracer",
+      "Records full function-call execution traces; a tracer, not a pure profiler."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "VizTracer"
+   }
+  ],
+  "microprocessor": [
+   {
+    "guess": "Apple M1 Max",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "Apple M1",
+      "A higher-end version of the M1 chip"
+     ],
+     [
+      "alias",
+      "Apple M1",
+      "Variant of the M1 design"
+     ]
+    ],
+    "outcome": "alias of Apple M1"
+   },
+   {
+    "guess": "Apple M1 Ultra",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "Apple M1",
+      "A version of the M1 design"
+     ],
+     [
+      "alias",
+      "Apple M1",
+      "Variant of the M1 design"
+     ]
+    ],
+    "outcome": "alias of Apple M1"
+   },
+   {
+    "guess": "Apple M2 Pro",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "Apple M2",
+      "A higher-end version of the M2 chip"
+     ],
+     [
+      "alias",
+      "Apple M2",
+      "Variant of the M2 design"
+     ]
+    ],
+    "outcome": "alias of Apple M2"
+   },
+   {
+    "guess": "Apple M2 Max",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "Apple M2",
+      "A higher-end version of the M2 chip"
+     ],
+     [
+      "alias",
+      "Apple M2",
+      "Variant of the M2 design"
+     ]
+    ],
+    "outcome": "alias of Apple M2"
+   },
+   {
+    "guess": "Apple M3 Pro",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "Apple M3",
+      "A higher-end version of the M3 chip"
+     ],
+     [
+      "alias",
+      "Apple M3",
+      "Variant of the M3 design"
+     ]
+    ],
+    "outcome": "alias of Apple M3"
+   },
+   {
+    "guess": "Apple M3 Max",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "Apple M3",
+      "A higher-end version of the M3 chip"
+     ],
+     [
+      "alias",
+      "Apple M3",
+      "Variant of the M3 design"
+     ]
+    ],
+    "outcome": "alias of Apple M3"
+   },
+   {
+    "guess": "Apple M4",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Apple M4",
+      "Sibling of accepted M1, M2, M3 and M5"
+     ],
+     [
+      "widen",
+      "Apple M4",
+      "Sibling of accepted M1, M2, M3, M5"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Apple M4"
+   },
+   {
+    "guess": "AWS Graviton",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AWS Graviton",
+      "Named Arm server CPU, same kind as Cortex designs"
+     ],
+     [
+      "redirect",
+      "series",
+      "Maps to several Graviton generations"
+     ],
+     [
+      "widen",
+      "AWS Graviton",
+      "Named server CPU family like Opteron or Itanium; none of its generations are listed"
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "AWS Graviton"
+   },
+   {
+    "guess": "AMD Renoir",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Renoir",
+      "Named AMD processor codename, like accepted Carrizo and Cezanne"
+     ],
+     [
+      "widen",
+      "AMD Renoir",
+      "Codename like accepted Cezanne"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Renoir"
+   },
+   {
+    "guess": "Apple M3 Ultra",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "Apple M3",
+      "A version of the M3 design"
+     ],
+     [
+      "alias",
+      "Apple M3",
+      "Variant of the M3 design"
+     ]
+    ],
+    "outcome": "alias of Apple M3"
+   },
+   {
+    "guess": "Apple M1 Pro",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "Apple M1",
+      "A higher-end version of the M1 chip"
+     ],
+     [
+      "alias",
+      "Apple M1",
+      "Variant of the M1 design"
+     ]
+    ],
+    "outcome": "alias of Apple M1"
+   },
+   {
+    "guess": "Apple M2 Ultra",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "Apple M2",
+      "A version of the M2 design"
+     ],
+     [
+      "alias",
+      "Apple M2",
+      "Variant of the M2 design"
+     ]
+    ],
+    "outcome": "alias of Apple M2"
+   },
+   {
+    "guess": "AWS Graviton2",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AWS Graviton2",
+      "Distinct named server CPU generation"
+     ],
+     [
+      "widen",
+      "AWS Graviton2",
+      "Named Arm server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AWS Graviton2"
+   },
+   {
+    "guess": "AWS Graviton3",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AWS Graviton3",
+      "Distinct named server CPU generation"
+     ],
+     [
+      "widen",
+      "AWS Graviton3",
+      "Named Arm server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AWS Graviton3"
+   },
+   {
+    "guess": "AWS Graviton4",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AWS Graviton4",
+      "Distinct named server CPU generation"
+     ],
+     [
+      "widen",
+      "AWS Graviton4",
+      "Named Arm server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AWS Graviton4"
+   },
+   {
+    "guess": "Marvell ThunderX3",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Marvell ThunderX3",
+      "Named server CPU, a specific chip design"
+     ],
+     [
+      "widen",
+      "Marvell ThunderX3",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Marvell ThunderX3"
+   },
+   {
+    "guess": "Nvidia Grace",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Nvidia Grace",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Nvidia Grace",
+      "Named Arm server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Nvidia Grace"
+   },
+   {
+    "guess": "Ampere Altra",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Ampere Altra",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Ampere Altra",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Ampere Altra"
+   },
+   {
+    "guess": "AmpereOne",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AmpereOne",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "AmpereOne",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AmpereOne"
+   },
+   {
+    "guess": "AWS Graviton5",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AWS Graviton5",
+      "Distinct named server CPU generation"
+     ],
+     [
+      "widen",
+      "AWS Graviton5",
+      "Named Arm server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AWS Graviton5"
+   },
+   {
+    "guess": "Kunpeng 916",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Huawei Kunpeng 916",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Kunpeng 916",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Huawei Kunpeng 916"
+   },
+   {
+    "guess": "Baikal-T1",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Baikal-T1",
+      "Named MIPS-based processor chip"
+     ],
+     [
+      "widen",
+      "Baikal-T1",
+      "Named MIPS-based CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Baikal-T1"
+   },
+   {
+    "guess": "Single-chip Cloud Computer",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Intel Single-chip Cloud Computer",
+      "Named Intel research processor, fits research designs"
+     ],
+     [
+      "widen",
+      "Single-chip Cloud Computer",
+      "Named Intel research processor"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Single-chip Cloud Computer"
+   },
+   {
+    "guess": "AMD Carrizo-L",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Carrizo-L",
+      "Named AMD processor codename, sibling of accepted Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Carrizo-L",
+      "Sibling of accepted Carrizo"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Carrizo-L"
+   },
+   {
+    "guess": "AMD Stoney Ridge",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Stoney Ridge",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Stoney Ridge",
+      "Codename like accepted Carrizo"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Stoney Ridge"
+   },
+   {
+    "guess": "AMD Barceló",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Barceló",
+      "Named AMD processor codename like Cezanne"
+     ],
+     [
+      "widen",
+      "AMD Barceló",
+      "Codename like accepted Cezanne"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Barceló"
+   },
+   {
+    "guess": "AMD Dalí",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Dalí",
+      "Named AMD processor codename like Cezanne"
+     ],
+     [
+      "widen",
+      "AMD Dalí",
+      "Named AMD design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Dalí"
+   },
+   {
+    "guess": "AMD Pollock",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Pollock",
+      "Named AMD processor codename like Cezanne"
+     ],
+     [
+      "widen",
+      "AMD Pollock",
+      "Named AMD design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Pollock"
+   },
+   {
+    "guess": "AMD Hondo",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Hondo",
+      "Named AMD processor codename like Temash"
+     ],
+     [
+      "widen",
+      "AMD Hondo",
+      "Named AMD design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Hondo"
+   },
+   {
+    "guess": "AMD Beema",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Beema",
+      "Named AMD processor codename like Temash"
+     ],
+     [
+      "widen",
+      "AMD Beema",
+      "Codename like accepted Temash"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Beema"
+   },
+   {
+    "guess": "AMD Mullins",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Mullins",
+      "Named AMD processor codename like Temash"
+     ],
+     [
+      "widen",
+      "AMD Mullins",
+      "Codename like accepted Temash"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Mullins"
+   },
+   {
+    "guess": "AMD Steppe Eagle",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Steppe Eagle",
+      "Named AMD processor codename like Temash"
+     ],
+     [
+      "widen",
+      "AMD Steppe Eagle",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Steppe Eagle"
+   },
+   {
+    "guess": "AMD Crowned Eagle",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Crowned Eagle",
+      "Named AMD processor codename like Temash"
+     ],
+     [
+      "widen",
+      "AMD Crowned Eagle",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Crowned Eagle"
+   },
+   {
+    "guess": "AMD Bald Eagle",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Bald Eagle",
+      "Named AMD processor codename like Temash"
+     ],
+     [
+      "widen",
+      "AMD Bald Eagle",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Bald Eagle"
+   },
+   {
+    "guess": "AMD Merlin Falcon",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Merlin Falcon",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Merlin Falcon",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Merlin Falcon"
+   },
+   {
+    "guess": "AMD Brown Falcon",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Brown Falcon",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Brown Falcon",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Brown Falcon"
+   },
+   {
+    "guess": "AMD Prairie Falcon",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Prairie Falcon",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Prairie Falcon",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Prairie Falcon"
+   },
+   {
+    "guess": "AMD Great Horned Owl",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Great Horned Owl",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Great Horned Owl",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Great Horned Owl"
+   },
+   {
+    "guess": "AMD Banded Kestrel",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Banded Kestrel",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Banded Kestrel",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Banded Kestrel"
+   },
+   {
+    "guess": "AMD Grey Hawk",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Grey Hawk",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Grey Hawk",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Grey Hawk"
+   },
+   {
+    "guess": "AMD Kyoto",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Kyoto",
+      "Named AMD processor codename like Temash"
+     ],
+     [
+      "widen",
+      "AMD Kyoto",
+      "Named AMD Kabini-based design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Kyoto"
+   },
+   {
+    "guess": "AMD Toronto",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Toronto",
+      "Named AMD processor codename like Temash"
+     ],
+     [
+      "widen",
+      "AMD Toronto",
+      "Named AMD embedded design codename"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Toronto"
+   },
+   {
+    "guess": "AMD Gorgon Point",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Gorgon Point",
+      "Named AMD processor codename like Strix Point"
+     ],
+     [
+      "widen",
+      "AMD Gorgon Point",
+      "Codename like accepted Raphael"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Gorgon Point"
+   },
+   {
+    "guess": "Alibaba Yitian 710",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Alibaba Yitian 710",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Alibaba Yitian 710",
+      "Named Arm server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Alibaba Yitian 710"
+   },
+   {
+    "guess": "AMD Opteron A1100",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Opteron A1100",
+      "Named Arm-based Opteron chip; Opteron already accepted"
+     ],
+     [
+      "widen",
+      "AMD Opteron A1100",
+      "Named Arm server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Opteron A1100"
+   },
+   {
+    "guess": "OpenSPARC T1",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "UltraSPARC T1",
+      "Open-source release of the UltraSPARC T1 design"
+     ],
+     [
+      "alias",
+      "UltraSPARC T1",
+      "Open-source release of UltraSPARC T1 design"
+     ]
+    ],
+    "outcome": "alias of UltraSPARC T1"
+   },
+   {
+    "guess": "StrongARM SA-1110",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "StrongARM",
+      "A version of the StrongARM chip"
+     ],
+     [
+      "alias",
+      "StrongARM",
+      "Model of the StrongARM family"
+     ]
+    ],
+    "outcome": "alias of StrongARM"
+   },
+   {
+    "guess": "Intel XScale PXA255",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "XScale",
+      "A version of the XScale chip"
+     ],
+     [
+      "alias",
+      "XScale",
+      "Model of the XScale family"
+     ]
+    ],
+    "outcome": "alias of XScale"
+   },
+   {
+    "guess": "Phytium FT-2000",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Phytium FT-2000",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Phytium FT-2000",
+      "Named CPU chip like FeiTeng"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Phytium FT-2000"
+   },
+   {
+    "guess": "AMD Trinity",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Trinity",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Trinity",
+      "Codename like accepted Llano"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Trinity"
+   },
+   {
+    "guess": "AMD Kaveri",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Kaveri",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Kaveri",
+      "Codename like accepted Carrizo"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Kaveri"
+   },
+   {
+    "guess": "AMD Raven Ridge",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Raven Ridge",
+      "Named AMD processor codename like Cezanne"
+     ],
+     [
+      "widen",
+      "AMD Raven Ridge",
+      "Codename like accepted Pinnacle Ridge"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Raven Ridge"
+   },
+   {
+    "guess": "Qualcomm Centriq",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Qualcomm Centriq",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Qualcomm Centriq",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Qualcomm Centriq"
+   },
+   {
+    "guess": "AMD Richland",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Richland",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Richland",
+      "Codename like accepted Llano"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Richland"
+   },
+   {
+    "guess": "AMD Kabini",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Kabini",
+      "Named AMD processor codename like Temash"
+     ],
+     [
+      "widen",
+      "AMD Kabini",
+      "Codename like accepted Temash, Bobcat"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Kabini"
+   },
+   {
+    "guess": "AMD Bristol Ridge",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Bristol Ridge",
+      "Named AMD processor codename like Carrizo"
+     ],
+     [
+      "widen",
+      "AMD Bristol Ridge",
+      "Codename like accepted Carrizo"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Bristol Ridge"
+   },
+   {
+    "guess": "AMD Picasso",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Picasso",
+      "Named AMD processor codename like Cezanne"
+     ],
+     [
+      "widen",
+      "AMD Picasso",
+      "Codename like accepted Pinnacle Ridge"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Picasso"
+   },
+   {
+    "guess": "AMD Lucienne",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Lucienne",
+      "Named AMD processor codename like Cezanne"
+     ],
+     [
+      "widen",
+      "AMD Lucienne",
+      "Codename like accepted Cezanne"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Lucienne"
+   },
+   {
+    "guess": "AMD Rembrandt",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Rembrandt",
+      "Named AMD processor codename like Cezanne"
+     ],
+     [
+      "widen",
+      "AMD Rembrandt",
+      "Codename like accepted Cezanne"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Rembrandt"
+   },
+   {
+    "guess": "AMD Phoenix",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Phoenix",
+      "Named AMD processor codename like Raphael"
+     ],
+     [
+      "widen",
+      "AMD Phoenix",
+      "Codename like accepted Cezanne"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Phoenix"
+   },
+   {
+    "guess": "AMD Dragon Range",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Dragon Range",
+      "Named AMD processor codename like Raphael"
+     ],
+     [
+      "widen",
+      "AMD Dragon Range",
+      "Codename like accepted Raphael"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Dragon Range"
+   },
+   {
+    "guess": "APM X-Gene",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "APM X-Gene",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "APM X-Gene",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "APM X-Gene"
+   },
+   {
+    "guess": "AMD Strix Point",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "AMD Strix Point",
+      "Named AMD processor codename like Raphael"
+     ],
+     [
+      "widen",
+      "AMD Strix Point",
+      "Codename like accepted Cezanne, Raphael"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AMD Strix Point"
+   },
+   {
+    "guess": "Microsoft Cobalt 100",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Microsoft Azure Cobalt 100",
+      "Named Arm server CPU; sibling Cobalt 200 is listed"
+     ],
+     [
+      "widen",
+      "Microsoft Cobalt 100",
+      "Named Arm server CPU"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Microsoft Azure Cobalt 100"
+   },
+   {
+    "guess": "Google Axion",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Google Axion",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Google Axion",
+      "Named Arm server CPU"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Google Axion"
+   },
+   {
+    "guess": "Marvell ThunderX2",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Marvell ThunderX2",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Marvell ThunderX2",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Marvell ThunderX2"
+   },
+   {
+    "guess": "Cavium ThunderX",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Cavium ThunderX",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Cavium ThunderX",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Cavium ThunderX"
+   },
+   {
+    "guess": "Huawei Kunpeng 920",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Huawei Kunpeng 920",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Huawei Kunpeng 920",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Huawei Kunpeng 920"
+   },
+   {
+    "guess": "OpenPiton",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "OpenPiton",
+      "Open-source research manycore processor with its own papers"
+     ],
+     [
+      "widen",
+      "OpenPiton",
+      "Named open-source research manycore processor"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "OpenPiton"
+   },
+   {
+    "guess": "StrongARM SA-1100",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "alias",
+      "StrongARM",
+      "A version of the StrongARM chip"
+     ],
+     [
+      "alias",
+      "StrongARM",
+      "Model of the StrongARM family"
+     ]
+    ],
+    "outcome": "alias of StrongARM"
+   },
+   {
+    "guess": "Ampere eMAG",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Ampere eMAG",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Ampere eMAG",
+      "Named server CPU chip"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Ampere eMAG"
+   },
+   {
+    "guess": "Microsoft Azure Cobalt 200",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Microsoft Azure Cobalt 200",
+      "Named Arm server CPU, a specific chip"
+     ],
+     [
+      "widen",
+      "Microsoft Azure Cobalt 200",
+      "Named Arm server CPU, like accepted Cortex designs"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Microsoft Azure Cobalt 200"
+   },
+   {
+    "guess": "BlackParrot",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "BlackParrot",
+      "Open-source core named in its own docs and papers"
+     ],
+     [
+      "widen",
+      "BlackParrot",
+      "Open-source research core named in its papers"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "BlackParrot"
+   },
+   {
+    "guess": "Intel Timna",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Intel Timna",
+      "Named Intel processor design, like Pineview"
+     ],
+     [
+      "widen",
+      "Intel Timna",
+      "Named Intel CPU design, cancelled but documented"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Timna"
+   },
+   {
+    "guess": "Rabbit 2000",
+    "hot": false,
+    "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+    "votes": [
+     [
+      "widen",
+      "Rabbit 2000",
+      "Named chip sold as a microprocessor, Z80-derived"
+     ],
+     [
+      "widen",
+      "Rabbit 2000",
+      "Z80-derived chip its maker calls a microprocessor"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Rabbit 2000"
+   }
+  ],
+  "mobile-operating-system": [
+   {
+    "guess": "Windows CE 4.2",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows CE",
+      "Version of Windows CE"
+     ],
+     [
+      "alias",
+      "Windows CE",
+      "A version of Windows CE"
+     ]
+    ],
+    "outcome": "alias of Windows CE"
+   },
+   {
+    "guess": "Windows Mobile 5",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows Mobile",
+      "Version of Windows Mobile"
+     ],
+     [
+      "alias",
+      "Windows Mobile",
+      "Short form of Windows Mobile 5.0"
+     ]
+    ],
+    "outcome": "alias of Windows Mobile"
+   },
+   {
+    "guess": "Windows Mobile 6",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows Mobile",
+      "Version of Windows Mobile"
+     ],
+     [
+      "alias",
+      "Windows Mobile",
+      "Short form of Windows Mobile 6.0"
+     ]
+    ],
+    "outcome": "alias of Windows Mobile"
+   },
+   {
+    "guess": "Windows Pocket PC 2000",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows CE",
+      "Pocket PC 2000 is a Windows CE release"
+     ],
+     [
+      "alias",
+      "Windows CE",
+      "Pocket PC 2000 is a Windows CE release, listed under Windows CE"
+     ]
+    ],
+    "outcome": "alias of Windows CE"
+   },
+   {
+    "guess": "Windows Pocket PC 2002",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows CE",
+      "Pocket PC 2002 is a Windows CE release"
+     ],
+     [
+      "alias",
+      "Windows CE",
+      "Pocket PC 2002 is a Windows CE release, listed under Windows CE"
+     ]
+    ],
+    "outcome": "alias of Windows CE"
+   },
+   {
+    "guess": "Windows RT 8.1",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows RT",
+      "Version of Windows RT"
+     ],
+     [
+      "alias",
+      "Windows RT",
+      "The 8.1 release of Windows RT"
+     ]
+    ],
+    "outcome": "alias of Windows RT"
+   },
+   {
+    "guess": "Windows CE 1.0",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows CE",
+      "Version of Windows CE"
+     ],
+     [
+      "alias",
+      "Windows CE",
+      "A version of Windows CE"
+     ]
+    ],
+    "outcome": "alias of Windows CE"
+   },
+   {
+    "guess": "Windows CE 2.0",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows CE",
+      "Version of Windows CE"
+     ],
+     [
+      "alias",
+      "Windows CE",
+      "A version of Windows CE"
+     ]
+    ],
+    "outcome": "alias of Windows CE"
+   },
+   {
+    "guess": "Windows CE 3.0",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows CE",
+      "Version of Windows CE"
+     ],
+     [
+      "alias",
+      "Windows CE",
+      "A version of Windows CE"
+     ]
+    ],
+    "outcome": "alias of Windows CE"
+   },
+   {
+    "guess": "Windows Phone 7.8",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows Phone",
+      "Version of Windows Phone 7"
+     ],
+     [
+      "alias",
+      "Windows Phone",
+      "A release of Windows Phone 7"
+     ]
+    ],
+    "outcome": "alias of Windows Phone"
+   },
+   {
+    "guess": "Windows CE 2.1",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows CE",
+      "Version of Windows CE"
+     ],
+     [
+      "alias",
+      "Windows CE",
+      "A version of Windows CE"
+     ]
+    ],
+    "outcome": "alias of Windows CE"
+   },
+   {
+    "guess": "Windows CE 2.11",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows CE",
+      "Version of Windows CE"
+     ],
+     [
+      "alias",
+      "Windows CE",
+      "A version of Windows CE"
+     ]
+    ],
+    "outcome": "alias of Windows CE"
+   },
+   {
+    "guess": "Windows CE 2.12",
+    "hot": false,
+    "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+    "votes": [
+     [
+      "alias",
+      "Windows CE",
+      "Version of Windows CE"
+     ],
+     [
+      "alias",
+      "Windows CE",
+      "A version of Windows CE"
+     ]
+    ],
+    "outcome": "alias of Windows CE"
+   }
+  ],
+  "software-failure": [
+   {
+    "guess": "Fail Whale",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "redirect",
+      "other",
+      "Error-page mascot for many Twitter outages, not one failure."
+     ],
+     [
+      "subtitle",
+      "plain outages excluded; named failures only",
+      "Nickname for Twitter outages, not a specific failure."
+     ],
+     [
+      "redirect",
+      "other",
+      "Error-page mascot spanning many Twitter outages, not one failure."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "redirect (other)"
+   },
+   {
+    "guess": "AT&T long-distance crash",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "alias",
+      "AT&T long-distance network crash of 1990",
+      "Same 1990 incident under a shortened name."
+     ],
+     [
+      "alias",
+      "AT&T long-distance network crash of 1990",
+      "Another name for the same 1990 crash."
+     ]
+    ],
+    "outcome": "alias of AT&T long-distance network crash of 1990"
+   },
+   {
+    "guess": "2012 Azure leap day outage",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "widen",
+      "2012 Microsoft Azure leap day outage",
+      "Documented leap-day bug with a known story, like CrowdStrike."
+     ],
+     [
+      "widen",
+      "2012 Azure leap day outage",
+      "Leap-day bug is a named defect with a documented story."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "2012 Microsoft Azure leap day outage"
+   },
+   {
+    "guess": "GitLab database deletion",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "subtitle",
+      "software flaws, not operator errors",
+      "Famous story, but human operator error, not software failure."
+     ],
+     [
+      "subtitle",
+      "plain outages excluded; named failures only",
+      "Outage from an operator error, no separately named failure."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Southwest meltdown 2022",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "widen",
+      "2022 Southwest Airlines scheduling meltdown",
+      "Famous crew-scheduling software failure, same standing as CrowdStrike."
+     ],
+     [
+      "subtitle",
+      "plain outages excluded; named failures only",
+      "Operational outage without a separately named defect."
+     ],
+     [
+      "widen",
+      "2022 Southwest Airlines scheduling meltdown",
+      "Famous crew-scheduling software failure, same standing as CrowdStrike."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "2022 Southwest Airlines scheduling meltdown"
+   },
+   {
+    "guess": "TSB outage 2018",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "widen",
+      "2018 TSB IT migration failure",
+      "Well-documented failed system migration with a famous story."
+     ],
+     [
+      "subtitle",
+      "plain outages excluded; named failures only",
+      "Migration outage is a generic outage with no separate name."
+     ],
+     [
+      "widen",
+      "2018 TSB IT migration failure",
+      "Famous failed migration with a well-documented story, like CrowdStrike."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "2018 TSB IT migration failure"
+   },
+   {
+    "guess": "McAfee update outage 2010",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "widen",
+      "2010 McAfee faulty update incident",
+      "Defective-update failure with a famous story, like CrowdStrike."
+     ],
+     [
+      "widen",
+      "2010 McAfee update crash",
+      "Faulty-update failure with a famous story, like CrowdStrike."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "2010 McAfee faulty update incident"
+   },
+   {
+    "guess": "Leap second outage 2012",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "widen",
+      "2012 leap second bug",
+      "Specific documented software bug that crashed many systems."
+     ],
+     [
+      "widen",
+      "2012 leap second bug",
+      "Named software bug with documented history, not just an outage."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "2012 leap second bug"
+   },
+   {
+    "guess": "2012 RBS Group outage",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "widen",
+      "2012 RBS Group IT failure",
+      "Documented batch-software upgrade failure with a well-known story."
+     ],
+     [
+      "subtitle",
+      "plain outages excluded; named failures only",
+      "Generic outage with no separate named failure."
+     ],
+     [
+      "widen",
+      "2012 RBS Group IT failure",
+      "Documented batch-upgrade failure; bank already admits CrowdStrike and AT&T 1990."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "2012 RBS Group IT failure"
+   },
+   {
+    "guess": "AS 7007 incident",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "widen",
+      "AS 7007 incident",
+      "Named 1997 BGP routing failure with a documented story."
+     ],
+     [
+      "widen",
+      "AS 7007 incident",
+      "Named, documented BGP failure story, more than a generic outage."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "AS 7007 incident"
+   },
+   {
+    "guess": "ARPANET routing collapse",
+    "hot": false,
+    "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+    "votes": [
+     [
+      "widen",
+      "1980 ARPANET collapse",
+      "Named, documented 1980 software failure in a historic network."
+     ],
+     [
+      "widen",
+      "1980 ARPANET collapse",
+      "Famous documented failure with its own story, beyond a plain outage."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "1980 ARPANET collapse"
+   }
+  ],
+  "storage-engine": [
+   {
+    "guess": "Krati",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "Krati",
+      "Persistent embedded key-value store library, not a server."
+     ],
+     [
+      "widen",
+      "Krati",
+      "Embedded persistent key-value store library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Krati"
+   },
+   {
+    "guess": "Shore",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "Shore Storage Manager",
+      "A storage manager library, which is an engine."
+     ],
+     [
+      "widen",
+      "Shore Storage Manager",
+      "Historical storage manager library, a real engine."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Shore Storage Manager"
+   },
+   {
+    "guess": "Sparkey",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "Sparkey",
+      "Embedded key-value storage library from Spotify."
+     ],
+     [
+      "widen",
+      "Sparkey",
+      "Spotify's embedded key-value storage library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Sparkey"
+   },
+   {
+    "guess": "UnQLite",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "UnQLite",
+      "Embedded key-value and document store library."
+     ],
+     [
+      "widen",
+      "UnQLite",
+      "Embedded key-value storage library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "UnQLite"
+   },
+   {
+    "guess": "libmdbx",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "libmdbx",
+      "Embedded B-tree engine library derived from LMDB."
+     ],
+     [
+      "widen",
+      "libmdbx",
+      "Embedded B-tree engine, an LMDB-derived library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "libmdbx"
+   },
+   {
+    "guess": "redb",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "redb",
+      "Embedded Rust B-tree key-value storage engine."
+     ],
+     [
+      "widen",
+      "redb",
+      "Embedded Rust B-tree storage engine, like LMDB."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "redb"
+   },
+   {
+    "guess": "Chronicle Map",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "Chronicle Map",
+      "Embedded off-heap key-value store library."
+     ],
+     [
+      "widen",
+      "Chronicle Map",
+      "Embedded off-heap key-value store library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Chronicle Map"
+   },
+   {
+    "guess": "Metakit",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "Metakit",
+      "Embedded database library, a storage engine."
+     ],
+     [
+      "widen",
+      "Metakit",
+      "Embedded database library, a storage engine."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Metakit"
+   },
+   {
+    "guess": "BabuDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "BabuDB",
+      "Embedded LSM key-value store library."
+     ],
+     [
+      "widen",
+      "BabuDB",
+      "Embedded LSM key-value store library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "BabuDB"
+   },
+   {
+    "guess": "BuntDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "BuntDB",
+      "Embedded in-memory key-value store library."
+     ],
+     [
+      "widen",
+      "BuntDB",
+      "Embedded in-memory key-value store library, like Badger."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "BuntDB"
+   },
+   {
+    "guess": "DBreeze",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "DBreeze",
+      "Embedded .NET storage engine library."
+     ],
+     [
+      "widen",
+      "DBreeze",
+      "Embedded .NET key-value storage engine library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "DBreeze"
+   },
+   {
+    "guess": "EmbedDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "EmbedDB",
+      "Embedded time-series storage engine for microcontrollers."
+     ],
+     [
+      "widen",
+      "EmbedDB",
+      "Embedded storage engine for constrained devices."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "EmbedDB"
+   },
+   {
+    "guess": "IonDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "IonDB",
+      "Embedded key-value storage engine for microcontrollers."
+     ],
+     [
+      "widen",
+      "IonDB",
+      "Embedded storage engine for microcontrollers."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "IonDB"
+   },
+   {
+    "guess": "LeanStore",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "LeanStore",
+      "Research storage engine, named by its own name."
+     ],
+     [
+      "widen",
+      "LeanStore",
+      "Research storage engine, a real named engine."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "LeanStore"
+   },
+   {
+    "guess": "MDBM",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "MDBM",
+      "Embedded hash-based key-value store library from Yahoo."
+     ],
+     [
+      "widen",
+      "MDBM",
+      "Yahoo's embedded hash-based storage library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "MDBM"
+   },
+   {
+    "guess": "NutsDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "NutsDB",
+      "Embedded Go key-value storage library."
+     ],
+     [
+      "widen",
+      "NutsDB",
+      "Embedded Go key-value storage engine, like Badger."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "NutsDB"
+   },
+   {
+    "guess": "SlateDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "SlateDB",
+      "Embedded LSM storage engine on object storage."
+     ],
+     [
+      "widen",
+      "SlateDB",
+      "Embedded LSM storage engine on object storage."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "SlateDB"
+   },
+   {
+    "guess": "SplinterDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "SplinterDB",
+      "Embedded key-value storage engine library."
+     ],
+     [
+      "widen",
+      "SplinterDB",
+      "Embedded key-value storage engine library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "SplinterDB"
+   },
+   {
+    "guess": "TidesDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "TidesDB",
+      "Embedded LSM storage engine library."
+     ],
+     [
+      "widen",
+      "TidesDB",
+      "LSM storage engine library; TideSQL is already listed."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "TidesDB"
+   },
+   {
+    "guess": "Tonbo",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "Tonbo",
+      "Embedded LSM storage engine in Rust."
+     ],
+     [
+      "widen",
+      "Tonbo",
+      "Embedded LSM storage engine library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Tonbo"
+   },
+   {
+    "guess": "upscaledb",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "alias",
+      "hamsterdb",
+      "upscaledb is hamsterdb's later name, same product."
+     ],
+     [
+      "alias",
+      "hamsterdb",
+      "upscaledb is the renamed hamsterdb, the same engine."
+     ]
+    ],
+    "outcome": "alias of hamsterdb"
+   },
+   {
+    "guess": "Vedis",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "Vedis",
+      "Embedded key-value store library, sibling of UnQLite."
+     ],
+     [
+      "widen",
+      "Vedis",
+      "Embedded datastore library, a storage engine, not a server."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Vedis"
+   },
+   {
+    "guess": "nessDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "nessDB",
+      "Embedded LSM key-value storage engine."
+     ],
+     [
+      "widen",
+      "nessDB",
+      "Embedded LSM key-value storage engine library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "nessDB"
+   },
+   {
+    "guess": "FlashDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "FlashDB",
+      "Embedded key-value and time-series database library."
+     ],
+     [
+      "widen",
+      "FlashDB",
+      "Embedded key-value and time-series store library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "FlashDB"
+   },
+   {
+    "guess": "HanoiDB",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "HanoiDB",
+      "Erlang LSM-style storage engine library."
+     ],
+     [
+      "widen",
+      "HanoiDB",
+      "Erlang LSM-tree storage engine, used as a library."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "HanoiDB"
+   },
+   {
+    "guess": "Pogreb",
+    "hot": false,
+    "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+    "votes": [
+     [
+      "widen",
+      "Pogreb",
+      "Embedded Go key-value store library."
+     ],
+     [
+      "widen",
+      "Pogreb",
+      "Embedded key-value store library, an engine, not a server."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Pogreb"
+   }
+  ],
+  "system-on-chip": [
+   {
+    "guess": "8051",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "redirect",
+      "other",
+      "An ISA/core made by many vendors, mapping to no single chip."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller architecture with many vendor parts"
+     ]
+    ],
+    "outcome": "redirect (other)"
+   },
+   {
+    "guess": "MSP430",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "TI MSP430",
+      "Named MCU family like STM32 and LPC, already accepted."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "TI MSP430",
+      "MCU family like the accepted MSP432 and Tiva families."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "TI MSP430"
+   },
+   {
+    "guess": "AVR",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Atmel AVR",
+      "Named MCU family; the bank already has ATmega328P."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Atmel AVR",
+      "MCU family; ATmega328P is already an answer."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Atmel AVR"
+   },
+   {
+    "guess": "ColdFire",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Freescale ColdFire",
+      "Named integrated MCU/embedded family like other accepted families."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Freescale ColdFire",
+      "Integrated embedded MCU family, like the accepted PowerQUICC."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Freescale ColdFire"
+   },
+   {
+    "guess": "PIC",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Microchip PIC",
+      "Named MCU family; PIC32 is already an answer."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Microchip PIC",
+      "Iconic MCU family; PIC32 is already an answer."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Microchip PIC"
+   },
+   {
+    "guess": "H8",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Renesas H8",
+      "Named MCU family with on-chip memory and peripherals."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Renesas H8",
+      "MCU family with on-chip memory and peripherals."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Renesas H8"
+   },
+   {
+    "guess": "Renesas RL78",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Renesas RL78",
+      "Named MCU family like RA4 and STM32."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Renesas RL78",
+      "MCU family like the accepted RA4 and STM32 families."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Renesas RL78"
+   },
+   {
+    "guess": "Renesas RX",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Renesas RX",
+      "Named MCU family like RA4 and STM32."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Renesas RX",
+      "MCU family like the accepted RA4 and STM32 families."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Renesas RX"
+   },
+   {
+    "guess": "M16C",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Renesas M16C",
+      "Named MCU family with integrated memory and peripherals."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Renesas M16C",
+      "MCU family with integrated memory and peripherals."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Renesas M16C"
+   },
+   {
+    "guess": "Z8",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Zilog Z8",
+      "Historical single-chip microcontroller family, covered by the historical ruling."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Zilog Z8",
+      "Historical single-chip microcontroller family, per the historical ruling."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Zilog Z8"
+   },
+   {
+    "guess": "R8C",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Renesas R8C",
+      "Named MCU family with integrated memory and peripherals."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Renesas R8C",
+      "MCU family with integrated memory and peripherals."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Renesas R8C"
+   },
+   {
+    "guess": "RH850",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Renesas RH850",
+      "Automotive MCU family, an embedded SoC kind."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Renesas RH850",
+      "Automotive MCU family; Renesas RA families are already accepted."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Renesas RH850"
+   },
+   {
+    "guess": "eZ8",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Zilog eZ8",
+      "Named MCU family with integrated memory and peripherals."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Zilog eZ8 Encore!",
+      "MCU family with on-chip flash and peripherals."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Zilog eZ8 Encore!"
+   },
+   {
+    "guess": "eZ80",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Zilog eZ80",
+      "Named MCU family with integrated memory and peripherals."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Zilog eZ80",
+      "MCU family with integrated memory and peripherals."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Zilog eZ80"
+   },
+   {
+    "guess": "Infineon C166",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Infineon C166",
+      "Named MCU family with integrated peripherals."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Infineon C166",
+      "MCU family with integrated peripherals."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Infineon C166"
+   },
+   {
+    "guess": "C166",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Infineon C166",
+      "Same MCU family as Infineon C166."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Infineon C166",
+      "MCU family with integrated peripherals; same as Infineon C166."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "alias of Infineon C166 (widened to an answer it already is)"
+   },
+   {
+    "guess": "NEC V850",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "NEC V850",
+      "Named MCU family with integrated memory and peripherals."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "NEC V850",
+      "MCU family with integrated memory and peripherals."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "NEC V850"
+   },
+   {
+    "guess": "MCS-48",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Intel MCS-48",
+      "Historical single-chip computer family, in under the historical ruling."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Intel MCS-48",
+      "Historical single-chip computer family, in under the historical ruling."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Intel MCS-48"
+   },
+   {
+    "guess": "Intel MCS-48",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Intel MCS-48",
+      "Historical single-chip computer family, in under the historical ruling."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Intel MCS-48",
+      "Historical single-chip computer family, in under the historical ruling."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widen dropped: already a name of Intel MCS-48; as its alias: already a key of the entry"
+   },
+   {
+    "guess": "Motorola 6805",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Motorola 6805",
+      "Historical MCU family with on-chip memory and I/O."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Motorola 6805",
+      "Historical single-chip computer family, in under the historical ruling."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Motorola 6805"
+   },
+   {
+    "guess": "Freescale HC11",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Freescale 68HC11",
+      "Named MCU family with integrated memory and peripherals."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Motorola 68HC11",
+      "MCU family with on-chip memory and I/O."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Motorola 68HC11"
+   },
+   {
+    "guess": "Intel MCS-96",
+    "hot": false,
+    "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+    "votes": [
+     [
+      "widen",
+      "Intel MCS-96",
+      "Historical MCU family with on-chip memory and peripherals."
+     ],
+     [
+      "redirect",
+      "family",
+      "Microcontroller family, many parts"
+     ],
+     [
+      "widen",
+      "Intel MCS-96",
+      "Single-chip MCU family, like the accepted STM32 and LPC families."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Intel MCS-96"
+   },
+   {
+    "guess": "StrongARM",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "StrongARM",
+      "Named family; its SA-1100 and SA-1110 are already answers."
+     ],
+     [
+      "redirect",
+      "family",
+      "Family covering SA-1100 and SA-1110 answers"
+     ],
+     [
+      "redirect",
+      "family",
+      "Core family; its SA-1100 and SA-1110 SoCs are separate answers."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "redirect (family)"
+   },
+   {
+    "guess": "NEORV32",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "NEORV32",
+      "Open-source RISC-V SoC project with integrated peripherals."
+     ],
+     [
+      "widen",
+      "NEORV32",
+      "Open-source RISC-V soft-core SoC project"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "NEORV32"
+   },
+   {
+    "guess": "Ricoh 2A03",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Ricoh 2A03",
+      "Whole-system chip with CPU and APU; historical sense counts."
+     ],
+     [
+      "widen",
+      "Ricoh 2A03",
+      "NES chip integrates CPU, sound, DMA on one die"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Ricoh 2A03"
+   },
+   {
+    "guess": "Elkhart Lake",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel Elkhart Lake",
+      "Atom SoC for embedded, like other accepted Atom SoCs."
+     ],
+     [
+      "widen",
+      "Intel Elkhart Lake",
+      "Atom x6000E embedded SoC"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Elkhart Lake"
+   },
+   {
+    "guess": "Panther Lake",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel Panther Lake",
+      "Client SoC like Lunar Lake and Meteor Lake."
+     ],
+     [
+      "widen",
+      "Intel Panther Lake",
+      "Intel client SoC, same class as Lunar Lake"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Panther Lake"
+   },
+   {
+    "guess": "XScale",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel XScale",
+      "Named SoC family; PXA255 is already an answer."
+     ],
+     [
+      "redirect",
+      "family",
+      "Family of PXA chips; several answers already listed"
+     ],
+     [
+      "redirect",
+      "family",
+      "Core family; its PXA255 and PXA270 SoCs are separate answers."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "redirect (family)"
+   },
+   {
+    "guess": "NEC V25",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "NEC V25",
+      "Microcontroller-style CPU with integrated peripherals; historical SoC."
+     ],
+     [
+      "widen",
+      "NEC V25",
+      "Embedded microcontroller integrating CPU, peripherals"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "NEC V25"
+   },
+   {
+    "guess": "Ricoh 5A22",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Ricoh 5A22",
+      "SNES CPU with integrated DMA and I/O; historical sense counts."
+     ],
+     [
+      "widen",
+      "Ricoh 5A22",
+      "SNES CPU integrates DMA, I/O, timers"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Ricoh 5A22"
+   },
+   {
+    "guess": "Apollo Lake",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel Apollo Lake",
+      "Atom SoC, same kind as other accepted Atom SoCs."
+     ],
+     [
+      "widen",
+      "Intel Apollo Lake",
+      "Atom/Celeron SoC generation"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Apollo Lake"
+   },
+   {
+    "guess": "Tunnel Creek",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel Tunnel Creek",
+      "Atom E600 embedded SoC, an integrated system."
+     ],
+     [
+      "widen",
+      "Intel Tunnel Creek",
+      "Atom E600 embedded integrated chip, fair guess"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Tunnel Creek"
+   },
+   {
+    "guess": "Wildcat Lake",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel Wildcat Lake",
+      "Client SoC like Lunar Lake and Meteor Lake."
+     ],
+     [
+      "widen",
+      "Intel Wildcat Lake",
+      "Current Intel low-end SoC, like Lunar Lake"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Wildcat Lake"
+   },
+   {
+    "guess": "Cloverview",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel Cloverview",
+      "Atom Z2760 SoC, an integrated system."
+     ],
+     [
+      "widen",
+      "Intel Cloverview",
+      "Atom Z2760 tablet SoC"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Cloverview"
+   },
+   {
+    "guess": "Avoton",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel Avoton",
+      "Atom C2000 server SoC, an integrated system."
+     ],
+     [
+      "widen",
+      "Intel Atom Avoton",
+      "Atom C2000 server SoC"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Avoton"
+   },
+   {
+    "guess": "Cherry Trail",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel Cherry Trail",
+      "Atom SoC, same kind as other accepted Atom SoCs."
+     ],
+     [
+      "widen",
+      "Intel Atom Cherry Trail",
+      "Atom x5/x7 SoC generation"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Intel Cherry Trail"
+   },
+   {
+    "guess": "Penwell",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "alias",
+      "Intel Atom Z2460",
+      "Penwell is the SoC die of the Z2460 (Medfield)."
+     ],
+     [
+      "widen",
+      "Intel Penwell",
+      "Atom Z24xx phone SoC, successor to Medfield"
+     ],
+     [
+      "alias",
+      "Intel Atom Z2460",
+      "Penwell is the SoC die of Medfield, already an alias."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "alias of Intel Atom Z2460"
+   },
+   {
+    "guess": "Twin Lake-N",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Intel Twin Lake-N",
+      "Alder Lake-N refresh SoC, distinct from the accepted Alder Lake-N."
+     ],
+     [
+      "alias",
+      "Intel Alder Lake-N",
+      "Rebranded refresh of Alder Lake-N, same SoC"
+     ],
+     [
+      "widen",
+      "Intel Twin Lake",
+      "Distinct 2025 refresh line; the bank lists refreshes separately, like Snapdragon 860."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "Intel Twin Lake"
+   },
+   {
+    "guess": "LR35902",
+    "hot": false,
+    "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+    "votes": [
+     [
+      "widen",
+      "Sharp LR35902",
+      "Game Boy SoC with CPU, sound and I/O on one die."
+     ],
+     [
+      "widen",
+      "Sharp LR35902",
+      "Game Boy chip bundles CPU, sound, timers, serial: a whole system on one die"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Sharp LR35902"
+   }
+  ],
+  "x86-cpu-feature-flag": [
+   {
+    "guess": "CLFLUSH",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "CLFLUSH | Cache Line Flush",
+      "Its own CPUID feature bit and cpuinfo flag, so the name is the feature's."
+     ],
+     [
+      "widen",
+      "CLFLUSH",
+      "Own CPUID bit and cpuinfo flag; distinct from CLFLUSHOPT"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "CLFLUSH"
+   },
+   {
+    "guess": "VMFUNC",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "VMFUNC | VM Functions",
+      "A listed VMX capability flag in cpuinfo, named by its mnemonic."
+     ],
+     [
+      "widen",
+      "VMFUNC",
+      "Reported as a VMX capability flag in cpuinfo; feature name"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "VMFUNC"
+   },
+   {
+    "guess": "HRESET",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "HRESET | History Reset",
+      "Own CPUID feature bit and cpuinfo flag; the mnemonic is the feature name."
+     ],
+     [
+      "widen",
+      "HRESET",
+      "Own CPUID bit and cpuinfo flag; feature name"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "HRESET"
+   },
+   {
+    "guess": "INVPCID",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "INVPCID | Invalidate Process-Context Identifier",
+      "Own CPUID bit and cpuinfo flag, related to pcid but distinct."
+     ],
+     [
+      "widen",
+      "INVPCID",
+      "Own CPUID bit and cpuinfo flag; feature name"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "INVPCID"
+   },
+   {
+    "guess": "MOVBE",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "MOVBE | Move Big-Endian",
+      "Own CPUID bit and cpuinfo flag; the name is the feature's."
+     ],
+     [
+      "widen",
+      "MOVBE",
+      "Own CPUID bit and cpuinfo flag; feature name"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "MOVBE"
+   },
+   {
+    "guess": "PCONFIG",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "PCONFIG | Platform Configuration",
+      "Own CPUID feature bit, tied to TME; the mnemonic is the feature name."
+     ],
+     [
+      "widen",
+      "PCONFIG",
+      "Own CPUID bit and cpuinfo flag; feature name"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "PCONFIG"
+   },
+   {
+    "guess": "PREFETCHW",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "PREFETCHW | Prefetch with Intent to Write",
+      "Own CPUID feature bit, shown as 3dnowprefetch in Linux."
+     ],
+     [
+      "widen",
+      "PREFETCHW",
+      "Own CPUID bit; feature name equals mnemonic"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "PREFETCHW"
+   },
+   {
+    "guess": "PTWRITE",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "PTWRITE | Processor Trace Write",
+      "Own CPUID bit under Processor Trace; the mnemonic is the feature name."
+     ],
+     [
+      "widen",
+      "PTWRITE",
+      "Own CPUID bit and cpuinfo flag; subfeature of Processor Trace"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "PTWRITE"
+   },
+   {
+    "guess": "RDTSCP",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "RDTSCP | Read Time-Stamp Counter and Processor ID",
+      "Own CPUID bit and cpuinfo flag, distinct from TSC."
+     ],
+     [
+      "widen",
+      "RDTSCP",
+      "Own CPUID bit and cpuinfo flag; distinct from TSC"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "RDTSCP"
+   },
+   {
+    "guess": "WBNOINVD",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "WBNOINVD | Write Back No Invalidate",
+      "Own CPUID bit and cpuinfo flag; the mnemonic is the feature name."
+     ],
+     [
+      "widen",
+      "WBNOINVD",
+      "Own CPUID bit and cpuinfo flag; feature name"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "WBNOINVD"
+   },
+   {
+    "guess": "XSAVEC",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "XSAVEC | XSAVE with Compaction",
+      "Own CPUID bit and cpuinfo flag, separate from XSAVE and XSAVEOPT."
+     ],
+     [
+      "widen",
+      "XSAVEC",
+      "Separate CPUID bit and cpuinfo flag, not an alias of XSAVE"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "XSAVEC"
+   },
+   {
+    "guess": "PREFETCHWT1",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "PREFETCHWT1 | Prefetch Vector Data with T1 Hint",
+      "Own CPUID feature bit; the mnemonic is the feature name."
+     ],
+     [
+      "widen",
+      "PREFETCHWT1",
+      "Has its own CPUID bit and cpuinfo flag; feature name"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "PREFETCHWT1"
+   },
+   {
+    "guess": "PCOMMIT",
+    "hot": false,
+    "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+    "votes": [
+     [
+      "widen",
+      "PCOMMIT | Persistent Commit",
+      "Formerly a CPUID feature bit and flag, even though deprecated."
+     ],
+     [
+      "widen",
+      "PCOMMIT",
+      "Persistent commit has its own CPUID bit; the name is the feature's name"
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "PCOMMIT"
+   }
+  ]
+ },
+ "subtitles": {
+  "cms": [
+   "Site and content platforms, not static site generators or wikis",
+   "Site and content platforms, not static site generators (Jekyll, Hugo) or wikis"
+  ],
+  "domain-specific-language": [
+   "One-field language; not general-purpose, not a data format",
+   "One-field language; not general-purpose, not a data format; no generic labels"
+  ],
+  "linux-tracing-tool": [
+   "Records execution traces; debuggers and packet sniffers don't count",
+   "Records execution traces, not samples; debuggers, language debuggers, packet sniffers don't count"
+  ],
+  "software-failure": [
+   "A named incident or disaster, not outages or general bug types",
+   "Named bug incident: not attacks, nicknames, operator error, bug types, non-bug outages"
+  ],
+  "system-on-chip": [
+   "The chip itself, not a board or device like Raspberry Pi",
+   "The chip itself, not a board or device (Raspberry Pi), family (XScale), or 8051"
+  ]
+ }
+}

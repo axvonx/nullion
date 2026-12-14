@@ -64,7 +64,7 @@
 | serialization-format | Name a data serialization format | data-graphics-algorithms | approved | 176 | 172 | 414 |
 | shading-technique | Name a shading technique | data-graphics-algorithms | approved | 108 | 89 | 2 |
 | sorting-algorithm | Name a sorting algorithm | data-graphics-algorithms | approved | 67 | 46 | 1 |
-| storage-engine | Name a storage engine | data-graphics-algorithms | approved | 82 | 80 | 3 |
+| storage-engine | Name a storage engine | data-graphics-algorithms | approved | 107 | 105 | 3 |
 | stream-processing-system | Name a stream processing system | data-graphics-algorithms | approved | 109 | 108 | 28 |
 | string-matching-algorithm | Name a string matching algorithm | data-graphics-algorithms | approved | 78 | 77 | 5 |
 | string-similarity-measure | Name a string similarity measure | data-graphics-algorithms | approved | 66 | 65 | 3 |
@@ -153,7 +153,7 @@
 | social-network | Name a social network, current or dead | everyday-computing | approved | 553 | 551 | 69 |
 | software-company | Name a software company, current or defunct | everyday-computing | draft | 0 | 0 | 0 |
 | software-easter-egg | Name a software Easter egg | everyday-computing | draft | 52 | 50 | 84 |
-| software-failure | Name a software failure | everyday-computing | approved | 105 | 103 | 13 |
+| software-failure | Name a software failure | everyday-computing | approved | 113 | 111 | 13 |
 | spreadsheet-function | Name a spreadsheet function | everyday-computing | approved | 504 | 502 | 4 |
 | streaming-device | Name a TV streaming box or media player device | everyday-computing | draft | 85 | 84 | 12 |
 | system-sound | Name a system alert sound | everyday-computing | draft | 0 | 0 | 0 |
@@ -213,7 +213,7 @@
 | exploit-mitigation | Name an exploit mitigation | hardware-security-history | approved | 86 | 84 | 16 |
 | famous-hacker | Name a famous hacker | hardware-security-history | draft | 182 | 181 | 9 |
 | floating-point-format | Name a floating-point format | hardware-security-history | approved | 67 | 65 | 18 |
-| fuzzer | Name a fuzzer | hardware-security-history | approved | 158 | 157 | 24 |
+| fuzzer | Name a fuzzer | hardware-security-history | approved | 191 | 190 | 24 |
 | gpu-microarchitecture | Name a GPU microarchitecture | hardware-security-history | approved | 111 | 109 | 19 |
 | graphics-card | Name a graphics card | hardware-security-history | approved | 366 | 365 | 4 |
 | hacker-group | Name a hacker group | hardware-security-history | draft | 197 | 196 | 12 |
@@ -232,7 +232,7 @@
 | logic-gate | Name a logic gate | hardware-security-history | retired | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | approved | 1210 | 1208 | 31 |
 | memory-technology | Name a computer memory technology | hardware-security-history | approved | 124 | 121 | 28 |
-| microprocessor | Name a microprocessor | hardware-security-history | approved | 527 | 525 | 92 |
+| microprocessor | Name a microprocessor | hardware-security-history | approved | 589 | 587 | 90 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 1903 | 1902 | 871 |
 | personal-computer-1970s | Name a personal computer from the 1970s | hardware-security-history | draft | 68 | 67 | 8 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 70 | 69 | 4 |
@@ -247,7 +247,7 @@
 | soviet-computer | Name a Soviet or Eastern Bloc computer | hardware-security-history | draft | 90 | 88 | 1 |
 | stream-cipher | Name a stream cipher | hardware-security-history | approved | 92 | 90 | 2 |
 | supercomputer-pre-2000 | Name a supercomputer built before 2000 | hardware-security-history | approved | 103 | 101 | 15 |
-| system-on-chip | Name a system on a chip | hardware-security-history | approved | 1108 | 1107 | 40 |
+| system-on-chip | Name a system on a chip | hardware-security-history | approved | 1141 | 1140 | 40 |
 | tech-business-person | Name a tech company founder or CEO | hardware-security-history | draft | 381 | 380 | 12 |
 | tpm2-command | Name a TPM 2.0 command | hardware-security-history | retired | 0 | 0 | 7 |
 | turing-award-winner | Name a Turing Award winner | hardware-security-history | approved | 81 | 80 | 0 |
@@ -256,7 +256,7 @@
 | web-attack | Name a web attack | hardware-security-history | approved | 129 | 127 | 4 |
 | win32-api-function | Name a Windows API function | hardware-security-history | approved | 687 | 685 | 400 |
 | woman-in-computing | Name a woman in computing | hardware-security-history | approved | 236 | 235 | 46 |
-| x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | approved | 113 | 112 | 5 |
+| x86-cpu-feature-flag | Name an x86 CPU feature flag | hardware-security-history | approved | 126 | 125 | 5 |
 | x86-instruction | Name an x86 instruction | hardware-security-history | approved | 1076 | 1074 | 39 |
 | apache-project | Name an Apache Software Foundation project | languages-tools | draft | 295 | 294 | 2 |
 | apple-framework | Name an Apple framework | languages-tools | draft | 69 | 68 | 0 |
@@ -268,7 +268,7 @@
 | build-tool | Name a build tool | languages-tools | approved | 98 | 97 | 4 |
 | c-stdlib-function | Name a C standard library function | languages-tools | draft | 266 | 265 | 0 |
 | ci-service | Name a continuous integration service | languages-tools | approved | 86 | 85 | 5 |
-| cms | Name a CMS or website builder | languages-tools | approved | 238 | 237 | 17 |
+| cms | Name a CMS or website builder | languages-tools | approved | 242 | 241 | 17 |
 | code-formatter | Name a code formatter | languages-tools | approved | 217 | 216 | 48 |
 | code-smell | Name a code smell | languages-tools | approved | 124 | 123 | 2 |
 | compiler | Name a compiler | languages-tools | approved | 303 | 301 | 27 |
@@ -280,8 +280,8 @@
 | dependency-injection-framework | Name a dependency injection framework | languages-tools | approved | 167 | 166 | 20 |
 | design-pattern | Name a design pattern | languages-tools | approved | 216 | 214 | 4 |
 | design-principle | Name a software design principle | languages-tools | approved | 101 | 99 | 8 |
-| documentation-generator | Name a documentation generator | languages-tools | approved | 85 | 84 | 13 |
-| domain-specific-language | Name a domain-specific language | languages-tools | approved | 569 | 568 | 46 |
+| documentation-generator | Name a documentation generator | languages-tools | approved | 97 | 96 | 13 |
+| domain-specific-language | Name a domain-specific language | languages-tools | approved | 597 | 596 | 46 |
 | dotnet-class | Name a .NET class | languages-tools | draft | 332 | 331 | 1 |
 | frontend-ui-library | Name a front-end UI library | languages-tools | approved | 128 | 126 | 8 |
 | garbage-collection-algorithm | Name a garbage collection algorithm | languages-tools | approved | 53 | 51 | 2 |
@@ -367,7 +367,7 @@
 | linux-perf-event | Name a Linux perf event | os-systems | approved | 64 | 63 | 0 |
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | approved | 182 | 180 | 16 |
 | linux-system-call | Name a Linux system call | os-systems | approved | 520 | 518 | 1 |
-| linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 219 | 209 | 32 |
+| linux-tracing-tool | Name a Linux tracing tool | os-systems | approved | 231 | 221 | 31 |
 | lock | Name a type of lock | os-systems | approved | 123 | 17 | 7 |
 | macho-load-command | Name a Mach-O load command | os-systems | retired | 0 | 0 | 7 |
 | macos-command | Name a macOS command | os-systems | draft | 0 | 0 | 0 |
@@ -375,7 +375,7 @@
 | memory-consistency-model | Name a memory consistency model | os-systems | approved | 65 | 63 | 6 |
 | microsoft-api | Name a Microsoft API or framework | os-systems | draft | 160 | 159 | 1 |
 | monitoring-system | Name a monitoring system | os-systems | approved | 262 | 261 | 99 |
-| network-protocol | Name a network protocol | os-systems | approved | 1191 | 1189 | 167 |
+| network-protocol | Name a network protocol | os-systems | approved | 1221 | 1219 | 167 |
 | nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |
 | operating-system | Name an operating system | os-systems | approved | 2229 | 2208 | 26 |
 | routing-protocol | Name a routing protocol | os-systems | approved | 99 | 97 | 8 |

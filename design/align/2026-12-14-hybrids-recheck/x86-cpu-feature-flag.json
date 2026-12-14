@@ -1,0 +1,263 @@
+{
+ "id": "x86-cpu-feature-flag",
+ "prompt": "Name an x86 CPU feature flag",
+ "subtitle": "Flags from CPUID or /proc/cpuinfo, not instructions or CPU models",
+ "has_spec": true,
+ "probes": 45,
+ "accepted": {
+  "3DNow!": "accepted:3DNow!",
+  "ABM": "accepted:ABM",
+  "ADX": "accepted:ADX",
+  "AES": "accepted:AES-NI",
+  "AES-NI": "accepted:AES-NI",
+  "AVX": "accepted:AVX",
+  "AVX-512": "accepted:AVX-512",
+  "AVX-VNNI": "accepted:avx_vnni",
+  "AVX2": "accepted:AVX2",
+  "BMI1": "accepted:BMI1",
+  "BMI2": "accepted:BMI2",
+  "CLMUL": "accepted:PCLMULQDQ",
+  "F16C": "accepted:F16C",
+  "FMA": "accepted:FMA",
+  "HT": "accepted:Hyper-threading",
+  "LZCNT": "accepted:LZCNT",
+  "MMX": "accepted:MMX",
+  "NX": "accepted:NX bit",
+  "PAE": "accepted:PAE",
+  "PCLMULQDQ": "accepted:PCLMULQDQ",
+  "POPCNT": "accepted:POPCNT",
+  "RDRAND": "accepted:RDRAND",
+  "RDSEED": "accepted:RDSEED",
+  "SHA": "accepted:SHA",
+  "SMAP": "accepted:SMAP",
+  "SMEP": "accepted:SMEP",
+  "SSE": "accepted:SSE",
+  "SSE2": "accepted:SSE2",
+  "SSE3": "accepted:SSE3",
+  "SSE4.1": "accepted:SSE4.1",
+  "SSE4.2": "accepted:SSE4.2",
+  "SSSE3": "accepted:SSSE3",
+  "SVM": "accepted:SVM",
+  "TSX": "accepted:TSX",
+  "VT-x": "accepted:VMX",
+  "XSAVE": "accepted:XSAVE",
+  "avx512f": "accepted:AVX512F",
+  "fpu": "accepted:x87",
+  "pclmul": "corrected:PCLMULQDQ",
+  "vmx": "accepted:VMX",
+  "x2APIC": "accepted:x2APIC"
+ },
+ "origin": {
+  "3DNow!": [
+   "prior"
+  ],
+  "ABM": [
+   "prior"
+  ],
+  "ADX": [
+   "prior"
+  ],
+  "AES": [
+   "prior"
+  ],
+  "AES-NI": [
+   "prior"
+  ],
+  "AVX": [
+   "prior"
+  ],
+  "AVX-512": [
+   "prior"
+  ],
+  "AVX-VNNI": [
+   "prior"
+  ],
+  "AVX2": [
+   "prior"
+  ],
+  "BMI1": [
+   "prior"
+  ],
+  "BMI2": [
+   "prior"
+  ],
+  "F16C": [
+   "prior"
+  ],
+  "FMA": [
+   "prior"
+  ],
+  "LZCNT": [
+   "prior"
+  ],
+  "MMX": [
+   "prior"
+  ],
+  "PAE": [
+   "prior"
+  ],
+  "PCLMULQDQ": [
+   "prior"
+  ],
+  "POPCNT": [
+   "prior"
+  ],
+  "RDRAND": [
+   "prior"
+  ],
+  "RDSEED": [
+   "prior"
+  ],
+  "SHA": [
+   "prior"
+  ],
+  "SMAP": [
+   "prior"
+  ],
+  "SMEP": [
+   "prior"
+  ],
+  "SSE": [
+   "prior"
+  ],
+  "SSE2": [
+   "prior"
+  ],
+  "SSE3": [
+   "prior"
+  ],
+  "SSE4.1": [
+   "prior"
+  ],
+  "SSE4.2": [
+   "prior"
+  ],
+  "SSSE3": [
+   "prior"
+  ],
+  "SVM": [
+   "prior"
+  ],
+  "TSX": [
+   "prior"
+  ],
+  "VT-x": [
+   "prior"
+  ],
+  "XSAVE": [
+   "prior"
+  ],
+  "avx512f": [
+   "prior"
+  ],
+  "fpu": [
+   "prior"
+  ],
+  "vmx": [
+   "prior"
+  ],
+  "x2APIC": [
+   "prior"
+  ],
+  "CLMUL": [
+   "haiku"
+  ],
+  "HT": [
+   "haiku",
+   "gemini"
+  ],
+  "NX": [
+   "haiku",
+   "gemini"
+  ],
+  "lm": [
+   "gemini"
+  ],
+  "mpsadbw": [
+   "playtest"
+  ],
+  "pclmul": [
+   "playtest"
+  ],
+  "pshufd": [
+   "playtest"
+  ],
+  "vmpsadbw": [
+   "playtest"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "lm",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "in"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Architecture and mode names: x86-64, AMD64, long mode",
+   "jev": 1.97,
+   "cost": 1
+  },
+  {
+   "guess": "mpsadbw",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "have no CPUID feature bit of their own",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "pshufd",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "have no CPUID feature bit of their own",
+   "jev": 0.09,
+   "cost": 1
+  },
+  {
+   "guess": "vmpsadbw",
+   "from": [
+    "playtest"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "have no CPUID feature bit of their own",
+   "jev": 0.13,
+   "cost": 1
+  }
+ ]
+}

@@ -1,0 +1,832 @@
+{
+ "id": "microprocessor",
+ "prompt": "Name a microprocessor",
+ "subtitle": "A specific CPU chip, not a brand (Pentium, Athlon), architecture, or microcontroller",
+ "rows": [
+  {
+   "guess": "Apple M1 Max",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Same kind of chip as accepted Apple M1/M3"
+  },
+  {
+   "guess": "Apple M1 Ultra",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Apple M-series processor, sibling of accepted M1"
+  },
+  {
+   "guess": "Apple M2 Pro",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Apple M-series processor, sibling of accepted M2"
+  },
+  {
+   "guess": "Apple M2 Max",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Apple M-series processor, sibling of accepted M2"
+  },
+  {
+   "guess": "Apple M3 Pro",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Sibling of accepted Apple M3"
+  },
+  {
+   "guess": "Apple M3 Max",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Sibling of accepted Apple M3"
+  },
+  {
+   "guess": "Apple M4",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Same kind as accepted Apple M3 and M5"
+  },
+  {
+   "guess": "AWS Graviton",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor family"
+  },
+  {
+   "guess": "AMD Renoir",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor design codename"
+  },
+  {
+   "guess": "Apple M3 Ultra",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Sibling of accepted Apple M3"
+  },
+  {
+   "guess": "Apple M1 Pro",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Apple M-series processor, sibling of accepted M1"
+  },
+  {
+   "guess": "Apple M2 Ultra",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Apple M-series processor, sibling of accepted M2"
+  },
+  {
+   "guess": "AWS Graviton2",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor design"
+  },
+  {
+   "guess": "AWS Graviton3",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor design"
+  },
+  {
+   "guess": "AWS Graviton4",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor design"
+  },
+  {
+   "guess": "Marvell ThunderX3",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "Nvidia Grace",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server CPU design"
+  },
+  {
+   "guess": "Ampere Altra",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "AmpereOne",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "AWS Graviton5",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor design"
+  },
+  {
+   "guess": "Kunpeng 916",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "Baikal-T1",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named MIPS-based processor"
+  },
+  {
+   "guess": "Single-chip Cloud Computer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Intel's 48-core research processor chip"
+  },
+  {
+   "guess": "AMD Carrizo-L",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Stoney Ridge",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Barceló",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Dalí",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Pollock",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Hondo",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Beema",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Mullins",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Steppe Eagle",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Crowned Eagle",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Bald Eagle",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Merlin Falcon",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Brown Falcon",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Prairie Falcon",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Great Horned Owl",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD embedded processor codename"
+  },
+  {
+   "guess": "AMD Banded Kestrel",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD embedded processor codename"
+  },
+  {
+   "guess": "AMD Grey Hawk",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD embedded processor codename"
+  },
+  {
+   "guess": "AMD Kyoto",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Toronto",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Gorgon Point",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "Alibaba Yitian 710",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "AMD Opteron A1100",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Arm server processor, codename Seattle"
+  },
+  {
+   "guess": "OpenSPARC T1",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Open-source UltraSPARC T1 processor design"
+  },
+  {
+   "guess": "StrongARM SA-1110",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named microprocessor"
+  },
+  {
+   "guess": "Intel XScale PXA255",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named XScale microprocessor"
+  },
+  {
+   "guess": "Phytium FT-2000",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named processor family"
+  },
+  {
+   "guess": "AMD Trinity",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Kaveri",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Raven Ridge",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "Qualcomm Centriq",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "AMD Richland",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Kabini",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Bristol Ridge",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Picasso",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Lucienne",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Rembrandt",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Phoenix",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "AMD Dragon Range",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "APM X-Gene",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor family"
+  },
+  {
+   "guess": "AMD Strix Point",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named AMD processor codename"
+  },
+  {
+   "guess": "Microsoft Cobalt 100",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "Google Axion",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "Marvell ThunderX2",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "Cavium ThunderX",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "Huawei Kunpeng 920",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "OpenPiton",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Open-source manycore research processor"
+  },
+  {
+   "guess": "StrongARM SA-1100",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named microprocessor"
+  },
+  {
+   "guess": "Ampere eMAG",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "Microsoft Azure Cobalt 200",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Named Arm server processor"
+  },
+  {
+   "guess": "BlackParrot",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Open-source RISC-V multicore processor design"
+  },
+  {
+   "guess": "Intel Timna",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Intel single-chip CPU design with integrated graphics"
+  },
+  {
+   "guess": "Rabbit 2000",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.",
+   "cost": 0,
+   "sibling": "system-on-chip",
+   "hybrid_why": "Z80-derived microprocessor"
+  }
+ ]
+}

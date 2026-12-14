@@ -21,10 +21,72 @@ A single-chip central processing unit, from the 1970s to today, named as the chi
 - Open-source and research cores with a name in their own docs or papers.
 - Apple M1 (align 2026-12-14: Apple M3 and M5 already accepted; M1 is the same kind of chip.)
 - Apple M2 (align 2026-12-14: Sibling of accepted Apple M3 and M5; same level, belongs in.)
+- Apple M4 (align 2026-12-14: Sibling of accepted M1, M2, M3 and M5)
+- AWS Graviton (align 2026-12-14: Named server CPU family like Opteron or Itanium; none of its generations are listed)
+- AMD Renoir (align 2026-12-14: Named AMD processor codename, like accepted Carrizo and Cezanne)
+- AWS Graviton2 (align 2026-12-14: Distinct named server CPU generation)
+- AWS Graviton3 (align 2026-12-14: Distinct named server CPU generation)
+- AWS Graviton4 (align 2026-12-14: Distinct named server CPU generation)
+- Marvell ThunderX3 (align 2026-12-14: Named server CPU, a specific chip design)
+- Nvidia Grace (align 2026-12-14: Named Arm server CPU, a specific chip)
+- Ampere Altra (align 2026-12-14: Named Arm server CPU, a specific chip)
+- AmpereOne (align 2026-12-14: Named Arm server CPU, a specific chip)
+- AWS Graviton5 (align 2026-12-14: Distinct named server CPU generation)
+- Huawei Kunpeng 916 (align 2026-12-14: Named Arm server CPU, a specific chip)
+- Baikal-T1 (align 2026-12-14: Named MIPS-based processor chip)
+- Intel Single-chip Cloud Computer (align 2026-12-14: Named Intel research processor, fits research designs)
+- AMD Carrizo-L (align 2026-12-14: Named AMD processor codename, sibling of accepted Carrizo)
+- AMD Stoney Ridge (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Barceló (align 2026-12-14: Named AMD processor codename like Cezanne)
+- AMD Dalí (align 2026-12-14: Named AMD processor codename like Cezanne)
+- AMD Pollock (align 2026-12-14: Named AMD processor codename like Cezanne)
+- AMD Hondo (align 2026-12-14: Named AMD processor codename like Temash)
+- AMD Beema (align 2026-12-14: Named AMD processor codename like Temash)
+- AMD Mullins (align 2026-12-14: Named AMD processor codename like Temash)
+- AMD Steppe Eagle (align 2026-12-14: Named AMD processor codename like Temash)
+- AMD Crowned Eagle (align 2026-12-14: Named AMD processor codename like Temash)
+- AMD Bald Eagle (align 2026-12-14: Named AMD processor codename like Temash)
+- AMD Merlin Falcon (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Brown Falcon (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Prairie Falcon (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Great Horned Owl (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Banded Kestrel (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Grey Hawk (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Kyoto (align 2026-12-14: Named AMD processor codename like Temash)
+- AMD Toronto (align 2026-12-14: Named AMD processor codename like Temash)
+- AMD Gorgon Point (align 2026-12-14: Named AMD processor codename like Strix Point)
+- Alibaba Yitian 710 (align 2026-12-14: Named Arm server CPU, a specific chip)
+- AMD Opteron A1100 (align 2026-12-14: Named Arm-based Opteron chip; Opteron already accepted)
+- Phytium FT-2000 (align 2026-12-14: Named Arm server CPU, a specific chip)
+- AMD Trinity (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Kaveri (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Raven Ridge (align 2026-12-14: Named AMD processor codename like Cezanne)
+- Qualcomm Centriq (align 2026-12-14: Named Arm server CPU, a specific chip)
+- AMD Richland (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Kabini (align 2026-12-14: Named AMD processor codename like Temash)
+- AMD Bristol Ridge (align 2026-12-14: Named AMD processor codename like Carrizo)
+- AMD Picasso (align 2026-12-14: Named AMD processor codename like Cezanne)
+- AMD Lucienne (align 2026-12-14: Named AMD processor codename like Cezanne)
+- AMD Rembrandt (align 2026-12-14: Named AMD processor codename like Cezanne)
+- AMD Phoenix (align 2026-12-14: Named AMD processor codename like Raphael)
+- AMD Dragon Range (align 2026-12-14: Named AMD processor codename like Raphael)
+- APM X-Gene (align 2026-12-14: Named Arm server CPU, a specific chip)
+- AMD Strix Point (align 2026-12-14: Named AMD processor codename like Raphael)
+- Microsoft Azure Cobalt 100 (align 2026-12-14: Named Arm server CPU; sibling Cobalt 200 is listed)
+- Google Axion (align 2026-12-14: Named Arm server CPU, a specific chip)
+- Marvell ThunderX2 (align 2026-12-14: Named Arm server CPU, a specific chip)
+- Cavium ThunderX (align 2026-12-14: Named Arm server CPU, a specific chip)
+- Huawei Kunpeng 920 (align 2026-12-14: Named Arm server CPU, a specific chip)
+- OpenPiton (align 2026-12-14: Open-source research manycore processor with its own papers)
+- Ampere eMAG (align 2026-12-14: Named Arm server CPU, a specific chip)
+- Microsoft Azure Cobalt 200 (align 2026-12-14: Named Arm server CPU, a specific chip)
+- BlackParrot (align 2026-12-14: Open-source core named in its own docs and papers)
+- Intel Timna (align 2026-12-14: Named Intel processor design, like Pineview)
+- Rabbit 2000 (align 2026-12-14: Named chip sold as a microprocessor, Z80-derived)
 
 ## Out
 - Bare instruction-set names: x86, ARM, MIPS, RISC-V, SPARC, PowerPC. They name an architecture, not a chip.
-- Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.
+- Microcontrollers and single-board computers: PIC16F84, ATmega328, Raspberry Pi. A part is out if it is a microcontroller (on-chip flash/RAM, fixed embedded control role) or a finished board or kit, not a CPU chip; general-purpose CPUs and SoCs with a full application-class CPU (Apple M1 Max, AWS Graviton) count.
 - DSPs, GPUs and NPUs: TMS320C6000, NVIDIA Pascal (also a language).
 - Part numbers, SKUs and steppings: i7-8700K, Ryzen 7 5800X, 80386DX, Coffee Lake-R.
 - Support chips: Intel 8259 interrupt controller, 8253 timer, 8237 DMA controller.
@@ -46,6 +108,69 @@ A single-chip central processing unit, from the 1970s to today, named as the chi
 - 2026-12-14 · Athlon is a brand, not one answer: out until the redirect exists · by: align · owner may veto
 - 2026-12-14 · Intel Pentium is a brand, not one answer: out until the redirect exists · by: align · owner may veto
 - 2026-12-14 · Pentium is a brand, not one answer: out until the redirect exists · by: align · owner may veto
+- 2026-12-14 · Apple M4 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AWS Graviton is in · by: align (Opus tie-break) · owner may veto
+- 2026-12-14 · AMD Renoir is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AWS Graviton2 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AWS Graviton3 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AWS Graviton4 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Marvell ThunderX3 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Nvidia Grace is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Ampere Altra is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AmpereOne is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AWS Graviton5 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Huawei Kunpeng 916 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Baikal-T1 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Intel Single-chip Cloud Computer is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Carrizo-L is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Stoney Ridge is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Barceló is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Dalí is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Pollock is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Hondo is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Beema is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Mullins is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Steppe Eagle is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Crowned Eagle is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Bald Eagle is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Merlin Falcon is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Brown Falcon is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Prairie Falcon is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Great Horned Owl is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Banded Kestrel is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Grey Hawk is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Kyoto is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Toronto is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Gorgon Point is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Alibaba Yitian 710 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Opteron A1100 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Phytium FT-2000 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Trinity is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Kaveri is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Raven Ridge is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Qualcomm Centriq is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Richland is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Kabini is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Bristol Ridge is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Picasso is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Lucienne is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Rembrandt is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Phoenix is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Dragon Range is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · APM X-Gene is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · AMD Strix Point is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Microsoft Azure Cobalt 100 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Google Axion is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Marvell ThunderX2 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Cavium ThunderX is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Huawei Kunpeng 920 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · OpenPiton is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Ampere eMAG is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Microsoft Azure Cobalt 200 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · BlackParrot is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Intel Timna is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · Rabbit 2000 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · the Out line on system-on-chip tests the property, not the label (GitHub #9; was: "Microcontrollers, single-board computers and SoC marketing names: PIC16F84, ATmega328, Raspberry Pi. Counted only if the source itself calls the part a microprocessor.") · by: align (Sonnet, from the hybrids' rulings) · owner may veto
 
 ## Levels
 - AMD Athlon: brand → redirect (not built yet; no guess spent)

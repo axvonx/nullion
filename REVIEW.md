@@ -180,6 +180,20 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
   changed its mind on about 8 names between two runs (Frank Greene and SD card slot out; Carlos Guestrin and Ellen
   Ullman in), so the borderline rulings are worth a glance. Strike a line in the report or tell Claude a name: it
   removes or restores it.
+- **Hybrids, GitHub #9 (2026-12-14): veto any ruling or rewritten Out line.** 12 sibling exclusions turned away 284
+  names that are members by the category's own property; `design/align/misaligned-2026-12-14-hybrids.md` rules each
+  (two Sonnet calls, Opus on a split): 230 new `(auto)` answers (62 SoCs into microprocessor such as Apple M4 and AWS
+  Graviton; Lektor and Publii into cms; outages caused by a software flaw into software-failure), 41 aliases (13 versions of
+  Windows CE, Mobile, Phone and RT, such as Windows CE 4.2), 12 kept out (Hugo-style generators in cms, Xdebug, Fail Whale, 8051,
+  StrongARM). Each card's Out line now tests the property, not the label (`…-hybrids-outlines.md`, old text kept in a
+  Rulings line; two fixed by hand). A fresh Sonnet reading only the cards rules all 284 as ruled
+  (`…-hybrids-check.md`). Five subtitles changed (4 you had ticked): unticked on `REVIEW-subtitles.md`. **Look at
+  system-on-chip:** Opus decided 25 of its 39, and it took in microcontroller families (PIC, AVR, MSP430) while its
+  subtitle keeps families out. Ports (`design/align/gaps-2026-12-14-ports.md`): 30 protocols that only
+  well-known-port had become network-protocol answers (XNS, AppleTalk, SUPDUP), 20 service names became aliases (SMTP
+  submission → SMTP), 12 dropped. Align recheck (`design/align/2026-12-14-hybrids-recheck/`): 0 misaligned in 10 of the 12; software-failure
+  0 after its subtitle was redone to keep attacks out; mobile-operating-system's skins (MIUI, EMUI) turned misaligned
+  though neither its subtitle nor its skins line changed (excluded on master's cards). Strike a line or tell Claude a name.
 - **Six categories' Inbox finds wait on a scope edge (2026-12-07).** Inbox triage after the full routing pass
   (`docs/research/proactive-coverage.md` §5) accepted nothing in these, because its spot-check judged too many
   accepted lines out of scope. Say where each edge is and the lines go in (or out) on the next triage:

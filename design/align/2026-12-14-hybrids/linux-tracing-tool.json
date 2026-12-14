@@ -1,0 +1,161 @@
+{
+ "id": "linux-tracing-tool",
+ "prompt": "Name a Linux tracing tool",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "heaptrack",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Records allocation stack traces of Linux user-space programs"
+  },
+  {
+   "guess": "Hotspot",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Viewer and analyser of Linux perf traces"
+  },
+  {
+   "guess": "memray",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Traces every allocation call in Python programs on Linux"
+  },
+  {
+   "guess": "Xdebug",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "PHP extension with function-call tracing"
+  },
+  {
+   "guess": "ROCProfiler",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Traces HIP/HSA API calls and kernels on Linux"
+  },
+  {
+   "guess": "Bytehound",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Linux memory tracer recording every allocation event"
+  },
+  {
+   "guess": "Vampir",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Trace viewer for OTF2 execution traces"
+  },
+  {
+   "guess": "Paraver",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Viewer and analyser of execution trace files"
+  },
+  {
+   "guess": "Extrae",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Instrumenting tracer producing execution trace files on Linux"
+  },
+  {
+   "guess": "Scalasca",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Analyses recorded execution traces of parallel programs"
+  },
+  {
+   "guess": "Score-P",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Instruments programs to record execution traces on Linux"
+  },
+  {
+   "guess": "magic-trace",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Linux tracer recording control flow via Intel PT"
+  },
+  {
+   "guess": "Palanteer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Instrumentation tracer recording C++/Python execution events"
+  },
+  {
+   "guess": "VizTracer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Pure profilers that sample or count without recording a trace: OProfile in sampling mode, bcc `profile`.",
+   "cost": 0,
+   "sibling": "profiler",
+   "hybrid_why": "Traces Python function calls, a user-space call tracer"
+  }
+ ]
+}

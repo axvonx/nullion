@@ -87,6 +87,8 @@ id: cms · domain: languages-tools · status: approved
 - Oracle Content Management (auto)
 - Microsoft SharePoint (auto)
 - Windows Live Spaces | MSN Spaces (auto)
+- Lektor (auto)
+- Publii (auto)
 
 ## Race condition
 - Textpattern | Txp (auto)
@@ -122,7 +124,7 @@ id: cms · domain: languages-tools · status: approved
 - Sitefinity | Progress Sitefinity (auto)
 - Zotonic (auto)
 - Alfresco Community Edition (auto)
-- Blox CMS (auto)
+- Blox CMS | Blox (auto)
 - LiveStreet CMS | http://livestreetcms.com/ (auto)
 - Neos | https://en.wikipedia.org/wiki/TYPO3#Neos | Neos CMS (auto)
 - LiveStreet | https://github.com/livestreet/livestreet (auto)
@@ -133,6 +135,7 @@ id: cms · domain: languages-tools · status: approved
 - Vox (auto)
 - WebPlus (auto)
 - XMLNuke (auto)
+- Primo (auto)
 
 ## Heisenbug
 - Ametys CMS | Ametys (auto)
@@ -211,13 +214,13 @@ id: cms · domain: languages-tools · status: approved
 - XOOPS (auto)
 - Adobe Muse | Muse (auto)
 - Webs | Freewebs (auto)
-- NetObjects Fusion (auto)
+- NetObjects Fusion | NetObjects (auto)
 - Tripod (auto)
 - Contao | TYPOlight (auto)
 - Mezzanine (auto)
 - ClassicPress (auto)
 - Hygraph | GraphCMS (auto)
-- Cockpit (auto)
+- Cockpit | Cockpit CMS (auto)
 - KeystoneJS (auto)
 - Decap CMS | Decap (auto)
 - TinaCMS (auto)
@@ -232,11 +235,11 @@ id: cms · domain: languages-tools · status: approved
 - Medusa (auto)
 - Sylius (auto)
 - NodeBB (auto)
-- UBB.threads (auto)
-- Hippo CMS (auto)
+- UBB.threads | UBB (auto)
+- Hippo CMS | brXM (auto)
 - Jahia (auto)
 - Crafter CMS | Crafter (auto)
-- Brightspot (auto)
+- Brightspot | Brightspot CMS (auto)
 - SDL Tridion | Tridion (auto)
 - Sling CMS | Apache Sling CMS (auto)
 - Midgard CMS (auto)
@@ -248,6 +251,7 @@ id: cms · domain: languages-tools · status: approved
 - Nuxeo (auto)
 - Readymag (auto)
 - Viaweb | Yahoo Store (auto)
+- HubPress (auto)
 
 ## Bit Flip
 - Blosxom

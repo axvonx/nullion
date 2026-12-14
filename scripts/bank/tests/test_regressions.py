@@ -3689,3 +3689,23 @@ class AliasPassApproved(unittest.TestCase):
             got, text, _ = self.alias_pass(sb, NoSF())
         self.assertIn("- Swift | Swift-X (auto)", text)
         self.assertEqual(got["refused"], 0)
+
+
+class AlignHybridsHelpers(unittest.TestCase):
+    """align-hybrids.py (GitHub #9): a port line's protocol name, and the examples an Out line rewrite must keep."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.m = load("align_hybrids_for_tests", "scripts/bank/align-hybrids.py")
+
+    def test_protocol_name_skips_port_numbers(self):
+        self.assertEqual(self.m.protocol_name(["110", "POP3", "port 110", "Post Office Protocol"]), "Post Office Protocol")
+        self.assertEqual(self.m.protocol_name(["9418", "git"]), "git")
+        with self.assertRaises(AssertionError):
+            self.m.protocol_name(["110", "port 110"])
+
+    def test_examples_are_names_not_prose(self):
+        line = ("- Generic static site generators: Hugo, Jekyll are out unless a documentation generator is their named "
+                "purpose (MkDocs and VitePress stay in).")
+        self.assertEqual(self.m.examples(line), ["MkDocs", "VitePress", "Hugo", "Jekyll"])
+        self.assertEqual(self.m.examples("- Pure profilers that sample or count without recording a trace."), [])

@@ -75,6 +75,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - AMD Secure Memory Encryption | 19. AMD Memory Encryption | SME (auto)
 - Intel Trust Domain Extensions | 22. Intel Trust Domain Extensions (auto)
 - bus_lock_detect | 27. Bus lock detection and handling (auto)
+- CLFLUSH | Cache Line Flush (auto)
 
 ## Heisenbug
 - AMX | Advanced Matrix Extensions | Intel AMX (auto)
@@ -123,6 +124,18 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - gfni | Galois Field New Instructions (auto)
 - PSE-36 (auto)
 - Hardware Duty Cycling | Duty Cycling | HDC (auto)
+- VMFUNC | VM Functions (auto)
+- HRESET | History Reset (auto)
+- INVPCID | Invalidate Process-Context Identifier (auto)
+- MOVBE | Move Big-Endian (auto)
+- PCONFIG | Platform Configuration (auto)
+- PREFETCHW | Prefetch with Intent to Write (auto)
+- PTWRITE | Processor Trace Write (auto)
+- RDTSCP | Read Time-Stamp Counter and Processor ID (auto)
+- WBNOINVD | Write Back No Invalidate (auto)
+- XSAVEC | XSAVE with Compaction (auto)
+- PREFETCHWT1 | Prefetch Vector Data with T1 Hint (auto)
+- PCOMMIT | Persistent Commit (auto)
 
 ## Bit Flip
 - MPX | Intel MPX | Memory Protection Extensions

@@ -1,0 +1,503 @@
+{
+ "id": "network-protocol",
+ "prompt": "Name a network protocol",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "Display Support Protocol",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 33 | dsp | Display Support Protocol"
+  },
+  {
+   "guess": "SMTP submission",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 587 | SMTP submission | submission | port 587"
+  },
+  {
+   "guess": "NIC Host Name Server",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 101 | hostname | NIC Host Name Server"
+  },
+  {
+   "guess": "zeroconf",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 5353 | mdns | Bonjour | zeroconf"
+  },
+  {
+   "guess": "opentelemetry",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 4317 | opentelemetry | OTLP gRPC"
+  },
+  {
+   "guess": "MSN Messenger",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 1863 | msnp | MSN Messenger"
+  },
+  {
+   "guess": "npp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 92 | npp"
+  },
+  {
+   "guess": "wsman",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 5985 | wsman | winrm"
+  },
+  {
+   "guess": "corba-iiop",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 683 | corba-iiop | IIOP | 535"
+  },
+  {
+   "guess": "Radio Control Protocol",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 469 | rcp | Radio Control Protocol"
+  },
+  {
+   "guess": "re-mail-ck",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 50 | re-mail-ck"
+  },
+  {
+   "guess": "xdmcp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 177 | xdmcp"
+  },
+  {
+   "guess": "xns-time",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 52 | xns-time"
+  },
+  {
+   "guess": "xns-ch",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 54 | xns-ch"
+  },
+  {
+   "guess": "xns-auth",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 56 | xns-auth"
+  },
+  {
+   "guess": "xns-mail",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 58 | xns-mail"
+  },
+  {
+   "guess": "NetBIOS Name Service",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 137 | NetBIOS Name Service | netbios-ns"
+  },
+  {
+   "guess": "supdup",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 95 | supdup"
+  },
+  {
+   "guess": "Route Access Protocol",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 38 | Route Access Protocol | rap"
+  },
+  {
+   "guess": "cmip-man",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 163 | cmip-man"
+  },
+  {
+   "guess": "cacp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 190 | cacp | gacp"
+  },
+  {
+   "guess": "at-rtmp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 201 | at-rtmp"
+  },
+  {
+   "guess": "at-nbp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 202 | at-nbp"
+  },
+  {
+   "guess": "at-echo",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 204 | at-echo"
+  },
+  {
+   "guess": "at-zis",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 206 | at-zis"
+  },
+  {
+   "guess": "aurp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 387 | aurp"
+  },
+  {
+   "guess": "9pfs",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 564 | 9pfs"
+  },
+  {
+   "guess": "dhcp-failover",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 647 | dhcp-failover"
+  },
+  {
+   "guess": "iso-tp0",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 146 | iso-tp0"
+  },
+  {
+   "guess": "gist",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 270 | gist"
+  },
+  {
+   "guess": "imsp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 406 | imsp"
+  },
+  {
+   "guess": "hyper-g",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 418 | hyper-g"
+  },
+  {
+   "guess": "lmp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 701 | lmp"
+  },
+  {
+   "guess": "iris-beep",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 702 | iris-beep"
+  },
+  {
+   "guess": "pop2",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 109 | pop2"
+  },
+  {
+   "guess": "NETCONF over SSH",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 830 | netconf-ssh | NETCONF over SSH"
+  },
+  {
+   "guess": "prospero",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 191 | prospero"
+  },
+  {
+   "guess": "pwdgen",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 129 | pwdgen"
+  },
+  {
+   "guess": "qmqp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 628 | qmqp"
+  },
+  {
+   "guess": "syslog over TLS",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 6514 | syslog-tls | syslog over TLS"
+  },
+  {
+   "guess": "ManageSieve",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 4190 | sieve | ManageSieve"
+  },
+  {
+   "guess": "rpki-rtr",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 323 | rpki-rtr"
+  },
+  {
+   "guess": "twamp-control",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 862 | twamp-control | TWAMP"
+  },
+  {
+   "guess": "xmpp-server",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 5269 | xmpp-server"
+  },
+  {
+   "guess": "xns-courier",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 165 | xns-courier"
+  },
+  {
+   "guess": "cisco-tdp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 711 | cisco-tdp"
+  },
+  {
+   "guess": "matip-type-a",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 350 | matip-type-a"
+  },
+  {
+   "guess": "Modbus secure",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 802 | mbap-s | Modbus secure"
+  },
+  {
+   "guess": "pdap",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 344 | pdap"
+  },
+  {
+   "guess": "SNMP Unix Multiplexer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 199 | smux | SNMP Unix Multiplexer"
+  },
+  {
+   "guess": "sgcp",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 440 | sgcp"
+  },
+  {
+   "guess": "Simple Asynchronous File Transfer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 487 | saft | Simple Asynchronous File Transfer"
+  },
+  {
+   "guess": "Registry Registrar Protocol",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 648 | rrp | Registry Registrar Protocol"
+  },
+  {
+   "guess": "NetBIOS Datagram Service",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 138 | NetBIOS Datagram Service | NetBIOS datagram | netbios-dgm"
+  },
+  {
+   "guess": "NetBIOS Session Service",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 139 | NetBIOS Session Service | NetBIOS-SSN | NetBIOS session | SMB over NetBIOS"
+  },
+  {
+   "guess": "Kerberos change password",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 464 | kpasswd | Kerberos change password | kpasswd5 | 761"
+  },
+  {
+   "guess": "DHCPv6 client",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 546 | DHCPv6 client"
+  },
+  {
+   "guess": "http-rpc-epmap",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 593 | http-rpc-epmap | RPC over HTTP"
+  },
+  {
+   "guess": "IPsec NAT-T",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 4500 | nat-t-ike | IPsec NAT-T | sae-urn"
+  },
+  {
+   "guess": "ntalk",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 518 | ntalk | talk | 517"
+  },
+  {
+   "guess": "IRC over TLS",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 6697 | ircs-u | IRC over TLS"
+  },
+  {
+   "guess": "git",
+   "from": [
+    "hybrids"
+   ],
+   "class": "gap",
+   "clause": "well-known-port line 9418 | git"
+  }
+ ]
+}

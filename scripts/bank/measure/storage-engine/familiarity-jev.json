@@ -254,5 +254,169 @@
  "Gemini": {
   "score": 1.05,
   "confidence": 0.46
+ },
+ "DBM": {
+  "score": 2.25,
+  "confidence": 0.48
+ },
+ "ISAM": {
+  "score": 1.65,
+  "confidence": 0.59
+ },
+ "PalDB": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "FEDERATED": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "SphinxSE": {
+  "score": 0.6,
+  "confidence": 0.71
+ },
+ "Xodus": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "DuckDB": {
+  "score": 1.58,
+  "confidence": 0.64
+ },
+ "MERGE": {
+  "score": 1.07,
+  "confidence": 0.74
+ },
+ "SEQUENCE": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "Verneuil": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "cdb": {
+  "score": 1.02,
+  "confidence": 0.68
+ },
+ "Hekaton": {
+  "score": 1.14,
+  "confidence": 0.72
+ },
+ "Krati": {
+  "score": 0.37,
+  "confidence": 0.84
+ },
+ "Shore Storage Manager": {
+  "score": 0.72,
+  "confidence": 0.64
+ },
+ "Sparkey": {
+  "score": 0.83,
+  "confidence": 0.6
+ },
+ "UnQLite": {
+  "score": 0.59,
+  "confidence": 0.71
+ },
+ "libmdbx": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "redb": {
+  "score": 1.26,
+  "confidence": 0.68
+ },
+ "Chronicle Map": {
+  "score": 0.57,
+  "confidence": 0.73
+ },
+ "Metakit": {
+  "score": 0.74,
+  "confidence": 0.7
+ },
+ "BabuDB": {
+  "score": 0.95,
+  "confidence": 0.53
+ },
+ "BuntDB": {
+  "score": 0.69,
+  "confidence": 0.76
+ },
+ "DBreeze": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "EmbedDB": {
+  "score": 0.7,
+  "confidence": 0.67
+ },
+ "IonDB": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "LeanStore": {
+  "score": 0.48,
+  "confidence": 0.78
+ },
+ "MDBM": {
+  "score": 1.06,
+  "confidence": 0.48
+ },
+ "NutsDB": {
+  "score": 0.77,
+  "confidence": 0.76
+ },
+ "SlateDB": {
+  "score": 0.74,
+  "confidence": 0.75
+ },
+ "SplinterDB": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "TidesDB": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Tonbo": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Vedis": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "nessDB": {
+  "score": 1.48,
+  "confidence": 0.26
+ },
+ "FlashDB": {
+  "score": 0.65,
+  "confidence": 0.7
+ },
+ "HanoiDB": {
+  "score": 0.88,
+  "confidence": 0.58
+ },
+ "Pogreb": {
+  "score": 0.92,
+  "confidence": 0.55
+ },
+ "MapDB": {
+  "score": 1.19,
+  "confidence": 0.74
+ },
+ "SwayDB": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "TideSQL": {
+  "score": 0.44,
+  "confidence": 0.79
+ },
+ "VIDEX Storage Engine": {
+  "score": 0.19,
+  "confidence": 0.92
  }
 }

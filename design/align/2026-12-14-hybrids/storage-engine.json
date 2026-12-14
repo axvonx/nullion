@@ -1,0 +1,293 @@
+{
+ "id": "storage-engine",
+ "prompt": "Name a storage engine",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "Krati",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded persistent hash-based data store library for Java"
+  },
+  {
+   "guess": "Shore",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Shore storage manager, an embeddable storage engine for research"
+  },
+  {
+   "guess": "Sparkey",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Spotify's embedded constant key-value storage library"
+  },
+  {
+   "guess": "UnQLite",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded key-value and document storage engine library"
+  },
+  {
+   "guess": "libmdbx",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded B-tree key-value storage library, an LMDB derivative"
+  },
+  {
+   "guess": "redb",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded copy-on-write B-tree key-value store library in Rust"
+  },
+  {
+   "guess": "Chronicle Map",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded off-heap persistent key-value store library for Java"
+  },
+  {
+   "guess": "Metakit",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded database library storing records in its own file format"
+  },
+  {
+   "guess": "BabuDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded LSM-tree key-value store library in Java"
+  },
+  {
+   "guess": "BuntDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded in-memory key-value store library with persistence"
+  },
+  {
+   "guess": "DBreeze",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded transactional key-value storage engine library for .NET"
+  },
+  {
+   "guess": "EmbedDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded storage engine library for sensor devices"
+  },
+  {
+   "guess": "IonDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded key-value storage engine for microcontrollers"
+  },
+  {
+   "guess": "LeanStore",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Research storage engine with buffer manager and B-trees"
+  },
+  {
+   "guess": "MDBM",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Yahoo's memory-mapped hash key-value storage library"
+  },
+  {
+   "guess": "NutsDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded Bitcask-style key-value storage engine in Go"
+  },
+  {
+   "guess": "SlateDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded LSM storage engine writing to object storage"
+  },
+  {
+   "guess": "SplinterDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded key-value store library, a high-performance storage engine"
+  },
+  {
+   "guess": "TidesDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Self-described LSM storage engine library"
+  },
+  {
+   "guess": "Tonbo",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded LSM-tree storage engine library in Rust"
+  },
+  {
+   "guess": "upscaledb",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded B-tree key-value database library"
+  },
+  {
+   "guess": "Vedis",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded key-value datastore library from the UnQLite author"
+  },
+  {
+   "guess": "nessDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded LSM-tree key-value storage engine"
+  },
+  {
+   "guess": "FlashDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded key-value and time-series store library for microcontrollers"
+  },
+  {
+   "guess": "HanoiDB",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Erlang LSM-tree key-value storage engine"
+  },
+  {
+   "guess": "Pogreb",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Whole database servers and products: PostgreSQL, MySQL, Oracle, Cassandra, MongoDB. The engine under them counts; the server does not.",
+   "cost": 0,
+   "sibling": "database",
+   "hybrid_why": "Embedded hash-indexed key-value store library for Go"
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "id": "mobile-operating-system",
+ "prompt": "Name a smartphone or mobile operating system",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "Windows CE 4.2",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Windows CE, base of Windows Mobile 2003, named in card"
+  },
+  {
+   "guess": "Windows Mobile 5",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Windows Mobile PDA/phone OS"
+  },
+  {
+   "guess": "Windows Mobile 6",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Windows Mobile PDA/phone OS"
+  },
+  {
+   "guess": "Windows Pocket PC 2000",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Pocket PC PDA OS, named in card"
+  },
+  {
+   "guess": "Windows Pocket PC 2002",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Pocket PC PDA OS, named in card"
+  },
+  {
+   "guess": "Windows RT 8.1",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "ARM tablet OS"
+  },
+  {
+   "guess": "Windows CE 1.0",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Windows CE, handheld PC/PDA OS, named in card"
+  },
+  {
+   "guess": "Windows CE 2.0",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Windows CE, handheld PC/PDA OS, named in card"
+  },
+  {
+   "guess": "Windows CE 3.0",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Windows CE, base of Pocket PC 2000, named in card"
+  },
+  {
+   "guess": "Windows Phone 7.8",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Smartphone OS, Windows Phone line"
+  },
+  {
+   "guess": "Windows CE 2.1",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Windows CE, handheld/PDA OS, named in card"
+  },
+  {
+   "guess": "Windows CE 2.11",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Windows CE, handheld/PDA OS, named in card"
+  },
+  {
+   "guess": "Windows CE 2.12",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Desktop and laptop OSes: Windows, macOS, ChromeOS, Linux distributions.",
+   "cost": 0,
+   "sibling": "windows-version",
+   "hybrid_why": "Windows CE, handheld/PDA OS, named in card"
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "id": "fuzzer",
+ "prompt": "Name a fuzzer",
+ "subtitle": "Not web proxies or scanners like Burp Suite or OWASP ZAP; not ClusterFuzz or OSS-Fuzz",
+ "rows": [
+  {
+   "guess": "PowerFuzzer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Web application fuzzer"
+  },
+  {
+   "guess": "PROTOS",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Protocol robustness test suite, a protocol fuzzer"
+  },
+  {
+   "guess": "sfuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Simple fuzzer for network protocols"
+  },
+  {
+   "guess": "Netzob",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Protocol modeling tool with fuzzing engine"
+  },
+  {
+   "guess": "bfbtester",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Brute-force binary tester that fuzzes program inputs"
+  },
+  {
+   "guess": "easyfuzzer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "General-purpose fuzzer"
+  },
+  {
+   "guess": "FileFuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "File-format fuzzer for Windows"
+  },
+  {
+   "guess": "ftp-fuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "FTP server fuzzer"
+  },
+  {
+   "guess": "Fuddly",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Fuzzing and data-manipulation framework"
+  },
+  {
+   "guess": "Fusil",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Python fuzzing framework that finds crashes in programs"
+  },
+  {
+   "guess": "fuzzap",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Fuzzes Wi-Fi access-point frames to crash clients"
+  },
+  {
+   "guess": "fuzzball2",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "TCP/IP stack fuzzer"
+  },
+  {
+   "guess": "Fuzzowski",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Network protocol fuzzer"
+  },
+  {
+   "guess": "fuzztalk",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "XML-driven fuzzing framework"
+  },
+  {
+   "guess": "PyJFuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "JSON fuzzing framework"
+  },
+  {
+   "guess": "sshfuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "SSH protocol fuzzer"
+  },
+  {
+   "guess": "tlsfuzzer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "TLS test suite and fuzzer"
+  },
+  {
+   "guess": "VoIPER",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "VoIP fuzzing toolkit"
+  },
+  {
+   "guess": "WebSlayer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Web application fuzzer"
+  },
+  {
+   "guess": "sandsifter",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Fuzzes x86 CPU instructions to find hidden ones"
+  },
+  {
+   "guess": "AJPfuzzer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Fuzzer for AJP protocol"
+  },
+  {
+   "guess": "backfuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Multi-protocol network fuzzer"
+  },
+  {
+   "guess": "capfuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Fuzzer built on captured web traffic"
+  },
+  {
+   "guess": "CIRT Fuzzer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Fuzzer for network protocols"
+  },
+  {
+   "guess": "Dizzy",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Protocol fuzzing framework"
+  },
+  {
+   "guess": "doona",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Network daemon fuzzer, fork of bed"
+  },
+  {
+   "guess": "JBroFuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "OWASP web protocol fuzzer"
+  },
+  {
+   "guess": "malybuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Network protocol fuzzer"
+  },
+  {
+   "guess": "PROTOS SIP",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "SIP protocol fuzzing test suite"
+  },
+  {
+   "guess": "spiderpig-pdffuzzer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "PDF file-format fuzzer"
+  },
+  {
+   "guess": "taof",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "The Art of Fuzzing, a proxy-based network fuzzer"
+  },
+  {
+   "guess": "tftp-fuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "TFTP server fuzzer"
+  },
+  {
+   "guess": "uniofuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Fuzzer by name and purpose"
+  },
+  {
+   "guess": "WSFuzzer",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Web services SOAP fuzzer"
+  },
+  {
+   "guess": "peach-fuzz",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Vulnerability scanners and web proxies (Nessus, nikto, Burp Suite), even where they include a fuzzing feature.",
+   "cost": 0,
+   "sibling": "penetration-testing-tool",
+   "hybrid_why": "Peach, a named fuzzing framework"
+  }
+ ]
+}

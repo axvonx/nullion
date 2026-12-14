@@ -2102,5 +2102,253 @@
  "Apple M2": {
   "score": 3.04,
   "confidence": 0.4
+ },
+ "Apple M4": {
+  "score": 2.48,
+  "confidence": 0.5
+ },
+ "AWS Graviton": {
+  "score": 1.86,
+  "confidence": 0.53
+ },
+ "AMD Renoir": {
+  "score": 2.02,
+  "confidence": 0.58
+ },
+ "AWS Graviton2": {
+  "score": 1.64,
+  "confidence": 0.62
+ },
+ "AWS Graviton3": {
+  "score": 1.59,
+  "confidence": 0.62
+ },
+ "AWS Graviton4": {
+  "score": 1.28,
+  "confidence": 0.69
+ },
+ "Marvell ThunderX3": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "Nvidia Grace": {
+  "score": 1.2,
+  "confidence": 0.73
+ },
+ "Ampere Altra": {
+  "score": 1.18,
+  "confidence": 0.72
+ },
+ "AmpereOne": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "AWS Graviton5": {
+  "score": 1.19,
+  "confidence": 0.7
+ },
+ "Huawei Kunpeng 916": {
+  "score": 0.8,
+  "confidence": 0.74
+ },
+ "Baikal-T1": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Intel Single-chip Cloud Computer": {
+  "score": 0.54,
+  "confidence": 0.73
+ },
+ "AMD Carrizo-L": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "AMD Stoney Ridge": {
+  "score": 0.74,
+  "confidence": 0.72
+ },
+ "AMD Barceló": {
+  "score": 1.34,
+  "confidence": 0.53
+ },
+ "AMD Dalí": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "AMD Pollock": {
+  "score": 0.78,
+  "confidence": 0.6
+ },
+ "AMD Hondo": {
+  "score": 0.63,
+  "confidence": 0.7
+ },
+ "AMD Beema": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "AMD Mullins": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "AMD Steppe Eagle": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "AMD Crowned Eagle": {
+  "score": 0.68,
+  "confidence": 0.64
+ },
+ "AMD Bald Eagle": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "AMD Merlin Falcon": {
+  "score": 0.23,
+  "confidence": 0.88
+ },
+ "AMD Brown Falcon": {
+  "score": 0.43,
+  "confidence": 0.77
+ },
+ "AMD Prairie Falcon": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "AMD Great Horned Owl": {
+  "score": 0.54,
+  "confidence": 0.76
+ },
+ "AMD Banded Kestrel": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "AMD Grey Hawk": {
+  "score": 0.47,
+  "confidence": 0.79
+ },
+ "AMD Kyoto": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "AMD Toronto": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "AMD Gorgon Point": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Alibaba Yitian 710": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "AMD Opteron A1100": {
+  "score": 0.61,
+  "confidence": 0.69
+ },
+ "Phytium FT-2000": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "AMD Trinity": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "AMD Kaveri": {
+  "score": 1.37,
+  "confidence": 0.66
+ },
+ "AMD Raven Ridge": {
+  "score": 1.47,
+  "confidence": 0.62
+ },
+ "Qualcomm Centriq": {
+  "score": 0.9,
+  "confidence": 0.74
+ },
+ "AMD Richland": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "AMD Kabini": {
+  "score": 0.84,
+  "confidence": 0.73
+ },
+ "AMD Bristol Ridge": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "AMD Picasso": {
+  "score": 0.55,
+  "confidence": 0.74
+ },
+ "AMD Lucienne": {
+  "score": 0.87,
+  "confidence": 0.67
+ },
+ "AMD Rembrandt": {
+  "score": 1.36,
+  "confidence": 0.64
+ },
+ "AMD Phoenix": {
+  "score": 1.24,
+  "confidence": 0.7
+ },
+ "AMD Dragon Range": {
+  "score": 0.98,
+  "confidence": 0.68
+ },
+ "APM X-Gene": {
+  "score": 0.48,
+  "confidence": 0.76
+ },
+ "AMD Strix Point": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "Microsoft Azure Cobalt 100": {
+  "score": 0.36,
+  "confidence": 0.84
+ },
+ "Google Axion": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "Marvell ThunderX2": {
+  "score": 0.64,
+  "confidence": 0.68
+ },
+ "Cavium ThunderX": {
+  "score": 0.58,
+  "confidence": 0.73
+ },
+ "Huawei Kunpeng 920": {
+  "score": 0.85,
+  "confidence": 0.78
+ },
+ "OpenPiton": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Ampere eMAG": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "Microsoft Azure Cobalt 200": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "BlackParrot": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "Intel Timna": {
+  "score": 0.27,
+  "confidence": 0.86
+ },
+ "Rabbit 2000": {
+  "score": 0.68,
+  "confidence": 0.68
  }
 }

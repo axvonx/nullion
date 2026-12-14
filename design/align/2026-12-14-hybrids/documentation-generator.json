@@ -1,0 +1,139 @@
+{
+ "id": "documentation-generator",
+ "prompt": "Name a documentation generator",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "VuePress",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Vue-powered generator built for technical documentation sites, used for Vue's own docs"
+  },
+  {
+   "guess": "Jupyter Book",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Builds documentation books and sites from Markdown and notebooks, on Sphinx"
+  },
+  {
+   "guess": "Codedoc",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Documentation site generator for TypeScript projects"
+  },
+  {
+   "guess": "Docnado",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Rapid documentation tool that builds docs sites from Markdown"
+  },
+  {
+   "guess": "Docpress",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Generates documentation sites from Markdown files in a project"
+  },
+  {
+   "guess": "GrazeDocs",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Named purpose is generating documentation sites from Markdown"
+  },
+  {
+   "guess": "Teedoc",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Documentation website generator from Markdown and reStructuredText"
+  },
+  {
+   "guess": "Starlight",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Astro's documentation site framework"
+  },
+  {
+   "guess": "Rspress",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Documentation site generator built on Rsbuild"
+  },
+  {
+   "guess": "Couscous",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Generates project documentation websites from Markdown files"
+  },
+  {
+   "guess": "MarkBind",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Generates software project documentation sites from Markdown"
+  },
+  {
+   "guess": "Orchid",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Generic static site generators: Hugo, Jekyll, Eleventy are out unless a documentation generator is their named purpose (MkDocs and VitePress stay in).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Kotlin documentation engine producing documentation sites from source and Markdown"
+  }
+ ]
+}

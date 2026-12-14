@@ -1,0 +1,150 @@
+{
+ "id": "x86-cpu-feature-flag",
+ "prompt": "Name an x86 CPU feature flag",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "CLFLUSH",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "Linux /proc/cpuinfo flag 'clflush', a CPUID feature bit"
+  },
+  {
+   "guess": "VMFUNC",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "VMX capability shown as vmfunc in /proc/cpuinfo"
+  },
+  {
+   "guess": "HRESET",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "CPUID feature bit HRESET, Linux flag hreset"
+  },
+  {
+   "guess": "INVPCID",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "CPUID feature flag, Linux flag invpcid"
+  },
+  {
+   "guess": "MOVBE",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "CPUID feature flag movbe"
+  },
+  {
+   "guess": "PCONFIG",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "CPUID feature bit PCONFIG, Linux flag pconfig"
+  },
+  {
+   "guess": "PREFETCHW",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "CPUID feature bit PREFETCHW (Linux 3dnowprefetch)"
+  },
+  {
+   "guess": "PTWRITE",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "CPUID feature bit PTWRITE, Linux flag ptwrite"
+  },
+  {
+   "guess": "RDTSCP",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "Linux /proc/cpuinfo flag rdtscp, CPUID feature bit"
+  },
+  {
+   "guess": "WBNOINVD",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "CPUID feature bit, Linux flag wbnoinvd"
+  },
+  {
+   "guess": "XSAVEC",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "Linux flag xsavec, CPUID feature bit"
+  },
+  {
+   "guess": "PREFETCHWT1",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "CPUID feature bit PREFETCHWT1"
+  },
+  {
+   "guess": "PCOMMIT",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Individual instruction mnemonics that are not a feature's name: PCMPESTRI, VGATHERDD, RDTSC, CPUID.",
+   "cost": 0,
+   "sibling": "x86-instruction",
+   "hybrid_why": "Intel CPUID feature bit PCOMMIT (deprecated)"
+  }
+ ]
+}

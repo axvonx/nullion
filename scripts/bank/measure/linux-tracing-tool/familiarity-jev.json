@@ -842,5 +842,101 @@
  "criticalstat": {
   "score": 0.58,
   "confidence": 0.71
+ },
+ "ptrace": {
+  "score": 2.72,
+  "confidence": 0.68
+ },
+ "USDT": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "Perfetto trace processor": {
+  "score": 1.22,
+  "confidence": 0.72
+ },
+ "Linux Trace Toolkit": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "LatencyTOP": {
+  "score": 1.87,
+  "confidence": 0.64
+ },
+ "mtrace": {
+  "score": 1.42,
+  "confidence": 0.7
+ },
+ "Kernel markers": {
+  "score": 1.61,
+  "confidence": 0.52
+ },
+ "usbmon": {
+  "score": 1.23,
+  "confidence": 0.72
+ },
+ "heaptrack": {
+  "score": 1.72,
+  "confidence": 0.62
+ },
+ "memray": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "ROCProfiler": {
+  "score": 0.31,
+  "confidence": 0.87
+ },
+ "Bytehound": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Vampir": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "Paraver": {
+  "score": 0.61,
+  "confidence": 0.71
+ },
+ "Extrae": {
+  "score": 0.53,
+  "confidence": 0.76
+ },
+ "Scalasca": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Score-P": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "magic-trace": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "Palanteer": {
+  "score": 0.9,
+  "confidence": 0.55
+ },
+ "VizTracer": {
+  "score": 1.22,
+  "confidence": 0.77
+ },
+ "rtla hwnoise": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "System Trace Module": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "HiSilicon PCIe Tune and Trace (PTT)": {
+  "score": 0.16,
+  "confidence": 0.93
+ },
+ "DProbes": {
+  "score": 1.34,
+  "confidence": 0.65
  }
 }

@@ -1,0 +1,128 @@
+{
+ "id": "software-failure",
+ "prompt": "Name a software failure",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "Fail Whale",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "Fail Whale error, a named failure"
+  },
+  {
+   "guess": "AT&T long-distance crash",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "1990 switch software bug, famous documented failure"
+  },
+  {
+   "guess": "2012 Azure leap day outage",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "Leap day certificate bug, a named defect"
+  },
+  {
+   "guess": "GitLab database deletion",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "Famous accidental production database deletion with public postmortem"
+  },
+  {
+   "guess": "Southwest meltdown 2022",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "Crew-scheduling software failure with a well-known story"
+  },
+  {
+   "guess": "TSB outage 2018",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "Botched IT migration with a well-documented story"
+  },
+  {
+   "guess": "McAfee update outage 2010",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "Faulty antivirus update crashed Windows XP machines, documented"
+  },
+  {
+   "guess": "Leap second outage 2012",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "Leap second Linux kernel bug, documented story"
+  },
+  {
+   "guess": "2012 RBS Group outage",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "Batch scheduler software upgrade failure, well documented"
+  },
+  {
+   "guess": "AS 7007 incident",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "Named BGP routing leak caused by a router software bug"
+  },
+  {
+   "guess": "ARPANET routing collapse",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Service outages and IT outages with no separate named failure, such as the CrowdStrike 2024 update outage or cloud provider outages.",
+   "cost": 0,
+   "sibling": "it-outage",
+   "hybrid_why": "1980 network collapse from a software bug, documented"
+  }
+ ]
+}

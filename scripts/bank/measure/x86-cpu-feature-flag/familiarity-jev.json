@@ -338,5 +338,169 @@
  "PSE-36": {
   "score": 1.24,
   "confidence": 0.68
+ },
+ "APIC": {
+  "score": 2.35,
+  "confidence": 0.4
+ },
+ "SHA": {
+  "score": 2.13,
+  "confidence": 0.35
+ },
+ "TSC": {
+  "score": 2.77,
+  "confidence": 0.64
+ },
+ "Time Stamp Counter": {
+  "score": 2.36,
+  "confidence": 0.43
+ },
+ "ACPI": {
+  "score": 1.7,
+  "confidence": 0.46
+ },
+ "ABM": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "Extended 3DNow!": {
+  "score": 1.04,
+  "confidence": 0.68
+ },
+ "LZCNT": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "Machine Check Exception": {
+  "score": 1.57,
+  "confidence": 0.53
+ },
+ "Memory Type Range Registers": {
+  "score": 0.69,
+  "confidence": 0.67
+ },
+ "Processor Serial Number": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "Intel Processor Trace": {
+  "score": 1.21,
+  "confidence": 0.68
+ },
+ "Enhanced SpeedStep": {
+  "score": 1.84,
+  "confidence": 0.45
+ },
+ "Virtual 8086 Mode Extensions": {
+  "score": 1.5,
+  "confidence": 0.6
+ },
+ "XSAVE": {
+  "score": 2.09,
+  "confidence": 0.6
+ },
+ "APX": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "AVX10": {
+  "score": 1.62,
+  "confidence": 0.51
+ },
+ "Instruction Based Sampling (IBS)": {
+  "score": 0.53,
+  "confidence": 0.72
+ },
+ "Machine Check Architecture": {
+  "score": 1.52,
+  "confidence": 0.57
+ },
+ "SM3": {
+  "score": 0.81,
+  "confidence": 0.6
+ },
+ "SM4": {
+  "score": 0.84,
+  "confidence": 0.57
+ },
+ "Thermal Monitor 2": {
+  "score": 1.59,
+  "confidence": 0.57
+ },
+ "Trailing Bit Manipulation": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Control-flow Enforcement Technology": {
+  "score": 1.4,
+  "confidence": 0.63
+ },
+ "AMD Secure Memory Encryption": {
+  "score": 0.72,
+  "confidence": 0.65
+ },
+ "Intel Trust Domain Extensions": {
+  "score": 0.75,
+  "confidence": 0.62
+ },
+ "bus_lock_detect": {
+  "score": 0.56,
+  "confidence": 0.72
+ },
+ "CLFLUSH": {
+  "score": 1.62,
+  "confidence": 0.58
+ },
+ "VMFUNC": {
+  "score": 0.66,
+  "confidence": 0.66
+ },
+ "HRESET": {
+  "score": 0.46,
+  "confidence": 0.78
+ },
+ "INVPCID": {
+  "score": 0.86,
+  "confidence": 0.7
+ },
+ "MOVBE": {
+  "score": 1.14,
+  "confidence": 0.71
+ },
+ "PCONFIG": {
+  "score": 0.87,
+  "confidence": 0.55
+ },
+ "PREFETCHW": {
+  "score": 0.79,
+  "confidence": 0.68
+ },
+ "PTWRITE": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "RDTSCP": {
+  "score": 1.77,
+  "confidence": 0.52
+ },
+ "WBNOINVD": {
+  "score": 0.63,
+  "confidence": 0.68
+ },
+ "XSAVEC": {
+  "score": 0.75,
+  "confidence": 0.7
+ },
+ "PREFETCHWT1": {
+  "score": 0.8,
+  "confidence": 0.68
+ },
+ "PCOMMIT": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Hardware Duty Cycling": {
+  "score": 0.44,
+  "confidence": 0.8
  }
 }

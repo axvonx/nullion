@@ -1,0 +1,84 @@
+{
+ "id": "cms",
+ "prompt": "Name a CMS or website builder",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "Lektor",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Static CMS with built-in web admin panel for editing content"
+  },
+  {
+   "guess": "Publii",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Self-described desktop CMS and offline website builder with a GUI editor"
+  },
+  {
+   "guess": "Primo",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Visual website builder with CMS-style content editing"
+  },
+  {
+   "guess": "Enduro.js",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Describes itself as a headless CMS with static generation"
+  },
+  {
+   "guess": "Simplified Saaze",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Flat-file CMS that also generates static sites"
+  },
+  {
+   "guess": "Gridea",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Static blog client with GUI for writing and publishing"
+  },
+  {
+   "guess": "HubPress",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Static site generators (Jekyll, Hugo, Eleventy) and documentation generators: the live static-site-generator category has them (split by Claude 2026-12-02, so the two days do not share answers; the owner may veto).",
+   "cost": 0,
+   "sibling": "static-site-generator",
+   "hybrid_why": "Ghost-style blogging platform on GitHub Pages"
+  }
+ ]
+}

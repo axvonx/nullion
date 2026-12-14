@@ -1,0 +1,436 @@
+{
+ "id": "system-on-chip",
+ "prompt": "Name a system on a chip",
+ "subtitle": "",
+ "rows": [
+  {
+   "guess": "8051",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Microcontroller family integrating CPU, memory, timers and I/O"
+  },
+  {
+   "guess": "MSP430",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "TI microcontroller family with integrated memory, analog and peripherals"
+  },
+  {
+   "guess": "AVR",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "AVR microcontroller line, whole computer on one chip"
+  },
+  {
+   "guess": "ColdFire",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Freescale microcontroller/processor line with integrated peripherals"
+  },
+  {
+   "guess": "PIC",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "PIC microcontroller series with integrated memory and peripherals"
+  },
+  {
+   "guess": "H8",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Microcontroller family with integrated memory and peripherals"
+  },
+  {
+   "guess": "Renesas RL78",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Microcontroller family with on-chip flash, RAM, peripherals"
+  },
+  {
+   "guess": "Renesas RX",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Microcontroller family integrating CPU, memory and peripherals"
+  },
+  {
+   "guess": "M16C",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Renesas microcontroller family with on-chip memory and peripherals"
+  },
+  {
+   "guess": "Z8",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Zilog microcontroller with on-chip memory and peripherals"
+  },
+  {
+   "guess": "R8C",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Renesas microcontroller family with on-chip memory and peripherals"
+  },
+  {
+   "guess": "RH850",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Renesas automotive microcontroller family with integrated peripherals"
+  },
+  {
+   "guess": "eZ8",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Zilog Z8 Encore microcontrollers with integrated flash and peripherals"
+  },
+  {
+   "guess": "eZ80",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Zilog microcontroller line with integrated flash, RAM, peripherals"
+  },
+  {
+   "guess": "Infineon C166",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Microcontroller family with integrated memory and peripherals"
+  },
+  {
+   "guess": "C166",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Infineon microcontroller family with on-chip memory and peripherals"
+  },
+  {
+   "guess": "NEC V850",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Microcontroller family with integrated memory and peripherals"
+  },
+  {
+   "guess": "MCS-48",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Intel single-chip microcontroller with on-chip ROM, RAM, timer, I/O"
+  },
+  {
+   "guess": "Intel MCS-48",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Single-chip microcontroller with on-chip ROM, RAM, timer, I/O"
+  },
+  {
+   "guess": "Motorola 6805",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Microcontroller family with on-chip memory and I/O"
+  },
+  {
+   "guess": "Freescale HC11",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Microcontroller with on-chip memory, timers and I/O"
+  },
+  {
+   "guess": "Intel MCS-96",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Bare CPU cores and ISAs with no system around them (Cortex-A78, Zen 4 core, RISC-V, ARMv8): name the SoC that contains them.",
+   "cost": 0,
+   "sibling": "instruction-set-architecture",
+   "hybrid_why": "Intel microcontroller family with integrated memory and peripherals"
+  },
+  {
+   "guess": "StrongARM",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Family includes the SA-1100/SA-1110 SoCs, which the card names as SoCs."
+  },
+  {
+   "guess": "NEORV32",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Documented as a customizable RISC-V microcontroller-like SoC with memory and peripherals."
+  },
+  {
+   "guess": "Ricoh 2A03",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "NES chip combining a 6502 core, sound unit, DMA and controller I/O."
+  },
+  {
+   "guess": "Elkhart Lake",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel Atom embedded SoC with integrated graphics, I/O and memory controller."
+  },
+  {
+   "guess": "Panther Lake",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel Core Ultra multi-tile package sold as one SoC."
+  },
+  {
+   "guess": "XScale",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "ARM family of PXA application-processor SoCs and IXP network SoCs."
+  },
+  {
+   "guess": "NEC V25",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "V-series microcontroller with on-chip ROM/RAM, serial, timers and DMA."
+  },
+  {
+   "guess": "Ricoh 5A22",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "SNES chip combining a 65816 core with DMA, multiplier and joypad I/O."
+  },
+  {
+   "guess": "Apollo Lake",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel Atom/Celeron SoC with integrated graphics, memory controller and I/O."
+  },
+  {
+   "guess": "Tunnel Creek",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel Atom E6xx embedded SoC with integrated memory controller, graphics and I/O."
+  },
+  {
+   "guess": "Wildcat Lake",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel low-power client SoC with integrated graphics and I/O."
+  },
+  {
+   "guess": "Cloverview",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel Atom Z2760 tablet SoC."
+  },
+  {
+   "guess": "Avoton",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel Atom C2000 server SoC with integrated I/O and Ethernet."
+  },
+  {
+   "guess": "Cherry Trail",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel Atom x5/x7 tablet SoC with integrated graphics and I/O."
+  },
+  {
+   "guess": "Penwell",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel Atom Z2460 (Medfield) smartphone SoC."
+  },
+  {
+   "guess": "Twin Lake-N",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Intel low-power N-series SoC with integrated graphics and I/O."
+  },
+  {
+   "guess": "LR35902",
+   "from": [
+    "hybrids"
+   ],
+   "class": "misaligned",
+   "clause": "Standalone CPUs, GPUs or memory (Intel Core i9-13900K desktop CPU without integrated system, NVIDIA RTX 4090, DRAM chips).",
+   "cost": 0,
+   "sibling": "microprocessor",
+   "hybrid_why": "Game Boy's single chip: CPU plus sound, timers, serial I/O and boot ROM."
+  }
+ ]
+}
