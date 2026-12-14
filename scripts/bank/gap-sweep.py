@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Feed a probe writer's calibration gaps into the approved banks' Inbox (owner, 2026-12-02).
 
-    python3 -I scripts/bank/gap-sweep.py --model sonnet [--jobs 4] [ids...]
+    python3 -I scripts/bank/gap-sweep.py --model sonnet [--jobs 4] [--no-drain] [ids...]
 
 calibrate-recall.py lists, per approved category, the well-known probe answers the bank lacks
 (design/recall/calibration/<writer>/<id>.json, "head_missing"). This judges each with misses.triage (the same judge as
 the recall gate and missed-answer reports: scope spec, Accepts line) and appends the real, unknown ones to the bank's
-Inbox as (auto) lines. The Inbox is never played: nothing becomes an answer until the owner promotes it. Names the
-judge rejects are reported, not added. Writes design/recall/gaps-<writer>.md, the banks with the most real gaps first.
+Inbox as (auto) lines. The Inbox is never played; the banks that got lines are then drained (misses.drain runs
+inbox-triage.py on them, GitHub #3) unless --no-drain. Names the judge rejects are reported, not added. Writes
+design/recall/gaps-<writer>.md, the banks with the most real gaps first.
 """
 import argparse
 import concurrent.futures as cf
@@ -42,10 +43,15 @@ def one(writer: str, cid: str) -> dict:
             "aliased": aliased, "report": report}
 
 
+def misses_mod():
+    return P.load_module("misses", HERE / "misses.py")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", required=True)
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--no-drain", action="store_true", help="skip inbox-triage on the banks that got lines")
     ap.add_argument("ids", nargs="*")
     a = ap.parse_args()
     writer = llm.model_id(a.model)
@@ -73,8 +79,10 @@ def main() -> None:
     out = P.REPO / "design" / "recall" / f"gaps-{writer.replace('/', '_')}.md"
     out.write_text("\n".join(lines) + "\n")
     print(f"{out.relative_to(P.REPO)}: {sum(r['added'] for r in res)} added")
-    if failed:
-        raise SystemExit(f"{len(failed)} banks failed ({', '.join(failed)}): rerun with their ids")
+    drained = misses_mod().drain([r["cid"] for r in res if r["added"]])
+    msgs = ([f"{len(failed)} banks failed ({', '.join(failed)}): rerun with their ids"] if failed else []) + drained
+    if msgs:
+        raise SystemExit("\n".join(msgs))
 
 
 if __name__ == "__main__":

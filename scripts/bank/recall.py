@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Recall check: how much of a reference list does a category's answer list cover?
 
-Usage: python3 -I scripts/bank/recall.py <category id>... | --approved [--no-llm]
+Usage: python3 -I scripts/bank/recall.py <category id>... | --approved [--no-llm] [--no-drain]
+(Categories that got Inbox lines are then drained: misses.drain runs inbox-triage.py on them, GitHub #3.)
 
 The reference is a few Wikipedia categories per bank category (members of each, plus of its direct subcategories,
 articles only), kept in the category's plan as `"reference": {"categories": [...], "by": "llm" | "owner"}`. With no
@@ -182,7 +183,7 @@ def check(cid: str, no_llm: bool) -> tuple[str, float | None, int, int]:
     accepts = m.group(1) if m else "every named kind"
     ref = reference(cid, prompt, accepts, no_llm)
     if ref is None:
-        return cid, None, 0, 0
+        return cid, None, 0, 0, 0
     known = misses.playable_keys(text)  # the Inbox is never played: an Inbox-only member is not covered
     subj = subject(prompt)
     pages: list[str] = []
@@ -224,7 +225,7 @@ def check(cid: str, no_llm: bool) -> tuple[str, float | None, int, int]:
         [f"# nullion missed guesses (recall reference for {cid})", "", f"## {cid} · {prompt}",
          *[f"- {bare(p)} · ×0" for p in missing], ""]))
     misses.sidecar(MISSES / f"recall-{cid}.md").write_text(json.dumps({cid: found}, indent=1, ensure_ascii=False) + "\n")
-    return cid, share, len(covered), real
+    return cid, share, len(covered), real, (0 if no_llm else added)
 
 
 def main() -> None:
@@ -235,9 +236,11 @@ def main() -> None:
         ids = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not ids:
         raise SystemExit(__doc__)
-    rows, low = [], []
+    rows, low, grew = [], [], []
     for cid in ids:
-        cid, share, c, n = check(cid, no_llm)
+        cid, share, c, n, added = check(cid, no_llm)
+        if added:
+            grew.append(cid)
         if share is None:
             rows.append(f"| {cid} | no reference | | |")
             print(f"{cid}: no reference (run without --no-llm to propose one)")
@@ -248,11 +251,13 @@ def main() -> None:
             low.append(f"{cid} {share:.0%}")
     if not no_llm:
         misses.bank_index()
+    drained = misses.drain(grew)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "summary.md").write_text("\n".join(["# Recall summary (this run)", "", "| category | recall | covered | reference |",
                                                "|---|---|---|---|", *rows, ""]))
-    if low:
-        raise SystemExit(f"below {MIN_RECALL:.0%} recall: {', '.join(low)} (see design/recall/<id>.md)")
+    if low or drained:
+        raise SystemExit("\n".join(([f"below {MIN_RECALL:.0%} recall: {', '.join(low)} (see design/recall/<id>.md)"] if low else [])
+                                   + drained))
 
 
 if __name__ == "__main__":

@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Triage missed guesses: Settings → Missed guesses → Copy, pasted into a file, becomes Inbox candidates.
 
-Usage: python3 -I scripts/bank/misses.py <pasted file> [--no-llm]
+Usage: python3 -I scripts/bank/misses.py <pasted file> [--no-llm] [--no-drain]
+
+After adding, it drains: inbox-triage.py runs on every category that got new Inbox lines (drain(); gap-sweep.py and
+recall.py do the same), so a find reaches play without a hand step (GitHub #3). --no-drain skips that.
 
 Where each Inbox line was found (measure/<id>/inbox-evidence.json, scripts/bank/provenance.py) comes from a sidecar
 `<pasted file>.sources.json` ({id: {guess: [records]}}) that the script writing the paste leaves next to it
@@ -297,6 +300,27 @@ def paste_evidence(src: pathlib.Path, cats: dict[str, dict]) -> dict[str, dict[s
     return out
 
 
+def drain(cids: list[str]) -> list[str]:
+    """Triage the Inbox of every category a sweep just added lines to (inbox-triage.py, Sonnet then Opus on the unsure),
+    so a find reaches play instead of waiting in the Inbox (GitHub #3: every route ended at the Inbox, and nothing ran
+    inbox-triage after a sweep). `--no-drain` on the calling script skips it. Returns the failures, one line each:
+    the caller ends non-zero naming them (the sweep's own additions are already written)."""
+    if "--no-drain" in sys.argv or "--no-llm" in sys.argv or not cids:
+        return []
+    spec = importlib.util.spec_from_file_location("inbox_triage", HERE / "inbox-triage.py")
+    it = importlib.util.module_from_spec(spec)  # loaded here, not at import: inbox-triage imports this module
+    spec.loader.exec_module(it)  # pyright: ignore[reportOptionalMemberAccess]
+    fails = []
+    for cid in sorted(set(cids)):
+        try:
+            print(f"drain: {it.triage(cid, False)}", flush=True)
+        except Exception as e:  # noqa: BLE001  # one category's failure is reported, the rest still drain
+            fails.append(f"{cid}: inbox-triage FAILED: {type(e).__name__}: {e}")
+            print(f"drain: {fails[-1]}", flush=True)
+    it.BE.reindex()
+    return fails
+
+
 def main() -> None:
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 1:
@@ -309,6 +333,7 @@ def main() -> None:
     report = [f"# Missed-guess triage: {src.name} ({datetime.date.today().isoformat()})", ""]
     added = 0
     failed: list[str] = []
+    grew: list[str] = []
     for cid, c in cats.items():
         # One category's bad model reply must not cost the others their triage: it is recorded, the rest run,
         # and the run ends non-zero listing every failure (its guesses stay untriaged; rerun to retry them).
@@ -321,11 +346,14 @@ def main() -> None:
             continue
         report += [f"## {cid} · {c['prompt']}", "", *lines, ""]
         added += n
+        if n:
+            grew.append(cid)
     out = src.with_suffix(".triage.md")
     out.write_text("\n".join(report))
     if added:
         bank_index()
     print(f"{added} candidates added to Inboxes; report: {out.relative_to(REPO) if out.is_relative_to(REPO) else out}")
+    failed += drain(grew)
     if failed:
         raise SystemExit(f"{len(failed)} categories FAILED (rerun to retry):\n" + "\n".join(failed))
 

@@ -12,11 +12,16 @@ inbox-evidence-backfill.py on it first.
           pipeline addition). Guarded like a re-source: the precision reviewer (Sonnet, given the same evidence and
           told that obscure is no reason to reject; 2026-12-06: on Haiku with bare names it failed real codenames
           such as Smurf Suite and accepted nothing of 81 lines) samples 10 of the accepted; its flagged names stay
-          in the Inbox, and below 90% a second sample decides; a second fail accepts nothing.
+          in the Inbox, and below 90% a second sample decides; a second fail sends every accepted line to the
+          reviewer, which keeps the ones it flags (GitHub #3, 2026-12-14: a failed sample used to block the whole
+          category, 52 display-technology lines over a few bad ones).
   reject  clearly not a member -> design/inbox-rejected/<id>.md with the reason (not deleted: rescue by hand).
   alias   another name or version of one answer already tiered (Salsa20/20 -> Salsa20): appended to that line as an
           alias when it is (auto); for a confirmed line it stays in the Inbox as a proposal in the report (owner, 2026-12-14).
-  unsure  stays in the Inbox for the owner.
+  unsure  goes to a second judge (Opus) with the same evidence plus a lookup in the local Wikipedia index (does an
+          article by that name exist, and what categories is it in): its accept, alias and reject count like the first
+          judge's; only what Opus too is unsure of stays in the Inbox for the owner (GitHub #2, #3, 2026-12-14: 6,307
+          lines were left by the 12-07 run, about 6,000 of them Sonnet's unsure).
 Lines the owner must name stay without a call: a disambiguated title whose bare name is taken (merge-mined's PAREN).
 An accepted line that clashes with a tiered key stays too. After moving lines it reruns the names stages (aliases,
 links, search) so bank/links and bank/search match the tiers, and appends "## Inbox triage" to bank/reports/<id>.md.
@@ -38,6 +43,7 @@ import misses  # noqa: E402  # pyright: ignore[reportMissingImports]
 import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 import provenance as PV  # noqa: E402  # pyright: ignore[reportMissingImports]
 import pipeline as P  # noqa: E402  # pyright: ignore[reportMissingImports]
+import wikilocal as WL  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 PI = P.load_module("promote_inbox", HERE / "promote-inbox.py")
 CHUNK = 40
@@ -111,21 +117,82 @@ Lines:
 Reply with only JSON: {{"verdicts": [{{"n": <line number>, "v": "accept"|"alias"|"reject"|"unsure", "of": "<answer, for alias only>", "why": "<at most 15 words>"}}, ...]}} with one entry per line."""
 
     def check(d):
-        vs = d.get("verdicts") if isinstance(d, dict) else None
-        if not isinstance(vs, list):
-            raise ValueError('expected {"verdicts": [...]}')
-        got = {}
-        for v in vs:
-            if not (isinstance(v, dict) and isinstance(v.get("n"), int) and v.get("v") in ("accept", "alias", "reject", "unsure")
-                    and isinstance(v.get("why"), str) and (v["v"] != "alias" or isinstance(v.get("of"), str) and v["of"].strip())):
-                raise ValueError(f"bad verdict {v!r}: needs n (int), v accept|alias|reject|unsure, why (str), of (str) for alias")
-            got[v["n"]] = v
-        if set(got) != set(range(len(rows))):
-            raise ValueError(f"verdicts must cover lines 0..{len(rows) - 1} exactly once; missing {sorted(set(range(len(rows))) - set(got))[:10]}")
-        return got
+        return verdict_list(d, len(rows))
 
     got = llm.call("sonnet", prompt, check, log=run.log("inbox-triage"))
     return {rows[k]["i"]: got[k] for k in range(len(rows))}
+
+
+HIDDEN_CATEGORY = re.compile(r"^(Articles|All |CS1|Wikipedia|Pages|Webarchive|Short description|Use |Official website|"
+                             r"Commons|Wikidata|Harv and Sfn|Good articles|Featured articles)")
+
+
+def wiki_lookup(names: list[str]) -> list[str]:
+    """What the local Wikipedia index says about a line's names: each name with an article (redirects followed) and
+    that article's content categories. Empty when no name has an article, which shows nothing either way. A missing
+    index stops the run (wikilocal.db), never a silent "no article"."""
+    out, seen = [], set()
+    for n in names:
+        t = WL.resolve(n)
+        if t is None or t in seen or WL.is_disambiguation(t):
+            continue
+        seen.add(t)
+        cats = [c for c in WL.page_categories(t) if not HIDDEN_CATEGORY.match(c)][:8]
+        out.append(f"a Wikipedia article '{t}' exists for '{n}'" + (f"; its categories: {'; '.join(cats)}" if cats else ""))
+    return out
+
+
+ESCALATE_CHUNK = 25
+
+
+def escalate(run: P.Run, b: dict, rows: list[dict], first: dict[int, dict]) -> dict[int, dict]:
+    """The second judge (Opus) on the lines the first judge was unsure of: the same evidence, the first judge's doubt,
+    and the Wikipedia lookup. Returns verdicts like judge()'s, each with the first judge's reason kept as "first"."""
+    ev = P.precision_evidence(run, [{"name": r["names"][0], "aliases": r["names"][1:], "tier": r["tier"]} for r in rows],
+                              {r["names"][0] for r in rows})
+    listing = "\n".join(f"{k}. {r['names'][0]}" + (f" (aliases: {', '.join(r['names'][1:])})" if r["names"][1:] else "")
+                        + f"\n    first judge unsure: {first[r['i']]['why']}"
+                        + "".join(f"\n    found: {f}" for f in r["found"])
+                        + "".join(f"\n    evidence: {e}" for e in ev.get(r["names"][0], []))
+                        + "".join(f"\n    lookup: {w}" for w in wiki_lookup(r["names"])) for k, r in enumerate(rows))
+    prompt = f"""You are the second judge for nullion, a computing-trivia game. Category prompt: "{b['prompt']}"; accepts: {b['accepts'] or 'any named kind of it'}.
+A first judge was unsure about each line below; its doubt is shown. Lines you leave unsure go to a person who has
+thousands of them to read, so decide whenever the evidence and what you know allow it:
+- "accept": a real, correct answer to the prompt under the scope below, under a name a player could type.
+- "alias": another name, spelling, version or variant of ONE answer already in the category; give it as "of".
+- "reject": not an answer (wrong kind of thing, out of scope, made up, a description or fragment).
+- "unsure": only when you truly cannot tell, for example a name you do not know with no lookup or source behind it.
+"found" lines say where the line was found; "evidence" lines are harvested source lines naming it; "lookup" lines
+say a Wikipedia article by that name exists and list its categories. It may be about a different thing with the same
+name ("Trinity" the doctrine, not the Trinity fuzzer): read its categories to tell. An article about this thing is a
+strong sign it is real, and its categories often show what kind of thing it is. Not knowing a name is never a reason to reject. {P.RARE_IS_MEMBER}
+{P.scope_block(run.cid)}
+Lines:
+{listing}
+
+Reply with only JSON: {{"verdicts": [{{"n": <line number>, "v": "accept"|"alias"|"reject"|"unsure", "of": "<answer, for alias only>", "why": "<at most 15 words>"}}, ...]}} with one entry per line."""
+
+    def check(d):
+        return verdict_list(d, len(rows))
+
+    got = llm.call("opus", prompt, check, log=run.log("inbox-triage"))
+    return {rows[k]["i"]: {**got[k], "first": first[rows[k]["i"]]["why"], "judge": "opus"} for k in range(len(rows))}
+
+
+def verdict_list(d, n: int) -> dict[int, dict]:
+    """A judge's reply: {"verdicts": [...]} covering lines 0..n-1 exactly once (ValueError otherwise, so it is retried)."""
+    vs = d.get("verdicts") if isinstance(d, dict) else None
+    if not isinstance(vs, list):
+        raise ValueError('expected {"verdicts": [...]}')
+    got = {}
+    for v in vs:
+        if not (isinstance(v, dict) and isinstance(v.get("n"), int) and v.get("v") in ("accept", "alias", "reject", "unsure")
+                and isinstance(v.get("why"), str) and (v["v"] != "alias" or isinstance(v.get("of"), str) and v["of"].strip())):
+            raise ValueError(f"bad verdict {v!r}: needs n (int), v accept|alias|reject|unsure, why (str), of (str) for alias")
+        got[v["n"]] = v
+    if set(got) != set(range(n)):
+        raise ValueError(f"verdicts must cover lines 0..{n - 1} exactly once; missing {sorted(set(range(n)) - set(got))[:10]}")
+    return got
 
 
 PROPOSED = "left: proposed as an alias of "
@@ -163,6 +230,10 @@ def record(cid: str, rows: list[dict], verdicts: dict[int, dict], outcome: dict[
                    "run": note or "nothing accepted"}
             if v.get("v") == "alias":
                 rec["of"] = v["of"]
+            if "first" in v:  # the second judge decided (or was unsure too): keep the first judge's doubt
+                rec["judge"] = v["judge"]
+                rec["first_why"] = v["first"]
+                rec["found_n"] = len(r["found"])  # how much evidence it had: more later means ask again
             d.setdefault(r["names"][0], []).append(rec)
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
@@ -187,13 +258,24 @@ def triage(cid: str, dry: bool) -> str:
     log = json.loads(log_f.read_text()) if log_f.exists() else {}
     waiting = {r["i"]: t for r in ask if (t := proposed_to(log.get(r["names"][0], []))) in confirmed}
     ask = [r for r in ask if r["i"] not in waiting]
-    verdicts: dict[int, dict] = {}
+    # A line both judges were unsure of is not asked again until it has new evidence (more "found" records): a sweep
+    # drains its categories after every run (misses.drain), and paying Opus each time for the same doubt buys nothing.
+    settled = {r["i"]: h[-1] for r in ask if (h := log.get(r["names"][0])) and h[-1].get("judge") == "opus"
+               and h[-1]["verdict"] == "unsure" and h[-1].get("found_n") == len(r["found"])}
+    ask = [r for r in ask if r["i"] not in settled]
+    verdicts: dict[int, dict] = {i: {"v": "unsure", "why": h["why"], "first": h["first_why"], "judge": "opus"}
+                                 for i, h in settled.items()}
     for k in range(0, len(ask), CHUNK):
         verdicts |= judge(run, b, ask[k:k + CHUNK])
+    doubt = [r for r in ask if verdicts[r["i"]]["v"] == "unsure"]
+    for k in range(0, len(doubt), ESCALATE_CHUNK):
+        verdicts |= escalate(run, b, doubt[k:k + ESCALATE_CHUNK], verdicts)
+    decided = sum(verdicts[r["i"]]["v"] != "unsure" for r in doubt)
     by = {v: [r for r in ask if verdicts[r["i"]]["v"] == v] for v in ("accept", "alias", "reject", "unsure")}
     outcome: dict[int, str] = {r["i"]: "left: unsure" for r in by["unsure"]}
     outcome |= {r["i"]: "left: a title for the owner to name (not asked)" for r in owner_names}
     outcome |= {i: proposal(t) + "; not asked again" for i, t in waiting.items()}
+    outcome |= {i: "left: unsure (both judges; not asked again until it has new evidence)" for i in settled}
 
     # An alias needs a tiered answer to attach to: the line that holds that name (else the owner decides).
     # A confirmed line takes aliases from the owner only (owner, 2026-12-14: scripts propose, the owner applies): the
@@ -236,29 +318,35 @@ def triage(cid: str, dry: bool) -> str:
         if not ok:
             pool2 = second_pool(acc, seen)
             if pool2:
-                m2, of2, bad2, fl2, _ = review(pool2)
+                m2, of2, bad2, fl2, seen2 = review(pool2)
                 bad |= bad2
                 flagged += fl2
+                seen |= seen2
                 ok = m2 / of2 >= P.MIN_PRECISION
                 note += f", second sample {m2}/{of2}"
+        if not ok:
+            # Below the bar twice: the reviewer reads every accepted line, and only the ones it flags stay (GitHub #3:
+            # one failed sample used to leave the whole category's lines, good and bad, in the Inbox).
+            rest = second_pool(acc, seen)
+            n_bad = len(bad)
+            for k in range(0, len(rest), SAMPLE):
+                _, _, bad3, fl3, _ = review(rest[k:k + SAMPLE])
+                bad |= bad3
+                flagged += fl3
+            note += (f"; below {P.MIN_PRECISION:.0%}: every accepted line reviewed ({len(rest)} more, "
+                     f"{len(bad) - n_bad} more flagged)")
         if flagged:
             note += f"; flagged (stayed in the Inbox): {'; '.join(flagged)}"
-        if not ok:
-            note += f"; below {P.MIN_PRECISION:.0%}: nothing accepted"
-            outcome |= {r["i"]: f"left: the precision check failed the run ({note})" for r in acc}
-            by["unsure"] += acc
-            by["accept"] = acc = []
-        else:
-            outcome |= {r["i"]: f"left: the precision guard flagged it ({guard_why[r['names'][0]]})"
-                        for r in acc if r["names"][0] in bad}
-            by["unsure"] += [r for r in acc if r["names"][0] in bad]
-            by["accept"] = acc = [r for r in acc if r["names"][0] not in bad]
+        outcome |= {r["i"]: f"left: the precision guard flagged it ({guard_why[r['names'][0]]})"
+                    for r in acc if r["names"][0] in bad}
+        by["unsure"] += [r for r in acc if r["names"][0] in bad]
+        by["accept"] = acc = [r for r in acc if r["names"][0] not in bad]
 
     if dry:
         n_prop = len(proposed) + len(waiting)
         return (f"{cid}: {len(rows)} Inbox -> accept {len(acc)}, alias {len(by['alias'])}, reject {len(by['reject'])}, "
                 f"unsure {len(by['unsure']) - len(proposed)}, proposed aliases {n_prop}, "
-                f"owner-named {len(owner_names)} (dry run); {note}")
+                f"owner-named {len(owner_names)}, second judge decided {decided} of {len(doubt)} (dry run); {note}")
 
     if by["reject"]:  # kept before the bank edit removes them: a failure in between loses nothing
         REJECTED.mkdir(parents=True, exist_ok=True)
@@ -332,9 +420,10 @@ def triage(cid: str, dry: bool) -> str:
     report = REPO / "bank" / "reports" / f"{cid}.md"
     text = report.read_text() if report.exists() else f"# Scoring report\n\nNo scoring report was written for {cid}.\n"
     acc_names = [r["names"][0] for r in acc if r not in clashed and r not in unkeyable]
-    by["unsure"] += [r for r in rows if r["i"] in waiting]
+    by["unsure"] += [r for r in rows if r["i"] in waiting or r["i"] in settled]
     n_prop = sum(o.startswith(PROPOSED) for o in outcome.values())
-    entry = (f"### {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} (Sonnet; {note or 'nothing accepted'})\n\n"
+    entry = (f"### {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} (Sonnet; its {len(doubt)} unsure to Opus, which decided "
+             f"{decided}; {note or 'nothing accepted'})\n\n"
              f"- Accepted into their suggested tiers as (auto), no source names them ({len(acc_names)}): {', '.join(acc_names) or 'none'}.\n"
              f"- Folded into an existing answer as an alias ({len(aliased)}): {', '.join(aliased) or 'none'}.\n"
              f"- Proposed as aliases of confirmed lines, left in the Inbox for you to apply ({len(proposed)}): "
@@ -362,7 +451,8 @@ def triage(cid: str, dry: bool) -> str:
                               f"bank/links and bank/search lack the accepted answers: rerun python3 -I scripts/bank/"
                               f"inbox-triage.py {cid} --names-only ({type(e).__name__}: {e})") from e
     return (f"{cid}: {len(rows)} Inbox -> accepted {len(acc_names)}, aliased {len(aliased)}, rejected {len(by['reject'])}, "
-            f"left {len(by['unsure']) + len(owner_names) + len(clashed) + len(unkeyable)}; {note or 'nothing accepted'}")
+            f"left {len(by['unsure']) + len(owner_names) + len(clashed) + len(unkeyable)} (Opus decided {decided} of "
+            f"{len(doubt)} unsure); {note or 'nothing accepted'}")
 
 
 def names_only(cid: str) -> str:

@@ -89,7 +89,8 @@ class Sandbox:
                         mock.patch.object(BE, "reindex", lambda: None),
                         mock.patch.object(PV, "MINED", self.root / "mined"), mock.patch.object(PV, "MEASURE", self.root / "measure"),
                         mock.patch.object(PV, "DISCOVERY", self.root / "discovery"),
-                        mock.patch.object(PV, "CALIBRATION", self.root / "calibration")]
+                        mock.patch.object(PV, "CALIBRATION", self.root / "calibration"),
+                        mock.patch.object(TR, "wiki_lookup", lambda names: [])]  # no Wikipedia index in tests
 
     def __enter__(self):
         for p in self.patches:
@@ -3139,6 +3140,141 @@ class TriageUnkeyable(unittest.TestCase):
         self.assertIn("Zeta", tiers, inbox)
 
 
+class TriageSecondJudge(unittest.TestCase):
+    """GitHub #2/#3 (2026-12-14): the 12-07 run left 6,307 Inbox lines, about 6,000 of them Sonnet's "unsure", which
+    stayed for the owner and so were never played. Unsure lines now go to Opus with a Wikipedia lookup; only what it
+    too is unsure of stays."""
+
+    def test_unsure_goes_to_opus_with_the_lookup_and_its_verdict_counts(self):
+        calls = []
+
+        def fake_call(model, prompt, check, **kw):
+            calls.append((model, prompt))
+            lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M) if "Lines:\n" in prompt else []
+            if "You sort answers" in prompt:
+                return check({"verdicts": [{"n": int(n), "v": "unsure", "why": "never heard of it"} for n, _ in lines]})
+            if "You are the second judge" in prompt:
+                want = {"Zeta": "accept", "Omega": "reject", "Kappa": "unsure"}
+                return check({"verdicts": [{"n": int(n), "v": want[name], "why": "o"} for n, name in lines]})
+            return check({x: {"member": True, "tier_ok": True, "why": "t"} for x in ("Zeta",)})
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
+                mock.patch.object(TR, "wiki_lookup", lambda names: [f"a Wikipedia article '{names[0]}' exists"] if names[0] == "Zeta" else []), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call), \
+                mock.patch.object(P, "run_stages", lambda *a, **k: None):
+            for n in ("Omega", "Kappa"):
+                BE.edit("thing", lambda b, n=n: b.add_inbox([n], "race", [PV.record("https://e.org", "test", text=n)]))
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.write_text(json.dumps({**json.loads(f.read_text()), "Zeta": EV}))
+            got = TR.triage("thing", False)
+            text = sb.bank.read_text()
+            d = json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
+        self.assertIn("Opus decided 2 of 3 unsure", got)
+        second = [p for m, p in calls if "You are the second judge" in p]
+        self.assertEqual([m for m, p in calls if "You are the second judge" in p], ["opus"])
+        self.assertIn("lookup: a Wikipedia article 'Zeta' exists", second[0])
+        self.assertIn("first judge unsure: never heard of it", second[0])
+        tiers, inbox = text.split("## Inbox", 1)
+        self.assertIn("- Zeta (auto)", tiers)  # Opus accepted it and the precision guard passed it
+        self.assertNotIn("Omega", text)  # rejected to design/inbox-rejected
+        self.assertIn("- Kappa", inbox)  # unsure twice: left for the owner
+        self.assertEqual((d["Kappa"][0]["outcome"], d["Kappa"][0]["judge"], d["Kappa"][0]["first_why"]),
+                         ("left: unsure", "opus", "never heard of it"))
+
+
+class TriageSettledNotReasked(unittest.TestCase):
+    """2026-12-14: sweeps now drain their categories after every run, so a line both judges were unsure of would be
+    paid for again each time. It is skipped until it has new evidence (a new "found" record)."""
+
+    def test_both_unsure_is_skipped_until_new_evidence(self):
+        asked = []
+
+        def fake_call(model, prompt, check, **kw):
+            lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M)
+            asked.extend((model, name) for _, name in lines)
+            return check({"verdicts": [{"n": int(n), "v": "unsure", "why": "w"} for n, _ in lines]})
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call), \
+                mock.patch.object(P, "run_stages", lambda *a, **k: None):
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps({"Zeta": EV}))
+            TR.triage("thing", False)
+            self.assertEqual(asked, [("sonnet", "Zeta"), ("opus", "Zeta")])
+            asked.clear()
+            TR.triage("thing", False)  # nothing new: not asked
+            self.assertEqual(asked, [])
+            d = json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
+            self.assertEqual(d["Zeta"][-1]["outcome"], "left: unsure (both judges; not asked again until it has new evidence)")
+            f.write_text(json.dumps({"Zeta": EV + [{"source": "https://e.org/new", "via": "test", "when": "2026-12-14"}]}))
+            TR.triage("thing", False)  # a new record: both judges again
+            self.assertEqual(asked, [("sonnet", "Zeta"), ("opus", "Zeta")])
+
+
+class SweepsDrain(unittest.TestCase):
+    """GitHub #3: every finder wrote to the Inbox and nothing ran inbox-triage afterwards. misses.py now drains the
+    categories it added lines to, and only those; --no-drain skips it."""
+
+    PASTE = "# nullion missed guesses\n\n## thing · Name a test thing\n- Newone · ×1\n\n## other · Name another\n- Known · ×1\n"
+
+    def run_main(self, argv_extra: list[str]) -> list[str]:
+        drained = []
+
+        def fake_triage(cid, prompt, guesses, no_llm, log, *a, **k):
+            return ([f"- {g}" for g, _ in guesses], 1 if cid == "thing" else 0, 0, 0)
+        with tempfile.TemporaryDirectory() as t:
+            src = pathlib.Path(t) / "paste.md"
+            src.write_text(self.PASTE)
+            fake_it = mock.MagicMock()
+            fake_it.triage.side_effect = lambda cid, dry: drained.append(cid) or f"{cid}: drained"
+            with mock.patch.object(MS, "triage", fake_triage), mock.patch.object(MS, "paste_evidence", lambda s, c: {k: {} for k in c}), \
+                    mock.patch.object(MS, "bank_index", lambda: None), mock.patch.object(sys, "argv", ["misses.py", str(src), *argv_extra]), \
+                    mock.patch.object(MS.importlib.util, "module_from_spec", lambda spec: fake_it), \
+                    mock.patch.object(MS.importlib.util, "spec_from_file_location", lambda *a: mock.MagicMock()), \
+                    mock.patch("builtins.print"):
+                MS.main()
+        return drained
+
+    def test_drains_only_the_categories_that_grew(self):
+        self.assertEqual(self.run_main([]), ["thing"])
+
+    def test_no_drain_skips_it(self):
+        self.assertEqual(self.run_main(["--no-drain"]), [])
+
+
+class TriagePrecisionPerLine(unittest.TestCase):
+    """GitHub #3 (2026-12-07): display-technology's precision sample failed, so all 52 accepted lines stayed in the
+    Inbox, Perovskite LED among them, over a few bad ones. Below the bar twice, every accepted line is now reviewed
+    and only the flagged ones stay."""
+
+    def test_a_failed_sample_reviews_every_line_and_keeps_the_good_ones(self):
+        names = [f"Good{k}" for k in range(20)] + [f"Bad{k}" for k in range(5)]
+        reviewed = []
+
+        def fake_call(model, prompt, check, **kw):
+            lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M) if "Lines:\n" in prompt else []
+            if "You sort answers" in prompt:
+                return check({"verdicts": [{"n": int(n), "v": "accept", "why": "t"} for n, _ in lines]})
+            got = re.findall(r"^- (\S+) \(aliases:", prompt, re.M)
+            reviewed.extend(got)
+            # Every 3rd good one fails too, so both samples fall below 90%.
+            return check({x: {"member": x.startswith("Good") and int(x[4:]) % 3 != 1, "tier_ok": True, "why": "r"} for x in got})
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call), \
+                mock.patch.object(P, "run_stages", lambda *a, **k: None):
+            sb.bank.write_text(sb.bank.read_text().replace("- Zeta (suggested: race)\n", ""))
+            for n in names:
+                BE.edit("thing", lambda b, n=n: b.add_inbox([n], "race", [PV.record("https://e.org", "test", text=n)]))
+            got = TR.triage("thing", False)
+            text = sb.bank.read_text()
+        good = [n for n in names if n.startswith("Good") and int(n[4:]) % 3 != 1]
+        self.assertEqual(sorted(reviewed), sorted(names))  # every accepted line, each once
+        self.assertIn(f"accepted {len(good)}", got)
+        self.assertIn("every accepted line reviewed", got)
+        tiers, inbox = text.split("## Inbox", 1)
+        for n in names:
+            self.assertIn(f"- {n}", tiers if n in good else inbox)
+
+
 class TriageRecordsEveryLine(unittest.TestCase):
     """2026-12-14 (owner, (5) yes): the logs kept only the last 1,500 characters of each reply, so 6,892 lines left in
     the Inboxes had no recorded reason. Every Inbox line now gets its verdict, reason and outcome in
@@ -3150,6 +3286,9 @@ class TriageRecordsEveryLine(unittest.TestCase):
 
     def run_triage(self, confirm_swift_while_judging: bool = False):
         def fake_call(model, prompt, check, **kw):
+            if "You are the second judge" in prompt:  # Opus on the unsure lines: unsure too, same reason
+                n = len(re.findall(r"^\d+\. ", prompt.split("Lines:\n", 1)[1], re.M))
+                return check({"verdicts": [{"n": k, "v": "unsure", "why": "can't tell if it ships"} for k in range(n)]})
             if "You sort answers" in prompt:
                 if confirm_swift_while_judging:  # the owner confirms Swift by hand while Sonnet is judging
                     sb.bank.write_text(sb.bank.read_text().replace("- Swift (auto)", "- Swift"))
