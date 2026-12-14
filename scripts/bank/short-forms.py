@@ -117,8 +117,10 @@ def unreached(ids: list[str]) -> dict[str, list[str]]:
     probes, cand = {}, {}
     for cid in ids:
         es = multiword(BE.Bank(BE.bank_file(cid)))
-        cand[cid] = {e.name: sorted({w for n in e.names for w in TOK.findall(n) if len(w) >= 3 and not w.isdigit()})
-                     for _, e in es}
+        # Words of the multi-word names only: a one-word alias (OrdinaryDiffEqNewmark) resolves to its own answer, so
+        # counting it made every answer with one look reached and none was asked (2026-12-14).
+        cand[cid] = {e.name: sorted({w for n in e.names if len(TOK.findall(n)) >= 2 for w in TOK.findall(n)
+                                     if len(w) >= 3 and not w.isdigit()}) for _, e in es}
         probes[cid] = sorted({w for ws in cand[cid].values() for w in ws})
     got = match(probes)
     return {cid: [n for n, ws in cand[cid].items() if not any(got[cid][w] == f"accepted:{n}" for w in ws)]
@@ -291,7 +293,15 @@ def report(old: str, sections: dict[str, list[str]], run_line: str, failed: list
         elif cur and line.startswith("- "):
             old_secs[cur].append(line)
     secs = {c: v for c, v in old_secs.items() if c not in sections}
-    secs.update({c: v for c, v in sections.items() if v})
+    for c, v in sections.items():
+        # What an earlier run added stays on record: a rerun sees those aliases as "already a key" (2026-12-14: the
+        # full rerun turned the 712 aliases of 2026-12-09 into drops, and the report lost what it had added).
+        added = [x for x in old_secs.get(c, []) if x.startswith("- **added** ") and x not in v]
+        keys = {x[len("- **added** "):].split(" → ", 1)[0] for x in added}
+        v = added + [x for x in v if not (x.startswith("- dropped ") and x.endswith(": already a key of the answer")
+                                          and x[len("- dropped "):].split(" → ", 1)[0] in keys)]
+        if v:
+            secs[c] = v
     count = {c: [sum(x.startswith(p) for x in v) for p, _ in KINDS] for c, v in secs.items()}
     tot = [sum(n[i] for n in count.values()) for i in range(len(KINDS))]
     md = ["# Short forms (scripts/bank/short-forms.py)", ""] + (notes + [""] if notes else [])

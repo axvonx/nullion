@@ -1,5 +1,7 @@
 {
  "asked": [
+  "ACCESS EXCLUSIVE lock",
+  "ACCESS SHARE lock",
   "AUTO-INC lock",
   "BPF spin lock",
   "Eisenberg & McGuire algorithm",
@@ -8,9 +10,14 @@
   "Index locking",
   "Lamport's distributed mutual exclusion algorithm",
   "Naimi–Trehel algorithm",
+  "ROW EXCLUSIVE lock",
+  "ROW SHARE lock",
   "Ricart–Agrawala algorithm",
   "Robust Mutex",
+  "SHARE ROW EXCLUSIVE lock",
+  "SHARE UPDATE EXCLUSIVE lock",
   "Suzuki–Kasami algorithm",
+  "big kernel lock",
   "binary semaphore",
   "bit spinlock",
   "counting semaphore",
@@ -32,15 +39,19 @@
   "raw spinlock",
   "relation extension lock",
   "room synchronization",
+  "rt mutex",
+  "rw semaphore",
   "sleep mutex",
   "spin mutex",
   "sx lock",
+  "two-phase locking",
   "ww mutex"
  ],
  "proposed": {
   "Eisenberg & McGuire algorithm": "Eisenberg",
   "Naimi–Trehel algorithm": "Naimi",
-  "Ricart–Agrawala algorithm": "Ricart"
+  "Ricart–Agrawala algorithm": "Ricart",
+  "rw semaphore": "rwsem"
  },
  "verdicts": {
   "Eisenberg & McGuire algorithm\tEisenberg": [

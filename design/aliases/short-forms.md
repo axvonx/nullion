@@ -1,9 +1,12 @@
 # Short forms (scripts/bank/short-forms.py)
 
 > 2026-12-09 review fix: two of the 714 were removed after the run, as they captured another answer's own words: WebMatrix (ide; "Web Matrix" is ASP.NET Web Matrix's) and Supervision (video-game-console; "Super Vision" is Bandai Super Vision 8000's). 712 remain.
+> 2026-12-14, full reruns: Dev-C → Dev-C++ (ide) removed after the run: "C++" is spelled out by the game, so "Dev-C" is another name, not a shorter one.
 > 2026-12-14: ode-solver rerun after samename merged its 20 duplicate pairs: 0 applied, 2 guard rejected, 4 dropped (section below replaces the 2026-12-09 one).
 
-714 applied to (auto) lines, 5 proposed for confirmed lines (add by hand if right), 626 rejected by the Sonnet guard, 542 dropped by the checks. Calls: {'haiku': 275, 'sonnet': 149}.
+All categories: 724 applied to (auto) lines, 5 proposed for confirmed lines (add by hand if right), 636 rejected by the Sonnet guard, 566 dropped by the checks.
+
+Last run (2026-12-14, 222 categories): 6 applied to (auto) lines, 5 proposed for confirmed lines, 636 rejected by the guard, 1282 dropped by the checks. Calls: {'haiku': 119, 'sonnet': 12}.
 
 | category | applied | proposed (confirmed) | guard rejected | dropped |
 |---|---|---|---|---|
@@ -13,15 +16,15 @@
 | architectural-pattern | 0 | 0 | 1 | 3 |
 | arm-core | 1 | 0 | 0 | 4 |
 | assistive-technology | 1 | 0 | 1 | 0 |
-| black-computing-pioneer | 10 | 0 | 14 | 1 |
+| black-computing-pioneer | 11 | 0 | 14 | 1 |
 | block-cipher | 0 | 0 | 1 | 0 |
-| bootloader | 0 | 0 | 1 | 0 |
+| bootloader | 0 | 0 | 1 | 1 |
 | bug | 0 | 0 | 0 | 2 |
 | bug-tracker | 0 | 0 | 1 | 0 |
 | build-tool | 0 | 0 | 2 | 0 |
 | bus-standard | 3 | 0 | 5 | 3 |
 | cad-software | 3 | 0 | 4 | 0 |
-| character-encoding | 1 | 0 | 1 | 3 |
+| character-encoding | 1 | 0 | 1 | 4 |
 | chatbot | 3 | 0 | 2 | 0 |
 | ci-service | 4 | 0 | 2 | 0 |
 | classic-ai-program | 4 | 0 | 4 | 1 |
@@ -34,13 +37,14 @@
 | column-encoding-scheme | 0 | 0 | 1 | 0 |
 | combinatorial-optimization-heuristic | 0 | 0 | 0 | 2 |
 | compiler | 5 | 0 | 3 | 1 |
+| compiler-optimization | 1 | 0 | 0 | 0 |
 | computational-geometry-algorithm | 1 | 0 | 1 | 2 |
 | computational-model | 3 | 0 | 4 | 0 |
 | computer-port | 2 | 0 | 1 | 3 |
 | computing-benchmark | 5 | 0 | 3 | 1 |
 | consensus-protocol | 1 | 0 | 1 | 1 |
 | copy-protection | 0 | 0 | 0 | 3 |
-| cpu-socket | 1 | 0 | 1 | 1 |
+| cpu-socket | 1 | 0 | 2 | 1 |
 | cryptographic-attack | 1 | 0 | 4 | 10 |
 | css-framework | 0 | 0 | 1 | 0 |
 | data-structure | 0 | 0 | 7 | 5 |
@@ -50,11 +54,11 @@
 | defunct-computer-company | 22 | 0 | 5 | 5 |
 | dependency-injection-framework | 0 | 0 | 1 | 0 |
 | design-pattern | 0 | 0 | 0 | 1 |
-| design-principle | 2 | 0 | 3 | 0 |
+| design-principle | 2 | 0 | 3 | 1 |
 | disassembler | 2 | 0 | 0 | 0 |
 | display-technology | 0 | 0 | 2 | 0 |
 | distributed-hash-table | 0 | 0 | 0 | 1 |
-| domain-specific-language | 3 | 0 | 4 | 0 |
+| domain-specific-language | 3 | 0 | 5 | 0 |
 | dynamic-programming-problem | 0 | 0 | 6 | 0 |
 | elf-section | 1 | 0 | 2 | 1 |
 | elliptic-curve | 1 | 0 | 0 | 0 |
@@ -65,41 +69,41 @@
 | frontend-ui-library | 3 | 0 | 1 | 1 |
 | fuzzer | 0 | 0 | 0 | 1 |
 | game-ai-technique | 1 | 0 | 0 | 0 |
-| game-engine | 4 | 0 | 3 | 0 |
+| game-engine | 4 | 0 | 3 | 1 |
 | garbage-collection-algorithm | 1 | 0 | 1 | 1 |
 | git-hosting-service | 0 | 0 | 0 | 1 |
 | gpu-microarchitecture | 1 | 0 | 1 | 8 |
 | gradient-based-optimizer | 0 | 0 | 3 | 0 |
 | graph-algorithm | 2 | 0 | 4 | 2 |
 | graphics-api | 0 | 0 | 2 | 0 |
-| graphics-card | 24 | 0 | 21 | 14 |
-| hispanic-latino-computing-pioneer | 0 | 0 | 1 | 0 |
-| historical-cipher | 2 | 0 | 1 | 1 |
+| graphics-card | 25 | 0 | 21 | 15 |
+| hispanic-latino-computing-pioneer | 1 | 0 | 1 | 0 |
+| historical-cipher | 2 | 0 | 1 | 2 |
 | home-computer-1980s | 32 | 0 | 6 | 17 |
-| ide | 14 | 0 | 2 | 1 |
-| ieee-802-standard | 0 | 0 | 0 | 4 |
+| ide | 15 | 0 | 2 | 2 |
+| ieee-802-standard | 0 | 0 | 0 | 5 |
 | image-filter | 0 | 0 | 3 | 1 |
-| instant-messenger | 12 | 0 | 4 | 0 |
-| instruction-set-architecture | 14 | 0 | 2 | 7 |
-| integer-sequence | 1 | 0 | 29 | 1 |
+| instant-messenger | 12 | 0 | 4 | 1 |
+| instruction-set-architecture | 14 | 0 | 3 | 9 |
+| integer-sequence | 1 | 0 | 30 | 0 |
 | intel-microarchitecture | 0 | 0 | 1 | 0 |
 | it-outage | 1 | 0 | 1 | 0 |
 | keyboard-layout | 0 | 0 | 2 | 2 |
 | language-designer | 39 | 0 | 21 | 3 |
 | language-feature | 1 | 0 | 3 | 0 |
-| lgbtq-person-in-computing | 3 | 0 | 4 | 0 |
+| lgbtq-person-in-computing | 4 | 0 | 4 | 0 |
 | linux-device-node | 0 | 0 | 1 | 0 |
-| linux-kernel-config-option | 4 | 0 | 0 | 1 |
+| linux-kernel-config-option | 4 | 0 | 0 | 3 |
 | linux-perf-event | 3 | 0 | 0 | 5 |
 | linux-system-call | 0 | 0 | 0 | 2 |
 | linux-tracing-tool | 1 | 0 | 1 | 0 |
-| lock | 0 | 0 | 3 | 0 |
+| lock | 0 | 0 | 3 | 1 |
 | lossless-compression-algorithm | 1 | 0 | 2 | 3 |
 | malware-family | 4 | 0 | 10 | 5 |
 | map-software | 2 | 0 | 1 | 0 |
 | markup-language | 3 | 0 | 1 | 1 |
 | matrix-factorization | 0 | 0 | 2 | 0 |
-| mcmc-sampling-algorithm | 0 | 0 | 1 | 0 |
+| mcmc-sampling-algorithm | 0 | 0 | 1 | 1 |
 | media-player | 1 | 0 | 0 | 3 |
 | memory-allocator | 0 | 0 | 0 | 3 |
 | memory-technology | 5 | 0 | 1 | 4 |
@@ -108,20 +112,20 @@
 | monitoring-system | 6 | 0 | 5 | 1 |
 | multiplication-algorithm | 7 | 1 | 3 | 3 |
 | music-software | 6 | 0 | 5 | 3 |
-| named-graph | 19 | 0 | 23 | 16 |
+| named-graph | 19 | 0 | 23 | 18 |
 | network-protocol | 5 | 0 | 3 | 1 |
-| neural-network-architecture | 0 | 0 | 0 | 1 |
+| neural-network-architecture | 0 | 0 | 1 | 1 |
 | non-cryptographic-hash-function | 2 | 0 | 1 | 2 |
 | numerical-quadrature-rule | 7 | 1 | 11 | 3 |
 | numerical-root-finding-method | 0 | 0 | 1 | 0 |
-| ode-solver | 0 | 0 | 2 | 4 |
-| operating-system | 26 | 0 | 29 | 12 |
+| ode-solver | 0 | 0 | 2 | 5 |
+| operating-system | 27 | 0 | 29 | 16 |
 | orm | 0 | 0 | 2 | 1 |
 | package-manager | 0 | 0 | 1 | 0 |
 | parser-generator | 1 | 0 | 0 | 0 |
 | parsing-algorithm | 0 | 0 | 1 | 1 |
 | payment-system | 2 | 0 | 3 | 2 |
-| penetration-testing-tool | 21 | 0 | 8 | 13 |
+| penetration-testing-tool | 22 | 0 | 8 | 13 |
 | physics-engine | 1 | 0 | 0 | 1 |
 | portable-media-player | 2 | 0 | 1 | 0 |
 | post-quantum-signature-scheme | 0 | 0 | 0 | 1 |
@@ -130,12 +134,12 @@
 | programming-contest | 2 | 0 | 1 | 2 |
 | programming-language | 7 | 0 | 6 | 10 |
 | programming-paradigm | 0 | 0 | 1 | 1 |
-| pseudorandom-number-generator | 1 | 0 | 1 | 6 |
+| pseudorandom-number-generator | 1 | 0 | 2 | 6 |
 | python-stdlib-module | 5 | 0 | 0 | 0 |
 | removable-storage | 9 | 0 | 3 | 1 |
 | scheduling-algorithm | 5 | 0 | 2 | 2 |
 | search-engine | 7 | 0 | 3 | 0 |
-| serialization-format | 1 | 0 | 1 | 2 |
+| serialization-format | 1 | 0 | 1 | 5 |
 | shading-technique | 0 | 0 | 1 | 0 |
 | sigint-codename | 0 | 0 | 2 | 0 |
 | simd-extension | 2 | 0 | 0 | 2 |
@@ -143,7 +147,7 @@
 | socket-address-family | 0 | 0 | 1 | 0 |
 | software-failure | 1 | 0 | 1 | 1 |
 | software-license | 0 | 0 | 1 | 27 |
-| software-metric | 0 | 0 | 2 | 0 |
+| software-metric | 0 | 0 | 3 | 0 |
 | sorting-algorithm | 0 | 0 | 1 | 3 |
 | state-management-library | 2 | 0 | 0 | 1 |
 | static-analysis-tool | 6 | 0 | 3 | 3 |
@@ -151,20 +155,20 @@
 | storage-engine | 0 | 0 | 0 | 1 |
 | stream-processing-system | 3 | 0 | 2 | 2 |
 | string-matching-algorithm | 1 | 0 | 3 | 2 |
-| string-similarity-measure | 2 | 0 | 5 | 1 |
+| string-similarity-measure | 2 | 0 | 6 | 1 |
 | supercomputer-pre-2000 | 1 | 0 | 0 | 0 |
 | system-on-chip | 85 | 0 | 17 | 120 |
 | tech-conference | 8 | 0 | 3 | 2 |
 | template-engine | 0 | 0 | 1 | 0 |
 | terminal-emulator | 2 | 0 | 0 | 0 |
 | test-framework | 3 | 0 | 2 | 1 |
-| testing-technique | 0 | 0 | 0 | 1 |
+| testing-technique | 0 | 0 | 0 | 2 |
 | text-editor | 0 | 0 | 1 | 1 |
 | typeface | 63 | 0 | 110 | 23 |
-| unix-daemon | 21 | 0 | 7 | 11 |
+| unix-daemon | 23 | 0 | 7 | 10 |
 | version-control-system | 0 | 0 | 0 | 1 |
 | video-codec | 1 | 0 | 4 | 11 |
-| video-game-console | 9 | 0 | 5 | 6 |
+| video-game-console | 9 | 0 | 5 | 7 |
 | video-game-console-1990s | 1 | 0 | 2 | 2 |
 | web-attack | 1 | 0 | 1 | 1 |
 | web-browser | 2 | 0 | 2 | 2 |
@@ -283,6 +287,7 @@
 - **added** Dillahunt → Tawanna Dillahunt
 - **added** Gebru → Timnit Gebru
 - **added** Koomson → Valencia Koomson
+- **added** Emtage → Alan Emtage
 - guard: no, Easley → Annie Easley: Easley is a disambiguation page; many people share the surname.
 - guard: no, Espy → Carol Espy-Wilson: Espy is a common word/disambiguation; ambiguous, not used for her.
 - guard: no, Shavers → Cheryl L. Shavers: Shavers is a disambiguation page; surname only, not widely used for her.
@@ -306,6 +311,7 @@
 ## bootloader
 
 - guard: no, Plop → Plop Boot Manager: Plop is a disambiguation page and a common word; players wouldn't reliably type it for this.
+- dropped bootmgr → Windows Boot Manager: already a key of the answer
 
 ## bug
 
@@ -351,6 +357,7 @@
 - guard: no, Roman-9 → HP Roman-9: Roman-9 redirects to HP Roman generally; sibling Roman-8 exists, ambiguous with Roman-8 family.
 - dropped Murray → Baudot-Murray code: a part of another name too (Baudot code): it could mean that one
 - dropped Roman-8 → HP Roman-8: already a key of the answer
+- dropped Latin-1 → ISO 8859-1: already a key of the answer
 - dropped Latin-2 → ISO 8859-2: already a key of the answer
 
 ## chatbot
@@ -448,6 +455,10 @@
 - guard: no, Odra → Odra ALGOL 68: Odra is a computer family and river; ambiguous, not this compiler.
 - dropped TenDRA → TenDRA Compiler: another answer's key (TenDRA)
 
+## compiler-optimization
+
+- **added** unswitching → loop unswitching
+
 ## computational-geometry-algorithm
 
 - **added** Boustrophedon → Boustrophedon cell decomposition
@@ -502,6 +513,7 @@
 
 - **added** Super 7 → Super Socket 7
 - guard: no, 2011-3 → LGA 2011-3: Ambiguous with LGA 2011 variants; bare '2011-3' is not a common name.
+- guard: no, 478 → Socket 478: Bare '478' is a number; Wikipedia article '478' is a year, ambiguous, not specifically the socket.
 - dropped S1 → Socket S1: shorter than 3 characters
 
 ## cryptographic-attack
@@ -575,8 +587,8 @@
 - dropped HAWQ → Apache HAWQ: another answer's key (HAWQ)
 - dropped HugeGraph → Apache HugeGraph: another answer's key (HugeGraph)
 - dropped HorizonDB → Azure HorizonDB: an Inbox line's key (HorizonDB)
-- dropped Bigtable → Cloud Bigtable: another answer's key (Bigtable)
-- dropped Bigtable → Google Cloud Bigtable: another answer's key (Bigtable)
+- dropped Bigtable → Cloud Bigtable: proposed for several answers (Cloud Bigtable, Google Cloud Bigtable)
+- dropped Bigtable → Google Cloud Bigtable: proposed for several answers (Cloud Bigtable, Google Cloud Bigtable)
 - dropped Firestore → Google Cloud Firestore: another answer's key (Firestore)
 - dropped Neoview → HP Neoview: another answer's key (Neoview)
 - dropped Cloudant → IBM Cloudant: another answer's key (Cloudant)
@@ -650,6 +662,7 @@
 - guard: no, Gustafson → Gustafson's law: Gustafson is a surname; ambiguous with Gustafson–Barsis or other things, not typical shorthand.
 - guard: no, Twelve-Factor → Twelve-Factor App methodology: Bare 'Twelve-Factor' is ambiguous-ish and generic; though used, the full name is expected.
 - guard: no, Waterbed → Waterbed theory: Waterbed alone is a bed article; the theory name needs 'theory'.
+- dropped least privilege → Principle of least privilege: already a key of the answer
 
 ## disassembler
 
@@ -674,6 +687,7 @@
 - guard: no, Franca → Franca IDL: Franca is a different article, likely a name; not the IDL's short form.
 - guard: no, Glade → Glade XML: Glade is a common word and a disambiguation page; ambiguous with the toolkit.
 - guard: no, Klerer → Klerer-May System: Klerer alone is a surname; the system is known as Klerer-May.
+- guard: no, mIRC → mIRC scripting language: mIRC is the IRC client application itself; the short form names the program, not just its language.
 
 ## dynamic-programming-problem
 
@@ -756,6 +770,7 @@
 - guard: no, AnKi → AnKi 3D Engine: AnKi is a well-known flashcard app; ambiguous with the engine
 - guard: no, Hork → Hork-Source: Hork has its own Wikipedia article, a different thing
 - guard: no, Visionaire → Visionaire Studio: Visionaire has its own Wikipedia article, a different thing (magazine)
+- dropped Molek → MOLEK-SYNTEZ: the answer is no longer tiered (cached proposal)
 
 ## garbage-collection-algorithm
 
@@ -828,6 +843,7 @@
 - **added** Creator3D → Sun Creator3D
 - **added** Elite3D → Sun Elite3D
 - **added** V9958 → Yamaha V9958
+- **added** 8514 → IBM 8514/A
 - guard: no, Wildcat → 3Dlabs Wildcat: Wildcat also a common word and other graphics lines (SGI/Intergraph Wildcat); ambiguous
 - guard: no, 800M → GeForce 800M: 800M ambiguous bare number; could be other mobile series, weak usage
 - guard: no, GTX 280 → GeForce GTX 280: GTX 280 is one of several answers merged; not exactly that answer
@@ -858,6 +874,7 @@
 - dropped GMA 950 → Intel GMA 950: another answer's key (Intel GMA)
 - dropped X3100 → Intel GMA X3100: a part of another name too (Intel GMA): it could mean that one
 - dropped Iris Pro → Intel Iris Pro Graphics: already a key of the answer
+- dropped i810 → Intel i810: another answer's key (Intel 810)
 - dropped Iris Xe → Iris Xe Graphics: already a key of the answer
 - dropped VIC-II → MOS Technology VIC-II: already a key of the answer
 - dropped 6800 XT → RX 6800 XT: already a key of the answer
@@ -866,6 +883,7 @@
 
 ## hispanic-latino-computing-pioneer
 
+- **added** Guestrin → Carlos Guestrin
 - guard: no, Ahn → Luis von Ahn: Ahn is a disambiguation page, a Korean surname; the answer is 'von Ahn', so bare 'Ahn' is wrong.
 
 ## historical-cipher
@@ -873,6 +891,7 @@
 - **added** Mlecchita → Mlecchita vikalpa
 - **added** Syko → Syko Cipher Device
 - guard: no, Telekrypto → Telekrypto-Gerät 35: Telekrypto alone is vague; the answer is a specific model, and the bare form is unattested.
+- dropped Four-square → Four-square cipher: already a key of the answer
 - dropped Purple → Purple cipher: another answer's key (PURPLE)
 
 ## home-computer-1980s
@@ -925,7 +944,7 @@
 - dropped HB-F1 → Sony HB-F1: already a key of the answer
 - dropped SVI-728 → Spectravideo SVI-728: already a key of the answer
 - dropped SVI-738 → Spectravideo SVI-738: already a key of the answer
-- dropped MC-10 → TRS-80 MC-10: another answer's key (Tandy MC-10)
+- dropped MC-10 → TRS-80 MC-10: proposed for several answers (TRS-80 MC-10, Tandy MC-10)
 - dropped MC-10 → Tandy MC-10: already a key of the answer
 - dropped TX-8000 → Texet TX-8000: an Inbox line's key (TX8000)
 - dropped TO7/70 → Thomson TO7/70: holds another answer's name (Thomson TO7)
@@ -949,16 +968,19 @@
 - **added** Roberta → Open Roberta
 - **added** Pelles → Pelles C IDE
 - **added** ZeroBrane → ZeroBrane Studio
+- **added** Dev-C → Dev-C++
 - guard: no, Realizer → CA-Realizer: Realizer is a generic word; disambiguation page, rarely used for CA-Realizer.
 - guard: no, Hackety → Hackety Hack: Hackety alone is not how people refer to Hackety Hack.
 - dropped Small Basic → Microsoft Small Basic: another answer's key (SmallBASIC)
+- dropped WebMatrix → Microsoft WebMatrix: a part of another name too (ASP.NET Web Matrix): it could mean that one
 
 ## ieee-802-standard
 
 - dropped Wi-Fi → 802.11: already a key of the answer
+- dropped MACsec → 802.1AE: already a key of the answer
 - dropped QinQ → 802.1ad: already a key of the answer
-- dropped isoEthernet → 802.9: an Inbox line's key (IsoEthernet)
-- dropped isoEthernet → IEEE 802.9: an Inbox line's key (IsoEthernet)
+- dropped isoEthernet → 802.9: proposed for several answers (802.9, IEEE 802.9)
+- dropped isoEthernet → IEEE 802.9: proposed for several answers (802.9, IEEE 802.9)
 
 ## image-filter
 
@@ -985,6 +1007,7 @@
 - guard: no, Rocket → Rocket.Chat: Rocket is a generic word and ambiguous; the product is Rocket.Chat
 - guard: no, Vacuum → Vacuum-IM: Vacuum is a common word; nobody says it for Vacuum-IM
 - guard: no, Village → Wireless Village: Village is a generic word and not used for Wireless Village
+- dropped Gtalk → Google Talk: already a key of the answer
 
 ## instruction-set-architecture
 
@@ -1004,12 +1027,15 @@
 - **added** MeP → Toshiba MeP
 - guard: no, S08 → Motorola S08: S08 is ambiguous and could mean other things; HCS08 is the usual name.
 - guard: no, Z800 → Zilog Z800: Z800 is a disambiguation page; it could mean other things.
+- guard: no, zArch → z/Architecture: Not an established short form; people write z/Arch rarely, zArch is uncommon and ambiguous.
 - dropped Am29000 → AMD Am29000: another answer's key (AM29000)
 - dropped B5000 → Burroughs B5000: a part of another name too (Burroughs B5000 series): it could mean that one
+- dropped H8 → Hitachi H8: shorter than 3 characters
 - dropped MCS-48 → Intel MCS-48: another answer's key (MCS-48)
 - dropped i860 → Intel i860: another answer's key (i860)
 - dropped i960 → Intel i960: another answer's key (i960)
 - dropped CDP1802 → RCA CDP1802: another answer's key (CDP1802)
+- dropped C6000 → TI C6000: a part of another name too (TMS320C6000): it could mean that one
 - dropped Z8000 → Zilog Z8000: another answer's key (Z8000)
 
 ## integer-sequence
@@ -1032,6 +1058,7 @@
 - guard: no, Lah → Lah numbers: Lah is ambiguous disambiguation page
 - guard: no, Leyland → Leyland numbers: Leyland is a company and place name
 - guard: no, Lobb → Lobb numbers: Lobb is a surname and disambiguation page
+- guard: no, Meertens → Meertens numbers: Meertens is a surname (Lambert Meertens, Meertens Institute); not a standard short form for the number sequence.
 - guard: no, Twister → Mersenne Twister output: Twister is a common word and other things
 - guard: no, Pierpont → Pierpont prime: Pierpont is a disambiguation page, surname
 - guard: no, Proth → Proth primes: Proth redirects to person; Proth's theorem also
@@ -1044,7 +1071,6 @@
 - guard: no, Wolstenholme → Wolstenholme primes: Wolstenholme is a surname; theorem and primes share it
 - guard: no, Woodall → Woodall numbers: Woodall is a disambiguation page; surname
 - guard: no, Zeisel → Zeisel numbers: Zeisel names a person and other things
-- dropped Meertens → Meertens numbers: the matcher gives it to another answer today (corrected:Mertens function)
 
 ## intel-microarchitecture
 
@@ -1140,6 +1166,7 @@
 - **added** Gorcenski → Emily Gorcenski
 - **added** Crimew → Maia Arson Crimew
 - **added** Zave → Pamela Zave
+- **added** Ehmke → Coraline Ada Ehmke
 - guard: no, Starbird → Kate Starbird: Starbird is a surname article covering multiple people; ambiguous.
 - guard: no, Trevisan → Luca Trevisan: Trevisan is a common surname with multiple notable people.
 - guard: no, Heineman → Rebecca Heineman: Heineman is a surname shared by several notable people.
@@ -1156,6 +1183,8 @@
 - **added** osnoise → osnoise tracer
 - **added** timerlat → timerlat tracer
 - dropped anticipatory → anticipatory scheduling: a common English word
+- dropped dyndbg → dynamic debug: already a key of the answer
+- dropped highmem → high memory: already a key of the answer
 
 ## linux-perf-event
 
@@ -1183,6 +1212,7 @@
 - guard: no, Eisenberg → Eisenberg & McGuire algorithm: Eisenberg is a surname and disambiguation page; ambiguous, not used alone for the algorithm.
 - guard: no, Naimi → Naimi–Trehel algorithm: Naimi alone is a surname; the algorithm is known by the pair Naimi–Trehel.
 - guard: no, Ricart → Ricart–Agrawala algorithm: Ricart is a surname article; the algorithm is Ricart–Agrawala, and Ricart alone isn't standard.
+- dropped rwsem → rw semaphore: already a key of the answer
 
 ## lossless-compression-algorithm
 
@@ -1237,6 +1267,7 @@
 ## mcmc-sampling-algorithm
 
 - guard: no, Houdayer → Houdayer cluster move: Surname of the physicist; bare name not used for the move, no article, ambiguous.
+- dropped Hit-and-run → hit-and-run sampler: already a key of the answer
 
 ## media-player
 
@@ -1417,7 +1448,9 @@
 - dropped chordal → chordal graph: a part of another name too (strongly chordal graph): it could mean that one
 - dropped comparability → comparability graph: a common English word
 - dropped Crown → crown graph: a common English word
+- dropped dodecahedral → dodecahedral graph: a part of another name too (Snub dodecahedron graph): it could mean that one
 - dropped dominator → dominator tree: a common English word
+- dropped icosahedral → icosahedral graph: a part of another name too (truncated icosahedral graph): it could mean that one
 - dropped indifference → indifference graph: a common English word
 - dropped Lollipop → lollipop graph: a part of another name too (Lollipop graphs): it could mean that one
 - dropped outerplanar → outerplanar graph: a part of another name too (k-outerplanar graph): it could mean that one
@@ -1438,6 +1471,7 @@
 
 ## neural-network-architecture
 
+- guard: no, Capsule → capsule neural network: Bare 'Capsule' is a generic word and disambiguation; not used alone for this architecture.
 - dropped Hopfield → Hopfield network: a part of another name too (modern Hopfield network): it could mean that one
 
 ## non-cryptographic-hash-function
@@ -1484,6 +1518,7 @@
 - dropped Bashforth → Adams-Bashforth: a part of another name too (Adams-Bashforth-Moulton): it could mean that one
 - dropped Moulton → Adams-Moulton: a part of another name too (Adams-Bashforth-Moulton): it could mean that one
 - dropped Odeint → Boost.Odeint: another answer's key (odeint)
+- dropped Crank → Crank–Nicolson: a part of another name too (Inbox: Crank–Nicolson method): it could mean that one
 - dropped solve_bvp → scipy.integrate.solve_bvp: already a key of the answer
 
 ## operating-system
@@ -1514,13 +1549,14 @@
 - **added** Tukaani → Tukaani Linux
 - **added** TurnKey → TurnKey Linux Virtual Appliance Library
 - **added** nsys → nsys kernel
+- **added** Icaros → Icaros Desktop
 - guard: no, Aleph → Aleph kernel: Aleph is a common word with many meanings; ambiguous
 - guard: no, Artix → Artix Linux: Artix is a disambiguation page; other meanings exist
 - guard: no, Bodhi → Bodhi Linux: Bodhi is a Buddhist term; redirects elsewhere
+- guard: no, Chakra → Chakra Linux: Chakra is a common word and a different well-known thing (chakra, energy centers); ambiguous.
 - guard: no, DEFT → DEFT Linux: DEFT is a common word and ambiguous
 - guard: no, Darkstar → Darkstar Linux: Darkstar is ambiguous with Dark Star meanings
 - guard: no, Slink → Debian Slink: Slink is a common word; not used alone for Debian 2.1
-- guard: no, Draco → Draco GNU/Linux: Draco is ambiguous; many well-known meanings
 - guard: no, Foresight → Foresight Linux: Foresight is a common word and disambiguation page
 - guard: no, Holon → Holon Linux: Holon is an established concept with its own article
 - guard: no, Insigne → Insigne GNU Linux: Insigne is a common word, redirects to Insignia
@@ -1531,6 +1567,7 @@
 - guard: no, ORVYL → ORVYL and WYLBUR: ORVYL is only one of two systems in the answer
 - guard: no, Pecos → Oryx/Pecos: Pecos is ambiguous; a place and river
 - guard: no, Poseidon → Poseidon Linux: Poseidon is a well-known god and other things
+- guard: no, Qasedak → Qasedak distro: Obscure; bare Qasedak has no article and no evidence of real usage.
 - guard: no, Qomo → Qomo Linux: Qomo redirects to a place; ambiguous
 - guard: no, ROSA → ROSA Linux: ROSA has its own article for a different thing
 - guard: no, Quadros → RTXC Quadros: Quadros redirects to a politician
@@ -1541,20 +1578,23 @@
 - guard: no, Soyombo → Soyombo Linux: Soyombo is a disambiguation page; script and symbol
 - guard: no, Tisa → Tisa Linux: Tisa redirects to a river; ambiguous
 - guard: no, Toro → Toro kernel: Toro is a common word and well-known company
-- guard: no, Vine → Vine Linux: Vine is a common word with other meanings
 - guard: no, Zex → Zex/OS: Zex redirects to another thing; ambiguous
 - dropped CrunchBang → CrunchBang Linux: a part of another name too (CrunchBang Plus Plus): it could mean that one
+- dropped Draco → Draco GNU/Linux: a plural or singular of another answer's key (Dracos)
 - dropped Fedora → Fedora Linux: another answer's key (Russian Fedora Remix)
 - dropped Hurd → GNU/Hurd: a part of another name too (Debian GNU/Hurd): it could mean that one
 - dropped CP-40 → IBM CP-40: already a key of the answer
 - dropped K-UX → Inspur K-UX: already a key of the answer
 - dropped Junos → Junos OS: another answer's key (Junos)
+- dropped Mandriva → Mandriva Linux: a part of another name too (Mandriva InstantOn): it could mean that one
 - dropped MoKee → MoKee OpenSource: a part of another name too (MoKee ROM): it could mean that one
 - dropped Mobilinux → MontaVista Mobilinux: another answer's key (Mobilinux)
 - dropped Mer → Proyecto Mer: a part of another name too (MER-DOS): it could mean that one
 - dropped 32V → UNIX/32V: another answer's key (32V)
+- dropped Vine → Vine Linux: a plural or singular of another answer's key (Banyan VINES)
 - dropped webOS → webOS Open Source Edition: another answer's key (webOS)
 - dropped Funtoo → Funtoo Linux: the matcher gives it to another answer today (corrected:Fantoo)
+- dropped Red Star → Red Star OS: the matcher already accepts it
 
 ## orm
 
@@ -1608,6 +1648,7 @@
 - **added** Pineapple → WiFi Pineapple
 - **added** jSQL → jSQL Injection
 - **added** wesside → wesside-ng
+- **added** Angry IP → Angry IP Scanner
 - guard: no, Charles → Charles Proxy: Charles alone is a person name; ambiguous
 - guard: no, Cadger → Cookie Cadger: Cadger is a common word; rarely used alone for the tool
 - guard: no, Pharmer → Device Pharmer: Pharmer is not commonly used alone for the tool
@@ -1703,6 +1744,7 @@
 ## pseudorandom-number-generator
 
 - **added** Naor-Reingold → Naor–Reingold pseudorandom function
+- guard: no, Borosh → Borosh-Niederreiter generator: Borosh is a surname; people don't say it alone for this generator, ambiguous with Niederreiter.
 - guard: no, Doty-Humphrey → Doty-Humphrey small fast counting generator: Names two people; bare surname pair is not a known short form for the generator.
 - dropped Coveyou → Coveyou generator: another answer's key (Coveyou)
 - dropped Dual EC → Dual EC DRBG: already a key of the answer
@@ -1765,6 +1807,9 @@
 - **added** CarbonData → Apache CarbonData
 - guard: no, JCAMP → JCAMP-DX: JCAMP redirects to the committee; the format is JCAMP-DX, so the bare form is ambiguous.
 - dropped X12 → ANSI X12: a part of another name too (Inbox: ANSI X12 834): it could mean that one
+- dropped Capnp → Cap'n Proto: already a key of the answer
+- dropped Protobuf → Protocol Buffers: already a key of the answer
+- dropped Sexp → S-expressions: already a key of the answer
 - dropped EDIFACT → UN/EDIFACT: another answer's key (EDIFACT)
 
 ## shading-technique
@@ -1853,6 +1898,7 @@
 
 ## software-metric
 
+- guard: no, Chidamber → Chidamber and Kemerer metrics: Chidamber is one co-author's surname; people say CK metrics, not Chidamber alone.
 - guard: no, Kafura → Henry-Kafura information flow: Kafura alone is a surname; not commonly used for the metric, ambiguous with other work.
 - guard: no, Weissman → Weissman score: Weissman redirects to Weissmann surname page; bare name is ambiguous, though score is fictional-known.
 
@@ -1915,6 +1961,7 @@
 
 - **added** Needleman → Needleman-Wunsch
 - **added** Ochiai → Ochiai coefficient
+- guard: no, Damerau → Damerau-Levenshtein distance: Damerau is a person's name (Fred Damerau); bare use is ambiguous with Levenshtein-related distances.
 - guard: no, Hamann → Hamann coefficient: Hamann is a surname; not commonly used alone for the coefficient.
 - guard: no, Lowrance → Lowrance-Wagner distance: Lowrance is a company/surname; Lowrance-Wagner usually called Wagner-Fischer or edit distance.
 - guard: no, Mongeau → Mongeau-Sankoff distance: Mongeau is a surname/disambiguation; not used alone for the distance.
@@ -2188,6 +2235,7 @@
 ## testing-technique
 
 - dropped Pairwise → all-pairs testing: a common English word
+- dropped Pentest → penetration testing: already a key of the answer
 
 ## text-editor
 
@@ -2416,6 +2464,8 @@
 - **added** speechd → speech-dispatcher
 - **added** logsrvd → sudo_logsrvd
 - **added** abrmd → tpm2-abrmd
+- **added** statd → rpc.statd
+- **added** kded → plasma-kded
 - guard: no, fakekeyd → acpi_fakekeyd: fakekeyd is not the full name; ambiguous obscure fragment of acpi_fakekeyd
 - guard: no, blahpd → blahpd_daemon: blahpd is already the core name; unclear variant, obscure
 - guard: no, ircu → ircd-ircu: ircu is the IRC server software, not specifically the ircd-ircu package
@@ -2432,7 +2482,6 @@
 - dropped lockd → rpc.lockd: a part of another name too (lvmlockd): it could mean that one
 - dropped startd → svc.startd: proposed for several answers (condor_startd, svc.startd)
 - dropped nnrpd → in.nnrpd: the matcher gives it to another answer today (corrected:nhrpd)
-- dropped statd → rpc.statd: the matcher gives it to another answer today (corrected:seatd)
 - dropped ypupdated → rpc.ypupdated: the matcher gives it to another answer today (corrected:kupdated)
 
 ## version-control-system
@@ -2480,6 +2529,7 @@
 - dropped Halcyon → RDI Halcyon: another answer's key (Halcyon)
 - dropped Nomad → Sega Nomad: another answer's key (Genesis Nomad)
 - dropped G7400 → Videopac+ G7400: proposed for several answers (Philips Videopac+ G7400, Videopac+ G7400)
+- dropped Supervision → Watara Supervision: a part of another name too (Bandai Super Vision 8000): it could mean that one
 
 ## video-game-console-1990s
 

@@ -24,7 +24,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 - Burp Suite | Burp (auto)
 - Wireshark | Ethereal (auto)
 - Nexpose | InsightVM (auto)
-- Angry IP Scanner | ipscan (auto)
+- Angry IP Scanner | ipscan | Angry IP (auto)
 - OpenVAS | GVM | Greenbone Vulnerability Management (auto)
 - Maltego (auto)
 - theHarvester (auto)

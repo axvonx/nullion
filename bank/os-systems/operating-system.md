@@ -1145,7 +1145,7 @@ id: operating-system · domain: os-systems · status: approved
 - ARMA aka Omoikane GNU/Linux | Arma Linux | Omoikane | Omoikane Linux (auto)
 - VOS3 | Hitachi VOS3 | Virtual-storage Operating System 3 (auto)
 - DIP-DOS | DIP Operating System (auto)
-- Icaros Desktop | VmwAROS (auto)
+- Icaros Desktop | VmwAROS | Icaros (auto)
 - Open-E DSS | Open Data Storage Server (auto)
 - Miru directory server | みる directory server (auto)
 - Linux Simple Internet Server | Linux SIS (auto)

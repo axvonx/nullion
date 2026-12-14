@@ -853,7 +853,7 @@ id: unix-daemon · domain: os-systems · status: approved
 - nfs-idmapd (auto)
 - rpc-svcgssd | svcgssd (auto)
 - rpc.idmapd (auto)
-- plasma-kded | kded5 (auto)
+- plasma-kded | kded5 | kded (auto)
 - openbsd-inetd (auto)
 - spice-webdavd (auto)
 - atftpd (auto)

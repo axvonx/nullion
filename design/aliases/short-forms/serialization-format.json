@@ -13,6 +13,7 @@
   "Apache Thrift Compact Protocol",
   "CBOR Sequence",
   "CBOR Sequences",
+  "Cap'n Proto",
   "Collection+JSON",
   "Common Data Representation",
   "D-Bus",
@@ -41,10 +42,12 @@
   "OPC UA Binary",
   "Office Open XML",
   "PHP serialize",
+  "Protocol Buffers",
   "Quicken Interchange Format",
   "RDF/XML",
   "Requirements Interchange Format",
   "Resource Interchange File Format",
+  "S-expressions",
   "SPARQL Query Results XML Format",
   "SPARQL Results XML",
   "STEP Part 21",
@@ -59,7 +62,10 @@
  "proposed": {
   "ANSI X12": "X12",
   "Apache CarbonData": "CarbonData",
+  "Cap'n Proto": "Capnp",
   "JCAMP-DX": "JCAMP",
+  "Protocol Buffers": "Protobuf",
+  "S-expressions": "Sexp",
   "UN/EDIFACT": "EDIFACT"
  },
  "verdicts": {

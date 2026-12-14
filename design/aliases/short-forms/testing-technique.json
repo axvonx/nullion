@@ -3,6 +3,7 @@
   "A/B testing",
   "API testing",
   "Agile testing",
+  "Category partition testing",
   "Cause–effect graph",
   "Concurrency testing",
   "Continuous testing",
@@ -77,6 +78,7 @@
   "orthogonal array testing",
   "pair testing",
   "path coverage",
+  "penetration testing",
   "performance testing",
   "portability testing",
   "random testing",
@@ -105,6 +107,7 @@
   "white-box testing"
  ],
  "proposed": {
-  "all-pairs testing": "Pairwise"
+  "all-pairs testing": "Pairwise",
+  "penetration testing": "Pentest"
  }
 }

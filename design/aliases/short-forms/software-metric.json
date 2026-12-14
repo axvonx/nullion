@@ -1,5 +1,6 @@
 {
  "asked": [
+  "Chidamber and Kemerer metrics",
   "Comment density",
   "Comment lines",
   "Corrective Commit Probability",
@@ -7,6 +8,7 @@
   "Cycle time",
   "Cyclomatic complexity density",
   "Defect removal rate",
+  "Duplicated Lines",
   "Duplicated Lines and Blocks",
   "Executable Lines of Code (ELOC)",
   "HIS Source Code Metrics",
@@ -26,11 +28,13 @@
   "Martin's instability",
   "Object point",
   "SNAP points",
+  "Simple Function Point",
   "Software package metrics",
   "Technical debt",
   "Weissman score",
   "branch coverage",
   "burnup chart",
+  "change failure rate",
   "code coverage",
   "cognitive complexity",
   "condition coverage",
@@ -60,10 +64,15 @@
   "statement coverage"
  ],
  "proposed": {
+  "Chidamber and Kemerer metrics": "Chidamber",
   "Henry-Kafura information flow": "Kafura",
   "Weissman score": "Weissman"
  },
  "verdicts": {
+  "Chidamber and Kemerer metrics\tChidamber": [
+   "no",
+   "Chidamber is one co-author's surname; people say CK metrics, not Chidamber alone."
+  ],
   "Henry-Kafura information flow\tKafura": [
    "no",
    "Kafura alone is a surname; not commonly used for the metric, ambiguous with other work."

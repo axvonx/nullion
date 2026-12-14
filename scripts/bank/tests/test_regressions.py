@@ -3366,6 +3366,29 @@ class ReportsKeepOtherCategories(unittest.TestCase):
         self.assertIn("## alpha\n\n- **added** A → Alpha one", md)
         self.assertIn("## Failed\n\n- alpha: guard: timed out", md)
 
+    def test_a_rerun_keeps_what_an_earlier_run_added(self):
+        # 2026-12-14: a full rerun saw the 712 aliases of 2026-12-09 as "already a key" and the report lost them.
+        md = SF.report(self.OLD, {"alpha": ["- dropped A → Alpha one: already a key of the answer"]}, "Last run", [])
+        self.assertIn("## alpha\n\n- **added** A → Alpha one", md)
+        self.assertNotIn("dropped A → Alpha one", md)
+        self.assertIn("| alpha | 1 | 0 | 0 | 0 |", md)
+
+    def test_an_answer_with_a_one_word_identifier_alias_is_asked(self):
+        # 2026-12-14: phase 0 counted the alias OrdinaryDiffEqNewmark as a word that reaches Newmark-beta.
+        text = ("# Name an ODE solver\nid: ode · domain: test · status: approved\n> Anything.\n\n## Off-by-one\n"
+                "- Newmark-beta | OrdinaryDiffEqNewmark (auto)\n\n## Bit Flip\n- Flip\n")
+        seen = {}
+
+        def fake_match(probes):
+            seen.update(probes)
+            return {c: {w: ("accepted:Newmark-beta" if w == "OrdinaryDiffEqNewmark" else "rejected") for w in ws}
+                    for c, ws in probes.items()}
+        with mock.patch.object(SF, "match", fake_match), \
+                mock.patch.object(SF.BE, "bank_file", lambda c: pathlib.Path("ode.md")), \
+                mock.patch.object(SF.BE, "Bank", lambda p, t=text, real=BE.Bank: real(pathlib.Path("ode.md"), t)):
+            self.assertEqual(SF.unreached(["ode"]), {"ode": ["Newmark-beta"]})
+        self.assertNotIn("OrdinaryDiffEqNewmark", seen["ode"])
+
     def test_a_category_with_nothing_left_to_say_leaves(self):
         md = SF.report(self.OLD, {"beta": []}, "Last run: beta", [])
         self.assertNotIn("## beta", md)

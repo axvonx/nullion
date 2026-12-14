@@ -2,6 +2,7 @@
  "asked": [
   "Alternating step generator",
   "Blum-Micali",
+  "Borosh-Niederreiter generator",
   "CTR_DRBG",
   "Complementary multiply-with-carry",
   "Coveyou generator",
@@ -10,9 +11,13 @@
   "Generalized inversive congruential generator",
   "HMAC_DRBG",
   "Hash_DRBG",
+  "Jenkins small fast generator",
+  "Knuth's subtractive generator",
+  "MT19937-64",
   "Micali-Schnorr generator",
   "Middle Square Weyl Sequence RNG",
   "Naor–Reingold pseudorandom function",
+  "PCG-XSH-RR",
   "PCG-XSL-RR",
   "Rule 30",
   "Vector inversion generator",
@@ -23,6 +28,7 @@
   "subtract with carry"
  ],
  "proposed": {
+  "Borosh-Niederreiter generator": "Borosh",
   "Coveyou generator": "Coveyou",
   "Doty-Humphrey small fast counting generator": "Doty-Humphrey",
   "Dual EC DRBG": "Dual EC",
@@ -33,6 +39,10 @@
   "self-shrinking generator": "self-shrinking"
  },
  "verdicts": {
+  "Borosh-Niederreiter generator\tBorosh": [
+   "no",
+   "Borosh is a surname; people don't say it alone for this generator, ambiguous with Niederreiter."
+  ],
   "Doty-Humphrey small fast counting generator\tDoty-Humphrey": [
    "no",
    "Names two people; bare surname pair is not a known short form for the generator."

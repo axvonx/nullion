@@ -12,10 +12,13 @@
   "Smart Boot Manager",
   "System Commander",
   "U-Boot",
-  "boot.efi"
+  "Windows Boot Manager",
+  "boot.efi",
+  "systemd-boot"
  ],
  "proposed": {
-  "Plop Boot Manager": "Plop"
+  "Plop Boot Manager": "Plop",
+  "Windows Boot Manager": "bootmgr"
  },
  "verdicts": {
   "Plop Boot Manager\tPlop": [

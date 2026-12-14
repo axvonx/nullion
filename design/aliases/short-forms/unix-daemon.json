@@ -1,5 +1,7 @@
 {
  "asked": [
+  "X Font Server",
+  "accounts-daemon",
   "acpi_fakekeyd",
   "alertmanager-irc-relay",
   "ampr-ripd",
@@ -84,6 +86,7 @@
   "gsd-keyboard",
   "gsd-smartcard",
   "gsd-sound",
+  "gvfs-daemon",
   "gvfsd-dnssd",
   "gvfsd-wsdd",
   "ha_cluster_exporter",
@@ -169,6 +172,7 @@
   "pdns_server",
   "pipewire-pulse",
   "pkcs11-daemon",
+  "plasma-kded",
   "power-profiles-daemon",
   "prometheus-apache-exporter",
   "prometheus-bind-exporter",
@@ -236,6 +240,7 @@
   "spice-vdagent",
   "spice-webdavd",
   "srp-mdns-proxy",
+  "srp_daemon",
   "ssh-agent",
   "sudo_logsrvd",
   "supervise-daemon",
@@ -297,6 +302,7 @@
   "oahd-root-helper": "oahd",
   "openbsd-inetd": "inetd",
   "ovs-vswitchd": "vswitchd",
+  "plasma-kded": "kded",
   "prometheus-pushgateway": "Pushgateway",
   "rpc-svcgssd": "svcgssd",
   "rpc.idmapd": "idmapd",
@@ -371,6 +377,10 @@
    "yes",
    "vswitchd is the standard name for Open vSwitch's daemon"
   ],
+  "plasma-kded\tkded": [
+   "yes",
+   "kded is the KDE daemon's common name; kded5 and plasma-kded are its versions."
+  ],
   "prometheus-pushgateway\tPushgateway": [
    "no",
    "Pushgateway is a Prometheus component, but bare form is ambiguous with other gateways"
@@ -398,6 +408,10 @@
   "rpc.sprayd\tsprayd": [
    "yes",
    "sprayd is the usual name for rpc.sprayd"
+  ],
+  "rpc.statd\tstatd": [
+   "yes",
+   "statd is the common name for rpc.statd; no other daemon shares it."
   ],
   "rpc.tlsclntd\ttlsclntd": [
    "yes",
