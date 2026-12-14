@@ -1,0 +1,1262 @@
+{
+ "cid": "ode-solver",
+ "prompt": "Name an ODE solver",
+ "pairs": 292,
+ "suspects": [],
+ "dups": [
+  {
+   "score": 2.0,
+   "a": "Implicit midpoint",
+   "b": "Implicit midpoint method",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 2.0,
+   "a": "Bogacki–Shampine method",
+   "b": "Bogacki-Shampine",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.99,
+   "a": "Runge-Kutta-Nyström",
+   "b": "Runge-Kutta-Nyström (RKN)",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.99,
+   "a": "Newmark-beta",
+   "b": "Newmark-beta method",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.99,
+   "a": "Kraaijevanger-Spijker",
+   "b": "Kraaijevanger-Spijker method",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.98,
+   "a": "RKF45",
+   "b": "Runge-Kutta-Fehlberg method",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.98,
+   "a": "Dormand-Prince",
+   "b": "Dormand–Prince method",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.97,
+   "a": "Rosenbrock-W methods",
+   "b": "Rosenbrock-W",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.95,
+   "a": "Yoshida method",
+   "b": "Yoshida integrator",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.93,
+   "a": "RK23",
+   "b": "Bogacki-Shampine",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.93,
+   "a": "ProbNumDiffEq.jl",
+   "b": "ProbNumDiffEq",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.93,
+   "a": "Cash–Karp method",
+   "b": "Cash-Karp",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.93,
+   "a": "Adams method",
+   "b": "Adams",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.92,
+   "a": "trapezoidal method",
+   "b": "Trapezoidal rule",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Memory leak"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.92,
+   "a": "RK45",
+   "b": "Cash-Karp",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.87,
+   "a": "Leapfrog integration",
+   "b": "Störmer-Verlet",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.86,
+   "a": "SDIRK_5_3_4",
+   "b": "Zonneveld 5(3)4",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.83,
+   "a": "Gragg-Bulirsch-Stoer",
+   "b": "Bulirsch-Stoer",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.81,
+   "a": "Rosenbrock",
+   "b": "Rosenbrock methods",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.81,
+   "a": "Heun's method",
+   "b": "Heun-Euler",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.8,
+   "a": "Runge-Kutta-Fehlberg method",
+   "b": "Runge-Kutta-Fehlberg 7(8)",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.79,
+   "a": "Rosenbrock methods",
+   "b": "Rosenbrock method",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.76,
+   "a": "Verlet integration",
+   "b": "Störmer-Verlet",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.74,
+   "a": "SDIRK",
+   "b": "SDIRK methods",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.73,
+   "a": "KVAERNO_5_3_4",
+   "b": "Zonneveld 5(3)4",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.71,
+   "a": "Rosenbrock",
+   "b": "Rosenbrock method",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.69,
+   "a": "Gauss-Legendre Runge-Kutta method",
+   "b": "Gauss-Legendre methods",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.65,
+   "a": "Adams",
+   "b": "Adams-Bashforth-Moulton",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.64,
+   "a": "Rosenbrock",
+   "b": "Rosenbrock-W methods",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.57,
+   "a": "Dormand-Prince",
+   "b": "RK45",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.55,
+   "a": "Gauss-Legendre IRK",
+   "b": "Gauss-Legendre methods",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.54,
+   "a": "Verner",
+   "b": "Verner 8(5)6",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.51,
+   "a": "Rosenbrock-W methods",
+   "b": "Rosenbrock method",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.46,
+   "a": "SDIRK",
+   "b": "Stabilized implicit Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.45,
+   "a": "RK79",
+   "b": "RK79e",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.44,
+   "a": "RADAU",
+   "b": "Radau IIA",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.38,
+   "a": "Adams",
+   "b": "Adams-Bashforth",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.35,
+   "a": "Rosenbrock-W",
+   "b": "Rosenbrock method",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.34,
+   "a": "Adams method",
+   "b": "Adams-Bashforth",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.3,
+   "a": "SSPRK",
+   "b": "Stabilized Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.29,
+   "a": "Stabilized Runge-Kutta",
+   "b": "PDIRK",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.28,
+   "a": "Radau IA",
+   "b": "RADAU",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.28,
+   "a": "Gauss-Legendre IRK",
+   "b": "IRKGaussLegendre.jl",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "same"
+  },
+  {
+   "score": 1.27,
+   "a": "SSPRK",
+   "b": "Low-storage Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.27,
+   "a": "RK79",
+   "b": "RK79d",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.27,
+   "a": "PDIRK",
+   "b": "Stabilized implicit Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.27,
+   "a": "PDIRK",
+   "b": "PDIRK44",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.26,
+   "a": "Rosenbrock",
+   "b": "Rosenbrock-W",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.23,
+   "a": "RADAR5",
+   "b": "RADAU",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.23,
+   "a": "LSODE",
+   "b": "LSODES",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.2,
+   "a": "SDIRK",
+   "b": "SDIRK_5_3_4",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.2,
+   "a": "Adams method",
+   "b": "Adams-Bashforth-Moulton",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.12,
+   "a": "Runge-Kutta-Nyström",
+   "b": "symplectic Runge-Kutta-Nyström",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.11,
+   "a": "Adams",
+   "b": "Adams-Moulton",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.1,
+   "a": "SDIRK",
+   "b": "SDIRK2",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "Rosenbrock methods",
+   "b": "Rosenbrock-W methods",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.09,
+   "a": "Adams method",
+   "b": "Adams-Moulton",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "Stabilized Runge-Kutta",
+   "b": "Stabilized implicit Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.08,
+   "a": "SUNDIALS",
+   "b": "IDA",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.07,
+   "a": "Adams-Bashforth-Moulton",
+   "b": "Adams-Moulton",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "SDIRK",
+   "b": "Stabilized Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.06,
+   "a": "OrdinaryDiffEq.jl",
+   "b": "Stabilized implicit Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "SUNDIALS",
+   "b": "CVODE",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Runge-Kutta-Nyström (RKN)",
+   "b": "symplectic Runge-Kutta-Nyström",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "Rosenbrock",
+   "b": "Exponential Rosenbrock methods",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "RK67a",
+   "b": "RK67b",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.05,
+   "a": "LSODA",
+   "b": "LSODAR",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "SUNDIALS",
+   "b": "SUNDIALS ARKODE",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "Runge-Kutta 4",
+   "b": "Runge–Kutta methods",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Off-by-one"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.04,
+   "a": "Fully Implicit Runge-Kutta methods",
+   "b": "Stabilized implicit Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "Runge–Kutta methods",
+   "b": "RKF45",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.03,
+   "a": "LSODE",
+   "b": "LSODA",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "Runge–Kutta methods",
+   "b": "Stabilized Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "RK79d",
+   "b": "RK79e",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "OrdinaryDiffEq.jl",
+   "b": "PDIRK",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "OrdinaryDiffEq.jl",
+   "b": "Exp4",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.02,
+   "a": "DifferentialEquations.jl",
+   "b": "OrdinaryDiffEq.jl",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Runge–Kutta methods",
+   "b": "Symplectic Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Runge–Kutta methods",
+   "b": "Fully Implicit Runge-Kutta methods",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Runge–Kutta methods",
+   "b": "Exponential Runge-Kutta Methods",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Rosenbrock methods",
+   "b": "Exponential Rosenbrock methods",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "ROS34PW1a",
+   "b": "ROS34PW1b",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "OrdinaryDiffEq.jl",
+   "b": "Verner",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Exponential Rosenbrock methods",
+   "b": "Exponential Runge-Kutta Methods",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Explicit multistep methods",
+   "b": "Linear multistep method",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Euler's method",
+   "b": "Lawson-Euler",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.01,
+   "a": "Adams",
+   "b": "CVODE",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "solve_ivp",
+   "b": "odeint",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ode23",
+   "b": "ode23s",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "ode15s",
+   "b": "ode15i",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "midpoint method",
+   "b": "modified midpoint method",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "midpoint method",
+   "b": "Implicit midpoint method",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "implicit Euler",
+   "b": "Semi-implicit Euler method",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Symplectic Runge-Kutta",
+   "b": "symplectic Runge-Kutta-Nyström",
+   "auto": true,
+   "tiers": [
+    "Memory leak",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Runge–Kutta methods",
+   "b": "Runge-Kutta-Fehlberg method",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Runge-Kutta 4",
+   "b": "Symplectic Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Memory leak"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Runge-Kutta 4",
+   "b": "Stabilized Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Runge-Kutta 4",
+   "b": "Runge-Kutta-Fehlberg 7(8)",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Runge-Kutta 4",
+   "b": "Low-storage Runge-Kutta",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Ralston's second-order method",
+   "b": "Ralston's third-order method",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Lobatto IIIE",
+   "b": "Lobatto IIIF",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Lobatto IIID",
+   "b": "Lobatto IIIF",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Lobatto IIIB",
+   "b": "Lobatto IIIF",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Lobatto IIIB",
+   "b": "Lobatto IIIC",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Heun's method",
+   "b": "Heun's third-order method",
+   "auto": true,
+   "tiers": [
+    "Null pointer exception",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Exponential Rosenbrock methods",
+   "b": "Rosenbrock method",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Euler's method",
+   "b": "symplectic Euler",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Euler's method",
+   "b": "implicit Euler",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Euler's method",
+   "b": "Semi-implicit Euler method",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Euler's method",
+   "b": "Exponential Euler",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Euler's method",
+   "b": "Backward Euler method",
+   "auto": true,
+   "tiers": [
+    "Off-by-one",
+    "Null pointer exception"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "EPIRK4s3A",
+   "b": "EPIRK4s3B",
+   "auto": true,
+   "tiers": [
+    "Race condition",
+    "Race condition"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Adams-Bashforth",
+   "b": "Adams-Moulton",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  },
+  {
+   "score": 1.0,
+   "a": "Adams-Bashforth",
+   "b": "Adams-Bashforth-Moulton",
+   "auto": true,
+   "tiers": [
+    "Heisenbug",
+    "Heisenbug"
+   ],
+   "vetted": "different"
+  }
+ ]
+}

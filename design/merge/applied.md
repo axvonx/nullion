@@ -187,3 +187,25 @@ Jev flagged, Haiku vetted, Opus curated: only the listed pairs merged. (auto) li
 - OWNER ok, merged: fingerd / in.fingerd (1.93)
 - OWNER ok, merged: talkd / in.talkd (1.91)
 
+## ode-solver (2026-12-14, owner yes: merge ode-solver's duplicates)
+
+- merged RKF45 ← Runge-Kutta-Fehlberg method
+- merged Dormand-Prince ← RK45, Dormand–Prince method
+- merged Adams method ← Adams
+- merged Implicit midpoint ← Implicit midpoint method
+- merged Rosenbrock ← Rosenbrock methods, Rosenbrock method
+- merged Verlet integration ← Leapfrog integration, Störmer-Verlet
+- merged trapezoidal method ← Trapezoidal rule
+- merged Runge-Kutta-Nyström ← Runge-Kutta-Nyström (RKN)
+- merged Bogacki–Shampine method ← RK23, Bogacki-Shampine
+- merged Cash–Karp method ← Cash-Karp
+- merged Kraaijevanger-Spijker ← Kraaijevanger-Spijker method
+- merged Gauss-Legendre IRK ← Gauss-Legendre Runge-Kutta method, Gauss-Legendre methods, IRKGaussLegendre.jl
+- merged Newmark-beta ← Newmark-beta method
+- merged SDIRK ← SDIRK methods
+- merged ProbNumDiffEq.jl ← ProbNumDiffEq
+- merged Rosenbrock-W methods ← Rosenbrock-W
+- merged Gragg-Bulirsch-Stoer ← Bulirsch-Stoer
+- merged RADAU ← Radau IIA
+- merged Yoshida integrator ← Yoshida method
+- merged SDIRK_5_3_4 ← Zonneveld 5(3)4

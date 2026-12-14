@@ -1,16 +1,14 @@
 {
- "Adams": [
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
-   "text": "deSolveDiffEq.adams",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Adams method": [
   {
    "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
    "text": "\"Adams Method\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
+   "text": "deSolveDiffEq.adams",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -115,20 +113,30 @@
    "when": "2026-12-07"
   }
  ],
- "Bogacki-Shampine": [
-  {
-   "source": "https://search.r-project.org/CRAN/refmans/deSolve/html/rkMethod.html",
-   "text": "\"rk23bs\"",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Bogacki–Shampine method": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
    "text": "Bogacki–Shampine method",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://search.r-project.org/CRAN/refmans/deSolve/html/rkMethod.html",
+   "text": "\"rk23bs\"",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://search.r-project.org/CRAN/refmans/deSolve/html/rkMethod.html",
+   "text": "\"rk23\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
+   "text": "SciPyDiffEq.RK23",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Bulirsch–Stoer method": [
@@ -169,14 +177,6 @@
    "when": "2026-12-06"
   }
  ],
- "Cash-Karp": [
-  {
-   "source": "https://search.r-project.org/CRAN/refmans/deSolve/html/rkMethod.html",
-   "text": "\"rk45ck\"",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Cash4": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
@@ -189,6 +189,12 @@
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "CASH_KARP_6_4_5",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://search.r-project.org/CRAN/refmans/deSolve/html/rkMethod.html",
+   "text": "\"rk45ck\"",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -237,14 +243,18 @@
    "text": "\"rk45dp7\"",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Dormand–Prince method": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
    "text": "Dormand–Prince method",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
+   "text": "SciPyDiffEq.RK45",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "EPIRK4s3A": [
@@ -489,22 +499,24 @@
    "text": "IRKGaussLegendre",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Gauss-Legendre Runge-Kutta method": [
+  },
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "GIGLRK",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Gauss-Legendre methods": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
    "text": "Gauss-Legendre methods",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
+   "text": "IRKGaussLegendre.jl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "General linear methods": [
@@ -577,23 +589,13 @@
    "when": "2026-12-07"
   }
  ],
- "IRKGaussLegendre.jl": [
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
-   "text": "IRKGaussLegendre.jl",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Implicit midpoint": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "GIMidpoint",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Implicit midpoint method": [
+  },
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "GIImplicitMidpoint",
@@ -631,9 +633,7 @@
    "text": "GeometricIntegratorsDiffEq.GIKraaijevangerSpijker",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Kraaijevanger-Spijker method": [
+  },
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "GIKraaijevangerSpijker",
@@ -671,20 +671,6 @@
    "text": "LawsonEuler",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Leapfrog integration": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
-   "text": "Leapfrog integration",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
-   "text": "Leapfrog integration",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Lie group integrator": [
@@ -785,9 +771,7 @@
    "text": "OrdinaryDiffEqNewmark",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Newmark-beta method": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
    "text": "Newmark-beta method",
@@ -971,18 +955,16 @@
    "when": "2026-12-07"
   }
  ],
- "ProbNumDiffEq": [
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
-   "text": "ProbNumDiffEq",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ProbNumDiffEq.jl": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "ProbNumDiffEq.jl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
+   "text": "ProbNumDiffEq",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1011,20 +993,6 @@
    "when": "2026-12-07"
   }
  ],
- "RK23": [
-  {
-   "source": "https://search.r-project.org/CRAN/refmans/deSolve/html/rkMethod.html",
-   "text": "\"rk23\"",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
-   "text": "SciPyDiffEq.RK23",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RK44": [
   {
    "source": "https://math.ivanovo.ac.ru/dalgebra/Khashin/rk/sh_rk.html",
@@ -1047,14 +1015,6 @@
    "text": "RK_44b",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "RK45": [
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
-   "text": "SciPyDiffEq.RK45",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "RK56": [
@@ -1143,6 +1103,12 @@
    "text": "FEHLBERG_6_4_5",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
+   "text": "Runge–Kutta–Fehlberg method",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "ROS34PW1a": [
@@ -1215,9 +1181,7 @@
    "text": "OrdinaryDiffEqRosenbrock",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Rosenbrock methods": [
+  },
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "Rosenbrock Methods",
@@ -1275,23 +1239,13 @@
    "when": "2026-12-07"
   }
  ],
- "Runge-Kutta-Fehlberg method": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
-   "text": "Runge–Kutta–Fehlberg method",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Runge-Kutta-Nyström": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "Runge-Kutta-Nyström",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Runge-Kutta-Nyström (RKN)": [
+  },
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "OrdinaryDiffEqRKN",
@@ -1327,9 +1281,7 @@
    "text": "SDIRK",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "SDIRK methods": [
+  },
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
    "text": "SDIRK Methods",
@@ -1363,6 +1315,12 @@
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
    "text": "SDIRK_5_3_4",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
+   "text": "ZONNEVELD_5_3_4",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1483,20 +1441,6 @@
    "when": "2026-12-06"
   }
  ],
- "Trapezoidal rule": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
-   "text": "trapezoidal rule",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
-   "text": "trapezoidal rule",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Tsit5": [
   {
    "source": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
@@ -1549,6 +1493,18 @@
    "text": "Verlet integration",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
+   "text": "Leapfrog integration",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
+   "text": "Leapfrog integration",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Verner": [
@@ -1585,14 +1541,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
    "text": "Yoshida",
-   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Zonneveld 5(3)4": [
-  {
-   "source": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
-   "text": "ZONNEVELD_5_3_4",
    "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1753,6 +1701,18 @@
    "text": "trapezoid rule",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
+   "text": "trapezoidal rule",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Linear_multistep_method",
+   "text": "trapezoidal rule",
+   "via": "authority-finds.py (ode-solver.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ]
 }

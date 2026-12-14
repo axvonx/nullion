@@ -1,15 +1,10 @@
 {
  "asked": [
-  "Adams method",
   "Adams-Bashforth",
   "Adams-Moulton",
   "Backward Euler method",
-  "Bogacki–Shampine method",
   "Boost.Odeint",
-  "Bulirsch-Stoer",
-  "Cash–Karp method",
   "DifferentialEquations.jl",
-  "Dormand–Prince method",
   "Explicit extrapolation methods",
   "Explicit multistep methods",
   "Exponential Euler",
@@ -19,45 +14,29 @@
   "Forest-Ruth",
   "Fully Implicit Runge-Kutta methods",
   "GSL odeiv2",
-  "Gauss-Legendre methods",
   "General linear methods",
   "Heun's third-order method",
   "Heun-Euler",
-  "IRKGaussLegendre.jl",
   "KVAERNO_4_2_3",
   "KVAERNO_5_3_4",
   "KVAERNO_7_4_5",
-  "Kraaijevanger-Spijker",
   "Lawson-Euler",
-  "Leapfrog integration",
   "Linear multistep method",
   "Lobatto IIIA",
   "Low-Storage Methods",
   "Maple dsolve",
   "Maxima ode2",
-  "Newmark-beta method",
   "ODE.jl",
   "Parallel DIRK",
   "Parallel Explicit RK",
-  "ProbNumDiffEq.jl",
   "RK8(11)",
-  "Radau IIA",
-  "Rosenbrock methods",
-  "Rosenbrock-W methods",
-  "Runge-Kutta-Fehlberg method",
-  "Runge-Kutta-Nyström",
   "Runge–Kutta methods",
   "SAYFY_ABURUB_6_3_4",
-  "SDIRK methods",
   "SDIRK_5_3_4",
   "Semi-implicit Euler method",
   "SymPy dsolve",
   "Symplectic integrator",
-  "Trapezoidal rule",
-  "Verlet integration",
   "Verner 8(5)6",
-  "Yoshida method",
-  "Zonneveld 5(3)4",
   "implicit Euler",
   "modified midpoint method",
   "scipy.integrate.solve_bvp",
@@ -66,10 +45,21 @@
   "symplectic RKN SB3A"
  ],
  "proposed": {
-  "Bogacki–Shampine method": "Bogacki",
-  "Kraaijevanger-Spijker": "Kraaijevanger",
-  "Newmark-beta method": "Newmark",
-  "Runge-Kutta-Fehlberg method": "Fehlberg",
-  "Yoshida method": "Yoshida"
+  "Adams-Bashforth": "Bashforth",
+  "Adams-Moulton": "Moulton",
+  "Boost.Odeint": "Odeint",
+  "GSL odeiv2": "odeiv2",
+  "SAYFY_ABURUB_6_3_4": "Sayfy",
+  "scipy.integrate.solve_bvp": "solve_bvp"
+ },
+ "verdicts": {
+  "GSL odeiv2\todeiv2": [
+   "no",
+   "odeiv2 is the GSL interface for many solvers, not one specific answer."
+  ],
+  "SAYFY_ABURUB_6_3_4\tSayfy": [
+   "no",
+   "Sayfy is an obscure author surname; not commonly used for this method."
+  ]
  }
 }

@@ -111,6 +111,19 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
 
 ## 0. Open decisions from the bank work
 
+- **hardware-flaw's Bit Flip (2026-12-14): pick one.** The draft (`bank/hardware-security-history/hardware-flaw.md`,
+  11 answers plus 3 in the Inbox) can't advance without exactly one Bit Flip, and its rerun stopped there. The three
+  candidates come from the filter's shortlist (`bank/reports/hardware-flaw.md`). Claude wrote the stories from memory and
+  hasn't checked them, so verify before the pick's `note:` is written:
+  - **Cyrix coma bug** (recommended; in the Inbox now): in 1997 a short loop any unprivileged program could run froze Cyrix
+    6x86 CPUs until a reset. It's the F00F story on a chip far fewer people remember.
+  - **Pentium F00F bug** (Race condition now): four bytes, `F0 0F C7 C8`, hung any Pentium from user mode, and operating
+    systems patched around it by making the interrupt table read-only. It's the best story, but it's the most typed of the three.
+  - **CMD640 bug** (in the Inbox now): an IDE controller on many mid-1990s boards that silently corrupted data when both
+    channels were busy. Linux carried a workaround driver for it for years.
+  Tick one, or name another answer. Claude then moves it to Bit Flip with your pick's story as its `note:` (an
+  owner edit) and reruns the draft from recall.
+
 - **align's misaligned rows, Phase 1 step 3 (2026-12-09): veto any ruling.** `design/align/misaligned-2026-12-08-full.md`
   routes the 164 names players would count that the card kept out (two Sonnet calls each; only agreed rows changed
   anything): 62 aliases (`ls -l` → ls, `kswapd0` → kswapd, i7-7700K → Kaby Lake), 22 widened into new answers (Game

@@ -1,6 +1,7 @@
 # Short forms (scripts/bank/short-forms.py)
 
 > 2026-12-09 review fix: two of the 714 were removed after the run, as they captured another answer's own words: WebMatrix (ide; "Web Matrix" is ASP.NET Web Matrix's) and Supervision (video-game-console; "Super Vision" is Bandai Super Vision 8000's). 712 remain.
+> 2026-12-14: ode-solver rerun after samename merged its 20 duplicate pairs: 0 applied, 2 guard rejected, 4 dropped (section below replaces the 2026-12-09 one).
 
 714 applied to (auto) lines, 5 proposed for confirmed lines (add by hand if right), 626 rejected by the Sonnet guard, 542 dropped by the checks. Calls: {'haiku': 275, 'sonnet': 149}.
 
@@ -113,7 +114,7 @@
 | non-cryptographic-hash-function | 2 | 0 | 1 | 2 |
 | numerical-quadrature-rule | 7 | 1 | 11 | 3 |
 | numerical-root-finding-method | 0 | 0 | 1 | 0 |
-| ode-solver | 0 | 0 | 0 | 5 |
+| ode-solver | 0 | 0 | 2 | 4 |
 | operating-system | 26 | 0 | 29 | 12 |
 | orm | 0 | 0 | 2 | 1 |
 | package-manager | 0 | 0 | 1 | 0 |
@@ -1478,11 +1479,12 @@
 
 ## ode-solver
 
-- dropped Bogacki → Bogacki–Shampine method: a part of another name too (Bogacki-Shampine): it could mean that one
-- dropped Kraaijevanger → Kraaijevanger-Spijker: a part of another name too (Kraaijevanger-Spijker method): it could mean that one
-- dropped Newmark → Newmark-beta method: a part of another name too (Newmark-beta): it could mean that one
-- dropped Fehlberg → Runge-Kutta-Fehlberg method: another answer's key (RKF45)
-- dropped Yoshida → Yoshida method: another answer's key (Yoshida integrator)
+- guard: no, odeiv2 → GSL odeiv2: odeiv2 is the GSL interface for many solvers, not one specific answer.
+- guard: no, Sayfy → SAYFY_ABURUB_6_3_4: Sayfy is an obscure author surname; not commonly used for this method.
+- dropped Bashforth → Adams-Bashforth: a part of another name too (Adams-Bashforth-Moulton): it could mean that one
+- dropped Moulton → Adams-Moulton: a part of another name too (Adams-Bashforth-Moulton): it could mean that one
+- dropped Odeint → Boost.Odeint: another answer's key (odeint)
+- dropped solve_bvp → scipy.integrate.solve_bvp: already a key of the answer
 
 ## operating-system
 
