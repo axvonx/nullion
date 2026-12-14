@@ -3148,9 +3148,11 @@ class TriageRecordsEveryLine(unittest.TestCase):
                 "Kappa": ("reject", "a company, not a thing"), "::": ("accept", "the unspecified address"),
                 "Alpha two": ("alias", "a spelling of Alpha"), "Swift two": ("alias", "a spelling of Swift")}
 
-    def run_triage(self):
+    def run_triage(self, confirm_swift_while_judging: bool = False):
         def fake_call(model, prompt, check, **kw):
             if "You sort answers" in prompt:
+                if confirm_swift_while_judging:  # the owner confirms Swift by hand while Sonnet is judging
+                    sb.bank.write_text(sb.bank.read_text().replace("- Swift (auto)", "- Swift"))
                 lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M)
                 return check({"verdicts": [{"n": int(n), "v": self.VERDICTS[name][0], "why": self.VERDICTS[name][1],
                                             **({"of": name.split()[0]} if self.VERDICTS[name][0] == "alias" else {})}
@@ -3168,6 +3170,8 @@ class TriageRecordsEveryLine(unittest.TestCase):
                 finally:
                     self.report = (sb.root / "bank" / "reports" / "thing.md").read_text()
                 TR.triage("thing", False)  # a second run adds to each remaining line's history
+            pf = sb.root / "design" / "aliases" / "inbox-triage-proposals.md"
+            self.proposals = pf.read_text() if pf.exists() else ""
             return json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
 
     def test_every_line_has_its_verdict_reason_and_outcome(self):
@@ -3181,10 +3185,20 @@ class TriageRecordsEveryLine(unittest.TestCase):
         self.assertEqual(d["Alpha two"][0]["of"], "Alpha")
         # Owner, 2026-12-14: scripts propose aliases for confirmed lines; the line stays and the report lists it.
         self.assertEqual(len(d["Alpha two"]), 2)
+        # Review of efe5cc47: a waiting proposal is not judged or proposed again on the next run.
+        self.assertEqual(d["Alpha two"][1]["verdict"], "not asked")
+        self.assertTrue(d["Alpha two"][1]["outcome"].endswith("; not asked again"))
+        self.assertEqual(self.proposals.count("- Alpha two -> Alpha"), 1)
         self.assertIn("Proposed as aliases of confirmed lines, left in the Inbox for you to apply (1): Alpha two -> Alpha",
                       self.report)
         self.assertEqual([r["verdict"] for r in d["Omega"]], ["unsure", "unsure"])  # both runs, newest last
         self.assertEqual(len(d["Zeta"]), 1)  # promoted by the first run: the second never saw it
+
+    def test_a_target_confirmed_during_the_calls_gets_a_proposal_not_an_alias(self):
+        # Review of efe5cc47: the confirmed set was read before minutes of Sonnet calls, and apply() never rechecked.
+        d = self.run_triage(confirm_swift_while_judging=True)
+        self.assertTrue(d["Swift two"][0]["outcome"].startswith("left: proposed as an alias of Swift"))
+        self.assertIn("- Swift two -> Swift", self.proposals)
 
     def test_a_line_without_an_outcome_is_a_bug(self):
         with self.assertRaises(TR.TriageError):
@@ -3455,6 +3469,9 @@ id: ode · domain: test · status: approved
                 "- learning vector quantization | LVQ (auto)\n\n## Bit Flip\n- Flip\n")
         got = [e.name for _, e in SF.multiword(BE.Bank(pathlib.Path("ode.md"), text))]
         self.assertEqual(got, ["Newmark-beta"])
+        # a model number is not an acronym (review of 231d8075): "Amiga 1200 | 1200" style aliases leave it asked
+        text2 = text.replace("- Fusion 360 | Fusion (auto)", "- Sinclair QL | 1984 (auto)")
+        self.assertIn("Sinclair QL", [e.name for _, e in SF.multiword(BE.Bank(pathlib.Path("ode.md"), text2))])
 
     def test_word_runs_join_and_normalize(self):
         self.assertIn("webmatrix", SF.word_runs("ASP.NET Web Matrix"))

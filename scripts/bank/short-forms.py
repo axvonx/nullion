@@ -8,7 +8,8 @@ Usage: python3 -I scripts/bank/short-forms.py <id>... | --all  [--dry-run] [--jo
 Approved categories only. Phases:
   0. reach: every word of every multi-word answer's names goes through the game's own matcher
      (src/data/align-match.test.ts). An answer one of its own words already reaches (the generic tails, "method",
-     the prompt's noun) or that has a one-word alias is not asked about.
+     the prompt's noun) or that has a one-word alias that is already a short form (a word of its name, an acronym) is
+     not asked about (`multiword`).
   1. propose (Haiku, 150 answers a call): for each answer, the short form players really type for exactly it, if any.
   2. mechanical checks, then the matcher again: a proposal is dropped when it is already a key of the answer or a
      plural of one, another answer's or an Inbox line's key or a plural or singular of one, holds another answer's
@@ -105,7 +106,7 @@ def multiword(b: BE.Bank) -> list:
     name's own words (Fusion for Fusion 360) or an acronym (LVQ). Before 2026-12-14 any one-word alias excluded the
     answer, so a code identifier (Newmark-beta's OrdinaryDiffEqNewmark) kept "Newmark" from ever being asked."""
     def short_form(a: str, name: str) -> bool:
-        return misses.norm(a) in {misses.norm(w) for w in TOK.findall(name)} or (a.upper() == a and len(a) <= 8)
+        return misses.norm(a) in {misses.norm(w) for w in TOK.findall(name)} or (a.upper() == a and len(a) <= 8 and any(c.isalpha() for c in a))
     return [(s, e) for s, e in b.tiered()
             if len(TOK.findall(e.name)) >= 2
             and not any(len(TOK.findall(a)) == 1 and short_form(a, e.name) for a in e.names[1:])]
