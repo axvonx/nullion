@@ -1,5 +1,6 @@
 # Scope: Name a media player
 id: media-player · by: claude (draft: the owner may veto any line)
+subtitle: Player apps, not streaming services, servers, devices, libraries or engines
 
 An audio or video player application that plays media files or streams on a computer, whether a desktop GUI, a terminal program, or a media-center suite, on any current or historical platform (Linux, macOS, Windows, BSD, Unix, or others). Answers are named by program or project name, as people say them.
 

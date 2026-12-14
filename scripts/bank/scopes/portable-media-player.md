@@ -19,6 +19,7 @@ A battery-powered, pocketable device whose main job is playing stored or streame
 - Open-source or vendor firmware and OS platforms that run on portable players (Rockbox, iPodLinux).
 - Audio-only and video-capable devices equally.
 - Players that stream over Wi-Fi or Bluetooth, if designed first as media players (iPod touch, Zune HD).
+- MiniDisc player (align 2026-12-14: Device category like MP3 player and Portable CD player; players are the intent.)
 
 ## Out
 - Individual models and model numbers (Sony D-50, MZ-N1, Archos AV500) (owner, 2026-12-02).
@@ -37,3 +38,6 @@ A battery-powered, pocketable device whose main job is playing stored or streame
 - leak: iPod touch, Rockbox, Cowon iAudio, Astell&Kern, Diamond Rio, MuVo
 - race: FiiO, Zune HD, Gigabeat, Creative Nomad, Samsung Yepp, HiBy
 - heisenbug: iPodLinux, Pioneer XDP, Shanling, Philips Expanium, Aiwa CassetteBoy
+
+## Rulings
+- 2026-12-14 · MiniDisc player is in · by: align (two Sonnet calls agreed) · owner may veto

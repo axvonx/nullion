@@ -1,6 +1,6 @@
 # Scope: Name a type of bug
 id: bug · by: claude (draft: the owner may veto any line)
-subtitle: A kind of code defect, not a symptom like a crash or lag, nor a process like debugging
+subtitle: A code defect type, not a symptom (crash, lag), process (debugging), test term, incident
 
 Any named kind of software bug or defect that experts name in a real codebase, its documentation, or a paper: a class of programming error, a runtime or concurrency failure, a timing or data-representation defect, or a named metaphorical or historical bug category. The answer names the kind of defect, never the tool that finds or fixes it, and never one specific instance of a bug.
 

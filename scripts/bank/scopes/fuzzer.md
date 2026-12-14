@@ -1,5 +1,6 @@
 # Scope: Name a fuzzer
 id: fuzzer · by: claude (draft: the owner may veto any line)
+subtitle: Not web proxies or scanners like Burp Suite or OWASP ZAP; not ClusterFuzz or OSS-Fuzz
 
 A program that feeds another program or interface a stream of generated, mutated or structured inputs to find crashes, hangs, memory errors and wrong behaviour. Fuzzers exist for every platform and era: coverage-guided fuzzers that learn from the code they exercise, mutation and grammar generators, protocol and network fuzzers, kernel fuzzers, and web and language-runtime fuzzers. A player may name a fuzzer by its tool name or its project name. The technique of fuzzing is not a fuzzer, and neither is a harness someone writes for a particular target.
 
@@ -33,3 +34,11 @@ A program that feeds another program or interface a stream of generated, mutated
 - leak: boofuzz, Sulley, wfuzz
 - race: syzkaller, trinity, Csmith
 - heisenbug: Grammarinator, Jazzer, go-fuzz
+
+## Rulings
+- 2026-12-14 · ClusterFuzz is a other, not one answer: out until the redirect exists · by: align · owner may veto
+- 2026-12-14 · OSS-Fuzz is a other, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- ClusterFuzz: other → redirect (not built yet; no guess spent)
+- OSS-Fuzz: other → redirect (not built yet; no guess spent)

@@ -131,7 +131,11 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
   categories; on the cards' `subtitle:` lines, not shipped until the subtitles sheet takes them), 14 redirects
   (series and families such as PowerBook, ARM11), 26 the calls disagreed on (unchanged). Strike a line or tell
   Claude a name. Recheck: 87 of the 164 are now accepted and 45 are out by the player's own text; 43 misaligned
-  remain (`design/align/2026-12-09-step3/README.md`).
+  remain (`design/align/2026-12-09-step3/README.md`). **Round 2 (2026-12-14)** on those 43, with Opus deciding where
+  the two Sonnet calls split and subtitles keeping their examples: `design/align/misaligned-2026-12-09-step3.md` (4
+  aliases, 10 widened such as Apple M1, LIFO, CrowdStrike (also an it-outage answer); 17 subtitle rules; 9 redirects such as Pentium and OSS-Fuzz).
+  6 misaligned remain (`design/align/2026-12-14-round2/README.md`): goto fail, lattice problems, Ogre3D, Alchemist,
+  /dev/shm, acpi_thermal_pm. The hardness-assumption subtitle was reworded by hand (its colon read P≠NP as an example).
 - **align's gaps, Phase 1 step 2 (2026-12-09): veto any ruling.** `design/align/gaps-2026-12-08-full.md` lists all
   196 names the definition said were in but the game rejected, with Sonnet's ruling on each: 77 new `(auto)` answers
   (tiered by score.py), 58 aliases (17 of them short forms such as IE, XP, jj), 61 dropped with a reason. Sonnet

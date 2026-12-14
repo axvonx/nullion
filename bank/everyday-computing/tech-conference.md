@@ -753,6 +753,7 @@ id: tech-conference · domain: everyday-computing · status: approved
 - Workshop on Information Technologies and Systems (auto)
 - World Multiconference on Systemics, Cybernetics and Informatics (auto)
 - Money20/20 (auto)
+- NAB Show (auto)
 
 ## Bit Flip
 - Gulaschprogrammiernacht | GPN

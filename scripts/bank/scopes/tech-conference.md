@@ -21,6 +21,7 @@ A recurring, named gathering where people in computing meet to present talks, pa
 - Computing-adjacent shows with a substantial technology program (Maker Faire, Gamescom, CES).
 - Acronym or full name, as people say it (SOSP, "Symposium on Operating Systems Principles").
 - Money20/20 (align 2026-12-09: Recurring fintech conference with substantial technology program; similar to Singapore FinTech Festival, already included.)
+- NAB Show (align 2026-12-14: Recurring industry trade show with substantial digital technology content; fair player counts it.)
 
 ## Out
 - A single edition as its own answer (WWDC 2024, CES 2019): name the series.
@@ -41,3 +42,4 @@ A recurring, named gathering where people in computing meet to present talks, pa
 
 ## Rulings
 - 2026-12-09 · Money20/20 is in · by: align (two Sonnet calls agreed) · owner may veto
+- 2026-12-14 · NAB Show is in · by: align (two Sonnet calls agreed) · owner may veto

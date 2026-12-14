@@ -242,5 +242,13 @@
  "kdmflush": {
   "score": 1.58,
   "confidence": 0.56
+ },
+ "irq thread": {
+  "score": 1.95,
+  "confidence": 0.44
+ },
+ "swapper": {
+  "score": 1.83,
+  "confidence": 0.43
  }
 }

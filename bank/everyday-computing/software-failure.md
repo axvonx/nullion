@@ -8,6 +8,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Log4Shell | CVE-2021-44228 | Log4j (auto)
 - Ariane 5 Flight 501 | Ariane 5 | Ariane 501 | Flight 501 | Ariane V | Ariane 5 explosion (auto)
 - Mars Climate Orbiter | MCO | Mars Climate Orbiter loss | Climate Orbiter (auto)
+- 2024 CrowdStrike incident | CrowdStrike (auto)
 
 ## Works on my machine
 - Mars Pathfinder priority inversion | Mars Pathfinder

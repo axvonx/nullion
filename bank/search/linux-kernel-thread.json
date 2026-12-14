@@ -9,7 +9,8 @@
  "kjournald": "kjournald Linux kernel journal thread",
  "pdflush": "pdflush Linux kernel writeback thread",
  "watchdog": "watchdog Linux kernel watchdog thread",
- "kdmflush": "kdmflush device-mapper flush Linux kernel thread",
+ "irq thread": "Linux kernel irq thread threaded interrupt handler",
+ "swapper": "Linux kernel swapper process PID 0 idle task",
  "kdamond": "kdamond Linux kernel DAMON monitoring thread",
  "bdflush": "bdflush Linux kernel buffer dirty flush thread",
  "kupdated": "kupdated Linux kernel writeback thread",
@@ -59,5 +60,6 @@
  "rcu_bh": "rcu_bh Linux kernel RCU flavor thread",
  "events": "events Linux kernel workqueue thread",
  "kpsmoused": "kpsmoused Linux kernel PS/2 mouse thread",
+ "kdmflush": "kdmflush device-mapper flush Linux kernel thread",
  "idle_inject": "idle_inject Linux kernel idle injection thread"
 }

@@ -1,0 +1,934 @@
+{
+ "rows": {
+  "aapi-computing-pioneer": [
+   {
+    "guess": "Takeo Kanade",
+    "hot": false,
+    "clause": "born in Asia who Wikipedia classifies only by nationality",
+    "votes": [
+     [
+      "subtitle",
+      "Japanese-born counts only if Asian American",
+      "Player cannot infer the Asian American requirement; Kanade is Japanese, US-based, but nationality-classified."
+     ],
+     [
+      "subtitle",
+      "Must be American, not just Asian-born",
+      "Wikipedia classifies him as a Japanese scientist, and a player can't infer that exclusion."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "bug": [
+   {
+    "guess": "goto fail",
+    "hot": false,
+    "clause": "never one specific instance of a bug",
+    "votes": [
+     [
+      "subtitle",
+      "no single named incidents",
+      "Apple's goto fail is one specific instance of a bug, not a kind"
+     ],
+     [
+      "subtitle",
+      "specific incidents, not kinds",
+      "Apple's goto fail is one instance, not a kind of bug."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "regression",
+    "hot": false,
+    "clause": "Software engineering practices and process terms",
+    "votes": [
+     [
+      "subtitle",
+      "not processes or test terms",
+      "Regression is a process/practice term; a player cannot infer exclusion from the prompt"
+     ],
+     [
+      "subtitle",
+      "not a fix-time process term",
+      "Regression is a process/outcome term; subtitle must say it."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "cache-replacement-policy": [
+   {
+    "guess": "LIFO",
+    "hot": false,
+    "clause": "A named rule for choosing which entry a full cache drops",
+    "votes": [
+     [
+      "widen",
+      "Last In First Out",
+      "Named eviction rule, the mirror of FIFO; Pseudo-LIFO is already accepted."
+     ],
+     [
+      "widen",
+      "Last In First Out",
+      "A named eviction rule, the mirror of FIFO, so a fair player counts it."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "LIFO"
+   }
+  ],
+  "clustering-algorithm": [
+   {
+    "guess": "Leiden",
+    "hot": false,
+    "clause": "Graph community detection (Louvain, Leiden, Infomap)",
+    "votes": [
+     [
+      "widen",
+      "Leiden algorithm",
+      "Players call it graph clustering; Chinese whispering and MCL already count."
+     ],
+     [
+      "widen",
+      "Leiden algorithm",
+      "Graph clustering like MCL and spectral is already in; the line is unprincipled."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Leiden algorithm"
+   },
+   {
+    "guess": "Louvain",
+    "hot": false,
+    "clause": "Graph community detection (Louvain, Leiden, Infomap)",
+    "votes": [
+     [
+      "widen",
+      "Louvain method",
+      "Players call it graph clustering; Chinese whispering and MCL already count."
+     ],
+     [
+      "widen",
+      "Louvain method",
+      "Graph clustering like MCL and spectral is already in; the line is unprincipled."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Louvain method"
+   }
+  ],
+  "complexity-class": [
+   {
+    "guess": "exponential",
+    "hot": true,
+    "clause": "Complexity measures and bounds themselves",
+    "votes": [
+     [
+      "alias",
+      "EXP",
+      "Shorthand for exponential time, the class EXP."
+     ],
+     [
+      "alias",
+      "EXP",
+      "Bare 'exponential' is a common shorthand for EXP, exponential time."
+     ]
+    ],
+    "outcome": "alias dropped: a single common English word"
+   }
+  ],
+  "computational-geometry-algorithm": [
+   {
+    "guess": "Delaunay triangulation",
+    "hot": true,
+    "clause": "Geometric objects named without a method: convex hull, Voronoi diagram, Delaunay triangulation",
+    "votes": [
+     [
+      "redirect",
+      "problem",
+      "Object built by many answers (Bowyer–Watson, Fortune's, Lawson flip), not one method"
+     ],
+     [
+      "redirect",
+      "problem",
+      "Names the output; many answers build it (Bowyer–Watson, Lawson flip, Fortune's)."
+     ]
+    ],
+    "outcome": "redirect (problem)"
+   }
+  ],
+  "consensus-protocol": [
+   {
+    "guess": "PoS",
+    "hot": true,
+    "clause": "Mechanisms and properties rather than protocols: proof of stake",
+    "votes": [
+     [
+      "subtitle",
+      "Proof-of-anything mechanisms don't count",
+      "Mechanism like proof of work; subtitle should generalize beyond PoW."
+     ],
+     [
+      "subtitle",
+      "mechanisms like proof of stake excluded",
+      "Abbreviation of proof of stake, a mechanism rather than a protocol."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Proof of Authority",
+    "hot": false,
+    "clause": "Mechanisms and properties rather than protocols: proof of stake",
+    "votes": [
+     [
+      "subtitle",
+      "Proof-of-anything mechanisms don't count",
+      "Mechanism like proof of work; subtitle should generalize beyond PoW."
+     ],
+     [
+      "subtitle",
+      "mechanisms like proof of stake excluded",
+      "Sybil-resistance mechanism like PoW/PoS; subtitle must name the whole class."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Proof of Stake",
+    "hot": true,
+    "clause": "Mechanisms and properties rather than protocols: proof of stake",
+    "votes": [
+     [
+      "subtitle",
+      "Proof-of-anything mechanisms don't count",
+      "Mechanism like proof of work; subtitle should generalize beyond PoW."
+     ],
+     [
+      "subtitle",
+      "mechanisms like proof of stake excluded",
+      "Mechanism, not a named protocol; subtitle only names proof of work."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "cryptographic-hardness-assumption": [
+   {
+    "guess": "SHA-256 collision",
+    "hot": false,
+    "clause": "collision resistance as a goal",
+    "votes": [
+     [
+      "subtitle",
+      "goals, not problems",
+      "Collision resistance is a security goal; a hash collision isn't a named hardness assumption."
+     ],
+     [
+      "subtitle",
+      "goals, not problems",
+      "Collision resistance is a security goal; a player can't infer that from the prompt."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "elliptic-curve": [
+   {
+    "guess": "Edwards curve",
+    "hot": false,
+    "clause": "Edwards form",
+    "votes": [
+     [
+      "subtitle",
+      "models, not specific curves",
+      "Form/model, not a named curve; player can't infer exclusion"
+     ],
+     [
+      "subtitle",
+      "Curve forms don't count, only named curves",
+      "Form shared by many curves; exclusion is not inferable from prompt."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Montgomery curve",
+    "hot": false,
+    "clause": "Montgomery form",
+    "votes": [
+     [
+      "subtitle",
+      "models, not specific curves",
+      "Form/model, not a named curve; player can't infer exclusion"
+     ],
+     [
+      "subtitle",
+      "Curve forms don't count, only named curves",
+      "Model form with no specific curve; exclusion is not inferable from prompt."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Twisted Edwards",
+    "hot": false,
+    "clause": "Edwards form",
+    "votes": [
+     [
+      "subtitle",
+      "models, not specific curves",
+      "Form/model, not a named curve; player can't infer exclusion"
+     ],
+     [
+      "subtitle",
+      "Curve forms don't count, only named curves",
+      "Coordinate form spanning many curves; subtitle should say forms are excluded."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "Weierstrass curve",
+    "hot": false,
+    "clause": "Weierstrass",
+    "votes": [
+     [
+      "subtitle",
+      "models, not specific curves",
+      "Form/model, not a named curve; player can't infer exclusion"
+     ],
+     [
+      "subtitle",
+      "Curve forms don't count, only named curves",
+      "Form with no specific curve; player cannot infer from prompt that forms are excluded."
+     ]
+    ],
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "y^2 = x^3 + 7",
+    "hot": false,
+    "clause": "One-off or textbook instances",
+    "votes": [
+     [
+      "alias",
+      "secp256k1",
+      "Equation defining exactly secp256k1's curve form; specific instance of one answer"
+     ],
+     [
+      "alias",
+      "secp256k1",
+      "This equation defines secp256k1 (and secp256k1 only as a named curve), so it scores that answer."
+     ]
+    ],
+    "outcome": "alias of secp256k1"
+   }
+  ],
+  "exploit-mitigation": [
+   {
+    "guess": "Spectre mitigation",
+    "hot": false,
+    "clause": "Spectre",
+    "votes": [
+     [
+      "alias",
+      "retpoline",
+      "Spectre mitigations like retpoline are the retpoline answer; mitigation form of one answer"
+     ],
+     [
+      "alias",
+      "retpoline",
+      "Retpoline is the named Spectre v2 mitigation; the guess maps to it."
+     ]
+    ],
+    "outcome": "alias of retpoline"
+   }
+  ],
+  "fuzzer": [
+   {
+    "guess": "ClusterFuzz",
+    "hot": true,
+    "clause": "Fuzzing services and infrastructure (OSS-Fuzz, ClusterFuzz)",
+    "votes": [
+     [
+      "widen",
+      "ClusterFuzz",
+      "Players name it unprompted; it is fuzzing infrastructure, but a fair reading counts it."
+     ],
+     [
+      "redirect",
+      "other",
+      "Fuzzing infrastructure that runs several fuzzers, not a single answer."
+     ],
+     [
+      "redirect",
+      "other",
+      "Infrastructure behind OSS-Fuzz that runs several listed fuzzers."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "redirect (other)"
+   },
+   {
+    "guess": "OSS-Fuzz",
+    "hot": true,
+    "clause": "Fuzzing services and infrastructure (OSS-Fuzz, ClusterFuzz)",
+    "votes": [
+     [
+      "widen",
+      "OSS-Fuzz",
+      "Players name it unprompted; a fair reading counts the fuzzing platform."
+     ],
+     [
+      "redirect",
+      "other",
+      "A service running several fuzzers (libFuzzer, AFL++, honggfuzz), not one fuzzer."
+     ],
+     [
+      "redirect",
+      "other",
+      "A service running several listed fuzzers (libFuzzer, AFL++, honggfuzz), not one fuzzer."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "redirect (other)"
+   }
+  ],
+  "game-engine": [
+   {
+    "guess": "Ogre3D",
+    "hot": false,
+    "clause": "Libraries and frameworks",
+    "votes": [
+     [
+      "subtitle",
+      "rendering libraries don't count",
+      "Ogre is a rendering library; subtitle excludes libraries, but a player can't tell it from an engine."
+     ],
+     [
+      "subtitle",
+      "rendering libraries don't count",
+      "Ogre is a rendering library; the subtitle's 'library' wording is the contract."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "gpu-microarchitecture": [
+   {
+    "guess": "Alchemist",
+    "hot": false,
+    "clause": "Alchemist and Battlemage are product lines",
+    "votes": [
+     [
+      "alias",
+      "Xe2",
+      "Alchemist is the Xe-HPG-based product line; Battlemage already aliases Xe2, so map similarly"
+     ],
+     [
+      "alias",
+      "Xe2",
+      "Alchemist is Intel's first Arc product line on Xe-HPG; Battlemage is listed under Xe2, so map to nearest."
+     ]
+    ],
+    "outcome": "alias dropped: a single common English word"
+   }
+  ],
+  "join-algorithm": [
+   {
+    "guess": "Hash",
+    "hot": false,
+    "clause": "Building blocks: hash table",
+    "votes": [
+     [
+      "redirect",
+      "family",
+      "Names a building block; maps to several hash joins, none in particular"
+     ],
+     [
+      "redirect",
+      "family",
+      "bare 'hash' is a family covering many hash joins, not one"
+     ]
+    ],
+    "outcome": "redirect (family)"
+   },
+   {
+    "guess": "In-memory hash join",
+    "hot": false,
+    "clause": "not just \"hash join with partitioning\"",
+    "votes": [
+     [
+      "alias",
+      "hash join",
+      "Plain hash join run entirely in memory; same algorithm, not a separate variant"
+     ],
+     [
+      "alias",
+      "hash join",
+      "in-memory is a form of plain hash join"
+     ]
+    ],
+    "outcome": "alias of hash join"
+   },
+   {
+    "guess": "Merge",
+    "hot": false,
+    "clause": "pandas `merge()`",
+    "votes": [
+     [
+      "alias",
+      "sort-merge join",
+      "Short form of merge join; the pandas clause misfires on the bare word"
+     ],
+     [
+      "redirect",
+      "other",
+      "pandas merge() is an API call mapping to no particular algorithm"
+     ],
+     [
+      "alias",
+      "sort-merge join",
+      "Bare 'merge' commonly names merge join; pandas clause misapplied"
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "alias dropped: a single common English word"
+   }
+  ],
+  "linux-device-node": [
+   {
+    "guess": "/dev/fd",
+    "hot": false,
+    "clause": "Sockets, FIFOs and symlinks under /dev",
+    "votes": [
+     [
+      "subtitle",
+      "Device files, not directory symlinks",
+      "Symlink to /proc/self/fd directory, not a device node; stdin ruling covers only std streams."
+     ],
+     [
+      "widen",
+      "/dev/fd",
+      "Same symlink family as stdin/stdout/stderr, which are ruled in; the line is inconsistent."
+     ],
+     [
+      "subtitle",
+      "Device files, not directories",
+      "Resolves to the /proc/self/fd directory, like /dev/shm or /dev/pts; not a device."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "subtitle"
+   },
+   {
+    "guess": "/dev/shm",
+    "hot": false,
+    "clause": "Directories under /dev",
+    "votes": [
+     [
+      "subtitle",
+      "Device files, not directories",
+      "It's a tmpfs directory, not a device node; the subtitle should say so."
+     ],
+     [
+      "subtitle",
+      "device files only, not directories",
+      "A directory is not a device node; the subtitle's 'fixed path' invites it."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "linux-kernel-thread": [
+   {
+    "guess": "irq/9-acpi",
+    "hot": false,
+    "clause": "Per-instance names: kswapd0, kcompactd1, kworker/0:1, kworker/u8:0, jbd2/sda1-8, migration/0, irq/9-acpi",
+    "votes": [
+     [
+      "widen",
+      "irq thread",
+      "Threaded-IRQ handler threads are real kernel threads; the family is missing from the bank."
+     ],
+     [
+      "redirect",
+      "family",
+      "A per-instance name of the threaded-IRQ family, which isn't an answer; it maps to no listed answer."
+     ],
+     [
+      "widen",
+      "irq thread",
+      "Threaded-IRQ handlers are real kernel threads; add the irq family, this instance aliasing it."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "irq thread"
+   },
+   {
+    "guess": "swapper",
+    "hot": false,
+    "clause": "Mechanisms that do not name a thread",
+    "votes": [
+     [
+      "widen",
+      "swapper",
+      "PID 0 idle task is a kernel thread players would reasonably name."
+     ],
+     [
+      "widen",
+      "swapper",
+      "The idle task (PID 0, swapper/0) is a genuine kernel thread; the cited clause doesn't apply."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "swapper"
+   }
+  ],
+  "media-player": [
+   {
+    "guess": "Video.js",
+    "hot": false,
+    "clause": "Libraries and engines a player is built on",
+    "votes": [
+     [
+      "subtitle",
+      "apps, not libraries or engines",
+      "Video.js is an embeddable web player library; the subtitle never excludes libraries."
+     ],
+     [
+      "subtitle",
+      "no web libraries or engines",
+      "Video.js is a JavaScript library, not a player application; the subtitle must exclude libraries."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "microprocessor": [
+   {
+    "guess": "AMD Athlon",
+    "hot": false,
+    "clause": "Brands, companies and product lines",
+    "votes": [
+     [
+      "redirect",
+      "brand",
+      "Athlon spans K7, Athlon 64 and others; several answers."
+     ],
+     [
+      "redirect",
+      "brand",
+      "Brand spanning Athlon (K7), Athlon 64 and others, none in particular."
+     ]
+    ],
+    "outcome": "redirect (brand)"
+   },
+   {
+    "guess": "Apple M1",
+    "hot": true,
+    "clause": "SoC marketing names",
+    "votes": [
+     [
+      "widen",
+      "Apple M1",
+      "Apple M3 and M5 already accepted; M1 is the same kind of chip."
+     ],
+     [
+      "widen",
+      "Apple M1",
+      "Named unprompted; sibling Apple M3 and M5 are already accepted answers."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Apple M1"
+   },
+   {
+    "guess": "Apple M2",
+    "hot": false,
+    "clause": "SoC marketing names",
+    "votes": [
+     [
+      "widen",
+      "Apple M2",
+      "Sibling of accepted Apple M3 and M5; same level, belongs in."
+     ],
+     [
+      "widen",
+      "Apple M2",
+      "Apple M3 and M5 are answers; M2 is the same kind of chip."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "Apple M2"
+   },
+   {
+    "guess": "Athlon",
+    "hot": false,
+    "clause": "Brands, companies and product lines",
+    "votes": [
+     [
+      "redirect",
+      "brand",
+      "Athlon spans K7, Athlon 64 and others; several answers."
+     ],
+     [
+      "redirect",
+      "brand",
+      "Brand spanning Athlon (K7), Athlon 64 and others, none in particular."
+     ]
+    ],
+    "outcome": "redirect (brand)"
+   },
+   {
+    "guess": "Intel Pentium",
+    "hot": false,
+    "clause": "Brands, companies and product lines",
+    "votes": [
+     [
+      "redirect",
+      "brand",
+      "Pentium brand maps to many answers: II, III, 4, D, M, Pro."
+     ],
+     [
+      "redirect",
+      "brand",
+      "Brand spanning many Pentium answers, none in particular."
+     ]
+    ],
+    "outcome": "redirect (brand)"
+   },
+   {
+    "guess": "M1",
+    "hot": false,
+    "clause": "SoC marketing names",
+    "votes": [
+     [
+      "widen",
+      "Apple M1",
+      "Short form of Apple M1; same chip, add with Apple M1."
+     ],
+     [
+      "widen",
+      "Apple M1",
+      "Apple M3 and M5 are answers; M1 is the same kind of chip."
+     ]
+    ],
+    "outcome": "alias of Apple M1 (widened to an answer it already is)"
+   },
+   {
+    "guess": "Pentium",
+    "hot": true,
+    "clause": "Brands, companies and product lines",
+    "votes": [
+     [
+      "redirect",
+      "brand",
+      "Pentium brand maps to many answers: II, III, 4, D, M, Pro."
+     ],
+     [
+      "redirect",
+      "brand",
+      "Brand spanning many answers: Pentium II, III, 4, Pro, D, M, MMX."
+     ]
+    ],
+    "outcome": "redirect (brand)"
+   }
+  ],
+  "physics-engine": [
+   {
+    "guess": "Pymunk",
+    "hot": false,
+    "clause": "Language bindings named as language plus engine (pymunk)",
+    "votes": [
+     [
+      "subtitle",
+      "bindings and wrappers don't count",
+      "Pymunk wraps Chipmunk; a player can't infer bindings are excluded from the prompt."
+     ],
+     [
+      "subtitle",
+      "no language bindings or wrappers",
+      "Pymunk is a Python wrapper over Chipmunk; the player can't infer the binding exclusion from the prompt."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "portable-media-player": [
+   {
+    "guess": "MiniDisc",
+    "hot": true,
+    "clause": "bare codecs or file formats",
+    "votes": [
+     [
+      "widen",
+      "MiniDisc player",
+      "Device category like MP3 player and Portable CD player; players are the intent."
+     ],
+     [
+      "widen",
+      "MiniDisc player",
+      "Players exist as a category like MP3 player; the format name is the common guess."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "MiniDisc player"
+   }
+  ],
+  "programming-contest": [
+   {
+    "guess": "Codeforces Round",
+    "hot": false,
+    "clause": "Single rounds, problems or editions",
+    "votes": [
+     [
+      "redirect",
+      "series",
+      "Maps to many rounds of Codeforces; not a specific answer, so a series-level guess."
+     ],
+     [
+      "redirect",
+      "series",
+      "Maps to many numbered rounds of Codeforces, not one answer; the series level is not the platform."
+     ]
+    ],
+    "outcome": "redirect (series)"
+   }
+  ],
+  "software-failure": [
+   {
+    "guess": "CrowdStrike",
+    "hot": true,
+    "clause": "CrowdStrike 2024 update outage",
+    "votes": [
+     [
+      "widen",
+      "CrowdStrike 2024 incident",
+      "Widely known named incident with documented story; subtitle excludes only generic outages."
+     ],
+     [
+      "subtitle",
+      "outages excluded, even famous ones",
+      "The out-rule is for outages; players can't infer a named outage is excluded."
+     ],
+     [
+      "widen",
+      "2024 CrowdStrike incident",
+      "Named defective-update failure with a famous story; bank already includes AT&T 1990 crash."
+     ]
+    ],
+    "by": "Opus tie-break",
+    "outcome": "widened: new answer",
+    "name": "2024 CrowdStrike incident"
+   }
+  ],
+  "software-metric": [
+   {
+    "guess": "open issues",
+    "hot": false,
+    "clause": "Generic words that are not named metrics",
+    "votes": [
+     [
+      "subtitle",
+      "named metrics, not raw counts",
+      "Raw count like bug or commit count; not a named metric."
+     ],
+     [
+      "subtitle",
+      "named metrics, not raw counts",
+      "A raw count like bugs or commit count, not a named metric."
+     ]
+    ],
+    "outcome": "subtitle"
+   }
+  ],
+  "tech-conference": [
+   {
+    "guess": "NAB Show",
+    "hot": false,
+    "clause": "Non-computing trade shows (auto shows, NAB broadcast beyond its computing content, general science fairs).",
+    "votes": [
+     [
+      "widen",
+      "NAB Show",
+      "Recurring industry trade show with substantial digital technology content; fair player counts it."
+     ],
+     [
+      "widen",
+      "NAB Show",
+      "Recurring industry trade show with substantial technology program; broadcast tech is computing-adjacent."
+     ]
+    ],
+    "outcome": "widened: new answer",
+    "name": "NAB Show"
+   }
+  ]
+ },
+ "subtitles": {
+  "aapi-computing-pioneer": [
+   "Founders, executives and researchers all count",
+   "Founders, executives and researchers all count; Japanese-born only if Asian American"
+  ],
+  "bug": [
+   "A kind of code defect, not a symptom like a crash or lag, nor a process like debugging",
+   "A code defect type, not a symptom (crash, lag), process (debugging), test term, incident"
+  ],
+  "computational-geometry-algorithm": [
+   "Named methods, not formulas, data structures or shapes",
+   "Named algorithms, not problems, formulas, data structures or shapes"
+  ],
+  "consensus-protocol": [
+   "A named protocol, not proof of work or two-phase commit",
+   "A named protocol, not any proof-of-anything (like proof of work) or two-phase commit"
+  ],
+  "cryptographic-hardness-assumption": [
+   "A specific hard problem a proof relies on, not a family, P≠NP or one-way functions",
+   "A specific hard problem a proof relies on, not a goal or family: P≠NP, one-way functions"
+  ],
+  "elliptic-curve": [
+   "The curve itself, not signature or key-exchange schemes built on it",
+   "A specific named curve, not a general model or signature or key-exchange scheme built on it"
+  ],
+  "fuzzer": [
+   "Not web proxies or scanners like Burp Suite or OWASP ZAP",
+   "Not web proxies or scanners like Burp Suite or OWASP ZAP; not ClusterFuzz or OSS-Fuzz"
+  ],
+  "game-engine": [
+   "An engine you can name, not a library, framework or API",
+   "An engine you can name, not a library, framework, API or rendering library"
+  ],
+  "join-algorithm": [
+   "How rows get matched, not join types like inner or left",
+   "How rows get matched, not join types like inner or left; a bare family like Hash won't do"
+  ],
+  "linux-device-node": [
+   "A fixed path under /dev, not numbered instances like /dev/sda1",
+   "A fixed device file path under /dev, not numbered instances like /dev/sda1"
+  ],
+  "media-player": [
+   "Player apps, not streaming services, servers or devices",
+   "Player apps, not streaming services, servers, devices, libraries or engines"
+  ],
+  "microprocessor": [
+   "A specific CPU chip, not a brand, architecture, or microcontroller",
+   "A specific CPU chip, not a brand (Pentium, Athlon), architecture, or microcontroller"
+  ],
+  "physics-engine": [
+   "The physics library itself, not a game engine or robot simulator",
+   "The physics library itself, not a game engine, robot simulator, or a binding/wrapper"
+  ],
+  "programming-contest": [
+   "Worldwide contests and judges, not just algorithm puzzle sites",
+   "Worldwide contests and judges, not just algorithm puzzle sites; no series like Codeforces Round"
+  ],
+  "software-metric": [
+   "Name a specific software engineering measure, not a family like complexity, or FPS or ping",
+   "Name a specific software engineering metric, not a raw count, family like complexity, FPS or ping"
+  ]
+ }
+}

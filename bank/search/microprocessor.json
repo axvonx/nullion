@@ -30,6 +30,7 @@
  "Pentium 4": "Intel Pentium 4 processor",
  "Cell Broadband Engine": "Cell Broadband Engine processor IBM Sony Toshiba",
  "PowerPC G4": "PowerPC G4 processor",
+ "Athlon 64": "AMD Athlon 64 processor",
  "Xtensa": "Tensilica Xtensa processor core",
  "MicroBlaze": "Xilinx MicroBlaze soft processor",
  "iAPX 432": "Intel iAPX 432 processor",
@@ -317,8 +318,8 @@
  "Wolfdale": "Intel Wolfdale processor",
  "Zilog Z280": "Zilog Z280 microprocessor",
  "eZ80": "Zilog eZ80 processor",
- "Athlon 64": "AMD Athlon 64 processor",
- "Cortex-A72": "ARM Cortex-A72 processor",
+ "Apple M1": "Apple M1 processor",
+ "Apple M2": "Apple M2 processor",
  "Fairchild F8": "Fairchild F8 microprocessor",
  "PACE": "National PACE microprocessor",
  "ROMP": "IBM ROMP RISC microprocessor",
@@ -523,5 +524,6 @@
  "UMC Green CPU": "UMC Green CPU 486 processor",
  "VEGA Microprocessors": "VEGA Microprocessors processor",
  "X704": "X704 microprocessor",
+ "Cortex-A72": "ARM Cortex-A72 processor",
  "LR35902": "Sharp LR35902 Game Boy CPU"
 }

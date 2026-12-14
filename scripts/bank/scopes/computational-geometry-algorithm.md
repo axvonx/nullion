@@ -1,5 +1,6 @@
 # Scope: Name a computational geometry algorithm
 id: computational-geometry-algorithm · by: claude (draft: the owner may veto any line)
+subtitle: Named algorithms, not problems, formulas, data structures or shapes
 
 A named method for computing with points, lines, polygons and shapes in the plane or in space: finding hulls, triangulating, intersecting, locating points, clipping, enclosing, measuring distance, simplifying. Accepts a method by the name experts use in textbooks, papers and library documentation, including the names of its authors. Covers the classic algorithms and the ones used in modern graphics, GIS, CAD, robotics and game physics. Does not accept the objects those methods produce (a hull, a Voronoi diagram) when named alone, since the question asks for a method.
 
@@ -34,3 +35,9 @@ A named method for computing with points, lines, polygons and shapes in the plan
 - leak: Fortune's sweepline, Lawson flip, Visvalingam–Whyatt, rotating calipers, GJK
 - race: Bentley–Ottmann, Seidel's trapezoidal decomposition, Ruppert's refinement, Weiler–Atherton, Chan's algorithm
 - heisenbug: Kirkpatrick's point location, Melkman's algorithm, Vatti clipping, Chew's second algorithm, Lin–Canny
+
+## Rulings
+- 2026-12-14 · Delaunay triangulation is a problem, not one answer: out until the redirect exists · by: align · owner may veto
+
+## Levels
+- Delaunay triangulation: problem → redirect (not built yet; no guess spent)

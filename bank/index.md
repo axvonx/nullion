@@ -11,7 +11,7 @@
 | approximate-nearest-neighbor-index | Name an approximate nearest neighbor index | data-graphics-algorithms | approved | 101 | 99 | 11 |
 | cad-software | Name a CAD program | data-graphics-algorithms | approved | 232 | 231 | 49 |
 | chart-type | Name a type of chart or plot | data-graphics-algorithms | draft | 209 | 207 | 3 |
-| clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 80 | 79 | 7 |
+| clustering-algorithm | Name a clustering algorithm | data-graphics-algorithms | approved | 82 | 81 | 7 |
 | collision-detection-algorithm | Name a collision detection algorithm | data-graphics-algorithms | approved | 50 | 49 | 0 |
 | color-space | Name a color space | data-graphics-algorithms | approved | 183 | 182 | 51 |
 | column-encoding-scheme | Name a column encoding scheme | data-graphics-algorithms | approved | 58 | 57 | 2 |
@@ -52,7 +52,7 @@
 | non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 127 | 126 | 14 |
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | approved | 73 | 71 | 8 |
 | numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | approved | 62 | 61 | 8 |
-| ode-solver | Name an ODE solver | data-graphics-algorithms | approved | 201 | 200 | 55 |
+| ode-solver | Name an ODE solver | data-graphics-algorithms | approved | 175 | 174 | 55 |
 | parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | approved | 52 | 50 | 11 |
 | physics-engine | Name a physics engine | data-graphics-algorithms | approved | 72 | 71 | 1 |
 | probability-distribution | Name a probability distribution | data-graphics-algorithms | draft | 256 | 255 | 1 |
@@ -142,7 +142,7 @@
 | online-shopping-site | Name an online shopping site | everyday-computing | draft | 378 | 377 | 34 |
 | payment-system | Name a payment system | everyday-computing | approved | 569 | 567 | 78 |
 | pda | Name a PDA or handheld computer | everyday-computing | draft | 126 | 125 | 6 |
-| portable-media-player | Name a portable media player | everyday-computing | approved | 73 | 71 | 14 |
+| portable-media-player | Name a portable media player | everyday-computing | approved | 74 | 72 | 14 |
 | pre-web-online-service | Name a pre-web online service or network | everyday-computing | draft | 94 | 93 | 12 |
 | product-codename | Name a product codename | everyday-computing | draft | 0 | 0 | 0 |
 | removable-storage | Name an optical disc or removable storage format | everyday-computing | approved | 133 | 131 | 16 |
@@ -152,12 +152,12 @@
 | smartphone-line | Name a smartphone line | everyday-computing | draft | 0 | 0 | 0 |
 | social-network | Name a social network, current or dead | everyday-computing | approved | 553 | 551 | 69 |
 | software-company | Name a software company, current or defunct | everyday-computing | draft | 0 | 0 | 0 |
-| software-easter-egg | Name a software Easter egg | everyday-computing | draft | 19 | 17 | 120 |
-| software-failure | Name a software failure | everyday-computing | approved | 104 | 102 | 13 |
+| software-easter-egg | Name a software Easter egg | everyday-computing | draft | 52 | 50 | 84 |
+| software-failure | Name a software failure | everyday-computing | approved | 105 | 103 | 13 |
 | spreadsheet-function | Name a spreadsheet function | everyday-computing | approved | 504 | 502 | 4 |
 | streaming-device | Name a TV streaming box or media player device | everyday-computing | draft | 85 | 84 | 12 |
 | system-sound | Name a system alert sound | everyday-computing | draft | 0 | 0 | 0 |
-| tech-conference | Name a tech conference or trade show | everyday-computing | approved | 743 | 742 | 25 |
+| tech-conference | Name a tech conference or trade show | everyday-computing | approved | 744 | 743 | 25 |
 | tech-flop | Name a tech product flop | everyday-computing | draft | 202 | 201 | 34 |
 | tech-law | Name a law about computers or the internet | everyday-computing | draft | 0 | 0 | 0 |
 | timekeeping-bug | Name a timekeeping bug | everyday-computing | approved | 28 | 27 | 5 |
@@ -232,7 +232,7 @@
 | logic-gate | Name a logic gate | hardware-security-history | retired | 0 | 0 | 7 |
 | malware-family | Name a malware family | hardware-security-history | approved | 1210 | 1208 | 31 |
 | memory-technology | Name a computer memory technology | hardware-security-history | approved | 124 | 121 | 28 |
-| microprocessor | Name a microprocessor | hardware-security-history | approved | 525 | 523 | 92 |
+| microprocessor | Name a microprocessor | hardware-security-history | approved | 527 | 525 | 92 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 1903 | 1902 | 871 |
 | personal-computer-1970s | Name a personal computer from the 1970s | hardware-security-history | draft | 68 | 67 | 8 |
 | post-quantum-signature-scheme | Name a post-quantum signature scheme | hardware-security-history | approved | 70 | 69 | 4 |
@@ -337,7 +337,7 @@
 | aws-service | Name an AWS service | os-systems | draft | 237 | 236 | 8 |
 | backup-tool | Name a backup tool | os-systems | draft | 199 | 198 | 3 |
 | bgp-path-attribute | Name a BGP path attribute | os-systems | retired | 0 | 0 | 7 |
-| cache-replacement-policy | Name a cache replacement policy | os-systems | approved | 68 | 67 | 3 |
+| cache-replacement-policy | Name a cache replacement policy | os-systems | approved | 69 | 68 | 2 |
 | cdn | Name a content delivery network | os-systems | draft | 0 | 0 | 0 |
 | cpu-scheduling-algorithm | Name a CPU scheduling algorithm | os-systems | retired | 0 | 0 | 7 |
 | dhcp-option | Name a DHCP option | os-systems | retired | 0 | 0 | 7 |
@@ -362,7 +362,7 @@
 | linux-errno | Name a Linux errno value | os-systems | approved | 152 | 150 | 0 |
 | linux-ioctl-request | Name a Linux ioctl request | os-systems | retired | 0 | 0 | 7 |
 | linux-kernel-config-option | Name a Linux kernel config option | os-systems | approved | 235 | 233 | 234 |
-| linux-kernel-thread | Name a Linux kernel thread | os-systems | approved | 61 | 60 | 1 |
+| linux-kernel-thread | Name a Linux kernel thread | os-systems | approved | 63 | 62 | 1 |
 | linux-network-interface-type | Name a Linux network interface type | os-systems | approved | 68 | 67 | 2 |
 | linux-perf-event | Name a Linux perf event | os-systems | approved | 64 | 63 | 0 |
 | linux-sysctl-key | Name a Linux sysctl key | os-systems | approved | 182 | 180 | 16 |

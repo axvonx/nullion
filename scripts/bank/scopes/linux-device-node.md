@@ -1,5 +1,6 @@
 # Scope: Name a Linux device node
 id: linux-device-node · by: claude (draft: the owner may veto any line)
+subtitle: A fixed device file path under /dev, not numbered instances like /dev/sda1
 
 A character or block device node under /dev that the Linux kernel or a driver creates, named by its path. Players name the node itself (its path or its documented name), not the driver, module, tool or instance that uses it. Nodes are judged by the names the kernel documents, in its devices.txt and driver docs, and by the names programs open in practice.
 

@@ -28,6 +28,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - Correlation clustering (auto)
 - Web-scale k-means clustering (auto)
 - Hybrid Kohonen self-organizing map (auto)
+- Leiden algorithm | Leiden (auto)
 
 ## Heisenbug
 - Elkan's k-means | Elkan k-means (auto)
@@ -91,6 +92,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - KHOPCA | KHOPCA clustering algorithm (auto)
 - Suffix tree clustering (auto)
 - UCLUST (auto)
+- Louvain method | Louvain (auto)
 
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies

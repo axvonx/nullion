@@ -1,5 +1,6 @@
 # Scope: Name a game engine
 id: game-engine · by: claude (draft: the owner may veto any line)
+subtitle: An engine you can name, not a library, framework, API or rendering library
 
 A named software engine that runs a video game or interactive title, whether a public engine anyone can license or an in-house engine a studio built for its own games. It covers real-time engines and the proprietary engines of studios, plus the adventure and story engines already in the bank. The engine is the runtime that drives the game, not the tools that make its content, the libraries it calls, or the individual games built on it.
 

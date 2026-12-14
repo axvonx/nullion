@@ -1,5 +1,6 @@
 # Scope: Name a consensus protocol
 id: consensus-protocol · by: claude (draft: the owner may veto any line)
+subtitle: A named protocol, not any proof-of-anything (like proof of work) or two-phase commit
 
 A named algorithm or protocol by which a set of processes or nodes agree on a value or an ordered log despite crashes, lost messages or malicious nodes, as the algorithm is named in a paper, a codebase or its docs. Covers crash-fault, Byzantine, blockchain and synchronous designs, and the named variants of each. Players name the protocol, not the product built on it or the mechanism it uses.
 

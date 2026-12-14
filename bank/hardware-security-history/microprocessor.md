@@ -39,6 +39,8 @@ id: microprocessor · domain: hardware-security-history · status: approved
 - Cell Broadband Engine | Cell microprocessor implementations (auto)
 - PowerPC G4 (auto)
 - Athlon 64 | AMD Athlon 64 (auto)
+- Apple M1 | M1 (auto)
+- Apple M2 (auto)
 
 ## Memory leak
 - Xtensa | Tensilica Xtensa (auto)

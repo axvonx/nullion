@@ -16,6 +16,8 @@ A background thread that runs inside the Linux kernel itself, which the kernel's
 - Kernel threads named by family in the kernel's own source, Documentation, man pages or kernel papers (kswapd, ksmd, rcu_preempt).
 - Thread names that are kthread-based workers by their family name (kworker, kblockd), when the kernel's docs call them threads.
 - Historical Linux kernel threads (pdflush, bdflush, kupdated), which are still named in kernel history and papers.
+- irq thread (align 2026-12-14: Threaded-IRQ handlers are real kernel threads; add the irq family, this instance aliasing it.)
+- swapper (align 2026-12-14: PID 0 idle task is a kernel thread players would reasonably name.)
 
 ## Out
 - User-space daemons on Linux (systemd, sshd, udevd, journald, NetworkManager): the Unix daemon prompt covers them.
@@ -31,3 +33,7 @@ A background thread that runs inside the Linux kernel itself, which the kernel's
 - leak: khungtaskd, oom_reaper, kauditd, jbd2, kdevtmpfs
 - race: ksmd, kdamond, kthrotld, kcryptd, kjournald
 - heisenbug: pdflush, bdflush, kupdated, kintegrityd, kpsmoused
+
+## Rulings
+- 2026-12-14 · irq thread is in · by: align (Opus tie-break) · owner may veto
+- 2026-12-14 · swapper is in · by: align (two Sonnet calls agreed) · owner may veto

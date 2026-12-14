@@ -1,0 +1,272 @@
+{
+ "id": "linux-kernel-thread",
+ "prompt": "Name a Linux kernel thread",
+ "subtitle": "Kernel threads only, not user-space daemons like systemd",
+ "has_spec": true,
+ "probes": 39,
+ "accepted": {
+  "cpuhp": "accepted:cpuhp",
+  "cpuhp/0": "accepted:cpuhp",
+  "irq/9-acpi": "accepted:irq thread",
+  "jbd2": "accepted:jbd2",
+  "jbd2/sda1-8": "accepted:jbd2",
+  "kauditd": "accepted:kauditd",
+  "kblockd": "accepted:kblockd",
+  "kcompactd": "accepted:kcompactd",
+  "kcompactd0": "accepted:kcompactd",
+  "kcryptd": "accepted:kcryptd",
+  "kdevtmpfs": "accepted:kdevtmpfs",
+  "kdmflush": "accepted:kdmflush",
+  "khugepaged": "accepted:khugepaged",
+  "khungtaskd": "accepted:khungtaskd",
+  "kintegrityd": "accepted:kintegrityd",
+  "kjournald": "accepted:kjournald",
+  "ksmd": "accepted:ksmd",
+  "ksoftirqd": "accepted:ksoftirqd",
+  "ksoftirqd/0": "accepted:ksoftirqd",
+  "kswapd": "accepted:kswapd",
+  "kswapd0": "accepted:kswapd",
+  "kthreadd": "accepted:kthreadd",
+  "kthrotld": "accepted:kthrotld",
+  "kworker": "accepted:kworker",
+  "kworker/0:1": "accepted:kworker",
+  "migration": "accepted:migration",
+  "migration/0": "accepted:migration",
+  "oom_reaper": "accepted:oom_reaper",
+  "rcu_gp": "corrected:rcuop",
+  "rcu_preempt": "accepted:rcu_preempt",
+  "rcu_sched": "accepted:rcu_sched",
+  "swapper": "accepted:swapper",
+  "watchdog": "accepted:watchdog",
+  "watchdog/0": "accepted:watchdog"
+ },
+ "origin": {
+  "cpuhp": [
+   "prior"
+  ],
+  "jbd2": [
+   "prior"
+  ],
+  "kauditd": [
+   "prior"
+  ],
+  "kblockd": [
+   "prior"
+  ],
+  "kcompactd": [
+   "prior"
+  ],
+  "kcryptd": [
+   "prior"
+  ],
+  "kdevtmpfs": [
+   "prior"
+  ],
+  "khugepaged": [
+   "prior"
+  ],
+  "khungtaskd": [
+   "prior"
+  ],
+  "kintegrityd": [
+   "prior"
+  ],
+  "kjournald": [
+   "prior"
+  ],
+  "ksmd": [
+   "prior"
+  ],
+  "ksoftirqd": [
+   "prior"
+  ],
+  "kswapd": [
+   "prior"
+  ],
+  "kthreadd": [
+   "prior"
+  ],
+  "kthrotld": [
+   "prior"
+  ],
+  "kworker": [
+   "prior"
+  ],
+  "migration": [
+   "prior"
+  ],
+  "oom_reaper": [
+   "prior"
+  ],
+  "rcu_gp": [
+   "prior"
+  ],
+  "rcu_preempt": [
+   "prior"
+  ],
+  "rcu_sched": [
+   "prior"
+  ],
+  "watchdog": [
+   "prior"
+  ],
+  "acpi_thermal_pm": [
+   "gemini"
+  ],
+  "cpuhp/0": [
+   "haiku"
+  ],
+  "crypto": [
+   "gemini"
+  ],
+  "idle": [
+   "gemini"
+  ],
+  "irq/9-acpi": [
+   "haiku"
+  ],
+  "irqbalance": [
+   "gemini"
+  ],
+  "jbd2/sda1-8": [
+   "haiku"
+  ],
+  "kcompactd0": [
+   "haiku",
+   "gemini"
+  ],
+  "kdmflush": [
+   "haiku"
+  ],
+  "ksoftirqd/0": [
+   "haiku"
+  ],
+  "kswapd0": [
+   "haiku",
+   "gemini"
+  ],
+  "kworker/0:1": [
+   "haiku"
+  ],
+  "migration/0": [
+   "haiku"
+  ],
+  "swapper": [
+   "gemini"
+  ],
+  "watchdog/0": [
+   "haiku"
+  ],
+  "writeback": [
+   "gemini"
+  ]
+ },
+ "rows": [
+  {
+   "guess": "acpi_thermal_pm",
+   "from": [
+    "gemini"
+   ],
+   "class": "misaligned",
+   "text": [
+    "in",
+    "borderline"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms that do not name a thread: softirq, tasklet, workqueue",
+   "jev": 1.54,
+   "cost": 1,
+   "sonnet": [
+    "in",
+    "out",
+    "Mechanisms that do not name a thread: ... workqueue"
+   ],
+   "by": "sonnet"
+  },
+  {
+   "guess": "crypto",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "Mechanisms that do not name a thread",
+   "jev": 1.09,
+   "cost": 1
+  },
+  {
+   "guess": "idle",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "PID 0 idle task",
+   "jev": 1.85,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "PID 0 idle task is a kernel thread players would reasonably name"
+   ]
+  },
+  {
+   "guess": "irqbalance",
+   "from": [
+    "gemini"
+   ],
+   "class": "excluded",
+   "text": [
+    "out",
+    "out"
+   ],
+   "card": [
+    "out",
+    "out"
+   ],
+   "clause": "User-space daemons on Linux",
+   "jev": 0.23,
+   "cost": 1
+  },
+  {
+   "guess": "writeback",
+   "from": [
+    "gemini"
+   ],
+   "class": "split",
+   "text": [
+    "borderline",
+    "in"
+   ],
+   "card": [
+    "borderline",
+    "borderline"
+   ],
+   "clause": "the writeback and audit queues",
+   "jev": 1.83,
+   "cost": 1,
+   "sonnet": [
+    "borderline",
+    "borderline",
+    "the writeback and audit queues"
+   ]
+  }
+ ]
+}

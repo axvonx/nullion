@@ -3,7 +3,7 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for computing a relational join, including variants and worst-case-optimal joins.
 
 ## Off-by-one
-- hash join (auto)
+- hash join | In-memory hash join (auto)
 - nested-loop join | nested loops join | NLJ | Nested loops (auto)
 
 ## Null pointer exception

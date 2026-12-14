@@ -85,6 +85,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Notel (auto)
 - Sony Rolly | Rolly (auto)
 - Stereobelt (auto)
+- MiniDisc player | MiniDisc (auto)
 
 ## Bit Flip
 - Personal Jukebox | Compaq PJB | PJB-100
