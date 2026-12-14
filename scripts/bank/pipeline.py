@@ -130,6 +130,50 @@ def scope_main_sources(text: str) -> list[str]:
     return names
 
 
+# Kinds of source a scope can promise (GitHub #8, owner 2026-12-11: "when a scope says documented in press (or papers,
+# datasheets and the like), its harvest plan must name a source of that kind"). Matched as source phrasing only, so
+# "Press F to pay respects" or "a published bit layout" promise nothing: a kind word after "documented / named /
+# described / defined / listed / reported / recorded ... in / by", or "commercial / proprietary <products>".
+SOURCE_KIND_WORDS = {
+    "press": r"press|news(?:papers?)?|blogs?|tech media|trade press",
+    "papers": r"papers?|(?:the )?(?:research |academic )?literature|proceedings|journals?",
+    "datasheets": r"datasheets?|data sheets?",
+}
+_KIND_ALT = "|".join(f"(?:{w})" for w in SOURCE_KIND_WORDS.values())
+SOURCE_PHRASE = re.compile(r"\b(?:documented|named|described|defined|listed|reported|recorded|catalogued|cataloged|"
+                           r"written up|covered|known)\b[^.;:\n]{0,40}?\b(?:in|by)\s+(?:[\w'-]+,?\s+){0,3}?(?:"
+                           + _KIND_ALT + r")\b", re.I)
+# A promise that also offers a kind every plan reads ("named in a real codebase, its docs or a paper") is met by
+# those: only a promise of press, papers or datasheets alone needs a source of that kind.
+ORDINARY_SOURCES = re.compile(r"\b(?:codebases?|code|source trees?|docs|documentation|manuals?|man ?pages?|standards?|"
+                              r"RFCs?|specs?|specifications?|textbooks?|Wikipedia|registr(?:y|ies)|Complexity Zoo)\b", re.I)
+COMMERCIAL_PHRASE = re.compile(r"\b(?:commercial|proprietary)\b(?: and open[- ]source| or open[- ]source)?\s+"
+                               r"(?:products?|tools?|software|systems?|services?|platforms?|programs?|applications?|savers?)\b"
+                               r"|\bopen[- ]source and commercial\b|\bcommercial or open source\b", re.I)
+
+
+def scope_source_kinds(text: str) -> list[list[str]]:
+    """The source kinds a scope spec promises, as alternatives: each inner list is satisfied by any one of its kinds
+    ("documented in papers or press" -> ["papers", "press"]). The Out, Examples, Rulings and Levels sections promise
+    nothing (an Out line names what is excluded)."""
+    body = re.sub(r"^## (?:Out|Examples|Rulings|Levels|Boundary examples)\n.*?(?=^## |\Z)", "", text, flags=re.M | re.S)
+    out: list[list[str]] = []
+    for sentence in re.split(r"(?<=[.;])\s+|\n", body):
+        alts = []
+        for m in SOURCE_PHRASE.finditer(sentence):
+            # The phrase and what follows it in the sentence: "documented in papers or press" lists two.
+            tail = sentence[m.start():m.end() + 60]
+            if ORDINARY_SOURCES.search(tail):
+                continue
+            alts += [k for k, w in SOURCE_KIND_WORDS.items() if re.search(rf"\b(?:{w})\b", tail, re.I)]
+        if COMMERCIAL_PHRASE.search(sentence):
+            alts.append("commercial")
+        alts = sorted(set(alts))
+        if alts and alts not in out:
+            out.append(alts)
+    return out
+
+
 def plan_source_ids(plan: dict) -> set[str]:
     """Every source of a plan under the id a plan's "main" mapping (and "covers") may use."""
     ids = {f"{l['repo']}/{l['path']}" for l in plan.get("listings", []) if isinstance(l, dict) and {"repo", "path"} <= set(l)}
@@ -380,6 +424,8 @@ PLAN_SCHEMA = """A plan is JSON: {
   "covers":   {"<sub-kind>": ["<source>", ...]}   required when the category has a scope spec: for EVERY sub-kind, the
                                           sources above (repo/path, tree, or category title) that name its members
   "context":  ["file system"]             optional: scorer counts must co-occur with one of these phrases (for short proper nouns)
+  "kinds":    {"press": ["<source id>"]}  required when the scope promises answers documented in press, papers or
+                                          datasheets, or commercial products: which sources above are of that kind
 }
 At least one of heads (with trees), listings, extract, wiki, wikilist, repology or packages. Source choice is the biggest lever on recall: prefer a listing whose
 entry NAMES are the kinds themselves (one directory or file per compiler, per DNS record type, per codec...), in the
@@ -393,7 +439,8 @@ def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[s
     noted in `notes` instead of failing (the floor screens new sources). `gaps`: only a re-source passes it; scope
     sub-kinds no source covers go there (the caller must report them) instead of failing, so the covered ones still
     grow. A new plan (the full pipeline) keeps the hard check."""
-    keys = {"sparse", "heads", "trees", "listings", "extract", "wiki", "wikilist", "repology", "packages", "main", "covers", "context", "reference"}
+    keys = {"sparse", "heads", "trees", "listings", "extract", "wiki", "wikilist", "repology", "packages", "main", "covers", "context",
+            "reference", "kinds"}
     if not isinstance(plan, dict) or not set(plan) <= keys:
         raise ValueError(f"plan must be an object with only the keys {sorted(keys)}")
     if not any(plan.get(k) for k in ("listings", "extract", "wiki", "wikilist", "repology", "packages")) and not (plan.get("heads") and plan.get("trees")):
@@ -414,6 +461,24 @@ def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[s
             unknown = [x for k in main for x in have[k] if x not in known]
             if unknown:
                 raise ValueError(f"main maps to ids that are not sources of this plan: {unknown} (plan sources: {sorted(known)})")
+        promised = scope_source_kinds(scope)
+        kinds = plan.get("kinds", {})
+        if not isinstance(kinds, dict) or not all(isinstance(v, list) and v and all(isinstance(x, str) for x in v)
+                                                  for v in kinds.values()):
+            raise ValueError('kinds is {"<kind>": ["<plan source id>", ...]}: which of the plan\'s sources are press, '
+                             'papers, datasheets or commercial-product lists')
+        if set(kinds) - set(SOURCE_KIND_WORDS) - {"commercial"}:
+            raise ValueError(f"kinds has unknown kinds {sorted(set(kinds) - set(SOURCE_KIND_WORDS) - {'commercial'})}")
+        not_sources = [x for v in kinds.values() for x in v if x not in plan_source_ids(plan)]
+        if not_sources:
+            raise ValueError(f"kinds maps to ids that are not sources of this plan: {not_sources}")
+        unmet = [" or ".join(alts) for alts in promised if not any(k in kinds for k in alts)]
+        if unmet and gaps is not None:
+            gaps += [f"source kind: {u}" for u in unmet]
+        elif unmet:
+            raise ValueError(f"the scope promises answers documented in {unmet}, but no plan source is of that kind: "
+                             f"add one (a press archive, a paper index, vendor datasheets, a commercial-product list) and "
+                             f"map it in kinds, or reword the scope so it promises only what the plan reads (GitHub #8)")
         cov = plan.get("covers")
         if not isinstance(cov, dict):
             raise ValueError("this category has a scope spec: the plan needs a covers object, one key per sub-kind")
