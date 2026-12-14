@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- End card panel loses its stacked slice; stowed, the panel goes and only the show key is left (patch)
+
 - End card: the Field Manual bar becomes the HUD's book with its unread badge, the logged count beside it and photos of the five latest logged pages under it; tier names in the answer sheet's headings and tooltip and the player menu's rarest line get their icons (minor)
 
 ## 0.19.2-alpha — 2026-12-14

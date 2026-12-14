@@ -396,13 +396,19 @@ body {
   overflow-y: auto;
 }
 .console.has-result:has(.result.stowed) {
-  padding: 8px 12px 6px;
+  padding: 0 0 11px;
   overflow: visible;
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
 }
 /* The end card holds still: no bob, no lag with the scene, no tier-reaction shake (the inline translate is the HUD's). */
 .console.has-result,
 .console.has-result:is(.settle, .reject, .bark, .morph),
 .console:has(.result:not([hidden])) { animation: none; translate: none !important; }
+/* No stacked slice under the end card's panel (stowed, the panel itself goes: only the show key is left). */
+.console.has-result,
+.console:has(.result:not([hidden])) { box-shadow: inset 0 0 0 1px var(--rule); }
 
 /*
  * The day's backtrace: one row per round, #0 the most recent. A row shows its frames and its tier's cursor icon;
