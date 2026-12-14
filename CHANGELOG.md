@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.21.0-alpha — 2026-12-14
+
 - Matching: an answer's name minus any trailing part of the prompt's noun counts ("Lua virtual machine", "Parrot VM"), and a one- or two-letter short form counts when it is a name minus the prompt's noun ("P" for P extension, "LU"), except common two-letter words and single letters outside letter-named categories (GitHub #5) (minor)
 
 ## 0.20.0-alpha — 2026-12-14
