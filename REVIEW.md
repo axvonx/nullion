@@ -126,13 +126,6 @@ is free, and the rulings above still decide the lines Opus is unsure of.
 
 ## 0. Open decisions from the bank work
 
-- **How a scope's promised source kinds are enforced (2026-12-14, GitHub #8 fix 3): built, reviewed, parked on
-  branch `fix/source-kinds`.** Reading "documented in papers or press" out of scope prose missed about 35 scopes and
-  matched "paper tape"; and since a plan declared which of its sources is press, labelling a Wikipedia category as
-  press passed. Recommended instead: each scope card states its source kinds in one explicit line, a source's kind
-  comes from its type (no plan type is press, papers or datasheets yet), and the check reports the gaps rather than
-  blocking the plan stage until a press or paper source type exists.
-
 - **Aliases for confirmed lines (2026-12-14): add the ones you agree with by hand.** The alias pass over the approved
   categories proposed 66 aliases for confirmed lines; scripts may only propose there. The game's matcher and the
   Sonnet guard (Wikipedia evidence) kept 26: Mac XL → Macintosh XL (apple-macintosh-model); Mozilla Tinderbox →

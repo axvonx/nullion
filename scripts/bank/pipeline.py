@@ -130,6 +130,38 @@ def scope_main_sources(text: str) -> list[str]:
     return names
 
 
+# Kinds of source a scope can promise its answers come from (GitHub #8; owner, 2026-12-11 and 2026-12-14). A card says
+# it in one header line, `source kinds: papers or press; datasheets` (each "; " part one promise, met by any of its
+# "or" kinds), written by scripts/bank/source-kinds.py and vetoable like any card line. A source's kind comes from its
+# plan type, never from a label the plan gives it (a plan could call any Wikipedia category "press"). No plan type
+# reads press, papers, datasheets or commercial-product lists yet, so today every promise is a gap: reported, not
+# blocking, until such a type exists and is added to PLAN_TYPE_KINDS.
+SOURCE_KINDS = ("press", "papers", "datasheets", "commercial")
+PLAN_TYPE_KINDS: dict[str, frozenset[str]] = {}  # plan key ("wiki", "listings", ...) -> the kinds it reads
+
+
+def scope_source_kinds(text: str) -> list[list[str]]:
+    """The card's `source kinds:` line as promises, each a list of alternative kinds; [] for a card without the line.
+    An unknown kind or an empty part is a malformed card: it raises."""
+    m = re.search(r"^source kinds: (.*)$", text, re.M)
+    if not m:
+        return []
+    out: list[list[str]] = []
+    for part in m.group(1).split(";"):
+        alts = [k.strip() for k in part.split(" or ")]
+        bad = [k for k in alts if k not in SOURCE_KINDS]
+        if bad or not alts:
+            raise PipelineError(f"card 'source kinds:' has {bad or 'an empty part'}: the kinds are {', '.join(SOURCE_KINDS)}")
+        out.append(alts)
+    return out
+
+
+def source_kind_gaps(scope: str, plan: dict) -> list[str]:
+    """Each promise of the card's `source kinds:` line that no source of the plan reads, as "papers or press"."""
+    have = set().union(*(PLAN_TYPE_KINDS.get(k, frozenset()) for k, v in plan.items() if v))
+    return [" or ".join(alts) for alts in scope_source_kinds(scope) if not have & set(alts)]
+
+
 def plan_source_ids(plan: dict) -> set[str]:
     """Every source of a plan under the id a plan's "main" mapping (and "covers") may use."""
     ids = {f"{l['repo']}/{l['path']}" for l in plan.get("listings", []) if isinstance(l, dict) and {"repo", "path"} <= set(l)}
@@ -400,6 +432,9 @@ def check_plan(plan, run: Run, kept: frozenset[str] = frozenset(), notes: list[s
         raise ValueError("plan needs listings, extract, wiki, wikilist, repology, packages, or heads together with trees")
     scope = scope_text(run.cid)
     if scope is not None:
+        for g in source_kind_gaps(scope, plan):  # reported, not blocking (see SOURCE_KINDS)
+            if notes is not None:
+                notes.append(f"source kind gap: the card promises answers from {g}, and no plan source reads that kind")
         main = scope_main_sources(scope)
         if main:
             have, known = plan.get("main"), plan_source_ids(plan)
@@ -2230,6 +2265,13 @@ def stage_report(run: Run, partial: str | None = None) -> None:
                   or "no existing category shares 10% of its answers"}
     bit, womm = len(b["tiers"].get("Bit Flip", [])), len(b["tiers"].get("Works on my machine", []))
     gates["picks (owner)"] = picks_gate(bit, womm)
+    scope, plan_f = scope_text(run.cid), PLANS / f"{run.cid}.json"
+    if scope is not None and plan_f.exists():  # GitHub #8: reported, not blocking (see SOURCE_KINDS)
+        kg = source_kind_gaps(scope, json.loads(plan_f.read_text()))
+        gates["source kinds the card promises"] = {
+            "level": "warn" if kg else "pass",
+            "detail": (f"no plan source reads {'; '.join(kg)}: answers only those document are unreachable" if kg
+                       else "every promised kind has a source, or the card promises none")}
     mark = {"pass": "PASS", "warn": "WARN", "fail": "FAIL"}
     lines = ["## Pipeline report", "",
              f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} by scripts/bank/pipeline.py "

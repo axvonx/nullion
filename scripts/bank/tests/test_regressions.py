@@ -3272,6 +3272,82 @@ class SettledCoversEveryLeftOutcome(unittest.TestCase):
         self.assertEqual(d["Zeta"][1]["outcome"], "left: both judges saw it (accept); not asked again until it has new evidence")
 
 
+SK = load("source_kinds", "scripts/bank/source-kinds.py")
+
+CARD = """# Scope: Name a test thing
+id: thing · by: claude (draft: the owner may veto any line)
+subtitle: Any thing
+{line}
+A thing.
+
+## Sub-kinds
+- a: x
+- b: y
+
+## In
+- One-offs documented in papers or press (Orion).
+- Fixtures on paper tape.
+"""
+
+
+class ScopeSourceKinds(unittest.TestCase):
+    """GitHub #8 (owner, 2026-12-14, "(2) agreed"): a card states the source kinds it promises in one explicit line, a
+    source's kind comes from its plan type (never a label the plan gives it), and an unmet promise is a reported gap,
+    not a blocked plan. The first version read promises out of prose and let the plan label its sources; review found
+    it missed about 35 cards, matched "paper tape", and passed any plan that called a Wikipedia category press."""
+
+    PLAN = {"wiki": ["Category:Things"], "covers": {"a": ["Category:Things"], "b": ["Category:Things"]}}
+
+    def test_the_line_parses_into_promises(self):
+        self.assertEqual(P.scope_source_kinds("source kinds: papers or press; commercial\n"), [["papers", "press"], ["commercial"]])
+        self.assertEqual(P.scope_source_kinds("## In\n- documented in papers or press\n"), [])  # prose promises nothing
+
+    def test_a_malformed_line_raises(self):
+        for bad in ("source kinds: blogs\n", "source kinds: papers;\n", "source kinds: papers or\n"):
+            with self.subTest(bad=bad), self.assertRaises(P.PipelineError):
+                P.scope_source_kinds(bad)
+
+    def test_a_kind_comes_from_the_plan_type_not_a_label(self):
+        card = "source kinds: papers or press\n"
+        self.assertEqual(P.source_kind_gaps(card, {**self.PLAN, "kinds": {"press": ["Category:Things"]}}), ["papers or press"])
+        with mock.patch.dict(P.PLAN_TYPE_KINDS, {"newsfeed": frozenset({"press"})}):
+            self.assertEqual(P.source_kind_gaps(card, {**self.PLAN, "newsfeed": ["x"]}), [])
+            self.assertEqual(P.source_kind_gaps(card, {**self.PLAN, "newsfeed": []}), ["papers or press"])  # an empty source reads nothing
+
+    def test_check_plan_reports_the_gap_and_does_not_block(self):
+        with Sandbox() as sb:
+            (sb.root / "scopes" / "thing.md").write_text(CARD.format(line="source kinds: papers or press"))
+            notes: list[str] = []
+            with mock.patch.object(P.wikilocal, "members", lambda c: (["x"] * 20, [])):
+                P.check_plan(dict(self.PLAN), P.Run("thing"), notes=notes)
+                P.check_plan(dict(self.PLAN), P.Run("thing"))  # a new plan (no notes list) passes too
+        self.assertEqual([n for n in notes if n.startswith("source kind gap")],
+                         ["source kind gap: the card promises answers from papers or press, and no plan source reads that kind"])
+
+    def test_the_script_writes_and_removes_the_line(self):
+        with Sandbox() as sb:
+            f = sb.root / "scopes" / "thing.md"
+            f.write_text(CARD.format(line="").replace("\n\nA thing", "\nA thing"))
+            self.assertTrue(SK.write_card("thing", "source kinds: papers or press"))
+            self.assertIn("subtitle: Any thing\nsource kinds: papers or press\n", f.read_text())
+            self.assertFalse(SK.write_card("thing", "source kinds: papers or press"))  # idempotent
+            self.assertTrue(SK.write_card("thing", None))
+            self.assertNotIn("source kinds:", f.read_text())
+
+    def test_a_promise_must_quote_the_card(self):
+        def fake_call(model, prompt, validate, **kw):
+            return validate({"cards": [{"id": "thing", "promises": [{"kinds": ["papers", "press"], "quote": self.quote}]}]})
+        with Sandbox() as sb, mock.patch.object(SK.llm, "call", fake_call):
+            (sb.root / "scopes" / "thing.md").write_text(CARD.format(line=""))
+            self.quote = "documented in papers or press"
+            self.assertEqual(SK.judge(["thing"], sb.root / "log")["thing"][0]["kinds"], ["papers", "press"])
+            self.quote = "documented only in the press"  # not in the card
+            with self.assertRaisesRegex(ValueError, "not in the card"):
+                SK.judge(["thing"], sb.root / "log")
+        self.assertEqual(SK.line_for([{"kinds": ["press", "papers"]}, {"kinds": ["papers", "press"]}, {"kinds": ["commercial"]}]),
+                         "source kinds: papers or press; commercial")
+
+
 class SweepsDrain(unittest.TestCase):
     """GitHub #3: every finder wrote to the Inbox and nothing ran inbox-triage afterwards. misses.py now drains the
     categories it added lines to, and only those; --no-drain skips it."""
