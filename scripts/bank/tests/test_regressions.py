@@ -3452,3 +3452,22 @@ class AliasPassApproved(unittest.TestCase):
         self.assertIn("- Swift | Swift-X (auto)", text)
         self.assertEqual(got["refused"], 0)
 
+    def test_an_alias_that_captures_another_answers_own_word_fails_the_run(self):
+        # Review of 2026-12-14: the sibling probes were built from {answer: alias}, so of an answer's two aliases only
+        # the last was probed. "Plainy" (one edit from Plain's own name) comes first here and must still be caught.
+        self.PROPOSED = {"Swift": ["Plainy", "Swift-X"]}
+        real = load("short_forms_sib", "scripts/bank/short-forms.py")
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Plainy": ["yes", "x"], "Swift-X": ["yes", "x"]},
+                              after={"Plainy": "accepted:Swift", "Swift-X": "accepted:Swift", "Plain": "corrected:Swift"})
+            sf.sibling_probes = staticmethod(real.sibling_probes)
+            before = {"Plain": "accepted:Plain"}
+            match = sf.match
+
+            def staged(probes):  # the before-write probe call answers from `before`
+                (cid, gs), = probes.items()
+                return {cid: {g: before[g] for g in gs}} if set(gs) <= set(before) else match(probes)
+            sf.match = staticmethod(staged)
+            with self.assertRaisesRegex(ValueError, "'Plain' \\(from Plain\\) was accepted:Plain, now corrected:Swift"):
+                self.alias_pass(sb, sf)
+

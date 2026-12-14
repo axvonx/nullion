@@ -282,7 +282,12 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
     if applied and not dry:
         if approved:  # the other answers' own words, resolved before the write, for verify() to compare
             SF = short_forms()
-            sib = SF.sibling_probes(BE.Bank(path), {n: a for n, a in pairs})
+            # One call per pair: sibling_probes takes {answer: alias}, and an answer here may get several aliases.
+            sib: dict[str, set[str]] = {}
+            pre = BE.Bank(path)
+            for n, a in pairs:
+                for g, src in SF.sibling_probes(pre, {n: a}).items():
+                    sib.setdefault(g, set()).update(src)
             before = SF.match({cid: sorted(sib)})[cid] if sib else {}
         BE.write(path, bank.text, bank.render(), index=False)
         if approved:
