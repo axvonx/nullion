@@ -1,5 +1,6 @@
 # Scope: Name a column encoding scheme
 id: column-encoding-scheme · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named way of storing one column's values so they take less space or scan faster, as used by columnar stores, file formats and time-series databases: Parquet, ORC, Arrow, C-Store, Vertica, MonetDB, Gorilla. A scheme counts by its own name (dictionary encoding, Gorilla), not as a codec or a setting.
 

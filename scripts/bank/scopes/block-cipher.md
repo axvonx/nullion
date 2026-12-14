@@ -1,5 +1,6 @@
 # Scope: Name a block cipher
 id: block-cipher · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A symmetric block cipher is a named algorithm that encrypts fixed-size blocks of data under a secret key and has been published or standardized. The design is the answer, so any named cipher counts, whether it is an AES-era standard, a historical design, a national standard, or a research cipher from a paper. Key sizes, round counts and modes of operation are variants of one design, not separate answers.
 

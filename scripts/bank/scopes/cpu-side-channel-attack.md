@@ -1,5 +1,6 @@
 # Scope: Name a CPU side-channel attack
 id: cpu-side-channel-attack · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named attack in which a process, VM or enclave recovers secret data by observing how the CPU behaves: how long an operation takes, which cache lines or predictor entries change, how execution units contend, or how much power and frequency the chip draws. It covers attacks on any CPU architecture (x86, ARM, POWER, RISC-V) as described in a paper, conference talk or vendor disclosure. Transient-execution attacks count because they leak through the same microarchitectural channels.
 

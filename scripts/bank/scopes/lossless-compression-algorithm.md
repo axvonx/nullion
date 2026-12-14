@@ -1,5 +1,6 @@
 # Scope: Name a lossless compression algorithm
 id: lossless-compression-algorithm · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named algorithm, from any era or system, that compresses data so the original can be exactly recovered by its inverse. Entropy coders, dictionary and grammar coders, context-modelling coders, and lossless codecs for audio, images and video all count. Judged on the algorithm itself, not the program or file format that carries it.
 

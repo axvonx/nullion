@@ -133,7 +133,8 @@ def draft_scope(prompt: str, cid: str) -> str | None:
     scope = REPO / "scripts" / "bank" / "scopes" / f"{cid}.md"
     if scope.exists():
         return None
-    example = (REPO / "scripts" / "bank" / "scopes" / "unix-daemon.md").read_text()
+    # Its `source kinds:` line, if any, is source-kinds.py's to write after a quoted read, never a draft's to copy.
+    example = pipeline.strip_source_kinds((REPO / "scripts" / "bank" / "scopes" / "unix-daemon.md").read_text())
     # An existing category is anchored to what it already is: its Accepts line and its confirmed answers. Unanchored,
     # with only the prompt and a sub-kind quota, the compiler draft (2026-11-29) padded the edges with a neighbouring
     # kind (parser generators, "compiler-compilers"), and every later stage obeyed it.

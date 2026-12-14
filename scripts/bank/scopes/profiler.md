@@ -1,5 +1,6 @@
 # Scope: Name a profiler
 id: profiler · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A tool or named technique that measures where a program spends time, memory, or other resources, on any system: Linux, macOS, the BSDs, Solaris/illumos, Windows, historical Unix, and the research literature on program analysis. Covers sampling and tracing profilers, heap and allocation profilers, and hardware-counter profilers, by program name or project name as people say it (gprof, perf, Valgrind). Counts as a profiler whether it is a standalone program, a built-in or a library, as long as it is named.
 

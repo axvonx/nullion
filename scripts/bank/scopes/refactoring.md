@@ -1,5 +1,6 @@
 # Scope: Name a refactoring
 id: refactoring · by: claude (draft: the owner may veto any line)
+source kinds: press
 
 A named refactoring is a behaviour-preserving change to code or a database schema that has a name in a catalogue, book, paper or tool and is used as a term by practitioners, such as Extract Method, Introduce Null Object, Strangler Fig or Split Table. It covers Fowler's catalogue and its editions, Opdyke's 1992 thesis, Hammant's and Fowler's migration patterns, and Ambler and Sadalage's database refactorings. The answer is the name people use for the change, not the code it produces or the command that triggers it.
 

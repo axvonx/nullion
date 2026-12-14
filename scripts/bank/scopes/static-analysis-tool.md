@@ -1,5 +1,6 @@
 # Scope: Name a static analysis tool
 id: static-analysis-tool · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A program that inspects source or compiled code without running it, to find bugs, style problems, security holes, or proofs of correctness. Covers linters, bug finders, compiler-based analysers, abstract interpreters and model checkers, across languages and platforms, current and historical. Counts a tool by its program or project name, the way people say it.
 

@@ -1,5 +1,6 @@
 # Scope: Name a database
 id: database · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named database management system: software that stores, indexes and answers queries over data, whether it is a server, an embedded library, a desktop application, or a hosted service. Covers current and historical products, open-source and commercial, relational and non-relational, and named research prototypes. The category is about the system as a whole, not the query language, the client, or the data it holds.
 

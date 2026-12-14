@@ -1,5 +1,6 @@
 # Scope: Name a time-series database
 id: time-series-database · by: claude (draft: the owner may veto any line)
+source kinds: papers or press
 
 A database or storage engine built to ingest, compress and query timestamped measurement data, by its product or project name: standalone servers, PostgreSQL extensions, fixed-size file stores, wide-column and Hadoop-backed systems, managed cloud services, and in-house designs published in papers or talks. Named storage formats and compression schemes count when experts cite them as the core of a store.
 

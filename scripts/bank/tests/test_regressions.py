@@ -3286,7 +3286,9 @@ A thing.
 
 ## In
 - One-offs documented in papers or press (Orion).
-- Fixtures on paper tape.
+
+## Out
+- Rumoured devices known only from press leaks.
 """
 
 
@@ -3301,9 +3303,11 @@ class ScopeSourceKinds(unittest.TestCase):
     def test_the_line_parses_into_promises(self):
         self.assertEqual(P.scope_source_kinds("source kinds: papers or press; commercial\n"), [["papers", "press"], ["commercial"]])
         self.assertEqual(P.scope_source_kinds("## In\n- documented in papers or press\n"), [])  # prose promises nothing
+        self.assertEqual(P.scope_source_kinds("source kinds: none\n"), [])  # the owner's veto
 
     def test_a_malformed_line_raises(self):
-        for bad in ("source kinds: blogs\n", "source kinds: papers;\n", "source kinds: papers or\n"):
+        for bad in ("source kinds: blogs\n", "source kinds: papers;\n", "source kinds: papers or\n",
+                    "Source kinds: press\n", "source kinds:press\n", "source kinds: press\nsource kinds: papers\n"):
             with self.subTest(bad=bad), self.assertRaises(P.PipelineError):
                 P.scope_source_kinds(bad)
 
@@ -3333,6 +3337,16 @@ class ScopeSourceKinds(unittest.TestCase):
             self.assertFalse(SK.write_card("thing", "source kinds: papers or press"))  # idempotent
             self.assertTrue(SK.write_card("thing", None))
             self.assertNotIn("source kinds:", f.read_text())
+            f.write_text(f.read_text().rstrip("\n") + "\nsource kinds: press")  # a last line without a newline
+            SK.write_card("thing", "source kinds: papers")
+            self.assertEqual(P.SOURCE_KINDS_LINE.findall(f.read_text()), ["papers"])
+            f.write_text(CARD.format(line="source kinds: none"))
+            with self.assertRaisesRegex(ValueError, "vetoed"):
+                SK.write_card("thing", "source kinds: press")
+            self.assertTrue(SK.vetoed("thing"))
+
+    def test_a_draft_never_copies_the_line_from_its_example(self):
+        self.assertNotIn("source kinds:", P.strip_source_kinds(CARD.format(line="source kinds: press")))
 
     def test_a_promise_must_quote_the_card(self):
         def fake_call(model, prompt, validate, **kw):
@@ -3341,9 +3355,15 @@ class ScopeSourceKinds(unittest.TestCase):
             (sb.root / "scopes" / "thing.md").write_text(CARD.format(line=""))
             self.quote = "documented in papers or press"
             self.assertEqual(SK.judge(["thing"], sb.root / "log")["thing"][0]["kinds"], ["papers", "press"])
-            self.quote = "documented only in the press"  # not in the card
-            with self.assertRaisesRegex(ValueError, "not in the card"):
-                SK.judge(["thing"], sb.root / "log")
+            for quote, why in (("documented only in the press", "not in the card"),
+                               ("press", "three words"),                       # matched inside "compression"
+                               ("known only from press leaks", "not in the card"),  # an Out line
+                               ("source kinds: papers", "not in the card"),     # the card's own old line
+                               ("One-offs documented in", "names no source")):
+                (sb.root / "scopes" / "thing.md").write_text(CARD.format(line="source kinds: papers"))
+                self.quote = quote
+                with self.subTest(quote=quote), self.assertRaisesRegex(ValueError, why):
+                    SK.judge(["thing"], sb.root / "log")
         self.assertEqual(SK.line_for([{"kinds": ["press", "papers"]}, {"kinds": ["papers", "press"]}, {"kinds": ["commercial"]}]),
                          "source kinds: papers or press; commercial")
 

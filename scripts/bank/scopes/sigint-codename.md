@@ -1,5 +1,6 @@
 # Scope: Name a leaked NSA or GCHQ program codename
 id: sigint-codename · by: claude (draft: the owner may veto any line)
+source kinds: press
 
 A codename for a surveillance, collection, analysis, exploitation or code-breaking program, system or tool of the US National Security Agency or the UK's GCHQ. It counts when the name became public through leaked documents (Snowden's 2013 disclosures, the Shadow Brokers dumps, the ANT catalog, other whistleblower leaks) and is named in the press, in the documents themselves, or in security research. Joint programs count, including with other Five Eyes partners, as long as NSA or GCHQ is a participant. Codenames are usually written in capitals (XKEYSCORE), but any styling counts (XKeyscore, Prism).
 

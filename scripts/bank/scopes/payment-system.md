@@ -1,5 +1,6 @@
 # Scope: Name a payment system
 id: payment-system · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named system, network, protocol, scheme or platform that moves money or authorises, clears or settles payments between parties, in software or in the real world: card networks, bank transfer rails, real-time payment schemes, wallets, processors and gateways, and open-source payment software. It is the system or scheme itself, as experts name it in docs, standards, papers or codebases. Not only modern or Western ones, and not only software.
 

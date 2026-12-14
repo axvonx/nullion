@@ -1,6 +1,7 @@
 # Scope: Name a VR or AR headset
 id: xr-headset · by: claude (draft: the owner may veto any line)
 subtitle: Specific product lines, any era, incl. military and industrial; brands like Oculus don't count
+source kinds: papers or press
 
 A head-worn display device that provides virtual, augmented or mixed reality, sold, prototyped or documented as a named product or design: consumer and enterprise headsets, standalone and tethered, passthrough MR headsets, optical see-through AR glasses and headsets, and historical or research systems. Standalone product lines and specific models both count, from the 1960s Sword of Damocles to current devices.
 

@@ -1,5 +1,6 @@
 # Scope: Name a texture compression format
 id: texture-compression-format · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named texture compression format used to store image data for GPU or graphics-pipeline sampling, in a documented standard, extension, API, or a real engine, toolchain, or paper. Covers block-compressed formats for desktop, mobile, console and web GPUs, plus formats from research or texture tools that people name as formats. Counts the format by its name, not by a variant, version or enum value.
 

@@ -1,5 +1,6 @@
 # Scope: Name a hypervisor
 id: hypervisor · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A hypervisor is software that runs virtual machines by sharing a physical machine among guest operating systems. This covers every named hypervisor and virtual machine monitor (VMM), current or historical, open or proprietary, whether it runs bare on the hardware, under a host OS as an application, or inside a host kernel. The prompt asks for the name of a system, not of a role, a CPU feature, a container, or a single guest.
 

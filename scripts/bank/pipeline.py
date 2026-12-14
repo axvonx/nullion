@@ -140,18 +140,31 @@ SOURCE_KINDS = ("press", "papers", "datasheets", "commercial")
 PLAN_TYPE_KINDS: dict[str, frozenset[str]] = {}  # plan key ("wiki", "listings", ...) -> the kinds it reads
 
 
+SOURCE_KINDS_LINE = re.compile(r"^source kinds: (.*)$", re.M)
+SOURCE_KINDS_VETOED = "source kinds: none"  # the owner's veto: source-kinds.py never writes over it
+
+
+def strip_source_kinds(text: str) -> str:
+    """The card without its `source kinds:` line (what a judge reads, so it can't quote the line back)."""
+    return re.sub(r"^source kinds: .*(?:\n|\Z)", "", text, flags=re.M)
+
+
 def scope_source_kinds(text: str) -> list[list[str]]:
-    """The card's `source kinds:` line as promises, each a list of alternative kinds; [] for a card without the line.
-    An unknown kind or an empty part is a malformed card: it raises."""
-    m = re.search(r"^source kinds: (.*)$", text, re.M)
-    if not m:
+    """The card's `source kinds:` line as promises, each a list of alternative kinds; [] for a card without the line
+    or with the veto `source kinds: none`. A near-miss spelling, a second line, an unknown kind or an empty part is a
+    malformed card: it raises."""
+    near = re.findall(r"^\s*source\s*kinds?\s*:.*$", text, re.M | re.I)
+    exact = SOURCE_KINDS_LINE.findall(text)
+    if len(near) != len(exact) or len(exact) > 1:
+        raise PipelineError(f"card has {near}: exactly one line `source kinds: <kind> or <kind>; <kind>` (or none)")
+    if not exact or exact[0] == "none":
         return []
     out: list[list[str]] = []
-    for part in m.group(1).split(";"):
-        alts = [k.strip() for k in part.split(" or ")]
+    for part in exact[0].split(";"):
+        alts = [k.strip() for k in re.split(r"\s+or\s+|\s+or$|^or\s+", part.strip())]
         bad = [k for k in alts if k not in SOURCE_KINDS]
-        if bad or not alts:
-            raise PipelineError(f"card 'source kinds:' has {bad or 'an empty part'}: the kinds are {', '.join(SOURCE_KINDS)}")
+        if bad:
+            raise PipelineError(f"card 'source kinds: {exact[0]}' has {bad}: the kinds are {', '.join(SOURCE_KINDS)}")
         out.append(alts)
     return out
 

@@ -1,5 +1,6 @@
 # Scope: Name a stream processing system
 id: stream-processing-system · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named system, framework, library, database, research prototype, architecture or primitive for processing unbounded data streams, current or historical. Counts as much as a well-known engine: a research system from a paper, a streaming database, or a named design such as Lambda architecture, the Dataflow model or watermarks. Judged by the name people use in code, docs or papers. Generic descriptions of stream processing do not count.
 

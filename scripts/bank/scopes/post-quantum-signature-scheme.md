@@ -1,5 +1,6 @@
 # Scope: Name a post-quantum signature scheme
 id: post-quantum-signature-scheme · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named digital signature scheme designed to resist quantum attacks, from any post-quantum family: lattice, hash, code, multivariate, isogeny, or zero-knowledge based. Counts the scheme by the name cryptographers and standards bodies use, including NIST-standardized names and the names of their original submissions. Key exchange, encryption, and classical signatures are out.
 

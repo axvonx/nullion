@@ -1,5 +1,6 @@
 # Scope: Name an AI program from before 2012
 id: classic-ai-program · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named software system, program, or algorithm-embodying design built to exhibit or study artificial intelligence and first publicly described, released, or demonstrated before 2012: game players, expert systems, theorem provers, planners, chatbots, learning systems, vision and speech systems, robots' control software, and AI languages and frameworks. It counts when experts name it in a paper, codebase, or documentation, whether famous (ELIZA, Deep Blue) or obscure (SHRDLU's cousins, one-off research systems with a name). Named algorithms and architectures count only as kinds of program when they are known as a system (e.g. Soar, ACT-R), not as bare techniques. Systems that merely continue after 2012 still count if they started earlier.
 

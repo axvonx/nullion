@@ -1,5 +1,6 @@
 # Scope: Name an approximate nearest neighbor index
 id: approximate-nearest-neighbor-index · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 An index structure or named search method that answers nearest-neighbour queries approximately, trading a small recall loss for much faster search over high-dimensional vectors or metric spaces, on any scale from in-memory to disk-resident. Accepted answers are the published designs, the named algorithms behind them, and the libraries or systems people call by name when they discuss those designs. Players are judged on the index or method, not on a particular parameter, class or call.
 

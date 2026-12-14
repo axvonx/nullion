@@ -1,5 +1,6 @@
 # Scope: Name a Windows version
 id: windows-version · by: claude (draft: the owner may veto any line)
+source kinds: press
 
 Any released Microsoft Windows version by name, from 1.0 to 11, across the consumer (Windows 1.0 through Windows 11), NT (Windows NT 3.1 through NT 4.0, and the NT-based 2000, XP, Vista, 7, 8, 8.1 and 10 lines), Server (Windows Server 2003 through Server 2025 and the named Server releases), CE and Mobile (Windows CE, Windows Mobile, Windows Phone) lines, plus cancelled projects such as Longhorn and Cairo. Build numbers, Insider, Canary and Dev channels, editions such as Home and Pro, and service packs are not separate answers.
 

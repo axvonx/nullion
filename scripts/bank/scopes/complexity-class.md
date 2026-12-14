@@ -1,5 +1,6 @@
 # Scope: Name a complexity class
 id: complexity-class · by: claude (draft: the owner may veto any line)
+source kinds: papers
 
 A named class of decision problems defined by a resource bound (time, space, randomness, advice, circuit size, query or communication complexity) or by a computational model (Turing machine, circuit, interactive proof, quantum computer, oracle machine), as named in the Complexity Zoo or the complexity literature. Covers classes from the standard hierarchy through quantum, interactive, probabilistic, nonuniform and oracle-relative variants, whether named by a single acronym or by a formula such as NP ∩ coNP. Not limited to the textbook core.
 
