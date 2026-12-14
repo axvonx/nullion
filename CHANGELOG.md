@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.20.0-alpha — 2026-12-14
+
 - Each prompt shows its scope in one dim line under it from the start (`bank/subtitles.json`, the 157 subtitles ticked on `REVIEW-subtitles.md`), instead of only in the hint after two misses (GitHub #6) (minor)
 - End card panel loses its stacked slice; stowed, the panel goes and only the show key is left (patch)
 
