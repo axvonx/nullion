@@ -20,9 +20,11 @@ inbox-evidence-backfill.py on it first.
 Lines the owner must name stay without a call: a disambiguated title whose bare name is taken (merge-mined's PAREN).
 An accepted line that clashes with a tiered key stays too. After moving lines it reruns the names stages (aliases,
 links, search) so bank/links and bank/search match the tiers, and appends "## Inbox triage" to bank/reports/<id>.md.
+Every Inbox line's verdict, reason and outcome go in scripts/bank/measure/<id>/inbox-triage.json (`record`), newest last.
 Accepted lines need no source: the report lists them so the owner can find them.
 """
 import concurrent.futures
+import json
 import pathlib
 import re
 import sys
@@ -126,6 +128,32 @@ Reply with only JSON: {{"verdicts": [{{"n": <line number>, "v": "accept"|"alias"
     return {rows[k]["i"]: got[k] for k in range(len(rows))}
 
 
+LOG = BE.TRIAGE_LOG  # scripts/bank/measure/<id>/: every judged line's verdict, reason and outcome, per run
+
+
+def record(cid: str, rows: list[dict], verdicts: dict[int, dict], outcome: dict[int, str], note: str) -> None:
+    """Add this run's record for every Inbox line to measure/<id>/inbox-triage.json: {line's first name: [{"when",
+    "verdict", "why", "of"?, "outcome", "run"}]}, newest last. Before 2026-12-14 only the last 1,500 characters of each
+    reply reached the logs, so 6,892 lines left in the Inboxes had no recorded reason. Every row must have an
+    outcome: one without is a bug in this script, not a line to skip."""
+    missing = [r["names"][0] for r in rows if r["i"] not in outcome]
+    if missing:
+        raise TriageError(f"{cid}: no outcome recorded for {len(missing)} Inbox lines ({', '.join(missing[:5])}): a bug")
+    when = f"{datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}"
+    f = BE.MEASURE / cid / LOG
+    with BE.bank_lock():  # bankedit.carry_renames rewrites this file under the same lock
+        d = json.loads(f.read_text()) if f.exists() else {}
+        for r in rows:
+            v = verdicts.get(r["i"], {})
+            rec = {"when": when, "verdict": v.get("v", "not asked"), "why": v.get("why", ""), "outcome": outcome[r["i"]],
+                   "run": note or "nothing accepted"}
+            if v.get("v") == "alias":
+                rec["of"] = v["of"]
+            d.setdefault(r["names"][0], []).append(rec)
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
+
+
 def triage(cid: str, dry: bool) -> str:
     run = P.Run(cid)
     b = P.parse_bank(run.bank)
@@ -140,6 +168,8 @@ def triage(cid: str, dry: bool) -> str:
     for k in range(0, len(ask), CHUNK):
         verdicts |= judge(run, b, ask[k:k + CHUNK])
     by = {v: [r for r in ask if verdicts[r["i"]]["v"] == v] for v in ("accept", "alias", "reject", "unsure")}
+    outcome: dict[int, str] = {r["i"]: "left: unsure" for r in by["unsure"]}
+    outcome |= {r["i"]: "left: a title for the owner to name (not asked)" for r in owner_names}
 
     # An alias needs a tiered answer to attach to: the line that holds that name (else the owner decides).
     line_of = alias_targets(run.bank.read_text())
@@ -148,6 +178,7 @@ def triage(cid: str, dry: bool) -> str:
         if t is None:
             by["alias"].remove(r)
             by["unsure"].append(r)
+            outcome[r["i"]] = f"left: alias of {verdicts[r['i']]['of']!r}, which is no tiered answer"
         else:
             r["target"] = t
 
@@ -156,12 +187,14 @@ def triage(cid: str, dry: bool) -> str:
     # (The reviewer runs on Sonnet with each line's evidence: on Haiku with bare names it failed real obscure answers.)
     note = ""
     acc = by["accept"]
+    guard_why: dict[str, str] = {}
 
     def review(pool: list[dict]) -> tuple[int, int, set[str], list[str], set[str]]:
         pick = spread(pool)
         sample = [{"name": r["names"][0], "aliases": r["names"][1:], "tier": PI.HEADINGS[r["tier"]]} for r in pick]
         rv = P.review_answers(run, sample, "inbox-triage", model="sonnet", found={r["names"][0]: r["found"] for r in pick})
         bad = {n for n, v in rv.items() if not v["member"]}
+        guard_why.update({n: rv[n]["why"] for n in bad})
         return (sum(v["member"] for v in rv.values()), len(sample), bad, [f"{n} ({rv[n]['why']})" for n in bad],
                 {x["name"] for x in sample})
 
@@ -181,9 +214,12 @@ def triage(cid: str, dry: bool) -> str:
             note += f"; flagged (stayed in the Inbox): {'; '.join(flagged)}"
         if not ok:
             note += f"; below {P.MIN_PRECISION:.0%}: nothing accepted"
+            outcome |= {r["i"]: f"left: the precision check failed the run ({note})" for r in acc}
             by["unsure"] += acc
             by["accept"] = acc = []
         else:
+            outcome |= {r["i"]: f"left: the precision guard flagged it ({guard_why[r['names'][0]]})"
+                        for r in acc if r["names"][0] in bad}
             by["unsure"] += [r for r in acc if r["names"][0] in bad]
             by["accept"] = acc = [r for r in acc if r["names"][0] not in bad]
 
@@ -238,6 +274,11 @@ def triage(cid: str, dry: bool) -> str:
         BE.edit(cid, apply, index=False)  # one index rebuild at the end of the whole run
     except BE.BankEditError as e:
         raise TriageError(f"{cid}: {e}") from e
+    outcome |= {r["i"]: "left: clashes with a tiered name" for r in clashed}
+    outcome |= {r["i"]: "left: the game's matcher can't key it" for r in unkeyable}
+    outcome |= {r["i"]: "accepted" for r in acc if r not in clashed and r not in unkeyable}
+    outcome |= {r["i"]: f"aliased to {r['target']}" for r in by["alias"]}
+    outcome |= {r["i"]: "rejected" for r in by["reject"]}
     report = REPO / "bank" / "reports" / f"{cid}.md"
     text = report.read_text() if report.exists() else f"# Scoring report\n\nNo scoring report was written for {cid}.\n"
     acc_names = [r["names"][0] for r in acc if r not in clashed and r not in unkeyable]
@@ -255,6 +296,7 @@ def triage(cid: str, dry: bool) -> str:
     else:
         text = text.rstrip("\n") + "\n\n## Inbox triage\n\nscripts/bank/inbox-triage.py, newest last.\n\n" + entry
     report.write_text(text)  # before the names stages: a failure there must not lose the record of what moved
+    record(cid, rows, verdicts, outcome, note)  # after the report: if it raises, the report still says what moved
     if acc_names:
         for st in NAME_STAGES:
             run.state["stages"].pop(st, None)

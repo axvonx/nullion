@@ -1168,9 +1168,11 @@ class ExampleCategories(unittest.TestCase):
 
     def test_scope_examples_and_bucket_filter(self):
         P = load("pipeline", "scripts/bank/pipeline.py")
-        spec = "## Sub-kinds\n- Notation software: MuseScore, Finale (MakeMusic), Sibelius\n- Trackers: ProTracker; Renoise\n\n## In\n"
+        spec = ("## Sub-kinds\n- Notation software: MuseScore, Finale (MakeMusic), Sibelius\n- Trackers: ProTracker; Renoise\n"
+                "- Generic: .com, .org (legacy), arpa.\n\n## In\n")
         self.assertEqual(P.scope_examples(spec), {"Notation software": ["MuseScore", "Finale", "Sibelius"],
-                                                  "Trackers": ["ProTracker", "Renoise"]})
+                                                  "Trackers": ["ProTracker", "Renoise"],
+                                                  "Generic": [".com", ".org", "arpa"]})  # 2026-12-14: a leading dot stays
         for bucket in ["Software using the GNU General Public License", "Cross-platform software", "2016 software",
                        "Products introduced in 1995", "American inventions"]:
             self.assertTrue(P.EXAMPLE_BUCKETS.search(bucket), bucket)
@@ -2140,6 +2142,15 @@ class SourceFindingWholeLists(unittest.TestCase):
         self.assertEqual(DA.clean_item("⊕SAC^0"), "⊕SAC^0")  # a math symbol is part of the name
         self.assertEqual(DA.clean_item("%SystemRoot%"), "%SystemRoot%")
         self.assertEqual(DA.furniture("🎉")[1], "no Latin letter")
+
+    def test_page_reader_keeps_a_leading_dot_that_starts_a_name(self):
+        """2026-12-14: the reader stripped every leading dot, so the IANA root zone list put 714 of
+        top-level-domain's answers in as "com", "io" beside 574 written ".aarp"."""
+        self.assertEqual(DA.clean_item(".com"), ".com")
+        self.assertEqual(DA.clean_item(".NET Framework – a software framework"), ".NET Framework")
+        self.assertEqual(DA.clean_item("ext3."), "ext3")       # a trailing dot is still punctuation
+        self.assertEqual(DA.clean_item(". Lynx"), "Lynx")      # a dot before a space starts nothing
+        self.assertEqual(DA.clean_item("...Lynx"), "...Lynx")  # dots directly before the name are written as its own
 
 def ev_store(sb) -> dict:
     f = sb.root / "measure" / sb.cid / BE.EVIDENCE
@@ -3123,6 +3134,85 @@ class TriageUnkeyable(unittest.TestCase):
         self.assertIn("Zeta", tiers, inbox)
 
 
+class TriageRecordsEveryLine(unittest.TestCase):
+    """2026-12-14 (owner, (5) yes): the logs kept only the last 1,500 characters of each reply, so 6,892 lines left in
+    the Inboxes had no recorded reason. Every Inbox line now gets its verdict, reason and outcome in
+    measure/<id>/inbox-triage.json, newest last."""
+
+    VERDICTS = {"Zeta": ("accept", "a clear member"), "Omega": ("unsure", "can't tell if it ships"),
+                "Kappa": ("reject", "a company, not a thing"), "::": ("accept", "the unspecified address"),
+                "Alpha two": ("alias", "a spelling of Alpha")}
+
+    def run_triage(self):
+        def fake_call(model, prompt, check, **kw):
+            if "You sort answers" in prompt:
+                lines = re.findall(r"^(\d+)\. (.+?)(?: \(aliases:.*)?$", prompt.split("Lines:\n", 1)[1], re.M)
+                return check({"verdicts": [{"n": int(n), "v": self.VERDICTS[name][0], "why": self.VERDICTS[name][1],
+                                            **({"of": "Alpha"} if self.VERDICTS[name][0] == "alias" else {})}
+                                           for n, name in lines]})
+            return check({x: {"member": True, "tier_ok": True, "why": "t"} for x in ("Zeta", "::")})
+        with Sandbox() as sb, mock.patch.object(P, "precision_evidence", lambda run, s, rec=frozenset(): {x["name"]: [] for x in s}), \
+                mock.patch.object(TR.llm, "call", fake_call), mock.patch.object(P.llm, "call", fake_call):
+            for n in ("::", "Omega", "Kappa", "Alpha two"):
+                BE.edit("thing", lambda b, n=n: b.add_inbox([n], "race", [PV.record("https://e.org", "test", text=n)]))
+            f = sb.root / "measure" / "thing" / BE.EVIDENCE
+            f.write_text(json.dumps({**json.loads(f.read_text()), "Zeta": EV}))
+            with mock.patch.object(P, "run_stages", lambda *a, **k: None):
+                try:
+                    TR.triage("thing", False)
+                finally:
+                    self.report = (sb.root / "bank" / "reports" / "thing.md").read_text()
+                TR.triage("thing", False)  # a second run adds to each remaining line's history
+            return json.loads((sb.root / "measure" / "thing" / TR.LOG).read_text())
+
+    def test_every_line_has_its_verdict_reason_and_outcome(self):
+        d = self.run_triage()
+        self.assertEqual(set(d), {"Zeta", "Omega", "Kappa", "::", "Alpha two"})
+        self.assertEqual({k: v[0]["outcome"] for k, v in d.items()},
+                         {"Zeta": "accepted", "Omega": "left: unsure", "Kappa": "rejected",
+                          "::": "left: the game's matcher can't key it", "Alpha two": "aliased to Alpha"})
+        self.assertEqual(d["Omega"][0]["why"], "can't tell if it ships")
+        self.assertEqual(d["Alpha two"][0]["of"], "Alpha")
+        self.assertEqual([r["verdict"] for r in d["Omega"]], ["unsure", "unsure"])  # both runs, newest last
+        self.assertEqual(len(d["Zeta"]), 1)  # promoted by the first run: the second never saw it
+
+    def test_a_line_without_an_outcome_is_a_bug(self):
+        with self.assertRaises(TR.TriageError):
+            TR.record("thing", [{"i": 0, "names": ["X"]}], {}, {}, "")
+
+    REC = staticmethod(lambda when, out: {"when": when, "verdict": "unsure", "why": "w", "outcome": out, "run": "r"})
+
+    def log_after(self, log: dict, fn) -> dict:
+        with Sandbox() as sb:
+            f = sb.root / "measure" / sb.cid / BE.TRIAGE_LOG
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(json.dumps(log))
+            ev = sb.root / "measure" / sb.cid / BE.EVIDENCE
+            ev.write_text(json.dumps({"Zeta": EV}))
+            BE.edit(sb.cid, fn)
+            return json.loads(f.read_text())
+
+    def test_a_tier_rename_onto_a_name_with_history_joins_both(self):
+        # Review of fedf3fbd: carried as a measurement, the renamed line's history replaced the target's.
+        a, b = self.REC("2026-01-01", "aliased to Swift"), self.REC("2026-02-01", "accepted")
+        got = self.log_after({"Zed": [a], "Swift": [b]}, lambda bk: bk.rename("Swift", "Zed"))
+        self.assertEqual(got, {"Zed": [a, b]})
+
+    def test_an_inbox_rename_carries_the_history(self):
+        # Review of fedf3fbd: Inbox renames went only to the evidence store, and the history stayed under the old name.
+        a = self.REC("2026-01-01", "left: unsure")
+        got = self.log_after({"Zeta": [a]}, lambda bk: bk.rename("Zeta", "Zeta One"))
+        self.assertEqual(got, {"Zeta One": [a]})
+
+    def test_a_record_failure_leaves_the_report_written(self):
+        # Review of fedf3fbd: record() ran before the report, so a failure there lost both records of what moved.
+        def boom(*a, **k):
+            raise TR.TriageError("boom")
+        with mock.patch.object(TR, "record", boom), self.assertRaises(TR.TriageError):
+            self.run_triage()
+        self.assertIn("Accepted into their suggested tiers as (auto), no source names them (1): Zeta", self.report)
+
+
 class MissesScoredAs(unittest.TestCase):
     """GitHub #10 (2026-12-07): the game now logs typo corrections as `- <guess> · ×<n> · scored as <answer>`, so a
     wrong correction (StreamOS scored as SteamOS) reaches the pipeline. The parser used to refuse the whole paste."""
@@ -3227,6 +3317,49 @@ class AlignForms(unittest.TestCase):
 SF = load("short_forms", "scripts/bank/short-forms.py")
 
 
+class ReportsKeepOtherCategories(unittest.TestCase):
+    """2026-12-14: a one-category short-forms run rewrote design/aliases/short-forms.md (2,555 lines of the full run
+    gone), and a one-category samename --apply rewrote design/merge/applied.md (188 lines of earlier merges gone)."""
+    OLD = ("# Short forms (scripts/bank/short-forms.py)\n\n> a note\n\nold totals\n\n| category | x |\n\n"
+           "## alpha\n\n- **added** A → Alpha one\n- dropped B → Beta: why\n\n## beta\n\n- guard: no, C → Ceta: why\n")
+
+    def test_a_run_replaces_only_its_own_categories(self):
+        md = SF.report(self.OLD, {"beta": ["- dropped D → Delta: why"]}, "Last run: beta", [])
+        self.assertIn("## alpha\n\n- **added** A → Alpha one\n- dropped B → Beta: why", md)
+        self.assertIn("## beta\n\n- dropped D → Delta: why", md)
+        self.assertNotIn("C → Ceta", md)
+        self.assertIn("| alpha | 1 | 0 | 0 | 1 |", md)
+        self.assertIn("| beta | 0 | 0 | 0 | 1 |", md)
+        self.assertIn("> a note", md)
+        self.assertIn("All categories: 1 applied to (auto) lines, 0 proposed for confirmed lines (add by hand if right), "
+                      "0 rejected by the Sonnet guard, 2 dropped", md)
+
+    def test_a_failed_category_keeps_its_old_section(self):
+        # Review of a92f98b2: a category whose guard or proposal step failed got an empty section, erasing the old.
+        secs = SF.run_sections(["alpha", "beta"], ["alpha: guard: timed out"], {}, {}, {}, {"alpha": ["x → y: why"]})
+        self.assertEqual(secs, {"beta": []})
+        md = SF.report(self.OLD, secs, "Last run", ["alpha: guard: timed out"])
+        self.assertIn("## alpha\n\n- **added** A → Alpha one", md)
+        self.assertIn("## Failed\n\n- alpha: guard: timed out", md)
+
+    def test_a_category_with_nothing_left_to_say_leaves(self):
+        md = SF.report(self.OLD, {"beta": []}, "Last run: beta", [])
+        self.assertNotIn("## beta", md)
+        self.assertIn("## alpha", md)
+
+    def test_samename_apply_appends_to_the_log(self):
+        sn = load("samename_log", "scripts/bank/samename.py")
+        with tempfile.TemporaryDirectory() as td:
+            f = pathlib.Path(td) / "applied.md"
+            sn.append_applied(f, ["## a (2026-01-01)", "", "- merged X ← Y", ""])
+            sn.append_applied(f, ["## b (2026-01-02)", "", "- merged P ← Q", ""])
+            text = f.read_text()
+        self.assertTrue(text.startswith("# Same-answer fixes applied"))
+        self.assertIn("- merged X ← Y", text)
+        self.assertIn("- merged P ← Q", text)
+        self.assertLess(text.index("X ← Y"), text.index("P ← Q"))
+
+
 class ShortFormChecks(unittest.TestCase):
     """short-forms.py: a short form must name one answer only, or a guess would score the wrong one."""
     TEXT = """# Name an ODE solver
@@ -3248,6 +3381,9 @@ id: ode · domain: test · status: approved
 - Quokkas (auto)
 - Microsoft WebMatrix (auto)
 - Watara Bezier (auto)
+- Tomy Tutor (auto)
+- Mealy machine (auto)
+- 3Dlabs GLINT (auto)
 
 ## Bit Flip
 - Flip
@@ -3257,10 +3393,10 @@ id: ode · domain: test · status: approved
 - Zebras (suggested: race)
 """
 
-    def drop(self, alias: str, name: str, by: dict | None = None) -> str | None:
+    def drop(self, alias: str, name: str, by: dict | None = None, prompt: str = "Name an ODE solver") -> str | None:
         b = BE.Bank(pathlib.Path("ode.md"), self.TEXT)
         by = by or {MS.norm(alias): {name}}
-        return SF.mechanical(alias, name, b, "Name an ODE solver", by, {"graham", "cannon", "quick"})
+        return SF.mechanical(alias, name, b, prompt, by, {"graham", "cannon", "quick", "tutor", "mealy", "glint", "moler"})
 
     def test_another_answers_key_is_dropped(self):
         self.assertIn("another answer's key", self.drop("Rosenbrock", "Exponential Rosenbrock methods"))
@@ -3322,6 +3458,26 @@ id: ode · domain: test · status: approved
 
     def test_a_proper_noun_that_is_also_a_dictionary_word_goes_on(self):
         self.assertIsNone(self.drop("Graham", "Graham scan"))
+
+    def test_a_title_case_dictionary_word_ending_a_product_name_is_dropped(self):
+        # Owner, 2026-12-14: the guard had passed Tutor (Tomy Tutor), Trial (Twisted Trial), Stretch (IBM Stretch).
+        self.assertEqual(self.drop("Tutor", "Tomy Tutor"),
+                         "a dictionary word ending a product name (it reads as the plain word)")
+
+    def test_a_dictionary_word_leading_its_name_goes_on(self):
+        self.assertIsNone(self.drop("Mealy", "Mealy machine"))
+
+    def test_an_all_capitals_dictionary_word_ending_a_name_goes_on(self):
+        self.assertIsNone(self.drop("GLINT", "3Dlabs GLINT"))
+
+    def test_a_surname_in_a_people_category_goes_on(self):
+        text = "# Name a programming language designer\nid: d · domain: test · status: approved\n> Anyone.\n\n" \
+               "## Off-by-one\n- Cleve Moler (auto)\n\n## Bit Flip\n- Flip\n"
+        b = BE.Bank(pathlib.Path("d.md"), text)
+        self.assertIsNone(SF.mechanical("Moler", "Cleve Moler", b, "Name a programming language designer",
+                                        {"moler": {"Cleve Moler"}}, {"moler"}))
+        self.assertIsNotNone(SF.mechanical("Moler", "Cleve Moler", b, "Name a programming language",
+                                           {"moler": {"Cleve Moler"}}, {"moler"}))
 
     def test_a_dictionary_word_lowercase_in_the_name_is_dropped(self):
         self.assertEqual(self.drop("quick", "quick sort engine"), "a common English word")

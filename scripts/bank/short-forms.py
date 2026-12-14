@@ -15,7 +15,8 @@ Approved categories only. Phases:
      name, is a run of whole words of another answer's or Inbox line's names, compared through the game's normalize
      ("WebMatrix" is a part of "Web Matrix": it could mean that one too), was proposed for two answers, is under 3
      characters, is the prompt's noun or a generic tail, is a common English word written lowercase in the answer's
-     own name (a capitalised one, "Graham", is a proper noun there and goes to the guard), or when the matcher
+     own name (a capitalised one, "Graham", is a proper noun there and goes to the guard), is a Title Case dictionary
+     word that ends the answer's name ("Tutor" for Tomy Tutor; not in people categories, `PEOPLE_PROMPT`), or when the matcher
      already resolves it to any answer (another one: it would steal that guess; this one: nothing to add).
   3. guard (Sonnet, with evidence): per proposal, what the bare word is on English Wikipedia (an article, a redirect
      to which article, a disambiguation page, or nothing) against the answer's own linked article, whether it is a
@@ -38,6 +39,7 @@ import json
 import os
 import pathlib
 import re
+import time
 import subprocess
 import sys
 import tempfile
@@ -211,10 +213,31 @@ def mechanical(alias: str, name: str, bank: BE.Bank, prompt: str, proposed_by: d
     if (why := clash(alias, name, bank)):
         return why
     if len(toks) == 1 and toks[0] in common:
-        written = [t for n in bank_entry(bank, name).names for t in TOK.findall(n) if t.lower() == toks[0]]
+        names = bank_entry(bank, name).names
+        written = [t for n in names for t in TOK.findall(n) if t.lower() == toks[0]]
         if not written or all(t.islower() for t in written):
             return "a common English word"
+        if not PEOPLE_PROMPT.search(prompt) and ends_a_name(toks[0], names):
+            return "a dictionary word ending a product name (it reads as the plain word)"
     return None
+
+
+# Owner, 2026-12-14 ("(1) yes"): a Title Case dictionary word that ends a product name (Tomy Tutor, Twisted Trial,
+# IBM Stretch) is the plain word to a player, not the product, so it is dropped here instead of reaching the guard,
+# which had passed 54 such words. Eponyms lead their names (Mealy machine, Graham scan) and go on; in a people
+# category the last word is a surname (Cleve Moler), so those go on too. All-capitals (3Dlabs GLINT) and mixed case
+# (WebSphere sMash) are written as names and go on to the guard.
+PEOPLE_PROMPT = re.compile(r"\b(pioneers?|designers?|cryptographers?|hackers?|programmers?|developers?|founders?|"
+                           r"CEOs?|winners?|wom[ae]n|persons?|people)\b", re.I)
+
+
+def ends_a_name(word: str, names: list[str]) -> bool:
+    """The word, written Title Case, is the last word of some name of the answer that has two or more words."""
+    for n in names:
+        ws = TOK.findall(n)
+        if len(ws) >= 2 and ws[-1].lower() == word and ws[-1][0].isupper() and ws[-1][1:].islower():
+            return True
+    return False
 
 
 def near(x: str, y: str, k: int = 2) -> bool:
@@ -251,6 +274,51 @@ def sibling_probes(bank: BE.Bank, aliases: dict[str, str]) -> dict[str, set[str]
                     if any(near(k, a) or k.startswith(a) or k.endswith(a) for a in keys):
                         out.setdefault(g, set()).add(e.name)
     return out
+
+
+KINDS = (("- **added** ", "applied"), ("- proposed ", "proposed (confirmed)"), ("- guard: no, ", "guard rejected"),
+         ("- dropped ", "dropped"))
+
+
+def run_sections(ids, failed, applied, proposed, rejected, drops) -> dict[str, list[str]]:
+    """This run's report lines per category. A failed category ("<id>: <stage>: <error>" in `failed`) has none, so
+    report() keeps its old section: a failure must not erase what an earlier run added (review, 2026-12-14)."""
+    failed_ids = {x.split(": ", 1)[0] for x in failed}
+    return {c: [f"- **added** {a} → {n}" for n, a in applied.get(c, [])] + [f"- proposed {x}" for x in proposed.get(c, [])]
+            + [f"- guard: no, {x}" for x in rejected.get(c, [])] + [f"- dropped {x}" for x in drops.get(c, [])]
+            for c in ids if c not in failed_ids}
+
+
+def report(old: str, sections: dict[str, list[str]], run_line: str, failed: list[str]) -> str:
+    """The report, one `## <id>` section per category ever run: this run's categories replace their old sections
+    (one with nothing to say leaves), every other category keeps its own, the table and totals are counted from the
+    sections, and the old file's `> ` notes stay. Before 2026-12-14 a run rewrote the file, so a one-category rerun
+    erased 2,555 lines of the full run's report."""
+    notes, old_secs, cur = [], {}, None
+    for line in old.splitlines():
+        if line.startswith("> "):
+            notes.append(line)
+        elif line.startswith("## "):
+            cur = line[3:].strip()
+            cur = None if cur == "Failed" else cur
+            if cur:
+                old_secs[cur] = []
+        elif cur and line.startswith("- "):
+            old_secs[cur].append(line)
+    secs = {c: v for c, v in old_secs.items() if c not in sections}
+    secs.update({c: v for c, v in sections.items() if v})
+    count = {c: [sum(x.startswith(p) for x in v) for p, _ in KINDS] for c, v in secs.items()}
+    tot = [sum(n[i] for n in count.values()) for i in range(len(KINDS))]
+    md = ["# Short forms (scripts/bank/short-forms.py)", ""] + (notes + [""] if notes else [])
+    md += [f"All categories: {tot[0]} applied to (auto) lines, {tot[1]} proposed for confirmed lines (add by hand if "
+           f"right), {tot[2]} rejected by the Sonnet guard, {tot[3]} dropped by the checks.", "", run_line, ""]
+    if failed:
+        md += ["## Failed", "", *[f"- {x}" for x in failed], ""]
+    md += ["| category | " + " | ".join(k for _, k in KINDS) + " |", "|---|---|---|---|---|"]
+    md += [f"| {c} | " + " | ".join(map(str, count[c])) + " |" for c in sorted(secs)]
+    for c in sorted(secs):
+        md += ["", f"## {c}", "", *secs[c]]
+    return "\n".join(md) + "\n"
 
 
 def bank_entry(bank: BE.Bank, name: str):
@@ -491,27 +559,14 @@ def main() -> None:
             raise SystemExit("applied aliases capture other answers' own words (the aliases are written; drop them "
                              "with bankedit.drop_aliases):\n" + "\n".join(stolen))
 
-    n_app = sum(map(len, applied.values()))
-    md = ["# Short forms (scripts/bank/short-forms.py)", "",
-          f"{n_app} applied to (auto) lines, {sum(map(len, proposed.values()))} proposed for confirmed lines (add by "
-          f"hand if right), {sum(map(len, rejected.values()))} rejected by the Sonnet guard, "
-          f"{sum(map(len, drops.values()))} dropped by the checks. Calls: {CALLS}."
-          + (" Dry run: nothing written." if dry else ""), ""]
-    if failed:
-        md += ["## Failed", "", *[f"- {x}" for x in failed], ""]
-    md += ["| category | applied | proposed (confirmed) | guard rejected | dropped |", "|---|---|---|---|---|"]
-    md += [f"| {c} | {len(applied.get(c, []))} | {len(proposed.get(c, []))} | {len(rejected.get(c, []))} | "
-           f"{len(drops.get(c, []))} |" for c in ids if applied.get(c) or proposed.get(c) or rejected.get(c) or drops.get(c)]
-    for c in ids:
-        if not (applied.get(c) or proposed.get(c) or rejected.get(c) or drops.get(c)):
-            continue
-        md += ["", f"## {c}", ""]
-        md += [f"- **added** {a} → {n}" for n, a in applied.get(c, [])]
-        md += [f"- proposed {x}" for x in proposed.get(c, [])]
-        md += [f"- guard: no, {x}" for x in rejected.get(c, [])]
-        md += [f"- dropped {x}" for x in drops.get(c, [])]
-    REPORT.write_text("\n".join(md) + "\n")
-    print(md[2])
+    sections = run_sections(ids, failed, applied, proposed, rejected, drops)
+    run_line = (f"Last run ({time.strftime('%Y-%m-%d')}, {len(ids)} categories): {sum(map(len, applied.values()))} applied "
+                f"to (auto) lines, {sum(map(len, proposed.values()))} proposed for confirmed lines, "
+                f"{sum(map(len, rejected.values()))} rejected by the guard, {sum(map(len, drops.values()))} dropped by "
+                f"the checks. Calls: {CALLS}." + (" Dry run: nothing written." if dry else ""))
+    md = report(REPORT.read_text() if REPORT.exists() else "", sections, run_line, failed)
+    REPORT.write_text(md)
+    print(run_line)
     if failed:
         raise SystemExit(f"{len(failed)} categories failed: {failed}")
 
