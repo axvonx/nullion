@@ -258,24 +258,26 @@ def triage(cid: str, dry: bool) -> str:
     log = json.loads(log_f.read_text()) if log_f.exists() else {}
     waiting = {r["i"]: t for r in ask if (t := proposed_to(log.get(r["names"][0], []))) in confirmed}
     ask = [r for r in ask if r["i"] not in waiting]
-    # A line both judges were unsure of is not asked again until it has new evidence (more "found" records): a sweep
-    # drains its categories after every run (misses.drain), and paying Opus each time for the same doubt buys nothing.
+    # A line both judges saw and that stayed in the Inbox (Opus unsure, an Opus alias with no tiered target, an Opus
+    # accept the guard flagged, a clash) is not asked again until it has new evidence (more "found" records): sweeps
+    # drain their categories after every run (misses.drain), and paying Opus each time for the same answer buys nothing.
     settled = {r["i"]: h[-1] for r in ask if (h := log.get(r["names"][0])) and h[-1].get("judge") == "opus"
-               and h[-1]["verdict"] == "unsure" and h[-1].get("found_n") == len(r["found"])}
+               and h[-1]["outcome"].startswith("left") and h[-1].get("found_n") == len(r["found"])}
     ask = [r for r in ask if r["i"] not in settled]
-    verdicts: dict[int, dict] = {i: {"v": "unsure", "why": h["why"], "first": h["first_why"], "judge": "opus"}
-                                 for i, h in settled.items()}
+    verdicts: dict[int, dict] = {i: {"v": h["verdict"], "why": h["why"], "first": h["first_why"], "judge": "opus",
+                                     **({"of": h["of"]} if "of" in h else {})} for i, h in settled.items()}
     for k in range(0, len(ask), CHUNK):
         verdicts |= judge(run, b, ask[k:k + CHUNK])
     doubt = [r for r in ask if verdicts[r["i"]]["v"] == "unsure"]
     for k in range(0, len(doubt), ESCALATE_CHUNK):
         verdicts |= escalate(run, b, doubt[k:k + ESCALATE_CHUNK], verdicts)
-    decided = sum(verdicts[r["i"]]["v"] != "unsure" for r in doubt)
+    answered = sum(verdicts[r["i"]]["v"] != "unsure" for r in doubt)  # accept, alias or reject: not all of them move
     by = {v: [r for r in ask if verdicts[r["i"]]["v"] == v] for v in ("accept", "alias", "reject", "unsure")}
     outcome: dict[int, str] = {r["i"]: "left: unsure" for r in by["unsure"]}
     outcome |= {r["i"]: "left: a title for the owner to name (not asked)" for r in owner_names}
     outcome |= {i: proposal(t) + "; not asked again" for i, t in waiting.items()}
-    outcome |= {i: "left: unsure (both judges; not asked again until it has new evidence)" for i in settled}
+    outcome |= {i: f"left: both judges saw it ({h['verdict']}); not asked again until it has new evidence"
+                for i, h in settled.items()}
 
     # An alias needs a tiered answer to attach to: the line that holds that name (else the owner decides).
     # A confirmed line takes aliases from the owner only (owner, 2026-12-14: scripts propose, the owner applies): the
@@ -346,13 +348,14 @@ def triage(cid: str, dry: bool) -> str:
         n_prop = len(proposed) + len(waiting)
         return (f"{cid}: {len(rows)} Inbox -> accept {len(acc)}, alias {len(by['alias'])}, reject {len(by['reject'])}, "
                 f"unsure {len(by['unsure']) - len(proposed)}, proposed aliases {n_prop}, "
-                f"owner-named {len(owner_names)}, second judge decided {decided} of {len(doubt)} (dry run); {note}")
+                f"owner-named {len(owner_names)}, settled {len(settled)}, Opus answered {answered} of {len(doubt)} unsure "
+                f"(dry run); {note}")
 
     if by["reject"]:  # kept before the bank edit removes them: a failure in between loses nothing
         REJECTED.mkdir(parents=True, exist_ok=True)
         rf = REJECTED / f"{cid}.md"
         head = rf.read_text() if rf.exists() else (f"# Rejected from the {cid} Inbox\n\nLines inbox-triage.py judged not answers "
-                                                  f"(Sonnet). Move one back to the bank's Inbox to rescue it.\n")
+                                                  f"(Sonnet, then Opus on what Sonnet was unsure of). Move one back to the bank's Inbox to rescue it.\n")
         stamp = f"{datetime.now(timezone.utc):%Y-%m-%d}"
         fresh = [r for r in by["reject"] if f"{r['line']} — " not in head]  # a rerun after a failed edit: not twice
         if fresh:
@@ -408,7 +411,7 @@ def triage(cid: str, dry: bool) -> str:
         pf = REPO / "design" / "aliases" / "inbox-triage-proposals.md"
         head = pf.read_text().rstrip("\n") + "\n" if pf.exists() else (
             "# Aliases inbox-triage proposes for confirmed lines\n\nScripts propose, the owner applies (2026-12-14). Each "
-            "line is an Inbox line Sonnet judged another name of a confirmed answer; it stays in the Inbox until you "
+            "line is an Inbox line a judge (Sonnet, or Opus after it) judged another name of a confirmed answer; it stays in the Inbox until you "
             "add it as an alias (or reject it).\n")
         pf.parent.mkdir(parents=True, exist_ok=True)
         pf.write_text(head + f"\n## {cid} ({datetime.now(timezone.utc):%Y-%m-%d})\n\n" + "\n".join(f"- {x}" for x in proposed) + "\n")
@@ -422,8 +425,8 @@ def triage(cid: str, dry: bool) -> str:
     acc_names = [r["names"][0] for r in acc if r not in clashed and r not in unkeyable]
     by["unsure"] += [r for r in rows if r["i"] in waiting or r["i"] in settled]
     n_prop = sum(o.startswith(PROPOSED) for o in outcome.values())
-    entry = (f"### {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} (Sonnet; its {len(doubt)} unsure to Opus, which decided "
-             f"{decided}; {note or 'nothing accepted'})\n\n"
+    entry = (f"### {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} (Sonnet; its {len(doubt)} unsure to Opus, which answered "
+             f"{answered}; {note or 'nothing accepted'})\n\n"
              f"- Accepted into their suggested tiers as (auto), no source names them ({len(acc_names)}): {', '.join(acc_names) or 'none'}.\n"
              f"- Folded into an existing answer as an alias ({len(aliased)}): {', '.join(aliased) or 'none'}.\n"
              f"- Proposed as aliases of confirmed lines, left in the Inbox for you to apply ({len(proposed)}): "
@@ -451,7 +454,7 @@ def triage(cid: str, dry: bool) -> str:
                               f"bank/links and bank/search lack the accepted answers: rerun python3 -I scripts/bank/"
                               f"inbox-triage.py {cid} --names-only ({type(e).__name__}: {e})") from e
     return (f"{cid}: {len(rows)} Inbox -> accepted {len(acc_names)}, aliased {len(aliased)}, rejected {len(by['reject'])}, "
-            f"left {len(by['unsure']) + len(owner_names) + len(clashed) + len(unkeyable)} (Opus decided {decided} of "
+            f"left {len(by['unsure']) + len(owner_names) + len(clashed) + len(unkeyable)} (Opus answered {answered} of "
             f"{len(doubt)} unsure); {note or 'nothing accepted'}")
 
 

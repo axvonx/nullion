@@ -34,13 +34,14 @@ def one(writer: str, cid: str) -> dict:
     log = P.REPO / "scripts" / "bank" / "runs" / cid / "logs" / "gap-sweep.log"
     log.parent.mkdir(parents=True, exist_ok=True)
     via = f"gap-sweep.py ({writer}'s calibration probe)"
-    report, added, aliased, _ = misses.triage(cid, b["prompt"], [(g, 1) for g in r["head_missing"]], False, log,
+    t = misses.triage(cid, b["prompt"], [(g, 1) for g in r["head_missing"]], False, log,
                                            P.scope_text(cid) or "",
                                            evidence={g: [PV.record(PV.MEMORY, via)] for g in r["head_missing"]})
+    report, added, aliased, _ = t
     if added:
         P.BE.reindex()
     return {"cid": cid, "prompt": b["prompt"], "share": r["share"], "head": len(r["head"]), "added": added,
-            "aliased": aliased, "report": report}
+            "aliased": aliased, "report": report, "regained": t.regained}
 
 
 def misses_mod():
@@ -48,7 +49,7 @@ def misses_mod():
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)
     ap.add_argument("--model", required=True)
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--no-drain", action="store_true", help="skip inbox-triage on the banks that got lines")
@@ -79,7 +80,7 @@ def main() -> None:
     out = P.REPO / "design" / "recall" / f"gaps-{writer.replace('/', '_')}.md"
     out.write_text("\n".join(lines) + "\n")
     print(f"{out.relative_to(P.REPO)}: {sum(r['added'] for r in res)} added")
-    drained = misses_mod().drain([r["cid"] for r in res if r["added"]])
+    drained = misses_mod().drain([r["cid"] for r in res if r["added"] or r["regained"]], a.no_drain)
     msgs = ([f"{len(failed)} banks failed ({', '.join(failed)}): rerun with their ids"] if failed else []) + drained
     if msgs:
         raise SystemExit("\n".join(msgs))
