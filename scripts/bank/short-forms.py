@@ -8,15 +8,16 @@ Usage: python3 -I scripts/bank/short-forms.py <id>... | --all  [--dry-run] [--jo
 Approved categories only. Phases:
   0. reach: every word of every multi-word answer's names goes through the game's own matcher
      (src/data/align-match.test.ts). An answer one of its own words already reaches (the generic tails, "method",
-     the prompt's noun) or that has a one-word alias is not asked about.
+     the prompt's noun) or that has a one-word alias that is already a short form (a word of its name, an acronym) is
+     not asked about (`multiword`).
   1. propose (Haiku, 150 answers a call): for each answer, the short form players really type for exactly it, if any.
   2. mechanical checks, then the matcher again: a proposal is dropped when it is already a key of the answer or a
      plural of one, another answer's or an Inbox line's key or a plural or singular of one, holds another answer's
      name, is a run of whole words of another answer's or Inbox line's names, compared through the game's normalize
      ("WebMatrix" is a part of "Web Matrix": it could mean that one too), was proposed for two answers, is under 3
      characters, is the prompt's noun or a generic tail, is a common English word written lowercase in the answer's
-     own name (a capitalised one, "Graham", is a proper noun there and goes to the guard), is a Title Case dictionary
-     word that ends the answer's name ("Tutor" for Tomy Tutor; not in people categories, `PEOPLE_PROMPT`), or when the matcher
+     own name (a capitalised one, "Graham", is a proper noun there and goes to the guard; so does one that ends a
+     product name, "Tutor" for Tomy Tutor: a mechanical drop there also took Switch and Impala, owner 2026-12-14), or when the matcher
      already resolves it to any answer (another one: it would steal that guess; this one: nothing to add).
   3. guard (Sonnet, with evidence): per proposal, what the bare word is on English Wikipedia (an article, a redirect
      to which article, a disambiguation page, or nothing) against the answer's own linked article, whether it is a
@@ -101,9 +102,14 @@ def match(probes: dict[str, list[str]]) -> dict[str, dict[str, str]]:
 
 
 def multiword(b: BE.Bank) -> list:
-    """Tiered entries whose name has two or more words and no alias of one word."""
+    """Tiered entries whose name has two or more words and no one-word alias that is already a short form: one of the
+    name's own words (Fusion for Fusion 360) or an acronym (LVQ). Before 2026-12-14 any one-word alias excluded the
+    answer, so a code identifier (Newmark-beta's OrdinaryDiffEqNewmark) kept "Newmark" from ever being asked."""
+    def short_form(a: str, name: str) -> bool:
+        return misses.norm(a) in {misses.norm(w) for w in TOK.findall(name)} or (a.upper() == a and len(a) <= 8 and any(c.isalpha() for c in a))
     return [(s, e) for s, e in b.tiered()
-            if len(TOK.findall(e.name)) >= 2 and not any(len(TOK.findall(a)) == 1 for a in e.names[1:])]
+            if len(TOK.findall(e.name)) >= 2
+            and not any(len(TOK.findall(a)) == 1 and short_form(a, e.name) for a in e.names[1:])]
 
 
 def unreached(ids: list[str]) -> dict[str, list[str]]:
@@ -213,31 +219,10 @@ def mechanical(alias: str, name: str, bank: BE.Bank, prompt: str, proposed_by: d
     if (why := clash(alias, name, bank)):
         return why
     if len(toks) == 1 and toks[0] in common:
-        names = bank_entry(bank, name).names
-        written = [t for n in names for t in TOK.findall(n) if t.lower() == toks[0]]
+        written = [t for n in bank_entry(bank, name).names for t in TOK.findall(n) if t.lower() == toks[0]]
         if not written or all(t.islower() for t in written):
             return "a common English word"
-        if not PEOPLE_PROMPT.search(prompt) and ends_a_name(toks[0], names):
-            return "a dictionary word ending a product name (it reads as the plain word)"
     return None
-
-
-# Owner, 2026-12-14 ("(1) yes"): a Title Case dictionary word that ends a product name (Tomy Tutor, Twisted Trial,
-# IBM Stretch) is the plain word to a player, not the product, so it is dropped here instead of reaching the guard,
-# which had passed 54 such words. Eponyms lead their names (Mealy machine, Graham scan) and go on; in a people
-# category the last word is a surname (Cleve Moler), so those go on too. All-capitals (3Dlabs GLINT) and mixed case
-# (WebSphere sMash) are written as names and go on to the guard.
-PEOPLE_PROMPT = re.compile(r"\b(pioneers?|designers?|cryptographers?|hackers?|programmers?|developers?|founders?|"
-                           r"CEOs?|winners?|wom[ae]n|persons?|people)\b", re.I)
-
-
-def ends_a_name(word: str, names: list[str]) -> bool:
-    """The word, written Title Case, is the last word of some name of the answer that has two or more words."""
-    for n in names:
-        ws = TOK.findall(n)
-        if len(ws) >= 2 and ws[-1].lower() == word and ws[-1][0].isupper() and ws[-1][1:].islower():
-            return True
-    return False
 
 
 def near(x: str, y: str, k: int = 2) -> bool:
