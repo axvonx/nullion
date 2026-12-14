@@ -807,6 +807,11 @@ class BankEdit(unittest.TestCase):
             self.assertEqual(json.loads((run / "tag-judge.json").read_text()),
                              {"echo-ish\techo": {"verdict": "namesake", "answer": "echo-ish"}, "Swift\tswift": {"verdict": "own", "answer": "Swift"}})
 
+    def test_every_not_this_list_follows_renames(self):
+        # 2026-12-14: not-this-phrase.json was left out, so a rename stranded its denied phrases under the old name.
+        lists = sorted(f.name for f in (ROOT / "scripts" / "bank").glob("not-this-*.json"))
+        self.assertEqual(lists, sorted(f.name for f in BE.DENY_LISTS))
+
     def test_a_confirmed_line_changes_case_only_when_the_owner_ticked_it(self):
         # 2026-12-04, the casing pass: a confirmed line had no way through the gate at all, so the one the owner
         # ticked would have been a hand edit that left its link and query under the old name.

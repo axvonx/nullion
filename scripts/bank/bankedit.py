@@ -44,7 +44,9 @@ MEASURE = HERE / "measure"
 _held = threading.local()
 # What else is stored under an answer's exact name (2026-12-04: a rename used to orphan all of it, silently: a
 # namesake's article or tag counted again, a recency lift was lost, and every measurement was paid for again).
-DENY_LISTS = (HERE / "not-this-article.json", HERE / "not-this-tag.json")  # category -> answer -> titles or tags
+# category -> answer -> titles, tags or phrases. not-this-phrase.json joined 2026-12-14: top-level-domain's re-dot
+# left 7 answers' denied phrases under their old names, because renames never carried this list.
+DENY_LISTS = (HERE / "not-this-article.json", HERE / "not-this-tag.json", HERE / "not-this-phrase.json")
 RUN_BY_NAME = ("evidence-queries.json", "familiarity-jev.json", "familiarity-haiku.json", "link-judge.json")  # answer -> ...
 # inbox-triage.py's per-line history (2026-12-14): line -> [records], newest last. Tier and Inbox renames both carry it,
 # and where the new name already has a history the two are joined (a measurement is replaced; a history is not).
