@@ -570,7 +570,9 @@ def scope_examples(text: str) -> dict[str, list[str]]:
     for line in (m.group(1).splitlines() if m else []):
         if line.startswith("- ") and ":" in line:
             kind, _, ex = line[2:].partition(":")
-            names = [re.sub(r"\s*\(.*?\)", "", x).strip(" .") for x in re.split(r",|;", ex)]
+            # a leading dot starts names such as .com and .NET (their Wikipedia titles too): keep it
+            names = [re.sub(r"^\.+(?![.\w])", "", re.sub(r"\s*\(.*?\)", "", x).strip().rstrip(" .")).strip()
+                     for x in re.split(r",|;", ex)]
             out[kind.strip()] = [n for n in names if 1 < len(n) < 60]
     return out
 

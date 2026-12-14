@@ -100,6 +100,14 @@ def strip_legend(t: str) -> str:
     return t[i:j]
 
 
+def strip_dots(t: str) -> str:
+    """Spaces and trailing dots off the edges, and a leading dot only when no letter or digit follows it: a dot that
+    starts a name (.com, .NET, .io) is part of it. Before 2026-12-14 every leading dot went, so the IANA root zone list
+    put 714 of top-level-domain's answers in as "com", "io" beside 574 written ".aarp"."""
+    t = t.strip().rstrip(" .")
+    return re.sub(r"^\.+(?![.\w])", "", t).strip()
+
+
 def furniture(t: str, numeric: bool = False) -> tuple[str | None, str | None]:
     """(the item as a candidate answer, None) or (None, why it is page furniture): navigation words, citations,
     numbered headings, language links (no Latin letters); a man page's "(2)" section suffix is dropped. In a `numeric`
@@ -108,7 +116,7 @@ def furniture(t: str, numeric: bool = False) -> tuple[str | None, str | None]:
     a non-numeric category's bare numbers (row numbers, years) are dropped by the no-letters rule."""
     t = strip_legend(t)
     t = re.sub(r"\(\d[a-z]?\)$", "", t).strip()
-    t = re.split(r"\s+[–—-]\s+|\s*\(|,\s|:\s|;\s", t)[0].strip(" .")  # "ext3 – A journaled ext2" -> "ext3"
+    t = strip_dots(re.split(r"\s+[–—-]\s+|\s*\(|,\s|:\s|;\s", t)[0])  # "ext3 – A journaled ext2" -> "ext3"
     if t.lower().strip("()") in NAV:
         return None, "navigation word"
     if t.startswith("["):

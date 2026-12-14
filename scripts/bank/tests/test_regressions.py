@@ -1168,9 +1168,11 @@ class ExampleCategories(unittest.TestCase):
 
     def test_scope_examples_and_bucket_filter(self):
         P = load("pipeline", "scripts/bank/pipeline.py")
-        spec = "## Sub-kinds\n- Notation software: MuseScore, Finale (MakeMusic), Sibelius\n- Trackers: ProTracker; Renoise\n\n## In\n"
+        spec = ("## Sub-kinds\n- Notation software: MuseScore, Finale (MakeMusic), Sibelius\n- Trackers: ProTracker; Renoise\n"
+                "- Generic: .com, .org (legacy), arpa.\n\n## In\n")
         self.assertEqual(P.scope_examples(spec), {"Notation software": ["MuseScore", "Finale", "Sibelius"],
-                                                  "Trackers": ["ProTracker", "Renoise"]})
+                                                  "Trackers": ["ProTracker", "Renoise"],
+                                                  "Generic": [".com", ".org", "arpa"]})  # 2026-12-14: a leading dot stays
         for bucket in ["Software using the GNU General Public License", "Cross-platform software", "2016 software",
                        "Products introduced in 1995", "American inventions"]:
             self.assertTrue(P.EXAMPLE_BUCKETS.search(bucket), bucket)
@@ -2140,6 +2142,15 @@ class SourceFindingWholeLists(unittest.TestCase):
         self.assertEqual(DA.clean_item("⊕SAC^0"), "⊕SAC^0")  # a math symbol is part of the name
         self.assertEqual(DA.clean_item("%SystemRoot%"), "%SystemRoot%")
         self.assertEqual(DA.furniture("🎉")[1], "no Latin letter")
+
+    def test_page_reader_keeps_a_leading_dot_that_starts_a_name(self):
+        """2026-12-14: the reader stripped every leading dot, so the IANA root zone list put 714 of
+        top-level-domain's answers in as "com", "io" beside 574 written ".aarp"."""
+        self.assertEqual(DA.clean_item(".com"), ".com")
+        self.assertEqual(DA.clean_item(".NET Framework – a software framework"), ".NET Framework")
+        self.assertEqual(DA.clean_item("ext3."), "ext3")       # a trailing dot is still punctuation
+        self.assertEqual(DA.clean_item(". Lynx"), "Lynx")      # a dot before a space starts nothing
+        self.assertEqual(DA.clean_item("...Lynx"), "...Lynx")  # dots directly before the name are written as its own
 
 def ev_store(sb) -> dict:
     f = sb.root / "measure" / sb.cid / BE.EVIDENCE
