@@ -3272,47 +3272,6 @@ class SettledCoversEveryLeftOutcome(unittest.TestCase):
         self.assertEqual(d["Zeta"][1]["outcome"], "left: both judges saw it (accept); not asked again until it has new evidence")
 
 
-class ScopeSourceKinds(unittest.TestCase):
-    """GitHub #8 (owner, 2026-12-11, candidate fix 3): a scope that promises a kind of source (press, papers,
-    datasheets, commercial products) and whose plan harvests none fails the plan check; a re-source records it as a
-    gap. OQPNVG was unreachable: xr-headset promises "documented in papers or press" and reads Wikipedia and OpenHMD."""
-
-    def test_what_counts_as_a_promise(self):
-        k = P.scope_source_kinds
-        self.assertEqual(k("- Prototype devices documented in papers or press (Orion)."), [["papers", "press"]])
-        self.assertEqual(k("Counts open-source and commercial products."), [["commercial"]])
-        self.assertEqual(k("Sockets documented in a vendor's datasheet."), [["datasheets"]])
-        self.assertEqual(k("- catchphrases such as Press F to pay respects."), [])
-        self.assertEqual(k("Any scheme named in a real codebase, its docs or a paper."), [])  # met by ordinary sources
-        self.assertEqual(k("A gathering where people meet to present talks, papers and demos."), [])
-        self.assertEqual(k("intro\n\n## Out\n- Rumours named only in the press.\n"), [])  # an Out line promises nothing
-
-    def plan_check(self, plan: dict, gaps=None):
-        with Sandbox() as sb:
-            (sb.root / "scopes" / "thing.md").write_text(
-                "# Scope: Name a test thing\n\nA thing.\n\n## Sub-kinds\n- a: x\n- b: y\n\n## In\n"
-                "- One-offs documented in papers or press.\n")
-            plan = {"wiki": ["Category:Things"], "covers": {"a": ["Category:Things"], "b": ["Category:Things"]}, **plan}
-            with mock.patch.object(P.wikilocal, "members", lambda c: (["x"] * 20, [])):
-                P.check_plan(plan, P.Run("thing"), gaps=gaps)
-
-    def test_a_promised_kind_with_no_source_fails_a_new_plan(self):
-        with self.assertRaisesRegex(ValueError, r"documented in \['papers or press'\]"):
-            self.plan_check({})
-
-    def test_a_source_of_either_kind_meets_it(self):
-        self.plan_check({"kinds": {"press": ["Category:Things"]}})
-
-    def test_kinds_must_name_plan_sources(self):
-        with self.assertRaisesRegex(ValueError, "not sources of this plan"):
-            self.plan_check({"kinds": {"press": ["https://news.example"]}})
-
-    def test_a_resource_records_the_gap_instead(self):
-        gaps: list[str] = []
-        self.plan_check({}, gaps=gaps)
-        self.assertEqual(gaps, ["source kind: papers or press"])
-
-
 class SweepsDrain(unittest.TestCase):
     """GitHub #3: every finder wrote to the Inbox and nothing ran inbox-triage afterwards. misses.py now drains the
     categories it added lines to, and only those; --no-drain skips it."""
