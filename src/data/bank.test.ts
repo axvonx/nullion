@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { buildAnswerSet } from '../core/answers';
-import { deepAnswersNamed, safeHint } from './hint';
+import { HINT_TIERS, deepAnswersNamed, safeHint } from './hint';
+import { normalize } from '../core/match';
 import HINTS_JSON_RAW from '../../bank/hints.json';
-import { BANK_INDEX, BANK_QUESTIONS, bankHintFor, bankSubtitleFor, hintIds, subtitleIds, loadBankCategory, loadBankTerms, loadSources, parseSources } from './bank';
+import { BANK_INDEX, BANK_QUESTIONS, bankChipsFor, bankHintFor, bankSubtitleFor, chipIds, hintIds, subtitleIds, loadBankCategory, loadBankTerms, loadSources, parseSources } from './bank';
 import { formatBankFile, parseBankFile, type BankCategory } from './bank-format';
 
 const HINTS_JSON = HINTS_JSON_RAW as Record<string, string | null>;
@@ -194,6 +195,33 @@ describe('answer sources (bank/sources, scripts/bank/source-names.py) and hint o
     }
     expect(leaks).toEqual([]);
     expect(bankSubtitleFor('no-such-category')).toBeUndefined();
+  });
+  // scripts/bank/chips.py holds the same rule (answer_errors): every 1-4 word phrase of a chip is looked up.
+  it('bank/chips.json names only approved categories; no ✓ chip names a deep answer, no ✗ chip rules out an accepted one', async () => {
+    const approved = new Set(BANK_QUESTIONS.map((q) => q.id));
+    const bad: string[] = [];
+    for (const id of chipIds()) {
+      expect(approved.has(id), `bank/chips.json: ${id} is not an approved category`).toBe(true);
+      const c = await loadBankCategory(id);
+      const byKey = new Map<string, (typeof c.entries)[number]>();
+      for (const e of c.entries) for (const n of [e.name, ...e.aliases]) if (!byKey.has(normalize(n))) byKey.set(normalize(n), e);
+      const chips = bankChipsFor(id)!;
+      for (const [side, list] of [['in', chips.in], ['out', chips.out]] as const) {
+        for (const t of list) {
+          const w = t.split(/\s+/);
+          for (let i = 0; i < w.length; i++) {
+            for (let j = i + 1; j <= Math.min(w.length, i + 4); j++) {
+              const e = byKey.get(normalize(w.slice(i, j).join(' ')));
+              if (!e) continue;
+              if (side === 'out') bad.push(`${id}: ✗ ${t} rules out ${e.name} (${e.tier})`);
+              else if (!HINT_TIERS.has(e.tier)) bad.push(`${id}: ✓ ${t} names ${e.name} (${e.tier})`);
+            }
+          }
+        }
+      }
+    }
+    expect(bad).toEqual([]);
+    expect(bankChipsFor('no-such-category')).toBeUndefined();
   });
   // Owner, 2026-12-06: "Name an emulator" hinted UAE, a Heisenbug; 22 of 222 hints named a deeper answer.
   it('no hint gives away an answer deeper than Null pointer (Accepts examples or a hints.json override)', async () => {

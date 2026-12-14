@@ -1,12 +1,61 @@
-/* The prompt's book (src/ui/prompt-info.ts): a small open book left of the prompt, and the area it opens between the
-   prompt and the entry box (hint, answer sources). The console is bottom-anchored, so the area grows it upward and
-   the entry box stays put; the open/close is a short height ease (none under reduced motion, .still). */
+/* The prompt's scope (src/ui/prompt-info.ts): the row under the prompt (chips or subtitle, then the sources badge) and
+   the book left of it, whose area between the prompt and the entry box holds the full scope sentence. The console is
+   bottom-anchored, so the area grows it upward and the entry box stays put; the open/close is a short height ease
+   (none under reduced motion, .still). */
 
 .prompt-head { display: flex; align-items: flex-start; gap: 8px; }
 .prompt-head .prompt-text { flex: 1 1 auto; min-width: 0; }
-/* The prompt's subtitle (bank/subtitles.json): its scope in one line, dimmer and smaller than the prompt. */
-.prompt-sub { margin: 2px 0 0; color: var(--form-dim, var(--dim)); font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
-.prompt-sub[hidden] { display: none; }
+
+/* Contrast (owner, 2026-12-14): --dim on the two light forms read 2.31:1 (gui grey) and 3.74:1 (bios blue). Set on
+   the prompt's own parts, not the console, so the form's other dim text is untouched: 5.93:1 and 5.74:1. */
+.console:not(.has-result)[data-form='gui'] :is(.prompt-scope, .prompt-info) { --form-dim: #4a4656; }
+.console:not(.has-result)[data-form='bios'] :is(.prompt-scope, .prompt-info) { --form-dim: #aaaaaa; }
+
+.prompt-scope { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 4px; }
+.prompt-scope[hidden] { display: none; }
+/* The prompt's subtitle (bank/subtitles.json): shown only for a category without chips yet. */
+.prompt-sub { flex: 1 1 16em; min-width: 0; margin: 0; color: var(--form-dim, var(--dim)); font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
+.prompt-sub[hidden], .prompt-chips[hidden], .src-badge[hidden] { display: none; }
+
+/* Chips (bank/chips.json): ✓ what counts, ✗ what doesn't. One raised key each, in the form's own colours. */
+.prompt-chips { display: flex; flex-wrap: wrap; gap: 4px 6px; min-width: 0; }
+.scope-chip {
+  display: inline-flex; align-items: center; gap: 5px; min-width: 0;
+  padding: 2px 6px 1px; font-size: 17px; line-height: 1.1; color: var(--ink);
+  background: rgba(255, 255, 255, 0.06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+.scope-chip-text { overflow-wrap: anywhere; }
+.scope-chip-in .px-icon { color: var(--ok); }
+.scope-chip-out .px-icon { color: var(--fault); }
+.console:not(.has-result)[data-form='gui'] .scope-chip { color: #16141c; background: #e8e5dd; box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #9a968e; }
+.console:not(.has-result)[data-form='gui'] .scope-chip-in .px-icon { color: #0b6e35; }
+.console:not(.has-result)[data-form='gui'] .scope-chip-out .px-icon { color: #b0102e; }
+.console:not(.has-result)[data-form='bios'] .scope-chip { color: #ffffff; background: #000077; box-shadow: inset 0 0 0 1px #aaaaaa; }
+
+/* The sources badge: globe and the top source (+N). On the end card's answer sheet it lists every source. */
+.src-badge { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0 5px; margin-left: auto; color: var(--form-dim, var(--dim)); font-size: 16px; line-height: 1.25; }
+.src-badge > .px-icon { align-self: center; }
+.src-more { font-family: var(--display); font-size: 9px; letter-spacing: 0.06em; }
+.sheet-sources.src-badge { display: flex; margin: 2px 0 6px; font-size: 15px; color: var(--dim); }
+
+/* Pixel icons (pixelIcon): currentColor, so every form recolours them. */
+.px-icon { flex: 0 0 auto; image-rendering: pixelated; }
+.px-icon rect { fill: currentColor; }
+.px-icon rect.faint { opacity: 0.35; }
+
+/* The entry box's Enter keycap: shown inside the box's right edge while it is empty; not on phones (their key says Send). */
+.enter-key {
+  display: none; align-self: center; margin-left: -34px; margin-right: 8px; position: relative; z-index: 1; pointer-events: none;
+  font-family: var(--display); font-size: 9px; line-height: 1; padding: 3px 4px 2px; color: var(--form-dim, var(--dim));
+  border: 1px solid currentColor; box-shadow: 0 2px 0 currentColor;
+}
+.console:not(.has-result):not(.reading) .prompt-line input:placeholder-shown + .enter-key { display: inline-block; }
+.console:not(.has-result)[data-form='gui'] .enter-key { color: #4a4656; background: #f4f2ec; }
+@media (max-width: 520px) { .console .prompt-line input + .enter-key { display: none !important; } }
+
+/* The alert under the entry box: ✗ and the report flag. */
+.fb-rejected, .issue-link { display: inline-flex; align-items: center; gap: 4px; }
+.issue-link .px-icon { margin-right: 1px; }
 
 .src-book {
   flex: 0 0 auto;
@@ -28,8 +77,6 @@
 .src-book.is-open { opacity: 1; color: var(--ok); }
 .src-book:focus-visible { outline: 1px dotted currentColor; outline-offset: 2px; }
 .src-book[hidden] { display: none; }
-.src-book-icon rect { fill: currentColor; }
-.src-book-icon rect.page { opacity: 0.35; }
 
 .prompt-info {
   display: grid;
@@ -41,7 +88,6 @@
 .prompt-info > .pi-inner { overflow: hidden; min-height: 0; }
 .pi-inner p { margin: 4px 0 0; color: var(--form-dim, var(--dim)); font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
 .pi-inner p[hidden] { display: none; }
-.pi-hint { color: var(--form-dim, var(--dim)); }
 .src-link { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .src-link:hover { color: var(--signal); }
 .still .prompt-info, .still .src-book { transition: none; }
@@ -49,6 +95,5 @@
 /* Never on the reveal or the end card (the end card has its own line in the answer sheet). */
 .console.has-result :is(.prompt-head, .prompt-info),
 .console:has(.result:not([hidden])) :is(.prompt-head, .prompt-info) { display: none; }
+/* The end card has its own sources line (the badge, atop each answer sheet). */
 
-/* End card answer sheet: the sources line under "Other answers". */
-.sheet-sources { margin: 2px 0 6px; color: var(--dim); font-size: 15px; }

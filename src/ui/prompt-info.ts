@@ -1,29 +1,40 @@
 import { enforce } from '../core/enforce';
-import type { AnswerSource } from '../data/bank';
+import type { AnswerSource, PromptChips } from '../data/bank';
 import { text } from '../text';
 import './prompt-info.css';
 
 /**
- * The prompt's book: a small open book left of the prompt, and the area it opens between the prompt and the entry
- * box. The area holds the hint (after two misses) and where the category's answers come from (bank/sources/<id>.json).
- * It opens after two misses, on a tap of the book, or always (Settings: Answer sources). It sits above the entry box
- * and the console is anchored at the bottom, so opening it grows the console upward: the entry box never moves.
- * Below the entry box stays for alerts only ("Not accepted · Missing an answer?").
+ * The prompt's scope, under the question (owner, 2026-12-14, Lavish `friendlier-prompt`):
+ * - the scope row, shown from the start: the category's chips (✓ what counts, ✗ what doesn't; bank/chips.json), or
+ *   its subtitle when it has no chips yet (bank/subtitles.json), then a sources badge (globe + the top source);
+ * - the book, a small open book left of the prompt: a tap opens the area between the prompt and the entry box with
+ *   the full scope sentence (the Accepts line, deeper examples dropped). Misses no longer open it: the chips are the
+ *   help. The console is bottom-anchored, so the area grows it upward and the entry box never moves.
  */
 
-/** 9x6 pixel open book ('#' ink, '+' page): a different shape from the Field Manual's closed book. */
-const OPEN_BOOK = ['##     ##', '#+## ##+#', '#+++#+++#', '#+++#+++#', '#+++#+++#', '#########'];
+/** Pixel icons as character grids ('#' ink, '+' faint ink), drawn in currentColor so each console form recolours them. */
+const ICONS = {
+  book: ['##     ##', '#+## ##+#', '#+++#+++#', '#+++#+++#', '#+++#+++#', '#########'],
+  check: ['      #', '     ##', '#   ## ', '## ##  ', ' ###   ', '  #    '],
+  cross: ['#    #', '##  ##', ' #### ', '  ##  ', ' #### ', '##  ##', '#    #'],
+  flag: ['#### ', '#+++#', '#+++#', '#### ', '#    ', '#    ', '#    '],
+  globe: [' ### ', '#+#+#', '#####', '#+#+#', ' ### '],
+} as const satisfies Record<string, readonly string[]>;
+export type PixelIconName = keyof typeof ICONS;
 
-export function openBookIcon(size = 14): SVGSVGElement {
+/** An inline SVG of one icon, `scale` CSS pixels per icon pixel. */
+export function pixelIcon(name: PixelIconName, scale = 2): SVGSVGElement {
+  const rows: readonly string[] = ICONS[name];
+  const w = Math.max(...rows.map((r) => r.length));
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg');
-  svg.setAttribute('viewBox', '0 0 9 6');
-  svg.setAttribute('width', String(size));
-  svg.setAttribute('height', String(Math.round((size * 6) / 9)));
+  svg.setAttribute('viewBox', `0 0 ${w} ${rows.length}`);
+  svg.setAttribute('width', String(Math.round(w * scale)));
+  svg.setAttribute('height', String(Math.round(rows.length * scale)));
   svg.setAttribute('shape-rendering', 'crispEdges');
   svg.setAttribute('aria-hidden', 'true');
-  svg.classList.add('src-book-icon');
-  OPEN_BOOK.forEach((row, y) => {
+  svg.classList.add('px-icon', `px-${name}`);
+  rows.forEach((row, y) => {
     for (let x = 0; x < row.length; x++) {
       const ch = row[x];
       if (ch !== '#' && ch !== '+') continue;
@@ -32,76 +43,107 @@ export function openBookIcon(size = 14): SVGSVGElement {
       r.setAttribute('y', String(y));
       r.setAttribute('width', '1');
       r.setAttribute('height', '1');
-      if (ch === '+') r.setAttribute('class', 'page');
+      if (ch === '+') r.setAttribute('class', 'faint');
       svg.append(r);
     }
   });
   return svg;
 }
 
-const SLOT = '\u0000';
+function sourceLink(s: AnswerSource): HTMLAnchorElement {
+  const a = document.createElement('a');
+  a.className = 'src-link';
+  a.href = s.url;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  a.textContent = s.name;
+  return a;
+}
 
-/** "Answers drawn from <a>A</a>, <a>B</a> and more.": the writing's text, with each source a link in a new tab. */
-export function sourcesLine(sources: readonly AnswerSource[]): Node[] {
-  enforce(sources.length > 0, 'sourcesLine: no sources');
-  const parts = text('console.sources', { sources: SLOT }).split(SLOT);
-  enforce(parts.length === 2, 'writing console.sources must use {sources} exactly once');
-  const nodes: Node[] = [document.createTextNode(parts[0]!)];
-  sources.forEach((s, i) => {
+/** The chips: the ✓ and ✗ icons carry the meaning on screen; a screen reader hears it from each chip's label. */
+export function chipNodes(chips: PromptChips): HTMLElement[] {
+  const one = (t: string, inside: boolean) => {
+    const el = document.createElement('span');
+    el.className = `scope-chip ${inside ? 'scope-chip-in' : 'scope-chip-out'}`;
+    el.setAttribute('role', 'note');
+    el.setAttribute('aria-label', inside ? text('console.chip.in', { rule: t }) : text('console.chip.out', { rule: t }));
+    const label = document.createElement('span');
+    label.className = 'scope-chip-text';
+    label.textContent = t;
+    el.append(pixelIcon(inside ? 'check' : 'cross'), label);
+    return el;
+  };
+  return [...chips.in.map((t) => one(t, true)), ...chips.out.map((t) => one(t, false))];
+}
+
+/**
+ * The sources badge: globe, then the top source as a link and "+N" for the rest (`all: false`, under the prompt), or
+ * every source as a link (`all: true`, the end card's answer sheet, which has the room). The same globe both places.
+ */
+export function sourcesBadge(sources: readonly AnswerSource[], all = false): Node[] {
+  enforce(sources.length > 0, 'sourcesBadge: no sources');
+  const nodes: Node[] = [pixelIcon('globe')];
+  const shown = all ? sources : sources.slice(0, 1);
+  shown.forEach((s, i) => {
     if (i > 0) nodes.push(document.createTextNode(', '));
-    const a = document.createElement('a');
-    a.className = 'src-link';
-    a.href = s.url;
-    a.target = '_blank';
-    a.rel = 'noopener noreferrer';
-    a.textContent = s.name;
-    nodes.push(a);
+    nodes.push(sourceLink(s));
   });
-  nodes.push(document.createTextNode(parts[1]!));
+  if (!all && sources.length > 1) {
+    const more = document.createElement('span');
+    more.className = 'src-more';
+    more.textContent = text('console.sources.more', { n: String(sources.length - 1) });
+    nodes.push(more);
+  }
   return nodes;
 }
 
 export interface PromptInfoState {
   /** The question this state is for; a new one closes a tapped-open book. */
   qid: string;
-  /** Hint text to show (two or more misses and the category has one), else undefined. */
-  hint: string | undefined;
+  /** The full scope sentence the book opens to; undefined hides the book. */
+  scope: string | undefined;
+  chips: PromptChips | undefined;
+  /** Shown only when there are no chips. */
+  subtitle: string | undefined;
   sources: readonly AnswerSource[] | undefined;
-  /** Open regardless of taps: two or more misses, or Settings says always. */
-  forced: boolean;
 }
 
-/** The book and its area. `sync` is cheap to call every frame: it touches the DOM only when the state changes. */
+export interface PromptInfoEls {
+  book: HTMLButtonElement;
+  area: HTMLElement;
+  scope: HTMLElement;
+  row: HTMLElement;
+  chips: HTMLElement;
+  sub: HTMLElement;
+  badge: HTMLElement;
+}
+
+/** The scope row, the book and its area. `sync` is cheap to call every frame: it touches the DOM only on a change. */
 export class PromptInfo {
   private tapped = false;
   private qid = '';
-  private sig = '';
-  private sources: readonly AnswerSource[] | undefined;
+  private openSig = '';
+  private content: PromptInfoState | null = null;
+  private last: PromptInfoState | null = null;
 
-  constructor(
-    private readonly book: HTMLButtonElement,
-    private readonly area: HTMLElement,
-    private readonly hintEl: HTMLElement,
-    private readonly sourcesEl: HTMLElement,
-  ) {
-    book.replaceChildren(openBookIcon());
-    book.setAttribute('aria-label', text('console.sources.button'));
-    book.addEventListener('click', () => {
+  constructor(private readonly els: PromptInfoEls) {
+    els.book.replaceChildren(pixelIcon('book', 14 / 9));
+    els.book.setAttribute('aria-label', text('console.scope.button'));
+    els.book.addEventListener('click', () => {
       this.tapped = !this.tapped;
-      this.sig = '';
       this.render(this.last);
     });
   }
 
-  private last: PromptInfoState | null = null;
-
   /** Hide everything (no prompt running: title, between rounds, the end card). */
   hide() {
     this.last = null;
-    if (this.sig === 'hidden') return;
-    this.sig = 'hidden';
-    this.book.hidden = true;
-    this.area.dataset.open = 'false';
+    if (this.openSig === 'hidden') return;
+    this.openSig = 'hidden';
+    this.content = null;
+    this.els.book.hidden = true;
+    this.els.row.hidden = true;
+    this.els.area.dataset.open = 'false';
   }
 
   sync(s: PromptInfoState) {
@@ -115,22 +157,27 @@ export class PromptInfo {
 
   private render(s: PromptInfoState | null) {
     if (!s) return;
-    const open = s.forced || this.tapped;
-    const sig = `${s.qid}|${s.hint ?? ''}|${s.sources?.length ?? 0}|${open}`;
-    if (sig === this.sig) return;
-    this.sig = sig;
-    // The book only when there is something to open: a category's sources, or a hint already earned.
-    const any = !!s.sources || !!s.hint;
-    this.book.hidden = !any;
-    this.book.setAttribute('aria-expanded', String(open && any));
-    this.book.classList.toggle('is-open', open && any);
-    this.hintEl.hidden = !s.hint;
-    if (s.hint) this.hintEl.textContent = text('console.hint', { hint: s.hint });
-    if (s.sources !== this.sources) {
-      this.sources = s.sources;
-      this.sourcesEl.replaceChildren(...(s.sources ? sourcesLine(s.sources) : []));
+    const { book, area, scope, row, chips, sub, badge } = this.els;
+    const c = this.content;
+    if (!c || c.qid !== s.qid || c.scope !== s.scope || c.chips !== s.chips || c.subtitle !== s.subtitle || c.sources !== s.sources) {
+      this.content = s;
+      scope.textContent = s.scope ?? '';
+      chips.replaceChildren(...(s.chips ? chipNodes(s.chips) : []));
+      chips.hidden = !s.chips;
+      const showSub = !s.chips && s.subtitle !== undefined;
+      sub.textContent = showSub ? s.subtitle! : '';
+      sub.hidden = !showSub;
+      badge.replaceChildren(...(s.sources ? sourcesBadge(s.sources) : []));
+      badge.hidden = !s.sources;
+      row.hidden = !s.chips && !showSub && !s.sources;
+      book.hidden = !s.scope;
     }
-    this.sourcesEl.hidden = !s.sources;
-    this.area.dataset.open = String(open && any);
+    const open = this.tapped && !!s.scope;
+    const sig = `${s.qid}|${open}`;
+    if (sig === this.openSig) return;
+    this.openSig = sig;
+    book.setAttribute('aria-expanded', String(open));
+    book.classList.toggle('is-open', open);
+    area.dataset.open = String(open);
   }
 }

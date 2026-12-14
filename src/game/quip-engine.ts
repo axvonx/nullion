@@ -236,7 +236,6 @@ export const STAKES_QUIPS: Record<string, readonly string[]> = {
 
 export const ONE_OFF_QUIPS: Record<string, readonly string[]> = {
   'deleted-better': variants('quips.one-off.deleted-better'),
-  'hint-baiter': variants('quips.one-off.hint-baiter'),
   'autocorrect-rescue': variants('quips.one-off.autocorrect-rescue'),
   'duplicate-freeze': variants('quips.one-off.duplicate-freeze'),
   'sub-2s-sniper': variants('quips.one-off.sub-2s-sniper'),
@@ -867,7 +866,6 @@ export function stepQuipEngine(state: QuipRunState, raw: RoundTelemetry): QuipDe
           avg(state.brinkRanks) - avg(state.safeHeartRanks) >= 1.8,
         [],
       ],
-      ['hint-baiter', hintProbe && rank > 0, ['fuzzer']],
       [
         'autocorrect-rescue',
         (autocorrectSaved && RARE_TIERS.has(tier)) || (state.totalAutocorrects >= 3 && typoConfirmations > 0),

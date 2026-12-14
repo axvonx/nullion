@@ -24,7 +24,7 @@ interface SwitchStop<V> {
   hint: string;
 }
 
-interface SwitchDef<K extends 'sound' | 'autocorrect' | 'motion' | 'sources'> {
+interface SwitchDef<K extends 'sound' | 'autocorrect' | 'motion'> {
   key: K;
   title: string;
   stops: readonly SwitchStop<Prefs[K]>[];
@@ -59,14 +59,6 @@ const MOTION_SWITCH: SwitchDef<'motion'> = {
   ],
 };
 
-const SOURCES_SWITCH: SwitchDef<'sources'> = {
-  key: 'sources',
-  title: text('settings.sources.title'),
-  stops: [
-    { value: 'misses', label: text('settings.sources.misses.label'), tone: 'sys', hint: text('settings.sources.misses.hint') },
-    { value: 'always', label: text('settings.sources.always.label'), tone: 'amber', hint: text('settings.sources.always.hint') },
-  ],
-};
 
 const VOLUME_STEPS: readonly { level: VolumeLevel; pct: string; heightPx: number }[] = [
   { level: 1, pct: '25%', heightPx: 10 },
@@ -78,7 +70,7 @@ const VOLUME_STEPS: readonly { level: VolumeLevel; pct: string; heightPx: number
 /** 9×9 pixel gear icon matching the header's crisp bitmap language. */
 const GEAR = ['   # #   ', ' ####### ', ' ##   ## ', '##  #  ##', ' # ### # ', '##  #  ##', ' ##   ## ', ' ####### ', '   # #   '];
 
-function buildSwitchRow<K extends 'sound' | 'autocorrect' | 'motion' | 'sources'>(def: SwitchDef<K>): HTMLElement {
+function buildSwitchRow<K extends 'sound' | 'autocorrect' | 'motion'>(def: SwitchDef<K>): HTMLElement {
   const row = document.createElement('div');
   row.className = 'settings-row';
 
@@ -314,7 +306,6 @@ export function mountPrefsMenu(root: HTMLElement, slot: HTMLElement): { open(): 
     buildVolumeRow(),
     buildSwitchRow(AUTOCORRECT_SWITCH),
     buildSwitchRow(MOTION_SWITCH),
-    buildSwitchRow(SOURCES_SWITCH),
     buildSearchRow(),
   );
 

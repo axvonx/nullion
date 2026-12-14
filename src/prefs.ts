@@ -16,11 +16,9 @@ export interface Prefs {
   motion: MotionPref;
   /** Where answer links on the end card search (src/search.ts). An unknown stored value reads as the default. */
   searchEngine: SearchEngineId;
-  /** The prompt's book (hint and answer sources): 'misses' opens it after two misses or a tap; 'always' keeps it open. */
-  sources: 'misses' | 'always';
 }
 
-export const DEFAULT_PREFS: Prefs = { autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: DEFAULT_SEARCH_ENGINE, sources: 'misses' };
+export const DEFAULT_PREFS: Prefs = { autocorrect: 'confirm', sound: 'full', volume: 3, motion: 'system', searchEngine: DEFAULT_SEARCH_ENGINE };
 
 /** One of `allowed`, or the record is unreadable. */
 function oneOf<T extends string>(field: string, v: unknown, allowed: readonly T[]): T {
@@ -41,7 +39,6 @@ export const PREFS_CODEC: Codec<Prefs> = {
       volume: vol,
       motion: oneOf('motion', o.motion, ['system', 'full', 'reduced']),
       searchEngine: engineOf(o.searchEngine), // an engine dropped since falls back by design (search.ts)
-      sources: oneOf('sources', o.sources, ['misses', 'always']),
     };
   },
 };

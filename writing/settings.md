@@ -155,46 +155,6 @@ status: draft
 
 All glitches, shakes, speedlines, and floating panels.
 
-## settings.sources.title
-where: the Answer sources switch's name in Settings
-when: Settings is open
-max: 24
-status: draft
-
-Answer sources
-
-## settings.sources.misses.label
-where: the Answer sources switch's misses stop, on the switch
-when: Settings is open
-max: 6
-status: draft
-
-MISS
-
-## settings.sources.misses.hint
-where: under the Answer sources switch
-when: its misses stop is selected
-max: 70
-status: draft
-
-The book above the answer box opens after two misses, or a tap.
-
-## settings.sources.always.label
-where: the Answer sources switch's always stop, on the switch
-when: Settings is open
-max: 6
-status: draft
-
-SHOW
-
-## settings.sources.always.hint
-where: under the Answer sources switch
-when: its always stop is selected
-max: 70
-status: draft
-
-Where answers come from, always shown above the answer box.
-
 ## settings.volume.title
 where: the volume row's name in Settings
 when: Settings is open

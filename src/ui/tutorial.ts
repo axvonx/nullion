@@ -9,7 +9,7 @@ import { sound } from '../audio/sound';
 import { CURSOR_FRAC } from '../render/cursor-geom';
 import type { Scene } from '../render/scene';
 import { text } from '../text';
-import { refLink, replay, setSqText, sqSep } from './dom';
+import { refLink, replay, setSqText } from './dom';
 import type { EndCard } from './end-card';
 import type { LayerStack } from './layer-stack';
 import type { Reveal } from './reveal';
@@ -233,7 +233,6 @@ export class Tutorial {
   private answer: TutorialAnswer | undefined;
   private pendingTimeoutEntry: CategoryEntry | undefined;
   private questionStart = 0;
-  private rejectedCount = 0;
   private pendingCorrection: CategoryEntry | undefined;
   private typeTimer = 0;
   private tierTimers: number[] = [];
@@ -386,7 +385,6 @@ export class Tutorial {
     this.savedScroll = opts.savedScroll;
     this.answer = undefined;
     this.pendingTimeoutEntry = undefined;
-    this.rejectedCount = 0;
     this.pendingCorrection = undefined;
     this.step = 'loading';
     this.host.onStart();
@@ -449,18 +447,9 @@ export class Tutorial {
 
     const res = this.set.check(q.id, trimmed);
     if (res.kind === 'rejected') {
-      this.rejectedCount++;
       input.value = '';
       fb.className = 'feedback fault';
-      const hint = this.rejectedCount >= 2 ? q.accepts ?? text('console.hint.generic') : undefined;
-      if (hint) {
-        const hintEl = document.createElement('span');
-        hintEl.className = 'fb-hint';
-        hintEl.replaceChildren(sqSep(), text('console.hint', { hint }));
-        fb.replaceChildren(text('console.rejected'), hintEl);
-      } else {
-        fb.textContent = text('console.rejected');
-      }
+      fb.textContent = text('console.rejected');
       replay(this.host.consoleEl, 'reject');
       scene?.rejectNudge();
       sound.reject('application');

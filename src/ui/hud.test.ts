@@ -4,7 +4,7 @@ import { buildAnswerSet } from '../core/answers';
 import { PROMPTS_PER_DAY } from '../core/layers';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
 import { bankTestSet, bankTestTerms, TEST_QUESTIONS } from '../test-support/bank-set';
-import { bankSubtitleFor } from '../data/bank';
+import { bankHintFor, bankSourcesFor, bankSubtitleFor } from '../data/bank';
 import { ANSWER_MS } from '../core/modes';
 import { Game, READ_MS } from '../game/game';
 import { mountDynamicQuips } from './dynamic-quips';
@@ -449,7 +449,7 @@ describe("the prompt's subtitle (bank/subtitles.json, GitHub #6)", () => {
         sawWith = true;
       } else sawWithout = true;
       h.submit(h.answerFor());
-      expect(sub().hidden, 'hidden on the reveal').toBe(true);
+      expect(h.$('.prompt-scope').hidden, 'hidden on the reveal').toBe(true);
       h.unwind();
       if (!h.game.current()) break;
       h.toAnswering();
@@ -459,55 +459,49 @@ describe("the prompt's subtitle (bank/subtitles.json, GitHub #6)", () => {
   });
 });
 
-describe("the prompt's book (hint and answer sources above the entry box)", () => {
+describe("the prompt's scope row and book (src/ui/prompt-info.ts)", () => {
   const MISS = 'qqzzxxqqzz';
   const area = (h: ReturnType<typeof setup>) => h.$('.prompt-info');
   const book = (h: ReturnType<typeof setup>) => h.$<HTMLButtonElement>('.src-book');
 
-  it('shows a closed book during a prompt; one miss keeps it closed, two open it with the hint, and the feedback keeps only the alert', () => {
+  it('shows the sources badge from the start; two misses open nothing, and the feedback is the alert with its icons', async () => {
     const h = setup();
     h.toAnswering();
+    const sources = bankSourcesFor(h.game.current()!.question.id)!;
+    expect(h.$('.src-badge').hidden).toBe(false);
+    expect(h.$('.src-badge .px-globe')).not.toBeNull();
+    expect(h.$('.src-badge .src-link').textContent).toBe(sources[0]!.name);
     expect(book(h).hidden).toBe(false);
     expect(area(h).dataset.open).toBe('false');
-    expect(h.$('.pi-sources').textContent).toMatch(/^Answers drawn from .+ and more\.$/);
     h.submit(MISS);
-    expect(area(h).dataset.open).toBe('false');
     h.submit(MISS + 'q');
+    h.step();
+    expect(area(h).dataset.open).toBe('false');
+    expect(h.$('.feedback').textContent).not.toMatch(/Hint/);
+    await new Promise((r) => requestAnimationFrame(r)); // the alert is written a frame later (so it is re-announced)
+    expect(h.$('.feedback .px-cross')).not.toBeNull();
+    expect(h.$('.feedback .issue-link .px-flag')).not.toBeNull();
+  });
+
+  it('a tap opens the full scope and closes it; the next prompt starts closed again', () => {
+    const h = setup();
+    h.toAnswering();
+    const q = h.game.current()!.question;
+    book(h).click();
+    h.step();
     expect(area(h).dataset.open).toBe('true');
     expect(book(h).getAttribute('aria-expanded')).toBe('true');
-    expect(h.$('.pi-hint').hidden).toBe(false);
-    expect(h.$('.pi-hint').textContent).toMatch(/^Hint: /);
-    expect(h.$('.feedback').textContent).not.toMatch(/Hint/);
-  });
-
-  it('a tap opens and closes it; the next prompt starts closed again', () => {
-    const h = setup();
-    h.toAnswering();
-    book(h).click();
-    h.step();
-    expect(area(h).dataset.open).toBe('true');
-    expect(h.$('.pi-hint').hidden).toBe(true);
+    expect(h.$('.pi-scope').textContent).toBe(bankHintFor(q.id, q.accepts));
     book(h).click();
     h.step();
     expect(area(h).dataset.open).toBe('false');
     book(h).click();
-    h.submit(h.answerFor());
-    expect(h.revealUp()).toBe(true);
-    h.unwind();
-    h.toAnswering();
-    expect(area(h).dataset.open).toBe('false');
-  });
-
-  it('Settings "always" keeps it open from the start, and the book hides off-prompt', () => {
-    prefs.set({ sources: 'always' });
-    const h = setup();
-    h.step(READ_MS / 2);
-    expect(area(h).dataset.open).toBe('true');
-    h.toAnswering();
     h.submit(h.answerFor());
     expect(h.revealUp()).toBe(true);
     expect(book(h).hidden).toBe(true);
-    prefs.set({ sources: 'misses' });
+    h.unwind();
+    h.toAnswering();
+    expect(area(h).dataset.open).toBe('false');
   });
 });
 
@@ -983,7 +977,7 @@ describe('console layout', () => {
     expect(h.game.phase.kind).toBe('answering');
     expect(consoleEl.classList.contains('reading')).toBe(false);
     expect(input.disabled).toBe(false);
-    expect(input.placeholder).toBe('type an answer, press Enter');
+    expect(input.placeholder).toBe('type an answer');
   });
 
   it('signals cursor reject nudge, low-time brackets, and reveal ghost text', () => {

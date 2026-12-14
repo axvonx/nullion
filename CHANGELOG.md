@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- The prompt's scope as one row: up to four ✓/✗ chips (or the subtitle until a category's chips ship) and a sources badge with a globe, also atop the end card's answer sheets; the book opens the full scope on a tap only, two misses no longer open a hint, the Answer sources setting is gone, pixel icons on the alert and an Enter keycap in the entry box, and higher-contrast scope text on the gui and bios forms (minor)
+
 ## 0.21.0-alpha — 2026-12-14
 
 - Matching: an answer's name minus any trailing part of the prompt's noun counts ("Lua virtual machine", "Parrot VM"), and a one- or two-letter short form counts when it is a name minus the prompt's noun ("P" for P extension, "LU"), except common two-letter words and single letters outside letter-named categories (GitHub #5) (minor)

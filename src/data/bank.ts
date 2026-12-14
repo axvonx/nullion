@@ -9,6 +9,7 @@ import clustersText from '../../bank/clusters.md?raw';
 import { parseClusters, parseEntry, parseSchedule } from './schedule';
 import hintsJson from '../../bank/hints.json';
 import subtitlesJson from '../../bank/subtitles.json';
+import chipsJson from '../../bank/chips.json';
 import { safeHint } from './hint';
 import { loadChunk } from './chunk-load';
 
@@ -81,6 +82,34 @@ export function bankSubtitleFor(id: string): string | undefined {
 /** Every category bank/subtitles.json names (bank.test.ts checks each is approved). */
 export function subtitleIds(): readonly string[] {
   return Object.keys(SUBTITLES);
+}
+
+/**
+ * Prompt chips (bank/chips.json, written by `scripts/bank/chips.py ship` from the owner's ticks on REVIEW-chips.md):
+ * the scope as at most four short rules, ✓ what counts and ✗ what doesn't, in one row under the prompt (owner,
+ * 2026-12-14). A category with chips shows them in place of its subtitle; one without keeps the subtitle.
+ */
+export interface PromptChips {
+  in: readonly string[];
+  out: readonly string[];
+}
+export const MAX_CHIPS = 4;
+const CHIPS = chipsJson as Record<string, PromptChips>;
+for (const [id, c] of Object.entries(CHIPS)) {
+  enforce(Array.isArray(c.in) && Array.isArray(c.out), `bank/chips.json: ${id} must have "in" and "out" lists`);
+  const n = c.in.length + c.out.length;
+  enforce(n >= 1 && n <= MAX_CHIPS, `bank/chips.json: ${id} has ${n} chips (1-${MAX_CHIPS})`);
+  for (const t of [...c.in, ...c.out]) enforce(typeof t === 'string' && t.length > 0 && t === t.trim(), `bank/chips.json: ${id} has an empty or untrimmed chip`);
+}
+
+/** The prompt's chips, if the owner shipped them for this category. */
+export function bankChipsFor(id: string): PromptChips | undefined {
+  return Object.hasOwn(CHIPS, id) ? CHIPS[id] : undefined;
+}
+
+/** Every category bank/chips.json names (bank.test.ts checks each is approved and names no deep answer). */
+export function chipIds(): readonly string[] {
+  return Object.keys(CHIPS);
 }
 
 interface FileRef {

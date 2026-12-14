@@ -19,7 +19,7 @@ import { searchUrl } from '../search';
 import { elementsOf, framesLabel, refLink, replay, setLineWithStackFrames, setSqText, sqSep } from './dom';
 import { LAYER_ART } from '../layers';
 import { bankSearchQuery, bankSourcesFor } from '../data/bank';
-import { sourcesLine } from './prompt-info';
+import { sourcesBadge } from './prompt-info';
 import { missedAnswerUrl, suggestQuestionUrl } from './issues';
 import { playOnHover, tierIcon, tierIconSmall } from './tier-icons';
 import { createLayerBadge, flyBadges, flyLabel, type BadgeFlight } from './layer-stack';
@@ -726,8 +726,9 @@ export class EndCard {
         const from: HTMLElement[] = [];
         if (sources) {
           const p = document.createElement('p');
-          p.className = 'sheet-sources';
-          p.replaceChildren(...sourcesLine(sources));
+          p.className = 'sheet-sources src-badge';
+          p.setAttribute('aria-label', text('console.sources.label'));
+          p.replaceChildren(...sourcesBadge(sources, true));
           from.push(p);
         }
         // The column look lists the player's own answer too, marked; the grouped look shows only the others.

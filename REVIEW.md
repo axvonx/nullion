@@ -41,7 +41,16 @@ queue current").
    includes but the scope turns away: `microprocessor` rejects Ryzen and M1, `file-sharing` rejects Dropbox,
    `image-filter` rejects blur. Section 3 lists near-repeats and topic clusters (the clusters now space the schedule:
    `bank/clusters.md`, edit freely). Tick the fixes you accept; nothing is applied yet.
-5. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 200 ticked, 22
+5. **`REVIEW-chips.md`: the scope as at most four in/out chips under every approved prompt (2026-12-14), 216
+   ticked, 6 need you.** Your call in the Lavish `friendlier-prompt` session: the subtitle, the two-miss hint and the
+   sources line become one row (✓ what counts, ✗ what doesn't, then a globe badge); the full scope sentence stays a
+   tap away behind the book, and misses no longer open anything. Sonnet drafted each from the prompt, its shipped
+   subtitle and its Accepts line (examples removed), told to write rules, never names; ranked by next play date. The
+   6 that need you have a chip phrase the bank accepts ("✗ unit names" rules out Unit; "✓ country codes count" names
+   the .codes TLD). Many drafts lean on "✓ dead ones count" style; reword freely as `owner: ✓ a · ✗ b`. **Nothing is
+   in the game yet** (`bank/chips.json` is empty; prompts show their subtitle until their chips ship). Tick, then
+   tell Claude: it runs `python3 -I scripts/bank/chips.py ship` (rewrites the file from your ticks).
+6. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 200 ticked, 22
    need you.** Your call: spending two guesses to unlock the hint is a toll, so the scope goes up front (GitHub #6,
    #12 through-line 6). Sonnet drafted them from each scope, the vet's turned-away guesses and your playtest misses,
    with a sample of accepted answers it may not name or contradict. 8 prompts got none (judged clear). The 22 that
@@ -53,12 +62,12 @@ queue current").
    you, and 7 name an accepted answer. **Shipped 2026-12-14 (owner: "(1) agreed"):** the 157 ticked ones are in the
    game (`bank/subtitles.json`). Tick more, then tell Claude to rerun `scripts/bank/ship-subtitles.py`; it rewrites
    the file from your ticks, so unticking one removes it.
-6. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
+7. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
    a bank note only on a Bit Flip or Works on my machine answer; these sit on other tiers, mostly old picks a re-pick
    moved down with their note (ZGC). Untick to keep one (`owner: womm` makes that answer the pick, `owner: keep`
    leaves it), then tell Claude: it drops the ticked notes and makes a note outside the picks a load-time error.
 
-7. **`REVIEW-short-forms.md`: 53 one-word aliases that are dictionary words (2026-12-14), 9 recommended drops.**
+8. **`REVIEW-short-forms.md`: 53 one-word aliases that are dictionary words (2026-12-14), 9 recommended drops.**
    The short-forms pass added them to `(auto)` lines, and a player who types the plain word scores that answer
    ("tutor" scores the Tomy Tutor). Claude recommends dropping 9 (Tutor, Trial, Tach, Che, Chopper, Slingshot, Valley,
    Poly, Retire) and keeping 44 that are the names people use (Impala, Geode, Seam). Those reads are guessed, not

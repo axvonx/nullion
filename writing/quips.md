@@ -356,15 +356,6 @@ status: draft
 - Had a deeper symbol. Backspaced out of it.
 - Typed a rarer answer, then talked yourself out.
 
-## quips.one-off.hint-baiter
-where: the reveal line under the answer
-when: two quick short rejected guesses opened the hint (report it; never say it was on purpose)
-max: 60
-status: draft
-
-- Two short guesses. The hint opened.
-- Two quick misses, then the hint.
-
 ## quips.one-off.autocorrect-rescue
 where: the reveal line under the answer
 when: significant fuzzy matching saves a rare answer (or saves the player repeatedly)

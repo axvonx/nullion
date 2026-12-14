@@ -1,6 +1,6 @@
 # Console
 
-The feedback line under the entry box, the prompt's book area above it (hint and answer sources), and the entry box’s countdown placeholder.
+The feedback line under the entry box, the prompt's scope row (chips or subtitle, and the sources badge) and the book's area above the entry box, and the entry box’s countdown placeholder.
 
 ## console.rejected
 where: the first words of the feedback line under the entry box
@@ -18,39 +18,48 @@ status: draft
 
 Missing an answer?
 
-## console.hint
-where: above the entry box, under the prompt (the book's area)
-when: two or more guesses on this prompt were rejected
-max: 120
-vars: {hint}
+## console.chip.in
+where: the screen-reader label of a ✓ chip under the prompt (the ✓ icon says it on screen)
+when: the prompt has chips (bank/chips.json)
+max: 60
+vars: {rule}
 status: draft
 
-Hint: {hint}
+Counts: {rule}
 
-## console.sources
-where: above the entry box, under the prompt (the book's area), and atop the end card's answer sheet
-when: the book is open: two or more misses, a tap on the book, or Settings set to always show
-max: 120
-vars: {sources}
+## console.chip.out
+where: the screen-reader label of an ✗ chip under the prompt (the ✗ icon says it on screen)
+when: the prompt has chips (bank/chips.json)
+max: 60
+vars: {rule}
 status: draft
 
-Answers drawn from {sources} and more.
+Doesn't count: {rule}
 
-## console.sources.button
+## console.sources.more
+where: after the top source's name in the sources badge under the prompt
+when: the category has more than one answer source
+max: 6
+vars: {n}
+status: draft
+
++{n}
+
+## console.sources.label
+where: the screen-reader label of the sources badge (under the prompt and atop the end card's answer sheet)
+when: the category has answer sources
+max: 40
+status: draft
+
+Answers drawn from
+
+## console.scope.button
 where: the screen-reader label of the small book left of the prompt
-when: always, during a prompt
+when: always, during a prompt with a scope line
 max: 60
 status: draft
 
-Where this prompt's answers come from
-
-## console.hint.generic
-where: the hint, when the prompt has no hint of its own
-when: two or more guesses were rejected and the prompt has no “Accepts” line
-max: 60
-status: draft
-
-Try a broad, common name.
+The full scope of this prompt
 
 ## console.duplicate
 where: the feedback line under the entry box
@@ -94,7 +103,7 @@ when: a round is open (or between rounds), on a screen wider than 520px
 max: 34
 status: draft
 
-type an answer, press Enter
+type an answer
 
 ## console.placeholder.narrow
 where: the entry box's placeholder while answering, on a phone
