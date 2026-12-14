@@ -19,8 +19,7 @@ import { LAYER_ART } from '../layers';
 import { bankSearchQuery, bankSourcesFor } from '../data/bank';
 import { sourcesLine } from './prompt-info';
 import { missedAnswerUrl, suggestQuestionUrl } from './issues';
-import { manualBookIcon } from './manual-icon';
-import { playOnHover, tierIcon } from './tier-icons';
+import { playOnHover, tierIcon, tierIconSmall } from './tier-icons';
 import { createLayerBadge, flyBadges, flyLabel, type BadgeFlight } from './layer-stack';
 import { sound } from '../audio/sound';
 import { wordmarkCanvas } from './wordmark';
@@ -71,8 +70,9 @@ export const END_CARD_HTML = `
             <ol class="eod-stack" data-el="eodStack" aria-label="The stack you reached, top-down"></ol>
           </section>
           <div class="eod-h" data-el="backtraceHeading"></div>
+          <div class="next-day" data-el="nextDay"></div>
           <ol class="record" data-el="record"></ol>
-          <div class="result-share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy"></button><div class="next-day" data-el="nextDay"></div><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless true-endless-btn is-disabled" data-el="trueEndlessBtn" aria-disabled="true" hidden></button><div class="true-endless-note" data-el="trueEndlessNote" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
+          <div class="result-share"><button type="button" class="ui-key ui-key--primary share-big" data-el="copy"></button><div class="endless-best" data-el="endlessBest" hidden></div><button type="button" class="ui-key ui-key--endless true-endless-btn is-disabled" data-el="trueEndlessBtn" aria-disabled="true" hidden></button><div class="true-endless-note" data-el="trueEndlessNote" hidden></div><button type="button" class="ui-key ui-key--endless endless-go" data-el="endlessBtn" hidden></button><button type="button" class="ui-key ui-key--secondary endless-back" data-el="endlessBack" hidden></button></div>
           <div class="stats" data-el="stats" hidden></div>
           <div class="result-manual"><button type="button" class="ui-key ui-key--secondary fm-end-btn" data-el="manualEndBtn"><span class="fm-end-text"><strong data-el="manualEndTitle">Field Manual</strong><span class="fm-end-sub" data-el="manualEndSub"></span></span><span class="fm-end-badge" data-el="manualEndBadge" hidden></span></button></div>
           <div class="result-links" data-el="resultLinks"></div>
@@ -234,7 +234,6 @@ export class EndCard {
     this.els.nextDay.textContent = text('end-card.next.waiting');
     // The word "nullion" is always the title's pixel face; the puzzle number joins it in build().
     for (const w of el.querySelectorAll<HTMLElement>('[data-wm]')) w.replaceChildren(wordmarkCanvas(w.dataset.wm!, w.classList.contains('build-wm') ? 1 : 3));
-    this.els.manualEndBtn.prepend(manualBookIcon(22));
     this.els.manualEndBtn.addEventListener('click', () => host.openManual());
     const syncManualBadges = () => {
       const unread = manualStore.unreadCount();
@@ -978,7 +977,7 @@ export class EndCard {
     const head = document.createElement('h3');
     head.className = 'stats-head';
     head.textContent = text('end-card.stats.heading');
-    // Two blocks, each in its own box: the numbers across all days, then every answer by tier.
+    // Two blocks, each in its own box: the numbers across all days, then every answer by tier (untitled: the icons and names say it).
     const totals = document.createElement('section');
     totals.className = 'stats-block';
     totals.setAttribute('aria-label', 'Totals across all days');
@@ -1001,9 +1000,6 @@ export class EndCard {
     totals.append(grid);
     const tiers = document.createElement('section');
     tiers.className = 'stats-block';
-    const tiersHead = document.createElement('div');
-    tiersHead.className = 'stats-sub';
-    tiersHead.textContent = text('end-card.stats.tiers');
     const dist = document.createElement('ul');
     dist.className = 'stats-dist';
     dist.setAttribute('aria-label', 'Every answer you have given, by tier');
@@ -1021,10 +1017,10 @@ export class EndCard {
       const n = document.createElement('span');
       n.className = 'sd-n';
       n.textContent = String(stats.tiers[id]);
-      li.append(name, bar, n);
+      li.append(tierIconSmall(id), name, bar, n);
       dist.append(li);
     }
-    tiers.append(tiersHead, dist);
+    tiers.append(dist);
     box.replaceChildren(head, totals, tiers);
     if (out.reset !== undefined) {
       const warn = document.createElement('p');

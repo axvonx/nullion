@@ -368,10 +368,3 @@ status: draft
 
 best frames
 
-## end-card.stats.tiers
-where: the heading over the all-time tier distribution
-when: the end card shows stats
-max: 30
-status: draft
-
-Every answer, by tier
