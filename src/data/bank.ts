@@ -8,6 +8,7 @@ import entryText from '../../bank/entry.md?raw';
 import clustersText from '../../bank/clusters.md?raw';
 import { parseClusters, parseEntry, parseSchedule } from './schedule';
 import hintsJson from '../../bank/hints.json';
+import subtitlesJson from '../../bank/subtitles.json';
 import { safeHint } from './hint';
 import { loadChunk } from './chunk-load';
 
@@ -60,6 +61,26 @@ export function parseSources(id: string, raw: unknown): readonly AnswerSource[] 
 const HINTS = hintsJson as Record<string, string | null>;
 for (const [id, v] of Object.entries(HINTS)) {
   enforce(v === null || (typeof v === 'string' && v.trim().length > 0), `bank/hints.json: ${id} must be null or a non-empty string`);
+}
+
+/**
+ * Prompt subtitles (bank/subtitles.json, written by scripts/bank/ship-subtitles.py from the owner's ticks on
+ * REVIEW-subtitles.md): one line of scope shown under the prompt from the start, so a player doesn't learn the scope by
+ * losing two guesses to the hint (GitHub #6). A category without one shows none.
+ */
+const SUBTITLES = subtitlesJson as Record<string, string>;
+for (const [id, v] of Object.entries(SUBTITLES)) {
+  enforce(typeof v === 'string' && v.trim().length > 0 && v === v.trim(), `bank/subtitles.json: ${id} must be a non-empty trimmed string`);
+}
+
+/** The prompt's subtitle, if the owner shipped one for this category. */
+export function bankSubtitleFor(id: string): string | undefined {
+  return Object.hasOwn(SUBTITLES, id) ? SUBTITLES[id] : undefined;
+}
+
+/** Every category bank/subtitles.json names (bank.test.ts checks each is approved). */
+export function subtitleIds(): readonly string[] {
+  return Object.keys(SUBTITLES);
 }
 
 interface FileRef {

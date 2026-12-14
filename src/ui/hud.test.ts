@@ -4,6 +4,7 @@ import { buildAnswerSet } from '../core/answers';
 import { PROMPTS_PER_DAY } from '../core/layers';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
 import { bankTestSet, bankTestTerms, TEST_QUESTIONS } from '../test-support/bank-set';
+import { bankSubtitleFor } from '../data/bank';
 import { ANSWER_MS } from '../core/modes';
 import { Game, READ_MS } from '../game/game';
 import { mountDynamicQuips } from './dynamic-quips';
@@ -430,6 +431,31 @@ describe('HUD flow', () => {
     expect(h.scene.vignette.at(-1)).toBe(true);
     h.step(10_000);
     expect(h.revealUp()).toBe(true);
+  });
+});
+
+describe("the prompt's subtitle (bank/subtitles.json, GitHub #6)", () => {
+  it('shows the scope under the prompt from the start for a category that has one, and none for one without', () => {
+    const h = setup();
+    h.toAnswering();
+    const sub = () => h.$('.prompt-sub');
+    let sawWith = false;
+    let sawWithout = false;
+    for (let i = 0; i < 7 && h.game.current(); i++) {
+      const want = bankSubtitleFor(h.game.current()!.question.id);
+      expect(sub().hidden).toBe(want === undefined);
+      if (want !== undefined) {
+        expect(sub().textContent).toBe(want);
+        sawWith = true;
+      } else sawWithout = true;
+      h.submit(h.answerFor());
+      expect(sub().hidden, 'hidden on the reveal').toBe(true);
+      h.unwind();
+      if (!h.game.current()) break;
+      h.toAnswering();
+    }
+    // lock has a subtitle; data-structure does not: both kinds must have been seen.
+    expect([sawWith, sawWithout]).toEqual([true, true]);
   });
 });
 

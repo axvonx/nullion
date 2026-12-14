@@ -28,7 +28,7 @@ import { hudBookSvg } from './manual-icon';
 import { FieldManualBinder } from './binder/binder';
 import { manualStore } from '../game/manual';
 import { sound } from '../audio/sound';
-import { bankHintFor, bankSourcesFor } from '../data/bank';
+import { bankHintFor, bankSourcesFor, bankSubtitleFor } from '../data/bank';
 import { PromptInfo } from './prompt-info';
 import { prefs } from '../prefs';
 import { missedAnswerUrl } from './issues';
@@ -144,6 +144,7 @@ const HUD_ELS = [
   'piSources',
   'plain',
   'promptInfo',
+  'promptSub',
   'scrollHint',
   'secs',
   'slots',
@@ -254,7 +255,7 @@ export class Hud {
       <section class="console panel float" data-el="console" aria-label="Prompt">
         <div class="titlebar" data-el="titlebar" aria-hidden="true"><span class="close">x</span></div>
         <div class="watchdog" data-el="watchdogWrap"><div class="watchdog-fill" data-el="watchdog"></div></div>
-        <div class="prompt-head"><button type="button" class="src-book" data-el="srcBook" aria-expanded="false" aria-controls="prompt-info" hidden></button><div class="plain" data-el="plain"></div></div>
+        <div class="prompt-head"><button type="button" class="src-book" data-el="srcBook" aria-expanded="false" aria-controls="prompt-info" hidden></button><div class="prompt-text"><div class="plain" data-el="plain"></div><p class="prompt-sub" data-el="promptSub" hidden></p></div></div>
         <div class="prompt-info" id="prompt-info" data-el="promptInfo" data-open="false"><div class="pi-inner"><p class="pi-hint" data-el="piHint" hidden></p><p class="pi-sources" data-el="piSources" hidden></p></div></div>
         <form class="prompt-line" data-el="form" autocomplete="off">
           <label for="guess" class="caret" data-el="caret">&gt;</label>
@@ -1172,13 +1173,26 @@ ${REVEAL_HTML}`;
     const cur = g?.current();
     if (!g || !cur || this.demo || this.scrollMode || (p?.kind !== 'reading' && p?.kind !== 'answering')) {
       this.promptInfo.hide();
+      this.setSubtitle(undefined);
       return;
     }
     const qid = cur.question.id;
+    this.setSubtitle(bankSubtitleFor(qid));
     const misses = cur.rejected.length;
     const own = bankHintFor(qid, cur.question.accepts);
     const hint = misses >= 2 && own !== null ? (own ?? text('console.hint.generic')) : undefined;
     this.promptInfo.sync({ qid: `${g.puzzle}|${p.round}|${qid}`, hint, sources: bankSourcesFor(qid), forced: misses >= 2 || prefs.get().sources === 'always' });
+  }
+
+  /** The prompt's subtitle (bank/subtitles.json): its scope in one line, shown from the start (GitHub #6). */
+  private setSubtitle(sub: string | undefined) {
+    const el = this.els.promptSub;
+    if (sub === undefined) {
+      el.hidden = true;
+      return;
+    }
+    setText(el, sub);
+    el.hidden = false;
   }
 
   /** Show the question in the current form, typed in over `elapsed` ms (all at once under reduced motion). */

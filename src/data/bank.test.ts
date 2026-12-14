@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { buildAnswerSet } from '../core/answers';
 import { deepAnswersNamed, safeHint } from './hint';
 import HINTS_JSON_RAW from '../../bank/hints.json';
-import { BANK_INDEX, BANK_QUESTIONS, bankHintFor, hintIds, loadBankCategory, loadBankTerms, loadSources, parseSources } from './bank';
+import { BANK_INDEX, BANK_QUESTIONS, bankHintFor, bankSubtitleFor, hintIds, subtitleIds, loadBankCategory, loadBankTerms, loadSources, parseSources } from './bank';
 import { formatBankFile, parseBankFile, type BankCategory } from './bank-format';
 
 const HINTS_JSON = HINTS_JSON_RAW as Record<string, string | null>;
@@ -183,6 +183,17 @@ describe('answer sources (bank/sources, scripts/bank/source-names.py) and hint o
     await loadBankTerms(['lock']);
     expect(bankHintFor('lock', 'unused')).toBe(safeHint(lock.accepts, lock.entries));
     expect(bankHintFor('not-loaded-yet', 'Any locking primitive')).toBe('Any locking primitive');
+  });
+  it('bank/subtitles.json names only approved categories, and no subtitle names an answer deeper than Null pointer', async () => {
+    const approved = new Set(BANK_QUESTIONS.map((q) => q.id));
+    const leaks: string[] = [];
+    for (const id of subtitleIds()) {
+      expect(approved.has(id), `bank/subtitles.json: ${id} is not an approved category`).toBe(true);
+      const c = await loadBankCategory(id);
+      for (const e of deepAnswersNamed(bankSubtitleFor(id)!, c.entries)) leaks.push(`${id}: ${e.name} (${e.tier})`);
+    }
+    expect(leaks).toEqual([]);
+    expect(bankSubtitleFor('no-such-category')).toBeUndefined();
   });
   // Owner, 2026-12-06: "Name an emulator" hinted UAE, a Heisenbug; 22 of 222 hints named a deeper answer.
   it('no hint gives away an answer deeper than Null pointer (Accepts examples or a hints.json override)', async () => {

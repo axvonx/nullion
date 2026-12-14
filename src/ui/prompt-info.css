@@ -3,7 +3,10 @@
    the entry box stays put; the open/close is a short height ease (none under reduced motion, .still). */
 
 .prompt-head { display: flex; align-items: flex-start; gap: 8px; }
-.prompt-head .plain { flex: 1 1 auto; min-width: 0; }
+.prompt-head .prompt-text { flex: 1 1 auto; min-width: 0; }
+/* The prompt's subtitle (bank/subtitles.json): its scope in one line, dimmer and smaller than the prompt. */
+.prompt-sub { margin: 2px 0 0; color: var(--form-dim, var(--dim)); font-size: 16px; line-height: 1.25; overflow-wrap: anywhere; }
+.prompt-sub[hidden] { display: none; }
 
 .src-book {
   flex: 0 0 auto;
