@@ -80,7 +80,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - loop distribution | loop fission | LoopDistribute | loop splitting (auto)
 - loop fusion | loop jamming | LoopFuse (auto)
 - loop interchange | loop permutation (auto)
-- loop unswitching | SimpleLoopUnswitch (auto)
+- loop unswitching | SimpleLoopUnswitch | unswitching (auto)
 - mem2reg | memory-to-register promotion | PromoteMemoryToRegister (auto)
 - scalar replacement of aggregates | SROA | scalar replacement (auto)
 - sparse conditional constant propagation | SCCP | conditional constant propagation (auto)

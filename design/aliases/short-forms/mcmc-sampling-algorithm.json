@@ -8,6 +8,7 @@
   "Houdayer cluster move",
   "Independent Metropolis-Hastings (IMH)",
   "Leimkuhler–Matthews method",
+  "Particle Markov chain Monte Carlo",
   "Polya-Gamma Gibbs sampler",
   "Preconditioned Hamiltonian Monte Carlo",
   "Preconditioned No-U-Turn Sampler",
@@ -37,9 +38,11 @@
   "ensemble slice sampling",
   "equi-energy sampler",
   "heat-bath",
+  "hit-and-run sampler",
   "jump-diffusion MCMC",
   "particle Gibbs",
   "periodic orbital MCMC",
+  "preconditioned Crank–Nicolson algorithm",
   "random-scan Gibbs",
   "robust adaptive Metropolis",
   "simulated tempering",
@@ -51,7 +54,8 @@
   "zig-zag sampler"
  ],
  "proposed": {
-  "Houdayer cluster move": "Houdayer"
+  "Houdayer cluster move": "Houdayer",
+  "hit-and-run sampler": "Hit-and-run"
  },
  "verdicts": {
   "Houdayer cluster move\tHoudayer": [

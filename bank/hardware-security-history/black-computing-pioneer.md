@@ -9,7 +9,7 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Mark Dean | Mark Dean (computer scientist) | Mark E. Dean | Dean | Mark Dean IBM (auto)
 - Timnit Gebru | Timnit Gebru AI | Gebru (auto)
 - Dorothy Vaughan | Dorothy Johnson Vaughan | Dorothy Vaughn (auto)
-- Alan Emtage (auto)
+- Alan Emtage | Emtage (auto)
 
 ## Memory leak
 - Kelsey Hightower (auto)

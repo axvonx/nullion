@@ -43,6 +43,7 @@
   "HP 2100",
   "HP 3000",
   "HP Saturn",
+  "Hitachi H8",
   "Honeywell 6000",
   "Honeywell Bull DPS-88",
   "Honeywell Series 60 Level 66",
@@ -76,6 +77,7 @@
   "Mitsubishi D30V",
   "Motorola 6805",
   "Motorola DSP56000",
+  "Motorola M·CORE",
   "Motorola S08",
   "NCR/32",
   "NEC SX architecture",
@@ -99,6 +101,7 @@
   "SH-5",
   "System/360",
   "System/370",
+  "TI C6000",
   "Tilera ISA",
   "Toshiba MeP",
   "UNIVAC 1100/2200 series",
@@ -107,6 +110,7 @@
   "Zilog Z800",
   "Zilog Z8000",
   "eSi-RISC",
+  "z/Architecture",
   "μCOM-87"
  ],
  "proposed": {
@@ -117,6 +121,7 @@
   "Freescale HC11": "HC11",
   "Freescale HC16": "HC16",
   "Freescale RS08": "RS08",
+  "Hitachi H8": "H8",
   "Honeywell Bull DPS-88": "DPS-88",
   "IBM ESA/390": "ESA/390",
   "IBM Stretch": "Stretch",
@@ -130,9 +135,11 @@
   "Motorola DSP56000": "DSP56000",
   "Motorola S08": "S08",
   "RCA CDP1802": "CDP1802",
+  "TI C6000": "C6000",
   "Toshiba MeP": "MeP",
   "Zilog Z800": "Z800",
-  "Zilog Z8000": "Z8000"
+  "Zilog Z8000": "Z8000",
+  "z/Architecture": "zArch"
  },
  "verdicts": {
   "CDC STAR-100\tSTAR-100": [
@@ -198,6 +205,10 @@
   "Zilog Z800\tZ800": [
    "no",
    "Z800 is a disambiguation page; it could mean other things."
+  ],
+  "z/Architecture\tzArch": [
+   "no",
+   "Not an established short form; people write z/Arch rarely, zArch is uncommon and ambiguous."
   ]
  }
 }

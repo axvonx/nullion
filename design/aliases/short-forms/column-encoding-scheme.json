@@ -19,9 +19,11 @@
   "Varint-SU",
   "bit packing",
   "delta byte array",
+  "double delta encoding",
   "front coding",
   "group varint",
-  "pseudodecimal encoding"
+  "pseudodecimal encoding",
+  "variable-byte encoding"
  ],
  "proposed": {
   "pseudodecimal encoding": "Pseudodecimal"

@@ -28,6 +28,7 @@
   "Configuration Menu Language",
   "Constraint Handling Rules",
   "DIGITAL Command Language (DCL)",
+  "Device Tree Source",
   "Dialog Control Language",
   "Distributed Application Specification Language",
   "E verification language",
@@ -51,6 +52,7 @@
   "Gesture Description Language",
   "Glade XML",
   "Goal-oriented Requirements Language",
+  "Godot shading language",
   "Grammatical Framework",
   "Graphics Layout Engine",
   "HAL/S",
@@ -116,7 +118,9 @@
   "Work Flow Language",
   "XSL Formatting Objects",
   "Z notation",
-  "Zebra Programming Language"
+  "Zebra Programming Language",
+  "mIRC scripting language",
+  "regular expressions"
  ],
  "proposed": {
   "Arden Syntax": "Arden",
@@ -125,7 +129,8 @@
   "Glade XML": "Glade",
   "HILO HDL": "HILO",
   "Klerer-May System": "Klerer",
-  "PGF/TikZ": "TikZ"
+  "PGF/TikZ": "TikZ",
+  "mIRC scripting language": "mIRC"
  },
  "verdicts": {
   "Arden Syntax\tArden": [
@@ -155,6 +160,10 @@
   "PGF/TikZ\tTikZ": [
    "yes",
    "TikZ is the standard name, redirecting to PGF/TikZ."
+  ],
+  "mIRC scripting language\tmIRC": [
+   "no",
+   "mIRC is the IRC client application itself; the short form names the program, not just its language."
   ]
  }
 }

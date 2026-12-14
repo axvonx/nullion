@@ -16,7 +16,9 @@
   "CA-Realizer",
   "CPN-AMI",
   "Carbide.c++",
+  "Code::Blocks",
   "CodeCharge Studio",
+  "Dev-C++",
   "Dev-Pascal",
   "DevEco Studio",
   "Dolphin Smalltalk",
@@ -119,6 +121,7 @@
   "BlackBox Component Builder": "BlackBox",
   "Bricx Command Center": "Bricx",
   "CA-Realizer": "Realizer",
+  "Dev-C++": "Dev-C",
   "DevEco Studio": "DevEco",
   "Eclipse Che": "Che",
   "Eclipse Theia": "Theia",
@@ -149,6 +152,10 @@
   "CA-Realizer\tRealizer": [
    "no",
    "Realizer is a generic word; disambiguation page, rarely used for CA-Realizer."
+  ],
+  "Dev-C++\tDev-C": [
+   "yes",
+   "Dev-C redirects to Dev-C++; programmers commonly call it Dev-C, no other answer conflicts."
   ],
   "DevEco Studio\tDevEco": [
    "yes",

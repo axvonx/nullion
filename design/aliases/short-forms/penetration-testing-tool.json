@@ -5,6 +5,7 @@
   "0trace.sh",
   "AD-Miner",
   "ADAPE-Script",
+  "Angry IP Scanner",
   "Athena SSL Scanner",
   "Attack Surface Mapper",
   "Backdoor Factory",
@@ -24,6 +25,7 @@
   "Cisco Global Exploiter",
   "Cisco Torch",
   "Cloud Container Attack Tool",
+  "Cobalt Strike",
   "Cookie Cadger",
   "Core Impact",
   "Cryptohaze Multiforcer",
@@ -52,6 +54,7 @@
   "Hyperion Crypter",
   "IIS ShortName Scanner",
   "ISR-Evilgrade",
+  "Immunity Debugger",
   "Industrial Exploitation Framework",
   "Infection Monkey",
   "Infernal Twin",
@@ -127,6 +130,7 @@
   "WiFi Coconut",
   "WiFi Pineapple",
   "WiFi-Pumpkin",
+  "Windows Credential Editor",
   "Windows Credentials Editor",
   "Windows Exploit Suggester",
   "WordPress Exploit Framework",
@@ -362,6 +366,7 @@
   "zeus-scanner"
  ],
  "proposed": {
+  "Angry IP Scanner": "Angry IP",
   "Bash Bunny": "Bunny",
   "Cain & Abel": "Cain",
   "Charles Proxy": "Charles",
@@ -406,6 +411,10 @@
   "xxxpwn-smart": "xxxpwn"
  },
  "verdicts": {
+  "Angry IP Scanner\tAngry IP": [
+   "yes",
+   "Angry IP is the common name for Angry IP Scanner; no other well-known thing shares it."
+  ],
   "Cain & Abel\tCain": [
    "yes",
    "Cain is commonly used for Cain & Abel tool in security context"

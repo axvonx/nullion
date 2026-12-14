@@ -41,11 +41,15 @@
   "U-Net",
   "Unorganised machine",
   "bidirectional recurrent neural network",
+  "capsule neural network",
+  "cascade-correlation network",
+  "cellular neural network",
   "denoising autoencoder",
   "early-exit network",
   "graph isomorphism network",
   "highway network",
   "hyper basis function network",
+  "memory network",
   "modular neural network",
   "neural ODE",
   "neural gas",
@@ -55,9 +59,18 @@
   "recursive neural network",
   "region-based convolutional neural network",
   "relation network",
-  "tensor product network"
+  "residual neural network",
+  "tensor product network",
+  "vision transformer"
  ],
  "proposed": {
-  "Hopfield network": "Hopfield"
+  "Hopfield network": "Hopfield",
+  "capsule neural network": "Capsule"
+ },
+ "verdicts": {
+  "capsule neural network\tCapsule": [
+   "no",
+   "Bare 'Capsule' is a generic word and disambiguation; not used alone for this architecture."
+  ]
  }
 }

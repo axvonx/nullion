@@ -149,7 +149,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 - SiS 300 (auto)
 - Glaze3D (auto)
 - Professional Graphics Controller | PGC | IBM PGC (auto)
-- IBM 8514/A | 8514/A | ibm8514a (auto)
+- IBM 8514/A | 8514/A | ibm8514a | 8514 (auto)
 - Hercules InColor Card | InColor (auto)
 - Plantronics Colorplus | Colorplus (auto)
 - Quadram Quadcolor | Quadcolor (auto)

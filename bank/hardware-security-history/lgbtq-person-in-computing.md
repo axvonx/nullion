@@ -37,7 +37,7 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 - Emma Haruka Iwao (auto)
 - Maddy Thorson (auto)
 - Maia Arson Crimew | Crimew (auto)
-- Coraline Ada Ehmke (auto)
+- Coraline Ada Ehmke | Ehmke (auto)
 - Ellen Ullman (auto)
 - Megan Smith (auto)
 
