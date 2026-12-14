@@ -54,6 +54,12 @@ queue current").
    moved down with their note (ZGC). Untick to keep one (`owner: womm` makes that answer the pick, `owner: keep`
    leaves it), then tell Claude: it drops the ticked notes and makes a note outside the picks a load-time error.
 
+7. **`REVIEW-short-forms.md`: 53 one-word aliases that are dictionary words (2026-12-14), 9 recommended drops.**
+   The short-forms pass added them to `(auto)` lines, and a player who types the plain word scores that answer
+   ("tutor" scores the Tomy Tutor). Claude recommends dropping 9 (Tutor, Trial, Tach, Che, Chopper, Slingshot, Valley,
+   Poly, Retire) and keeping 44 that are the names people use (Impala, Geode, Seam). Those reads are guessed, not
+   sourced. A tick keeps and an untick drops; then tell Claude, and it drops them through bankedit.
+
 ## Three drafts just under the recall bar (2026-12-07)
 
 Their Inboxes are triaged and re-source is done; each is 3–6 points short of the 80% head-recall bar, and some of the
@@ -111,6 +117,16 @@ The doc also lists two cleanups a script could do once you say so: the 14 clashi
 
 ## 0. Open decisions from the bank work
 
+- **top-level-domain's two confirmed undotted names (2026-12-14): `su` → `.su`, `tp` → `.tp`?** The page reader
+  had stripped leading dots, so 656 `(auto)` names and 7 Inbox lines are re-dotted (`.com`, `.io`). These two are
+  confirmed lines, and only you can rename them. Matching is the same either way: the game's key drops the dot. The
+  name shows on the reveal, and typing the other spelling asks for a correction. Say yes, and Claude renames both.
+  Left as they are: 58 names written as brands (Audi, Abu Dhabi, AAA), 5 capitalised Inbox lines (Microsoft, NEC,
+  AlSaudiah) and Inbox `volvo` (it clashes with the tiered `.volvo`, one of the 14 clash lines).
+- **software-easter-egg can be approved (2026-12-14) once you confirm its picks.** Its Inbox triage and rerun took head
+  recall from 62% to 88% (bar 80%), and the run is complete. Its Bit Flip (The Book of Mozilla) and Works on my
+  machine (Emacs M-x doctor) are the pipeline's preliminary picks (reasons and contenders are in
+  `bank/reports/software-easter-egg.md`). Confirm or swap them, and Claude approves it.
 - **hardware-flaw's Bit Flip (2026-12-14): pick one.** The draft (`bank/hardware-security-history/hardware-flaw.md`,
   11 answers plus 3 in the Inbox) can't advance without exactly one Bit Flip, and its rerun stopped there. The three
   candidates come from the filter's shortlist (`bank/reports/hardware-flaw.md`). Claude wrote the stories from memory and
