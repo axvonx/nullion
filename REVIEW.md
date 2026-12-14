@@ -48,7 +48,9 @@ queue current").
    need you contain a phrase the game's matcher accepts. Most of those are contradictions, not giveaways: "not
    PowerShell" while PowerShell is a Unix shell answer, "not Base64", "not network filesystems" while NFS is
    accepted. Read it beside sheet 3: where you take a reword, say whether the subtitle still applies. Tick, then tell
-   Claude: it moves the ticked ones into the game (a player-visible change, so a version line).
+   Claude: it moves the ticked ones into the game (a player-visible change, so a version line). **2026-12-14:** align's
+   step 3 rewrote 34 of them so the card's out-rules show (each item says what it replaced); they are unticked for
+   you, and 7 name an accepted answer.
 6. **`REVIEW-notes.md`: 72 answer notes the game no longer shows (2026-12-07), all ticked to drop.** The reveal shows
    a bank note only on a Bit Flip or Works on my machine answer; these sit on other tiers, mostly old picks a re-pick
    moved down with their note (ZGC). Untick to keep one (`owner: womm` makes that answer the pick, `owner: keep`
