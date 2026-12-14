@@ -30,7 +30,7 @@ id: template-engine · domain: languages-tools · status: approved
 
 ## Memory leak
 - FreeMarker | FTL | Apache FreeMarker (auto)
-- Nunjucks (auto)
+- Nunjucks | Nunjucks.js (auto)
 - Template Toolkit | Text Template Transformation Toolkit | T4 (auto)
 - marko (auto)
 - StringTemplate (auto)

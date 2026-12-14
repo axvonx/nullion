@@ -13,7 +13,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Nixie tube | Nixie | nixie display
 
 ## Null pointer exception
-- E Ink | Electronic paper | e-paper | Digital paper (auto)
+- E Ink | Electronic paper | e-paper | Digital paper | Electronic ink (auto)
 - segment display | Seven-segment display (auto)
 - LED video wall | LED wall | LED video display (auto)
 - QLED | Quantum dot LED (auto)
@@ -34,7 +34,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - QD-LED (auto)
 - Holographic screen (auto)
 - Laser TV (auto)
-- Sixteen-segment display (auto)
+- Sixteen-segment display | 16-segment display (auto)
 
 ## Race condition
 - split-flap display | Solari board | split-flap (auto)
@@ -46,7 +46,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - QD-OLED | quantum dot OLED (auto)
 - transflective liquid-crystal display (auto)
 - volumetric display | Swept-volume display (auto)
-- Liquid-crystal light valve (auto)
+- Liquid-crystal light valve | LCLV (auto)
 - CRT projector | CRT front projection (auto)
 - Carbon nanotube field-emission display | Carbon nanotubes (auto)
 - Electroluminescent quantum dots (QD-EL) | Electroluminescent Quantum Dots (auto)
@@ -55,7 +55,7 @@ id: display-technology · domain: everyday-computing · status: approved
 - Super LCD (auto)
 - Reflective LCD | reflective mode of operation (auto)
 - Transflective LCD (auto)
-- Fourteen-segment display (auto)
+- Fourteen-segment display | 14-segment display (auto)
 - Indiglo (auto)
 - Laser Phosphor Display (auto)
 - Autostereoscopic (auto)
@@ -117,9 +117,9 @@ id: display-technology · domain: everyday-computing · status: approved
 - ALiS (auto)
 - Digital Microshutter Display (auto)
 - Laser-powered phosphor display (auto)
-- Light-emitting electrochemical cell (auto)
+- Light-emitting electrochemical cell | LEC (auto)
 - Magic lantern (auto)
-- Organic light-emitting transistor (auto)
+- Organic light-emitting transistor | OLET (auto)
 - Thick-film dielectric electroluminescent | Thick-film dielectric electroluminescent technology (auto)
 - Film-type patterned retarder (FPR) | Film-type patterned retarder (auto)
 - MicroTiles (auto)

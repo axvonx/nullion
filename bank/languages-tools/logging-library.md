@@ -30,7 +30,7 @@ id: logging-library · domain: languages-tools · status: approved
 - loguru (auto)
 - glog | google-glog (auto)
 - Bunyan | node-bunyan (auto)
-- Apache Commons Logging | commons-logging (auto)
+- Apache Commons Logging | commons-logging | JCL (auto)
 
 ## Memory leak
 - log4cplus (auto)
@@ -49,8 +49,8 @@ id: logging-library · domain: languages-tools · status: approved
 - charmbracelet/log | https://github.com/charmbracelet/log (auto)
 
 ## Race condition
-- Flogger (auto)
-- Easylogging++ (auto)
+- Flogger | Google Flogger (auto)
+- Easylogging++ | easylogging (auto)
 - lager (auto)
 - scala-logging (auto)
 - rlog (auto)

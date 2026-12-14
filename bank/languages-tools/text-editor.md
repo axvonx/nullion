@@ -62,7 +62,7 @@ id: text-editor · domain: languages-tools · status: approved
   note: A modal editor that selects first and acts second, Vim's grammar inverted.
 
 ## Race condition
-- NEdit (auto)
+- NEdit | Nirvana Editor (auto)
 - Mousepad | Xfce Mousepad | Mousepad (software) (auto)
 - Leafpad | leafpad editor (auto)
 - Pluma | Pluma (text editor) (auto)
@@ -117,7 +117,7 @@ id: text-editor · domain: languages-tools · status: approved
 - SubEthaEdit (auto)
 - xnedit (auto)
 - EINE | EINE and ZWEI (auto)
-- Programmer's File Editor (auto)
+- Programmer's File Editor | PFE (auto)
 - Stevie | Stevie (text editor) (auto)
 - TeachText (auto)
 - VEDIT (auto)
@@ -209,10 +209,10 @@ id: text-editor · domain: languages-tools · status: approved
 - Brief (auto)
 - Epsilon (auto)
 - KEDIT (auto)
-- The SemWare Editor (auto)
+- The SemWare Editor | TSE (auto)
 - GoldED (auto)
 - Arachnophilia (auto)
-- TPU (auto)
+- TPU | Text Processing Utility (auto)
 - SOS (auto)
 - Eddie | Eddie (text editor) (auto)
 - CodeWright (auto)

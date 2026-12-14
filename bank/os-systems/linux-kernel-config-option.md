@@ -225,7 +225,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 - core scheduling (auto)
 - energy-aware scheduling | EAS (auto)
 - dynamic debug | dyndbg (auto)
-- transcendent memory (auto)
+- transcendent memory | tmem (auto)
 - TOMOYO | Tomoyo Linux (auto)
 - AFS | Andrew File System (auto)
 - configfs (auto)

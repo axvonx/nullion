@@ -90,7 +90,7 @@ id: code-formatter · domain: languages-tools · status: approved
 - BCPP (auto)
 - CSSTidy (auto)
 - add-trailing-comma (auto)
-- phpCB (auto)
+- phpCB | PHP Code Beautifier (auto)
 - sqlformat (auto)
 
 ## Heisenbug

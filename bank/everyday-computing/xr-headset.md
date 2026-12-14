@@ -50,7 +50,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Avegant Glyph (auto)
 - Windows Mixed Reality | HP WMR headset [ 56 ] (auto)
 - Meta 1 (auto)
-- NVIS nVisor SX | NVIS nVisor SX [ 4 ] (auto)
+- NVIS nVisor SX | NVIS nVisor SX [ 4 ] | nVisor SX (auto)
 - Orion (auto)
 - Project Haean | Project Haean glasses (auto)
 - Sulon Q (auto)

@@ -44,7 +44,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Dunavant triangle rules | Dunavant rules (auto)
 - Hammer–Marlowe rules (auto)
 - Lyness–Jespersen rules (auto)
-- Grundmann–Möller rules (auto)
+- Grundmann–Möller rules | Grundmann–Moeller rules (auto)
 - Keast rules (auto)
 - Xiao–Gimbutas rules (auto)
 - Witherden–Vincent rules (auto)

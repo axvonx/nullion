@@ -4,7 +4,7 @@ id: emulator · domain: everyday-computing · status: approved
 
 ## Off-by-one
 - DOSBox | DOSBox Emulator (auto)
-- Virtual PC (auto)
+- Virtual PC | Connectix Virtual PC (auto)
 
 ## Null pointer exception
 - PCSX2 | PlayStation 2 emulator | PS2 emulator (auto)
@@ -79,7 +79,7 @@ id: emulator · domain: everyday-computing · status: approved
 - JSpeccy (auto)
 - LisaEm (auto)
 - MagiC64 (auto)
-- Neko Project II (auto)
+- Neko Project II | NP2 (auto)
 - RealSpectrum (auto)
 - SDLTRS (auto)
 - STEEm (auto)
@@ -147,7 +147,7 @@ id: emulator · domain: everyday-computing · status: approved
 - Kega Fusion | Kega (auto)
 - FreeDO (auto)
 - Kronos (auto)
-- Cxbx-Reloaded (auto)
+- Cxbx-Reloaded | Cxbx-R (auto)
 - Vita3K (auto)
 - ArcEm (auto)
 - B-Em (auto)

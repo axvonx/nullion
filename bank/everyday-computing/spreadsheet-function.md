@@ -112,7 +112,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - ISTEXT (auto)
 - LARGE (auto)
 - LEN (auto)
-- LN (auto)
+- LN | natural logarithm (auto)
 - LOG10 (auto)
 - MINUTE (auto)
 - MONTH (auto)

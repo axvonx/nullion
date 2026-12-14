@@ -59,7 +59,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - stooge sort (auto)
 - pigeonhole sort (auto)
 - bead sort | gravity sort (auto)
-- tree sort (auto)
+- tree sort | binary tree sort (auto)
 - patience sorting | patience sort (auto)
 - strand sort (auto)
 - Funnelsort | Cache-oblivious distribution sort (auto)

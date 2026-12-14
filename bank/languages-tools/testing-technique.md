@@ -13,7 +13,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - functional testing (auto)
 - manual testing (auto)
 - beta testing | beta test | beta tests (auto)
-- white-box testing | glass box testing | clear box testing (auto)
+- white-box testing | glass box testing | clear box testing | structural testing (auto)
 - stress testing | stress test | stress tests (auto)
 - alpha testing (auto)
 
@@ -22,7 +22,7 @@ id: testing-technique · domain: languages-tools · status: approved
 
 ## Null pointer exception
 - sanity testing (auto)
-- boundary value analysis | BVA (auto)
+- boundary value analysis | BVA | boundary value testing (auto)
 - equivalence partitioning | equivalence class partitioning (auto)
 - decision table testing | decision table (auto)
 - A/B testing | split testing | a/b (auto)
@@ -107,9 +107,9 @@ id: testing-technique · domain: languages-tools · status: approved
 - Concurrency testing | Concurrent testing (auto)
 - Test Template Framework (auto)
 - Decision-to-decision (DD) path testing | Decision-to-decision path (auto)
-- Dynamic application security testing (auto)
-- Hardware-in-the-loop testing | Hardware-in-the-loop simulation (auto)
-- Interactive application security testing (auto)
+- Dynamic application security testing | DAST (auto)
+- Hardware-in-the-loop testing | Hardware-in-the-loop simulation | HIL (auto)
+- Interactive application security testing | IAST (auto)
 
 ## Heisenbug
 - lazy systematic unit testing (auto)
@@ -131,10 +131,10 @@ id: testing-technique · domain: languages-tools · status: approved
 - metamorphic testing (auto)
 - operational acceptance testing (auto)
 - session-based testing (auto)
-- basis path testing (auto)
+- basis path testing | basis path method (auto)
 - classification tree method | CTM (auto)
 - soak testing | endurance testing | soak test (auto)
-- characterization test (auto)
+- characterization test | characterization testing (auto)
 - think aloud protocol (auto)
 - specification by example | SBE (auto)
 - recovery testing (auto)

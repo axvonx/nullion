@@ -73,7 +73,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - AbsoluteTelnet (auto)
 - Blink Shell (auto)
 - Extraterm (auto)
-- Kermit 95 (auto)
+- Kermit 95 | K95 (auto)
 - MacTerminal (auto)
 - Red Ryder (auto)
 - TN3270 Plus (auto)

@@ -24,7 +24,7 @@ id: bootloader · domain: hardware-security-history · status: approved
 - Grub2Win (auto)
 
 ## Race condition
-- ZFSBootMenu (auto)
+- ZFSBootMenu | ZBM (auto)
 - GRUB4DOS (auto)
 - m1n1 (auto)
 - barebox (auto)

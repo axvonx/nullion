@@ -23,7 +23,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - HuFu [ 75 ] (auto)
 
 ## Heisenbug
-- CROSS (auto)
+- CROSS | Codes and Restricted Objects Signature Scheme (auto)
 - FAEST (auto)
 - MQOM (auto)
 - QR-UOV (auto)

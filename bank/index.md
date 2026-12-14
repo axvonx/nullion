@@ -52,7 +52,7 @@
 | non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 127 | 126 | 14 |
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | approved | 73 | 71 | 8 |
 | numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | approved | 62 | 61 | 8 |
-| ode-solver | Name an ODE solver | data-graphics-algorithms | approved | 201 | 200 | 55 |
+| ode-solver | Name an ODE solver | data-graphics-algorithms | approved | 175 | 174 | 55 |
 | parsing-algorithm | Name a parsing algorithm | data-graphics-algorithms | approved | 52 | 50 | 11 |
 | physics-engine | Name a physics engine | data-graphics-algorithms | approved | 72 | 71 | 1 |
 | probability-distribution | Name a probability distribution | data-graphics-algorithms | draft | 256 | 255 | 1 |
@@ -152,7 +152,7 @@
 | smartphone-line | Name a smartphone line | everyday-computing | draft | 0 | 0 | 0 |
 | social-network | Name a social network, current or dead | everyday-computing | approved | 553 | 551 | 69 |
 | software-company | Name a software company, current or defunct | everyday-computing | draft | 0 | 0 | 0 |
-| software-easter-egg | Name a software Easter egg | everyday-computing | draft | 19 | 17 | 120 |
+| software-easter-egg | Name a software Easter egg | everyday-computing | draft | 52 | 50 | 84 |
 | software-failure | Name a software failure | everyday-computing | approved | 104 | 102 | 13 |
 | spreadsheet-function | Name a spreadsheet function | everyday-computing | approved | 504 | 502 | 4 |
 | streaming-device | Name a TV streaming box or media player device | everyday-computing | draft | 85 | 84 | 12 |

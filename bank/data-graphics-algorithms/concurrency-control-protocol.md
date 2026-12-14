@@ -58,7 +58,7 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - lock coupling | latch coupling (auto)
 - TL2 | Transactional Locking II (auto)
 - NOrec | No Ownership Records (auto)
-- multiple granularity locking (auto)
+- multiple granularity locking | MGL (auto)
 - conservative two-phase locking | C2PL (auto)
 - Hekaton (auto)
 - multiversion two-phase locking | MV2PL (auto)

@@ -66,7 +66,7 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - RuntimeClass | runtime-class-v1 (auto)
 - PriorityClass | priority-class-v1 (auto)
 - ValidatingAdmissionPolicyBinding | validating-admission-policy-binding-v1 (auto)
-- ValidatingAdmissionPolicy | validating-admission-policy-v1 (auto)
+- ValidatingAdmissionPolicy | validating-admission-policy-v1 | VAP (auto)
 - APIService | api-service-v1 (auto)
 - ControllerRevision | controller-revision-v1 (auto)
 - PodTemplate | pod-template-v1 (auto)

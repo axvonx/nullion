@@ -15,8 +15,8 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 - Rafael Reif (auto)
 - Cecilia Aragon (auto)
 - Juan Meza | Juan C. Meza (auto)
-- Richard A. Tapia (auto)
-- Teófilo F. Gonzalez (auto)
+- Richard A. Tapia | Richard Tapia (auto)
+- Teófilo F. Gonzalez | Teofilo Gonzalez (auto)
 
 ## Heisenbug
 - Manuel Blum | Blum (auto)

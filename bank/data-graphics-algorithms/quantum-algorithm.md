@@ -18,17 +18,17 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Hidden subgroup problem | Hidden subgroup (auto)
 - Quantum walk (auto)
 - Solovay–Kitaev algorithm | Solovay–Kitaev (auto)
-- Quantum Convolutional Neural Network | quantum convolutional (auto)
+- Quantum Convolutional Neural Network | quantum convolutional | QCNN (auto)
 - Adiabatic quantum optimization (auto)
 
 ## Race condition
-- Adiabatic quantum computation (auto)
+- Adiabatic quantum computation | AQC (auto)
 - Element distinctness | Element distinctness problem (auto)
 - HOMFLY polynomial estimation | HOMFLY polynomials (auto)
 - Hidden linear function problem (auto)
 - Hidden matching (auto)
 - Jones polynomial approximation | Jones polynomials (auto)
-- QGAN | Quantum Generative Adversarial Networks (auto)
+- QGAN | Quantum Generative Adversarial Networks | Quantum GAN (auto)
 - Swap test (auto)
 - Triangle finding algorithm | Triangle finding problem (auto)
 - Hidden shift problem (auto)
@@ -75,7 +75,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - quantum counting | Quantum counting algorithm | BHT algorithm (auto)
 - amplitude amplification (auto)
 - quantum walk search (auto)
-- Deutsch–Jozsa algorithm | Deutsch-Jozsa algorithm | Deutsch–Jozsa (auto)
+- Deutsch–Jozsa algorithm | Deutsch-Jozsa algorithm | Deutsch–Jozsa | DJ algorithm (auto)
 - Bernstein–Vazirani algorithm | Bernstein-Vazirani algorithm | Bernstein–Vazirani | BV algorithm (auto)
 - amplitude estimation | QAE | Quantum amplitude estimation (auto)
 - Shor's discrete logarithm algorithm (auto)
@@ -95,11 +95,11 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - linear combination of unitaries | LCU (auto)
 - quantum sort (auto)
 - Hidden shift algorithm (auto)
-- DQC1 (auto)
+- DQC1 | deterministic quantum computation with one clean qubit (auto)
 - Quantum Singular-Value Decomposition | QSVD Q. Singular-Value Decomposition (auto)
 - Grochow-Qiao group isomorphism algorithm | group isomorphism (auto)
 - Gradient Estimation and Learning Polynomials (auto)
-- quantum support vector machine | Quantum SVM (auto)
+- quantum support vector machine | Quantum SVM | QSVM (auto)
 
 ## Bit Flip
 - Aharonov–Jones–Landau algorithm | AJL algorithm

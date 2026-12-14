@@ -21,7 +21,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - Year 1582 problem (auto)
 - Year 1900 problem (auto)
 - Year 2100 problem (auto)
-- PlayStation 3 leap year bug (auto)
+- PlayStation 3 leap year bug | PS3 leap year bug (auto)
 
 ## Race condition
 - Year 2010 problem (auto)
@@ -37,7 +37,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 - NTP era rollover (auto)
 - HFS+ 2040 date rollover | HFS+ (auto)
 - Years 32,768 and 65,536 problems (auto)
-- iOS 1970 brick bug (auto)
+- iOS 1970 brick bug | iOS 1970 bug (auto)
 
 ## Bit Flip
 - Windows NT 49.7-day rollover

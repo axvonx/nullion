@@ -88,7 +88,7 @@ id: ode-solver · domain: data-graphics-algorithms · status: approved
 - Parallel Explicit RK (auto)
 - RK79 (auto)
 - Rosenbrock-W methods | Rosenbrock-W | ROSW (auto)
-- Symplectic integrator (auto)
+- Symplectic integrator | symplectic integration (auto)
 
 ## Heisenbug
 - Runge-Kutta-Fehlberg 7(8) | RKF78 (auto)

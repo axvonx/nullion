@@ -20,7 +20,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Meta AI (auto)
 - DeepSeek | DeepSeek (AI) (auto)
 - Perplexity AI (auto)
-- IBM Watson Assistant | Watson Assistant | Watson Assistant AI | IBM Watson (auto)
+- IBM Watson Assistant | Watson Assistant | Watson Assistant AI | IBM Watson | watsonx Assistant (auto)
 - Bixby | Samsung Bixby (auto)
 - ELIZA | Weizenbaum ELIZA (auto)
 - Replika (auto)

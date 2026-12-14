@@ -196,7 +196,7 @@ id: dec-computer · domain: hardware-security-history · status: approved
 - MicroVAX 3100 | uvax3100 (auto)
 - PDP-4 (auto)
 - Professional 300 | PRO-300 (auto)
-- Rainbow 100 (auto)
+- Rainbow 100 | DEC Rainbow 100 (auto)
 - PDP-5 (auto)
 - DECmate | decmate2 (auto)
 - PDP-12 (auto)

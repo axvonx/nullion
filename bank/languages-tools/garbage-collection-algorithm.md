@@ -44,11 +44,11 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - Morris algorithm (auto)
 - Sapphire (auto)
 - Deutsch-Schorr-Waite algorithm | Schorr-Waite (auto)
-- weighted reference counting (auto)
+- weighted reference counting | WRC (auto)
 - Bacon-Rajan cycle collection | Bacon-Rajan cycle collector (auto)
 - Appel collector (auto)
 - Beltway (auto)
-- snapshot-at-the-beginning (auto)
+- snapshot-at-the-beginning | SATB (auto)
 - Brooks forwarding pointer (auto)
 - mostly parallel GC (auto)
 - RC Immix (auto)
@@ -64,7 +64,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - deferred reference counting | DRC (auto)
 - LXR | Low-Latency, High-Throughput Garbage Collector (auto)
 - Appel-Ellis-Li real-time concurrent collection (auto)
-- Bartlett's mostly-copying collection | Bartlett's conservative-compacting collection (auto)
+- Bartlett's mostly-copying collection | Bartlett's conservative-compacting collection | mostly-copying GC (auto)
 - Goldberg's tagless garbage collection | Goldberg's tagless collection (auto)
 
 ## Bit Flip

@@ -82,7 +82,7 @@ id: linux-boot-parameter · domain: os-systems · status: approved
 - nopcid (auto)
 - nosmap (auto)
 - noexec32 (auto)
-- swiotlb (auto)
+- swiotlb | software I/O TLB (auto)
 - ramdisk_size (auto)
 - nohibernate (auto)
 - noefi (auto)

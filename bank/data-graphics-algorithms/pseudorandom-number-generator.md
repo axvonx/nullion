@@ -18,7 +18,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - xoroshiro | xoroshiro128+ | xoroshiro128 (auto)
 - MT19937-64 | MersenneTwister64 (auto)
 - KISS | Keep It Simple Stupid (auto)
-- RC4 (auto)
+- RC4 | ARC4 (auto)
 
 ## Memory leak
 - Dual EC DRBG | Dual EC | Dual Elliptic Curve Deterministic Random Bit Generator (auto)
@@ -26,11 +26,11 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 ## Race condition
 - Xorshift* (auto)
 - Middle Square Weyl Sequence RNG (auto)
-- Complementary multiply-with-carry (auto)
+- Complementary multiply-with-carry | CMWC (auto)
 - Rule 30 (auto)
 - Knuth ran | gsl_rng_knuthran (auto)
 - xorshiftr+ (auto)
-- Alternating step generator (auto)
+- Alternating step generator | ASG (auto)
 
 ## Heisenbug
 - Tausworthe generator | taus | taus113 | taus88 | Tausworthe | taus2 | gsl_rng_taus2 (auto)
@@ -66,7 +66,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - SplitMix | SplitMix64 | SplittableRandom (auto)
 - Park-Miller minimal standard | MINSTD | Park-Miller (auto)
 - lagged Fibonacci generator | LFG | lagged Fibonacci (auto)
-- ISAAC | ISAACRandom | ISAAC64 | ISAAC RNG (auto)
+- ISAAC | ISAACRandom | ISAAC64 | ISAAC RNG | Indirection, Shift, Accumulate, Add, and Count (auto)
 - xorshift128+ (auto)
 - Yarrow | Yarrow algorithm (auto)
 - Wichmann-Hill (auto)
@@ -94,7 +94,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Salsa20 (auto)
 - Blum Blum Shub | BBS (auto)
 - middle-square method | middle square | von Neumann middle-square (auto)
-- self-shrinking generator (auto)
+- self-shrinking generator | SSG (auto)
 - Wichmann–Hill generator (auto)
 - Naor–Reingold pseudorandom function | Naor-Reingold (auto)
 - Coveyou | gsl_rng_coveyou (auto)

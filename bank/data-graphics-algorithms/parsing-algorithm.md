@@ -13,7 +13,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - LR parser | LR parsing (auto)
 - PEG parsing | PEG parser | Parsing expression grammar (auto)
-- CYK algorithm | cyk | Cocke-Younger-Kasami | CYK parser (auto)
+- CYK algorithm | cyk | Cocke-Younger-Kasami | CYK parser | CKY | CKY parser (auto)
 - simple LR parser | SLR(1) | SLR parser | Simple LR | SLR | SLR parsing (auto)
 - LALR parser | LALR(1) | LALR(1) parser | LALR parsing | LALR | LookAhead LR (auto)
 - operator-precedence parser | operator precedence parsing | Operator precedence (auto)
@@ -42,7 +42,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 ## Heisenbug
 - tail recursive parser (auto)
 - Pika parsing | Pika parser (auto)
-- Unger's parsing method | Unger parser (auto)
+- Unger's parsing method | Unger parser | Unger parsing (auto)
 - Valiant's algorithm (auto)
 - Frost-Hafiz-Callaghan parsing (auto)
 - bounded-context parsing (auto)
@@ -63,7 +63,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - packrat parser | packrat parsing | Packrat (auto)
 - GLL parser | GLL parsing (auto)
 - Left-corner chart parser | Chart Left corner (auto)
-- Augmented transition network | simulates augmented recursive transition networks (auto)
+- Augmented transition network | simulates augmented recursive transition networks | Augmented transition network parser (auto)
 
 ## Bit Flip
 - parsing with derivatives | Derivative parsing | Brzozowski derivative parsing

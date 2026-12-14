@@ -14,7 +14,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 
 ## Race condition
 - Generalized FAST TCP (auto)
-- XCP (auto)
+- XCP | Explicit Control Protocol (auto)
 - HSTCP-LP | HSTCP-LP [ 45 ] (auto)
 - HyStart++ | RFC9406 (auto)
 - C2TCP | C2TCP [ 12 ] [ 13 ] (auto)
@@ -57,7 +57,7 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - Agile-SD (auto)
 - CDG | tcp_cdg | cc_cdg | CAIA Delay-Gradient (auto)
   note: CAIA Delay-Gradient — infers queue buildup from RTT gradients while coexisting with loss-based flows.
-- VCP (auto)
+- VCP | Variable Structure Congestion Control Protocol (auto)
 - MaxNet (auto)
 - Limited Slow-Start | RFC3742 (auto)
 - TCP ABE | RFC8511 (auto)

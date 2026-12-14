@@ -38,7 +38,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - Jotai | jotai.js (auto)
 - ng-redux (auto)
 - BLoC (auto)
-- React Easy State | https://github.com/solkimicreb/react-easy-state (auto)
+- React Easy State | https://github.com/solkimicreb/react-easy-state | Easy State (auto)
 - Riverpod (auto)
 
 ## Race condition

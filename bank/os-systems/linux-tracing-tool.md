@@ -7,7 +7,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - tcpdump (auto)
 
 ## Null pointer exception
-- eBPF | BPF (auto)
+- eBPF | BPF | extended Berkeley Packet Filter (auto)
 - ltrace (auto)
 - execsnoop (auto)
 - iolatency (auto)
@@ -27,7 +27,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - Valgrind | callgrind (auto)
 - auditd | Linux Audit (auto)
 - gprof (auto)
-- perf | perf_events | perf ftrace (auto)
+- perf | perf_events | perf ftrace | Linux perf (auto)
 - SystemTap | stap (auto)
   note: The pre-eBPF kernel scripting tool everyone remembers from the DTrace vs. Linux era.
 - ptrace (auto)
@@ -52,7 +52,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - irqsoff
 - uprobes | uprobe | uprobetracer (auto)
 - Perfetto trace processor (auto)
-- Linux Trace Toolkit (auto)
+- Linux Trace Toolkit | LTT (auto)
 - LatencyTOP (auto)
 - mtrace (auto)
 - Kernel markers (auto)
@@ -200,7 +200,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - zfsdist (auto)
 - zfsslower (auto)
 - KernelShark (auto)
-- rr (auto)
+- rr | Mozilla rr (auto)
 - boot-time tracing | boottime-trace (auto)
 - fprobe | fprobetrace | Fprobe-based Event Tracing (auto)
 - user_events (auto)
@@ -214,7 +214,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - blk (auto)
 - Trace Compass (auto)
 - Intel PT (auto)
-- CoreSight | CoreSight perf (auto)
+- CoreSight | CoreSight perf | ARM CoreSight (auto)
 - rtla (auto)
 - kretprobes (auto)
 - wakeup_dl
@@ -229,8 +229,8 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - fatrace (auto)
 - rtla hwnoise | hwnoise (auto)
 - System Trace Module (auto)
-- HiSilicon PCIe Tune and Trace (PTT) (auto)
-- DProbes (auto)
+- HiSilicon PCIe Tune and Trace (PTT) | HiSilicon PTT (auto)
+- DProbes | Dynamic Probes (auto)
 
 ## Bit Flip
 - mmiotrace

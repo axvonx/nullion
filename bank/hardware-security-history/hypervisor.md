@@ -3,7 +3,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 > a named hypervisor or virtual machine monitor software.
 
 ## Off-by-one
-- VirtualBox | vbox | Oracle VirtualBox | Oracle VM VirtualBox (auto)
+- VirtualBox | vbox | Oracle VirtualBox | Oracle VM VirtualBox | Sun VirtualBox (auto)
 
 ## Works on my machine
 - bhyve | FreeBSD bhyve
@@ -31,9 +31,9 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - CP/CMS (auto)
 - Microsoft Hyper-V Server (auto)
 - Oracle VM Server for x86 (auto)
-- PR/SM (auto)
+- PR/SM | Processor Resource/Systems Manager (auto)
 - Proxmox VE | Proxmox (auto)
-- User Mode Linux (auto)
+- User Mode Linux | UML (auto)
 
 ## Race condition
 - Firecracker | AWS Firecracker | Firecracker VMM (auto)
@@ -43,7 +43,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - pKVM (auto)
 - Blue Pill (auto)
 - CHARON (auto)
-- Cooperative Linux (auto)
+- Cooperative Linux | coLinux (auto)
 - HP Integrity Virtual Machines (auto)
 - Oracle VM Server for SPARC | LDoms / Oracle VM Server for SPARC (auto)
 - Microsoft Virtual Server 2005 R2 (auto)
@@ -61,7 +61,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - NOVA microhypervisor (auto)
 - Muen (auto)
 - NOVA | NOVA OS Virtualization Architecture (auto)
-- VMware GSX Server (auto)
+- VMware GSX Server | GSX Server (auto)
 - IBM PowerKVM | PowerKVM (auto)
 - Sun xVM Server | xVM Server (auto)
 - Xen Cloud Platform | XCP (auto)

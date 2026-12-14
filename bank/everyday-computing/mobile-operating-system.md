@@ -17,8 +17,8 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Windows Phone | Windows Phone 7 | Windows Phone 8 | Windows Phone 8.1 | Windows Phone 8.x | WP7 (auto)
 - BlackBerry 10 | BB10 (auto)
 - HarmonyOS | HarmonyOS 5 | Huawei HarmonyOS (auto)
-- Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 | Pocket PC | Pocket PC 2000 | Pocket PC 2002 (auto)
-- /e/ | /e/ (operating system) (auto)
+- Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 | Pocket PC | Pocket PC 2000 | Pocket PC 2002 | Windows Embedded CE (auto)
+- /e/ | /e/ (operating system) | eelo (auto)
 
 ## Memory leak
 - Fire OS | Amazon Fire OS (auto)

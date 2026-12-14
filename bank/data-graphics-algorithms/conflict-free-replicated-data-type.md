@@ -27,7 +27,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Chronofold (auto)
 - Logoot-Undo (auto)
 - 2P2P-Graph (auto)
-- MV-Register | Multi-value register (auto)
+- MV-Register | Multi-value register | Multi-valued register (auto)
 - RGA | Replicated Growable Array | CmRDT RGA | CRDT.Cm.RGA | CvRDT RGA | CRDT.Cv.RGA (auto)
 - Treedoc (auto)
 - Causal Tree (auto)

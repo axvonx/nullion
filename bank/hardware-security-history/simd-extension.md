@@ -3,7 +3,7 @@ id: simd-extension · domain: hardware-security-history · status: approved
 > a named SIMD instruction set extension for a processor architecture.
 
 ## Off-by-one
-- SSE | Streaming SIMD Extensions | SSE1 (auto)
+- SSE | Streaming SIMD Extensions | SSE1 | Katmai New Instructions | KNI (auto)
 - AVX | Advanced Vector Extensions | AVX1 (auto)
 
 ## Works on my machine
@@ -11,10 +11,10 @@ id: simd-extension · domain: hardware-security-history · status: approved
 
 ## Null pointer exception
 - SSE2 | Streaming SIMD Extensions 2 (auto)
-- AVX2 | Advanced Vector Extensions 2 (auto)
+- AVX2 | Advanced Vector Extensions 2 | Haswell New Instructions (auto)
 - AVX-512 | Advanced Vector Extensions 512 (auto)
 - MMX | Multimedia Acceleration eXtensions | multimedia extension | MMX instruction set | MMX technology | Intel MMX (auto)
-- NEON | Arm NEON | advanced simd extension | Advanced SIMD | AdvSIMD (auto)
+- NEON | Arm NEON | advanced simd extension | Advanced SIMD | AdvSIMD | ASIMD (auto)
 - SSE3 | Streaming SIMD Extensions 3 | Prescott New Instructions | PNI (auto)
 - SSE4.1 | Streaming SIMD Extensions 4.1 (auto)
 - SSSE3 | Supplemental SSE3 | Supplemental Streaming SIMD Extensions 3 (auto)

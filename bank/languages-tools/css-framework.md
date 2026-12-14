@@ -13,7 +13,7 @@ id: css-framework · domain: languages-tools · status: approved
 - Bulma | Bulma CSS (auto)
 - Foundation | Zurb Foundation | Foundation CSS (auto)
 - Materialize | Materialize CSS | Materialize CSS framework (auto)
-- Bootstrap Material Design (auto)
+- Bootstrap Material Design | BMD (auto)
 - Kickstart (auto)
 - daisyUI (auto)
 
@@ -33,7 +33,7 @@ id: css-framework · domain: languages-tools · status: approved
 - Blueprint (auto)
 - Concise CSS (auto)
 - Material Components Web (auto)
-- U.S. Web Design System (auto)
+- U.S. Web Design System | USWDS (auto)
 - XP.css (auto)
 - awsm.css (auto)
 
@@ -47,7 +47,7 @@ id: css-framework · domain: languages-tools · status: approved
 - 7.css (auto)
 - 98.css (auto)
 - Marx (auto)
-- Material Design for Bootstrap | Material Design for Bootstrap v5 & v4 (auto)
+- Material Design for Bootstrap | Material Design for Bootstrap v5 & v4 | MDBootstrap (auto)
 - Stacks (auto)
 - System.css (auto)
 - Tufte CSS (auto)

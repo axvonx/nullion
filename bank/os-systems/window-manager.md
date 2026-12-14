@@ -31,7 +31,7 @@ id: window-manager · domain: os-systems · status: approved
 - TinyWM (auto)
 
 ## Memory leak
-- EXWM (auto)
+- EXWM | Emacs X Window Manager (auto)
 - LeftWM (auto)
 - dwl (auto)
 - subtle (auto)

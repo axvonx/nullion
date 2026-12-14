@@ -5,7 +5,7 @@ id: turing-award-winner · domain: hardware-security-history · status: approved
 ## Off-by-one
 - Dennis Ritchie | Ritchie | Dennis M. Ritchie (auto)
 - Donald Knuth | Knuth | Donald E. Knuth | Don Knuth (auto)
-- Tim Berners-Lee | Berners-Lee | Sir Tim Berners-Lee | TBL (auto)
+- Tim Berners-Lee | Berners-Lee | Sir Tim Berners-Lee | TBL | Timothy Berners-Lee (auto)
 - Geoffrey Hinton | Hinton | Geoff Hinton (auto)
 
 ## Works on my machine
@@ -14,8 +14,8 @@ id: turing-award-winner · domain: hardware-security-history · status: approved
 - Adi Shamir | Shamir (auto)
 - Alan Perlis | Perlis | Alan J. Perlis (auto)
 - Douglas Engelbart | Engelbart | Doug Engelbart | Douglas C. Engelbart (auto)
-- Edsger Dijkstra | Edsger W. Dijkstra | Dijkstra | Edsger Wybe Dijkstra (auto)
-- Fred Brooks | Frederick Brooks | Frederick P. Brooks | Brooks | Frederick P. Brooks Jr. (auto)
+- Edsger Dijkstra | Edsger W. Dijkstra | Dijkstra | Edsger Wybe Dijkstra | EWD (auto)
+- Fred Brooks | Frederick Brooks | Frederick P. Brooks | Brooks | Frederick P. Brooks Jr. | Fred P. Brooks (auto)
 - John Hennessy | John L. Hennessy | Hennessy (auto)
 - Tony Hoare | C. A. R. Hoare | Hoare | Sir Tony Hoare | Antony Hoare (auto)
 - Vint Cerf | Cerf | Vinton Cerf | Vinton G. Cerf | Vinton Gray Cerf (auto)
@@ -69,7 +69,7 @@ id: turing-award-winner · domain: hardware-security-history · status: approved
 - Raj Reddy | Reddy (auto)
 - Kenneth Iverson | Kenneth E. Iverson | Iverson | Ken Iverson (auto)
 - Peter Naur | Naur (auto)
-- William Kahan | Kahan (auto)
+- William Kahan | Kahan | Velvel Kahan (auto)
 
 ## Heisenbug
 - Juris Hartmanis | Hartmanis (auto)

@@ -60,13 +60,13 @@ id: orm · domain: languages-tools · status: approved
 - Enterprise Objects Framework | Enterprise Objects (auto)
 - RedBeanPHP (auto)
 - Beanie (auto)
-- Apache OJB (auto)
+- Apache OJB | OJB (auto)
 
 ## Race condition
 - Ormar (auto)
 - Storm | Storm ORM (auto)
 - Bookshelf (auto)
-- DBIx::Class (auto)
+- DBIx::Class | DBIC (auto)
 - Qcodo (auto)
 - gorp (auto)
 - Pop (auto)

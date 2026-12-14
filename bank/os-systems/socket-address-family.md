@@ -3,7 +3,7 @@ id: socket-address-family · domain: os-systems · status: approved
 > Any AF_ constant defined in the Linux or BSD socket headers for a socket domain.
 
 ## Off-by-one
-- AF_UNIX | Unix domain | Unix domain socket | AF_LOCAL | PF_UNIX | unix (auto)
+- AF_UNIX | Unix domain | Unix domain socket | AF_LOCAL | PF_UNIX | unix | Unix socket (auto)
 - AF_INET | IPv4 | PF_INET | inet | Internet (auto)
 
 ## Works on my machine
@@ -33,7 +33,7 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_ROSE | PF_ROSE (auto)
 - AF_ECONET | PF_ECONET | Econet (auto)
 - AF_CAIF | PF_CAIF (auto)
-- AF_NETBEUI | NetBEUI (auto)
+- AF_NETBEUI | NetBEUI | NBF (auto)
 - AF_WANPIPE | PF_WANPIPE (auto)
 - AF_LLC | PF_LLC (auto)
 - AF_NDRV | PF_NDRV (auto)
@@ -58,16 +58,16 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_X25 | x25 | PF_X25 (auto)
 - AF_APPLETALK | atalk | PF_APPLETALK (auto)
 - AF_DECnet | PF_DECnet | DECnet (auto)
-- AF_ISDN | PF_ISDN (auto)
+- AF_ISDN | PF_ISDN | ISDN (auto)
 - AF_SNA | SNA | PF_SNA (auto)
 - AF_AX25 | ax25 | PF_AX25 (auto)
 - AF_TIPC | tipc | PF_TIPC | Transparent Inter-Process Communication (auto)
 - AF_RDS | rds | Reliable Datagram Sockets | PF_RDS (auto)
 - AF_SMC | smc | PF_SMC | Shared Memory Communications (auto)
 - AF_HYPERV | Hyper-V sockets (auto)
-- AF_CCITT | CCITT (auto)
+- AF_CCITT | CCITT | PF_CCITT (auto)
 - AF_IB (auto)
-- AF_OSI | PF_OSI (auto)
+- AF_OSI | PF_OSI | OSI (auto)
 - AF_NFC | nfc | PF_NFC | Near Field Communication (auto)
 - AF_IEEE802154 | ieee802154 | PF_IEEE802154 | 802.15.4 (auto)
 - AF_IRDA | IrDA | PF_IRDA (auto)
@@ -75,7 +75,7 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_ATM | PF_ATM (auto)
 - AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
 - AF_QIPCRTR | qrtr | PF_QIPCRTR (auto)
-- AF_MPLS (auto)
+- AF_MPLS | MPLS (auto)
 
 ## Bit Flip
 - AF_CHAOS | PF_CHAOS | CHAOSnet

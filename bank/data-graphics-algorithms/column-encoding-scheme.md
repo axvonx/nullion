@@ -54,7 +54,7 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Elias-Fano (auto)
 - Bitshuffle (auto)
 - Chimp (auto)
-- Run-end encoding (auto)
+- Run-end encoding | Run-End Encoded (auto)
 - ALP | Adaptive Lossless floating-Point (auto)
 - Pco | pcodec (auto)
 - FFOR | fused frame of reference (auto)

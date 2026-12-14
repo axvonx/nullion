@@ -23,7 +23,7 @@ id: build-tool · domain: languages-tools · status: approved
 - CMake | Kitware CMake (auto)
 - Gradle | Gradle build (auto)
 - GN (auto)
-- Parcel (auto)
+- Parcel | parcel-bundler (auto)
 - Turborepo (auto)
 - NMAKE (auto)
 - Autotools | GNU Build System (auto)
@@ -87,7 +87,7 @@ id: build-tool · domain: languages-tools · status: approved
 - mk (auto)
 - Waf (auto)
 - Pants (auto)
-- BuildStream (auto)
+- BuildStream | bst (auto)
 - GYP | Generate Your Projects (auto)
 - NAnt (auto)
 - muon (auto)
@@ -103,11 +103,11 @@ id: build-tool · domain: languages-tools · status: approved
 - FASTBuild (auto)
 - build2 (auto)
 - Maak (auto)
-- Altair FlowTracer (auto)
-- OpenMake Meister | OpenMake Software Meister (auto)
+- Altair FlowTracer | FlowTracer (auto)
+- OpenMake Meister | OpenMake Software Meister | Meister (auto)
 - netsurf-buildsystem (auto)
 - Blade (auto)
-- LTIB (auto)
+- LTIB | Linux Target Image Builder (auto)
 
 ## Bit Flip
 - redo | goredo

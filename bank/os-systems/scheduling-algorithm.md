@@ -53,8 +53,8 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Two-level scheduling (auto)
 - 4BSD scheduler (auto)
 - Aging (auto)
-- Generic Cell Rate Algorithm (auto)
-- Low-latency queuing (auto)
+- Generic Cell Rate Algorithm | GCRA (auto)
+- Low-latency queuing | LLQ (auto)
 
 ## Heisenbug
 - Proportional-fair scheduling | PF scheduler (auto)

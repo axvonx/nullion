@@ -26,7 +26,7 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 ## Race condition
 - Needleman-Wunsch | Needleman–Wunsch algorithm | Needleman (auto)
 - Smith-Waterman | Smith–Waterman algorithm (auto)
-- Manhattan distance | Block distance or L1 distance or City block distance | Block distance (auto)
+- Manhattan distance | Block distance or L1 distance or City block distance | Block distance | Taxicab distance (auto)
 - Fuzzy score (auto)
 
 ## Heisenbug

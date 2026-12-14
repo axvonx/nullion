@@ -16,7 +16,7 @@ id: version-control-system · domain: languages-tools · status: approved
 ## Memory leak
 - PVCS | Polytron Version Control System (auto)
 - Visual SourceSafe | Microsoft Visual SourceSafe | VSS | SourceSafe (auto)
-- StarTeam (auto)
+- StarTeam | Borland StarTeam (auto)
 - ClearCase | IBM DevOps Code ClearCase | IBM ClearCase | Rational ClearCase (auto)
 - CVSNT (auto)
 - Team Foundation Version Control | TFVC (auto)
@@ -39,7 +39,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - Synergy (auto)
 - Dat (auto)
 - lakeFS (auto)
-- IBM Rational Team Concert (auto)
+- IBM Rational Team Concert | Rational Team Concert (auto)
 - IBM Configuration Management Version Control (auto)
 - Vault (auto)
 
@@ -59,7 +59,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - Veracity (auto)
 - Aegis (auto)
 - Codeville (auto)
-- Continuus (auto)
+- Continuus | Telelogic Continuus (auto)
 - GNU CSSC | CSSC (auto)
 - SVK (auto)
 - Gitless (auto)

@@ -16,7 +16,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - truncated SVD | truncated singular value decomposition | randomized SVD | block Krylov SVD (auto)
 
 ## Memory leak
-- Jordan normal form | Jordan canonical form | Jordan decomposition (auto)
+- Jordan normal form | Jordan canonical form | Jordan decomposition | Jordan form (auto)
 - Rank decomposition (auto)
 - LDLᵀ (auto)
 - Pivoted Cholesky | CholeskyPivoted (auto)
@@ -42,7 +42,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Aasen factorization (auto)
 - Parlett–Reid factorization (auto)
 - UTV decomposition (auto)
-- Weyr canonical form (auto)
+- Weyr canonical form | Weyr form (auto)
 - Lanczos bidiagonalization (auto)
 - Bayesian probabilistic matrix factorization | BPMF (auto)
 - Semi-NMF (auto)

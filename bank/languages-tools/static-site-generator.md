@@ -262,7 +262,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Susi (auto)
 - Taft (auto)
 - Tarbell (auto)
-- tclssg (auto)
+- tclssg | Tcl Static Site Generator (auto)
 - Techy (auto)
 - Teedoc (auto)
 - Templer (auto)

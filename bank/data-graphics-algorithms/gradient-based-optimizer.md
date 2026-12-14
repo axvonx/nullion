@@ -18,7 +18,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 ## Memory leak
 - Levenberg-Marquardt | LM | damped least-squares (auto)
 - DP-SGD | optax.contrib.dpsgd (auto)
-- Subgradient method (auto)
+- Subgradient method | subgradient descent (auto)
 
 ## Race condition
 - BFGS | Broyden-Fletcher-Goldfarb-Shanno (auto)
@@ -42,7 +42,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - AdaGrad-Norm (auto)
 - diffGrad (auto)
 - nonlinear conjugate gradient | Nonlinear conjugate gradient method (auto)
-- proximal gradient descent | proximal gradient | ISTA | Proximal gradient method | ProximalGradientDescentOptimizer (auto)
+- proximal gradient descent | proximal gradient | ISTA | Proximal gradient method | ProximalGradientDescentOptimizer | forward-backward splitting (auto)
 - coordinate descent | stochastic coordinate descent (auto)
 - mirror descent (auto)
 - Frank-Wolfe | conditional gradient | Frank–Wolfe algorithm (auto)
@@ -53,7 +53,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - AMSGrad (auto)
 - AdaBelief (auto)
 - Sophia | Second-order Clipped Stochastic Optimization (auto)
-- K-FAC (auto)
+- K-FAC | Kronecker-Factored Approximate Curvature (auto)
 - Hessian-free optimization (auto)
 - signSGD (auto)
 - NAdam | Nesterov-accelerated Adam | NAdamW | optax.nadamw (auto)
@@ -69,13 +69,13 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - SOAP (auto)
 - AdEMAMix | Simplified AdEMAMix | optax.contrib.ScaleBySimplifiedAdEMAMixState (auto)
 - ADOPT (auto)
-- Barzilai–Borwein method | Barzilai-Borwein (auto)
-- COCOB (auto)
+- Barzilai–Borwein method | Barzilai-Borwein | BB method (auto)
+- COCOB | Continuous Coin Betting (auto)
 - DoG | Distance over Gradients (auto)
-- GaLore (auto)
+- GaLore | Gradient Low-Rank Projection (auto)
 - MoMo (auto)
 - ACProp (auto)
-- Landweber iteration (auto)
+- Landweber iteration | Landweber method (auto)
 - Sharpness-Aware Minimization | SAM (auto)
 - SM3 | optax.sm3 (auto)
 - Lion | Evolved Sign Momentum (auto)
@@ -92,7 +92,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - MoMo-Adam | optax.contrib.MomoAdamState (auto)
 - Schedule-Free SGD | optax.contrib.schedule_free_sgd (auto)
 - Quickprop (auto)
-- Stochastic gradient Langevin dynamics (auto)
+- Stochastic gradient Langevin dynamics | SGLD (auto)
 
 ## Bit Flip
 - Shampoo

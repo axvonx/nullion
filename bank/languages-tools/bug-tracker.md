@@ -40,14 +40,14 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Linear (auto)
 - Forgejo (auto)
 - OpenProject (auto)
-- Phabricator (auto)
+- Phabricator | Phab (auto)
 
 ## Race condition
 - Phabricator Maniphest | Maniphest (auto)
 - ChiliProject (auto)
 - Phorge (auto)
 - Google Issue Tracker | Buganizer (auto)
-- Debbugs | Debian Bug Tracking System (auto)
+- Debbugs | Debian Bug Tracking System | Debian BTS (auto)
 - Apache Bloodhound (auto)
 - Axosoft (auto)
 - Fossil (auto)

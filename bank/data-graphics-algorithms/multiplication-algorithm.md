@@ -23,7 +23,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 
 ## Race condition
 - FOIL method | First Outer Inner Last (auto)
-- Montgomery multiplication (auto)
+- Montgomery multiplication | Montgomery modular multiplication (auto)
 - Schönhage–Strassen algorithm | Schönhage-Strassen algorithm (auto)
 - Napier's bones (auto)
 - Preparata–Sarwate algorithm (auto)
@@ -53,7 +53,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Ethiopian multiplication (auto)
 - Baugh–Wooley | Baugh–Wooley multiplication (auto)
 - Booth-encoded Wallace tree (auto)
-- Modified Booth encoding | Radix-4 Booth encoding (auto)
+- Modified Booth encoding | Radix-4 Booth encoding | Modified Booth (auto)
 - Vedic multiplication | Urdhva Tiryagbhyam (auto)
 - Sequential shift-add multiplier (auto)
 - Karatsuba over GF(2^m) (auto)
@@ -63,7 +63,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Nussbaumer multiplication | Nussbaumer (auto)
 - Carry-save multiplier (auto)
 - Quarter-square multiplication (auto)
-- Mitchell's logarithmic multiplier (auto)
+- Mitchell's logarithmic multiplier | Mitchell multiplier (auto)
 - Toom-4 | Toom-Cook-4 (auto)
 - Bit-serial multiplier (auto)
 - Booth-encoded array multiplier (auto)
@@ -75,11 +75,11 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Canonical signed digit multiplication | CSD multiplication (auto)
 - Modified Baugh–Wooley (auto)
 - Lattice multiplication | Grid method multiplication (auto)
-- Ancient Egyptian multiplication (auto)
+- Ancient Egyptian multiplication | Egyptian multiplication (auto)
 - Chinese-remainder-theorem multiplication | CRT multiplication (auto)
 - Systolic array multiplier (auto)
 - CORDIC-based multiplication | CORDIC multiplication (auto)
-- Prosthaphaeresis (auto)
+- Prosthaphaeresis | Prostaphaeresis (auto)
 - Irish logarithm (auto)
 
 ## Bit Flip

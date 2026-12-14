@@ -3,18 +3,18 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 > a named cryptographic hash function standard or published design.
 
 ## Off-by-one
-- MD5 (auto)
-- SHA-1 | sha1dgst (auto)
-- SHA-256 (auto)
+- MD5 | Message-Digest 5 (auto)
+- SHA-1 | sha1dgst | SHA-1 hash (auto)
+- SHA-256 | SHA2-256 (auto)
 - SHA-2 (auto)
 - Secure Hash Algorithms | SHA (auto)
 
 ## Null pointer exception
-- SHA-512 (auto)
+- SHA-512 | SHA2-512 (auto)
 - SHA-3 | Keccak | keccak1600 (auto)
 - SHA3-256 (auto)
 - SHA3-512 (auto)
-- SHA-224 (auto)
+- SHA-224 | SHA2-224 (auto)
 
 ## Memory leak
 - BLAKE3 (auto)
@@ -24,7 +24,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - BLAKE2b | BLAKE2 | BLAKE2X (auto)
 
 ## Heisenbug
-- Streebog | streebog_generic | GOST R 34.11-2012 (auto)
+- Streebog | streebog_generic | GOST R 34.11-2012 | Stribog (auto)
 - MDC-2 (auto)
 - Snefru (auto)
 - N-Hash (auto)
@@ -38,7 +38,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - Blue Midnight Wish (auto)
 - Panama | Panama (cryptography) (auto)
 - SWIFFT (auto)
-- KangarooTwelve | K12 (auto)
+- KangarooTwelve | K12 | KT128 (auto)
 - Gimli (auto)
 - Ascon-Hash | Ascon (auto)
 - Xoodyak (auto)
@@ -51,10 +51,10 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - Skein | Skein (hash function) (auto)
 - Groestl | Grøstl (auto)
 - JH | JH (hash function) (auto)
-- GOST R 34.11-94 | GOST | GOST (hash function) (auto)
+- GOST R 34.11-94 | GOST | GOST (hash function) | GOST 34.11-94 (auto)
 - RIPEMD-128 (auto)
-- SHA-384 (auto)
-- SHA-512/256 (auto)
+- SHA-384 | SHA2-384 (auto)
+- SHA-512/256 | SHA2-512/256 (auto)
 - ECHO (auto)
 - SHA-0 (auto)
 - SHAKE128 (auto)
@@ -87,7 +87,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 - SHA3-384 (auto)
 - ECOH (auto)
 - FSB (auto)
-- SHA-512/224 (auto)
+- SHA-512/224 | SHA2-512/224 (auto)
 - SIMD (auto)
 
 ## Bit Flip

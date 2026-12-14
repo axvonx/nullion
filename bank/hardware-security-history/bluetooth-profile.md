@@ -25,7 +25,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - Cycling Power Profile (auto)
 - Fitness Machine Profile (auto)
 - Insulin Delivery Profile (auto)
-- Internet Protocol Support Profile (auto)
+- Internet Protocol Support Profile | IPSP (auto)
 - Microphone Control Profile (auto)
 - Weight Scale Profile (auto)
 
@@ -37,7 +37,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - Global Navigation Satellite System Profile (auto)
 - Industrial Measurement Device Profile (auto)
 - Media Control Profile (auto)
-- Object Transfer Profile (auto)
+- Object Transfer Profile | OTP (auto)
 - Physical Activity Monitor Profile (auto)
 - Ranging Profile (auto)
 - Reconnection Configuration Profile (auto)

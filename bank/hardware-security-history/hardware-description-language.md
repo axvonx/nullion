@@ -4,7 +4,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 
 ## Off-by-one
 - Verilog | Verilog HDL | Verilog-2001 | Verilog-1995 | Verilog-2005 (auto)
-- VHDL | VHDL-2008 | VHDL-93 | VHSIC Hardware Description Language | VHDL-87 | VHDL-2002 | VHDL-2019 (auto)
+- VHDL | VHDL-2008 | VHDL-93 | VHSIC Hardware Description Language | VHDL-87 | VHDL-2002 | VHDL-2019 | VHSIC HDL (auto)
 
 ## Works on my machine
 

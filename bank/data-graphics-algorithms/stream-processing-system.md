@@ -29,7 +29,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 - Hazelcast Jet (auto)
 - PipelineDB (auto)
 - Benthos (auto)
-- FS2 (auto)
+- FS2 | Functional Streams for Scala (auto)
 - eKuiper (auto)
 
 ## Race condition

@@ -15,7 +15,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 ## Null pointer exception
 - subset sum | sum of subset | subset sum dynamic | subset sum problem (auto)
 - sequence alignment | sequence alignment problem (auto)
-- traveling salesman problem | travelling salesman problem | TSP | traveling salesman | TSP bitmask DP (auto)
+- traveling salesman problem | travelling salesman problem | TSP | traveling salesman | TSP bitmask DP | travelling salesperson problem | traveling salesperson problem (auto)
 - maximum subarray problem | Kadane's algorithm | maximum subarray (auto)
 - rod cutting | cut rod | rod cutting problem | Cut (auto)
 - unbounded knapsack | unbounded 0-1 knapsack | unbounded knapsack problem (auto)
@@ -77,7 +77,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Damerau–Levenshtein distance (auto)
 - forward algorithm (auto)
 - forward–backward algorithm (auto)
-- Warshall's algorithm (auto)
+- Warshall's algorithm | Roy–Warshall algorithm (auto)
 - word wrap problem (auto)
 - longest repeating subsequence (auto)
 - Seam carving (auto)

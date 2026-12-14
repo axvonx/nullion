@@ -22,7 +22,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - shadcn/ui | shadcn (auto)
 - jQuery UI (auto)
 - Blazor (auto)
-- Redux (auto)
+- Redux | Redux.js (auto)
 - Foundation | Zurb Foundation (auto)
 - Ant Design | antd (auto)
 - styled-components (auto)
@@ -85,10 +85,10 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - jQWidgets (auto)
 - jQuery Mobile (auto)
 - ng-admin (auto)
-- Meteor (auto)
+- Meteor | Meteor.js (auto)
 - Google Web Toolkit | GWT (auto)
 - DaisyUI (auto)
-- NextUI (auto)
+- NextUI | HeroUI (auto)
 - PrimeReact (auto)
 
 ## Race condition
@@ -103,14 +103,14 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - qooxdoo (auto)
 - SproutCore (auto)
 - WebSharper (auto)
-- WinJS (auto)
+- WinJS | Windows Library for JavaScript (auto)
 - UIkit (auto)
 - JointJS (auto)
-- ASP.NET AJAX (auto)
+- ASP.NET AJAX | Microsoft AJAX Library (auto)
 - Echo | Echo for Ajax servlets (auto)
 - Quasar | Quasar Framework (auto)
 - JsRender/JsViews (auto)
-- Ionic (auto)
+- Ionic | Ionic Framework (auto)
 
 ## Heisenbug
 - Angular Gridster (auto)
@@ -122,9 +122,9 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Chosen | Chosen.js (auto)
 - Polymer (auto)
 - ChocolateChip-JS | ChocolateChip (auto)
-- Analog (auto)
+- Analog | Analog.js (auto)
 - Apache Royale (auto)
-- Enyo (auto)
+- Enyo | Enyo.js (auto)
 - Glow (auto)
 - JavaScriptMVC (auto)
 - Lively Kernel (auto)
@@ -139,7 +139,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Onsen UI | Onsen (auto)
 - Spry Framework (auto)
 - Wink Toolkit (auto)
-- Materialize (auto)
+- Materialize | Materialize CSS (auto)
 
 ## Bit Flip
 - Hyperapp

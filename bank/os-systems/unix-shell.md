@@ -34,7 +34,7 @@ id: unix-shell · domain: os-systems · status: approved
 - Nash (auto)
 - dgsh (auto)
 - toysh (auto)
-- NGS (auto)
+- NGS | Next Generation Shell (auto)
 - Crush | liljencrantz/crush (auto)
 
 ## Heisenbug
@@ -45,7 +45,7 @@ id: unix-shell · domain: os-systems · status: approved
 - rush (auto)
 - v7sh (auto)
 - nsh | NuttX shell (auto)
-- lshell (auto)
+- lshell | Limited shell (auto)
 - bosh (auto)
 - etsh (auto)
 - mpibash (auto)

@@ -37,7 +37,7 @@ id: elf-section · domain: os-systems · status: approved
 - .SUNW_cap | Capabilities Section (auto)
 - .SUNW_symsort | Symbol Sort Sections (auto)
 - .SUNW_syminfo | Syminfo Table Section (auto)
-- .SUNW_ctf (auto)
+- .SUNW_ctf | CTF (auto)
 - .SUNW_ldynsym (auto)
 - .SUNW_move (auto)
 

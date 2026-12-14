@@ -47,7 +47,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Zenject (auto)
 - Managed Extensibility Framework (MEF) | Managed Extensibility Framework Overview -- MSDN (auto)
 - League Container | https://github.com/thephpleague/container (auto)
-- Kodein (auto)
+- Kodein | Kodein DI (auto)
 
 ## Race condition
 - Boost.DI (auto)
@@ -80,7 +80,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - punq (auto)
 - dry-container (auto)
 - HiveMind (auto)
-- Apache OpenWebBeans | OWB (auto)
+- Apache OpenWebBeans | OWB | OpenWebBeans (auto)
 - Jodd Petite (auto)
 - Pinject (auto)
 - Hypodermic (auto)
@@ -174,7 +174,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Castle MicroKernel | MicroKernel (auto)
 - Auryn (auto)
 - Seasar2 | Java's Seasar2 (auto)
-- LinFu (auto)
+- LinFu | LinFu.IOC (auto)
 - Puzzle.NFactory (auto)
 - Airframe (auto)
 - Dirk | https://github.com/hjohn/Dirk (auto)

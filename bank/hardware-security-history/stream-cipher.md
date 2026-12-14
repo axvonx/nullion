@@ -3,7 +3,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 > a named symmetric cipher that generates a keystream to encrypt data bit by bit or byte by byte.
 
 ## Off-by-one
-- RC4 | ARC4 | ARCFOUR | RC4+ | WEP RC4 (auto)
+- RC4 | ARC4 | ARCFOUR | RC4+ | WEP RC4 | Rivest Cipher 4 (auto)
 
 ## Works on my machine
 - Solitaire | Solitaire (cipher)
@@ -22,7 +22,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - CipherSaber (auto)
 
 ## Heisenbug
-- SNOW 2.0 (auto)
+- SNOW 2.0 | SNOW2 (auto)
 - WAKE | Word Auto Key Encryption | WAKE (cipher) (auto)
 - Phelix (auto)
 - LEVIATHAN | LEVIATHAN (cipher) (auto)
@@ -63,7 +63,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Spritz | Spritz (cipher) (auto)
 - Fruit (auto)
 - SNOW 3G | SNOW (auto)
-- SEAL | SEAL (cipher) (auto)
+- SEAL | SEAL (cipher) | Software-optimized Encryption Algorithm (auto)
 - Helix | Helix (cipher) (auto)
 - XSalsa20 (auto)
 - ChaCha8 (auto)
@@ -83,7 +83,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Polar Bear | Polar Bear (cipher) (auto)
 - SSS | SSS (cipher) (auto)
 - TSC-3 (auto)
-- Schlüsselgerät 41 (auto)
+- Schlüsselgerät 41 | SG-41 | Schluesselgeraet 41 (auto)
 - TRBDK3 YAEA (auto)
 - Grain 128a (auto)
 - ABC | ABC v1 | ABC v2 | ABC v3 (auto)

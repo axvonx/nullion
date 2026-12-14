@@ -48,9 +48,9 @@ id: linux-capability · domain: os-systems · status: approved
 - CAP_SYS_RESOURCE | SYS_RESOURCE (auto)
 - CAP_WAKE_ALARM | WAKE_ALARM (auto)
 - CAP_BPF (auto)
-- CAP_PERFMON (auto)
-- CAP_SYS_RAWIO (auto)
-- CAP_AUDIT_READ (auto)
+- CAP_PERFMON | PERFMON (auto)
+- CAP_SYS_RAWIO | SYS_RAWIO (auto)
+- CAP_AUDIT_READ | AUDIT_READ (auto)
 
 ## Bit Flip
 - CAP_DAC_READ_SEARCH | DAC_READ_SEARCH

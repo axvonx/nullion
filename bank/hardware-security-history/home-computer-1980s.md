@@ -10,7 +10,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Jupiter Ace
 
 ## Null pointer exception
-- VIC-20 | vic10 | Commodore VIC-20 (auto)
+- VIC-20 | vic10 | Commodore VIC-20 | VC-20 | VIC-1001 (auto)
 - Apple Macintosh 128K | mac128 | Mac 128K | Macintosh 128K | Macintosh | Apple Macintosh (auto)
 - Commodore 128 | C128 | CBM 128 (auto)
 - Sinclair ZX81 | ZX81 (auto)
@@ -18,7 +18,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Amiga | Commodore Amiga (auto)
 - TRS-80 Model III | TRS-80 Model 3 | Model III | TRS-80 III (auto)
 - ZX Spectrum | Sinclair ZX Spectrum | Sinclair Spectrum | Spectrum | Speccy | ZX Spectrum 48K | Sinclair ZX Spectrum 128 | Sinclair Spectrum 128 | ZX Spectrum +2 | Spectrum +2 | ZX Spectrum +2/+3 | Spectrum +2/+3 | ZX Spectrum 128 | Spectrum 128 | ZX Spectrum 16K/48K | Spectrum 16K/48K | Sinclair ZX Spectrum +2 | Sinclair Spectrum +2 and +3 (auto)
-- BBC Micro | bbc | bbcb | BBC Model B | Acorn BBC | Acorn BBC Micro | BBC Micro Model B | Acorn BBC Model B (auto)
+- BBC Micro | bbc | bbcb | BBC Model B | Acorn BBC | Acorn BBC Micro | BBC Micro Model B | Acorn BBC Model B | Beeb (auto)
 - Atari 800 | Atari 800XL (auto)
 - Amiga 500 | A500 | Amiga A500 (auto)
 - Commodore PET | CBM PET | PET 2001 (auto)
@@ -32,7 +32,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Apple IIgs | apple2gs | IIgs | 2GS (auto)
 - TRS-80 Color Computer | CoCo | Color Computer | TRS-80 CoCo | Tandy CoCo | TRS-80 Color Computer 1 | Tandy Colour Computer Model 1 | Tandy TRS-80 Color Computer (auto)
 - Amiga 1000 | A1000 (auto)
-- Apple Macintosh SE | apple mac se (auto)
+- Apple Macintosh SE | apple mac se | Mac SE (auto)
 
 ## Memory leak
 - Apple I | apple1 (auto)
@@ -49,8 +49,8 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Thomson MO6 | MO6 (auto)
 - Newbrain (auto)
 - Spectravideo SV-328 | SV 328 (auto)
-- Panasonic JR-100 (auto)
-- Panasonic JR-200 (auto)
+- Panasonic JR-100 | National JR-100 (auto)
+- Panasonic JR-200 | National JR-200 (auto)
 - Timex Sinclair TS2068 (auto)
 
 ## Race condition
@@ -124,15 +124,15 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 - Electronika BK-0010/BK-0011 | Electronika BK -0010/-0011 [ 118 ] (auto)
 - Explorer/85 (auto)
 - NEC PC-6001mkII (auto)
-- Radio-86RK (auto)
+- Radio-86RK | RK-86 (auto)
 - Texas Instruments CC-40 | TI CC-40 Review of CC 40 | CC-40 (auto)
 - Triumph-Adler Alphatronic PC (auto)
 - VideoBrain Family Computer | VideoBrain (auto)
-- Elektor Junior Computer (auto)
+- Elektor Junior Computer | Junior Computer (auto)
 - Ferguson Big Board | Ferguson Big Board [ 52 ] (auto)
 - Aamber Pegasus (auto)
 - Canon V-20 (auto)
-- FM-8 (auto)
+- FM-8 | Fujitsu FM-8 (auto)
 - Hector (auto)
 - IBM JX (auto)
 - MAX Machine (auto)
