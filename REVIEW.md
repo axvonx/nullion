@@ -119,7 +119,19 @@ Most of these lines are real items from exhaustive lists, so the open question i
 
 The doc also lists two cleanups a script could do once you say so: the 14 clashing lines, and the chess-engine version strings.
 
+**2026-12-14 (GitHub #2, #3):** inbox-triage now sends Sonnet's unsure lines to Opus with a Wikipedia lookup, and a
+failed precision sample reviews every line instead of failing the run; sweeps run it on what they add. That covers the
+first two groups above. Nothing has run it yet over the approved bank: that run is the next pipeline step once the bank
+is free, and the rulings above still decide the lines Opus is unsure of.
+
 ## 0. Open decisions from the bank work
+
+- **Bare language names for "Name a bytecode virtual machine" (2026-12-14, GitHub #5): branch `fix/matcher`, not
+  merged.** The matcher change that makes "Lua virtual machine", "Parrot VM", "P" (RISC-V) and "LU" count also makes
+  "java" → JVM, "ruby" → YARV and "erlang" → BEAM answers, through those entries' "Java virtual machine"-style
+  aliases. The scope says "not … languages". Recommended: accept it (a player naming the language means its VM, and
+  "Lua" already counts because that entry is named Lua), merge the branch and add a Ruling to `process-vm`'s card.
+  Your no keeps the branch out until the subject-suffix tails skip a bare language name.
 
 - **Aliases for confirmed lines (2026-12-14): add the ones you agree with by hand.** The alias pass over the approved
   categories proposed 66 aliases for confirmed lines; scripts may only propose there. The game's matcher and the

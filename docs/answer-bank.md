@@ -15,6 +15,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 - **What counts as an answer (decided 2026-11-26): named kinds.**
   - Anything experts name as a kind of the thing, in a real codebase, its docs or a paper, gets its own entry and its own tier. That covers designs (MCS lock) and named system primitives (Windows ERESOURCE, push lock and SRW lock; FreeBSD rmlock and sx lock; PostgreSQL LWLock and lock modes).
   - Plain bindings of a generic name are aliases of that name: `std::mutex` and `pthread_mutex` belong to mutex, `ReentrantLock` to recursive mutex.
+  - **Members of a numbered family or sibling set (owner, 2026-12-14, GitHub #11):** a sibling with its own article or datasheet (PowerPC 740 beside the 750; Macintosh SE beside the 128K) is its own answer with its own tier; one without either is an alias of the family entry (PowerPC 7xx). Scopes that rule out part numbers, SKUs and steppings still do. The sibling pass that applies this is `pins/sibling-pass.md`.
   - API calls, specific instances (`mmap_lock`), config symbols and states never count.
   - A player gives one answer per prompt, so overlapping entries never double-score. The rule only decides what's accepted and whether a system's own name earns its own tier.
   - Category-specific limits go in the file's `> Accepts:` line.
