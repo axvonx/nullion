@@ -101,9 +101,14 @@ def match(probes: dict[str, list[str]]) -> dict[str, dict[str, str]]:
 
 
 def multiword(b: BE.Bank) -> list:
-    """Tiered entries whose name has two or more words and no alias of one word."""
+    """Tiered entries whose name has two or more words and no one-word alias that is already a short form: one of the
+    name's own words (Fusion for Fusion 360) or an acronym (LVQ). Before 2026-12-14 any one-word alias excluded the
+    answer, so a code identifier (Newmark-beta's OrdinaryDiffEqNewmark) kept "Newmark" from ever being asked."""
+    def short_form(a: str, name: str) -> bool:
+        return misses.norm(a) in {misses.norm(w) for w in TOK.findall(name)} or (a.upper() == a and len(a) <= 8)
     return [(s, e) for s, e in b.tiered()
-            if len(TOK.findall(e.name)) >= 2 and not any(len(TOK.findall(a)) == 1 for a in e.names[1:])]
+            if len(TOK.findall(e.name)) >= 2
+            and not any(len(TOK.findall(a)) == 1 and short_form(a, e.name) for a in e.names[1:])]
 
 
 def unreached(ids: list[str]) -> dict[str, list[str]]:

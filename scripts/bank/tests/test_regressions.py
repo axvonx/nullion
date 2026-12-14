@@ -3448,6 +3448,14 @@ id: ode · domain: test · status: approved
     def test_a_singular_of_an_inbox_key_is_dropped(self):
         self.assertEqual(self.drop("Zebra", "Graham scan"), "a plural or singular of an Inbox line's key (Zebras)")
 
+    def test_an_identifier_alias_does_not_stop_the_short_form_question(self):
+        # 2026-12-14: Newmark-beta's alias OrdinaryDiffEqNewmark excluded it, so "Newmark" was never asked.
+        text = ("# Name an ODE solver\nid: ode · domain: test · status: approved\n> Anything.\n\n## Off-by-one\n"
+                "- Newmark-beta | OrdinaryDiffEqNewmark (auto)\n- Fusion 360 | Fusion (auto)\n"
+                "- learning vector quantization | LVQ (auto)\n\n## Bit Flip\n- Flip\n")
+        got = [e.name for _, e in SF.multiword(BE.Bank(pathlib.Path("ode.md"), text))]
+        self.assertEqual(got, ["Newmark-beta"])
+
     def test_word_runs_join_and_normalize(self):
         self.assertIn("webmatrix", SF.word_runs("ASP.NET Web Matrix"))
         self.assertIn("bezier", SF.word_runs("Bézier Workstation"))
