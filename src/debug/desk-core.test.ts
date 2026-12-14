@@ -54,7 +54,7 @@ describe('prompt desk', () => {
     const v = await desk.judge(q(ib.id), ib.name);
     expect(v.kind).toBe('rejected');
     if (v.kind === 'rejected') expect(v.inbox).toContainEqual({ name: ib.name, suggested: ib.suggested });
-  });
+  }, 30_000); // loads the whole bank: ~3-4 s under the full suite, over the 5 s default when the machine is busy
 
   it('a rejected guess that is another category’s answer names that category, drafts included', async () => {
     const v = await desk.judge(q('malware-family'), 'ransomware');
