@@ -7,6 +7,9 @@ import type { Game, Round } from '../game/game';
 import { manualStore } from '../game/manual';
 import { sound } from '../audio/sound';
 import { look, reducedMotion } from '../looks';
+import { prefs } from '../prefs';
+import { searchUrl } from '../search';
+import { bankSearchQuery } from '../data/bank';
 import { text } from '../text';
 import type { Scene } from '../render/scene';
 import { $, framesLabel, renderGlitchLine, replay, setText, sqSep } from './dom';
@@ -15,6 +18,18 @@ import { revealLayout } from './reveal-layout';
 import { tierIconSmall } from './tier-icons';
 import { playTierName } from './tier-name-fx';
 import { toCss, uiZoom } from './ui-scale';
+
+/** The answer's name as a web search in a new tab: plain text until hovered (`.wiki-ref`). */
+function searchLink(name: string, query: string): HTMLAnchorElement {
+  const a = document.createElement('a');
+  a.className = 'wiki-ref rv-search';
+  a.href = searchUrl(query, prefs.get().searchEngine);
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  a.textContent = name;
+  a.title = `Search: ${query}`;
+  return a;
+}
 
 /** Demos only: how long the rail lets a reveal sit before pressing "Unwind further" for you. Play waits for the player. */
 export const REVEAL_MS = 2400;
@@ -157,14 +172,17 @@ export class Reveal {
       // A bank note is a pick's story: only a pick tier shows it. A note left on an answer whose tier has since moved
       // falls back to the dynamic quip.
       const custom = (TIERS[lk.entry.tier].pick ? lk.entry.note : undefined) ?? dynamic;
-      this.showTier(lk.entry.tier, lk.entry.name, lk.pushed, custom);
+      this.showTier(lk.entry.tier, lk.entry.name, lk.pushed, custom, false, bankSearchQuery(r.question.id, lk.entry.name));
     } else {
       this.showTimeout(this.host.quipProvider?.(round, r, 'timeout'));
     }
   }
 
-  /** Full-screen reveal of an accepted answer's tier. Call when the dive lands. */
-  showTier(tier: TierId, name: string, frames: number, note?: string, glitchForce = false) {
+  /**
+   * Full-screen reveal of an accepted answer's tier. Call when the dive lands. With `search` (the answer's
+   * bank/search query) the name is a web search link, like the end card's answer sheet.
+   */
+  showTier(tier: TierId, name: string, frames: number, note?: string, glitchForce = false, search?: string) {
     this.stopNameFx();
     const t = TIERS[tier];
     const quips = TIER_QUIPS[tier];
@@ -175,7 +193,7 @@ export class Reveal {
     framesEl.className = 'rv-frames';
     framesEl.dataset.el = 'rvFrames';
     framesEl.textContent = `+${framesLabel(frames)}`;
-    this.answer.replaceChildren(name, sqSep(), framesEl);
+    this.answer.replaceChildren(search === undefined ? name : searchLink(name, search), sqSep(), framesEl);
     this.cancelGlitch?.();
     this.cancelGlitch = renderGlitchLine(this.line, line, { force: glitchForce, reduced: reducedMotion() });
     this.openFor(tier);

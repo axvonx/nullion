@@ -9,6 +9,7 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - Endless keeps the same 25 s per prompt at every depth instead of tightening to 16 s near the bottom (minor)
+- The reveal's answer name is a web search link, like the end card's answer sheet: plain until hovered, then a dotted underline and a help cursor (minor)
 
 ## 0.23.0-alpha — 2026-12-14
 

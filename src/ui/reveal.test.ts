@@ -59,6 +59,17 @@ afterEach(() => {
 });
 
 describe('Reveal', () => {
+  it("a played round's answer is a web search link (the end card's answer-sheet query); a demo's stays plain", () => {
+    const t = setup();
+    t.reveal.showTier('leak', 'spinlock', 3, undefined, false, 'spinlock busy waiting');
+    const a = t.q<HTMLAnchorElement>('.rv-answer a.wiki-ref');
+    expect(a.textContent).toBe('spinlock');
+    expect(decodeURIComponent(a.href).replaceAll('+', ' ')).toContain('spinlock busy waiting');
+    expect(a.target).toBe('_blank');
+    t.reveal.showTier('leak', 'spinlock', 3);
+    expect(t.q('.rv-answer a')).toBeNull();
+  });
+
   it('opens on a tier: name, answer, vignette and hold, and the console becomes Unwind further', () => {
     const t = setup();
     t.reveal.showTier('bitflip', 'Mercator', 13);
