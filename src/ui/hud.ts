@@ -1226,7 +1226,7 @@ ${REVEAL_HTML}`;
 
   /**
    * Bar fill, low-time state and the seconds readout that only appears when time is short. `left` is the share of
-   * the round's time left and `durationMs` the round's whole answer time (Endless rounds shrink with depth).
+   * the round's time left and `durationMs` the round's whole answer time.
    */
   private setWatchdog(left: number, durationMs: number, timed = true) {
     this.els.watchdog.style.transform = `scaleX(${left})`;

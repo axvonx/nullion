@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Endless keeps the same 25 s per prompt at every depth instead of tightening to 16 s near the bottom (minor)
+
 ## 0.23.0-alpha — 2026-12-14
 
 - Field Manual: three volumes on a shelf (I Daily, II Endless with every Endless-only page and lettered chapters, III blank until the Nulland Void); each page lives in one volume with its own habitat strip and an I · II · III mark that jumps between them, Volume II's rarity reads "% of runs", the book opens at the chapter of the layer you're at, and a Shelf bookmark zooms out (minor)

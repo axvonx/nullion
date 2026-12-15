@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { bankTestSet } from '../test-support/bank-set';
-import { ANSWER_MS, ENDLESS_HEARTS, ENDLESS_HEART_REFILL_FRAMES, endlessAnswerMs, rulesFor } from '../core/modes';
+import { ANSWER_MS, ENDLESS_HEARTS, ENDLESS_HEART_REFILL_FRAMES, rulesFor } from '../core/modes';
 import { Game, InvalidSaveError, READ_MS, hasAnswer } from './game';
 import type { AnswerSet } from '../core/answers';
 import { canPersistDaily, loadDaily, saveDaily } from './daily-save';
@@ -398,11 +398,9 @@ describe('game loop', () => {
       expect(() => same.restore(snap)).toThrow(/round 1 asks/);
     });
 
-    it('tightens the per-prompt watchdog timer at deeper layers', () => {
-      expect(endlessAnswerMs(0)).toBe(30000);
-      expect(endlessAnswerMs(700)).toBe(25000);
-      expect(endlessAnswerMs(1500)).toBe(20000);
-      expect(endlessAnswerMs(2200)).toBe(16000);
+    it('gives every mode the same watchdog at every depth', () => {
+      for (const mode of ['daily', 'endless', 'true-endless'] as const)
+        for (const depth of [0, 700, 1500, 2200, 9999]) expect(rulesFor(mode).answerMs(depth)).toBe(ANSWER_MS);
     });
   });
 });

@@ -14,7 +14,10 @@ import {
   type StackMode,
 } from './layers';
 
-/** Daily per-prompt watchdog. */
+/**
+ * Per-prompt watchdog, the same in every mode and at every depth (owner, 2026-12-14: Endless used to tighten it with
+ * depth; difficulty levels are pinned for later, `pins/difficulty-levels.md`).
+ */
 export const ANSWER_MS = 25000;
 /** Endless hearts: a run starts with 3; a timeout or skip costs one; at 0 the run ends in a Kernel Panic. */
 export const ENDLESS_HEARTS = 3;
@@ -76,14 +79,6 @@ export const ENDLESS_POOL: PoolRules = {
 
 /** True Endless (debug-only pocket universes): every domain and entry level alike. */
 const TRUE_ENDLESS_POOL: PoolRules = { homeShare: 0, stretches: [{ from: 0, home: null, maxEntry: 5, targetEntry: 3 }] };
-
-/** Endless per-prompt watchdog tightens as you descend deeper into the stack. */
-export function endlessAnswerMs(depth: number): number {
-  if (depth < endlessFrom('userspace')) return 30000;
-  if (depth < endlessFrom('vmm')) return 25000;
-  if (depth < endlessFrom('microcode')) return 20000;
-  return 16000;
-}
 
 /** How free-scroll (debug scroll mode) moves through a stack. */
 export interface ScrollRules {
@@ -205,7 +200,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     pool: ENDLESS_POOL,
     hearts: { max: ENDLESS_HEARTS, refillFrames: ENDLESS_HEART_REFILL_FRAMES, bitflipRestores: true },
     framesFor: endlessFrames,
-    answerMs: endlessAnswerMs,
+    answerMs: () => ANSWER_MS,
     persistsDaily: false,
     persistsRun: true,
     roundCounter: 'hearts',
@@ -235,7 +230,7 @@ export const MODE_RULES: Record<StackMode, ModeRules> = {
     // Debug-only pocket universes: unscaled frames, and hearts as the old strikes (no refills).
     hearts: { max: ENDLESS_HEARTS, refillFrames: 0, bitflipRestores: false },
     framesFor: tierFrames,
-    answerMs: endlessAnswerMs,
+    answerMs: () => ANSWER_MS,
     persistsDaily: false,
     persistsRun: false, // debug-only pocket universes
     roundCounter: 'hearts',
