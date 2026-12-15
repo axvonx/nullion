@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.22.0-alpha — 2026-12-14
+
 - The prompt's scope as one row: up to four ✓/✗ chips (or the subtitle until a category's chips ship) and a sources badge with a globe, also atop the end card's answer sheets; the book opens the full scope on a tap only, two misses no longer open a hint, the Answer sources setting is gone, pixel icons on the alert and an Enter keycap in the entry box, and higher-contrast scope text on the gui and bios forms (minor)
 - Phones: the tier gauge beside the stack hugs its icons at the right edge instead of stretching to the stack-frames line (patch)
 
