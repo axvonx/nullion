@@ -1,0 +1,2512 @@
+{
+ "3d-model-file-format": [],
+ "acpi-table": [
+  {
+   "chip": "other firmware tables",
+   "answer": "UEFI",
+   "tier": "Memory leak",
+   "why": "UEFI is firmware itself; reads as a non-ACPI firmware table"
+  }
+ ],
+ "apple-macintosh-model": [],
+ "approximate-nearest-neighbor-index": [
+  {
+   "chip": "vector databases",
+   "answer": "Vald",
+   "tier": "Memory leak",
+   "why": "Vald is a distributed vector search engine, commonly described as a vector database."
+  }
+ ],
+ "architectural-pattern": [],
+ "arm-core": [
+  {
+   "chip": "whole SoCs",
+   "answer": "A64FX",
+   "tier": "Race condition",
+   "why": "Fujitsu's A64FX is a complete processor/SoC, not a core design."
+  }
+ ],
+ "assistive-technology": [
+  {
+   "chip": "keyboards and mice",
+   "answer": "on-screen keyboard",
+   "tier": "Null pointer exception",
+   "why": "A keyboard, just a virtual one."
+  },
+  {
+   "chip": "keyboards and mice",
+   "answer": "Accessibility Keyboard",
+   "tier": "Null pointer exception",
+   "why": "Literally a keyboard."
+  },
+  {
+   "chip": "keyboards and mice",
+   "answer": "Camera Mouse",
+   "tier": "Heisenbug",
+   "why": "A mouse substitute (camera-based pointer)."
+  },
+  {
+   "chip": "keyboards and mice",
+   "answer": "HeadMouse",
+   "tier": "Heisenbug",
+   "why": "A mouse alternative, head-tracking pointer."
+  },
+  {
+   "chip": "keyboards and mice",
+   "answer": "Footmouse",
+   "tier": "Heisenbug",
+   "why": "A mouse operated by foot."
+  },
+  {
+   "chip": "keyboards and mice",
+   "answer": "OptiKey",
+   "tier": "Heisenbug",
+   "why": "An on-screen keyboard operated by eye tracking."
+  }
+ ],
+ "block-cipher": [],
+ "bluetooth-profile": [],
+ "bug": [
+  {
+   "chip": "error messages",
+   "answer": "Syntax error",
+   "tier": "Off-by-one",
+   "why": "Literally the compiler/interpreter error message players see"
+  },
+  {
+   "chip": "error messages",
+   "answer": "Type error",
+   "tier": "Null pointer exception",
+   "why": "Typically a runtime or compiler error message, e.g. TypeError"
+  },
+  {
+   "chip": "error messages",
+   "answer": "Uncaught exception",
+   "tier": "Null pointer exception",
+   "why": "Is the error message printed when a program crashes"
+  }
+ ],
+ "bus-standard": [
+  {
+   "chip": "wireless protocols",
+   "answer": "Wireless USB",
+   "tier": "Memory leak",
+   "why": "Wireless USB is itself a wireless protocol"
+  },
+  {
+   "chip": "wireless protocols",
+   "answer": "IrDA",
+   "tier": "Null pointer exception",
+   "why": "IrDA is an infrared wireless communication protocol"
+  },
+  {
+   "chip": "wireless protocols",
+   "answer": "NFC-WI",
+   "tier": "Heisenbug",
+   "why": "NFC wired interface is tied to NFC, a wireless protocol"
+  }
+ ],
+ "cache-replacement-policy": [],
+ "cad-software": [],
+ "character-encoding": [
+  {
+   "chip": "ciphers",
+   "answer": "Morse code",
+   "tier": "Memory leak",
+   "why": "Players often call Morse a cipher, though it is really a code."
+  }
+ ],
+ "ci-service": [
+  {
+   "chip": "code hosts",
+   "answer": "Azure DevOps",
+   "tier": "Null pointer exception",
+   "why": "Full platform including Azure Repos git hosting, not only CI"
+  }
+ ],
+ "classic-ai-program": [
+  {
+   "chip": "bare techniques",
+   "answer": "perceptron",
+   "tier": "Null pointer exception",
+   "why": "A learning algorithm/model, not a standalone program"
+  },
+  {
+   "chip": "bare techniques",
+   "answer": "ID3",
+   "tier": "Memory leak",
+   "why": "A decision-tree learning algorithm"
+  },
+  {
+   "chip": "bare techniques",
+   "answer": "C4.5",
+   "tier": "Memory leak",
+   "why": "A decision-tree learning algorithm"
+  },
+  {
+   "chip": "bare techniques",
+   "answer": "ADALINE",
+   "tier": "Heisenbug",
+   "why": "A neural network model/algorithm"
+  },
+  {
+   "chip": "bare techniques",
+   "answer": "Neocognitron",
+   "tier": "Heisenbug",
+   "why": "A neural network architecture"
+  },
+  {
+   "chip": "bare techniques",
+   "answer": "LeNet",
+   "tier": "Race condition",
+   "why": "A convolutional network architecture"
+  },
+  {
+   "chip": "bare techniques",
+   "answer": "Graphplan",
+   "tier": "Race condition",
+   "why": "A planning algorithm"
+  },
+  {
+   "chip": "bare techniques",
+   "answer": "Lernmatrix",
+   "tier": "Heisenbug",
+   "why": "An associative memory model"
+  }
+ ],
+ "clustering-algorithm": [],
+ "cms": [
+  {
+   "chip": "static site generators",
+   "answer": "Lektor",
+   "tier": "Memory leak",
+   "why": "Lektor is a static site generator."
+  },
+  {
+   "chip": "static site generators",
+   "answer": "Publii",
+   "tier": "Memory leak",
+   "why": "Publii is a static site CMS that generates static sites."
+  },
+  {
+   "chip": "wikis",
+   "answer": "Tiki Wiki CMS Groupware",
+   "tier": "Heisenbug",
+   "why": "Tiki Wiki is a wiki-based platform, with wiki in its name."
+  }
+ ],
+ "code-formatter": [
+  {
+   "chip": "linters",
+   "answer": "ktlint",
+   "tier": "Memory leak",
+   "why": "ktlint is a well-known Kotlin linter, and its alias says 'Kotlin lint'."
+  },
+  {
+   "chip": "linters",
+   "answer": "sqlfluff",
+   "tier": "Memory leak",
+   "why": "sqlfluff is primarily known as a SQL linter."
+  },
+  {
+   "chip": "linters",
+   "answer": "Ruff",
+   "tier": "Null pointer exception",
+   "why": "Ruff is best known as a fast Python linter."
+  }
+ ],
+ "code-smell": [
+  {
+   "chip": "bugs",
+   "answer": "buggy tests",
+   "tier": "Heisenbug",
+   "why": "Tests containing bugs; plainly reads as a bug"
+  }
+ ],
+ "collision-detection-algorithm": [],
+ "color-space": [],
+ "column-encoding-scheme": [],
+ "combinatorial-optimization-heuristic": [],
+ "compiler-optimization": [],
+ "complexity-class": [],
+ "computational-geometry-algorithm": [],
+ "computational-model": [
+  {
+   "chip": "hardware architectures",
+   "answer": "stack machine",
+   "tier": "Null pointer exception",
+   "why": "Stack machines are a real CPU architecture family."
+  },
+  {
+   "chip": "hardware architectures",
+   "answer": "Accumulator machine",
+   "tier": "Heisenbug",
+   "why": "Accumulator-based CPU design is a classic hardware architecture."
+  },
+  {
+   "chip": "hardware architectures",
+   "answer": "Topological quantum computer",
+   "tier": "Race condition",
+   "why": "A physical quantum hardware design, not an abstract model."
+  }
+ ],
+ "computer-port": [
+  {
+   "chip": "internal slots",
+   "answer": "edge connector",
+   "tier": "Race condition",
+   "why": "Card edge connectors are the internal expansion slots (PCI/PCIe/ISA) the chip excludes."
+  }
+ ],
+ "concurrency-control-protocol": [
+  {
+   "chip": "mutexes and locks",
+   "answer": "transactional mutex lock",
+   "tier": "Heisenbug",
+   "why": "Literally a mutex lock, so players would read it as excluded."
+  }
+ ],
+ "conflict-free-replicated-data-type": [],
+ "consensus-protocol": [
+  {
+   "chip": "blockchain coins",
+   "answer": "Algorand",
+   "tier": "Null pointer exception",
+   "why": "Algorand is a blockchain with its own ALGO coin."
+  },
+  {
+   "chip": "blockchain coins",
+   "answer": "Avalanche",
+   "tier": "Null pointer exception",
+   "why": "Avalanche is a blockchain with its own AVAX coin."
+  }
+ ],
+ "copy-protection": [
+  {
+   "chip": "plain encryption",
+   "answer": "CPS-2 encryption",
+   "tier": "Heisenbug",
+   "why": "Named as an encryption scheme, not a distinct copy-protection mechanism."
+  },
+  {
+   "chip": "plain encryption",
+   "answer": "Common Scrambling Algorithm",
+   "tier": "Heisenbug",
+   "why": "It is a bare cipher algorithm for scrambling streams."
+  },
+  {
+   "chip": "plain encryption",
+   "answer": "DVB-CSA",
+   "tier": "Heisenbug",
+   "why": "It is just the scrambling cipher, plain encryption."
+  },
+  {
+   "chip": "plain encryption",
+   "answer": "MPEG Common Encryption",
+   "tier": "Heisenbug",
+   "why": "It is an encryption standard, not a DRM scheme itself."
+  }
+ ],
+ "cpu-side-channel-attack": [],
+ "cpu-socket": [],
+ "cryptographic-attack": [],
+ "cryptographic-hardness-assumption": [
+  {
+   "chip": "algorithms or schemes",
+   "answer": "NTRU",
+   "tier": "Memory leak",
+   "why": "NTRU is a lattice-based encryption scheme, not an assumption by name."
+  }
+ ],
+ "cryptographic-hash-function": [],
+ "css-framework": [],
+ "database": [],
+ "debugger": [],
+ "dec-computer": [
+  {
+   "chip": "terminals",
+   "answer": "VXT 2000",
+   "tier": "Heisenbug",
+   "why": "VXT 2000 is an X terminal."
+  },
+  {
+   "chip": "terminals",
+   "answer": "GT40",
+   "tier": "Race condition",
+   "why": "GT40 is a vector graphics display terminal."
+  },
+  {
+   "chip": "terminals",
+   "answer": "GT44",
+   "tier": "Heisenbug",
+   "why": "GT44 is a GT40-style graphics display terminal."
+  }
+ ],
+ "defunct-computer-company": [
+  {
+   "chip": "software companies",
+   "answer": "Be Inc.",
+   "tier": "Null pointer exception",
+   "why": "Best known for BeOS, an operating system company"
+  },
+  {
+   "chip": "software companies",
+   "answer": "GO Corporation",
+   "tier": "Race condition",
+   "why": "Pen-computing software firm that made the PenPoint OS"
+  }
+ ],
+ "dependency-injection-framework": [
+  {
+   "chip": "service locators",
+   "answer": "laminas-servicemanager",
+   "tier": "Memory leak",
+   "why": "Laminas ServiceManager is a PSR-11 service locator by its own description."
+  }
+ ],
+ "design-pattern": [
+  {
+   "chip": "architectural styles",
+   "answer": "Layered Architecture",
+   "tier": "Null pointer exception",
+   "why": "Layered architecture is a classic architectural style."
+  },
+  {
+   "chip": "architectural styles",
+   "answer": "hexagonal architecture",
+   "tier": "Memory leak",
+   "why": "Explicitly an architectural style, named 'architecture'."
+  }
+ ],
+ "design-principle": [
+  {
+   "chip": "design patterns",
+   "answer": "GRASP",
+   "tier": "Memory leak",
+   "why": "Acronym literally stands for General Responsibility Assignment Software Patterns"
+  }
+ ],
+ "disassembler": [],
+ "display-technology": [],
+ "distributed-hash-table": [
+  {
+   "chip": "file-sharing clients",
+   "answer": "Overnet",
+   "tier": "Bit Flip",
+   "why": "Overnet was a P2P file-sharing client/network built on eDonkey."
+  }
+ ],
+ "dns-record-type": [],
+ "documentation-generator": [
+  {
+   "chip": "static site builders",
+   "answer": "Docusaurus",
+   "tier": "Null pointer exception",
+   "why": "Static site generator for documentation websites"
+  },
+  {
+   "chip": "static site builders",
+   "answer": "VitePress",
+   "tier": "Null pointer exception",
+   "why": "Vite-powered static site generator"
+  },
+  {
+   "chip": "static site builders",
+   "answer": "VuePress",
+   "tier": "Null pointer exception",
+   "why": "Vue-powered static site generator"
+  },
+  {
+   "chip": "static site builders",
+   "answer": "MkDocs",
+   "tier": "Null pointer exception",
+   "why": "Described as a static site generator for documentation"
+  },
+  {
+   "chip": "static site builders",
+   "answer": "Antora",
+   "tier": "Race condition",
+   "why": "Multi-repo static site generator for documentation"
+  },
+  {
+   "chip": "static site builders",
+   "answer": "Rspress",
+   "tier": "Heisenbug",
+   "why": "Static site generator built on Rsbuild"
+  },
+  {
+   "chip": "static site builders",
+   "answer": "Couscous",
+   "tier": "Heisenbug",
+   "why": "Static site generator turning Markdown into websites"
+  }
+ ],
+ "elliptic-curve": [
+  {
+   "chip": "signature schemes",
+   "answer": "Ed448",
+   "tier": "Heisenbug",
+   "why": "Ed448 is the name of the EdDSA signature scheme in RFC 8032."
+  }
+ ],
+ "emulator": [],
+ "error-code": [],
+ "exploit-mitigation": [],
+ "fft-algorithm": [
+  {
+   "chip": "other transforms",
+   "answer": "number-theoretic transform",
+   "tier": "Heisenbug",
+   "why": "NTT is a different transform, not a Fourier transform."
+  },
+  {
+   "chip": "other transforms",
+   "answer": "Fermat number transform",
+   "tier": "Heisenbug",
+   "why": "A distinct number-theoretic transform, not an FFT."
+  },
+  {
+   "chip": "other transforms",
+   "answer": "Mersenne number transform",
+   "tier": "Heisenbug",
+   "why": "A distinct number-theoretic transform, not an FFT."
+  },
+  {
+   "chip": "other transforms",
+   "answer": "Nussbaumer-Quandalle polynomial transform",
+   "tier": "Heisenbug",
+   "why": "A polynomial transform, a different transform from the FFT."
+  },
+  {
+   "chip": "other transforms",
+   "answer": "Nussbaumer's transform",
+   "tier": "Heisenbug",
+   "why": "Named as a separate transform, not an FFT algorithm."
+  },
+  {
+   "chip": "other transforms",
+   "answer": "Schönhage-Strassen transform",
+   "tier": "Heisenbug",
+   "why": "A number-theoretic transform used for multiplication, not an FFT."
+  },
+  {
+   "chip": "other transforms",
+   "answer": "irrational base discrete weighted transform",
+   "tier": "Heisenbug",
+   "why": "A weighted transform, named as a different transform."
+  }
+ ],
+ "file-sharing": [],
+ "filesystem": [],
+ "floating-point-format": [],
+ "frontend-ui-library": [],
+ "fuzzer": [],
+ "game-ai-technique": [
+  {
+   "chip": "general ML algorithms",
+   "answer": "neural network",
+   "tier": "Off-by-one",
+   "why": "Generic ML model, not game-specific"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "reinforcement learning",
+   "tier": "Null pointer exception",
+   "why": "General ML paradigm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "Q-learning",
+   "tier": "Null pointer exception",
+   "why": "General RL algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "deep Q-network",
+   "tier": "Null pointer exception",
+   "why": "General deep RL algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "genetic algorithm",
+   "tier": "Null pointer exception",
+   "why": "General optimization/ML algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "deep reinforcement learning",
+   "tier": "Null pointer exception",
+   "why": "General ML approach"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "Proximal Policy Optimization",
+   "tier": "Race condition",
+   "why": "General RL algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "Deep Deterministic Policy Gradient",
+   "tier": "Race condition",
+   "why": "General RL algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "temporal difference learning",
+   "tier": "Race condition",
+   "why": "General RL method"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "imitation learning",
+   "tier": "Race condition",
+   "why": "General ML paradigm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "Actor-critic algorithm",
+   "tier": "Race condition",
+   "why": "General RL algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "Soft Actor-Critic",
+   "tier": "Heisenbug",
+   "why": "General RL algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "SARSA",
+   "tier": "Heisenbug",
+   "why": "General RL algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "behaviour cloning",
+   "tier": "Heisenbug",
+   "why": "General supervised ML technique"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "CMA-ES",
+   "tier": "Race condition",
+   "why": "General optimization/ML algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "evolution strategies",
+   "tier": "Race condition",
+   "why": "General ML optimization algorithm"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "neuroevolution",
+   "tier": "Race condition",
+   "why": "General ML technique"
+  },
+  {
+   "chip": "general ML algorithms",
+   "answer": "hierarchical reinforcement learning",
+   "tier": "Heisenbug",
+   "why": "General RL approach"
+  },
+  {
+   "chip": "specific games' AI",
+   "answer": "AlphaZero",
+   "tier": "Null pointer exception",
+   "why": "Specific system playing Go/chess/shogi"
+  },
+  {
+   "chip": "specific games' AI",
+   "answer": "MuZero",
+   "tier": "Race condition",
+   "why": "Specific DeepMind game-playing system"
+  },
+  {
+   "chip": "specific games' AI",
+   "answer": "AlphaStar league training",
+   "tier": "Heisenbug",
+   "why": "Specific StarCraft II AI"
+  },
+  {
+   "chip": "specific games' AI",
+   "answer": "Radiant AI",
+   "tier": "Heisenbug",
+   "why": "Skyrim/Oblivion's specific AI system"
+  },
+  {
+   "chip": "specific games' AI",
+   "answer": "AlphaZero-style training",
+   "tier": "Null pointer exception",
+   "why": "Based on specific AlphaZero game AI"
+  }
+ ],
+ "garbage-collection-algorithm": [],
+ "git-hosting-service": [],
+ "git-subcommand": [
+  {
+   "chip": "aliases",
+   "answer": "stage",
+   "tier": "Null pointer exception",
+   "why": "git stage is just a built-in synonym for git add."
+  }
+ ],
+ "gpu-microarchitecture": [
+  {
+   "chip": "card models",
+   "answer": "GeForce FX",
+   "tier": "Memory leak",
+   "why": "GeForce FX is a consumer graphics card product line"
+  },
+  {
+   "chip": "card models",
+   "answer": "Riva 128",
+   "tier": "Race condition",
+   "why": "Riva 128 is a specific graphics card/chip model"
+  },
+  {
+   "chip": "card models",
+   "answer": "Riva TNT",
+   "tier": "Race condition",
+   "why": "Riva TNT is a specific graphics card model"
+  },
+  {
+   "chip": "card models",
+   "answer": "Voodoo",
+   "tier": "Race condition",
+   "why": "3dfx Voodoo is a graphics card product line"
+  },
+  {
+   "chip": "card models",
+   "answer": "ATI Rage 128",
+   "tier": "Race condition",
+   "why": "Rage 128 is a specific graphics card model"
+  }
+ ],
+ "gradient-based-optimizer": [],
+ "graph-algorithm": [],
+ "graphics-api": [
+  {
+   "chip": "game engines",
+   "answer": "RenderWare",
+   "tier": "Race condition",
+   "why": "RenderWare is a well-known game engine/middleware."
+  },
+  {
+   "chip": "game engines",
+   "answer": "Ab4d.SharpEngine",
+   "tier": "Heisenbug",
+   "why": "Named and billed as a 3D engine, so players would read it as an engine."
+  }
+ ],
+ "graphics-card": [],
+ "hardware-description-language": [],
+ "historical-cipher": [
+  {
+   "chip": "codes",
+   "answer": "Tap code",
+   "tier": "Race condition",
+   "why": "Name is literally a 'code'"
+  },
+  {
+   "chip": "codes",
+   "answer": "Shackle code",
+   "tier": "Heisenbug",
+   "why": "Name is literally a 'code'"
+  },
+  {
+   "chip": "codes",
+   "answer": "Poem code",
+   "tier": "Heisenbug",
+   "why": "Name is literally a 'code'"
+  }
+ ],
+ "home-computer-1980s": [
+  {
+   "chip": "business PCs",
+   "answer": "Kaypro II",
+   "tier": "Heisenbug",
+   "why": "CP/M business desktop computer"
+  },
+  {
+   "chip": "business PCs",
+   "answer": "Osborne 1",
+   "tier": "Race condition",
+   "why": "Portable CP/M computer aimed at business users"
+  },
+  {
+   "chip": "business PCs",
+   "answer": "NEC PC-9801",
+   "tier": "Race condition",
+   "why": "Japan's dominant business PC line"
+  },
+  {
+   "chip": "business PCs",
+   "answer": "Lobo MAX-80",
+   "tier": "Race condition",
+   "why": "CP/M business computer"
+  },
+  {
+   "chip": "business PCs",
+   "answer": "Triumph-Adler Alphatronic PC",
+   "tier": "Race condition",
+   "why": "Office/business computer"
+  },
+  {
+   "chip": "business PCs",
+   "answer": "Alphatronic PC",
+   "tier": "Heisenbug",
+   "why": "Office/business computer"
+  },
+  {
+   "chip": "business PCs",
+   "answer": "Ferguson Big Board",
+   "tier": "Race condition",
+   "why": "CP/M business single-board computer"
+  },
+  {
+   "chip": "business PCs",
+   "answer": "NEC PC-100",
+   "tier": "Heisenbug",
+   "why": "Business PC"
+  }
+ ],
+ "http-status-code": [
+  {
+   "chip": "unofficial codes",
+   "answer": "418 I'm a teapot",
+   "tier": "Works on my machine",
+   "why": "April Fools' joke code from RFC 2324, not an official status code"
+  },
+  {
+   "chip": "unofficial codes",
+   "answer": "306",
+   "tier": "Heisenbug",
+   "why": "Reserved and unused in the spec, so not an official code"
+  }
+ ],
+ "hypervisor": [],
+ "ide": [
+  {
+   "chip": "text editors",
+   "answer": "Visual Studio Code",
+   "tier": "Off-by-one",
+   "why": "Widely described as a source-code/text editor, not a full IDE"
+  },
+  {
+   "chip": "text editors",
+   "answer": "Zed",
+   "tier": "Memory leak",
+   "why": "Zed is a code/text editor"
+  },
+  {
+   "chip": "text editors",
+   "answer": "Rapid PHP Editor",
+   "tier": "Race condition",
+   "why": "Named and sold as a PHP code/text editor"
+  },
+  {
+   "chip": "text editors",
+   "answer": "GPHPEdit",
+   "tier": "Heisenbug",
+   "why": "A gedit-style PHP text editor"
+  },
+  {
+   "chip": "text editors",
+   "answer": "Geany",
+   "tier": "Memory leak",
+   "why": "Described as a lightweight text editor"
+  },
+  {
+   "chip": "text editors",
+   "answer": "PHPEdit",
+   "tier": "Race condition",
+   "why": "Primarily a PHP code editor"
+  }
+ ],
+ "image-file-format": [],
+ "image-filter": [
+  {
+   "chip": "photo-app presets",
+   "answer": "sepia",
+   "tier": "Off-by-one",
+   "why": "Sepia is a classic one-tap photo-app preset."
+  },
+  {
+   "chip": "photo-app presets",
+   "answer": "vignette",
+   "tier": "Null pointer exception",
+   "why": "Vignette is a standard photo-app preset effect."
+  }
+ ],
+ "instant-messenger": [],
+ "instruction-set-architecture": [
+  {
+   "chip": "specific chips",
+   "answer": "Motorola 68000",
+   "tier": "Null pointer exception",
+   "why": "Named for a specific Motorola chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Z80",
+   "tier": "Null pointer exception",
+   "why": "Zilog Z80 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "8086",
+   "tier": "Null pointer exception",
+   "why": "Intel 8086 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "6502",
+   "tier": "Null pointer exception",
+   "why": "MOS 6502 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "8080",
+   "tier": "Null pointer exception",
+   "why": "Intel 8080 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Intel 4004",
+   "tier": "Null pointer exception",
+   "why": "The 4004 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "MSP430",
+   "tier": "Memory leak",
+   "why": "TI MSP430 is a specific microcontroller chip line."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Intel 8085",
+   "tier": "Memory leak",
+   "why": "Specific Intel chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Intel 8008",
+   "tier": "Memory leak",
+   "why": "Specific Intel chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Z8000",
+   "tier": "Memory leak",
+   "why": "Zilog Z8000 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "i960",
+   "tier": "Memory leak",
+   "why": "Intel i960 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "i860",
+   "tier": "Race condition",
+   "why": "Intel i860 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Intel i960",
+   "tier": "Race condition",
+   "why": "Specific Intel chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Intel i860",
+   "tier": "Race condition",
+   "why": "Specific Intel chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Zilog Z8000",
+   "tier": "Race condition",
+   "why": "Specific Zilog chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "CDP1802",
+   "tier": "Race condition",
+   "why": "RCA 1802 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Signetics 2650",
+   "tier": "Race condition",
+   "why": "Specific Signetics chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "6800",
+   "tier": "Heisenbug",
+   "why": "Motorola 6800 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "6809",
+   "tier": "Heisenbug",
+   "why": "Motorola 6809 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "65816",
+   "tier": "Heisenbug",
+   "why": "WDC 65C816 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "TMS9900",
+   "tier": "Heisenbug",
+   "why": "TI TMS9900 is a specific chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Intel 4040",
+   "tier": "Heisenbug",
+   "why": "Specific Intel chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Z80000",
+   "tier": "Heisenbug",
+   "why": "Specific Zilog chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "Zilog Z800",
+   "tier": "Heisenbug",
+   "why": "Specific Zilog chip."
+  },
+  {
+   "chip": "specific chips",
+   "answer": "eZ80",
+   "tier": "Race condition",
+   "why": "Zilog eZ80 is a specific chip."
+  }
+ ],
+ "integer-sequence": [],
+ "intel-microarchitecture": [
+  {
+   "chip": "specific CPU models",
+   "answer": "i486",
+   "tier": "Null pointer exception",
+   "why": "i486 is a specific processor model, not a microarchitecture name"
+  },
+  {
+   "chip": "specific CPU models",
+   "answer": "Pentium Pro",
+   "tier": "Null pointer exception",
+   "why": "Pentium Pro is a specific CPU product; its microarchitecture is P6"
+  },
+  {
+   "chip": "specific CPU models",
+   "answer": "iAPX 432",
+   "tier": "Heisenbug",
+   "why": "iAPX 432 is a specific processor model"
+  }
+ ],
+ "it-outage": [
+  {
+   "chip": "data breaches",
+   "answer": "PlayStation Network outage",
+   "tier": "Null pointer exception",
+   "why": "The 2011 outage was the shutdown after a breach exposing 77 million accounts."
+  }
+ ],
+ "javascript-engine": [],
+ "keyboard-layout": [
+  {
+   "chip": "keyboard models",
+   "answer": "Blickensderfer",
+   "tier": "Heisenbug",
+   "why": "Blickensderfer is a specific typewriter model, not a layout name."
+  },
+  {
+   "chip": "keyboard models",
+   "answer": "bit-paired keyboard",
+   "tier": "Bit Flip",
+   "why": "A historic keyboard hardware type, not a layout."
+  }
+ ],
+ "kubernetes-resource-kind": [
+  {
+   "chip": "custom resources",
+   "answer": "CustomResourceDefinition",
+   "tier": "Heisenbug",
+   "why": "A CRD is the definition of custom resources, plainly the excluded thing."
+  }
+ ],
+ "language-designer": [],
+ "lgbtq-person-in-computing": [],
+ "linux-boot-parameter": [
+  {
+   "chip": "sysctl keys",
+   "answer": "disable_ipv6",
+   "tier": "Null pointer exception",
+   "why": "net.ipv6.conf.all.disable_ipv6 is a sysctl key; the boot parameter is ipv6.disable."
+  }
+ ],
+ "linux-capability": [],
+ "linux-device-node": [],
+ "linux-errno": [],
+ "linux-kernel-config-option": [],
+ "linux-kernel-thread": [],
+ "linux-network-interface-type": [],
+ "linux-perf-event": [],
+ "linux-sysctl-key": [],
+ "linux-system-call": [
+  {
+   "chip": "libc-only functions",
+   "answer": "readdir",
+   "tier": "Null pointer exception",
+   "why": "glibc directory function; the real syscall is getdents"
+  },
+  {
+   "chip": "libc-only functions",
+   "answer": "syscall",
+   "tier": "Null pointer exception",
+   "why": "libc wrapper for invoking syscalls, not a syscall itself"
+  },
+  {
+   "chip": "libc-only functions",
+   "answer": "getpagesize",
+   "tier": "Heisenbug",
+   "why": "libc function, not a modern Linux syscall"
+  },
+  {
+   "chip": "libc-only functions",
+   "answer": "getdtablesize",
+   "tier": "Heisenbug",
+   "why": "libc-only function built on getrlimit"
+  },
+  {
+   "chip": "libc-only functions",
+   "answer": "signal",
+   "tier": "Null pointer exception",
+   "why": "libc function wrapping sigaction"
+  }
+ ],
+ "linux-tracing-tool": [
+  {
+   "chip": "plain debuggers",
+   "answer": "rr",
+   "tier": "Heisenbug",
+   "why": "rr is a record-and-replay reverse debugger, used like gdb."
+  }
+ ],
+ "lock": [],
+ "lossless-compression-algorithm": [
+  {
+   "chip": "tools and file formats",
+   "answer": "FLAC",
+   "tier": "Null pointer exception",
+   "why": "Well-known audio file format and codec tool"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "bzip2",
+   "tier": "Null pointer exception",
+   "why": "Command-line compression tool and file format"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "QOI",
+   "tier": "Memory leak",
+   "why": "Image file format"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "FLIF",
+   "tier": "Race condition",
+   "why": "Image file format"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "WavPack",
+   "tier": "Race condition",
+   "why": "Audio file format and tool"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "WebP lossless",
+   "tier": "Heisenbug",
+   "why": "Image file format mode"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "Monkey's Audio",
+   "tier": "Heisenbug",
+   "why": "Audio file format and tool (.ape)"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "OptimFROG",
+   "tier": "Heisenbug",
+   "why": "Audio compression software and format"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "Apple Lossless Audio Codec",
+   "tier": "Race condition",
+   "why": "Audio codec and file format (.m4a)"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "Lagarith",
+   "tier": "Heisenbug",
+   "why": "Video codec software"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "Ut Video Codec Suite",
+   "tier": "Heisenbug",
+   "why": "Video codec software suite"
+  },
+  {
+   "chip": "tools and file formats",
+   "answer": "Huffyuv",
+   "tier": "Heisenbug",
+   "why": "Video codec software"
+  }
+ ],
+ "malware-family": [
+  {
+   "chip": "hacker groups",
+   "answer": "Vice Society",
+   "tier": "Heisenbug",
+   "why": "Vice Society is a ransomware gang, not a malware family."
+  },
+  {
+   "chip": "hacker groups",
+   "answer": "Gentlemen",
+   "tier": "Heisenbug",
+   "why": "Gentlemen is a ransomware gang name, a group rather than a malware strain."
+  }
+ ],
+ "markup-language": [
+  {
+   "chip": "data formats",
+   "answer": "RSS",
+   "tier": "Null pointer exception",
+   "why": "RSS is a web feed data format."
+  },
+  {
+   "chip": "data formats",
+   "answer": "Atom",
+   "tier": "Race condition",
+   "why": "Atom is a syndication feed data format."
+  },
+  {
+   "chip": "data formats",
+   "answer": "GPX",
+   "tier": "Heisenbug",
+   "why": "GPS Exchange Format is a data interchange format."
+  },
+  {
+   "chip": "data formats",
+   "answer": "OPML",
+   "tier": "Memory leak",
+   "why": "OPML is an outline and feed-list exchange format."
+  },
+  {
+   "chip": "data formats",
+   "answer": "GraphML",
+   "tier": "Memory leak",
+   "why": "GraphML is a graph data interchange format."
+  },
+  {
+   "chip": "data formats",
+   "answer": "KML",
+   "tier": "Race condition",
+   "why": "KML is a geographic data format."
+  },
+  {
+   "chip": "data formats",
+   "answer": "RDF/XML",
+   "tier": "Race condition",
+   "why": "RDF/XML is an RDF data serialization format."
+  },
+  {
+   "chip": "data formats",
+   "answer": "BeerXML",
+   "tier": "Heisenbug",
+   "why": "BeerXML is a recipe data interchange format."
+  },
+  {
+   "chip": "data formats",
+   "answer": "PhyloXML",
+   "tier": "Heisenbug",
+   "why": "PhyloXML is a phylogenetic data format."
+  },
+  {
+   "chip": "data formats",
+   "answer": "GXL",
+   "tier": "Heisenbug",
+   "why": "GXL is a graph data exchange format."
+  }
+ ],
+ "media-player": [],
+ "memory-allocator": [],
+ "memory-consistency-model": [],
+ "memory-technology": [],
+ "microprocessor": [
+  {
+   "chip": "microcontrollers",
+   "answer": "Cortex-M3",
+   "tier": "Null pointer exception",
+   "why": "ARM Cortex-M cores are designed for microcontrollers"
+  },
+  {
+   "chip": "microcontrollers",
+   "answer": "PicoBlaze",
+   "tier": "Race condition",
+   "why": "Xilinx PicoBlaze is a soft 8-bit microcontroller core"
+  },
+  {
+   "chip": "multi-chip CPUs",
+   "answer": "iAPX 432",
+   "tier": "Memory leak",
+   "why": "The CPU was implemented as a multi-chip set"
+  },
+  {
+   "chip": "multi-chip CPUs",
+   "answer": "MCP-1600",
+   "tier": "Heisenbug",
+   "why": "Multi-chip microprogrammed CPU chipset"
+  },
+  {
+   "chip": "multi-chip CPUs",
+   "answer": "National IMP-16",
+   "tier": "Heisenbug",
+   "why": "The CPU was built from multiple chips"
+  },
+  {
+   "chip": "multi-chip CPUs",
+   "answer": "DEC LSI-11",
+   "tier": "Race condition",
+   "why": "The original LSI-11 CPU used a multi-chip set"
+  },
+  {
+   "chip": "multi-chip CPUs",
+   "answer": "MCS-40",
+   "tier": "Heisenbug",
+   "why": "It is a multi-chip chipset family, not a single-chip CPU"
+  }
+ ],
+ "mobile-operating-system": [
+  {
+   "chip": "launchers and skins",
+   "answer": "Cherry OS",
+   "tier": "Heisenbug",
+   "why": "Described as an Android-based Cherry Mobile release, i.e. an Android skin."
+  }
+ ],
+ "monitoring-system": [
+  {
+   "chip": "process viewers",
+   "answer": "Glances",
+   "tier": "Null pointer exception",
+   "why": "Glances is a top/htop-style system and process viewer."
+  }
+ ],
+ "multiplication-algorithm": [
+  {
+   "chip": "matrix methods",
+   "answer": "Winograd's inner-product trick",
+   "tier": "Heisenbug",
+   "why": "Winograd's inner-product trick is a matrix-multiplication method, not general number multiplication."
+  }
+ ],
+ "music-software": [
+  {
+   "chip": "players",
+   "answer": "TiMidity++",
+   "tier": "Race condition",
+   "why": "Primarily a MIDI file player/renderer, not a music-making program."
+  }
+ ],
+ "named-graph": [],
+ "network-protocol": [],
+ "neural-network-architecture": [
+  {
+   "chip": "trained models",
+   "answer": "BERT",
+   "tier": "Null pointer exception",
+   "why": "BERT is a famous pretrained model, not just an architecture."
+  },
+  {
+   "chip": "trained models",
+   "answer": "XLNet",
+   "tier": "Memory leak",
+   "why": "XLNet is a named pretrained language model."
+  }
+ ],
+ "non-cryptographic-hash-function": [],
+ "numerical-quadrature-rule": [],
+ "numerical-root-finding-method": [
+  {
+   "chip": "optimization methods",
+   "answer": "quasi-Newton method",
+   "tier": "Heisenbug",
+   "why": "Quasi-Newton (BFGS family) is widely known as an optimization method."
+  }
+ ],
+ "ode-solver": [],
+ "orm": [],
+ "parser-generator": [],
+ "parsing-algorithm": [],
+ "payment-system": [],
+ "penetration-testing-tool": [
+  {
+   "chip": "hardware gadgets",
+   "answer": "USB Rubber Ducky",
+   "tier": "Memory leak",
+   "why": "Hak5 hardware keystroke-injection gadget"
+  },
+  {
+   "chip": "hardware gadgets",
+   "answer": "WiFi Pineapple",
+   "tier": "Memory leak",
+   "why": "Hak5 hardware wireless auditing device"
+  },
+  {
+   "chip": "hardware gadgets",
+   "answer": "Bash Bunny",
+   "tier": "Memory leak",
+   "why": "Hak5 hardware USB attack gadget"
+  },
+  {
+   "chip": "hardware gadgets",
+   "answer": "Packet Squirrel",
+   "tier": "Race condition",
+   "why": "Hak5 hardware network implant gadget"
+  },
+  {
+   "chip": "hardware gadgets",
+   "answer": "WiFi Coconut",
+   "tier": "Memory leak",
+   "why": "Hak5 hardware multi-radio USB device"
+  },
+  {
+   "chip": "hardware gadgets",
+   "answer": "Proxmark3",
+   "tier": "Memory leak",
+   "why": "Hardware RFID research device"
+  },
+  {
+   "chip": "hardware gadgets",
+   "answer": "Ubertooth",
+   "tier": "Memory leak",
+   "why": "Hardware Bluetooth sniffing dongle"
+  },
+  {
+   "chip": "hardware gadgets",
+   "answer": "ChameleonMini",
+   "tier": "Race condition",
+   "why": "Hardware RFID/NFC emulator device"
+  },
+  {
+   "chip": "hardware gadgets",
+   "answer": "Pwnagotchi",
+   "tier": "Race condition",
+   "why": "Pocket Wi-Fi handshake-hunting gadget device"
+  }
+ ],
+ "portable-media-player": [],
+ "post-quantum-signature-scheme": [],
+ "procedural-noise-function": [],
+ "process-vm": [],
+ "profiler": [
+  {
+   "chip": "monitoring services",
+   "answer": "Blackfire Profiler",
+   "tier": "Heisenbug",
+   "why": "Blackfire is a hosted SaaS performance monitoring and profiling service."
+  },
+  {
+   "chip": "monitoring services",
+   "answer": "Plumbr",
+   "tier": "Heisenbug",
+   "why": "Plumbr was a commercial APM monitoring service for Java applications."
+  }
+ ],
+ "programming-contest": [
+  {
+   "chip": "single rounds",
+   "answer": "Topcoder",
+   "tier": "Null pointer exception",
+   "why": "Accepts aliases 'Topcoder SRM' and 'Single Round Match', which are single rounds."
+  }
+ ],
+ "programming-paradigm": [],
+ "proof-system": [
+  {
+   "chip": "formal proof assistants",
+   "answer": "Lean kernel",
+   "tier": "Null pointer exception",
+   "why": "Lean is a formal proof assistant."
+  },
+  {
+   "chip": "formal proof assistants",
+   "answer": "Agda",
+   "tier": "Memory leak",
+   "why": "Agda is a dependently typed proof assistant."
+  },
+  {
+   "chip": "formal proof assistants",
+   "answer": "Isabelle/HOL",
+   "tier": "Memory leak",
+   "why": "Isabelle/HOL is a proof assistant."
+  },
+  {
+   "chip": "formal proof assistants",
+   "answer": "ACL2",
+   "tier": "Memory leak",
+   "why": "ACL2 is a theorem prover and proof assistant."
+  },
+  {
+   "chip": "formal proof assistants",
+   "answer": "Prototype Verification System (PVS)",
+   "tier": "Memory leak",
+   "why": "PVS is a proof assistant."
+  },
+  {
+   "chip": "formal proof assistants",
+   "answer": "LEGO",
+   "tier": "Race condition",
+   "why": "LEGO is a proof assistant."
+  },
+  {
+   "chip": "formal proof assistants",
+   "answer": "Twelf",
+   "tier": "Race condition",
+   "why": "Twelf is a proof assistant for logics and languages."
+  },
+  {
+   "chip": "formal proof assistants",
+   "answer": "HOL Light",
+   "tier": "Heisenbug",
+   "why": "HOL Light is a proof assistant."
+  },
+  {
+   "chip": "formal proof assistants",
+   "answer": "Isabelle/Pure",
+   "tier": "Heisenbug",
+   "why": "Isabelle/Pure is the core logic of the Isabelle proof assistant."
+  }
+ ],
+ "pseudorandom-number-generator": [],
+ "python-stdlib-module": [],
+ "quantum-algorithm": [],
+ "refactoring": [],
+ "removable-storage": [],
+ "riscv-extension": [],
+ "routing-protocol": [],
+ "rust-crate": [],
+ "scheduling-algorithm": [
+  {
+   "chip": "load balancing",
+   "answer": "Least connection scheduling",
+   "tier": "Null pointer exception",
+   "why": "Least-connections is a classic load-balancing algorithm for distributing requests across servers."
+  }
+ ],
+ "search-engine": [],
+ "serialization-format": [
+  {
+   "chip": "network protocols",
+   "answer": "XML-RPC",
+   "tier": "Memory leak",
+   "why": "XML-RPC is a remote procedure call protocol sent over HTTP."
+  },
+  {
+   "chip": "network protocols",
+   "answer": "D-Bus",
+   "tier": "Memory leak",
+   "why": "D-Bus is an inter-process messaging protocol."
+  },
+  {
+   "chip": "media formats",
+   "answer": "Resource Interchange File Format",
+   "tier": "Race condition",
+   "why": "RIFF is the container behind WAV and AVI media files."
+  }
+ ],
+ "shading-technique": [
+  {
+   "chip": "texture mapping",
+   "answer": "normal mapping",
+   "tier": "Null pointer exception",
+   "why": "Normal maps are textures applied to surfaces."
+  },
+  {
+   "chip": "texture mapping",
+   "answer": "bump mapping",
+   "tier": "Null pointer exception",
+   "why": "Bump maps are textures mapped onto surfaces."
+  },
+  {
+   "chip": "texture mapping",
+   "answer": "Cube mapping",
+   "tier": "Null pointer exception",
+   "why": "Cube maps are a form of texture mapping."
+  },
+  {
+   "chip": "texture mapping",
+   "answer": "Sphere mapping",
+   "tier": "Race condition",
+   "why": "Sphere mapping is a texture mapping method."
+  },
+  {
+   "chip": "texture mapping",
+   "answer": "polynomial texture mapping",
+   "tier": "Heisenbug",
+   "why": "Literally a texture mapping technique."
+  },
+  {
+   "chip": "texture mapping",
+   "answer": "parallax mapping",
+   "tier": "Memory leak",
+   "why": "Texture-coordinate-offset mapping technique."
+  },
+  {
+   "chip": "texture mapping",
+   "answer": "environment mapping",
+   "tier": "Heisenbug",
+   "why": "Environment maps are textures mapped for reflections."
+  },
+  {
+   "chip": "texture mapping",
+   "answer": "displacement mapping",
+   "tier": "Heisenbug",
+   "why": "Height-texture mapping technique."
+  },
+  {
+   "chip": "texture mapping",
+   "answer": "relief mapping",
+   "tier": "Heisenbug",
+   "why": "Texture-based surface detail mapping."
+  },
+  {
+   "chip": "texture mapping",
+   "answer": "parallax occlusion mapping",
+   "tier": "Heisenbug",
+   "why": "Advanced parallax texture mapping variant."
+  }
+ ],
+ "sigint-codename": [],
+ "simd-extension": [],
+ "social-network": [
+  {
+   "chip": "forums",
+   "answer": "Front Porch Forum",
+   "tier": "Heisenbug",
+   "why": "Neighborhood online forum, literally named a forum"
+  },
+  {
+   "chip": "forums",
+   "answer": "The WELL",
+   "tier": "Works on my machine",
+   "why": "Classic online conferencing and discussion forum community"
+  },
+  {
+   "chip": "messaging apps",
+   "answer": "Emojli",
+   "tier": "Heisenbug",
+   "why": "Emoji-only messaging app"
+  },
+  {
+   "chip": "forums",
+   "answer": "Moltbook",
+   "tier": "Null pointer exception",
+   "why": "Reddit-style forum for AI agents"
+  }
+ ],
+ "socket-address-family": [],
+ "software-failure": [
+  {
+   "chip": "service outages",
+   "answer": "2024 CrowdStrike incident",
+   "tier": "Off-by-one",
+   "why": "Global outage of Windows systems from a faulty update"
+  },
+  {
+   "chip": "service outages",
+   "answer": "2012 Microsoft Azure leap day outage",
+   "tier": "Heisenbug",
+   "why": "Literally a cloud service outage"
+  },
+  {
+   "chip": "service outages",
+   "answer": "2012 RBS Group IT failure",
+   "tier": "Heisenbug",
+   "why": "Banking service outage, aliased as an outage"
+  },
+  {
+   "chip": "service outages",
+   "answer": "AT&T long-distance network crash of 1990",
+   "tier": "Null pointer exception",
+   "why": "Nationwide phone network service outage"
+  },
+  {
+   "chip": "service outages",
+   "answer": "1980 ARPANET collapse",
+   "tier": "Heisenbug",
+   "why": "Network-wide service outage"
+  },
+  {
+   "chip": "service outages",
+   "answer": "2022 Southwest Airlines scheduling meltdown",
+   "tier": "Null pointer exception",
+   "why": "Airline system outage and operational collapse"
+  },
+  {
+   "chip": "service outages",
+   "answer": "2018 TSB IT migration failure",
+   "tier": "Null pointer exception",
+   "why": "Banking service outage, aliased as an outage"
+  },
+  {
+   "chip": "service outages",
+   "answer": "2010 McAfee faulty update incident",
+   "tier": "Null pointer exception",
+   "why": "Update caused widespread outages, aliased as an outage"
+  },
+  {
+   "chip": "service outages",
+   "answer": "2012 leap second bug",
+   "tier": "Null pointer exception",
+   "why": "Caused widespread site outages, aliased as an outage"
+  }
+ ],
+ "software-license": [
+  {
+   "chip": "EULAs",
+   "answer": "IEC Code Components End-user license agreement",
+   "tier": "Race condition",
+   "why": "Explicitly an end-user license agreement"
+  },
+  {
+   "chip": "EULAs",
+   "answer": "IEC-Code-Components-EULA",
+   "tier": "Heisenbug",
+   "why": "Name literally says EULA"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "CC BY",
+   "tier": "Null pointer exception",
+   "why": "Creative Commons licenses cover creative content, not software"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "CC BY-NC-ND",
+   "tier": "Null pointer exception",
+   "why": "Creative Commons content license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "CC BY-NC-SA",
+   "tier": "Null pointer exception",
+   "why": "Creative Commons content license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "CC0",
+   "tier": "Null pointer exception",
+   "why": "Creative Commons public-domain dedication for content"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "CC BY-NC",
+   "tier": "Null pointer exception",
+   "why": "Creative Commons content license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "CC BY-SA",
+   "tier": "Null pointer exception",
+   "why": "Creative Commons content license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "CC BY-ND",
+   "tier": "Heisenbug",
+   "why": "Creative Commons content license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "Creative Commons Attribution 4.0 International",
+   "tier": "Null pointer exception",
+   "why": "Creative Commons content license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "CC0 1.0 Universal",
+   "tier": "Null pointer exception",
+   "why": "Creative Commons dedication for content"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "Creative Commons Attribution-ShareAlike 4.0 International",
+   "tier": "Race condition",
+   "why": "Creative Commons content license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "GFDL",
+   "tier": "Null pointer exception",
+   "why": "Documentation license, not for software"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "GNU Free Documentation License v1.3",
+   "tier": "Memory leak",
+   "why": "Documentation license, not for software"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "Open Data Commons Open Database License v1.0",
+   "tier": "Memory leak",
+   "why": "License for databases/data"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "Open Publication License v1.0",
+   "tier": "Memory leak",
+   "why": "License for publications, not software"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "TAPR Open Hardware License v1.0",
+   "tier": "Memory leak",
+   "why": "Hardware license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "CERN Open Hardware Licence v1.2",
+   "tier": "Heisenbug",
+   "why": "Hardware license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "SIL Open Font License 1.1",
+   "tier": "Memory leak",
+   "why": "Font license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "Ubuntu Font Licence 1.0",
+   "tier": "Memory leak",
+   "why": "Font license"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "Licence Art Libre",
+   "tier": "Heisenbug",
+   "why": "Free art license, not software"
+  },
+  {
+   "chip": "non-software licenses",
+   "answer": "Open Government Licence v3.0",
+   "tier": "Race condition",
+   "why": "License for public sector information/data"
+  }
+ ],
+ "software-metric": [
+  {
+   "chip": "performance benchmarks",
+   "answer": "requests per second",
+   "tier": "Null pointer exception",
+   "why": "RPS is a standard load-test benchmark figure."
+  },
+  {
+   "chip": "performance benchmarks",
+   "answer": "p99 latency",
+   "tier": "Null pointer exception",
+   "why": "Tail latency is a typical performance benchmark result."
+  },
+  {
+   "chip": "performance benchmarks",
+   "answer": "throughput",
+   "tier": "Null pointer exception",
+   "why": "Throughput is a core performance benchmark measure."
+  }
+ ],
+ "sorting-algorithm": [],
+ "spreadsheet-function": [
+  {
+   "chip": "add-in functions",
+   "answer": "WEEKNUM_ADD",
+   "tier": "Heisenbug",
+   "why": "Calc add-in function, not a built-in"
+  },
+  {
+   "chip": "add-in functions",
+   "answer": "OPT_PROB_INMONEY",
+   "tier": "Heisenbug",
+   "why": "Calc add-in function for option pricing"
+  },
+  {
+   "chip": "add-in functions",
+   "answer": "EASTERSUNDAY",
+   "tier": "Heisenbug",
+   "why": "Calc add-in function, not a core built-in"
+  },
+  {
+   "chip": "add-in functions",
+   "answer": "EUROCONVERT",
+   "tier": "Heisenbug",
+   "why": "Provided by Excel's Euro Currency Tools add-in"
+  }
+ ],
+ "state-management-library": [],
+ "static-analysis-tool": [],
+ "static-site-generator": [
+  {
+   "chip": "CMSs",
+   "answer": "Statamic",
+   "tier": "Memory leak",
+   "why": "Statamic is a flat-file CMS."
+  },
+  {
+   "chip": "CMSs",
+   "answer": "Publii",
+   "tier": "Memory leak",
+   "why": "Publii is a desktop CMS for static sites."
+  },
+  {
+   "chip": "CMSs",
+   "answer": "Openrat",
+   "tier": "Heisenbug",
+   "why": "Openrat is a content management system (Openrat CMS)."
+  },
+  {
+   "chip": "page builders",
+   "answer": "Primo",
+   "tier": "Race condition",
+   "why": "Primo is a visual page builder and CMS."
+  },
+  {
+   "chip": "page builders",
+   "answer": "Silex",
+   "tier": "Heisenbug",
+   "why": "Silex is a visual website builder."
+  }
+ ],
+ "storage-engine": [],
+ "stream-cipher": [],
+ "string-matching-algorithm": [
+  {
+   "chip": "fuzzy matching",
+   "answer": "Levenshtein automaton",
+   "tier": "Heisenbug",
+   "why": "Automaton for approximate (edit-distance) matching, i.e. fuzzy matching"
+  },
+  {
+   "chip": "fuzzy matching",
+   "answer": "Wu-Manber k-errors",
+   "tier": "Heisenbug",
+   "why": "Approximate matching allowing k errors is fuzzy matching"
+  },
+  {
+   "chip": "fuzzy matching",
+   "answer": "Bitap with errors",
+   "tier": "Heisenbug",
+   "why": "Bitap variant for approximate matching with errors"
+  },
+  {
+   "chip": "fuzzy matching",
+   "answer": "Landau-Vishkin",
+   "tier": "Heisenbug",
+   "why": "Approximate string matching with k differences"
+  },
+  {
+   "chip": "fuzzy matching",
+   "answer": "Myers' bit-vector algorithm",
+   "tier": "Heisenbug",
+   "why": "Approximate matching under edit distance, i.e. fuzzy matching"
+  }
+ ],
+ "string-similarity-measure": [],
+ "supercomputer-pre-2000": [
+  {
+   "chip": "mainframes",
+   "answer": "IBM System/360 Model 195",
+   "tier": "Race condition",
+   "why": "System/360 is IBM's archetypal mainframe family."
+  },
+  {
+   "chip": "mainframes",
+   "answer": "IBM System/360 Model 91",
+   "tier": "Heisenbug",
+   "why": "System/360 is IBM's archetypal mainframe family."
+  }
+ ],
+ "system-on-chip": [
+  {
+   "chip": "bare CPU cores",
+   "answer": "Intel Atom",
+   "tier": "Off-by-one",
+   "why": "Atom is a CPU core/microarchitecture family, not a specific SoC"
+  },
+  {
+   "chip": "bare CPU cores",
+   "answer": "BlackParrot",
+   "tier": "Heisenbug",
+   "why": "BlackParrot is a RISC-V CPU core, not an SoC"
+  }
+ ],
+ "tcp-congestion-control-algorithm": [],
+ "tech-conference": [],
+ "template-engine": [],
+ "terminal-emulator": [
+  {
+   "chip": "multiplexers",
+   "answer": "mtm",
+   "tier": "Race condition",
+   "why": "mtm is the Micro Terminal Multiplexer, a tmux-like multiplexer."
+  }
+ ],
+ "test-framework": [],
+ "testing-technique": [
+  {
+   "chip": "static analysis",
+   "answer": "Static testing",
+   "tier": "Null pointer exception",
+   "why": "Static testing is examining code without executing it, i.e. static analysis."
+  },
+  {
+   "chip": "static analysis",
+   "answer": "Static program analysis",
+   "tier": "Null pointer exception",
+   "why": "Literally the same thing as static analysis."
+  }
+ ],
+ "text-editor": [
+  {
+   "chip": "word processors",
+   "answer": "TextEdit",
+   "tier": "Null pointer exception",
+   "why": "macOS rich-text app widely regarded as a basic word processor"
+  },
+  {
+   "chip": "IDEs",
+   "answer": "Geany",
+   "tier": "Memory leak",
+   "why": "Geany describes itself as a lightweight IDE"
+  },
+  {
+   "chip": "IDEs",
+   "answer": "SlickEdit",
+   "tier": "Memory leak",
+   "why": "Commercial multi-language IDE, marketed as such"
+  }
+ ],
+ "texture-compression-format": [
+  {
+   "chip": "image file formats",
+   "answer": "GNF",
+   "tier": "Heisenbug",
+   "why": "GNF is Sony's PlayStation texture file format, an image container."
+  },
+  {
+   "chip": "image file formats",
+   "answer": "RGBE",
+   "tier": "Heisenbug",
+   "why": "RGBE is the Radiance .hdr image format's pixel encoding."
+  }
+ ],
+ "time-series-database": [],
+ "timekeeping-bug": [
+  {
+   "chip": "clock drift",
+   "answer": "Patriot missile failure at Dhahran",
+   "tier": "Off-by-one",
+   "why": "Famous failure caused by accumulating clock error from truncation, i.e. clock drift."
+  }
+ ],
+ "turing-award-winner": [],
+ "typeface": [],
+ "unix-command": [
+  {
+   "chip": "shell builtins",
+   "answer": "cd",
+   "tier": "Off-by-one",
+   "why": "cd is the classic shell builtin"
+  },
+  {
+   "chip": "shell builtins",
+   "answer": "echo",
+   "tier": "Off-by-one",
+   "why": "echo is a builtin in bash and zsh"
+  },
+  {
+   "chip": "shell builtins",
+   "answer": "pwd",
+   "tier": "Off-by-one",
+   "why": "pwd is a standard shell builtin"
+  },
+  {
+   "chip": "shell builtins",
+   "answer": "kill",
+   "tier": "Off-by-one",
+   "why": "kill is a shell builtin"
+  },
+  {
+   "chip": "shell builtins",
+   "answer": "printf",
+   "tier": "Off-by-one",
+   "why": "printf is a bash builtin"
+  },
+  {
+   "chip": "shell builtins",
+   "answer": "test",
+   "tier": "Null pointer exception",
+   "why": "test is a shell builtin (also written as [)"
+  },
+  {
+   "chip": "shell builtins",
+   "answer": "command",
+   "tier": "Null pointer exception",
+   "why": "command is a POSIX shell builtin"
+  }
+ ],
+ "unix-daemon": [
+  {
+   "chip": "kernel threads",
+   "answer": "khungtaskd",
+   "tier": "Null pointer exception",
+   "why": "Kernel thread detecting hung tasks"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "kthreadd",
+   "tier": "Heisenbug",
+   "why": "Kernel thread that spawns other kernel threads"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "kswapd",
+   "tier": "Heisenbug",
+   "why": "Kernel swap/page reclaim thread"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "ksoftirqd",
+   "tier": "Heisenbug",
+   "why": "Per-CPU kernel softirq thread"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "khugepaged",
+   "tier": "Heisenbug",
+   "why": "Kernel hugepage collapse thread"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "kcompactd",
+   "tier": "Heisenbug",
+   "why": "Kernel memory compaction thread"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "bdflush",
+   "tier": "Heisenbug",
+   "why": "Kernel thread flushing dirty buffers"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "pdflush",
+   "tier": "Heisenbug",
+   "why": "Kernel writeback thread"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "kupdated",
+   "tier": "Heisenbug",
+   "why": "Kernel thread flushing dirty buffers"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "kdamond",
+   "tier": "Heisenbug",
+   "why": "Kernel DAMON monitoring thread"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "ksmd",
+   "tier": "Heisenbug",
+   "why": "Kernel same-page merging thread"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "kauditd",
+   "tier": "Heisenbug",
+   "why": "Kernel audit thread"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "xfsaild",
+   "tier": "Heisenbug",
+   "why": "XFS kernel AIL thread"
+  },
+  {
+   "chip": "kernel threads",
+   "answer": "ktimers",
+   "tier": "Heisenbug",
+   "why": "Kernel timer threads"
+  }
+ ],
+ "unix-shell": [],
+ "unix-signal": [],
+ "version-control-system": [],
+ "video-codec": [
+  {
+   "chip": "image-only formats",
+   "answer": "Alias PIX",
+   "tier": "Heisenbug",
+   "why": "Alias PIX is a still-image file format, not a video codec."
+  }
+ ],
+ "video-game-console": [],
+ "video-game-console-1990s": [],
+ "web-attack": [
+  {
+   "chip": "network-level floods",
+   "answer": "HTTP flood",
+   "tier": "Null pointer exception",
+   "why": "A request flood DDoS, which players would read as a flood."
+  }
+ ],
+ "web-browser": [],
+ "web-framework": [
+  {
+   "chip": "CSS kits",
+   "answer": "Bootstrap",
+   "tier": "Null pointer exception",
+   "why": "Bootstrap is the best-known CSS toolkit."
+  },
+  {
+   "chip": "CMSs",
+   "answer": "MODX",
+   "tier": "Race condition",
+   "why": "MODX is a content management system."
+  }
+ ],
+ "web-server": [],
+ "wiki": [
+  {
+   "chip": "single-topic wikis",
+   "answer": "Wookieepedia",
+   "tier": "Race condition",
+   "why": "Wiki devoted solely to Star Wars"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "Memory Alpha",
+   "tier": "Heisenbug",
+   "why": "Wiki devoted solely to Star Trek"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "Lostpedia",
+   "tier": "Heisenbug",
+   "why": "Wiki devoted solely to the TV show Lost"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "PCGamingWiki",
+   "tier": "Memory leak",
+   "why": "Wiki devoted solely to PC gaming"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "ArchWiki",
+   "tier": "Race condition",
+   "why": "Wiki devoted solely to Arch Linux"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "Liquipedia",
+   "tier": "Race condition",
+   "why": "Wiki devoted solely to esports"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "SNPedia",
+   "tier": "Heisenbug",
+   "why": "Wiki devoted solely to human genetic variants"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "Proteopedia",
+   "tier": "Heisenbug",
+   "why": "Wiki devoted solely to protein structures"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "Sensei's Library",
+   "tier": "Heisenbug",
+   "why": "Wiki devoted solely to the game of Go"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "Ballotpedia",
+   "tier": "Race condition",
+   "why": "Wiki devoted solely to US politics and elections"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "Internet Movie Firearms Database",
+   "tier": "Heisenbug",
+   "why": "Wiki devoted solely to firearms in film"
+  },
+  {
+   "chip": "single-topic wikis",
+   "answer": "The Cutting Room Floor",
+   "tier": "Race condition",
+   "why": "Wiki devoted solely to unused video game content"
+  }
+ ],
+ "win32-api-function": [
+  {
+   "chip": "types and macros",
+   "answer": "RtlZeroMemory",
+   "tier": "Memory leak",
+   "why": "Documented as a macro; its alias ZeroMemory is one too."
+  },
+  {
+   "chip": "types and macros",
+   "answer": "RtlFillMemory",
+   "tier": "Null pointer exception",
+   "why": "Documented as a macro; its alias FillMemory is one too."
+  },
+  {
+   "chip": "types and macros",
+   "answer": "RtlCopyMemory",
+   "tier": "Heisenbug",
+   "why": "Documented as a macro that expands to memcpy."
+  },
+  {
+   "chip": "types and macros",
+   "answer": "RtlMoveMemory",
+   "tier": "Null pointer exception",
+   "why": "Documented as a macro that expands to memmove."
+  }
+ ],
+ "window-manager": [
+  {
+   "chip": "full desktops",
+   "answer": "Project Looking Glass",
+   "tier": "Race condition",
+   "why": "It is a 3D desktop environment."
+  },
+  {
+   "chip": "full desktops",
+   "answer": "Visual User Environment",
+   "tier": "Heisenbug",
+   "why": "VUE was a full desktop environment, the predecessor of CDE."
+  },
+  {
+   "chip": "full desktops",
+   "answer": "Moksha",
+   "tier": "Heisenbug",
+   "why": "Moksha is a full desktop environment forked from Enlightenment E17."
+  }
+ ],
+ "windows-version": [
+  {
+   "chip": "editions",
+   "answer": "Windows Mobile 2003 Second Edition",
+   "tier": "Memory leak",
+   "why": "Name is literally an edition (Second Edition) of Windows Mobile 2003."
+  }
+ ],
+ "x86-cpu-feature-flag": [
+  {
+   "chip": "instruction mnemonics",
+   "answer": "CLFLUSH",
+   "tier": "Race condition",
+   "why": "CLFLUSH is a single instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "CLFLUSHOPT",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "CLWB",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "CLDEMOTE",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "MOVDIRI",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "MOVDIR64B",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "RDPID",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "WRMSRNS",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "ENQCMD",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "SERIALIZE",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "POPCNT",
+   "tier": "Null pointer exception",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "LZCNT",
+   "tier": "Memory leak",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "RDRAND",
+   "tier": "Null pointer exception",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "RDSEED",
+   "tier": "Null pointer exception",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "XSAVE",
+   "tier": "Memory leak",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "XSAVEOPT",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "XSAVEC",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "MOVBE",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "PREFETCHW",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "PREFETCHWT1",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "PTWRITE",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "RDTSCP",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "WBNOINVD",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "INVPCID",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "VMFUNC",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "PCONFIG",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "PCOMMIT",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "HRESET",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  },
+  {
+   "chip": "instruction mnemonics",
+   "answer": "PCLMULQDQ",
+   "tier": "Heisenbug",
+   "why": "Instruction mnemonic"
+  }
+ ],
+ "x86-instruction": [],
+ "xr-headset": []
+}

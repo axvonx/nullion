@@ -49,7 +49,7 @@
 | multiplication-algorithm | Name a multiplication algorithm | data-graphics-algorithms | approved | 69 | 67 | 3 |
 | named-graph | Name a named graph or graph family | data-graphics-algorithms | approved | 739 | 737 | 22 |
 | neural-network-architecture | Name a neural network architecture | data-graphics-algorithms | approved | 154 | 153 | 14 |
-| non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 127 | 126 | 14 |
+| non-cryptographic-hash-function | Name a non-cryptographic hash function | data-graphics-algorithms | approved | 118 | 117 | 23 |
 | numerical-quadrature-rule | Name a numerical quadrature rule | data-graphics-algorithms | approved | 73 | 71 | 8 |
 | numerical-root-finding-method | Name a numerical root-finding method | data-graphics-algorithms | approved | 62 | 61 | 8 |
 | ode-solver | Name an ODE solver | data-graphics-algorithms | approved | 175 | 174 | 55 |
@@ -308,7 +308,7 @@
 | powershell-cmdlet | Name a PowerShell cmdlet | languages-tools | draft | 334 | 333 | 0 |
 | process-vm | Name a bytecode virtual machine | languages-tools | approved | 140 | 138 | 14 |
 | profiler | Name a profiler | languages-tools | approved | 137 | 136 | 9 |
-| programming-contest | Name a programming contest or online judge (not a national or regional olympiad) | languages-tools | approved | 149 | 147 | 23 |
+| programming-contest | Name a programming contest or online judge | languages-tools | approved | 149 | 147 | 23 |
 | programming-language | Name a programming language | languages-tools | approved | 1941 | 1920 | 35 |
 | programming-paradigm | Name a programming paradigm | languages-tools | approved | 114 | 112 | 8 |
 | python-builtin | Name a Python built-in | languages-tools | draft | 143 | 142 | 0 |

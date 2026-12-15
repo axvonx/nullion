@@ -1,6 +1,6 @@
 # Name a non-cryptographic hash function
 id: non-cryptographic-hash-function · domain: data-graphics-algorithms · status: approved
-> Any named function mapping arbitrary byte input to a fixed-size digest, cryptographic or non-cryptographic.
+> Any named non-cryptographic function mapping arbitrary byte input to a fixed-size digest or checksum, such as a hash-table hash, checksum or CRC; cryptographic hashes are out.
 
 ## Off-by-one
 - CRC32 | crc32c | crc | crc32_hw | Cyclic redundancy check (auto)
@@ -11,20 +11,16 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - CRC64 (auto)
 - Rabin-Karp rolling hash | rolling hash | polynomial rolling hash (auto)
 - xxHash | xxh3 | XXH64 | XXH32 | xxHash3 (auto)
-- SHA-1 (auto)
 - FNV-1a | FNV | Fowler-Noll-Vo | Fowler–Noll–Vo hash function | FNV1a_YT | FNV-64 (auto)
 - djb2 | Bernstein hash | djb2 hash (auto)
 - Adler-32 (auto)
-- SHA-256 (auto)
 - cksum (auto)
 - CRC-8 (auto)
 - CRC-16 (auto)
-- MD5 (auto)
 - CRC-24 (auto)
 - Internet checksum | RFC 1071 (auto)
 
 ## Memory leak
-- SHA-3 (auto)
 - Jenkins One-at-a-Time | JenkinsOOAT | JenkinsOOAT_perl (auto)
 - MurmurHash2A | Murmur2A (auto)
 - MurmurHash3_x86_32 | Murmur3A (auto)
@@ -32,13 +28,11 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - MurmurHash3_x64_128 | Murmur3F (auto)
 
 ## Race condition
-- RIPEMD | rmd128 | rmd160 | rmd256 | RIPEMD-128 | RIPEMD-160 | RIPEMD-256 (auto)
 - CityHash | City | CityCrc (auto)
 - SipHash | halfsiphash (auto)
 - HighwayHash (auto)
 - wyhash | wyhash32 | wyhash_condom (auto)
 - SimHash (auto)
-- BLAKE2 | blake2b | blake2s (auto)
 - FarmHash128 (auto)
 - FarmHash32 (auto)
 - FarmHash64 (auto)
@@ -47,8 +41,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - MurmurOAAT (auto)
 
 ## Heisenbug
-- Chaskey (auto)
-- Edon-R (auto)
 - a5hash (auto)
 - Discohash | discohash1 | discohash2 | discohash_512 (auto)
 - falkhash (auto)
@@ -97,7 +89,6 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - t1ha | Fast Positive Hash | t1ha2_atonce (auto)
 - komihash (auto)
 - UMASH | umash_long (auto)
-- VMAC (auto)
 - fasthash (auto)
 - MUM | mum_v3 | MUM-hash (auto)
 - FarmHash | farmhash-c (auto)
@@ -158,3 +149,12 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - VHASH-64 (suggested: race)
 - mirhashstrict32low (suggested: heisenbug)
 - pair multiply-shift (suggested: heisenbug)
+- SHA-1 (suggested: npe)
+- SHA-256 (suggested: npe)
+- MD5 (suggested: npe)
+- SHA-3 (suggested: leak)
+- RIPEMD | rmd128 | rmd160 | rmd256 | RIPEMD-128 | RIPEMD-160 | RIPEMD-256 (suggested: race)
+- BLAKE2 | blake2b | blake2s (suggested: race)
+- Edon-R (suggested: heisenbug)
+- Chaskey (suggested: heisenbug)
+- VMAC (suggested: heisenbug)

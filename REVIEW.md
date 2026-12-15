@@ -50,6 +50,10 @@ queue current").
    the .codes TLD). Many drafts lean on "✓ dead ones count" style; reword freely as `owner: ✓ a · ✗ b`. **The 216
    ticked shipped on 2026-12-14** (your call: ship before reading); the 6 still show their subtitle. Untick, reword or
    fix one, then tell Claude: it runs `python3 -I scripts/bank/chips.py ship` (rewrites the file from your ticks).
+   **Trimmed 2026-12-14 (your greenlight):** 70 categories' chips reworded or cut (silly, vague, or ruling out
+   accepted answers: Bootstrap under "✗ CSS-only frameworks", Sway under "✗ compositors"); 9 now have none
+   and show their subtitle if they have one. **Section 3 is new and needs you:** a Sonnet pass found 89 ✗ chips that still seem
+   to rule out accepted answers ("✗ shell builtins" vs cd and echo, both Off-by-one). Tick to drop a chip.
 6. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 200 ticked, 22
    need you.** Your call: spending two guesses to unlock the hint is a toll, so the scope goes up front (GitHub #6,
    #12 through-line 6). Sonnet drafted them from each scope, the vet's turned-away guesses and your playtest misses,

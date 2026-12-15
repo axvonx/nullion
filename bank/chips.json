@@ -7,12 +7,6 @@
    "2D image formats"
   ]
  },
- "aapi-computing-pioneer": {
-  "in": [],
-  "out": [
-   "fictional characters"
-  ]
- },
  "acpi-table": {
   "in": [],
   "out": [
@@ -24,12 +18,12 @@
    "old models count"
   ],
   "out": [
-   "iPads and iPhones"
+   "chips or macOS versions"
   ]
  },
  "approximate-nearest-neighbor-index": {
   "in": [
-   "library indexes count"
+   "libraries count"
   ],
   "out": []
  },
@@ -53,23 +47,18 @@
    "keyboards and mice"
   ]
  },
- "black-computing-pioneer": {
-  "in": [],
-  "out": [
-   "fictional characters"
-  ]
- },
  "block-cipher": {
   "in": [],
   "out": [
-   "hash functions"
+   "cipher modes",
+   "stream ciphers"
   ]
  },
  "bluetooth-profile": {
-  "in": [
-   "abbreviations accepted"
-  ],
-  "out": []
+  "in": [],
+  "out": [
+   "core protocols"
+  ]
  },
  "bootloader": {
   "in": [
@@ -135,13 +124,11 @@
   "in": [
    "voice assistants count"
   ],
-  "out": [
-   "bare model names"
-  ]
+  "out": []
  },
  "ci-service": {
   "in": [
-   "self-hosted counts"
+   "self-hosted ones count"
   ],
   "out": [
    "code hosts"
@@ -208,28 +195,24 @@
   "in": [],
   "out": [
    "exact solvers",
-   "the problems"
+   "the problems themselves"
   ]
  },
  "compiler": {
   "in": [
    "historical ones count"
   ],
-  "out": [
-   "assemblers"
-  ]
+  "out": []
  },
  "compiler-optimization": {
-  "in": [
-   "textbook transformations"
-  ],
+  "in": [],
   "out": [
    "-O flags"
   ]
  },
  "complexity-class": {
   "in": [
-   "obscure Zoo classes"
+   "obscure ones count"
   ],
   "out": [
    "Big-O rates"
@@ -332,7 +315,7 @@
  "cryptographic-hash-function": {
   "in": [],
   "out": [
-   "checksums, CRCs"
+   "checksums and CRCs"
   ]
  },
  "css-framework": {
@@ -347,9 +330,7 @@
   "in": [
    "abstract types count"
   ],
-  "out": [
-   "algorithms"
-  ]
+  "out": []
  },
  "database": {
   "in": [
@@ -368,9 +349,7 @@
   ]
  },
  "dec-computer": {
-  "in": [
-   "minicomputers count"
-  ],
+  "in": [],
   "out": [
    "peripherals"
   ]
@@ -407,9 +386,7 @@
   ]
  },
  "disassembler": {
-  "in": [
-   "decompilers count"
-  ],
+  "in": [],
   "out": [
    "assemblers"
   ]
@@ -450,19 +427,13 @@
   "in": [
    "markup and query"
   ],
-  "out": [
-   "general-purpose",
-   "undocumented"
-  ]
+  "out": []
  },
  "dynamic-programming-problem": {
   "in": [
    "counting problems count"
   ],
-  "out": [
-   "algorithms in general",
-   "graph search only"
-  ]
+  "out": []
  },
  "elliptic-curve": {
   "in": [
@@ -478,7 +449,6 @@
    "dead projects count"
   ],
   "out": [
-   "virtual machines",
    "frontends"
   ]
  },
@@ -487,8 +457,7 @@
    "check digits count"
   ],
   "out": [
-   "cryptographic hashes",
-   "compression formats"
+   "cryptographic hashes"
   ]
  },
  "exploit-mitigation": {
@@ -496,7 +465,7 @@
    "hardware features count"
   ],
   "out": [
-   "antivirus, firewalls",
+   "antivirus and firewalls",
    "web security headers"
   ]
  },
@@ -520,10 +489,10 @@
  },
  "filesystem": {
   "in": [
-   "dead ones count"
+   "dead ones count",
+   "network filesystems"
   ],
   "out": [
-   "network protocols",
    "partition table formats"
   ]
  },
@@ -541,9 +510,7 @@
    "dead ones count"
   ],
   "out": [
-   "build tools",
-   "CSS-only frameworks",
-   "non-UI libraries"
+   "build tools"
   ]
  },
  "fuzzer": {
@@ -568,22 +535,17 @@
   "in": [
    "in-house engines count"
   ],
-  "out": [
-   "libraries, frameworks",
-   "unnamed studio engines"
-  ]
+  "out": []
  },
  "garbage-collection-algorithm": {
-  "in": [
-   "variants count"
-  ],
+  "in": [],
   "out": [
    "allocators"
   ]
  },
  "git-hosting-service": {
   "in": [
-   "self-hosted count",
+   "self-hosted ones count",
    "defunct ones count"
   ],
   "out": [
@@ -607,9 +569,7 @@
   ]
  },
  "gradient-based-optimizer": {
-  "in": [
-   "variants count"
-  ],
+  "in": [],
   "out": [
    "learning rate schedules"
   ]
@@ -635,8 +595,7 @@
    "product lines count"
   ],
   "out": [
-   "partner boards",
-   "single cards"
+   "partner boards"
   ]
  },
  "hardware-description-language": {
@@ -645,12 +604,6 @@
   ],
   "out": [
    "EDA tools"
-  ]
- },
- "hispanic-latino-computing-pioneer": {
-  "in": [],
-  "out": [
-   "fictional people"
   ]
  },
  "historical-cipher": {
@@ -694,11 +647,10 @@
  },
  "ieee-802-standard": {
   "in": [
-   "working groups count"
+   "working groups count",
+   "brand names count"
   ],
-  "out": [
-   "products or brands"
-  ]
+  "out": []
  },
  "image-file-format": {
   "in": [
@@ -706,12 +658,6 @@
   ],
   "out": [
    "video containers"
-  ]
- },
- "image-filter": {
-  "in": [],
-  "out": [
-   "plain effects"
   ]
  },
  "instant-messenger": {
@@ -738,9 +684,7 @@
   ]
  },
  "intel-microarchitecture": {
-  "in": [
-   "past ones count"
-  ],
+  "in": [],
   "out": [
    "specific CPU models"
   ]
@@ -758,18 +702,11 @@
    "runtimes"
   ]
  },
- "join-algorithm": {
-  "in": [
-   "variants count"
-  ],
-  "out": []
- },
  "keyboard-layout": {
-  "in": [
-   "alternatives count"
-  ],
+  "in": [],
   "out": [
-   "keyboard models"
+   "keyboard models",
+   "form factors"
   ]
  },
  "kubernetes-resource-kind": {
@@ -782,12 +719,6 @@
   "in": [],
   "out": [
    "implementers only"
-  ]
- },
- "language-feature": {
-  "in": [],
-  "out": [
-   "whole languages"
   ]
  },
  "lgbtq-person-in-computing": {
@@ -809,9 +740,7 @@
   ]
  },
  "linux-device-node": {
-  "in": [
-   "block devices count"
-  ],
+  "in": [],
   "out": [
    "/proc or /sys paths"
   ]
@@ -861,7 +790,7 @@
    "obsolete ones count"
   ],
   "out": [
-   "libc wrapper functions"
+   "libc-only functions"
   ]
  },
  "linux-tracing-tool": {
@@ -879,12 +808,6 @@
    "transaction isolation"
   ]
  },
- "lossless-compression-algorithm": {
-  "in": [],
-  "out": [
-   "lossy codecs"
-  ]
- },
  "malware-family": {
   "in": [
    "campaigns count"
@@ -896,21 +819,8 @@
  "markup-language": {
   "in": [],
   "out": [
-   "programming languages",
    "data formats"
   ]
- },
- "matrix-factorization": {
-  "in": [
-   "variants count"
-  ],
-  "out": []
- },
- "mcmc-sampling-algorithm": {
-  "in": [
-   "kernels count"
-  ],
-  "out": []
  },
  "media-player": {
   "in": [],
@@ -1005,10 +915,10 @@
   ]
  },
  "non-cryptographic-hash-function": {
-  "in": [
-   "cryptographic ones count"
-  ],
-  "out": []
+  "in": [],
+  "out": [
+   "cryptographic hashes"
+  ]
  },
  "numerical-quadrature-rule": {
   "in": [
@@ -1029,7 +939,7 @@
  "ode-solver": {
   "in": [
    "multistep counts",
-   "named code counts"
+   "solver software counts"
   ],
   "out": [
    "PDE solvers"
@@ -1056,9 +966,7 @@
    "any language",
    "any OS"
   ],
-  "out": [
-   "build tools"
-  ]
+  "out": []
  },
  "parser-generator": {
   "in": [
@@ -1106,7 +1014,6 @@
    "firmware counts"
   ],
   "out": [
-   "single models",
    "phones"
   ]
  },
@@ -1118,9 +1025,7 @@
   ]
  },
  "procedural-noise-function": {
-  "in": [
-   "variants count"
-  ],
+  "in": [],
   "out": [
    "audio noise"
   ]
@@ -1161,7 +1066,6 @@
  "programming-paradigm": {
   "in": [],
   "out": [
-   "languages",
    "design patterns"
   ]
  },
@@ -1174,9 +1078,7 @@
   ]
  },
  "pseudorandom-number-generator": {
-  "in": [
-   "library defaults count"
-  ],
+  "in": [],
   "out": [
    "hardware RNGs",
    "OS devices"
@@ -1184,7 +1086,7 @@
  },
  "python-stdlib-module": {
   "in": [
-   "submodules?"
+   "submodules count"
   ],
   "out": [
    "third-party packages"
@@ -1206,7 +1108,6 @@
  },
  "removable-storage": {
   "in": [
-   "floppy disks count",
    "dead formats count"
   ],
   "out": [
@@ -1243,18 +1144,17 @@
   ],
   "out": [
    "load balancing",
-   "sorting algorithms",
    "cron-style job timers"
   ]
  },
  "search-engine": {
   "in": [
    "defunct ones count",
-   "vertical search counts"
+   "vertical search counts",
+   "metasearch counts"
   ],
   "out": [
-   "site search boxes",
-   "metasearch libraries"
+   "site search boxes"
   ]
  },
  "serialization-format": {
@@ -1263,7 +1163,7 @@
    "schema languages count"
   ],
   "out": [
-   "file formats for media",
+   "media formats",
    "network protocols"
   ]
  },
@@ -1295,7 +1195,6 @@
  },
  "social-network": {
   "in": [
-   "defunct ones count",
    "niche or regional"
   ],
   "out": [
@@ -1305,12 +1204,12 @@
  },
  "socket-address-family": {
   "in": [
-   "obscure ones count"
+   "obscure ones count",
+   "PF_ spellings count"
   ],
   "out": [
    "SOCK_ types",
-   "IPPROTO_ protocols",
-   "PF_ aliases"
+   "IPPROTO_ protocols"
   ]
  },
  "software-failure": {
@@ -1351,9 +1250,7 @@
   ]
  },
  "spreadsheet-function": {
-  "in": [
-   "any of the three"
-  ],
+  "in": [],
   "out": [
    "add-in functions",
    "user-defined names"
@@ -1364,9 +1261,7 @@
    "dead ones count"
   ],
   "out": [
-   "built-in hooks",
-   "state machine libraries",
-   "data-fetching caches"
+   "built-in hooks"
   ]
  },
  "static-analysis-tool": {
@@ -1449,7 +1344,7 @@
    "academic ones count"
   ],
   "out": [
-   "company-only events"
+   "single years"
   ]
  },
  "template-engine": {
@@ -1480,7 +1375,6 @@
  "testing-technique": {
   "in": [],
   "out": [
-   "testing levels",
    "static analysis"
   ]
  },
@@ -1504,7 +1398,7 @@
  },
  "time-series-database": {
   "in": [
-   "TS extensions count"
+   "DB extensions count"
   ],
   "out": [
    "dashboards",
@@ -1512,9 +1406,7 @@
   ]
  },
  "timekeeping-bug": {
-  "in": [
-   "rollover overflows count"
-  ],
+  "in": [],
   "out": [
    "time zone issues",
    "DST bugs",
@@ -1548,9 +1440,7 @@
   ]
  },
  "unix-daemon": {
-  "in": [
-   "no trailing d needed"
-  ],
+  "in": [],
   "out": [
    "user applications",
    "kernel threads"
@@ -1561,8 +1451,7 @@
    "historic shells count"
   ],
   "out": [
-   "terminal emulators",
-   "text editors"
+   "terminal emulators"
   ]
  },
  "unix-signal": {
@@ -1580,8 +1469,7 @@
   ],
   "out": [
    "hosting sites",
-   "backup tools",
-   "package managers"
+   "backup tools"
   ]
  },
  "video-codec": {
@@ -1590,7 +1478,6 @@
   ],
   "out": [
    "container formats",
-   "audio codecs",
    "image-only formats"
   ]
  },
@@ -1642,8 +1529,7 @@
    "historical ones count"
   ],
   "out": [
-   "hosting providers",
-   "dev launchers"
+   "hosting providers"
   ]
  },
  "wiki": {
@@ -1656,20 +1542,21 @@
   ]
  },
  "win32-api-function": {
-  "in": [],
+  "in": [
+   "Nt/Zw calls count"
+  ],
   "out": [
-   "Nt* native calls",
    "types and macros"
   ]
  },
  "window-manager": {
   "in": [
    "tiling or floating",
-   "historic ones count"
+   "historic ones count",
+   "Wayland compositors"
   ],
   "out": [
-   "full desktops",
-   "compositors"
+   "full desktops"
   ]
  },
  "windows-version": {
@@ -1685,9 +1572,7 @@
   "in": [
    "past or present"
   ],
-  "out": [
-   "non-computing figures"
-  ]
+  "out": []
  },
  "x86-cpu-feature-flag": {
   "in": [],
@@ -1711,9 +1596,7 @@
    "glasses count"
   ],
   "out": [
-   "individual models",
-   "controllers",
-   "phone-style displays"
+   "controllers"
   ]
  }
 }
