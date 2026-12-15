@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.24.0-alpha — 2026-12-14
+
 - Endless keeps the same 25 s per prompt at every depth instead of tightening to 16 s near the bottom (minor)
 - The reveal's answer name is a web search link, like the end card's answer sheet: plain until hovered, then a dotted underline and a help cursor (minor)
 - The reveal's answer, quip and Reached list can be selected and copied (patch)
