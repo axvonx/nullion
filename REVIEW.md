@@ -372,6 +372,13 @@ revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, a
 - UI-STYLE pass (`docs/ui-style.md` §12 lists the checks): the header book and its snapshot catch, Settings switches and volume bars,
   How to play modal, key clicks and the rare glitch, the Endless pager and pixel hearts; at 1280×800, 2560×1440 and phones.
 
+- Field Manual volumes (2026-12-14): open the book. First time it shows the shelf (I Daily, II Endless, III blank);
+  the green Shelf bookmark zooms back out. In play it opens at the chapter of the layer you're at. Check the spines
+  and shelf, Volume II's contents (Daily chapters read "see Vol. I"), the I · II · III mark under HABITAT, and the
+  three-row habitat strip on Volume II pages. Calls I made that you may veto: Volume II starts with title + contents
+  (no intro), the index is per volume, the shelf note says "pick a volume.", and III lights grey (not a link) where an
+  entry is seen in True Endless.
+
 ## Reference: what links out on hover (end card and title)
 
 | Where | Links to |

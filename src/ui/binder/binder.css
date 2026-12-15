@@ -239,6 +239,48 @@
 @keyframes bd-flip { from { transform: scaleX(0.05); filter: brightness(0.8); } to { transform: none; filter: none; } }
 .bd-sheet.bd-riffle .bd-leaf { animation: bd-flip 140ms ease-out 3 both; }
 
+/* Volumes on a shelf (docs/field-manual.md, "Volumes"): one vinyl binder per volume, spine out. Slate tones only;
+   the bond label plate carries the title. Volume III's spine is blank until the Void has a book. */
+.bd-sheet[hidden], .bd-shelf[hidden], .bd-edge[hidden] { display: none; }
+.bd.on-shelf { width: min(560px, 100%); }
+.bd-shelf { display: flex; flex-direction: column; align-items: center; padding: 18px 12px 6px; }
+.bd-shelf-row { display: flex; align-items: flex-end; justify-content: center; gap: 10px; min-height: 300px; }
+.bd-spine {
+  position: relative; width: 96px; height: 300px; border: 0; padding: 18px 8px 14px; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--toner);
+  background: linear-gradient(90deg, var(--slate-lo) 0 4px, var(--slate-hi) 4px 9px, var(--slate) 9px calc(100% - 9px), var(--slate-hi) calc(100% - 9px) calc(100% - 4px), var(--slate-lo) calc(100% - 4px));
+  box-shadow: 0 0 0 2px var(--slate-lo), 0 6px 0 rgba(0, 0, 0, 0.35);
+  transition: transform 80ms steps(2);
+}
+.bd-spine.vol-endless { height: 280px; background-color: #262c36;
+  background: linear-gradient(90deg, var(--slate-lo) 0 4px, #3a4350 4px 9px, #262c36 9px calc(100% - 9px), #3a4350 calc(100% - 9px) calc(100% - 4px), var(--slate-lo) calc(100% - 4px)); }
+.bd-spine.vol-void { height: 260px; }
+.bd-spine:hover:not(:disabled), .bd-spine:focus-visible { transform: translateY(-10px); outline: none; }
+.bd-spine:disabled { cursor: default; filter: saturate(0.6) brightness(0.8); }
+.bd-spine-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: #c9ced6; writing-mode: vertical-rl; }
+.bd-spine-title { background: var(--bond); color: var(--toner); font-family: var(--serif); font-weight: 700; font-size: 19px; padding: 10px 6px;
+  writing-mode: vertical-rl; box-shadow: inset 0 0 0 1px var(--rule2); }
+.bd-spine-count { font-family: var(--hand); font-size: 18px; color: #c9ced6; min-height: 1em; }
+.bd-spine-no { margin-top: auto; font-family: var(--serif); font-weight: 700; font-size: 26px; color: var(--bond); }
+.bd-spine.blank .bd-spine-no { opacity: 0.35; }
+.bd-spine .bd-wetdot { position: absolute; top: 8px; right: 8px; margin: 0; }
+.bd-shelf-board { width: min(380px, 100%); height: 10px; background: #12151b; box-shadow: 0 2px 0 #000, 0 8px 12px rgba(0, 0, 0, 0.4); }
+.bd-shelf-note { font-family: var(--hand); font-size: 20px; color: #c9ced6; margin: 12px 0 0; }
+.bd.bd-shelving { animation: bd-shelve 320ms steps(4) both; }
+@keyframes bd-shelve { from { transform: scale(1.35); opacity: 0.4; } to { transform: none; opacity: 1; } }
+
+.bd-sticky.to-shelf { background: #d6e4cf; transform: rotate(-1.5deg); }
+.bd-t-vol { font-family: var(--serif); font-style: italic; font-size: 18px; margin-top: 4px; color: var(--toner-dim); }
+.bd-ct-see { margin-left: 8px; font-style: italic; font-size: 14px; color: var(--toner-dim); }
+
+/* The I · II · III spine mark under HABITAT: inked here, lit where the entry also appears (a link), dark otherwise. */
+.bd-spinemark { display: flex; align-items: baseline; gap: 4px; font-family: var(--serif); font-size: 14px; }
+.bd-sm { border: 0; background: none; padding: 0 2px; font: inherit; font-weight: 700; color: var(--rule2); cursor: default; }
+.bd-sm.here { color: var(--toner); background: var(--rule2); }
+.bd-sm.on { color: var(--toner); text-decoration: underline; cursor: pointer; }
+.bd-sm.on:disabled { color: var(--toner-dim); text-decoration: none; cursor: default; }
+.bd-sm-sep { color: var(--toner-dim); }
+
 /* Phones & short landscape viewports: a spread is one long page that scrolls (the portrait leaf above its text),
    with one running head at the top; the arrows turn whole spreads on the slate below. */
 @media (max-width: 720px), (max-height: 520px) {
@@ -254,6 +296,8 @@
   .bd-edge { bottom: 8px; } .bd-prev { left: 10px; } .bd-next { right: 10px; }
   .bd-stickies { top: -40px; right: 40px; gap: 8px; } .bd-sticky { width: 86px; padding-bottom: 6px; } .bd-sticky-l { font-size: 20px; }
   .bd-sticky-s { display: none; }
+  .bd.on-shelf { height: auto; }
+  .bd-shelf-row { gap: 6px; min-height: 240px; } .bd-spine { width: 76px; height: 240px; } .bd-spine.vol-endless { height: 224px; } .bd-spine.vol-void { height: 208px; }
   .bd-mhead { grid-template-columns: auto 1fr; }
   .bd-mh-mid { display: none; }
   .bd-mb { padding-left: 1.2em; }

@@ -4,8 +4,26 @@ import '@fontsource/caveat/400.css';
 import './binder.css';
 import { sound } from '../../audio/sound';
 import { enforce } from '../../core/enforce';
-import { DAILY_LAYERS, ENDLESS_LAYERS, LAYERS, TRUE_ENDLESS_LAYERS, type LayerId } from '../../core/layers';
-import { BOOK_LAYERS, buildBook, bookChapters, chapterNo, manTag, spreadOf, type Chapter, type Leaf, type Spread } from '../../game/manual-book';
+import { DAILY_LAYERS, ENDLESS_LAYERS, TRUE_ENDLESS_LAYERS, type LayerId } from '../../core/layers';
+import {
+  VOLUMES,
+  buildBook,
+  chapterNo,
+  chaptersOf,
+  homeSightings,
+  homeVolume,
+  isVolumeOpen,
+  manTag,
+  spreadOf,
+  volume,
+  volumeOfLayer,
+  volumesOf,
+  type Chapter,
+  type Leaf,
+  type Spread,
+  type Stub,
+  type VolumeId,
+} from '../../game/manual-book';
 import { MANUAL_RARITIES, manualEntryById, manualStore, type ManualEntry, type ManualSighting } from '../../game/manual';
 import { formatRate, shownRate } from '../../game/rarity';
 import { reducedMotion } from '../../looks';
@@ -25,9 +43,6 @@ import { toCss } from '../ui-scale';
  * book model (src/game/manual-book.ts); this file only renders it. Wide screens show a spread, phones one leaf.
  */
 
-const DAILY = LAYERS.map((l) => l.id);
-const ENDLESS_ONLY = ENDLESS_LAYERS.map((l) => l.id).filter((id) => !DAILY.includes(id));
-const TRUE_ENDLESS = TRUE_ENDLESS_LAYERS.map((l) => l.id);
 const LAYER_NAME = new Map<LayerId, string>([
   ...ENDLESS_LAYERS.map((l): [LayerId, string] => [l.id, l.name]),
   ...TRUE_ENDLESS_LAYERS.map((l): [LayerId, string] => [l.id, l.name]),
@@ -121,21 +136,54 @@ function hash01(seed: string): number {
   }
   return ((h >>> 0) % 1000) / 1000;
 }
-/** The spread last open, by its left folio. Before 2026-12-05 it was raw text under `manual.page`, which the store
- *  (JSON only) can't read; that key is just deleted: the binder opens at its title once. */
-const FOLIO: Codec<string> = {
+/**
+ * Where the binder was left: the volume last open (null: the shelf) and each volume's last spread, by its left folio.
+ * Until 2026-12-14 (one book) it was the Daily book's folio as a bare string: read as Volume I's page. Before
+ * 2026-12-05 it was raw text under `manual.page`, which the store (JSON only) can't read; that key is just deleted.
+ */
+export interface BinderPlace {
+  last: VolumeId | null;
+  pages: Partial<Record<VolumeId, string>>;
+}
+const isVolumeId = (x: unknown): x is VolumeId => VOLUMES.some((v) => v.id === x);
+export const PLACE: Codec<BinderPlace> = {
   decode(j) {
-    if (typeof j === 'string') return j;
-    throw new InvalidRecord('the binder page was not a folio');
+    if (typeof j === 'string') return { last: 'daily', pages: { daily: j } };
+    if (typeof j !== 'object' || j === null) throw new InvalidRecord('the binder place was not an object');
+    const { last, pages } = j as { last?: unknown; pages?: unknown };
+    if (last !== null && !isVolumeId(last)) throw new InvalidRecord(`the binder place's volume was ${String(last)}`);
+    if (typeof pages !== 'object' || pages === null) throw new InvalidRecord('the binder place had no pages');
+    const out: Partial<Record<VolumeId, string>> = {};
+    for (const [k, v] of Object.entries(pages)) {
+      if (!isVolumeId(k) || typeof v !== 'string') throw new InvalidRecord(`the binder place had a bad page ${k}`);
+      out[k] = v;
+    }
+    return { last, pages: out };
   },
 };
-const pageRecord = () => store.record('manual.spread', FOLIO);
+const placeRecord = () => store.record('manual.spread', PLACE);
+function readPlace(): BinderPlace {
+  const r = placeRecord().read();
+  return r.kind === 'ok' ? r.value : { last: null, pages: {} }; // none yet, unavailable or unreadable: the shelf
+}
 const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
 
 /** A rubber date stamp: "26 NOV 2026". */
 export function stampDate(at: number): string {
   const d = new Date(at);
   return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+}
+
+/** A volume's title: "Daily", "Endless", "The Nulland Void". */
+function volumeTitle(id: VolumeId): string {
+  switch (id) {
+    case 'daily':
+      return text('binder.volume.daily');
+    case 'endless':
+      return text('binder.volume.endless');
+    case 'void':
+      return text('binder.volume.void');
+  }
 }
 
 const el = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string): HTMLElementTagNameMap[K] => {
@@ -235,6 +283,9 @@ export class FieldManualBinder {
   private tabs: HTMLElement;
   private habPop: HTMLElement;
   private idxPop: HTMLElement;
+  private shelf: HTMLElement;
+  /** The open volume, or null while the shelf shows. */
+  private vol: VolumeId | null = null;
   private book: Spread[] = [];
   private at = 0;
   private selected = new Map<string, LayerId>();
@@ -253,6 +304,7 @@ export class FieldManualBinder {
     wrap.hidden = true;
     wrap.innerHTML = `
       <section class="bd" role="dialog" aria-modal="true" aria-label="Field Manual">
+        <div class="bd-shelf" data-bd="shelf" hidden></div>
         <div class="bd-stickies" data-bd="tabs"></div>
         <div class="bd-sheet" data-bd="sheet">
           <article class="bd-leaf bd-l" data-bd="l"></article>
@@ -269,6 +321,7 @@ export class FieldManualBinder {
     this.el = wrap;
     const q = (k: string) => wrap.querySelector<HTMLElement>(`[data-bd="${k}"]`)!;
     this.sheet = q('sheet');
+    this.shelf = q('shelf');
     this.leaves = [q('l'), q('r')];
     this.tabs = q('tabs');
     this.habPop = q('habPop');
@@ -353,6 +406,7 @@ export class FieldManualBinder {
     window.addEventListener('keydown', (ev) => {
       if (this.el.hidden || ev.target instanceof HTMLInputElement) return;
       if (ev.key === 'Escape') this.close();
+      else if (this.vol === null) return;
       else if (ev.key === 'ArrowLeft') this.step(-1);
       else if (ev.key === 'ArrowRight') this.step(1);
       else if (ev.key === 'Home') this.go(1);
@@ -373,27 +427,66 @@ export class FieldManualBinder {
     return !this.el.hidden;
   }
 
-  open(entryId?: string) {
+  /**
+   * Open the binder: at an entry's page (in its home volume); else at the chapter of `layer`, the layer the player
+   * is at, in the volume that holds it (staying on the last page read when it is already in that chapter); else where
+   * it was left, the shelf the first time. A layer in a volume with no book (the Void's) opens the shelf.
+   */
+  open(entryId?: string, layer?: LayerId) {
     if (this.el.hidden) {
       this.returnFocusTo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     }
     this.el.hidden = false;
-    this.book = buildBook((l) => !manualStore.hasReached(l));
-    let at = 0;
-    if (entryId) at = Math.max(0, spreadOf(this.book, entryId));
-    else {
-      store.record('manual.page', ANY).remove();
-      const saved = pageRecord().read();
-      const i = saved.kind === 'ok' ? this.book.findIndex((s) => s.folios[0] === saved.value) : -1;
-      if (i >= 0) at = i; // a folio no longer in the book (a chapter changed): the title page
+    store.record('manual.page', ANY).remove();
+    const place = readPlace();
+    if (entryId) {
+      const entry = manualEntryById(entryId);
+      enforce(entry, `binder: open at unknown entry ${entryId}`);
+      this.enterVolume(homeVolume(entry).id, place);
+      this.at = Math.max(0, spreadOf(this.book, entryId));
+    } else if (layer && isVolumeOpen(volumeOfLayer(layer).id)) {
+      const vol = volumeOfLayer(layer).id;
+      this.enterVolume(vol, place);
+      const no = chapterNo(layer);
+      if (this.book[this.at]?.chapter !== no) this.at = Math.max(0, this.book.findIndex((s) => s.chapter === no));
+    } else if (place.last && !layer) {
+      this.enterVolume(place.last, place);
+    } else {
+      this.vol = null;
     }
-    this.at = at;
     this.render();
     this.sheet.scrollTop = 0;
     // Move focus into the binder so Enter/Space cannot fire controls (like Unwind further) behind it.
     this.el.querySelector<HTMLElement>('[data-bd="close"]')?.focus({ preventScroll: true });
     if (!reducedMotion()) this.play('bd-opening', 360);
     this.loop();
+  }
+
+  /** Make `vol` the open book, at its last page read (a folio no longer in it, or none: its title page). */
+  private enterVolume(vol: VolumeId, place: BinderPlace = readPlace()) {
+    enforce(isVolumeOpen(vol), `binder: Volume ${volume(vol).numeral} has no book yet`);
+    this.vol = vol;
+    this.book = buildBook(vol, (l) => !manualStore.hasReached(l));
+    const folio = place.pages[vol];
+    this.at = Math.max(0, folio === undefined ? 0 : this.book.findIndex((s) => s.folios[0] === folio));
+  }
+
+  /** Pull a volume off the shelf. */
+  private openVolume(vol: VolumeId) {
+    this.leaveSpread();
+    this.enterVolume(vol);
+    this.render();
+    this.sheet.scrollTop = 0;
+    if (!reducedMotion()) this.play('bd-opening', 360);
+  }
+
+  /** Close the book and zoom out to the shelf. */
+  private toShelf() {
+    if (this.vol === null) return;
+    this.leaveSpread();
+    this.vol = null;
+    this.render();
+    if (!reducedMotion()) this.play('bd-shelving', 320);
   }
 
   close() {
@@ -411,8 +504,12 @@ export class FieldManualBinder {
 
   /** Rebuild the book (sealing can change while open) and keep the same page. */
   private rebuild() {
+    if (this.vol === null) {
+      this.render();
+      return;
+    }
     const folio = this.book[this.at]?.folios[0];
-    this.book = buildBook((l) => !manualStore.hasReached(l));
+    this.book = buildBook(this.vol, (l) => !manualStore.hasReached(l));
     const i = this.book.findIndex((s) => s.folios[0] === folio);
     this.at = i >= 0 ? i : Math.min(this.at, this.book.length - 1);
     this.render();
@@ -429,7 +526,7 @@ export class FieldManualBinder {
   }
 
   private play(cls: string, ms: number) {
-    const target = cls === 'bd-opening' ? this.el.querySelector<HTMLElement>('.bd')! : this.sheet;
+    const target = cls === 'bd-opening' || cls === 'bd-shelving' ? this.el.querySelector<HTMLElement>('.bd')! : this.sheet;
     target.classList.remove(cls);
     void target.offsetWidth;
     target.classList.add(cls);
@@ -438,6 +535,7 @@ export class FieldManualBinder {
 
   /** One spread forward or back. Phones show a spread as one scrolling page (the left leaf above the right one). */
   private step(dir: -1 | 1) {
+    if (this.vol === null) return;
     if (this.at + dir < 0 || this.at + dir >= this.book.length) return;
     this.turn(this.at + dir, dir);
   }
@@ -453,7 +551,7 @@ export class FieldManualBinder {
 
   /** Jump to a spread; a jump of several pages riffles. */
   private go(to: number) {
-    if (to < 0 || to === this.at) return;
+    if (this.vol === null || to < 0 || to === this.at) return;
     const far = Math.abs(to - this.at) > 1;
     const fwd = to > this.at;
     this.leaveSpread();
@@ -466,13 +564,30 @@ export class FieldManualBinder {
 
   /** Leaving an entry's spread dries the stamps that were fresh on it. */
   private leaveSpread() {
+    if (this.vol === null) return;
     const s = this.book[this.at];
     if (s?.left.kind === 'plate') this.freshWet.delete(s.left.entry.id);
   }
 
   private render() {
+    const bd = this.el.querySelector<HTMLElement>('.bd')!;
+    bd.classList.toggle('on-shelf', this.vol === null);
+    this.shelf.hidden = this.vol !== null;
+    this.sheet.hidden = this.vol === null;
+    const prev = this.el.querySelector<HTMLButtonElement>('[data-bd="prev"]')!;
+    const next = this.el.querySelector<HTMLButtonElement>('[data-bd="next"]')!;
+    prev.hidden = next.hidden = this.vol === null;
+    const place = readPlace();
+    if (this.vol === null) {
+      placeRecord().write({ ...place, last: null }); // unavailable or full: the binder opens at the shelf next time
+      this.live.clear();
+      this.hideHabPop();
+      this.renderShelf();
+      this.renderTabs(undefined);
+      return;
+    }
     const s = this.book[this.at]!;
-    pageRecord().write(s.folios[0]); // unavailable or full: the binder opens at the title next time
+    placeRecord().write({ last: this.vol, pages: { ...place.pages, [this.vol]: s.folios[0] } });
     // First view of an entry spread: note its wet stamps, then dry them in the save (they stay glossy here).
     if (s.left.kind === 'plate') {
       const e = s.left.entry;
@@ -486,31 +601,88 @@ export class FieldManualBinder {
     this.leaves[0].replaceChildren(...this.leaf(s.left, s.folios[0], 'l'));
     this.leaves[1].replaceChildren(...this.leaf(s.right, s.folios[1], 'r'));
     this.renderTabs(s);
-    this.el.querySelector<HTMLButtonElement>('[data-bd="prev"]')!.disabled = this.at === 0;
-    this.el.querySelector<HTMLButtonElement>('[data-bd="next"]')!.disabled = this.at === this.book.length - 1;
+    prev.disabled = this.at === 0;
+    next.disabled = this.at === this.book.length - 1;
   }
 
-  /** Two sticky-note bookmarks on the binder's top edge: back to the title page, and into the permuted index. */
-  private renderTabs(s: Spread) {
-    const note = (cls: string, label: string, sub: string, to: number, here: boolean) => {
+  /** The shelf: one spine per volume. A volume with no book yet (the Void's) has a blank spine and can't be pulled. */
+  private renderShelf() {
+    const row = el('div', 'bd-shelf-row');
+    for (const v of VOLUMES) {
+      const open = isVolumeOpen(v.id);
+      const spine = el('button', `bd-spine vol-${v.id}${open ? '' : ' blank'}`);
+      spine.type = 'button';
+      spine.disabled = !open;
+      if (open) {
+        const found = chaptersOf(v.id)
+          .flatMap((c) => c.entries)
+          .filter((e) => manualStore.isFound(e.id)).length;
+        const unread = chaptersOf(v.id).some((c) => c.entries.some((e) => manualStore.isUnread(e.id)));
+        spine.setAttribute('aria-label', text('binder.shelf.spine-label', { numeral: v.numeral, title: volumeTitle(v.id) }));
+        spine.append(
+          el('span', 'bd-spine-label', 'Field Manual'),
+          el('span', 'bd-spine-title', volumeTitle(v.id)),
+          el('span', 'bd-spine-count', found ? String(found) : ''),
+          el('span', 'bd-spine-no', v.numeral),
+        );
+        if (unread) spine.append(el('i', 'bd-wetdot'));
+        spine.addEventListener('click', () => this.openVolume(v.id));
+      } else {
+        spine.setAttribute('aria-label', text('binder.shelf.blank-label', { numeral: v.numeral }));
+        spine.append(el('span', 'bd-spine-no', v.numeral));
+      }
+      row.append(spine);
+    }
+    this.shelf.replaceChildren(row, el('div', 'bd-shelf-board'), el('p', 'bd-shelf-note', text('binder.shelf.note')));
+  }
+
+  /** Sticky-note bookmarks on the binder's top edge: out to the shelf, back to the title page, into the index. */
+  private renderTabs(s: Spread | undefined) {
+    const note = (cls: string, label: string, sub: string, onClick: () => void, here: boolean) => {
       const b = el('button', `bd-sticky ${cls}${here ? ' here' : ''}`);
       b.type = 'button';
       b.setAttribute('aria-label', `${label} (bookmark)`);
       b.append(el('span', 'bd-sticky-k', 'bookmark'), el('span', 'bd-sticky-l', label), el('span', 'bd-sticky-s', sub));
-      b.addEventListener('click', () => this.go(to));
+      b.addEventListener('click', onClick);
       return b;
     };
-    const unread = manualStore.unreadCount();
+    if (this.vol === null || !s) {
+      this.tabs.replaceChildren();
+      return;
+    }
+    const v = volume(this.vol);
+    const unread = chaptersOf(v.id).reduce((n, c) => n + c.entries.filter((e) => manualStore.isUnread(e.id)).length, 0);
     this.tabs.replaceChildren(
+      note('to-shelf', `↥ ${text('binder.tabs.shelf')}`, text('binder.tabs.shelf-sub', { numeral: v.numeral }), () => this.toShelf(), false),
       note(
         'to-title',
         `↩ ${text('binder.tabs.title')}`,
         unread === 0 ? text('binder.tabs.contents') : unread === 1 ? text('binder.tabs.new-stamp', { count: unread }) : text('binder.tabs.new-stamps', { count: unread }),
-        0,
+        () => this.go(0),
         this.at === 0,
       ),
-      note('to-index', `${text('binder.tabs.index')} →`, text('binder.tabs.index-sub'), this.book.length - 1, s.left.kind === 'index'),
+      note('to-index', `${text('binder.tabs.index')} →`, text('binder.tabs.index-sub'), () => this.go(this.book.length - 1), s.left.kind === 'index'),
     );
+  }
+
+  /** Follow a stub: to the entry's pages, in its home volume (a Volume II stub of a Daily entry opens Volume I). */
+  private followStub(st: Stub) {
+    this.selected.set(st.entry.id, st.layer);
+    this.goToEntry(st.entry.id, st.home);
+  }
+
+  /** Turn to an entry's pages, switching volumes when they live in another. */
+  private goToEntry(entryId: string, vol: VolumeId) {
+    if (vol !== this.vol) {
+      this.leaveSpread();
+      this.enterVolume(vol);
+      this.at = Math.max(0, spreadOf(this.book, entryId));
+      this.render();
+      this.sheet.scrollTop = 0;
+      if (!reducedMotion()) this.play('bd-riffle', 420);
+      return;
+    }
+    this.go(spreadOf(this.book, entryId));
   }
 
   // ---------------------------------------------------------------------------------------------------------------
@@ -673,15 +845,18 @@ export class FieldManualBinder {
 
   private titleLeaf(folio: string, side: 'l' | 'r'): Node[] {
     const t = el('div', 'bd-titlepage');
-    t.append(this.titleWordmark(), el('div', 'bd-t-sub', 'Field Manual'));
-    const n = manualStore.foundCount();
+    const v = volume(this.vol!);
+    t.append(this.titleWordmark(), el('div', 'bd-t-sub', 'Field Manual'), el('div', 'bd-t-vol', text('binder.title.volume', { numeral: v.numeral, title: volumeTitle(v.id) })));
+    const n = chaptersOf(v.id)
+      .flatMap((c) => c.entries)
+      .filter((e) => manualStore.isFound(e.id)).length;
     if (n) t.append(el('div', 'bd-pencil bd-pencil-block', text('binder.title.logged-count', { count: n })));
     return this.frame('', folio, side, [t]);
   }
 
   private contentsLeaf(folio: string, side: 'l' | 'r'): Node[] {
     const table = el('div', 'bd-ct');
-    for (const c of bookChapters()) {
+    for (const c of chaptersOf(this.vol!)) {
       const open = manualStore.hasReached(c.layer);
       const row = el('button', `bd-ct-row${open ? '' : ' sealed'}`);
       row.type = 'button';
@@ -690,6 +865,8 @@ export class FieldManualBinder {
         const boxes = el('span', 'bd-boxes');
         for (const e of c.entries) boxes.append(el('i', manualStore.isFound(e.id) ? 'on' : ''));
         name.append(boxes);
+        // Volume II's Daily chapters hold only stubs: their pages are in Volume I.
+        if (!c.entries.length && c.stubs.length && c.stubs.every((st) => st.home !== this.vol)) name.append(el('span', 'bd-ct-see', text('binder.contents.see-volume', { numeral: volume(c.stubs[0]!.home).numeral })));
         if (c.entries.some((e) => manualStore.isUnread(e.id))) name.append(el('i', 'bd-wetdot'));
       }
       row.append(el('span', 'bd-ct-n', c.no), name, el('span', 'bd-ct-p', `${c.no}-1`));
@@ -730,21 +907,24 @@ export class FieldManualBinder {
       const found = manualStore.isFound(st.entry.id);
       const row = el('button', 'bd-ct-row stub');
       row.type = 'button';
-      row.append(el('span', 'bd-ct-n', ''), el('span', 'bd-ct-name bd-it', found ? text('binder.contents.stub-found', { name: st.entry.name, tag: manTag(st.entry) }) : text('binder.contents.stub-unfound', { chapter: bookChapters().find((x) => x.entries.includes(st.entry))!.no })), el('span', 'bd-ct-p', ''));
-      row.addEventListener('click', () => {
-        this.selected.set(st.entry.id, st.layer);
-        this.go(spreadOf(this.book, st.entry.id));
-      });
+      const away = st.home !== this.vol ? `, Vol. ${volume(st.home).numeral}` : '';
+      const homeNo = chaptersOf(st.home).find((x) => x.entries.includes(st.entry))!.no;
+      row.append(
+        el('span', 'bd-ct-n', ''),
+        el('span', 'bd-ct-name bd-it', found ? text('binder.contents.stub-found', { name: st.entry.name, tag: `${manTag(st.entry)}${away}` }) : text('binder.contents.stub-unfound', { chapter: `${homeNo}${away}` })),
+        el('span', 'bd-ct-p', ''),
+      );
+      row.addEventListener('click', () => this.followStub(st));
       list.append(row);
     }
     if (!c.entries.length && !c.stubs.length) list.append(el('p', 'bd-blank-sub', text('binder.chapter.empty')));
     return this.frame(`CHAPTER ${c.no}`, folio, side, [el('div', 'bd-ms', 'IN THIS CHAPTER'), list]);
   }
 
-  /** The entry's appearances in layers this book has chapters for (Daily, or all of Endless in debug builds). */
+  /** The entry's appearances in its home volume's layers: the figures its pages show. */
   private bookSightings(e: ManualEntry): ManualSighting[] {
-    const ds = e.sightings.filter((s) => BOOK_LAYERS.has(s.layer));
-    enforce(ds.length > 0, `binder: ${e.id} has no appearance in a layer the book has a chapter for`);
+    const ds = homeSightings(e);
+    enforce(ds.length > 0, `binder: ${e.id} has no appearance in its home volume's layers`);
     return ds;
   }
 
@@ -790,7 +970,8 @@ export class FieldManualBinder {
     const meta = MANUAL_RARITIES[e.rarity];
     const rate = formatRate(shownRate(e, s));
     const rar = el('div', 'bd-pencil bd-rarity');
-    rar.append(el('span', `bd-hl hl-${e.rarity}`, meta.label.toLowerCase()), sqSep(), rate ? text('binder.plate.rate-days', { rate }) : text('binder.plate.rate-questions'));
+    const perRate = (r: string) => (homeVolume(e).per === 'runs' ? text('binder.plate.rate-runs', { rate: r }) : text('binder.plate.rate-days', { rate: r }));
+    rar.append(el('span', `bd-hl hl-${e.rarity}`, meta.label.toLowerCase()), sqSep(), rate ? perRate(rate) : text('binder.plate.rate-questions'));
     return this.frame(tag, folio, side, [mount, cap, strip, rar]);
   }
 
@@ -853,45 +1034,84 @@ export class FieldManualBinder {
     this.placePop(pop, anchor, 8);
   }
 
+  /** HABITAT: the home volume's own strip (10 cells in Volume I, the whole stack in Volume II), and the spine mark. */
   private buildHabitat(e: ManualEntry, shown: ManualSighting): HTMLElement {
     const wrap = el('div', 'bd-hab-wrap');
+    const home = homeVolume(e);
     const byLayer = new Map(e.sightings.map((x) => [x.layer, x]));
-    const makeRow = (ids: readonly LayerId[], extraCls = '') => {
-      const row = el('div', `bd-hab${extraCls ? ` ${extraCls}` : ''}`);
-      for (const l of ids) {
-        const sighting = byLayer.get(l);
-        const present = Boolean(sighting);
-        const isCurrent = l === shown.layer;
-        const seen = present && manualStore.hasLayer(e.id, l);
-        const cls = `bd-hab-cell${isCurrent ? ' you' : present ? ' on' : ' off'}`;
-        const cell = el('button', cls);
-        cell.type = 'button';
-        const accent = LAYER_ART[l].stackTheme.accent;
-        cell.style.setProperty('--hb-accent', accent);
-        const fullName = LAYER_NAME.get(l) ?? l;
-        cell.setAttribute('aria-label', `${fullName}${isCurrent ? ' (in figure)' : present ? ' (present)' : ''}`);
-        cell.append(bitmapCode(LAYER_CODE[l]));
-        const open = () => this.showHabPop(cell, l, sighting?.detailNote);
-        cell.addEventListener('pointerenter', open);
-        cell.addEventListener('focus', open);
-        cell.addEventListener('pointerleave', () => this.hideHabPop());
-        cell.addEventListener('blur', () => this.hideHabPop());
-        if (seen && BOOK_LAYERS.has(l)) {
-          cell.addEventListener('click', () => {
-            this.selected.set(e.id, l);
-            this.render();
-          });
-        }
-        row.append(cell);
+    const row = el('div', 'bd-hab');
+    for (const l of home.layers) {
+      const sighting = byLayer.get(l);
+      const present = Boolean(sighting);
+      const isCurrent = l === shown.layer;
+      const seen = present && manualStore.hasLayer(e.id, l);
+      const cls = `bd-hab-cell${isCurrent ? ' you' : present ? ' on' : ' off'}`;
+      const cell = el('button', cls);
+      cell.type = 'button';
+      const accent = LAYER_ART[l].stackTheme.accent;
+      cell.style.setProperty('--hb-accent', accent);
+      const fullName = LAYER_NAME.get(l) ?? l;
+      cell.setAttribute('aria-label', `${fullName}${isCurrent ? ' (in figure)' : present ? ' (present)' : ''}`);
+      cell.append(bitmapCode(LAYER_CODE[l]));
+      const open = () => this.showHabPop(cell, l, sighting?.detailNote);
+      cell.addEventListener('pointerenter', open);
+      cell.addEventListener('focus', open);
+      cell.addEventListener('pointerleave', () => this.hideHabPop());
+      cell.addEventListener('blur', () => this.hideHabPop());
+      if (seen) {
+        cell.addEventListener('click', () => {
+          this.selected.set(e.id, l);
+          this.render();
+        });
       }
-      return row;
-    };
-    wrap.append(makeRow(DAILY));
-    const hasEndless = e.sightings.some((x) => ENDLESS_ONLY.includes(x.layer));
-    if (hasEndless) wrap.append(makeRow(ENDLESS_ONLY, 'bd-hab-endless'));
-    const hasTrueEndless = e.sightings.some((x) => TRUE_ENDLESS.includes(x.layer));
-    if (hasTrueEndless) wrap.append(makeRow(TRUE_ENDLESS, 'bd-hab-endless'));
+      row.append(cell);
+    }
+    wrap.append(row, this.spineMark(e));
     return wrap;
+  }
+
+  /**
+   * The I · II · III spine mark: the open volume's numeral is inked, another lights when the entry appears in that
+   * volume's own layers and jumps to it there (its page, or the stub of its first appearance). III stays dark until
+   * the Void has a book.
+   */
+  private spineMark(e: ManualEntry): HTMLElement {
+    const mark = el('div', 'bd-spinemark');
+    const lit = volumesOf(e);
+    VOLUMES.forEach((v, i) => {
+      if (i) mark.append(el('span', 'bd-sm-sep', '·'));
+      const here = v.id === this.vol;
+      const on = lit.includes(v.id);
+      const b = el('button', `bd-sm${here ? ' here' : on ? ' on' : ''}`, v.numeral);
+      b.type = 'button';
+      const can = on && !here && isVolumeOpen(v.id);
+      b.disabled = !can;
+      const vars = { numeral: v.numeral, title: volumeTitle(v.id) };
+      b.setAttribute('aria-label', here ? text('binder.spinemark.here', vars) : on ? text('binder.spinemark.also', vars) : text('binder.spinemark.not', vars));
+      if (can) b.addEventListener('click', () => this.jumpToVolume(e, v.id));
+      mark.append(b);
+    });
+    return mark;
+  }
+
+  /** From the spine mark: the entry in another volume, at its pages if they live there, else at its first stub. */
+  private jumpToVolume(e: ManualEntry, vol: VolumeId) {
+    if (homeVolume(e).id === vol) {
+      this.goToEntry(e.id, vol);
+      return;
+    }
+    const v = volume(vol);
+    const first = e.sightings.find((s) => v.owns.has(s.layer));
+    enforce(first, `binder: ${e.id} lit Volume ${v.numeral} with no appearance in it`);
+    this.leaveSpread();
+    this.enterVolume(vol);
+    const no = chapterNo(first.layer);
+    // The chapter's list, where the stub is; a sealed chapter shows its divider.
+    const list = this.book.findIndex((s) => s.chapter === no && s.right.kind === 'chapter-list');
+    this.at = Math.max(0, list >= 0 ? list : this.book.findIndex((s) => s.chapter === no));
+    this.render();
+    this.sheet.scrollTop = 0;
+    if (!reducedMotion()) this.play('bd-riffle', 420);
   }
 
   private textLeaf(e: ManualEntry, folio: string, side: 'l' | 'r'): Node[] {
@@ -922,7 +1142,7 @@ export class FieldManualBinder {
         if (i) sa.append(', ');
         const a = el('button', 'bd-link', manTag(other));
         a.type = 'button';
-        a.addEventListener('click', () => this.go(spreadOf(this.book, id)));
+        a.addEventListener('click', () => this.goToEntry(id, homeVolume(other).id));
         sa.append(a);
       });
       body.push(...this.sec('SEE ALSO', sa));
@@ -959,7 +1179,7 @@ export class FieldManualBinder {
 
   private buildIndexEntries(): ManualEntry[] {
     const q = this.query.toLowerCase();
-    return bookChapters()
+    return chaptersOf(this.vol!)
       .flatMap((c) => c.entries)
       .filter((e) => manualStore.isFound(e.id))
       .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }))
@@ -1026,7 +1246,7 @@ export class FieldManualBinder {
       leftBody.querySelector('.bd-idx')?.replaceWith(this.buildIndexTable(entries.slice(0, mid)));
       leftBody.querySelector('.bd-blank-sub')?.remove();
       if (!entries.length) {
-        const anyFound = bookChapters().some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
+        const anyFound = chaptersOf(this.vol!).some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
         leftBody.append(el('p', 'bd-blank-sub', anyFound ? text('binder.index.no-match') : text('binder.index.empty')));
       }
     }
@@ -1056,7 +1276,7 @@ export class FieldManualBinder {
     }
     body.push(this.buildIndexTable(mine));
     if (half === 0 && !entries.length) {
-      const anyFound = bookChapters().some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
+      const anyFound = chaptersOf(this.vol!).some((c) => c.entries.some((e) => manualStore.isFound(e.id)));
       body.push(el('p', 'bd-blank-sub', anyFound ? text('binder.index.no-match') : text('binder.index.empty')));
     }
     return this.frame('INDEX', folio, side, body);

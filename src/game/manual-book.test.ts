@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { ENDLESS_LAYERS, LAYERS, STACK_ORDER } from '../core/layers';
 import { MANUAL_ENTRIES } from './manual';
-import { buildBook, bookChapters, kwicRows, manTag } from './manual-book';
+import { buildBook, bookChapters, homeVolume, isVolumeOpen, kwicRows, manTag, volumeOfLayer, volumesOf } from './manual-book';
 
 describe('Field Manual book structure', () => {
-  const chapters = bookChapters(MANUAL_ENTRIES, 'daily');
+  const chapters = bookChapters('daily', MANUAL_ENTRIES);
 
-  it('has one chapter per Daily layer, numbered 1–10 in descent order', () => {
+  it('Volume I has one chapter per Daily layer, numbered 1–10 in descent order', () => {
     expect(chapters.map((c) => c.layer)).toEqual(LAYERS.map((l) => l.id));
     expect(chapters.map((c) => c.no)).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']);
   });
@@ -24,30 +24,59 @@ describe('Field Manual book structure', () => {
     expect(manTag(MANUAL_ENTRIES.find((e) => e.id === 'lock-ness')!, chapters)).toBe('LOCK-NESS(5)');
   });
 
-  it('the Endless edition (debug builds) gives every page a home, in a chapter of every Endless layer', () => {
-    const endless = bookChapters(MANUAL_ENTRIES, 'endless');
+  it('every entry has exactly one home, in one volume: I if it is seen in any Daily layer, else II', () => {
+    const endless = bookChapters('endless', MANUAL_ENTRIES);
+    for (const e of MANUAL_ENTRIES) {
+      const homes = [...chapters, ...endless].filter((c) => c.entries.includes(e));
+      expect(homes.length, e.id).toBe(1);
+      const daily = e.sightings.some((s) => LAYERS.some((l) => l.id === s.layer));
+      expect(homeVolume(e).id, e.id).toBe(daily ? 'daily' : 'endless');
+      expect((daily ? chapters : endless).includes(homes[0]!), e.id).toBe(true);
+    }
+  });
+
+  it('Volume II keeps a chapter for every layer of the stack; its Daily chapters hold only stubs into Volume I', () => {
+    const endless = bookChapters('endless', MANUAL_ENTRIES);
     // Endless's layers, and Daily's Kernel (which Endless splits) filed before System call entry.
     expect(endless.map((c) => c.layer)).toEqual(STACK_ORDER);
     expect(STACK_ORDER.filter((id) => !ENDLESS_LAYERS.some((l) => l.id === id))).toEqual(['kernel']);
     expect(endless.filter((c) => LAYERS.some((l) => l.id === c.layer)).map((c) => c.no)).toEqual(chapters.map((c) => c.no));
     expect(new Set(endless.map((c) => c.no)).size).toBe(endless.length);
-    for (const e of MANUAL_ENTRIES) {
-      if (!e.sightings.some((s) => ENDLESS_LAYERS.some((l) => l.id === s.layer))) continue;
-      expect(endless.filter((c) => c.entries.includes(e)).length, e.id).toBe(1);
-      // An entry seen in a Daily layer keeps its Daily home, so its man tag is the same in both editions.
-      expect(manTag(e, endless), e.id).toBe(chapters.some((c) => c.entries.includes(e)) ? manTag(e, chapters) : manTag(e, endless));
+    for (const c of endless) {
+      if (!LAYERS.some((l) => l.id === c.layer)) continue;
+      expect(c.entries, c.layer).toEqual([]);
+      expect(c.stubs.every((s) => s.home === 'daily'), c.layer).toBe(true);
+      // Every Volume I entry seen in this layer has its stub here.
+      const seen = MANUAL_ENTRIES.filter((e) => e.sightings.some((s) => s.layer === c.layer));
+      expect(c.stubs.map((s) => s.entry.id).sort(), c.layer).toEqual(seen.map((e) => e.id).sort());
     }
-    // The bug this fixes (2026-12-03): the Preflight Turnstile, seen only in Browser, had no page to open.
+    // A Volume I entry's man tag is its Daily one everywhere.
+    const lock = MANUAL_ENTRIES.find((e) => e.id === 'lock-ness')!;
+    expect(manTag(lock)).toBe('LOCK-NESS(5)');
+    // The Preflight Turnstile, seen only in Browser, lives in Volume II's chapter 0b and nowhere in Volume I.
     const turnstile = MANUAL_ENTRIES.find((e) => e.id === 'br-cors-turnstile')!;
-    expect(chapters.some((c) => c.entries.includes(turnstile))).toBe(false);
-    expect(manTag(turnstile, endless)).toMatch(/\(0b\)$/);
-    const book = buildBook(() => false, endless);
+    expect(chapters.some((c) => c.entries.includes(turnstile) || c.stubs.some((s) => s.entry === turnstile))).toBe(false);
+    expect(manTag(turnstile)).toMatch(/\(0b\)$/);
+    const book = buildBook('endless', () => false, endless);
     const folios = book.flatMap((s) => s.folios);
     expect(new Set(folios).size).toBe(folios.length);
   });
 
+  it('Volume III has no book yet: its spine mark lights, but nothing can live there', () => {
+    expect(isVolumeOpen('void')).toBe(false);
+    expect(() => bookChapters('void', MANUAL_ENTRIES)).toThrow(/no book yet/);
+    // Small Ben is seen in Application, Internet and the Kthread Kabin (True Endless): all three volumes light, and
+    // its home is Volume I.
+    const ben = MANUAL_ENTRIES.find((e) => e.id === 'small-ben')!;
+    expect(volumesOf(ben)).toEqual(['daily', 'endless', 'void']);
+    expect(homeVolume(ben).id).toBe('daily');
+    expect(volumeOfLayer('kthread-kabin').id).toBe('void');
+    expect(volumeOfLayer('kernel').id).toBe('daily');
+    expect(volumeOfLayer('kernel-entry').id).toBe('endless');
+  });
+
   it('lays out front matter, chapters and the index as spreads with unique section-style folios', () => {
-    const book = buildBook(() => false, chapters);
+    const book = buildBook('daily', () => false, chapters);
     expect(book[0]!.left.kind).toBe('title');
     expect(book.at(-1)!.left.kind).toBe('index');
     const folios = book.flatMap((s) => s.folios);
@@ -57,10 +86,10 @@ describe('Field Manual book structure', () => {
   });
 
   it('a sealed chapter keeps its divider but none of its entry pages', () => {
-    const sealed = buildBook((layer) => layer === 'firmware', chapters);
+    const sealed = buildBook('daily', (layer) => layer === 'firmware', chapters);
     const fw = sealed.filter((s) => s.chapter === '7');
     expect(fw.map((s) => s.left.kind)).toEqual(['divider']);
-    expect(sealed.length).toBeLessThan(buildBook(() => false, chapters).length);
+    expect(sealed.length).toBeLessThan(buildBook('daily', () => false, chapters).length);
   });
 
   it('the permuted index rotates every word of each NAME line to the keyword column, alphabetised', () => {

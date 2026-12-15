@@ -232,3 +232,118 @@ max: 16
 status: draft
 
 search
+
+## binder.volume.daily
+where: a volume's spine on the shelf, its title page and spine-mark labels
+when: the binder is open
+max: 14
+status: draft
+
+Daily
+
+## binder.volume.endless
+where: a volume's spine on the shelf, its title page and spine-mark labels
+when: the binder is open
+max: 14
+status: draft
+
+Endless
+
+## binder.volume.void
+where: spine-mark labels for Volume III (its spine on the shelf stays blank until the Void exists)
+when: the binder is open
+max: 20
+status: draft
+
+The Nulland Void
+
+## binder.title.volume
+where: a volume's title page, under "Field Manual"
+when: reading a volume's title page
+max: 30
+vars: {numeral}, {title}
+status: draft
+
+Volume {numeral} · {title}
+
+## binder.shelf.spine-label
+where: screen-reader label of a volume's spine on the shelf
+when: the shelf is showing
+vars: {numeral}, {title}
+status: draft
+
+Open Volume {numeral}, {title}
+
+## binder.shelf.blank-label
+where: screen-reader label of a blank spine on the shelf (Volume III)
+when: the shelf is showing
+vars: {numeral}
+status: draft
+
+Volume {numeral}, not yet written
+
+## binder.shelf.note
+where: a pencilled line under the shelf of Field Manual volumes
+when: the shelf is showing
+max: 60
+status: draft
+
+pick a volume.
+
+## binder.tabs.shelf
+where: the tab out to the shelf (a ↥ precedes it)
+when: a volume is open
+max: 12
+status: draft
+
+Shelf
+
+## binder.tabs.shelf-sub
+where: under the Shelf tab
+when: a volume is open
+max: 20
+vars: {numeral}
+status: draft
+
+in Volume {numeral}
+
+## binder.contents.see-volume
+where: after a chapter's name on Volume II's contents, when all its pages are in Volume I
+when: viewing Volume II's contents
+max: 20
+vars: {numeral}
+status: draft
+
+see Vol. {numeral}
+
+## binder.plate.rate-runs
+where: Field Manual entry plate page in Volume II, pencilled rarity line after the rarity highlight
+when: viewing a logged Endless entry with a sighting rate
+vars: {rate}
+status: draft
+
+{rate} of runs
+
+## binder.spinemark.here
+where: screen-reader label of the inked numeral in an entry's spine mark
+when: viewing a logged entry's text page
+vars: {numeral}, {title}
+status: draft
+
+In Volume {numeral}, {title}
+
+## binder.spinemark.also
+where: screen-reader label of a lit numeral in an entry's spine mark
+when: the entry also appears in that volume
+vars: {numeral}, {title}
+status: draft
+
+Also in Volume {numeral}, {title}: go there
+
+## binder.spinemark.not
+where: screen-reader label of a dark numeral in an entry's spine mark
+when: the entry doesn't appear in that volume, or the volume isn't written yet
+vars: {numeral}, {title}
+status: draft
+
+Not in Volume {numeral}, {title}

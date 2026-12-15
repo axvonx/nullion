@@ -69,7 +69,7 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     are a filter over a snapshot of the entity. Other happenings: a page-in call (dozers leave with PAGED IN!),
     defrag (a settlement slides into tidy rows), backup night (everything doubles), the collector's census, a leap
     second. The event-day system (`docs/events.md`) could carry them.
-  - *Field Manual: three volumes (decided, owner, 2026-12-03; can be built before any Nulland Void work):* Daily,
+  - *Field Manual: three volumes (decided, owner, 2026-12-03; built 2026-12-14 with III blank, `docs/field-manual.md`, "Volumes"):* Daily,
     Endless and The Nulland Void, on a shelf. One registry underneath, and **every entry has one home volume**:
     Volume I holds anything that appears in a Daily layer (about 200 of today's 385 entries), Volume II only what
     lives in the 19 Endless-only layers (185), Volume III the Void's natives and arrival cards. This is the book's

@@ -11,7 +11,7 @@ Updated 2026-12-03 (the bank line and the Endless chain; the rest is from 2026-1
 - **Answer matching: fixed 2026-11-27** (phrasings, four-letter swaps, sure corrections; `docs/answer-bank.md`). Guesses outside the bank: a debug-only Wikipedia check is being evaluated (`src/game/outside-check.ts`).
 - **Field Manual: built, mostly unwritten.** The binder ships; 38 approved pages, 347 LLM-drafted pages (debug only) from the naming desk, about 220 new entities still unnamed there.
 - **Recall is measurable now:** `scripts/bank/recall.py` (Wikipedia categories as references, members judged) and the missed-guesses log (`scripts/bank/misses.py`) feed the Inbox. The database showed the gap: 13+ well-known systems missing from a two-listing plan.
-- **The Endless world has an order (2026-12-03):** the kernel split and added layers (built 2026-12-06) → prop pools per family → naming and the Field Manual gaps → the Field Manual's Endless edition → written pages; machines (other stacks, `docs/decisions.md`) come after all of it. Achievements are the next design session: five pins wait on them.
+- **The Endless world has an order (2026-12-03):** the kernel split and added layers (built 2026-12-06) → prop pools per family → naming and the Field Manual gaps → the Field Manual's Endless volume (shelved early, 2026-12-14) → written pages; machines (other stacks, `docs/decisions.md`) come after all of it. Achievements are the next design session: five pins wait on them.
 - **Content is the bottleneck**, then matching. Further art passes have little value until there are enough questions to play the world through.
 
 ## Milestone 1: question and answer generation (next)
@@ -134,11 +134,9 @@ The user's time is the scarce resource, so per category the only manual work sho
 
 - **Other players' answers:** a dropdown per backtrace row, which needs a backend for answer counts. Pinned in `docs/decisions.md`.
 - **Custom recorded sound:** un-ignore `sounds/` when real assets arrive.
-- **The Field Manual's Endless edition (owner, 2026-12-03).** Endless is released, but a prop seen only in Endless
-  collects into nothing: the production book has Daily chapters only, so 185 pages have no place in it. Debug builds
-  already file them in the edition's lettered chapters (`src/game/manual-book.ts`); shipping it means the rest of
-  `docs/field-manual.md`'s "The Endless edition": the player-facing toggle, Endless sealing by best depth, the species
-  sprite pass and the written pages. It comes after the per-family prop pools, which decide which props get pages.
+- **The Field Manual's Endless volume (owner, 2026-12-03).** Volume II shipped 2026-12-14 (`docs/field-manual.md`,
+  "Volumes"), ahead of this list's order: its pages are the current approved ones. Still to come: the species sprite
+  pass and the written pages, after the per-family prop pools, which decide which props get pages.
 
 ## GUI loose ends (small, carried over from the Antigravity session)
 

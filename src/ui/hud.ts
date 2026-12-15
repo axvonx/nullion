@@ -1537,7 +1537,10 @@ ${REVEAL_HTML}`;
 
   /** Open the Field Manual binder (used by the title/end-of-day buttons and the debug inspector). */
   openManual(entryId?: string) {
-    this.binder.open(entryId);
+    // The book opens at the layer the player is at; on the title screen they are at none, so it opens where it was left.
+    const g = this.game;
+    const atLayer = g && this.scene && (g.phase.kind !== 'ready' || this.scrollMode) ? layerAt(this.scene.displayDepth, g.mode).id : undefined;
+    this.binder.open(entryId, atLayer);
   }
 
   /** Show a prompt in the console without a running round, even in scroll mode. */

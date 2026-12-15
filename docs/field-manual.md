@@ -176,26 +176,38 @@ The approved `writing/manual/**/*.md` entries (names, blurbs, notes) are scaffol
   layer you reached + 1.
 - **"Today in the stack"** on the end card counts today's gated rarities by tier and layer, without naming them.
 - **The hover pill** loses its %. A logged sprite flies into the book icon (like the REACHED badges).
-- **Volume scope.** Volume I is the Daily stack. Endless is a toggle in the same binder (next section).
+- **Volume scope.** Volume I is the Daily stack; Volume II the rest of Endless (Volumes, next section).
 
-## The Endless edition
+## Volumes (built 2026-12-14)
 
-**Superseded in part (owner, 2026-12-03):** the manual becomes three volumes (Daily, Endless, The Nulland Void), so
-the toggle below is no longer the plan; the lettered chapter numbers stay. Every entry has one home volume, and a
-page shows only its own volume's habitat strip with a spine mark for the others. The decisions are pinned in
-`docs/decisions.md` ("True Endless: name, fiction and shape"); rewrite this section when the volumes are designed.
+The manual is three volumes on a shelf (decided 2026-12-03, `docs/decisions.md`, True Endless): **I Daily**,
+**II Endless**, **III The Nulland Void**. The "Show Endless creatures" toggle this section used to plan is gone.
 
-- **Already in debug builds (2026-12-03):** `bookChapters` in `src/game/manual-book.ts` lays out the Endless edition's
-  chapters (numbers in `ENDLESS_CHAPTER_NO`, in stack order), so every page, drafts included, can be opened. The
-  production book stays Daily-only until the rest of this section ships (ROADMAP.md, Milestone 3).
-- **Toggle.** "Show Endless creatures" expands the binder to all 33 layers. The toggle stays hidden until Endless
-  ships, or until the player's first Endless run.
-- **Chapters.**
-  - Endless-only chapters are lettered supplements filed beside their Daily neighbour: `0a`, `0b` above
-    Application; `2a`, `2b`, `3a`, `5a`–`5f` (the Endless kernel; Daily's Kernel, which it splits, keeps chapter `5`
-    in the Endless edition, `STACK_ORDER`), `6a`, `8a`, `8b`, `9a`, `10a`, `10b`.
-  - The silicon and physics layers below Ring −3 are `11`–`17` (Microcode is `11`).
-  - Daily numbers and man tags never change between views.
+- **The model** (`src/game/manual-book.ts`): `VOLUMES` lists each volume's layers (its chapters) and the layers it
+  owns. An entry's **home volume** is the first that owns one of its appearances (`homeVolume`), so anything seen in a
+  Daily layer lives in I, the rest of Endless in II. Volume III owns the True Endless layers but has no book
+  (`isVolumeOpen`): an entry whose home would be III throws at load, and its spine stays blank.
+- **Chapters.** Volume I: the ten Daily layers. Volume II: every layer of the stack in `STACK_ORDER` (Daily's Kernel
+  before the Endless kernel run), so the stack reads in order; its Daily chapters hold only stubs, which open Volume
+  I ("see Vol. I" on its contents). Endless-only chapters are lettered beside their Daily neighbour: `0a`, `0b`
+  above Application; `2a`, `2b`, `3a`, `5a`–`5f` (the Endless kernel), `6a`, `8a`, `8b`, `9a`, `10a`, `10b`; the
+  silicon and physics layers below Ring −3 are `11`–`17` (`ENDLESS_CHAPTER_NO`). Man tags are the home chapter's,
+  so Daily numbers never change.
+- **Front matter.** Volume I: title, `intro(7)`, contents, notes. Volume II: title and contents. Each volume has its
+  own index.
+- **A page** shows only its home volume's habitat strip (10 cells in I, the whole stack in II) and figures, and under
+  the strip the **I · II · III spine mark**: the open volume inked, another lit (a link) where the entry appears in
+  that volume's own layers. II jumps to the page, or to the chapter list holding the stub of its first Endless-only
+  appearance; III lights grey and is not a link until the Void has a book.
+- **Rarity** reads "% of days" in I and "% of runs" in II (the same measured share: gates roll on the world seed,
+  the run seed in Endless).
+- **Opening** (`FieldManualBinder.open(entryId?, layer?)`): at an entry's page in its home volume; in play, at the
+  chapter of the layer the player is at, in the volume that owns it, staying on the last page read when it is in
+  that chapter; on the title screen where it was left; the first time, the shelf. The **Shelf** bookmark zooms out.
+  The saved place (`manual.spread`) is `{ last, pages }`, one folio per volume; the pre-volume bare folio reads as
+  Volume I's page.
+- Endless chapters seal like Daily ones, by `ManualStore.hasReached` (Internet, the top of Endless, is always open).
+
 - **Written pages:**
   - all 40 species (a core species on each of the 29 layers (the five split layers of 2026-12-06 share their family's), plus 11 alternates);
   - the 38 anchors;
@@ -205,9 +217,6 @@ page shows only its own volume's habitat strip with a spine mark for the others.
   auto-named, collectible, no prose.
 - **Daily-only rares.** Draw an alternate species for each of the 9 Daily layers that lack one (today only
   Application has one, the butterfly). Those 10 are the Daily-only rare critters, and they never spawn in Endless.
-  With the toggle on, a Daily-only page carries a margin change bar and a `DAILY` mark.
-- **Rarity in Endless.** Gates roll on the run seed. Endless chapters show "% of runs", Daily chapters "% of days".
-  Endless chapters unseal at the player's best-ever Endless depth, which needs a saved high-water mark.
 - **Sprite pass first.** Before any Endless page is written, every species gets a distinct silhouette with at least
   a 6×6 px body. Today VMM and EPT draw the identical sprite; SMRAM, Landauer and Bandgap are specks; and the two
   MINIX species are recolours of each other.
@@ -249,6 +258,6 @@ page shows only its own volume's habitat strip with a spine mark for the others.
      - stepped open, turn and riffle motion; remembering the last page; one leaf at a time on phones.
    - Still to do:
      - BUGS and SEE ALSO content (the fields exist and are rendered when set);
-     - the flight of a logged sprite into the book icon;
-     - the Endless toggle.
+     - the flight of a logged sprite into the book icon.
+   - Volumes: done 2026-12-14 (the Volumes section above).
 4. Entry content: hand-written against the style guide.

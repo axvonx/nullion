@@ -1,25 +1,81 @@
 import { enforce } from '../core/enforce';
-import { ENDLESS_LAYERS, LAYERS, STACK_ORDER, type LayerId } from '../core/layers';
-import { DEBUG } from '../keys';
-import { MANUAL_ENTRIES, type ManualEntry } from './manual';
+import { ENDLESS_LAYERS, LAYERS, STACK_ORDER, TRUE_ENDLESS_LAYERS, type LayerId } from '../core/layers';
+import { MANUAL_ENTRIES, type ManualEntry, type ManualSighting } from './manual';
 
 /**
- * The Field Manual as a book (docs/field-manual.md): front matter, one chapter per Daily layer (1 = Application …
- * 10 = Ring −3), and the permuted index. Pure: the binder UI (src/ui/binder/) renders what this lays out.
- * - An entry lives in the chapter of its shallowest Daily appearance; each deeper appearance gets a stub there.
+ * The Field Manual as books on a shelf (docs/field-manual.md, "Volumes"): Volume I (Daily), Volume II (Endless) and
+ * Volume III (the Nulland Void, sealed until the Void exists). One registry underneath, and every entry has exactly
+ * one home volume: the first whose own layers it appears in. Pure: the binder UI (src/ui/binder/) renders it.
+ * - Each volume is a book: front matter, one chapter per layer, the permuted index. Folios are section-style, as in
+ *   the old manuals: chapter 4, page 6 is "4-6".
+ * - Within a volume an entry lives in the chapter of its shallowest appearance in that volume's own layers; each
+ *   other appearance in the volume's layers gets a stub. Volume II keeps a chapter for every layer of its stack, so
+ *   the stack reads in order; its Daily chapters hold only stubs, which jump to Volume I.
  * - A chapter the player hasn't reached is sealed: its divider stays, its pages don't.
- * - Folios are section-style, as in the old manuals: chapter 4, page 6 is "4-6".
- * - Two editions. The Daily edition (production) has the 10 Daily chapters, and a page seen only in Endless has no
- *   place in it. The Endless edition (debug builds, until it ships) adds a chapter for each of the 19 Endless-only
- *   layers, numbered as docs/field-manual.md's "The Endless edition" says, so every page can be reached. Daily
- *   chapter numbers and man tags are the same in both: an entry seen in any Daily layer stays home there.
+ * - Daily chapter numbers and man tags are the same everywhere: an entry seen in any Daily layer stays home in I.
  */
 
-export type Edition = 'daily' | 'endless';
-/** Debug builds show the Endless edition, so pages seen only in Endless can be read and reviewed. */
-export const EDITION: Edition = DEBUG ? 'endless' : 'daily';
+export type VolumeId = 'daily' | 'endless' | 'void';
 
-/** Chapter numbers of the Endless-only layers (docs/field-manual.md, "The Endless edition"). */
+export interface Volume {
+  id: VolumeId;
+  numeral: 'I' | 'II' | 'III';
+  /** The layers this volume has chapters for, top to bottom. */
+  layers: readonly LayerId[];
+  /** The layers that make an entry this volume's own (an entry's home is the first volume that owns one of its). */
+  owns: ReadonlySet<LayerId>;
+  /** Whether its rarity figures count days (Daily) or runs (Endless). */
+  per: 'days' | 'runs';
+}
+
+const DAILY_IDS = LAYERS.map((l) => l.id);
+const DAILY_SET = new Set<LayerId>(DAILY_IDS);
+
+export const VOLUMES: readonly Volume[] = [
+  { id: 'daily', numeral: 'I', layers: DAILY_IDS, owns: DAILY_SET, per: 'days' },
+  { id: 'endless', numeral: 'II', layers: STACK_ORDER, owns: new Set(STACK_ORDER.filter((id) => !DAILY_SET.has(id))), per: 'runs' },
+  // The Void's pages (natives, arrival cards) are not designed yet: its spine stays blank and it has no book.
+  { id: 'void', numeral: 'III', layers: TRUE_ENDLESS_LAYERS.map((l) => l.id), owns: new Set(TRUE_ENDLESS_LAYERS.map((l) => l.id)), per: 'runs' },
+];
+
+export function volume(id: VolumeId): Volume {
+  const v = VOLUMES.find((x) => x.id === id);
+  enforce(v, `manual-book: no volume ${id}`);
+  return v;
+}
+
+/** Volumes a player can open. The Void's stays sealed until the Void exists (docs/decisions.md, True Endless). */
+export function isVolumeOpen(id: VolumeId): boolean {
+  return id !== 'void';
+}
+
+/** The volume whose own layers include `layer` (Daily's Kernel is Volume I's, though Endless files it too). */
+export function volumeOfLayer(layer: LayerId): Volume {
+  const v = VOLUMES.find((x) => x.owns.has(layer));
+  enforce(v, `manual-book: layer ${layer} belongs to no volume`);
+  return v;
+}
+
+/** The entry's home volume: the first whose own layers it appears in. */
+export function homeVolume(e: ManualEntry): Volume {
+  const v = VOLUMES.find((x) => e.sightings.some((s) => x.owns.has(s.layer)));
+  enforce(v, `manual-book: ${e.id} appears in no volume's layers`);
+  enforce(isVolumeOpen(v.id), `manual-book: ${e.id} would live in Volume ${v.numeral}, which has no book yet`);
+  return v;
+}
+
+/** The volumes an entry appears in by their own layers, in shelf order: what the I · II · III spine mark lights. */
+export function volumesOf(e: ManualEntry): VolumeId[] {
+  return VOLUMES.filter((v) => e.sightings.some((s) => v.owns.has(s.layer))).map((v) => v.id);
+}
+
+/** The entry's appearances in its home volume's layers: the figures its pages show. */
+export function homeSightings(e: ManualEntry): ManualSighting[] {
+  const v = homeVolume(e);
+  return e.sightings.filter((s) => v.layers.includes(s.layer));
+}
+
+/** Chapter numbers of the Endless-only layers (docs/field-manual.md, "Volume II"). */
 export const ENDLESS_CHAPTER_NO: Readonly<Partial<Record<LayerId, string>>> = {
   internet: '0a',
   browser: '0b',
@@ -47,14 +103,21 @@ export const ENDLESS_CHAPTER_NO: Readonly<Partial<Record<LayerId, string>>> = {
   landauer: '17',
 };
 
+export interface Stub {
+  entry: ManualEntry;
+  layer: LayerId;
+  /** The volume the entry's pages are in: a stub in Volume II's Daily chapters jumps to Volume I. */
+  home: VolumeId;
+}
+
 export interface Chapter {
   no: string;
   layer: LayerId;
   name: string;
   /** Entries whose home is this chapter. */
   entries: ManualEntry[];
-  /** Deeper appearances of entries that live in an earlier chapter. */
-  stubs: { entry: ManualEntry; layer: LayerId }[];
+  /** Other appearances in this layer of entries that live in another chapter (or another volume). */
+  stubs: Stub[];
 }
 
 export type Leaf =
@@ -78,59 +141,66 @@ export interface Spread {
   chapter?: string;
 }
 
-/** The Endless edition's layers: STACK_ORDER, so a Daily layer Endless splits (Kernel) keeps its chapter and man tags. */
-function endlessBookLayers(): readonly { id: LayerId; name: string }[] {
-  return STACK_ORDER.map((id) => {
-    const l = [...ENDLESS_LAYERS, ...LAYERS].find((x) => x.id === id);
-    enforce(l, `manual-book: no layer ${id}`);
-    return l;
-  });
+const LAYER_NAMES = new Map<LayerId, string>([...ENDLESS_LAYERS, ...TRUE_ENDLESS_LAYERS, ...LAYERS].map((l) => [l.id, l.name]));
+
+function chapterNumber(layer: LayerId): string {
+  const i = DAILY_IDS.indexOf(layer);
+  const no = i >= 0 ? String(i + 1) : ENDLESS_CHAPTER_NO[layer];
+  enforce(no, `manual-book: layer ${layer} has no chapter number in ENDLESS_CHAPTER_NO`);
+  return no;
 }
 
-export function bookChapters(entries: readonly ManualEntry[] = MANUAL_ENTRIES, edition: Edition = EDITION): Chapter[] {
-  const dailyNo = new Map(LAYERS.map((l, i) => [l.id, String(i + 1)]));
-  const layers = edition === 'daily' ? LAYERS : endlessBookLayers();
-  const chapters: Chapter[] = layers.map((l) => {
-    const no = dailyNo.get(l.id) ?? ENDLESS_CHAPTER_NO[l.id];
-    enforce(no, `manual-book: Endless layer ${l.id} has no chapter number in ENDLESS_CHAPTER_NO`);
-    return { no, layer: l.id, name: l.name, entries: [], stubs: [] };
+/** A volume's chapters, one per layer of its stack, with each entry filed at home or as a stub. */
+export function bookChapters(vol: VolumeId, entries: readonly ManualEntry[] = MANUAL_ENTRIES): Chapter[] {
+  const v = volume(vol);
+  enforce(isVolumeOpen(vol), `manual-book: Volume ${v.numeral} has no book yet`);
+  const chapters: Chapter[] = v.layers.map((layer) => {
+    const name = LAYER_NAMES.get(layer);
+    enforce(name, `manual-book: no layer ${layer}`);
+    return { no: chapterNumber(layer), layer, name, entries: [], stubs: [] };
   });
   const byLayer = new Map(chapters.map((c) => [c.layer, c]));
   for (const e of entries) {
     const shown = e.sightings.filter((s) => byLayer.has(s.layer));
-    if (!shown.length) continue; // Daily edition: a page seen only in Endless has no chapter.
-    // Home: the shallowest Daily appearance when there is one (so man tags match between editions), else the shallowest.
-    const home = shown.find((s) => dailyNo.has(s.layer)) ?? shown[0]!;
-    byLayer.get(home.layer)!.entries.push(e);
-    for (const s of shown) if (s !== home) byLayer.get(s.layer)!.stubs.push({ entry: e, layer: s.layer });
+    if (!shown.length) continue;
+    const home = homeVolume(e).id;
+    // At home: the chapter of the shallowest appearance in this volume's own layers (sightings run shallowest first).
+    const at = home === vol ? shown.find((s) => v.owns.has(s.layer)) : undefined;
+    if (at) byLayer.get(at.layer)!.entries.push(e);
+    for (const s of shown) if (s !== at) byLayer.get(s.layer)!.stubs.push({ entry: e, layer: s.layer, home });
   }
   return chapters;
 }
 
-/** The entry's man tag: its name and its home chapter number, e.g. LOCK-NESS(4). */
-export function manTag(e: ManualEntry, chapters: readonly Chapter[] = CHAPTERS): string {
+const CHAPTERS = new Map<VolumeId, Chapter[]>();
+/** A volume's chapters over the loaded registry (cached). */
+export function chaptersOf(vol: VolumeId): Chapter[] {
+  let c = CHAPTERS.get(vol);
+  if (!c) CHAPTERS.set(vol, (c = bookChapters(vol)));
+  return c;
+}
+
+/** The entry's man tag: its name and its home chapter number, e.g. LOCK-NESS(4) or TURNSTILE(0b). */
+export function manTag(e: ManualEntry, chapters: readonly Chapter[] = chaptersOf(homeVolume(e).id)): string {
   const home = chapters.find((c) => c.entries.includes(e));
   const base = e.manTag.replace(/\(.*\)$/, '') || e.id.toUpperCase();
   return `${base}(${home ? home.no : '?'})`;
 }
 
-const CHAPTERS = bookChapters();
-
-/** The layers this build's book has chapters for: the Daily ten, or all of Endless in debug builds (EDITION). */
-export const BOOK_LAYERS: ReadonlySet<LayerId> = new Set(CHAPTERS.map((c) => c.layer));
-
-/** A layer's chapter number in the book ("5", or "0b" in the Endless edition). */
-export function chapterNo(layer: LayerId, chapters: readonly Chapter[] = CHAPTERS): string {
-  const c = chapters.find((x) => x.layer === layer);
-  enforce(c, `manual-book: no chapter for layer ${layer}`);
-  return c.no;
+/** A layer's chapter number ("5", or "0b" in Volume II). */
+export function chapterNo(layer: LayerId): string {
+  return chapterNumber(layer);
 }
 
-export function buildBook(isSealed: (layer: LayerId) => boolean, chapters: readonly Chapter[] = CHAPTERS): Spread[] {
-  const book: Spread[] = [
-    { left: { kind: 'title' }, right: { kind: 'intro' }, folios: ['i', 'ii'] },
-    { left: { kind: 'contents' }, right: { kind: 'notes' }, folios: ['iii', 'iv'] },
-  ];
+/** A volume as spreads. Volume I opens with the intro ("how to read this manual"); later volumes with their contents. */
+export function buildBook(vol: VolumeId, isSealed: (layer: LayerId) => boolean, chapters: readonly Chapter[] = chaptersOf(vol)): Spread[] {
+  const book: Spread[] =
+    vol === 'daily'
+      ? [
+          { left: { kind: 'title' }, right: { kind: 'intro' }, folios: ['i', 'ii'] },
+          { left: { kind: 'contents' }, right: { kind: 'notes' }, folios: ['iii', 'iv'] },
+        ]
+      : [{ left: { kind: 'title' }, right: { kind: 'contents' }, folios: ['i', 'ii'] }];
   for (const c of chapters) {
     const f = (n: number) => `${c.no}-${n}`;
     if (isSealed(c.layer)) {

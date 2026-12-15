@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Field Manual: three volumes on a shelf (I Daily, II Endless with every Endless-only page and lettered chapters, III blank until the Nulland Void); each page lives in one volume with its own habitat strip and an I · II · III mark that jumps between them, Volume II's rarity reads "% of runs", the book opens at the chapter of the layer you're at, and a Shelf bookmark zooms out (minor)
+
 ## 0.22.0-alpha — 2026-12-14
 
 - The prompt's scope as one row: up to four ✓/✗ chips (or the subtitle until a category's chips ship) and a sources badge with a globe, also atop the end card's answer sheets; the book opens the full scope on a tap only, two misses no longer open a hint, the Answer sources setting is gone, pixel icons on the alert and an Enter keycap in the entry box, and higher-contrast scope text on the gui and bios forms (minor)
