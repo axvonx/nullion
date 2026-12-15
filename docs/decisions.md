@@ -40,6 +40,14 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     (reaching the Landauer limit), with Endless retuned so a good player sometimes gets there; the owner doubts the
     2026-12-06 finding that no curve meets all three pacing targets, so try curves. (5) quick jump with the Landauer
     limit as its first stop is the lead, *not final* until graphics prototypes are judged.
+    *Round 2 (owner, 2026-12-15):* (10) **the look:** pixelated 3D (three.js) for the Void only, upstairs stays 2D;
+    an overview that descends region by region, and a zoom into an isometric close-up of one region (sample D, "with
+    the zoom in"); crossing from flat 2D to 3D at the Landauer limit is the reveal. (11) **quick jump:** the rail shape
+    (stops unlock by best depth, a card explains each jump, a jumped run is marked and earns no depth achievements,
+    the Landauer stop is The Full Stack's), living in the menu (the Esc overlay) in the game's UI style. (12) Endless
+    pacing: ship the deep pull +30, a heart refill every 300 frames and an easier deep draw (the sim's numbers are in
+    the session page). (13) the achievements mechanics draft stands. The owner then asked for 2–3 fleshed-out regions,
+    less pixelated (sample E: Next to Nothing, Nulltopia, Nothing to See Here, under the Landauer limit).
   - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
     hot water); (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be
