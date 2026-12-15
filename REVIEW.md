@@ -47,9 +47,9 @@ queue current").
    tap away behind the book, and misses no longer open anything. Sonnet drafted each from the prompt, its shipped
    subtitle and its Accepts line (examples removed), told to write rules, never names; ranked by next play date. The
    6 that need you have a chip phrase the bank accepts ("✗ unit names" rules out Unit; "✓ country codes count" names
-   the .codes TLD). Many drafts lean on "✓ dead ones count" style; reword freely as `owner: ✓ a · ✗ b`. **Nothing is
-   in the game yet** (`bank/chips.json` is empty; prompts show their subtitle until their chips ship). Tick, then
-   tell Claude: it runs `python3 -I scripts/bank/chips.py ship` (rewrites the file from your ticks).
+   the .codes TLD). Many drafts lean on "✓ dead ones count" style; reword freely as `owner: ✓ a · ✗ b`. **The 216
+   ticked shipped on 2026-12-14** (your call: ship before reading); the 6 still show their subtitle. Untick, reword or
+   fix one, then tell Claude: it runs `python3 -I scripts/bank/chips.py ship` (rewrites the file from your ticks).
 6. **`REVIEW-subtitles.md`: a subtitle under every approved prompt, shown from the start (2026-12-07), 200 ticked, 22
    need you.** Your call: spending two guesses to unlock the hint is a toll, so the scope goes up front (GitHub #6,
    #12 through-line 6). Sonnet drafted them from each scope, the vet's turned-away guesses and your playtest misses,

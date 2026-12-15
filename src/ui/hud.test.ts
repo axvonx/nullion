@@ -4,7 +4,7 @@ import { buildAnswerSet } from '../core/answers';
 import { PROMPTS_PER_DAY } from '../core/layers';
 import { TIERS, TIER_IDS, type TierId } from '../core/tiers';
 import { bankTestSet, bankTestTerms, TEST_QUESTIONS } from '../test-support/bank-set';
-import { bankHintFor, bankSourcesFor, bankSubtitleFor } from '../data/bank';
+import { bankChipsFor, bankHintFor, bankSourcesFor, bankSubtitleFor } from '../data/bank';
 import { ANSWER_MS } from '../core/modes';
 import { Game, READ_MS } from '../game/game';
 import { mountDynamicQuips } from './dynamic-quips';
@@ -435,27 +435,31 @@ describe('HUD flow', () => {
 });
 
 describe("the prompt's subtitle (bank/subtitles.json, GitHub #6)", () => {
-  it('shows the scope under the prompt from the start for a category that has one, and none for one without', () => {
+  it('shows the chips under the prompt from the start, or the subtitle when a category has no chips, and nothing on the reveal', () => {
     const h = setup();
     h.toAnswering();
     const sub = () => h.$('.prompt-sub');
-    let sawWith = false;
-    let sawWithout = false;
+    const chips = () => h.$('.prompt-chips');
+    let sawChips = false;
     for (let i = 0; i < 7 && h.game.current(); i++) {
-      const want = bankSubtitleFor(h.game.current()!.question.id);
-      expect(sub().hidden).toBe(want === undefined);
-      if (want !== undefined) {
-        expect(sub().textContent).toBe(want);
-        sawWith = true;
-      } else sawWithout = true;
+      const id = h.game.current()!.question.id;
+      const lock = bankChipsFor(id);
+      const want = lock === undefined ? bankSubtitleFor(id) : undefined;
+      expect(chips().hidden, id).toBe(lock === undefined);
+      expect(sub().hidden, id).toBe(want === undefined);
+      if (lock !== undefined) {
+        expect(chips().querySelectorAll('.scope-chip').length).toBe(lock.in.length + lock.out.length);
+        sawChips = true;
+      }
+      if (want !== undefined) expect(sub().textContent).toBe(want);
       h.submit(h.answerFor());
       expect(h.$('.prompt-scope').hidden, 'hidden on the reveal').toBe(true);
       h.unwind();
       if (!h.game.current()) break;
       h.toAnswering();
     }
-    // lock has a subtitle; data-structure does not: both kinds must have been seen.
-    expect([sawWith, sawWithout]).toEqual([true, true]);
+    // The subtitle fallback is pinned in prompt-info.test.ts; here the shipped chips must reach the HUD.
+    expect(sawChips).toBe(true);
   });
 });
 

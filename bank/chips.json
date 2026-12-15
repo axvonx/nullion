@@ -1,1 +1,1719 @@
-{}
+{
+ "3d-model-file-format": {
+  "in": [
+   "proprietary formats"
+  ],
+  "out": [
+   "2D image formats"
+  ]
+ },
+ "aapi-computing-pioneer": {
+  "in": [],
+  "out": [
+   "fictional characters"
+  ]
+ },
+ "acpi-table": {
+  "in": [],
+  "out": [
+   "other firmware tables"
+  ]
+ },
+ "apple-macintosh-model": {
+  "in": [
+   "old models count"
+  ],
+  "out": [
+   "iPads and iPhones"
+  ]
+ },
+ "approximate-nearest-neighbor-index": {
+  "in": [
+   "library indexes count"
+  ],
+  "out": []
+ },
+ "architectural-pattern": {
+  "in": [],
+  "out": [
+   "cloud vendor services"
+  ]
+ },
+ "arm-core": {
+  "in": [
+   "licensed designs count"
+  ],
+  "out": [
+   "whole SoCs"
+  ]
+ },
+ "assistive-technology": {
+  "in": [],
+  "out": [
+   "keyboards and mice"
+  ]
+ },
+ "black-computing-pioneer": {
+  "in": [],
+  "out": [
+   "fictional characters"
+  ]
+ },
+ "block-cipher": {
+  "in": [],
+  "out": [
+   "hash functions"
+  ]
+ },
+ "bluetooth-profile": {
+  "in": [
+   "abbreviations accepted"
+  ],
+  "out": []
+ },
+ "bootloader": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": []
+ },
+ "bug": {
+  "in": [
+   "nicknamed bugs count"
+  ],
+  "out": [
+   "error messages"
+  ]
+ },
+ "bug-tracker": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": []
+ },
+ "build-tool": {
+  "in": [
+   "language-specific ones"
+  ],
+  "out": []
+ },
+ "bus-standard": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "wireless protocols"
+  ]
+ },
+ "cache-replacement-policy": {
+  "in": [
+   "hardware ones count"
+  ],
+  "out": [
+   "expiry timers"
+  ]
+ },
+ "cad-software": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "slicers",
+   "file formats"
+  ]
+ },
+ "character-encoding": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": [
+   "fonts",
+   "ciphers"
+  ]
+ },
+ "chatbot": {
+  "in": [
+   "voice assistants count"
+  ],
+  "out": [
+   "bare model names"
+  ]
+ },
+ "ci-service": {
+  "in": [
+   "self-hosted counts"
+  ],
+  "out": [
+   "code hosts"
+  ]
+ },
+ "classic-ai-program": {
+  "in": [],
+  "out": [
+   "bare techniques",
+   "fictional AIs"
+  ]
+ },
+ "clustering-algorithm": {
+  "in": [],
+  "out": [
+   "classifiers"
+  ]
+ },
+ "cms": {
+  "in": [
+   "blog engines count"
+  ],
+  "out": [
+   "static site generators",
+   "wikis"
+  ]
+ },
+ "code-formatter": {
+  "in": [],
+  "out": [
+   "linters"
+  ]
+ },
+ "code-smell": {
+  "in": [],
+  "out": [
+   "bugs",
+   "refactorings"
+  ]
+ },
+ "collision-detection-algorithm": {
+  "in": [
+   "distance tests count"
+  ],
+  "out": [
+   "physics engines"
+  ]
+ },
+ "color-space": {
+  "in": [
+   "gamuts count"
+  ],
+  "out": [
+   "pixel formats"
+  ]
+ },
+ "column-encoding-scheme": {
+  "in": [],
+  "out": [
+   "general compressors"
+  ]
+ },
+ "combinatorial-optimization-heuristic": {
+  "in": [],
+  "out": [
+   "exact solvers",
+   "the problems"
+  ]
+ },
+ "compiler": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": [
+   "assemblers"
+  ]
+ },
+ "compiler-optimization": {
+  "in": [
+   "textbook transformations"
+  ],
+  "out": [
+   "-O flags"
+  ]
+ },
+ "complexity-class": {
+  "in": [
+   "obscure Zoo classes"
+  ],
+  "out": [
+   "Big-O rates"
+  ]
+ },
+ "computational-geometry-algorithm": {
+  "in": [
+   "meshing counts"
+  ],
+  "out": [
+   "general graph algorithms"
+  ]
+ },
+ "computational-model": {
+  "in": [
+   "calculi count"
+  ],
+  "out": [
+   "hardware architectures"
+  ]
+ },
+ "computer-port": {
+  "in": [
+   "legacy ports count"
+  ],
+  "out": [
+   "internal slots"
+  ]
+ },
+ "computing-benchmark": {
+  "in": [
+   "load-testing tools"
+  ],
+  "out": []
+ },
+ "concurrency-control-protocol": {
+  "in": [
+   "optimistic ones count"
+  ],
+  "out": [
+   "mutexes and locks"
+  ]
+ },
+ "conflict-free-replicated-data-type": {
+  "in": [
+   "counters and sets"
+  ],
+  "out": [
+   "libraries"
+  ]
+ },
+ "consensus-protocol": {
+  "in": [
+   "Byzantine-tolerant ones"
+  ],
+  "out": [
+   "blockchain coins"
+  ]
+ },
+ "copy-protection": {
+  "in": [
+   "dongles count"
+  ],
+  "out": [
+   "crack tools",
+   "plain encryption"
+  ]
+ },
+ "cpu-side-channel-attack": {
+  "in": [],
+  "out": [
+   "mitigations",
+   "software-only exploits"
+  ]
+ },
+ "cpu-socket": {
+  "in": [
+   "slots count"
+  ],
+  "out": [
+   "chipsets"
+  ]
+ },
+ "cryptographic-attack": {
+  "in": [
+   "protocol attacks count"
+  ],
+  "out": [
+   "phishing"
+  ]
+ },
+ "cryptographic-hardness-assumption": {
+  "in": [
+   "decisional ones count"
+  ],
+  "out": [
+   "algorithms or schemes"
+  ]
+ },
+ "cryptographic-hash-function": {
+  "in": [],
+  "out": [
+   "checksums, CRCs"
+  ]
+ },
+ "css-framework": {
+  "in": [
+   "utility-class systems"
+  ],
+  "out": [
+   "JS UI libraries"
+  ]
+ },
+ "data-structure": {
+  "in": [
+   "abstract types count"
+  ],
+  "out": [
+   "algorithms"
+  ]
+ },
+ "database": {
+  "in": [
+   "NoSQL counts"
+  ],
+  "out": [
+   "query languages"
+  ]
+ },
+ "debugger": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": [
+   "profilers"
+  ]
+ },
+ "dec-computer": {
+  "in": [
+   "minicomputers count"
+  ],
+  "out": [
+   "peripherals"
+  ]
+ },
+ "defunct-computer-company": {
+  "in": [
+   "acquired makers count"
+  ],
+  "out": [
+   "software companies"
+  ]
+ },
+ "dependency-injection-framework": {
+  "in": [
+   "any language"
+  ],
+  "out": [
+   "service locators"
+  ]
+ },
+ "design-pattern": {
+  "in": [
+   "pattern-language entries"
+  ],
+  "out": [
+   "architectural styles"
+  ]
+ },
+ "design-principle": {
+  "in": [],
+  "out": [
+   "design patterns",
+   "language features"
+  ]
+ },
+ "disassembler": {
+  "in": [
+   "decompilers count"
+  ],
+  "out": [
+   "assemblers"
+  ]
+ },
+ "display-technology": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "color standards"
+  ]
+ },
+ "distributed-hash-table": {
+  "in": [
+   "deployed systems count"
+  ],
+  "out": [
+   "file-sharing clients"
+  ]
+ },
+ "dns-record-type": {
+  "in": [
+   "obsolete types count"
+  ],
+  "out": [
+   "DNS software"
+  ]
+ },
+ "documentation-generator": {
+  "in": [
+   "any language"
+  ],
+  "out": [
+   "static site builders"
+  ]
+ },
+ "domain-specific-language": {
+  "in": [
+   "markup and query"
+  ],
+  "out": [
+   "general-purpose",
+   "undocumented"
+  ]
+ },
+ "dynamic-programming-problem": {
+  "in": [
+   "counting problems count"
+  ],
+  "out": [
+   "algorithms in general",
+   "graph search only"
+  ]
+ },
+ "elliptic-curve": {
+  "in": [
+   "deprecated curves count"
+  ],
+  "out": [
+   "generic curve equations",
+   "signature schemes"
+  ]
+ },
+ "emulator": {
+  "in": [
+   "dead projects count"
+  ],
+  "out": [
+   "virtual machines",
+   "frontends"
+  ]
+ },
+ "error-code": {
+  "in": [
+   "check digits count"
+  ],
+  "out": [
+   "cryptographic hashes",
+   "compression formats"
+  ]
+ },
+ "exploit-mitigation": {
+  "in": [
+   "hardware features count"
+  ],
+  "out": [
+   "antivirus, firewalls",
+   "web security headers"
+  ]
+ },
+ "fft-algorithm": {
+  "in": [
+   "radix variants count"
+  ],
+  "out": [
+   "the plain DFT",
+   "other transforms"
+  ]
+ },
+ "file-sharing": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "cloud sync services",
+   "plain FTP servers"
+  ]
+ },
+ "filesystem": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "network protocols",
+   "partition table formats"
+  ]
+ },
+ "floating-point-format": {
+  "in": [
+   "vendor-specific counts"
+  ],
+  "out": [
+   "integer or fixed-point",
+   "bare bit widths"
+  ]
+ },
+ "frontend-ui-library": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "build tools",
+   "CSS-only frameworks",
+   "non-UI libraries"
+  ]
+ },
+ "fuzzer": {
+  "in": [
+   "research tools count"
+  ],
+  "out": [
+   "static analyzers",
+   "test frameworks"
+  ]
+ },
+ "game-ai-technique": {
+  "in": [
+   "pathfinding counts"
+  ],
+  "out": [
+   "general ML algorithms",
+   "specific games' AI"
+  ]
+ },
+ "game-engine": {
+  "in": [
+   "in-house engines count"
+  ],
+  "out": [
+   "libraries, frameworks",
+   "unnamed studio engines"
+  ]
+ },
+ "garbage-collection-algorithm": {
+  "in": [
+   "variants count"
+  ],
+  "out": [
+   "allocators"
+  ]
+ },
+ "git-hosting-service": {
+  "in": [
+   "self-hosted count",
+   "defunct ones count"
+  ],
+  "out": [
+   "git clients"
+  ]
+ },
+ "git-subcommand": {
+  "in": [
+   "plumbing counts"
+  ],
+  "out": [
+   "aliases"
+  ]
+ },
+ "gpu-microarchitecture": {
+  "in": [
+   "any vendor"
+  ],
+  "out": [
+   "card models"
+  ]
+ },
+ "gradient-based-optimizer": {
+  "in": [
+   "variants count"
+  ],
+  "out": [
+   "learning rate schedules"
+  ]
+ },
+ "graph-algorithm": {
+  "in": [
+   "flow and matching"
+  ],
+  "out": [
+   "problems"
+  ]
+ },
+ "graphics-api": {
+  "in": [
+   "console APIs count"
+  ],
+  "out": [
+   "game engines"
+  ]
+ },
+ "graphics-card": {
+  "in": [
+   "product lines count"
+  ],
+  "out": [
+   "partner boards",
+   "single cards"
+  ]
+ },
+ "hardware-description-language": {
+  "in": [
+   "embedded HDLs count"
+  ],
+  "out": [
+   "EDA tools"
+  ]
+ },
+ "hispanic-latino-computing-pioneer": {
+  "in": [],
+  "out": [
+   "fictional people"
+  ]
+ },
+ "historical-cipher": {
+  "in": [
+   "mechanical ones count"
+  ],
+  "out": [
+   "codes"
+  ]
+ },
+ "home-computer-1980s": {
+  "in": [],
+  "out": [
+   "game consoles",
+   "business PCs"
+  ]
+ },
+ "http-status-code": {
+  "in": [
+   "number or phrase"
+  ],
+  "out": [
+   "unofficial codes"
+  ]
+ },
+ "hypervisor": {
+  "in": [
+   "type 1 and 2"
+  ],
+  "out": [
+   "container runtimes"
+  ]
+ },
+ "ide": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": [
+   "text editors"
+  ]
+ },
+ "ieee-802-standard": {
+  "in": [
+   "working groups count"
+  ],
+  "out": [
+   "products or brands"
+  ]
+ },
+ "image-file-format": {
+  "in": [
+   "vector formats count"
+  ],
+  "out": [
+   "video containers"
+  ]
+ },
+ "image-filter": {
+  "in": [],
+  "out": [
+   "plain effects"
+  ]
+ },
+ "instant-messenger": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "social networks"
+  ]
+ },
+ "instruction-set-architecture": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": [
+   "specific chips"
+  ]
+ },
+ "integer-sequence": {
+  "in": [],
+  "out": [
+   "constants like pi",
+   "fractions"
+  ]
+ },
+ "intel-microarchitecture": {
+  "in": [
+   "past ones count"
+  ],
+  "out": [
+   "specific CPU models"
+  ]
+ },
+ "it-outage": {
+  "in": [],
+  "out": [
+   "data breaches"
+  ]
+ },
+ "javascript-engine": {
+  "in": [],
+  "out": [
+   "browsers",
+   "runtimes"
+  ]
+ },
+ "join-algorithm": {
+  "in": [
+   "variants count"
+  ],
+  "out": []
+ },
+ "keyboard-layout": {
+  "in": [
+   "alternatives count"
+  ],
+  "out": [
+   "keyboard models"
+  ]
+ },
+ "kubernetes-resource-kind": {
+  "in": [],
+  "out": [
+   "custom resources"
+  ]
+ },
+ "language-designer": {
+  "in": [],
+  "out": [
+   "implementers only"
+  ]
+ },
+ "language-feature": {
+  "in": [],
+  "out": [
+   "whole languages"
+  ]
+ },
+ "lgbtq-person-in-computing": {
+  "in": [],
+  "out": [
+   "rumoured only"
+  ]
+ },
+ "linux-boot-parameter": {
+  "in": [],
+  "out": [
+   "sysctl keys"
+  ]
+ },
+ "linux-capability": {
+  "in": [],
+  "out": [
+   "file permission bits"
+  ]
+ },
+ "linux-device-node": {
+  "in": [
+   "block devices count"
+  ],
+  "out": [
+   "/proc or /sys paths"
+  ]
+ },
+ "linux-errno": {
+  "in": [],
+  "out": [
+   "signal names"
+  ]
+ },
+ "linux-kernel-config-option": {
+  "in": [],
+  "out": [
+   "boot parameters"
+  ]
+ },
+ "linux-kernel-thread": {
+  "in": [
+   "per-CPU threads count"
+  ],
+  "out": [
+   "kernel modules"
+  ]
+ },
+ "linux-network-interface-type": {
+  "in": [],
+  "out": [
+   "physical NIC drivers"
+  ]
+ },
+ "linux-perf-event": {
+  "in": [
+   "tracepoints count"
+  ],
+  "out": [
+   "perf subcommands"
+  ]
+ },
+ "linux-sysctl-key": {
+  "in": [],
+  "out": [
+   "boot parameters"
+  ]
+ },
+ "linux-system-call": {
+  "in": [
+   "obsolete ones count"
+  ],
+  "out": [
+   "libc wrapper functions"
+  ]
+ },
+ "linux-tracing-tool": {
+  "in": [
+   "kernel facilities count"
+  ],
+  "out": [
+   "plain debuggers"
+  ]
+ },
+ "lock": {
+  "in": [],
+  "out": [
+   "lock-free structures",
+   "transaction isolation"
+  ]
+ },
+ "lossless-compression-algorithm": {
+  "in": [],
+  "out": [
+   "lossy codecs"
+  ]
+ },
+ "malware-family": {
+  "in": [
+   "campaigns count"
+  ],
+  "out": [
+   "hacker groups"
+  ]
+ },
+ "markup-language": {
+  "in": [],
+  "out": [
+   "programming languages",
+   "data formats"
+  ]
+ },
+ "matrix-factorization": {
+  "in": [
+   "variants count"
+  ],
+  "out": []
+ },
+ "mcmc-sampling-algorithm": {
+  "in": [
+   "kernels count"
+  ],
+  "out": []
+ },
+ "media-player": {
+  "in": [],
+  "out": [
+   "streaming services",
+   "hardware players"
+  ]
+ },
+ "memory-allocator": {
+  "in": [
+   "algorithms count"
+  ],
+  "out": [
+   "garbage collectors"
+  ]
+ },
+ "memory-consistency-model": {
+  "in": [
+   "distributed models count"
+  ],
+  "out": [
+   "database isolation"
+  ]
+ },
+ "memory-technology": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "storage brands"
+  ]
+ },
+ "microprocessor": {
+  "in": [],
+  "out": [
+   "multi-chip CPUs",
+   "microcontrollers"
+  ]
+ },
+ "mobile-operating-system": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "launchers and skins"
+  ]
+ },
+ "monitoring-system": {
+  "in": [
+   "commercial counts"
+  ],
+  "out": [
+   "process viewers"
+  ]
+ },
+ "multiplication-algorithm": {
+  "in": [
+   "polynomials count"
+  ],
+  "out": [
+   "matrix methods"
+  ]
+ },
+ "music-software": {
+  "in": [],
+  "out": [
+   "effect-only plugins",
+   "players"
+  ]
+ },
+ "named-graph": {
+  "in": [
+   "families count"
+  ],
+  "out": [
+   "algorithms"
+  ]
+ },
+ "network-protocol": {
+  "in": [
+   "historic ones count"
+  ],
+  "out": [
+   "file formats"
+  ]
+ },
+ "neural-network-architecture": {
+  "in": [],
+  "out": [
+   "training methods",
+   "optimizers"
+  ]
+ },
+ "non-cryptographic-hash-function": {
+  "in": [
+   "cryptographic ones count"
+  ],
+  "out": []
+ },
+ "numerical-quadrature-rule": {
+  "in": [
+   "composite rules count"
+  ],
+  "out": [
+   "Monte Carlo"
+  ]
+ },
+ "numerical-root-finding-method": {
+  "in": [
+   "polynomial-only methods"
+  ],
+  "out": [
+   "optimization methods"
+  ]
+ },
+ "ode-solver": {
+  "in": [
+   "multistep counts",
+   "named code counts"
+  ],
+  "out": [
+   "PDE solvers"
+  ]
+ },
+ "operating-system": {
+  "in": [
+   "dead ones count",
+   "kernels count"
+  ],
+  "out": []
+ },
+ "orm": {
+  "in": [
+   "any language"
+  ],
+  "out": [
+   "query builders",
+   "database drivers"
+  ]
+ },
+ "package-manager": {
+  "in": [
+   "any language",
+   "any OS"
+  ],
+  "out": [
+   "build tools"
+  ]
+ },
+ "parser-generator": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "tokeniser generators"
+  ]
+ },
+ "parsing-algorithm": {
+  "in": [
+   "recognizers count"
+  ],
+  "out": [
+   "lexing algorithms"
+  ]
+ },
+ "payment-system": {
+  "in": [
+   "networks and protocols"
+  ],
+  "out": [
+   "banks",
+   "cryptocurrencies"
+  ]
+ },
+ "penetration-testing-tool": {
+  "in": [
+   "red team tools count"
+  ],
+  "out": [
+   "Linux distros",
+   "hardware gadgets"
+  ]
+ },
+ "physics-engine": {
+  "in": [
+   "soft-body counts",
+   "dead ones count"
+  ],
+  "out": []
+ },
+ "portable-media-player": {
+  "in": [
+   "firmware counts"
+  ],
+  "out": [
+   "single models",
+   "phones"
+  ]
+ },
+ "post-quantum-signature-scheme": {
+  "in": [],
+  "out": [
+   "key exchange",
+   "classical signatures"
+  ]
+ },
+ "procedural-noise-function": {
+  "in": [
+   "variants count"
+  ],
+  "out": [
+   "audio noise"
+  ]
+ },
+ "process-vm": {
+  "in": [
+   "non-language VMs count"
+  ],
+  "out": [
+   "hypervisors",
+   "compilers"
+  ]
+ },
+ "profiler": {
+  "in": [
+   "dead ones count",
+   "memory profilers"
+  ],
+  "out": [
+   "monitoring services"
+  ]
+ },
+ "programming-contest": {
+  "in": [
+   "practice sites count"
+  ],
+  "out": [
+   "national olympiads",
+   "single rounds"
+  ]
+ },
+ "programming-language": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": []
+ },
+ "programming-paradigm": {
+  "in": [],
+  "out": [
+   "languages",
+   "design patterns"
+  ]
+ },
+ "proof-system": {
+  "in": [
+   "zero-knowledge counts"
+  ],
+  "out": [
+   "formal proof assistants"
+  ]
+ },
+ "pseudorandom-number-generator": {
+  "in": [
+   "library defaults count"
+  ],
+  "out": [
+   "hardware RNGs",
+   "OS devices"
+  ]
+ },
+ "python-stdlib-module": {
+  "in": [
+   "submodules?"
+  ],
+  "out": [
+   "third-party packages"
+  ]
+ },
+ "quantum-algorithm": {
+  "in": [],
+  "out": [
+   "protocols",
+   "gates"
+  ]
+ },
+ "refactoring": {
+  "in": [],
+  "out": [
+   "code smells",
+   "IDE tools"
+  ]
+ },
+ "removable-storage": {
+  "in": [
+   "floppy disks count",
+   "dead formats count"
+  ],
+  "out": [
+   "flash and tape"
+  ]
+ },
+ "riscv-extension": {
+  "in": [],
+  "out": [
+   "profiles",
+   "vendor extensions"
+  ]
+ },
+ "routing-protocol": {
+  "in": [
+   "historic ones count",
+   "wireless and mesh"
+  ],
+  "out": [
+   "transport protocols"
+  ]
+ },
+ "rust-crate": {
+  "in": [
+   "tiny crates count"
+  ],
+  "out": [
+   "std and cargo"
+  ]
+ },
+ "scheduling-algorithm": {
+  "in": [
+   "disk and network too"
+  ],
+  "out": [
+   "load balancing",
+   "sorting algorithms",
+   "cron-style job timers"
+  ]
+ },
+ "search-engine": {
+  "in": [
+   "defunct ones count",
+   "vertical search counts"
+  ],
+  "out": [
+   "site search boxes",
+   "metasearch libraries"
+  ]
+ },
+ "serialization-format": {
+  "in": [
+   "binary formats count",
+   "schema languages count"
+  ],
+  "out": [
+   "file formats for media",
+   "network protocols"
+  ]
+ },
+ "shading-technique": {
+  "in": [
+   "lighting models count"
+  ],
+  "out": [
+   "texture mapping",
+   "anti-aliasing methods"
+  ]
+ },
+ "sigint-codename": {
+  "in": [],
+  "out": [
+   "CIA programs",
+   "researcher-named malware",
+   "facility names"
+  ]
+ },
+ "simd-extension": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "GPU instruction sets",
+   "whole architectures"
+  ]
+ },
+ "social-network": {
+  "in": [
+   "defunct ones count",
+   "niche or regional"
+  ],
+  "out": [
+   "messaging apps",
+   "forums"
+  ]
+ },
+ "socket-address-family": {
+  "in": [
+   "obscure ones count"
+  ],
+  "out": [
+   "SOCK_ types",
+   "IPPROTO_ protocols",
+   "PF_ aliases"
+  ]
+ },
+ "software-failure": {
+  "in": [
+   "hardware-related crashes"
+  ],
+  "out": [
+   "service outages",
+   "bug types"
+  ]
+ },
+ "software-license": {
+  "in": [
+   "proprietary ones count",
+   "version variants count"
+  ],
+  "out": [
+   "EULAs",
+   "non-software licenses"
+  ]
+ },
+ "software-metric": {
+  "in": [
+   "process metrics count"
+  ],
+  "out": [
+   "performance benchmarks",
+   "business KPIs"
+  ]
+ },
+ "sorting-algorithm": {
+  "in": [
+   "joke sorts count"
+  ],
+  "out": [
+   "search algorithms",
+   "data structures"
+  ]
+ },
+ "spreadsheet-function": {
+  "in": [
+   "any of the three"
+  ],
+  "out": [
+   "add-in functions",
+   "user-defined names"
+  ]
+ },
+ "state-management-library": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "built-in hooks",
+   "state machine libraries",
+   "data-fetching caches"
+  ]
+ },
+ "static-analysis-tool": {
+  "in": [
+   "linters count",
+   "binary analyzers"
+  ],
+  "out": [
+   "debuggers",
+   "runtime profilers"
+  ]
+ },
+ "static-site-generator": {
+  "in": [
+   "app frameworks count"
+  ],
+  "out": [
+   "page builders",
+   "CMSs"
+  ]
+ },
+ "storage-engine": {
+  "in": [
+   "embedded libraries count"
+  ],
+  "out": [
+   "full database servers"
+  ]
+ },
+ "stream-cipher": {
+  "in": [
+   "broken ones count"
+  ],
+  "out": [
+   "block cipher modes"
+  ]
+ },
+ "string-matching-algorithm": {
+  "in": [],
+  "out": [
+   "fuzzy matching",
+   "string sorting"
+  ]
+ },
+ "string-similarity-measure": {
+  "in": [
+   "alignment scores count"
+  ],
+  "out": [
+   "hash functions"
+  ]
+ },
+ "supercomputer-pre-2000": {
+  "in": [
+   "one-off machines count"
+  ],
+  "out": [
+   "mainframes"
+  ]
+ },
+ "system-on-chip": {
+  "in": [
+   "microcontrollers count"
+  ],
+  "out": [
+   "bare CPU cores",
+   "devices using the chip"
+  ]
+ },
+ "tcp-congestion-control-algorithm": {
+  "in": [
+   "research-only ones count"
+  ],
+  "out": [
+   "UDP-based protocols"
+  ]
+ },
+ "tech-conference": {
+  "in": [
+   "academic ones count"
+  ],
+  "out": [
+   "company-only events"
+  ]
+ },
+ "template-engine": {
+  "in": [
+   "any language"
+  ],
+  "out": [
+   "preprocessors"
+  ]
+ },
+ "terminal-emulator": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": [
+   "shells",
+   "multiplexers"
+  ]
+ },
+ "test-framework": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": [
+   "mocking-only libraries"
+  ]
+ },
+ "testing-technique": {
+  "in": [],
+  "out": [
+   "testing levels",
+   "static analysis"
+  ]
+ },
+ "text-editor": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": [
+   "IDEs",
+   "word processors"
+  ]
+ },
+ "texture-compression-format": {
+  "in": [
+   "transcodable ones count"
+  ],
+  "out": [
+   "image file formats",
+   "general-purpose codecs"
+  ]
+ },
+ "time-series-database": {
+  "in": [
+   "TS extensions count"
+  ],
+  "out": [
+   "dashboards",
+   "monitoring agents"
+  ]
+ },
+ "timekeeping-bug": {
+  "in": [
+   "rollover overflows count"
+  ],
+  "out": [
+   "time zone issues",
+   "DST bugs",
+   "clock drift"
+  ]
+ },
+ "turing-award-winner": {
+  "in": [
+   "shared awards count"
+  ],
+  "out": [
+   "other computing prizes"
+  ]
+ },
+ "typeface": {
+  "in": [
+   "symbol fonts count"
+  ],
+  "out": [
+   "file formats",
+   "weights and styles"
+  ]
+ },
+ "unix-command": {
+  "in": [
+   "GNU and BSD tools"
+  ],
+  "out": [
+   "shell builtins",
+   "package managers"
+  ]
+ },
+ "unix-daemon": {
+  "in": [
+   "no trailing d needed"
+  ],
+  "out": [
+   "user applications",
+   "kernel threads"
+  ]
+ },
+ "unix-shell": {
+  "in": [
+   "historic shells count"
+  ],
+  "out": [
+   "terminal emulators",
+   "text editors"
+  ]
+ },
+ "unix-signal": {
+  "in": [
+   "real-time signals"
+  ],
+  "out": [
+   "shell exit codes",
+   "kernel error codes"
+  ]
+ },
+ "version-control-system": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "hosting sites",
+   "backup tools",
+   "package managers"
+  ]
+ },
+ "video-codec": {
+  "in": [
+   "obsolete ones count"
+  ],
+  "out": [
+   "container formats",
+   "audio codecs",
+   "image-only formats"
+  ]
+ },
+ "video-game-console": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "arcade boards",
+   "accessories"
+  ]
+ },
+ "video-game-console-1990s": {
+  "in": [
+   "handhelds count"
+  ],
+  "out": [
+   "PCs and arcade boards",
+   "add-ons and accessories"
+  ]
+ },
+ "web-attack": {
+  "in": [],
+  "out": [
+   "network-level floods",
+   "malware families"
+  ]
+ },
+ "web-browser": {
+  "in": [
+   "dead ones count"
+  ],
+  "out": [
+   "rendering engines",
+   "version numbers"
+  ]
+ },
+ "web-framework": {
+  "in": [
+   "any language"
+  ],
+  "out": [
+   "CSS kits",
+   "CMSs"
+  ]
+ },
+ "web-server": {
+  "in": [
+   "historical ones count"
+  ],
+  "out": [
+   "hosting providers",
+   "dev launchers"
+  ]
+ },
+ "wiki": {
+  "in": [
+   "wiki engines"
+  ],
+  "out": [
+   "markup syntax",
+   "single-topic wikis"
+  ]
+ },
+ "win32-api-function": {
+  "in": [],
+  "out": [
+   "Nt* native calls",
+   "types and macros"
+  ]
+ },
+ "window-manager": {
+  "in": [
+   "tiling or floating",
+   "historic ones count"
+  ],
+  "out": [
+   "full desktops",
+   "compositors"
+  ]
+ },
+ "windows-version": {
+  "in": [
+   "cancelled projects"
+  ],
+  "out": [
+   "editions",
+   "build numbers"
+  ]
+ },
+ "woman-in-computing": {
+  "in": [
+   "past or present"
+  ],
+  "out": [
+   "non-computing figures"
+  ]
+ },
+ "x86-cpu-feature-flag": {
+  "in": [],
+  "out": [
+   "instruction mnemonics",
+   "CPU models"
+  ]
+ },
+ "x86-instruction": {
+  "in": [
+   "SSE and AVX",
+   "system instructions"
+  ],
+  "out": [
+   "assembler directives",
+   "registers"
+  ]
+ },
+ "xr-headset": {
+  "in": [
+   "glasses count"
+  ],
+  "out": [
+   "individual models",
+   "controllers",
+   "phone-style displays"
+  ]
+ }
+}
