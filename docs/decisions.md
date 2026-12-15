@@ -31,6 +31,15 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     means "no place"), the Nullarium, Nilheim, Much Nothing and Nothing-on-Sea (village and resort names), the
     Nullarbor (a real plain named "no trees", here full of them), Null Island, Nullwhere, Nullaby. Its address can be
     0.0.0.0, which means both no address and every address. Reveal line candidate: "You have reached the end of Endless." then "Nothing lies beyond."
+  - *Design session 2 (owner, 2026-12-14, `.lavish/void-achievements/`; answers to its numbered questions):*
+    (1) **the loop:** stroll freely; a terminal in each region takes a prompt when you want one, and each accepted
+    answer brings in a resident carrying the answer's name, its form set by the tier (answers have no art of their
+    own, so a summon brings a drawable resident, not the thing). The owner asked how much of it could be 2.5D or 3D;
+    samples are on that page (pixelated three.js isometric, a 3D descent, 2D parallax). (2) **direction:** down,
+    region by region, *preliminary* until the owner has judged the 2.5D samples. (3) **the door:** one door
+    (reaching the Landauer limit), with Endless retuned so a good player sometimes gets there; the owner doubts the
+    2026-12-06 finding that no curve meets all three pacing targets, so try curves. (5) quick jump with the Landauer
+    limit as its first stop is the lead, *not final* until graphics prototypes are judged.
   - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
     hot water); (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be
@@ -51,8 +60,8 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     never waiting to go back, or the exit turns cruel.
   - *Why we are here:* the player is a stack frame with a return address, the only thing here with somewhere to go
     back to. Looking is free, since only erasure costs. Summoning the limit is `return`: popping the frame is the
-    erasure and the black hole is the stack unwinding. **Undecided:** whether each answer calls its subject back into
-    the scene ("a thing is lost only when nothing refers to it"), which would give prompts a job in a stroll.
+    erasure and the black hole is the stack unwinding. Each answer calls its subject back into the scene ("a thing is
+    lost only when nothing refers to it"), as a resident carrying its name (decided 2026-12-14, design session 2).
   - *Inversion:* what removes things upstairs brings them in here. PAGED OUT! is an entity's **intro** animation
     (owner); idea: play the upstairs exit backwards, stamp first, entity assembling under it. Other inversions:
     predators become staff (the reaper drives the shuttle, the out-of-memory killer is a concierge, the garbage
