@@ -7,6 +7,7 @@ id: version-control-system · domain: languages-tools · status: approved
 
 ## Works on my machine
 - Darcs
+  note: a theory of patches so elegant it once took exponential time to merge them.
 
 ## Null pointer exception
 - CVS | Concurrent Versions System (auto)
@@ -89,6 +90,7 @@ id: version-control-system · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Vesta | Vesta (software configuration management)
+  note: DEC SRC's Vesta fused version control with fully repeatable, cached builds, and was used to develop Alpha microprocessors at Compaq and Intel.
 
 ## Inbox
 - OSTree (suggested: heisenbug)

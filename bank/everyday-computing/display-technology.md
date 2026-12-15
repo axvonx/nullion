@@ -11,6 +11,7 @@ id: display-technology · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Nixie tube | Nixie | nixie display
+  note: obsoleted by LEDs in the 1970s, yet still glowing on every maker's desk as a clock.
 
 ## Null pointer exception
 - E Ink | Electronic paper | e-paper | Digital paper | Electronic ink (auto)
@@ -126,6 +127,7 @@ id: display-technology · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Charactron
+  note: Its electron beam passed through a stencil of letter cutouts, stamping whole characters onto the screen, and it lit the SAGE air-defense consoles.
 
 ## Inbox
 - Bistable LCD (suggested: heisenbug)

@@ -17,6 +17,7 @@ id: operating-system · domain: os-systems · status: approved
 - TempleOS
   note: Terry Davis's 64-bit Ring-0 HolyC OS — the internet's favorite 'obscure' OS pick.
 - Plan 9 | plan 9 from bell labs
+  note: everything is a file, including your bid for obscurity. named after Ed Wood's Plan 9 from Outer Space, so the cult following was always the plan.
 
 ## Null pointer exception
 - FreeBSD

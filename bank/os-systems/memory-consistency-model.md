@@ -8,6 +8,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 
 ## Works on my machine
 - Alpha memory model | DEC Alpha memory model | DEC Alpha
+  note: the reason Linux carried smp_read_barrier_depends(): the one CPU that could reorder dependent loads. pointer chasing was never the same.
 
 ## Null pointer exception
 - Java memory model | JMM | JSR-133 | Java memory model JSR-133 (auto)
@@ -80,6 +81,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 
 ## Bit Flip
 - entry consistency
+  note: Bershad and Zekauskas's 1991 model for CMU's Midway DSM: shared data is guaranteed consistent only when you acquire the specific lock bound to it.
 
 ## Inbox
 - Causal+ consistency | Causal+ consistency [ 21 ] [ 22 ] (suggested: race)

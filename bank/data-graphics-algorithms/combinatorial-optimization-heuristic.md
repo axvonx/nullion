@@ -7,6 +7,7 @@ id: combinatorial-optimization-heuristic · domain: data-graphics-algorithms · 
 
 ## Works on my machine
 - firefly algorithm
+  note: fireflies flashing at each other until they find the optimum. the metaheuristic zoo always has room for one more animal.
 
 ## Null pointer exception
 - hill climbing (auto)

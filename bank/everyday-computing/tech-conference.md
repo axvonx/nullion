@@ -757,6 +757,7 @@ id: tech-conference · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Gulaschprogrammiernacht | GPN
+  note: Entropia, the Karlsruhe CCC chapter, runs it every year and serves goulash to the people programming through the night.
 
 ## Inbox
 - CIFSTCon (suggested: heisenbug)

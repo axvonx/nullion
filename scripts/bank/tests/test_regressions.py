@@ -680,6 +680,23 @@ class BankEdit(unittest.TestCase):
         with self.assertRaisesRegex(BE.BankEditError, "changed beyond"):  # without owner=True the note stays put
             BE.check(noted, noted.replace("  note: why it flips\n", ""), p)
 
+    def test_a_pick_gains_its_missing_quip_only_when_asked(self):
+        """2026-12-14: 75 Bit Flips had no note, and the gate refused any note change on a confirmed line, so they
+        could not get one. `noted` lets exactly the named, noteless picks gain one note, owner-asked only."""
+        t, p = BANK.format(cid="thing"), pathlib.Path("thing.md")
+        add = t.replace("- Flip\n", "- Flip\n  note: why it flips\n", 1)
+        with self.assertRaisesRegex(BE.BankEditError, "changed beyond"):
+            BE.check(t, add, p, owner=True)
+        with self.assertRaisesRegex(BE.BankEditError, "owner=False"):
+            BE.check(t, add, p, noted=frozenset({"Flip"}))
+        BE.check(t, add, p, owner=True, noted=frozenset({"Flip"}))
+        with self.assertRaisesRegex(BE.BankEditError, "not picks without a note"):  # a note is never replaced
+            BE.check(add, add.replace("why it flips", "another"), p, owner=True, noted=frozenset({"Flip"}))
+        with self.assertRaisesRegex(BE.BankEditError, "not picks without a note"):  # nor added outside the picks
+            BE.check(t, t.replace("- Swift (auto)\n", "- Swift (auto)\n  note: x\n"), p, owner=True, noted=frozenset({"Swift"}))
+        with self.assertRaisesRegex(BE.BankEditError, "only add the notes"):  # owner=True unlocks nothing more
+            BE.check(t, add.replace("- Swift (auto)\n", ""), p, owner=True, noted=frozenset({"Flip"}))
+
     def test_refuses_a_name_containing_the_alias_bar(self):
         """2026-12-05: vim-command harvested "CTRL-W |"; the loader threw on it, so every later category's final
         check failed (15 in a row). bankedit refuses it at write, failing only the category that has it."""

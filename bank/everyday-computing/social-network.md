@@ -15,6 +15,7 @@ id: social-network · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - The WELL | Whole Earth 'Lectronic Link
+  note: dial-up from Sausalito, 1985, still running and still paid. you own your own words, and this pick.
 
 ## Null pointer exception
 - Badoo (auto)

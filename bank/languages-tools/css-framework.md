@@ -8,6 +8,7 @@ id: css-framework · domain: languages-tools · status: approved
 
 ## Works on my machine
 - nes.css
+  note: 8-bit buttons for your 64-bit browser. press start to justify it in code review.
 
 ## Null pointer exception
 - Bulma | Bulma CSS (auto)
@@ -122,6 +123,7 @@ id: css-framework · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Yet Another Multicolumn Layout | YAML
+  note: Dirk Jesse's 2005 framework predates Blueprint CSS (2007) as one of the first reusable CSS layout frameworks, yet lost its acronym to a data format.
 
 ## Inbox
 - Material Components for the Web (suggested: race)

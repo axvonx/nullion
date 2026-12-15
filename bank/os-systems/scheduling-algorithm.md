@@ -9,6 +9,7 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 
 ## Works on my machine
 - BFS | Brain Fuck Scheduler
+  note: yes, that's what it stands for.
 
 ## Null pointer exception
 - Shortest remaining time first | Shortest remaining time | SRTF | shortest remaining time next | preemptive SJF (auto)

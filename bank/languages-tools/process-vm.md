@@ -7,6 +7,7 @@ id: process-vm · domain: languages-tools · status: approved
 
 ## Works on my machine
 - Parrot virtual machine | Parrot
+  note: it began as an April Fools' joke.
 
 ## Null pointer exception
 - CPython | python interpreter (auto)

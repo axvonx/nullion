@@ -8,6 +8,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 
 ## Works on my machine
 - tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration
+  note: Takahasi and Mori's 1974 change of variables, still mpmath's default. endpoint singularities fear you, apparently.
 
 ## Null pointer exception
 - Gauss–Legendre quadrature | Gauss-Legendre quadrature | Gauss–Legendre | Legendre quadrature (auto)

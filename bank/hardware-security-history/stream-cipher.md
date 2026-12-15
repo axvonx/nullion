@@ -7,6 +7,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - Solitaire | Solitaire (cipher)
+  note: Neal Stephenson approved.
 
 ## Null pointer exception
 - ChaCha20 | ChaCha | chacha20poly1305 | ChaCha6 | ChaCha7 | ChaCha10 (auto)

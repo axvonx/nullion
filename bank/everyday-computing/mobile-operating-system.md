@@ -8,6 +8,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Newton OS
+  note: egg freckles. the handwriting recognition got better; the jokes never did.
 
 ## Null pointer exception
 - iPadOS | iPadOS 27 (auto)
@@ -114,6 +115,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Magic Cap
+  note: General Magic, spun out of Apple in 1990, shipped it in 1994 on the Sony Magic Link and Motorola Envoy; alumni included Tony Fadell and Andy Rubin, and a 2018 documentary tells the flop.
 
 ## Inbox
 - LiMo (suggested: heisenbug)

@@ -8,6 +8,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 
 ## Works on my machine
 - Annoy | Approximate Nearest Neighbors Oh Yeah | spotify annoy
+  note: Approximate Nearest Neighbors Oh Yeah: Spotify's random-projection forest. picked for the acronym, admit it.
 
 ## Null pointer exception
 - ball tree (auto)

@@ -123,6 +123,7 @@ id: keyboard-layout · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - bit-paired keyboard
+  note: On the Teletype Model 33, Shift changed one ASCII bit, so 2 gave " and 8 gave (; typewriter pairing won, but Japanese JIS keyboards still pair them that way.
 
 ## Inbox
 - Greek (suggested: race)

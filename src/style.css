@@ -1350,9 +1350,10 @@ html.kb-open .still .console.low { animation: none; }
 /* Sizes and line heights match src/ui/reveal-layout.ts, which places these boxes. */
 .rv-answer { font-size: var(--answer-px); line-height: 1.15; color: var(--ink); overflow-wrap: anywhere; }
 .rv-answer:empty { display: none; }
-/* The answer's name is a search link (.wiki-ref); the reveal itself lets clicks through, the link takes them. */
-.rv-answer .rv-search { pointer-events: auto; }
-.reveal.stowed .rv-search { pointer-events: none; }
+/* The reveal lets clicks through to the world (props), but its words take them, so they can be selected and copied
+   and the answer's search link (.wiki-ref) clicked (owner, 2026-12-14). Folded away, they let clicks through again. */
+.rv-answer, .rv-line, .rv-reached { pointer-events: auto; user-select: text; }
+.reveal.stowed :is(.rv-answer, .rv-line, .rv-reached) { pointer-events: none; }
 .rv-line { margin-top: 2px; font-size: var(--line-px); line-height: 1.15; color: #cfcbd8; }
 .rv-reached {
   margin-top: 10px;

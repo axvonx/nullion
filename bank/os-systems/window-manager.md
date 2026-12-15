@@ -8,6 +8,7 @@ id: window-manager · domain: os-systems · status: approved
 
 ## Works on my machine
 - ratpoison
+  note: a window manager named for killing the mouse. presumably you typed this without touching yours.
 
 ## Null pointer exception
 - bspwm | bspwm wm | binary space partitioning window manager (auto)

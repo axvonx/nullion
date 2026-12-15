@@ -8,6 +8,7 @@ id: simd-extension · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - 3DNow! | 3DNow | 3DNow technology
+  note: the exclamation mark is part of the name.
 
 ## Null pointer exception
 - SSE2 | Streaming SIMD Extensions 2 (auto)

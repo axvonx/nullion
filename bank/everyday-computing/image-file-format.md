@@ -9,6 +9,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - XBM | X BitMap
+  note: an image format you can #include. it's literally C source; the compiler is your viewer.
 
 ## Null pointer exception
 - SVG | Scalable Vector Graphics | svgz (auto)
@@ -178,6 +179,7 @@ id: image-file-format · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Farbfeld
+  note: The whole spec: an 8-byte magic string, width, height, then raw 16-bit RGBA pixels; suckless left compression to bzip2 and friends on purpose.
 
 ## Inbox
 - ANIM (suggested: race)

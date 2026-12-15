@@ -8,6 +8,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - Jupiter Ace
+  note: Forth instead of BASIC in 1982: a bold choice, and the market answered in reverse Polish.
 
 ## Null pointer exception
 - VIC-20 | vic10 | Commodore VIC-20 | VC-20 | VIC-1001 (auto)
@@ -265,6 +266,7 @@ id: home-computer-1980s · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Elwro 800 Junior | elwro800
+  note: A ZX Spectrum compatible built in Wrocław from 1986 for Polish school labs, networked to the teacher's machine over JUNET.
 
 ## Inbox
 - Atari Mega ST (suggested: race)

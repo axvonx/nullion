@@ -92,6 +92,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 
 ## Bit Flip
 - TicGit
+  note: Written in 2008 by GitHub co-founder Scott Chacon, it kept its tickets on a dedicated branch inside the Git repository itself.
 
 ## Inbox
 - Targetprocess (suggested: heisenbug)

@@ -7,6 +7,7 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 
 ## Works on my machine
 - Epsilon GC | Epsilon | Epsilon Garbage Collector | no-op GC
+  note: JEP 318, JDK 11: allocates memory, never reclaims it. a garbage collector the way a bin with no truck is a garbage service.
 
 ## Null pointer exception
 - G1 | G1GC | Garbage-First | Garbage-First GC (auto)

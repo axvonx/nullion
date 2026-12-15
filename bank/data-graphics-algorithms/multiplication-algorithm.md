@@ -7,6 +7,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 
 ## Works on my machine
 - Harvey-van der Hoeven algorithm
+  note: O(n log n), as conjectured. it pays off somewhere past 2^(1729^12) bits, so do tell us about your inputs.
 
 ## Null pointer exception
 - Karatsuba | Karatsuba algorithm | Karatsuba multiplication | Karatsuba method | Polynomial Karatsuba (auto)
@@ -84,6 +85,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 
 ## Bit Flip
 - Genaille–Lucas rulers
+  note: Henri Genaille's 1891 rulers answered a puzzle by Édouard Lucas: printed triangles do the carrying, so a product is read straight off with no mental carries.
 
 ## Inbox
 - Harvey–Hoeven algorithm (suggested: heisenbug)

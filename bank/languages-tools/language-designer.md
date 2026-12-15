@@ -238,6 +238,7 @@ id: language-designer · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Kateryna Yushchenko | Katerina Yushchenko | Kateryna Yushchenko (scientist) | Ekaterina Yushchenko
+  note: In Kyiv in 1955 she designed the Address programming language, whose indirect addressing anticipated pointers, two years before Fortran shipped.
 
 ## Inbox
 - John Hughes (computer scientist) | John Hughes (suggested: race)

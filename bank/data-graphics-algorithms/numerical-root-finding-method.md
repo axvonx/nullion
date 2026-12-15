@@ -75,6 +75,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 
 ## Bit Flip
 - splitting circle method
+  note: Arnold Schönhage's 1982 method splits a polynomial into factors along circles in the complex plane, and Xavier Gourdon's implementation became PARI/GP's root finder.
 
 ## Inbox
 - Mann iteration (suggested: race)

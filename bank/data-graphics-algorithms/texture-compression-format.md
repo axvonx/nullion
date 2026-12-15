@@ -53,6 +53,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 
 ## Bit Flip
 - FXT1
+  note: 3dfx open-sourced FXT1 in 1999 to beat the patented S3TC; S3TC became DXT and won, and Nvidia bought 3dfx's assets the next year.
 
 ## Inbox
 - Block linear (suggested: heisenbug)

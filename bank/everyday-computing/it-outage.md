@@ -96,6 +96,7 @@ id: it-outage · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - ARPANET routing collapse | ARPANET collapse | ARPANET collapse 1980 | 1980 ARPANET collapse
+  note: On 27 October 1980, hardware bit errors spawned three self-superseding routing messages that looped forever and downed the whole ARPANET for about four hours (RFC 789).
 
 ## Inbox
 - Pinterest (suggested: heisenbug)

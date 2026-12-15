@@ -8,6 +8,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - BLACKHOLE
+  note: writes are instant. reads, less so.
 
 ## Null pointer exception
 - RocksDB | Facebook RocksDB (auto)
@@ -122,6 +123,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - OQGRAPH
+  note: A MariaDB storage engine where a SELECT with latch='dijkstras' hands you back a shortest path as rows.
 
 ## Inbox
 - whippet-db (suggested: heisenbug)

@@ -1,0 +1,9 @@
+--- opus call, 42s, exit 0, prompt 9398 chars, stdout 4128 chars
+ucas rulers", "note": "Henri Genaille's 1891 rulers answered a puzzle by Édouard Lucas: printed triangles do the carrying, so a product is read straight off with no mental carries."},
+{"cid": "multiplication-algorithm", "name": "Harvey-van der Hoeven algorithm", "note": "O(n log n), as conjectured. it pays off somewhere past 2^(1729^12) bits, so do tell us about your inputs."},
+{"cid": "named-graph", "name": "Krackhardt kite graph", "note": "Sociologist David Krackhardt's ten-vertex kite, where degree, betweenness and closeness centrality each crown a different most central vertex."},
+{"cid": "neural-network-architecture", "name": "compositional pattern-producing network", "note": "Kenneth Stanley's 2007 networks of mixed activation functions painted Picbreeder's images and, through HyperNEAT, wired the weights of other neural networks."},
+{"cid": "numerical-quadrature-rule", "name": "tanh–sinh quadrature", "note": "Takahasi and Mori's 1974 change of variables, still mpmath's default. endpoint singularities fear you, apparently."},
+{"cid": "numerical-root-finding-method", "name": "splitting circle method", "note": "Arnold Schönhage's 1982 method splits a polynomial into factors along circles in the complex plane, and Xavier Gourdon's implementation became PARI/GP's root finder."},
+{"cid": "parsing-algorithm", "name": "Pratt parsing", "note": "binding powers from Vaughan Pratt, 1973, the same man who drew the Sun Microsystems logo. you read a blog post about it, didn't you."}]
+stderr: usage: 5738 in, 4722 out

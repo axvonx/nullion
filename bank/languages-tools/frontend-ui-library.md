@@ -11,6 +11,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 
 ## Works on my machine
 - MooTools
+  note: it extended Array.prototype so thoroughly that TC39 had to rename flatten to flat. smooshgate, 2018.
 
 ## Null pointer exception
 - AngularJS | Angular.js | Angular | Angular 2 | Angular 17 | Angular 1 | AngularJS 1 (auto)

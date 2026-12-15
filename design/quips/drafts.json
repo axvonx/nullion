@@ -1,0 +1,1066 @@
+{
+ "aapi-computing-pioneer": {
+  "Nasir Ahmed": {
+   "from": "opus (judge story)",
+   "note": "He devised the discrete cosine transform behind JPEG, MPEG and MP3 after the NSF turned down his 1972 proposal as too simple; the 1974 paper with Natarajan and Rao followed.",
+   "tier": "Bit Flip"
+  }
+ },
+ "apple-macintosh-model": {
+  "Macintosh SE/30": {
+   "from": "opus",
+   "note": "everyone's favourite compact Mac, a 68030 in a 9-inch box since 1989; you and every retro collector on eBay.",
+   "tier": "Works on my machine"
+  },
+  "Macintosh XL": {
+   "from": "opus (judge story)",
+   "note": "A Lisa 2/10 rebadged in 1985, it ran Mac software under MacWorks emulation and needed a hardware kit to square its rectangular pixels.",
+   "tier": "Bit Flip"
+  }
+ },
+ "approximate-nearest-neighbor-index": {
+  "Annoy": {
+   "from": "opus",
+   "note": "Approximate Nearest Neighbors Oh Yeah: Spotify's random-projection forest. picked for the acronym, admit it.",
+   "tier": "Works on my machine"
+  }
+ },
+ "architectural-pattern": {
+  "strangler fig pattern": {
+   "from": "opus",
+   "note": "Fowler named it in 2004 after vines he saw in Queensland's rainforests. your legacy monolith is the tree, and it is still standing.",
+   "tier": "Works on my machine"
+  }
+ },
+ "bug-tracker": {
+  "TicGit": {
+   "from": "opus (judge story)",
+   "note": "Written in 2008 by GitHub co-founder Scott Chacon, it kept its tickets on a dedicated branch inside the Git repository itself.",
+   "tier": "Bit Flip"
+  }
+ },
+ "cad-software": {
+  "UNISURF": {
+   "from": "opus (judge story)",
+   "note": "Pierre Bézier built it at Renault in the 1960s to shape car bodies; Paul de Casteljau found the same curves earlier at Citroën, but Bézier published, so they bear his name.",
+   "tier": "Bit Flip"
+  }
+ },
+ "chatbot": {
+  "Robot Monk Xian'er": {
+   "from": "opus (judge story)",
+   "note": "Beijing's Longquan Monastery unveiled Xian'er in 2015, a robot monk that answers questions about Buddhism in conversation.",
+   "tier": "Bit Flip"
+  },
+  "Tay": {
+   "from": "opus",
+   "note": "Microsoft pulled it within a day in 2016. you've remembered it longer than it lasted.",
+   "tier": "Works on my machine"
+  }
+ },
+ "classic-ai-program": {
+  "DAYDREAMER": {
+   "from": "opus (judge story)",
+   "note": "Erik Mueller's 1980s UCLA program was built to daydream, spinning emotion-driven fantasies about events like being turned down for a date.",
+   "tier": "Bit Flip"
+  },
+  "Mark V. Shaney": {
+   "from": "opus",
+   "note": "a Markov chain that posted to net.singles in the 1980s, and some readers took it for a person; your chatbot's grandfather, and also a pun.",
+   "tier": "Works on my machine"
+  }
+ },
+ "cms": {
+  "Blosxom": {
+   "from": "opus (judge story)",
+   "note": "Rael Dornfest's complete blog engine in one small Perl CGI script, storing each post as a plain text file in a directory, with no database.",
+   "tier": "Bit Flip"
+  }
+ },
+ "combinatorial-optimization-heuristic": {
+  "firefly algorithm": {
+   "from": "opus",
+   "note": "fireflies flashing at each other until they find the optimum. the metaheuristic zoo always has room for one more animal.",
+   "tier": "Works on my machine"
+  }
+ },
+ "compiler": {
+  "Stalin": {
+   "from": "REVIEW-womm.md",
+   "note": "it brutally optimizes.",
+   "tier": "Works on my machine"
+  }
+ },
+ "computational-model": {
+  "Langton's ant": {
+   "from": "opus",
+   "note": "about 10,000 steps of chaos, then it starts building a highway. relatable.",
+   "tier": "Works on my machine"
+  },
+  "Wang B-machine": {
+   "from": "opus (judge story)",
+   "note": "Hao Wang's 1957 machine can write marks but never erase them, and it is still Turing-complete.",
+   "tier": "Bit Flip"
+  }
+ },
+ "computer-port": {
+  "DE-9": {
+   "from": "REVIEW-womm.md",
+   "note": "yes, we know everyone calls it DB-9.",
+   "tier": "Works on my machine"
+  }
+ },
+ "computing-benchmark": {
+  "Dhrystone": {
+   "from": "opus",
+   "note": "a pun on Whetstone with no floating point, last revised in 1988 and still quoted in microcontroller datasheets; nostalgia measured in DMIPS.",
+   "tier": "Works on my machine"
+  },
+  "HINT": {
+   "from": "opus (judge story)",
+   "note": "John Gustafson and Quinn Snell's Ames Laboratory benchmark scores machines in QUIPS, quality improvements per second, fixing neither problem size nor run time.",
+   "tier": "Bit Flip"
+  }
+ },
+ "conflict-free-replicated-data-type": {
+  "Kleppmann's replicated tree": {
+   "from": "opus (judge story)",
+   "note": "Martin Kleppmann and colleagues proved in Isabelle/HOL in 2021 that their move operation keeps concurrent moves on different replicas from turning a tree into a cycle.",
+   "tier": "Bit Flip"
+  }
+ },
+ "copy-protection": {
+  "Lenslok": {
+   "from": "opus",
+   "note": "a plastic lens held up to your TV to unscramble a code, famously fussy about screen size. Elite players remember. nobody fondly.",
+   "tier": "Works on my machine"
+  },
+  "Video Encoded Invisible Light": {
+   "from": "opus (judge story)",
+   "note": "The light signal hidden in the 1987 TV show Captain Power so toy guns could shoot back was later pitched as a copy-protection mark for analog video.",
+   "tier": "Bit Flip"
+  }
+ },
+ "cpu-socket": {
+  "PAC418": {
+   "from": "opus (judge story)",
+   "note": "It held the original Itanium, Merced, Intel's long-delayed 2001 IA-64 debut that sold so poorly the press nicknamed it the Itanic.",
+   "tier": "Bit Flip"
+  }
+ },
+ "cryptographic-attack": {
+  "Bar mitzvah attack": {
+   "from": "opus (judge story)",
+   "note": "Itsik Mantin named it in 2015 because the RC4 invariance weakness it exploits, found in 2001, had just turned 13.",
+   "tier": "Bit Flip"
+  },
+  "rubber-hose cryptanalysis": {
+   "from": "REVIEW-womm.md",
+   "note": "the $5 wrench never fails.",
+   "tier": "Works on my machine"
+  }
+ },
+ "css-framework": {
+  "Yet Another Multicolumn Layout": {
+   "from": "opus (judge story)",
+   "note": "Dirk Jesse's 2005 framework predates Blueprint CSS (2007) as one of the first reusable CSS layout frameworks, yet lost its acronym to a data format.",
+   "tier": "Bit Flip"
+  },
+  "nes.css": {
+   "from": "opus",
+   "note": "8-bit buttons for your 64-bit browser. press start to justify it in code review.",
+   "tier": "Works on my machine"
+  }
+ },
+ "debugger": {
+  "SoftICE": {
+   "from": "opus",
+   "note": "the kernel debugger of choice for people whose bug was the license check.",
+   "tier": "Works on my machine"
+  }
+ },
+ "dec-computer": {
+  "Jensen": {
+   "from": "opus (judge story)",
+   "note": "The codename of the DEC 2000 AXP (DECpc AXP 150), the first Alpha-based PC, built by DEC to run Windows NT on Alpha.",
+   "tier": "Bit Flip"
+  }
+ },
+ "defunct-computer-company": {
+  "Foonly": {
+   "from": "opus (judge story)",
+   "note": "Its F-1, a one-off PDP-10-compatible machine built for Triple-I, rendered much of the CGI in Disney's 1982 film Tron.",
+   "tier": "Bit Flip"
+  },
+  "Symbolics": {
+   "from": "opus",
+   "note": "the Lisp machines are gone, but symbolics.com was the first .com ever registered, in 1985; your nostalgia has a domain name.",
+   "tier": "Works on my machine"
+  }
+ },
+ "design-pattern": {
+  "curiously recurring template pattern": {
+   "from": "opus",
+   "note": "a class inheriting from a template of itself, named by Jim Coplien in 1995. curious, recurring, and somehow still in your codebase.",
+   "tier": "Works on my machine"
+  }
+ },
+ "design-principle": {
+  "Worse is better": {
+   "from": "REVIEW-womm.md",
+   "note": "it won.",
+   "tier": "Works on my machine"
+  }
+ },
+ "disassembler": {
+  "radare2": {
+   "from": "opus",
+   "note": "a hex editor that grew into a framework of one-letter commands. you'll be fluent right after you stop appending ? to every one of them.",
+   "tier": "Works on my machine"
+  }
+ },
+ "display-technology": {
+  "Charactron": {
+   "from": "opus (judge story)",
+   "note": "Its electron beam passed through a stencil of letter cutouts, stamping whole characters onto the screen, and it lit the SAGE air-defense consoles.",
+   "tier": "Bit Flip"
+  },
+  "Nixie tube": {
+   "from": "opus",
+   "note": "obsoleted by LEDs in the 1970s, yet still glowing on every maker's desk as a clock.",
+   "tier": "Works on my machine"
+  }
+ },
+ "dynamic-programming-problem": {
+  "egg dropping problem": {
+   "from": "opus",
+   "note": "two eggs, 100 floors, 14 drops. the interview question that taught a generation to break eggs on the job.",
+   "tier": "Works on my machine"
+  }
+ },
+ "elf-section": {
+  ".note.GNU-stack": {
+   "from": "opus",
+   "note": "an empty section whose absence makes your stack executable. the linker has been warning you about it since binutils 2.39.",
+   "tier": "Works on my machine"
+  }
+ },
+ "emulator": {
+  "PearPC": {
+   "from": "opus (judge story)",
+   "note": "Released in 2004, it booted PowerPC Mac OS X on ordinary x86 PCs, slowly, a year before Apple announced its own move to Intel.",
+   "tier": "Bit Flip"
+  }
+ },
+ "exploit-mitigation": {
+  "retpoline": {
+   "from": "opus",
+   "note": "the fix for speculative execution was to hand the CPU an infinite loop to speculate into. it worked.",
+   "tier": "Works on my machine"
+  }
+ },
+ "file-sharing": {
+  "Freenet": {
+   "from": "opus",
+   "note": "renamed Hyphanet in 2023, so even the name went underground.",
+   "tier": "Works on my machine"
+  },
+  "Turtle F2F": {
+   "from": "opus (judge story)",
+   "note": "A friend-to-friend anonymous file-sharing network designed at Vrije Universiteit Amsterdam by Bogdan Popescu, Bruno Crispo and Andrew S. Tanenbaum of MINIX fame.",
+   "tier": "Bit Flip"
+  }
+ },
+ "floating-point-format": {
+  "x87 extended": {
+   "from": "opus",
+   "note": "80 bits, an explicit integer bit, and the reason your double gives different answers at -O0 and -O2.",
+   "tier": "Works on my machine"
+  }
+ },
+ "frontend-ui-library": {
+  "MooTools": {
+   "from": "opus",
+   "note": "it extended Array.prototype so thoroughly that TC39 had to rename flatten to flat. smooshgate, 2018.",
+   "tier": "Works on my machine"
+  }
+ },
+ "game-ai-technique": {
+  "goal-oriented action planning": {
+   "from": "opus",
+   "note": "STRIPS with a shotgun: Jeff Orkin's planner for the soldiers of F.E.A.R., 2005. you have also watched the GDC talk.",
+   "tier": "Works on my machine"
+  },
+  "proof-number search": {
+   "from": "opus (judge story)",
+   "note": "Victor Allis introduced it in 1994 and used it to prove the first player wins Gomoku; Jonathan Schaeffer's 2007 proof that checkers is a draw leaned on it too.",
+   "tier": "Bit Flip"
+  }
+ },
+ "garbage-collection-algorithm": {
+  "Epsilon GC": {
+   "from": "opus",
+   "note": "JEP 318, JDK 11: allocates memory, never reclaims it. a garbage collector the way a bin with no truck is a garbage service.",
+   "tier": "Works on my machine"
+  }
+ },
+ "git-hosting-service": {
+  "GForge": {
+   "from": "opus (judge story)",
+   "note": "Former SourceForge developer Tim Perdue forked SourceForge's code in 2002 after VA Software stopped releasing it as open source.",
+   "tier": "Bit Flip"
+  }
+ },
+ "gpu-microarchitecture": {
+  "Larrabee": {
+   "from": "opus",
+   "note": "a GPU made of x86 cores that shipped as neither. Xeon Phi got the cores; you get the trivia point.",
+   "tier": "Works on my machine"
+  },
+  "Rankine": {
+   "from": "opus (judge story)",
+   "note": "NV30's GeForce FX 5800 Ultra was so loud it was nicknamed the Dustbuster, and NVIDIA joined in with its own spoof video about the cooler.",
+   "tier": "Bit Flip"
+  }
+ },
+ "graphics-api": {
+  "Glide": {
+   "from": "opus",
+   "note": "3dfx's Voodoo-only API. the card's in a drawer, the wrapper's in your emulator.",
+   "tier": "Works on my machine"
+  }
+ },
+ "graphics-card": {
+  "PC Weasel 2000": {
+   "from": "opus (judge story)",
+   "note": "An ISA card that poses as the PC's video adapter but never drives a monitor, turning the text screen into a serial console instead.",
+   "tier": "Bit Flip"
+  }
+ },
+ "hispanic-latino-computing-pioneer": {
+  "Manuel Sadosky": {
+   "from": "opus (judge story)",
+   "note": "Regarded as the father of Argentine computing, he brought Clementina, Argentina's first computer for scientific research, to the University of Buenos Aires, where it began running in 1961.",
+   "tier": "Bit Flip"
+  }
+ },
+ "home-computer-1980s": {
+  "Elwro 800 Junior": {
+   "from": "opus (judge story)",
+   "note": "A ZX Spectrum compatible built in Wrocław from 1986 for Polish school labs, networked to the teacher's machine over JUNET.",
+   "tier": "Bit Flip"
+  },
+  "Jupiter Ace": {
+   "from": "opus",
+   "note": "Forth instead of BASIC in 1982: a bold choice, and the market answered in reverse Polish.",
+   "tier": "Works on my machine"
+  }
+ },
+ "hypervisor": {
+  "Denali": {
+   "from": "opus (judge story)",
+   "note": "Whitaker, Shaw and Gribble's OSDI 2002 paper is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.",
+   "tier": "Bit Flip"
+  },
+  "bhyve": {
+   "from": "opus",
+   "note": "the FreeBSD answer. bonus point if you said it 'beehive' out loud.",
+   "tier": "Works on my machine"
+  }
+ },
+ "image-file-format": {
+  "Farbfeld": {
+   "from": "opus (judge story)",
+   "note": "The whole spec: an 8-byte magic string, width, height, then raw 16-bit RGBA pixels; suckless left compression to bzip2 and friends on purpose.",
+   "tier": "Bit Flip"
+  },
+  "XBM": {
+   "from": "opus",
+   "note": "an image format you can #include. it's literally C source; the compiler is your viewer.",
+   "tier": "Works on my machine"
+  }
+ },
+ "image-filter": {
+  "StackBlur": {
+   "from": "opus (judge story)",
+   "note": "Mario Klingemann wrote this fast Gaussian approximation in 2004, then became an AI artist whose Memories of Passersby I sold at Sotheby's in 2019.",
+   "tier": "Bit Flip"
+  }
+ },
+ "instant-messenger": {
+  "BitlBee": {
+   "from": "opus (judge story)",
+   "note": "An IRC server that dresses MSN, AIM and Jabber up as IRC, so your contacts sit as users in the &bitlbee channel.",
+   "tier": "Bit Flip"
+  }
+ },
+ "intel-microarchitecture": {
+  "Cannon Lake": {
+   "from": "opus",
+   "note": "Intel's 10nm debut shipped in essentially one chip, the Core i3-8121U, graphics fused off. a microarchitecture in the strictly technical sense.",
+   "tier": "Works on my machine"
+  },
+  "Larrabee": {
+   "from": "opus (judge story)",
+   "note": "Intel's x86-cores-as-a-GPU was cancelled as a consumer graphics card in 2009–2010, and its design was reborn as Knights Ferry and then Xeon Phi.",
+   "tier": "Bit Flip"
+  }
+ },
+ "it-outage": {
+  "ARPANET routing collapse": {
+   "from": "opus (judge story)",
+   "note": "On 27 October 1980, hardware bit errors spawned three self-superseding routing messages that looped forever and downed the whole ARPANET for about four hours (RFC 789).",
+   "tier": "Bit Flip"
+  }
+ },
+ "javascript-engine": {
+  "Nashorn": {
+   "from": "opus (judge story)",
+   "note": "German for rhinoceros, Oracle's successor to Mozilla's Rhino shipped in JDK 8, was deprecated in JDK 11 and was removed in JDK 15.",
+   "tier": "Bit Flip"
+  }
+ },
+ "keyboard-layout": {
+  "bit-paired keyboard": {
+   "from": "opus",
+   "note": "On the Teletype Model 33, Shift changed one ASCII bit, so 2 gave \" and 8 gave (; typewriter pairing won, but Japanese JIS keyboards still pair them that way.",
+   "tier": "Bit Flip"
+  }
+ },
+ "language-designer": {
+  "Kateryna Yushchenko": {
+   "from": "opus (judge story)",
+   "note": "In Kyiv in 1955 she designed the Address programming language, whose indirect addressing anticipated pointers, two years before Fortran shipped.",
+   "tier": "Bit Flip"
+  }
+ },
+ "linux-errno": {
+  "ENOTTY": {
+   "from": "REVIEW-womm.md",
+   "note": "not a typewriter.",
+   "tier": "Works on my machine"
+  }
+ },
+ "linux-kernel-config-option": {
+  "Magic SysRq key": {
+   "from": "opus",
+   "note": "Raising Elephants Is So Utterly Boring: the REISUB chord you reach for once nothing else on the machine responds.",
+   "tier": "Works on my machine"
+  },
+  "anticipatory scheduling": {
+   "from": "opus",
+   "note": "CONFIG_IOSCHED_AS idled the disk after each read, betting on a nearby next one; default from Linux 2.6.0, displaced by CFQ in 2.6.18, removed in 2.6.33.",
+   "tier": "Bit Flip"
+  }
+ },
+ "linux-network-interface-type": {
+  "eql": {
+   "from": "opus (judge story)",
+   "note": "Linux's 1995 serial IP EQualizer bonded several dial-up SLIP/PPP modem lines into one load-balanced link, if the ISP's terminal server, such as a Livingston PortMaster, played along.",
+   "tier": "Bit Flip"
+  }
+ },
+ "linux-sysctl-key": {
+  "kernel.sysrq": {
+   "from": "REVIEW-womm.md (edited)",
+   "note": "set it to 1 before the machine hangs. the hang is when you remember.",
+   "tier": "Works on my machine"
+  }
+ },
+ "lossless-compression-algorithm": {
+  "PAQ": {
+   "from": "opus",
+   "note": "Matt Mahoney's context mixer: top of the ratio leaderboards, decompression measured in coffee breaks.",
+   "tier": "Works on my machine"
+  }
+ },
+ "malware-family": {
+  "Careto": {
+   "from": "opus (judge story)",
+   "note": "Kaspersky's 2014 report on The Mask exposed a rare Spanish-language, state-grade espionage platform that had run undetected since 2007 across 31 countries.",
+   "tier": "Bit Flip"
+  },
+  "Creeper": {
+   "from": "opus",
+   "note": "the 1971 original: it hopped TENEX machines on ARPANET saying catch me if you can, so somebody wrote Reaper. the industry never looked back.",
+   "tier": "Works on my machine"
+  }
+ },
+ "map-software": {
+  "Xerox PARC Map Viewer": {
+   "from": "opus (judge story)",
+   "note": "Steve Putz built it at Xerox PARC in 1993: one of the first interactive maps on the Web, drawing a fresh map for every request.",
+   "tier": "Bit Flip"
+  }
+ },
+ "matrix-factorization": {
+  "CS decomposition": {
+   "from": "opus (judge story)",
+   "note": "Quantum compilers use it to break arbitrary multi-qubit unitaries into gates (Möttönen et al., 2004); its roots go back to Camille Jordan's 1875 work on angles between subspaces.",
+   "tier": "Bit Flip"
+  }
+ },
+ "memory-consistency-model": {
+  "Alpha memory model": {
+   "from": "opus",
+   "note": "the reason Linux carried smp_read_barrier_depends(): the one CPU that could reorder dependent loads. pointer chasing was never the same.",
+   "tier": "Works on my machine"
+  },
+  "entry consistency": {
+   "from": "opus",
+   "note": "Bershad and Zekauskas's 1991 model for CMU's Midway DSM: shared data is guaranteed consistent only when you acquire the specific lock bound to it.",
+   "tier": "Bit Flip"
+  }
+ },
+ "memory-technology": {
+  "NVRAM": {
+   "from": "opus",
+   "note": "a category, not a technology, and on Intel Macs the thing you reset by holding four keys at once.",
+   "tier": "Works on my machine"
+  }
+ },
+ "microprocessor": {
+  "LR35902": {
+   "from": "opus (judge story)",
+   "note": "The Game Boy's Sharp chip is an 8080/Z80 hybrid that drops some Z80 features and adds its own opcodes, like SWAP and LDH.",
+   "tier": "Bit Flip"
+  },
+  "Transputer": {
+   "from": "opus",
+   "note": "INMOS bet the 1980s on parallelism and occam. the 2000s agreed, just with someone else's chips.",
+   "tier": "Works on my machine"
+  }
+ },
+ "mobile-operating-system": {
+  "Magic Cap": {
+   "from": "opus (judge story)",
+   "note": "General Magic, spun out of Apple in 1990, shipped it in 1994 on the Sony Magic Link and Motorola Envoy; alumni included Tony Fadell and Andy Rubin, and a 2018 documentary tells the flop.",
+   "tier": "Bit Flip"
+  },
+  "Newton OS": {
+   "from": "opus",
+   "note": "egg freckles. the handwriting recognition got better; the jokes never did.",
+   "tier": "Works on my machine"
+  }
+ },
+ "multiplication-algorithm": {
+  "Genaille–Lucas rulers": {
+   "from": "opus (judge story)",
+   "note": "Henri Genaille's 1891 rulers answered a puzzle by Édouard Lucas: printed triangles do the carrying, so a product is read straight off with no mental carries.",
+   "tier": "Bit Flip"
+  },
+  "Harvey-van der Hoeven algorithm": {
+   "from": "opus",
+   "note": "O(n log n), as conjectured. it pays off somewhere past 2^(1729^12) bits, so do tell us about your inputs.",
+   "tier": "Works on my machine"
+  }
+ },
+ "named-graph": {
+  "Krackhardt kite graph": {
+   "from": "opus (judge story)",
+   "note": "Sociologist David Krackhardt's ten-vertex kite, where degree, betweenness and closeness centrality each crown a different most central vertex.",
+   "tier": "Bit Flip"
+  },
+  "Zachary's karate club": {
+   "from": "REVIEW-womm.md",
+   "note": "first one to cite it at the conference joins the club.",
+   "tier": "Works on my machine"
+  }
+ },
+ "neural-network-architecture": {
+  "compositional pattern-producing network": {
+   "from": "opus",
+   "note": "Kenneth Stanley's 2007 networks of mixed activation functions painted Picbreeder's images and, through HyperNEAT, wired the weights of other neural networks.",
+   "tier": "Bit Flip"
+  }
+ },
+ "numerical-quadrature-rule": {
+  "tanh–sinh quadrature": {
+   "from": "opus",
+   "note": "Takahasi and Mori's 1974 change of variables, still mpmath's default. endpoint singularities fear you, apparently.",
+   "tier": "Works on my machine"
+  }
+ },
+ "numerical-root-finding-method": {
+  "splitting circle method": {
+   "from": "opus",
+   "note": "Arnold Schönhage's 1982 method splits a polynomial into factors along circles in the complex plane, and Xavier Gourdon's implementation became PARI/GP's root finder.",
+   "tier": "Bit Flip"
+  }
+ },
+ "operating-system": {
+  "Plan 9": {
+   "from": "opus",
+   "note": "everything is a file, including your bid for obscurity. named after Ed Wood's Plan 9 from Outer Space, so the cult following was always the plan.",
+   "tier": "Works on my machine"
+  }
+ },
+ "parser-generator": {
+  "Lemon": {
+   "from": "opus",
+   "note": "the parser generator that builds SQLite's SQL parser, so it really is on your machine. several times over.",
+   "tier": "Works on my machine"
+  },
+  "S/SL": {
+   "from": "opus (judge story)",
+   "note": "The University of Toronto's table-driven Syntax/Semantic Language, used to build the Concurrent Euclid, PT Pascal and Turing compilers.",
+   "tier": "Bit Flip"
+  }
+ },
+ "parsing-algorithm": {
+  "Pratt parsing": {
+   "from": "opus",
+   "note": "binding powers from Vaughan Pratt, 1973, the same man who drew the Sun Microsystems logo. you read a blog post about it, didn't you.",
+   "tier": "Works on my machine"
+  }
+ },
+ "payment-system": {
+  "DigiCash": {
+   "from": "opus",
+   "note": "David Chaum's untraceable digital cash, founded 1989, bankrupt 1998. ten years early is just another way of being wrong.",
+   "tier": "Works on my machine"
+  }
+ },
+ "penetration-testing-tool": {
+  "Garak": {
+   "from": "opus (judge story)",
+   "note": "A vulnerability scanner for large language models rather than networks, named after Elim Garak, DS9's spy-turned-tailor, and now maintained under NVIDIA.",
+   "tier": "Bit Flip"
+  }
+ },
+ "physics-engine": {
+  "Digital Molecular Matter": {
+   "from": "opus (judge story)",
+   "note": "Pixelux's finite-element engine made wood splinter, glass shatter and metal bend in real time for Star Wars: The Force Unleashed in 2008.",
+   "tier": "Bit Flip"
+  }
+ },
+ "portable-media-player": {
+  "Personal Jukebox": {
+   "from": "opus (judge story)",
+   "note": "Compaq's research lab built the first hard-disk MP3 player, sold from 1999 as the PJB-100, about two years before the iPod.",
+   "tier": "Bit Flip"
+  },
+  "Rockbox": {
+   "from": "opus",
+   "note": "not a player, the firmware that made your player better than its maker did. it also runs Doom, naturally.",
+   "tier": "Works on my machine"
+  }
+ },
+ "procedural-noise-function": {
+  "OpenSimplex": {
+   "from": "opus",
+   "note": "built to dodge Perlin's simplex-noise patent, which expired in 2022. still dodging, are we?",
+   "tier": "Works on my machine"
+  }
+ },
+ "process-vm": {
+  "Parrot virtual machine": {
+   "from": "REVIEW-womm.md",
+   "note": "it began as an April Fools' joke.",
+   "tier": "Works on my machine"
+  }
+ },
+ "programming-contest": {
+  "IOCCC": {
+   "from": "REVIEW-womm.md",
+   "note": "the winners are unreadable on purpose.",
+   "tier": "Works on my machine"
+  }
+ },
+ "programming-paradigm": {
+  "choreographic programming": {
+   "from": "opus",
+   "note": "Write one global script of who sends what to whom, and the compiler projects each participant's code; Fabrizio Montesi named it in his 2013 PhD thesis.",
+   "tier": "Bit Flip"
+  },
+  "literate programming": {
+   "from": "opus",
+   "note": "Knuth wrote TeX this way. you once wrote a README.",
+   "tier": "Works on my machine"
+  }
+ },
+ "pseudorandom-number-generator": {
+  "RANDU": {
+   "from": "REVIEW-womm.md",
+   "note": "truly horrible, said Knuth.",
+   "tier": "Works on my machine"
+  }
+ },
+ "quantum-algorithm": {
+  "Aharonov–Jones–Landau algorithm": {
+   "from": "opus (judge story)",
+   "note": "Dorit Aharonov, Zeph Landau and Vaughan Jones himself (2006) approximate the Jones polynomial at roots of unity, a knot problem that at suitable roots is BQP-complete.",
+   "tier": "Bit Flip"
+  }
+ },
+ "removable-storage": {
+  "Flexplay": {
+   "from": "opus",
+   "note": "the DVD that went unreadable 48 hours after you opened the bag. removable storage that removed itself.",
+   "tier": "Works on my machine"
+  }
+ },
+ "routing-protocol": {
+  "B.A.T.M.A.N.": {
+   "from": "REVIEW-womm.md",
+   "note": "Better Approach To Mobile Ad-hoc Networking. really.",
+   "tier": "Works on my machine"
+  }
+ },
+ "scheduling-algorithm": {
+  "BFS": {
+   "from": "REVIEW-womm.md",
+   "note": "yes, that's what it stands for.",
+   "tier": "Works on my machine"
+  }
+ },
+ "search-engine": {
+  "Archie": {
+   "from": "opus",
+   "note": "the first search engine, McGill, 1990: archive minus the v. it indexed FTP listings, because there was no web to search yet.",
+   "tier": "Works on my machine"
+  },
+  "Veronica": {
+   "from": "opus (judge story)",
+   "note": "Searched Gopher menus from the University of Nevada, Reno in 1992, named after the Archie comics character to keep Archie company; Jughead followed.",
+   "tier": "Bit Flip"
+  }
+ },
+ "serialization-format": {
+  "S-expressions": {
+   "from": "opus",
+   "note": "JSON with more parentheses, fewer commas and about four decades' head start.",
+   "tier": "Works on my machine"
+  }
+ },
+ "sigint-codename": {
+  "Royal Concierge": {
+   "from": "opus (judge story)",
+   "note": "GCHQ automatically tracked diplomats' bookings at more than 350 hotels worldwide to plan surveillance of their stays, Der Spiegel reported from the Snowden files in 2013.",
+   "tier": "Bit Flip"
+  }
+ },
+ "simd-extension": {
+  "3DNow!": {
+   "from": "REVIEW-womm.md",
+   "note": "the exclamation mark is part of the name.",
+   "tier": "Works on my machine"
+  }
+ },
+ "social-network": {
+  "The WELL": {
+   "from": "opus",
+   "note": "dial-up from Sausalito, 1985, still running and still paid. you own your own words, and this pick.",
+   "tier": "Works on my machine"
+  }
+ },
+ "software-failure": {
+  "Mars Pathfinder priority inversion": {
+   "from": "opus",
+   "note": "every RTOS lecture's favourite slide. fixed from Earth by switching on priority inheritance in VxWorks.",
+   "tier": "Works on my machine"
+  }
+ },
+ "software-metric": {
+  "Weissman score": {
+   "from": "opus",
+   "note": "invented for HBO's Silicon Valley, so the only codebase it has ever measured is Pied Piper's. middle-out not included.",
+   "tier": "Works on my machine"
+  }
+ },
+ "sorting-algorithm": {
+  "sleep sort": {
+   "from": "REVIEW-womm.md",
+   "note": "sorts a million in about eleven days. correctly.",
+   "tier": "Works on my machine"
+  }
+ },
+ "spreadsheet-function": {
+  "DATEDIF": {
+   "from": "opus",
+   "note": "Excel's Lotus leftover: no autocomplete, docs warn the MD unit can be wrong, and still everyone's age calculator.",
+   "tier": "Works on my machine"
+  },
+  "DOLLARFR": {
+   "from": "opus (judge story)",
+   "note": "Turns decimal prices into the fractional quotes US stocks used until 2001 decimalization, then writes the fraction as a decimal: 1.02 means 1 and 2/16.",
+   "tier": "Bit Flip"
+  }
+ },
+ "state-management-library": {
+  "The Elm Architecture": {
+   "from": "opus",
+   "note": "a pattern, not a library; Redux credits it as inspiration, so you're one npm install away from being right.",
+   "tier": "Works on my machine"
+  }
+ },
+ "static-site-generator": {
+  "Pollen": {
+   "from": "opus (judge story)",
+   "note": "Matthew Butterick wrote Pollen in Racket to publish his online book Practical Typography, then in 2022 co-filed the class action against GitHub Copilot.",
+   "tier": "Bit Flip"
+  }
+ },
+ "storage-engine": {
+  "BLACKHOLE": {
+   "from": "REVIEW-womm.md",
+   "note": "writes are instant. reads, less so.",
+   "tier": "Works on my machine"
+  },
+  "OQGRAPH": {
+   "from": "opus (judge story)",
+   "note": "A MariaDB storage engine where a SELECT with latch='dijkstras' hands you back a shortest path as rows.",
+   "tier": "Bit Flip"
+  }
+ },
+ "stream-cipher": {
+  "Solitaire": {
+   "from": "REVIEW-womm.md",
+   "note": "Neal Stephenson approved.",
+   "tier": "Works on my machine"
+  }
+ },
+ "stream-processing-system": {
+  "Gigascope": {
+   "from": "opus (judge story)",
+   "note": "AT&T's stream database for watching its own network (SIGMOD 2003) split each query and pushed the low-level filtering onto the network interface card.",
+   "tier": "Bit Flip"
+  }
+ },
+ "supercomputer-pre-2000": {
+  "Heterogeneous Element Processor": {
+   "from": "opus (judge story)",
+   "note": "Denelcor's HEP of around 1982 is widely cited as the first commercial computer with fine-grained hardware multithreading, and Burton Smith carried its design into the Tera MTA.",
+   "tier": "Bit Flip"
+  },
+  "ILLIAC IV": {
+   "from": "opus",
+   "note": "planned with 256 processors, delivered with 64, years late and well over budget. the most supercomputer thing about it.",
+   "tier": "Works on my machine"
+  }
+ },
+ "system-on-chip": {
+  "Sony Handheld Engine": {
+   "from": "opus",
+   "note": "Inside the 2004 PlayStation Portable: one chip with two MIPS R4000-based cores, Allegrex for games and the Media Engine for video, plus the GPU and its embedded DRAM.",
+   "tier": "Bit Flip"
+  }
+ },
+ "tech-conference": {
+  "Gulaschprogrammiernacht": {
+   "from": "opus (judge story)",
+   "note": "Entropia, the Karlsruhe CCC chapter, runs it every year and serves goulash to the people programming through the night.",
+   "tier": "Bit Flip"
+  }
+ },
+ "template-engine": {
+  "WebMacro": {
+   "from": "opus (judge story)",
+   "note": "An early Java servlet template engine whose design inspired Apache Velocity, which Jakarta built as an Apache-licensed alternative to it.",
+   "tier": "Bit Flip"
+  }
+ },
+ "terminal-emulator": {
+  "st": {
+   "from": "opus",
+   "note": "configured by editing config.h and recompiling, which is the suckless way of saying no.",
+   "tier": "Works on my machine"
+  },
+  "x3270": {
+   "from": "opus (judge story)",
+   "note": "Emulates IBM's 3270, a block-mode terminal that sends the mainframe a whole screen of filled-in fields only when you press Enter, a PF key or another attention key.",
+   "tier": "Bit Flip"
+  }
+ },
+ "test-framework": {
+  "QuickCheck": {
+   "from": "opus",
+   "note": "you wrote one property and let it find the bug, then shrink it down to the most embarrassing possible counterexample.",
+   "tier": "Works on my machine"
+  }
+ },
+ "testing-technique": {
+  "X-machine testing": {
+   "from": "opus (judge story)",
+   "note": "Holcombe and Ipate proved that under its design-for-test conditions Stream X-machine testing finds every fault, so testing can show correctness, not just bugs.",
+   "tier": "Bit Flip"
+  },
+  "mutation testing": {
+   "from": "opus",
+   "note": "breaks your code on purpose to see if your tests notice. they usually don't.",
+   "tier": "Works on my machine"
+  }
+ },
+ "text-editor": {
+  "ed": {
+   "from": "REVIEW-womm.md",
+   "note": "ed is the standard text editor.",
+   "tier": "Works on my machine"
+  }
+ },
+ "texture-compression-format": {
+  "FXT1": {
+   "from": "opus (judge story)",
+   "note": "3dfx open-sourced FXT1 in 1999 to beat the patented S3TC; S3TC became DXT and won, and Nvidia bought 3dfx's assets the next year.",
+   "tier": "Bit Flip"
+  }
+ },
+ "time-series-database": {
+  "FAME": {
+   "from": "opus (judge story)",
+   "note": "One of the first commercial time-series databases, from the early 1980s, long the workhorse for economic series at central banks and statistics agencies.",
+   "tier": "Bit Flip"
+  },
+  "kdb+": {
+   "from": "opus",
+   "note": "the 'obscure' pick that holds tick data on trading floors worldwide. now read Arthur Whitney's C.",
+   "tier": "Works on my machine"
+  }
+ },
+ "timekeeping-bug": {
+  "Windows NT 49.7-day rollover": {
+   "from": "opus (judge story)",
+   "note": "A 32-bit millisecond tick count wraps after 49.7 days; Windows 95 and 98 hung when it did, unnoticed until 1999 because almost no machine stayed up that long.",
+   "tier": "Bit Flip"
+  }
+ },
+ "top-level-domain": {
+  "su": {
+   "from": "opus",
+   "note": "the Soviet Union dissolved in 1991; its TLD never got the memo and still takes registrations. nice try, comrade.",
+   "tier": "Works on my machine"
+  },
+  "tp": {
+   "from": "opus (judge story)",
+   "note": "East Timor's domain was run from Ireland during the 1999 crisis, and operator Connect Ireland blamed an attack on it on Indonesian sources; .tl replaced it.",
+   "tier": "Bit Flip"
+  }
+ },
+ "typeface": {
+  "Adobe Blank": {
+   "from": "opus (judge story)",
+   "note": "Every Unicode code point maps to an empty, zero-width glyph, so any text set in this Adobe font vanishes, exactly as designed.",
+   "tier": "Bit Flip"
+  },
+  "Papyrus": {
+   "from": "REVIEW-womm.md",
+   "note": "James Cameron sends his regards.",
+   "tier": "Works on my machine"
+  }
+ },
+ "unix-signal": {
+  "SIGSTKFLT": {
+   "from": "opus",
+   "note": "stack fault on coprocessor: defined, documented, and listed as unused in signal(7). a signal nobody sends, from a player who clearly reads man pages for fun.",
+   "tier": "Works on my machine"
+  }
+ },
+ "version-control-system": {
+  "Darcs": {
+   "from": "opus",
+   "note": "a theory of patches so elegant it once took exponential time to merge them.",
+   "tier": "Works on my machine"
+  },
+  "Vesta": {
+   "from": "opus (judge story)",
+   "note": "DEC SRC's Vesta fused version control with fully repeatable, cached builds, and was used to develop Alpha microprocessors at Compaq and Intel.",
+   "tier": "Bit Flip"
+  }
+ },
+ "video-game-console": {
+  "Barcode Battler": {
+   "from": "opus (judge story)",
+   "note": "Epoch's 1991 handheld turned real product barcodes into fighters, sending players in Japan through grocery packaging in search of strong ones.",
+   "tier": "Bit Flip"
+  },
+  "Virtual Boy": {
+   "from": "REVIEW-womm.md",
+   "note": "headache sold separately.",
+   "tier": "Works on my machine"
+  }
+ },
+ "video-game-console-1990s": {
+  "Philips CD-i": {
+   "from": "REVIEW-womm.md",
+   "note": "dinner. mah boi.",
+   "tier": "Works on my machine"
+  }
+ },
+ "web-attack": {
+  "Slowloris": {
+   "from": "opus",
+   "note": "taking down Apache by never quite finishing your sentence. RSnake, 2009.",
+   "tier": "Works on my machine"
+  }
+ },
+ "web-browser": {
+  "Erwise": {
+   "from": "opus (judge story)",
+   "note": "Written by four Helsinki University of Technology students and released in April 1992, it was the first widely available graphical web browser, a year before Mosaic.",
+   "tier": "Bit Flip"
+  },
+  "Lynx": {
+   "from": "opus",
+   "note": "no images, no JavaScript, still maintained since 1992; the browser for people who think the web peaked at text.",
+   "tier": "Works on my machine"
+  }
+ },
+ "wiki": {
+  "Susning.nu": {
+   "from": "opus (judge story)",
+   "note": "Sweden's largest early wiki, started by Lars Aronsson in 2001, shut off public editing in April 2004 because vandalism and spam had become unmanageable.",
+   "tier": "Bit Flip"
+  },
+  "WikiWikiWeb": {
+   "from": "opus (edited)",
+   "note": "Ward Cunningham, 1995, named after the Wiki Wiki shuttle at Honolulu airport. you and every wiki's About page.",
+   "tier": "Works on my machine"
+  }
+ },
+ "win32-api-function": {
+  "PulseEvent": {
+   "from": "opus",
+   "note": "Microsoft's own docs call it unreliable and say not to use it. you found the function that ships with a warning label instead of a use case.",
+   "tier": "Works on my machine"
+  }
+ },
+ "window-manager": {
+  "ratpoison": {
+   "from": "opus",
+   "note": "a window manager named for killing the mouse. presumably you typed this without touching yours.",
+   "tier": "Works on my machine"
+  }
+ },
+ "windows-version": {
+  "Longhorn": {
+   "from": "opus",
+   "note": "naming the Windows that never shipped: bold. it was reset in 2004 and came back as Vista, which is its own punchline.",
+   "tier": "Works on my machine"
+  },
+  "Windows Embedded Automotive": {
+   "from": "opus (judge story)",
+   "note": "It ran Ford SYNC and MyFord Touch, whose glitches helped drag Ford down J.D. Power's 2011 quality rankings and pushed SYNC 3 onto QNX.",
+   "tier": "Bit Flip"
+  }
+ },
+ "x86-instruction": {
+  "LOADALL": {
+   "from": "opus",
+   "note": "undocumented, it loaded the entire 286 CPU state in one go, and HIMEM.SYS used it to reach memory above 1 MB anyway.",
+   "tier": "Works on my machine"
+  },
+  "XSUSLDTRK": {
+   "from": "opus (judge story)",
+   "note": "A keyboard-smash mnemonic that suspends load-address tracking inside Intel TSX transactions, a feature Intel later disabled by microcode on many processors.",
+   "tier": "Bit Flip"
+  }
+ },
+ "xr-headset": {
+  "Virtual Boy": {
+   "from": "REVIEW-womm.md",
+   "note": "red. just red.",
+   "tier": "Works on my machine"
+  }
+ }
+}

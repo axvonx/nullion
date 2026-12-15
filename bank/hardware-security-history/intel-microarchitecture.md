@@ -9,6 +9,7 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 
 ## Works on my machine
 - Cannon Lake | CNL
+  note: Intel's 10nm debut shipped in essentially one chip, the Core i3-8121U, graphics fused off. a microarchitecture in the strictly technical sense.
 
 ## Null pointer exception
 - Alder Lake | ADL (auto)
@@ -107,6 +108,7 @@ id: intel-microarchitecture · domain: hardware-security-history · status: appr
 
 ## Bit Flip
 - Larrabee
+  note: Intel's x86-cores-as-a-GPU was cancelled as a consumer graphics card in 2009–2010, and its design was reborn as Knights Ferry and then Xeon Phi.
 
 ## Inbox
 - P54C (suggested: heisenbug)

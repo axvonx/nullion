@@ -19,6 +19,7 @@ id: testing-technique · domain: languages-tools · status: approved
 
 ## Works on my machine
 - mutation testing | mutation analysis | mutation test
+  note: breaks your code on purpose to see if your tests notice. they usually don't.
 
 ## Null pointer exception
 - sanity testing (auto)
@@ -150,6 +151,7 @@ id: testing-technique · domain: languages-tools · status: approved
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine
+  note: Holcombe and Ipate proved that under its design-for-test conditions Stream X-machine testing finds every fault, so testing can show correctness, not just bugs.
 
 ## Inbox
 - Loop coverage (suggested: race)

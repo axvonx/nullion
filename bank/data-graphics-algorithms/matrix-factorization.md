@@ -83,6 +83,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - CS decomposition | cosine-sine decomposition | CS factorization
+  note: Quantum compilers use it to break arbitrary multi-qubit unitaries into gates (Möttönen et al., 2004); its roots go back to Camille Jordan's 1875 work on angles between subspaces.
 
 ## Inbox
 - Jordan–Chevalley decomposition (suggested: heisenbug)

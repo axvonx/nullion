@@ -167,6 +167,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 
 ## Bit Flip
 - compositional pattern-producing network | CPPN
+  note: Kenneth Stanley's 2007 networks of mixed activation functions painted Picbreeder's images and, through HyperNEAT, wired the weights of other neural networks.
 
 ## Inbox
 - dbr :Neural_field (suggested: race)

@@ -11,6 +11,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 
 ## Works on my machine
 - Philips CD-i | CD-i
+  note: dinner. mah boi.
 
 ## Null pointer exception
 - Sega Saturn | Saturn (auto)

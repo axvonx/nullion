@@ -1,0 +1,11 @@
+--- opus call, 35s, exit 0, prompt 8852 chars, stdout 3878 chars
+d to develop Alpha microprocessors at Compaq and Intel."},
+{"cid": "version-control-system", "name": "Darcs", "note": "a theory of patches so elegant it once took exponential time to merge them."},
+{"cid": "elf-section", "name": ".note.GNU-stack", "note": "an empty section whose absence makes your stack executable. the linker has been warning you about it since binutils 2.39."},
+{"cid": "linux-kernel-config-option", "name": "anticipatory scheduling", "note": "CONFIG_IOSCHED_AS idled the disk after each read, betting on a nearby next one; default from Linux 2.6.0, displaced by CFQ in 2.6.18, removed in 2.6.33."},
+{"cid": "linux-kernel-config-option", "name": "Magic SysRq key", "note": "Raising Elephants Is So Utterly Boring: the REISUB chord you reach for once nothing else on the machine responds."},
+{"cid": "linux-network-interface-type", "name": "eql", "note": "Linux's 1995 serial IP EQualizer bonded several dial-up SLIP/PPP modem lines into one load-balanced link, if the ISP's terminal server, such as a Livingston PortMaster, played along."},
+{"cid": "memory-consistency-model", "name": "entry consistency", "note": "Bershad and Zekauskas's 1991 model for CMU's Midway DSM: shared data is guaranteed consistent only when you acquire the specific lock bound to it."},
+{"cid": "memory-consistency-model", "name": "Alpha memory model", "note": "the reason Linux carried smp_read_barrier_depends(): the one CPU that could reorder dependent loads. pointer chasing was never the same."}
+]
+stderr: usage: 5393 in, 3800 out

@@ -10,6 +10,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 
 ## Works on my machine
 - Macintosh SE/30
+  note: everyone's favourite compact Mac, a 68030 in a 9-inch box since 1989; you and every retro collector on eBay.
 
 ## Null pointer exception
 - Macintosh SE | Mac SE (auto)
@@ -235,6 +236,7 @@ id: apple-macintosh-model · domain: hardware-security-history · status: approv
 
 ## Bit Flip
 - Macintosh XL
+  note: A Lisa 2/10 rebadged in 1985, it ran Mac software under MacWorks emulation and needed a hardware kit to square its rectangular pixels.
 
 ## Inbox
 - Macintosh NC | Mac NC (suggested: race)

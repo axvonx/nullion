@@ -16,6 +16,7 @@ id: computer-port · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - DE-9 | DB-9 | D-Sub 9 | RS-232 port
+  note: yes, we know everyone calls it DB-9.
 
 ## Null pointer exception
 - DVI | Digital Visual Interface | dvi connector | DVI-D | DVI-I | DVI-A (auto)

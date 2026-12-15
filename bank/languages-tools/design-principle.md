@@ -14,6 +14,7 @@ id: design-principle · domain: languages-tools · status: approved
 
 ## Works on my machine
 - Worse is better
+  note: it won.
 
 ## Null pointer exception
 - Convention over configuration | Convention over code | CoC (auto)

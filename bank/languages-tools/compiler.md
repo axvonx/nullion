@@ -8,6 +8,7 @@ id: compiler · domain: languages-tools · status: approved
 
 ## Works on my machine
 - Stalin | Stalin (Scheme implementation)
+  note: it brutally optimizes.
 
 ## Null pointer exception
 - Clang | LLVM Clang | clang compiler (auto)

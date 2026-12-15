@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildAnswerSet } from '../core/answers';
+import { TIERS } from '../core/tiers';
 import { HINT_TIERS, deepAnswersNamed, safeHint } from './hint';
 import { normalize } from '../core/match';
 import HINTS_JSON_RAW from '../../bank/hints.json';
@@ -21,6 +22,15 @@ describe('answer bank files', () => {
     const terms = await loadBankTerms(BANK_QUESTIONS.map((q) => q.id));
     expect(() => buildAnswerSet('bank', 'Bank', terms, BANK_QUESTIONS)).not.toThrow();
   }, 30_000); // loads the whole bank: ~3-4 s under the full suite, over the 5 s default when the machine is busy
+
+  it('every pick of an approved category has its quip (owner, 2026-12-14: "they should all have quips")', () => {
+    // A pick without a note reveals with a generic tier line. Draft the missing ones with
+    // `python3 -I scripts/bank/fill-quips.py draft <id>`, then `apply`.
+    const bare = ALL.filter((c) => c.status === 'approved').flatMap((c) =>
+      c.entries.filter((e) => TIERS[e.tier].pick && !e.note).map((e) => `${c.id}: ${e.name} (${TIERS[e.tier].name})`),
+    );
+    expect(bare).toEqual([]);
+  });
 
   it('keeps the deep answers the user named', async () => {
     const qs = BANK_QUESTIONS.filter((q) => q.id === 'lock' || q.id === 'data-structure');

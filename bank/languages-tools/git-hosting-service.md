@@ -97,6 +97,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 
 ## Bit Flip
 - GForge
+  note: Former SourceForge developer Tim Perdue forked SourceForge's code in 2002 after VA Software stopped releasing it as open source.
 
 ## Inbox
 - Upsource (suggested: heisenbug)

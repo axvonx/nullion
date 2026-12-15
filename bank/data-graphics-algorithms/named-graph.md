@@ -14,6 +14,7 @@ id: named-graph · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - Zachary's karate club | karate club graph
+  note: first one to cite it at the conference joins the club.
 
 ## Null pointer exception
 - complete graph | K_n | clique | complete graph Kn | K5 | Complete graph K1 | K 1 | Complete graph K2 | K 2 | Complete graph K3 | K 3 | Complete graph K4 | K 4 | Complete graph K6 | K 6 | Complete graph K7 | K 7 | K8 (auto)
@@ -754,6 +755,7 @@ id: named-graph · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Krackhardt kite graph
+  note: Sociologist David Krackhardt's ten-vertex kite, where degree, betweenness and closeness centrality each crown a different most central vertex.
 
 ## Inbox
 - balanced tree (suggested: leak)

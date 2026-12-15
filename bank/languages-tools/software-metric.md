@@ -10,6 +10,7 @@ id: software-metric · domain: languages-tools · status: approved
 
 ## Works on my machine
 - Weissman score
+  note: invented for HBO's Silicon Valley, so the only codebase it has ever measured is Pied Piper's. middle-out not included.
 
 ## Null pointer exception
 - cyclomatic complexity | McCabe complexity | cyclomatic | cyclomatic number (auto)

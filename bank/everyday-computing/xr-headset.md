@@ -10,6 +10,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Virtual Boy | Nintendo Virtual Boy
+  note: red. just red.
 
 ## Null pointer exception
 - Valve Index | Index | Steam Index | Valve Index VR (auto)

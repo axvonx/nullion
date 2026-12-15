@@ -70,6 +70,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine
+  note: German for rhinoceros, Oracle's successor to Mozilla's Rhino shipped in JDK 8, was deprecated in JDK 11 and was removed in JDK 15.
 
 ## Inbox
 - Jinter (suggested: heisenbug)

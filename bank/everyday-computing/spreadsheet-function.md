@@ -38,6 +38,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - DATEDIF
+  note: Excel's Lotus leftover: no autocomplete, docs warn the MD unit can be wrong, and still everyone's age calculator.
 
 ## Null pointer exception
 - NPV (auto)
@@ -519,6 +520,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - DOLLARFR
+  note: Turns decimal prices into the fractional quotes US stocks used until 2001 decimalization, then writes the fraction as a decimal: 1.02 means 1 and 2/16.
 
 ## Inbox
 - CONVERT_ADD (suggested: heisenbug)

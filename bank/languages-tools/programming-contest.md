@@ -11,6 +11,7 @@ id: programming-contest · domain: languages-tools · status: approved
 
 ## Works on my machine
 - IOCCC | International Obfuscated C Code Contest
+  note: the winners are unreadable on purpose.
 
 ## Null pointer exception
 - Advent of Code | AoC (auto)

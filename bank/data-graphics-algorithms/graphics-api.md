@@ -9,6 +9,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - Glide | 3dfx Glide | Glide API
+  note: 3dfx's Voodoo-only API. the card's in a drawer, the wrapper's in your emulator.
 
 ## Null pointer exception
 - Metal | Apple Metal | Metal 4 | Metal API (auto)

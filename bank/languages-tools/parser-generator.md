@@ -8,6 +8,7 @@ id: parser-generator · domain: languages-tools · status: approved
 
 ## Works on my machine
 - Lemon | Lemon parser generator | Lemon parser
+  note: the parser generator that builds SQLite's SQL parser, so it really is on your machine. several times over.
 
 ## Null pointer exception
 - ANTLR | ANTLR4 | ANother Tool for Language Recognition | ANTLR v4 IntelliJ plugin | intellij-plugin-v4 (auto)
@@ -145,6 +146,7 @@ id: parser-generator · domain: languages-tools · status: approved
 
 ## Bit Flip
 - S/SL | S/SL programming language
+  note: The University of Toronto's table-driven Syntax/Semantic Language, used to build the Concurrent Euclid, PT Pascal and Turing compilers.
 
 ## Inbox
 - LPeg (suggested: race)

@@ -8,6 +8,7 @@ id: test-framework · domain: languages-tools · status: approved
 
 ## Works on my machine
 - QuickCheck | Haskell QuickCheck
+  note: you wrote one property and let it find the bug, then shrink it down to the most embarrassing possible counterexample.
 
 ## Null pointer exception
 - MSTest | Visual Studio Unit Testing (auto)

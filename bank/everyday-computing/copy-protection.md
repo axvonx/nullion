@@ -7,6 +7,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Lenslok
+  note: a plastic lens held up to your TV to unscramble a code, famously fussy about screen size. Elite players remember. nobody fondly.
 
 ## Null pointer exception
 - Advanced Access Content System | AACS (auto)
@@ -166,6 +167,7 @@ id: copy-protection · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Video Encoded Invisible Light | VEIL
+  note: The light signal hidden in the 1987 TV show Captain Power so toy guns could shoot back was later pitched as a copy-protection mark for analog video.
 
 ## Inbox
 - TraceMark (suggested: heisenbug)

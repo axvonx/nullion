@@ -386,6 +386,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Pollen
+  note: Matthew Butterick wrote Pollen in Racket to publish his online book Practical Typography, then in 2022 co-filed the class action against GitHub Copilot.
 
 ## Inbox
 - Umi | umijs (suggested: leak)

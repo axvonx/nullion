@@ -14,6 +14,7 @@ id: architectural-pattern · domain: languages-tools · status: approved
 
 ## Works on my machine
 - strangler fig pattern | Strangler pattern | Strangler fig
+  note: Fowler named it in 2004 after vines he saw in Queensland's rainforests. your legacy monolith is the tree, and it is still standing.
 
 ## Null pointer exception
 - model–view–presenter | MVP (auto)

@@ -46,6 +46,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 
 ## Bit Flip
 - Kleppmann's replicated tree
+  note: Martin Kleppmann and colleagues proved in Isabelle/HOL in 2021 that their move operation keeps concurrent moves on different replicas from turning a tree into a cycle.
 
 ## Inbox
 - Continuous Sequence (suggested: leak)

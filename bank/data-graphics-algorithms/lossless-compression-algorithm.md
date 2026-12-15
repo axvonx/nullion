@@ -7,6 +7,7 @@ id: lossless-compression-algorithm · domain: data-graphics-algorithms · status
 
 ## Works on my machine
 - PAQ | PAQ8
+  note: Matt Mahoney's context mixer: top of the ratio leaderboards, decompression measured in coffee breaks.
 
 ## Null pointer exception
 - Burrows-Wheeler transform | bwt (auto)

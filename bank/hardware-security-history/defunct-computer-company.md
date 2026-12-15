@@ -9,6 +9,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 
 ## Works on my machine
 - Symbolics | Symbolics Inc | Symbolics Lisp Machines
+  note: the Lisp machines are gone, but symbolics.com was the first .com ever registered, in 1985; your nostalgia has a domain name.
 
 ## Null pointer exception
 - 3Com | 3Com Corporation | 3Com Corp (auto)
@@ -825,6 +826,7 @@ id: defunct-computer-company · domain: hardware-security-history · status: app
 
 ## Bit Flip
 - Foonly
+  note: Its F-1, a one-off PDP-10-compatible machine built for Triple-I, rendered much of the CGI in Disney's 1982 film Tron.
 
 ## Inbox
 - Timex Sinclair (suggested: race)

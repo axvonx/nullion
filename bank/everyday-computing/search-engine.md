@@ -8,6 +8,7 @@ id: search-engine · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Archie
+  note: the first search engine, McGill, 1990: archive minus the v. it indexed FTP listings, because there was no web to search yet.
 
 ## Null pointer exception
 - Baidu | Baidu Search | Baidu.com (auto)
@@ -332,6 +333,7 @@ id: search-engine · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Veronica
+  note: Searched Gopher menus from the University of Nevada, Reno in 1992, named after the Archie comics character to keep Archie company; Jughead followed.
 
 ## Inbox
 - Galaxy (suggested: heisenbug)

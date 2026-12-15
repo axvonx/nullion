@@ -12,6 +12,7 @@ id: win32-api-function · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - PulseEvent
+  note: Microsoft's own docs call it unreliable and say not to use it. you found the function that ships with a warning label instead of a use case.
 
 ## Null pointer exception
 - WaitForSingleObject (auto)

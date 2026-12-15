@@ -11,6 +11,7 @@ id: web-browser · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Lynx | Lynx (web browser) | Lynx browser
+  note: no images, no JavaScript, still maintained since 1992; the browser for people who think the web peaked at text.
 
 ## Null pointer exception
 - Netscape Navigator | Netscape | Netscape (web browser) (auto)
@@ -242,6 +243,7 @@ id: web-browser · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Erwise
+  note: Written by four Helsinki University of Technology students and released in April 1992, it was the first widely available graphical web browser, a year before Mosaic.
 
 ## Inbox
 - LibreLynx Lite (suggested: heisenbug)

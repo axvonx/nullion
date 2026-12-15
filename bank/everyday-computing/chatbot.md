@@ -14,6 +14,7 @@ id: chatbot · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Tay | Tay (chatbot)
+  note: Microsoft pulled it within a day in 2016. you've remembered it longer than it lasted.
 
 ## Null pointer exception
 - Cleverbot (auto)
@@ -147,6 +148,7 @@ id: chatbot · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Robot Monk Xian'er
+  note: Beijing's Longquan Monastery unveiled Xian'er in 2015, a robot monk that answers questions about Buddhism in conversation.
 
 ## Inbox
 - Humane AI Pin | Ai Pin (suggested: race)

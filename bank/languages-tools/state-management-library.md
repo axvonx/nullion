@@ -7,6 +7,7 @@ id: state-management-library · domain: languages-tools · status: approved
 
 ## Works on my machine
 - The Elm Architecture | Elm Architecture
+  note: a pattern, not a library; Redux credits it as inspiration, so you're one npm install away from being right.
 
 ## Null pointer exception
 - TanStack Query | React Query | Vue Query | Tanstack (auto)

@@ -15,6 +15,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Flexplay
+  note: the DVD that went unreadable 48 hours after you opened the bag. removable storage that removed itself.
 
 ## Null pointer exception
 - DVD+RW (auto)

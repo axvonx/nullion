@@ -8,6 +8,7 @@ id: elf-section · domain: os-systems · status: approved
 
 ## Works on my machine
 - .note.GNU-stack
+  note: an empty section whose absence makes your stack executable. the linker has been warning you about it since binutils 2.39.
 
 ## Null pointer exception
 - .symtab | symbol table (auto)

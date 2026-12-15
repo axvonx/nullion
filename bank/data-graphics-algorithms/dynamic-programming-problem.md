@@ -11,6 +11,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 
 ## Works on my machine
 - egg dropping problem | egg dropping puzzle | egg drop problem | egg drop
+  note: two eggs, 100 floors, 14 drops. the interview question that taught a generation to break eggs on the job.
 
 ## Null pointer exception
 - subset sum | sum of subset | subset sum dynamic | subset sum problem (auto)

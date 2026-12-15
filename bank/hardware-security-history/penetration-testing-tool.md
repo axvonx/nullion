@@ -1918,6 +1918,7 @@ id: penetration-testing-tool · domain: hardware-security-history · status: app
 
 ## Bit Flip
 - Garak
+  note: A vulnerability scanner for large language models rather than networks, named after Elim Garak, DS9's spy-turned-tailor, and now maintained under NVIDIA.
 
 ## Inbox
 - $ hURL (suggested: heisenbug)

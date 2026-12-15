@@ -7,6 +7,7 @@ id: wiki · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - WikiWikiWeb | c2.com | Ward's Wiki | c2 wiki | the original wiki | Ward Cunningham's wiki
+  note: Ward Cunningham, 1995, named after the Wiki Wiki shuttle at Honolulu airport. you and every wiki's About page.
 
 ## Null pointer exception
 - Fandom | Wikia | Fandom wikis (auto)
@@ -216,6 +217,7 @@ id: wiki · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Susning.nu
+  note: Sweden's largest early wiki, started by Lars Aronsson in 2001, shut off public editing in April 2004 because vandalism and spam had become unmanageable.
 
 ## Inbox
 - Document360 (suggested: heisenbug)

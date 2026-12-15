@@ -8,6 +8,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - Transputer | INMOS Transputer | Transputer T2/T4/T8
+  note: INMOS bet the 1980s on parallelism and occam. the 2000s agreed, just with someone else's chips.
 
 ## Null pointer exception
 - Z80 | Zilog Z80 (auto)
@@ -604,6 +605,7 @@ id: microprocessor · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - LR35902
+  note: The Game Boy's Sharp chip is an 8080/Z80 hybrid that drops some Z80 features and adds its own opcodes, like SWAP and LDH.
 
 ## Inbox
 - AMD Élan (suggested: heisenbug)

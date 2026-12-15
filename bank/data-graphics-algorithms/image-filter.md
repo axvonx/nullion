@@ -121,6 +121,7 @@ id: image-filter · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - StackBlur
+  note: Mario Klingemann wrote this fast Gaussian approximation in 2004, then became an AI artist whose Memories of Passersby I sold at Sotheby's in 2019.
 
 ## Inbox
 - Interleaved gradient noise (suggested: heisenbug)

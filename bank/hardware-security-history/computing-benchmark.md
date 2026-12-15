@@ -8,6 +8,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - Dhrystone | Dhrystone benchmark | Dhrystone MIPS
+  note: a pun on Whetstone with no floating point, last revised in 1988 and still quoted in microcontroller datasheets; nostalgia measured in DMIPS.
 
 ## Null pointer exception
 - LINPACK | LINPACK benchmarks | linpack benchmark (auto)
@@ -353,6 +354,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - HINT | Hierarchical INTegration
+  note: John Gustafson and Quinn Snell's Ames Laboratory benchmark scores machines in QUIPS, quality improvements per second, fixing neither problem size nor run time.
 
 ## Inbox
 - Epoch Capabilities Index (suggested: race)

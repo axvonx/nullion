@@ -12,6 +12,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - LOADALL
+  note: undocumented, it loaded the entire 286 CPU state in one go, and HIMEM.SYS used it to reach memory above 1 MB anyway.
 
 ## Null pointer exception
 - AND | bitwise and (auto)
@@ -1091,6 +1092,7 @@ id: x86-instruction · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - XSUSLDTRK
+  note: A keyboard-smash mnemonic that suspends load-address tracking inside Intel TSX transactions, a feature Intel later disabled by microcode on many processors.
 
 ## Inbox
 - VPCMPEQUB (suggested: heisenbug)

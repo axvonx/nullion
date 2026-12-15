@@ -255,6 +255,7 @@ id: cms · domain: languages-tools · status: approved
 
 ## Bit Flip
 - Blosxom
+  note: Rael Dornfest's complete blog engine in one small Perl CGI script, storing each post as a plain text file in a directory, with no database.
 
 ## Inbox
 - ReadMe (suggested: heisenbug)

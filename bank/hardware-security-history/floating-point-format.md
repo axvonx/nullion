@@ -7,6 +7,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 
 ## Works on my machine
 - x87 extended | X87 | x87 80-bit extended precision | 80x87 | x87 extended precision | extended
+  note: 80 bits, an explicit integer bit, and the reason your double gives different answers at -O0 and -O2.
 
 ## Null pointer exception
 - binary32 | Single-precision floating-point format | single | single precision | IEEE 754 single | IEEE single | fp32 | IEEE 754 binary32 | float32 (auto)

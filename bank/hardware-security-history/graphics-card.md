@@ -379,6 +379,7 @@ id: graphics-card · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - PC Weasel 2000
+  note: An ISA card that poses as the PC's video adapter but never drives a monitor, turning the text screen into a serial console instead.
 
 ## Inbox
 - PowerVR Rogue (suggested: race)

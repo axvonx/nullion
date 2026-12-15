@@ -8,6 +8,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 
 ## Works on my machine
 - Larrabee | Intel Larrabee | Intel Larrabee GPU
+  note: a GPU made of x86 cores that shipped as neither. Xeon Phi got the cores; you get the trivia point.
 
 ## Null pointer exception
 - RDNA 2 (auto)
@@ -126,6 +127,7 @@ id: gpu-microarchitecture · domain: hardware-security-history · status: approv
 
 ## Bit Flip
 - Rankine
+  note: NV30's GeForce FX 5800 Ultra was so loud it was nicknamed the Dustbuster, and NVIDIA joined in with its own spoof video about the cooler.
 
 ## Inbox
 - Reality Coprocessor (suggested: heisenbug)

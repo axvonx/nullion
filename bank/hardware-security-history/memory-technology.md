@@ -14,6 +14,7 @@ id: memory-technology · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - NVRAM | non-volatile RAM
+  note: a category, not a technology, and on Intel Macs the thing you reset by holding four keys at once.
 
 ## Null pointer exception
 - persistent memory | non-volatile memory

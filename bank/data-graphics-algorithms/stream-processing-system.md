@@ -124,6 +124,7 @@ id: stream-processing-system · domain: data-graphics-algorithms · status: appr
 
 ## Bit Flip
 - Gigascope
+  note: AT&T's stream database for watching its own network (SIGMOD 2003) split each query and pushed the low-level filtering onto the network interface card.
 
 ## Inbox
 - Apache Flume (suggested: race)

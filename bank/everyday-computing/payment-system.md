@@ -15,6 +15,7 @@ id: payment-system · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - DigiCash | Ecash
+  note: David Chaum's untraceable digital cash, founded 1989, bankrupt 1998. ten years early is just another way of being wrong.
 
 ## Null pointer exception
 - Adyen | adyenplatform (auto)

@@ -103,6 +103,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Aharonov–Jones–Landau algorithm | AJL algorithm
+  note: Dorit Aharonov, Zeph Landau and Vaughan Jones himself (2006) approximate the Jones polynomial at roots of unity, a knot problem that at suitable roots is BQP-complete.
 
 ## Inbox
 - Algorithmic cooling (suggested: race)

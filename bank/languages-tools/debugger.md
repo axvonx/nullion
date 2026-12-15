@@ -7,6 +7,7 @@ id: debugger · domain: languages-tools · status: approved
 
 ## Works on my machine
 - SoftICE
+  note: the kernel debugger of choice for people whose bug was the license check.
 
 ## Null pointer exception
 - Firebug | firefox-firebug (auto)

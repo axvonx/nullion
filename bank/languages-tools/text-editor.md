@@ -13,6 +13,7 @@ id: text-editor · domain: languages-tools · status: approved
 
 ## Works on my machine
 - ed | GNU ed | Ed (text editor)
+  note: ed is the standard text editor.
 
 ## Null pointer exception
 - nano | GNU nano (auto)

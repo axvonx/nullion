@@ -41,6 +41,7 @@ id: timekeeping-bug · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Windows NT 49.7-day rollover
+  note: A 32-bit millisecond tick count wraps after 49.7 days; Windows 95 and 98 hung when it did, unnoticed until 1999 because almost no machine stayed up that long.
 
 ## Inbox
 - Boeing 787 (suggested: race)

@@ -9,6 +9,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - Pratt parsing | Pratt parser | Pratt | TDOP | Top-down operator precedence
+  note: binding powers from Vaughan Pratt, 1973, the same man who drew the Sun Microsystems logo. you read a blog post about it, didn't you.
 
 ## Null pointer exception
 - LR parser | LR parsing (auto)

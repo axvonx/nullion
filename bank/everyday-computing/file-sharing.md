@@ -9,6 +9,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Freenet | Hyphanet | Freenet project
+  note: renamed Hyphanet in 2023, so even the name went underground.
 
 ## Null pointer exception
 - Gnutella | Gnutella network | Gnutella protocol (auto)
@@ -147,6 +148,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Turtle F2F
+  note: A friend-to-friend anonymous file-sharing network designed at Vrije Universiteit Amsterdam by Bogdan Popescu, Bruno Crispo and Andrew S. Tanenbaum of MINIX fame.
 
 ## Inbox
 - Mainline DHT (suggested: race)

@@ -7,6 +7,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - bhyve | FreeBSD bhyve
+  note: the FreeBSD answer. bonus point if you said it 'beehive' out loud.
 
 ## Null pointer exception
 - Parallels Desktop | Parallels | Parallels Desktop for Mac (auto)
@@ -103,6 +104,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Denali
+  note: Whitaker, Shaw and Gribble's OSDI 2002 paper is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.
 
 ## Inbox
 - SubVirt (suggested: heisenbug)

@@ -11,6 +11,7 @@ id: unix-signal · domain: os-systems · status: approved
 
 ## Works on my machine
 - SIGSTKFLT | STKFLT
+  note: stack fault on coprocessor: defined, documented, and listed as unused in signal(7). a signal nobody sends, from a player who clearly reads man pages for fun.
 
 ## Null pointer exception
 - SIGALRM | ALRM (auto)

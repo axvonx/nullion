@@ -9,6 +9,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - Slowloris
+  note: taking down Apache by never quite finishing your sentence. RSnake, 2009.
 
 ## Null pointer exception
 - path traversal | directory traversal | dot-dot-slash (auto)

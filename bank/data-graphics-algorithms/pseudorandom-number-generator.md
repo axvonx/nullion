@@ -8,6 +8,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 
 ## Works on my machine
 - RANDU | RANDU generator
+  note: truly horrible, said Knuth.
 
 ## Null pointer exception
 - PCG | Permuted congruential generator | PCG64 (auto)

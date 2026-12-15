@@ -63,6 +63,7 @@ id: hispanic-latino-computing-pioneer · domain: hardware-security-history · st
 
 ## Bit Flip
 - Manuel Sadosky
+  note: Regarded as the father of Argentine computing, he brought Clementina, Argentina's first computer for scientific research, to the University of Buenos Aires, where it began running in 1961.
 
 ## Inbox
 - Alexander Gelbukh (suggested: race)

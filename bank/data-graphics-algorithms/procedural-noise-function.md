@@ -7,6 +7,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 
 ## Works on my machine
 - OpenSimplex | OpenSimplex noise
+  note: built to dodge Perlin's simplex-noise patent, which expired in 2022. still dodging, are we?
 
 ## Null pointer exception
 - fBm | fractal Brownian motion | fractal noise | fBm noise | fractional Brownian motion (auto)

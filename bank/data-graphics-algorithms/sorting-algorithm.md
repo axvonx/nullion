@@ -13,6 +13,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - bogosort | bogo sort | stupid sort | permutation sort | bozosort
   note: The joke shuffle-until-sorted algorithm everyone thinks they're being cheeky by naming.
 - sleep sort
+  note: sorts a million in about eleven days. correctly.
 
 ## Null pointer exception
 - heapsort | heap sort

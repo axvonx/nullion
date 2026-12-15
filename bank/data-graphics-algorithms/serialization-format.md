@@ -9,6 +9,7 @@ id: serialization-format · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - S-expressions | S-expression | sexp | Lisp s-expression | Canonical S-expressions
+  note: JSON with more parentheses, fewer commas and about four decades' head start.
 
 ## Null pointer exception
 - TSV | tab-separated values (auto)

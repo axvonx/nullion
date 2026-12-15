@@ -197,6 +197,7 @@ id: emulator · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - PearPC
+  note: Released in 2004, it booted PowerPC Mac OS X on ordinary x86 PCs, slowly, a year before Apple announced its own move to Intel.
 
 ## Inbox
 - Delta (suggested: leak)

@@ -198,6 +198,7 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - Royal Concierge
+  note: GCHQ automatically tracked diplomats' bookings at more than 350 hotels worldwide to plan surveillance of their stays, Der Spiegel reported from the Snowden files in 2013.
 
 ## Inbox
 - HUSH PUPPY (suggested: heisenbug)

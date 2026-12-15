@@ -8,6 +8,7 @@ id: routing-protocol · domain: os-systems · status: approved
 
 ## Works on my machine
 - B.A.T.M.A.N. | BATMAN | Better Approach To Mobile Adhoc Networking
+  note: Better Approach To Mobile Ad-hoc Networking. really.
 
 ## Null pointer exception
 - BGP | Border Gateway Protocol | BGP-4 (auto)

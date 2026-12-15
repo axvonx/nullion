@@ -9,6 +9,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 
 ## Works on my machine
 - rubber-hose cryptanalysis
+  note: the $5 wrench never fails.
 
 ## Null pointer exception
 - known-plaintext attack | known plaintext (auto)
@@ -150,6 +151,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 
 ## Bit Flip
 - Bar mitzvah attack
+  note: Itsik Mantin named it in 2015 because the RC4 invariance weakness it exploits, found in 2001, had just turned 13.
 
 ## Inbox
 - ROCA | ROCA vulnerability (suggested: leak)

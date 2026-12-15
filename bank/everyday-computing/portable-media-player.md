@@ -10,6 +10,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Rockbox
+  note: not a player, the firmware that made your player better than its maker did. it also runs Doom, naturally.
 
 ## Null pointer exception
 - iPod Nano | nano | Apple iPod nano (auto)
@@ -89,6 +90,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Personal Jukebox | Compaq PJB | PJB-100
+  note: Compaq's research lab built the first hard-disk MP3 player, sold from 1999 as the PJB-100, about two years before the iPod.
 
 ## Inbox
 - S1 MP3 player (suggested: heisenbug)

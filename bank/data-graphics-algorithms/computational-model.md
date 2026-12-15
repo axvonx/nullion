@@ -7,6 +7,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - Langton's ant
+  note: about 10,000 steps of chaos, then it starts building a highway. relatable.
 
 ## Null pointer exception
 - finite automaton | finite-state machine | deterministic finite automaton | finite automata | finite state automaton | FSM | DFA | deterministic finite automata (auto)
@@ -279,6 +280,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Wang B-machine
+  note: Hao Wang's 1957 machine can write marks but never erase them, and it is still Turing-complete.
 
 ## Inbox
 - CARDIAC | CARDboard Illustrative Aid to Computation (suggested: heisenbug)

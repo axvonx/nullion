@@ -12,6 +12,7 @@ id: software-failure · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Mars Pathfinder priority inversion | Mars Pathfinder
+  note: every RTOS lecture's favourite slide. fixed from Earth by switching on priority inheritance in VxWorks.
 
 ## Null pointer exception
 - Shellshock | Shellshock (software bug) | CVE-2014-6271 (auto)

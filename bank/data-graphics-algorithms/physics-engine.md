@@ -87,6 +87,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Digital Molecular Matter
+  note: Pixelux's finite-element engine made wood splinter, glass shatter and metal bend in real time for Star Wars: The Force Unleashed in 2008.
 
 ## Inbox
 - MSC Adams (suggested: race)

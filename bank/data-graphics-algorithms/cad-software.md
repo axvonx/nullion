@@ -245,6 +245,7 @@ id: cad-software · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - UNISURF
+  note: Pierre Bézier built it at Renault in the 1960s to shape car bodies; Paul de Casteljau found the same curves earlier at Citroën, but Bézier published, so they bear his name.
 
 ## Inbox
 - Delcam (suggested: heisenbug)

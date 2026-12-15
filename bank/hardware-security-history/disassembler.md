@@ -8,6 +8,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - radare2 | r2 | radare
+  note: a hex editor that grew into a framework of one-letter commands. you'll be fluent right after you stop appending ? to every one of them.
 
 ## Null pointer exception
 - javap | Java Class File Disassembler (auto)

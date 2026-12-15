@@ -13,6 +13,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Virtual Boy | Nintendo Virtual Boy
+  note: headache sold separately.
 
 ## Null pointer exception
 - Atari 2600 | VCS | Video Computer System | Atari VCS | Sears Tele-Games | 2600 (auto)
@@ -523,6 +524,7 @@ id: video-game-console · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Barcode Battler
+  note: Epoch's 1991 handheld turned real product barcodes into fighters, sending players in Japan through grocery packaging in search of strong ones.
 
 ## Inbox
 - CT510 (suggested: heisenbug)

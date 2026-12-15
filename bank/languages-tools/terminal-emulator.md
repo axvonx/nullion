@@ -8,6 +8,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 
 ## Works on my machine
 - st | suckless st | simple terminal | st-rs-git | st-rs | https://codeberg.org/ideasman42/st-rs
+  note: configured by editing config.h and recompiling, which is the suckless way of saying no.
 
 ## Null pointer exception
 - Guake | Guake terminal (auto)
@@ -142,6 +143,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 
 ## Bit Flip
 - x3270
+  note: Emulates IBM's 3270, a block-mode terminal that sends the mainframe a whole screen of filled-in fields only when you press Enter, a PF key or another attention key.
 
 ## Inbox
 - iSH (suggested: race)

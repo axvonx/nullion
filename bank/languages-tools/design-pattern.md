@@ -16,6 +16,7 @@ id: design-pattern · domain: languages-tools · status: approved
 
 ## Works on my machine
 - curiously recurring template pattern | CRTP
+  note: a class inheriting from a template of itself, named by Jim Coplien in 1995. curious, recurring, and somehow still in your codebase.
 
 ## Null pointer exception
 - bridge | Bridge pattern | Bridge design pattern (auto)

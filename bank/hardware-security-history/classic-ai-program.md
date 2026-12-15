@@ -9,6 +9,7 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 
 ## Works on my machine
 - Mark V. Shaney | Mark V Shaney
+  note: a Markov chain that posted to net.singles in the 1980s, and some readers took it for a person; your chatbot's grandfather, and also a pun.
 
 ## Null pointer exception
 - Stockfish | stockfish chess (auto)
@@ -339,6 +340,7 @@ id: classic-ai-program · domain: hardware-security-history · status: approved
 
 ## Bit Flip
 - DAYDREAMER
+  note: Erik Mueller's 1980s UCLA program was built to daydream, spinning emotion-driven fantasies about events like being turned down for a date.
 
 ## Inbox
 - POP-2 (suggested: heisenbug)

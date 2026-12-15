@@ -10,6 +10,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 
 ## Works on my machine
 - literate programming
+  note: Knuth wrote TeX this way. you once wrote a README.
 
 ## Null pointer exception
 - declarative programming | declarative (auto)
@@ -129,6 +130,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 
 ## Bit Flip
 - choreographic programming
+  note: Write one global script of who sends what to whom, and the compiler projects each participant's code; Fabrizio Montesi named it in his 2013 PhD thesis.
 
 ## Inbox
 - Petri net (suggested: race)

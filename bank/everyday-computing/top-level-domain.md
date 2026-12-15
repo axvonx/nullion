@@ -12,6 +12,7 @@ id: top-level-domain · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - su
+  note: the Soviet Union dissolved in 1991; its TLD never got the memo and still takes registrations. nice try, comrade.
 
 ## Null pointer exception
 - .ai (auto)
@@ -1305,6 +1306,7 @@ id: top-level-domain · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - tp
+  note: East Timor's domain was run from Ireland during the 1999 crisis, and operator Connect Ireland blamed an attack on it on Indonesian sources; .tl replaced it.
 
 ## Inbox
 - .about (suggested: leak)

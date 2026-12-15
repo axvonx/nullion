@@ -8,6 +8,7 @@ id: linux-errno · domain: os-systems · status: approved
 
 ## Works on my machine
 - ENOTTY
+  note: not a typewriter.
 
 ## Null pointer exception
 - E2BIG (auto)

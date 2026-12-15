@@ -14,6 +14,7 @@ id: windows-version · domain: everyday-computing · status: approved
 
 ## Works on my machine
 - Longhorn
+  note: naming the Windows that never shipped: bold. it was reset in 2004 and came back as Vista, which is its own punchline.
 
 ## Null pointer exception
 - Windows Mobile | WinMo | Windows Smartphone (auto)
@@ -129,6 +130,7 @@ id: windows-version · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Windows Embedded Automotive
+  note: It ran Ford SYNC and MyFord Touch, whose glitches helped drag Ford down J.D. Power's 2011 quality rankings and pushed SYNC 3 onto QNX.
 
 ## Inbox
 - Windows NT Server (suggested: race)

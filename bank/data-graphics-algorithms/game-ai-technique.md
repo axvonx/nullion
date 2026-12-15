@@ -10,6 +10,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - goal-oriented action planning | GOAP
+  note: STRIPS with a shotgun: Jeff Orkin's planner for the soldiers of F.E.A.R., 2005. you have also watched the GDC talk.
 
 ## Null pointer exception
 - minimax | min-max (auto)
@@ -139,6 +140,7 @@ id: game-ai-technique · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - proof-number search | PNS
+  note: Victor Allis introduced it in 1994 and used it to prove the first player wins Gomoku; Jonathan Schaeffer's 2007 proof that checkers is a draw leaned on it too.
 
 ## Inbox
 - expert system (suggested: leak)

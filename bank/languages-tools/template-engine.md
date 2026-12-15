@@ -130,6 +130,7 @@ id: template-engine · domain: languages-tools · status: approved
 
 ## Bit Flip
 - WebMacro
+  note: An early Java servlet template engine whose design inspired Apache Velocity, which Jakarta built as an Apache-licensed alternative to it.
 
 ## Inbox
 - Barber (suggested: heisenbug)

@@ -15,6 +15,7 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - Papyrus | Papyrus (typeface) | Papyrus MT | Papyrus Condensed | Papyrus Condensed 13.0d1e2
+  note: James Cameron sends his regards.
 
 ## Null pointer exception
 - Cascadia Code | Cascadia Mono | Cascadia Code NF | Cascadia Code PL | Cascadia Mono NF | Cascadia Mono PL | Cascadia (auto)
@@ -3117,6 +3118,7 @@ id: typeface · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - Adobe Blank
+  note: Every Unicode code point maps to an empty, zero-width glyph, so any text set in this Adobe font vanishes, exactly as designed.
 
 ## Inbox
 - SimSun-ExtB | SimSun-ExtB [ 6 ] (suggested: heisenbug)

@@ -7,6 +7,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 
 ## Works on my machine
 - Magic SysRq key | SysRq
+  note: Raising Elephants Is So Utterly Boring: the REISUB chord you reach for once nothing else on the machine responds.
 
 ## Null pointer exception
 - zswap | compressed swap cache | compressed swap (auto)
@@ -250,6 +251,7 @@ id: linux-kernel-config-option · domain: os-systems · status: approved
 
 ## Bit Flip
 - anticipatory scheduling
+  note: CONFIG_IOSCHED_AS idled the disk after each read, betting on a nearby next one; default from Linux 2.6.0, displaced by CFQ in 2.6.18, removed in 2.6.33.
 
 ## Inbox
 - CONFIG_KALLSYMS (suggested: npe)

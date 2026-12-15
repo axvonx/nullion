@@ -8,6 +8,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 
 ## Works on my machine
 - kdb+ | kdb
+  note: the 'obscure' pick that holds tick data on trading floors worldwide. now read Arthur Whitney's C.
 
 ## Null pointer exception
 - Graphite | Graphite (software) (auto)
@@ -90,6 +91,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 
 ## Bit Flip
 - FAME | FAME (database)
+  note: One of the first commercial time-series databases, from the early 1980s, long the workhorse for economic series at central banks and statistics agencies.
 
 ## Inbox
 - Lindorm (suggested: heisenbug)

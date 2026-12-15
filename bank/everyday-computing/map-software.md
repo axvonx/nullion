@@ -444,6 +444,7 @@ id: map-software · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - Xerox PARC Map Viewer
+  note: Steve Putz built it at Xerox PARC in 1993: one of the first interactive maps on the Web, drawing a fresh map for every request.
 
 ## Inbox
 - VMDS (suggested: heisenbug)

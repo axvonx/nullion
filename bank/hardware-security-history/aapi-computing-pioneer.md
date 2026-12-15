@@ -153,6 +153,7 @@ id: aapi-computing-pioneer · domain: hardware-security-history · status: appro
 
 ## Bit Flip
 - Nasir Ahmed | Nasir Ahmed (engineer)
+  note: He devised the discrete cosine transform behind JPEG, MPEG and MP3 after the NSF turned down his 1972 proposal as too simple; the 1974 paper with Natarajan and Rao followed.
 
 ## Inbox
 - Dennis Hong (suggested: heisenbug)

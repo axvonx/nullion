@@ -255,6 +255,7 @@ id: instant-messenger · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - BitlBee
+  note: An IRC server that dresses MSN, AIM and Jabber up as IRC, so your contacts sit as users in the &bitlbee channel.
 
 ## Inbox
 - Ferdium (suggested: heisenbug)
