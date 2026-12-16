@@ -15,3 +15,10 @@ This folder is the record, not the working copy:
 The runnable working copy, with the models, renders, reference images and textures, is `.lavish/void-achievements/`
 (gitignored). The scripts resolve their data relative to that folder, so run them from there as
 `blender/<script>`; they do not run from `art/void/`. An edit made there needs copying back here to be kept.
+
+## The assets (models, set, textures, the prototype page)
+
+The binaries are not in git. Round 11's settled cast, the abyss set, the CC0 textures it uses and the self-contained
+prototype page are attached to the GitHub release `void-art-r11` as `void-art-r11.zip`
+(https://github.com/axvonx/nullion/releases/tag/void-art-r11). A later round attaches its own zip to its own release
+rather than adding binaries here. Reference photos used while designing are not published.
