@@ -264,3 +264,8 @@ what it found to the owner, or stop on it. The probes live in `art/void/pipeline
   three environments (geode, engine, abyss) are archived; the archive page will be
   `.lavish/void-achievements/archive-character-design.html`.
 - The master study (step 3) has not been run.
+- Worlds (owner, 2026-12-16): a set piece is a world that holds several layers as islands; set pieces are picked at
+  random, and each draws a few islands from its own pool. The first, the black hole ("Below the horizon", the
+  deepest four layers), has a card, an island pool of 15, two reference boards, value thumbnails and colour keys
+  (`art/void/cards/setpiece-blackhole/`; renders by `pipeline/bh_thumbs.py`, sheets by `pipeline/bh_sheet.py`). The
+  scroll and layout blockouts are `pipeline/r12-worlds.src.html`.

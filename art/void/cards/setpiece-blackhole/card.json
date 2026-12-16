@@ -1,0 +1,50 @@
+{
+  "id": "blackhole",
+  "name": "Below the horizon",
+  "kind": "setpiece",
+  "layers": [
+    "Firmware",
+    "Ring −1",
+    "Ring −2",
+    "Ring −3"
+  ],
+  "line": "the code that runs under the operating system, falling slowly into a black hole",
+  "why_here": "Below the OS nothing is logged and nothing comes back: firmware, the hypervisor, SMM and the management engine run where the OS cannot look. The event horizon is that line made physical: past it, no logs.",
+  "premise": "Four to six islands orbit a black hole. Deeper layers ride inner, lower, faster orbits; descending means falling inward. The Landauer abyss (the cast's home) is the innermost island, the floor of computing.",
+  "rules": [
+    "Orbits: inner islands circle faster (Kepler); the one you're on drifts slowly across the disk behind it.",
+    "Time dilation: the nearer the hole, the slower things move. On the innermost islands idles, lamps and even the coral breathe in slow motion; the cast notices.",
+    "Redshift: the nearer the hole, the warmer and dimmer the light; the outer islands are lit cold blue by the disk, the inner ones ember-red.",
+    "Tides: tall things on the inner islands stretch toward the hole (spaghettification); a long call stack drawn out into a thread.",
+    "Nothing comes back: the stack frames you push fall off the island's edge and spiral into the disk as tiny lit tiles, so the disk is literally made of everyone's answers."
+  ],
+  "oddities": [
+    "A sign at the outermost island's edge: NO LOGS PAST THIS POINT.",
+    "A faint glow leaks back out of the hole (Hawking radiation): side channels. Squint and it is spelling something.",
+    "Every island keeps its own clock, and none agree; the bot is visibly upset about it.",
+    "The COW copies anything that falls past it, just in case."
+  ],
+  "light": "The accretion disk is the key light: hard, from below and behind the islands, cold blue-white on the outer orbits and redder inward. Each island adds one or two warm practical lamps. The hole itself is the darkest value on screen, always.",
+  "motion": "Slow everything: orbits, the disk's turbulence, debris tumbling inward. One fast thing per island at most (a bell, a turnstile, a flip).",
+  "palette": {
+    "sky": "#04050a",
+    "disk_cold": "#9fd8ff",
+    "disk_warm": "#ffb070",
+    "rock": "#2a2f3a",
+    "rock_inner": "#3a2622",
+    "lamp": "#ffd27a",
+    "ember": "#ff5a2a"
+  },
+  "pool": "islands/pool.json",
+  "pick_rule": "Each visit the set piece draws one island per layer from that layer's pool (two for Firmware on long days), plus at most one cross-cutting island tied to the day's best tier.",
+  "refs": "refs.json",
+  "thumb": 1,
+  "thumb_why": "The edge-on disk with the lensed halo arching over the hole is the strongest silhouette, and from a near-level game camera the islands ring the hole at the disk's height, so each one is backlit by it. Add 10's debris streams: they show that nothing comes back.",
+  "island_keys": [
+    1,
+    5,
+    8,
+    10
+  ],
+  "island_keys_why": "One per layer for the colour keys: the POST orchard (Firmware, the entry), the guest house (Ring −1), SMRAM (Ring −2) and the standby lighthouse (Ring −3)."
+}

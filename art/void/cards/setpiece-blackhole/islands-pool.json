@@ -1,0 +1,137 @@
+[
+  {
+    "id": "post-orchard", "n": 1, "layer": "Firmware", "name": "The POST orchard",
+    "stack": "Power-on self-test: before anything boots, the firmware checks the hardware and beeps a code when something's wrong.",
+    "scene": "Short trees hung with bells instead of fruit, one row per device. A coin-cell battery hangs low in the sky like a moon (the CMOS battery). In the grass lies a jumper cap on two pins marked CLEAR.",
+    "oddity": "Each time you arrive the bells ring the checks in order. One tree always rings three long beeps (bad memory), and everyone has learned to ignore it.",
+    "game": "A good first island for the set piece: arriving is the boot.",
+    "cast": "The bot counts the beeps out loud, upset at the faulty tree.",
+    "light": "A warm lamp at the end of each row; the coin-cell moon is cold and dim."
+  },
+  {
+    "id": "flash-quarry", "n": 2, "layer": "Firmware", "name": "The flash quarry",
+    "stack": "Firmware lives on an SPI flash chip; flash wears out after a fixed number of erase cycles, and a write-protect pin guards it.",
+    "scene": "Terraces cut into the island; blocks of chip-shaped stone stacked beside them, each chalk-marked with the erase cycles it has left. A single heavy post in the middle is the write-protect pin: nothing can lift it.",
+    "oddity": "Someone carved DO NOT POWER OFF into every block, including the ones still in the ground.",
+    "game": "Memory leak tier tie-in: the spoil heap grows over the visit and never shrinks.",
+    "cast": "The reaper harvests worn-out blocks with the scythe (zero cycles left).",
+    "light": "Work lamps on poles; dust in their beams."
+  },
+  {
+    "id": "option-rom-bazaar", "n": 3, "layer": "Firmware", "name": "Option ROM bazaar",
+    "stack": "Expansion cards (graphics, network, storage) carry their own option ROMs that the firmware runs at boot, in an order nobody fully controls.",
+    "scene": "A ring of market stalls, each built from an expansion card stood on its edge, gold contacts for a counter. A turnstile in the middle labelled BOOT ORDER.",
+    "oddity": "Every stall's sign claims it runs first. The queue at the turnstile is all the stalls' owners.",
+    "game": "Race condition tier: when you score one, two stalls hit the turnstile at the same moment and jam it.",
+    "cast": "NaN haggles; her yarn ends up in three stalls at once.",
+    "light": "Each stall a different coloured LED; the turnstile one hard white."
+  },
+  {
+    "id": "microcode-scriptorium", "n": 4, "layer": "Firmware", "name": "The microcode scriptorium",
+    "stack": "CPUs ship with errata; microcode updates patch them at every boot and are forgotten at power-off.",
+    "scene": "A small stone hall with lecterns; a stack of errata sheets taller than the roof, propped by a beam. Scrolls are carried out the door and dropped into a slot in a huge chip.",
+    "oddity": "The patches are written every boot and lost at every power-off, so the copying never ends; the newest monk is copying the first page again.",
+    "game": "Off-by-one tier: one scroll is always one line short.",
+    "cast": "NaN knits faster to keep up; the bot proofreads.",
+    "light": "Candle-warm windows; the chip's slot glows."
+  },
+  {
+    "id": "guest-house", "n": 5, "layer": "Ring −1", "name": "The guest house",
+    "stack": "A hypervisor runs many virtual machines, each believing it has the machine to itself; nested virtualisation puts machines inside machines.",
+    "scene": "A ring of identical cottages, each with its own little garden; through every window the same view. On one cottage's table sits a model of this very island, and on that island a smaller one.",
+    "oddity": "Every door has the same small sign: HYPERVISOR PRESENT (the CPUID bit that gives the game away). Nobody inside has read it.",
+    "game": "Endless: each heart lost could close a cottage's shutters.",
+    "cast": "The COW copies a cottage when someone writes on its door (copy-on-write).",
+    "light": "Every cottage has one identical warm window, so the island reads as a pattern of lights."
+  },
+  {
+    "id": "vm-exit-customs", "n": 6, "layer": "Ring −1", "name": "VM-exit customs",
+    "stack": "When a guest does something privileged, the CPU traps to the hypervisor (a VM exit), which inspects and emulates it before letting the guest go on.",
+    "scene": "A customs hall built across the island: booths, a striped barrier, a conveyor of parcels labelled CPUID, RDMSR, HLT. A long queue on one side, an empty road on the other.",
+    "oddity": "The most-inspected parcel is CPUID, which only asks 'what are you?'. It has been stamped thousands of times.",
+    "game": "Null pointer exception tier: a parcel addressed to nobody, bounced back and forth.",
+    "cast": "The bot works a booth, stamping on the beat.",
+    "light": "Hard white booth lamps and a red barrier light."
+  },
+  {
+    "id": "balloon-field", "n": 7, "layer": "Ring −1", "name": "The balloon field",
+    "stack": "Memory ballooning: a driver inside a guest inflates to hand memory back to the hypervisor, which gives it to someone else.",
+    "scene": "A field of tethered balloons of different sizes over little plots; some huge and straining, one gone completely flat on the ground.",
+    "oddity": "When one balloon inflates, another plot's balloon visibly sags.",
+    "game": "Memory leak tier: one balloon has no tether and drifts toward the hole.",
+    "cast": "The cow grazes under the balloons and gets lifted a little when one fills.",
+    "light": "Balloons lit from inside, warm; the field dark between them."
+  },
+  {
+    "id": "smram-vault", "n": 8, "layer": "Ring −2", "name": "SMRAM, the frozen room",
+    "stack": "System management mode: an interrupt (an SMI) stops the operating system dead while the firmware does something in hidden memory; the OS only notices the lost time.",
+    "scene": "A vault on a bare rock with a bell tower beside it. Inside, a lit room; outside, everything is still.",
+    "oddity": "When the bell rings, every other island in the set piece freezes mid-motion (orbits included) until it stops. The clocks on the other islands are all a little behind.",
+    "game": "Heisenbug tier: the vault's door is shut whenever the camera looks straight at it.",
+    "cast": "The reaper is the only one who keeps moving when the bell rings.",
+    "light": "One warm room glimpsed through a slot; the rest dead grey."
+  },
+  {
+    "id": "town-inside", "n": 9, "layer": "Ring −3", "name": "The town inside",
+    "stack": "A separate little computer inside the chipset (Intel's management engine) runs its own operating system, MINIX, on nearly every modern PC; few people know it exists.",
+    "scene": "A sealed box on the island, and when the camera comes close, a tiny complete town inside it: streets, a clock tower, its own little island-edge.",
+    "oddity": "The town's welcome sign reads POP. EVERY PC. It has its own, smaller, management engine box in the main square.",
+    "game": "Bit Flip tier: the rarest island, which only appears on days you found a Bit Flip.",
+    "cast": "NaN peers in and waves; something waves back.",
+    "light": "The town's lights through the box's seams, like a lantern."
+  },
+  {
+    "id": "standby-lighthouse", "n": 10, "layer": "Ring −3", "name": "The standby lighthouse",
+    "stack": "The management engine runs on standby power and can reach the network even when the computer is 'off'.",
+    "scene": "A lighthouse on a narrow spur, its beam sweeping out across the other islands; a plug cable runs from its base off the island's edge.",
+    "oddity": "Its beam keeps sweeping when the rest of the set piece goes dark (the day is over, the lights are 'off').",
+    "game": "The end card could show this island with only the beam moving.",
+    "cast": "The cow watches the beam pass, every time.",
+    "light": "The beam is the brightest thing on the island; everything else is lit only as it passes."
+  },
+  {
+    "id": "landauer-abyss", "n": 11, "layer": "Ring −3", "name": "The Landauer abyss",
+    "stack": "Landauer's limit: erasing one bit costs at least kT ln 2 of energy; the physical floor under all of computing.",
+    "scene": "The cast's home, as built in round 11: the ledge, the pillars, the glowing coral, the four of them.",
+    "oddity": "Already settled; here it becomes the innermost island, nearest the hole, where time runs slowest.",
+    "game": "A perfect day reaches it.",
+    "cast": "All four live here.",
+    "light": "As built."
+  },
+  {
+    "id": "fencepost-ledge", "n": 12, "layer": "any", "name": "The fencepost ledge",
+    "stack": "The off-by-one error: ten fence sections need eleven posts.",
+    "scene": "A staircase cut down the island's edge toward the next island, ending one step short, with a fence along it.",
+    "oddity": "The last step is painted on.",
+    "game": "Off-by-one tier, appears on days where that was your best.",
+    "cast": "The bot stops at the last real step and won't take the painted one.",
+    "light": "A lamp on every post but the last."
+  },
+  {
+    "id": "bitflip-reef", "n": 13, "layer": "any", "name": "The Bit Flip reef",
+    "stack": "Cosmic rays flip single bits in memory; rare, real, and the reason for ECC.",
+    "scene": "A reef of coral heads, all one colour; every so often a single head flips to the other colour with a tiny flash, struck by something from the hole.",
+    "oddity": "A sign: ECC IN USE. The coral ignores it.",
+    "game": "Bit Flip tier: on the day you find yours, one head flips gold and stays.",
+    "cast": "NaN keeps count of the flips in her knitting.",
+    "light": "The flipped heads glow; the rest are dark."
+  },
+  {
+    "id": "heisenbug-pool", "n": 14, "layer": "any", "name": "The Heisenbug pool",
+    "stack": "A Heisenbug changes or disappears when you try to observe it.",
+    "scene": "A still pool with a creature in it that is only there when the camera isn't centred on it.",
+    "oddity": "Ripples where it was.",
+    "game": "Heisenbug tier.",
+    "cast": "The reaper holds perfectly still beside it, which is the only way to see it.",
+    "light": "The pool glows faintly from below."
+  },
+  {
+    "id": "leak-spring", "n": 15, "layer": "any", "name": "The leaking spring",
+    "stack": "A memory leak: allocated and never freed.",
+    "scene": "A spring of glowing water that overflows its basin and runs off the island's edge in a thin stream, falling toward the hole and never coming back.",
+    "oddity": "The basin's level drops a little every visit, across the days.",
+    "game": "Memory leak tier.",
+    "cast": "The COW keeps copying the water back into the basin; it doesn't help.",
+    "light": "The stream glows all the way down."
+  }
+]

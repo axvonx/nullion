@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Void · worlds of layers (concept blockouts)</title>
+<style>
+@font-face { font-family: 'Silkscreen'; src: url(%%FONT_SILK%%) format('woff2'); }
+@font-face { font-family: 'VT323'; src: url(%%FONT_VT%%) format('woff2'); }
+html, body { margin: 0; background: #0b0910; font-family: 'VT323', monospace; color: #ebe6d6; }
+.stage { position: relative; height: min(72vh, 720px); min-height: 420px; user-select: none; cursor: grab; overflow: hidden; touch-action: none; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.layer { position: absolute; left: 14px; top: 10px; font-family: 'Silkscreen', monospace; font-size: 13px; color: #ebe6d6; text-shadow: 2px 2px 0 #000; }
+.layer small { display: block; font-family: 'VT323', monospace; font-size: 18px; color: #8b8598; }
+.toast { position: absolute; left: 50%; bottom: 44px; transform: translateX(-50%); font-family: 'Silkscreen', monospace; font-size: 10px; color: #14111a; background: #ffb000; border: 2px solid #000; padding: 6px 9px; opacity: 0; transition: opacity .25s; pointer-events: none; }
+.hint { position: absolute; left: 14px; bottom: 8px; font-size: 17px; color: #8b8598; text-shadow: 2px 2px 0 #000; }
+.depth { position: absolute; right: 12px; top: 40px; bottom: 40px; width: 6px; background: #1e1a29; border: 1px solid #000; }
+.depth i { position: absolute; left: -3px; width: 12px; height: 4px; background: #ffb000; border: 1px solid #000; }
+.depth b { position: absolute; left: 0; right: 0; top: 0; background: #3b3450; }
+.depth em { position: absolute; right: 12px; font-style: normal; font-family: 'Silkscreen', monospace; font-size: 8px; color: #5d566e; white-space: nowrap; transform: translateY(-50%); }
+.depth em.on { color: #ebe6d6; }
+.ctl { background: #131118; border-top: 2px solid #000; border-bottom: 2px solid #000; padding: 10px 14px 14px; font-size: 17px; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 4px 18px; align-items: start; }
+.ctl > div { min-width: 0; }
+h4 { font-family: 'Silkscreen', monospace; font-size: 10px; color: #8fb7ff; font-weight: 400; margin: 12px 0 5px; text-transform: uppercase; }
+.ctl > div > h4:first-child { margin-top: 0; }
+.opts { display: flex; flex-wrap: wrap; gap: 4px; }
+button.k { font-family: 'Silkscreen', monospace; font-size: 9px; text-transform: uppercase; color: #ebe6d6; background: #1e1a29; border: 2px solid #000; padding: 6px 7px; cursor: pointer; box-shadow: 0 2px 0 #000; }
+button.k.on { background: #ffb000; color: #14111a; }
+.why { color: #8b8598; font-size: 15px; line-height: 1.1; margin-top: 4px; }
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="layer" id="layer"></div>
+  <div class="depth" id="depth"></div>
+  <div class="toast" id="toast">deeper opens as you play</div>
+  <div class="hint">scroll or drag: move between layers you have reached · "descend" stands in for a day's answers</div>
+</div>
+<aside class="ctl" id="ctl"></aside>
+<script type="module">
+import * as THREE from 'three';
+const $ = (id) => document.getElementById(id);
+
+// ---------- the game's ten layers, grouped into worlds (the grouping is a proposal) ----------
+const LAYERS = ['Application', 'Runtime', 'Libraries', 'OS userspace', 'Kernel', 'Drivers', 'Firmware', 'Ring −1', 'Ring −2', 'Ring −3'];
+const WORLDS = [
+  { name: 'World 1 · the ocean', line: 'user space, around the black hole', layers: [0, 1, 2, 3], fog: 0x0a1424, top: 0x6f8fa8, side: 0x2a3340, centre: 'hole' },
+  { name: 'World 2 · the engine', line: 'the kernel and its drivers, around a turning drum', layers: [4, 5], fog: 0x1a0f0a, top: 0xb07a4a, side: 0x3a2a20, centre: 'gear' },
+  { name: 'World 3 · the cold', line: 'below the operating system, around a dying star', layers: [6, 7, 8, 9], fog: 0x0e0a14, top: 0x8a7fa8, side: 0x221c2c, centre: 'star' },
+];
+const worldOf = (i) => WORLDS.findIndex((w) => w.layers.includes(i));
+const S = { layout: 'orbit', worlds: 'three', free: true, cur: 0, target: 0, reached: 3, yaw: 0, paused: false, lastInput: 0 };
+
+// ---------- renderer ----------
+const stage = $('stage');
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.15;
+stage.prepend(renderer.domElement);
+const scene = new THREE.Scene(); scene.fog = new THREE.Fog(0x0a1424, 30, 140); scene.background = new THREE.Color(0x0a1424);
+const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 600);
+scene.add(new THREE.HemisphereLight(0x9fb4d8, 0x14101c, 1.1));
+const key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(-6, 10, 8); scene.add(key);
+
+const NOISE = `float h1(vec3 p){ return fract(sin(dot(p, vec3(12.9898, 78.233, 37.719))) * 43758.5453); }
+  float vn(vec3 p){ vec3 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f);
+    return mix(mix(mix(h1(i), h1(i+vec3(1,0,0)), f.x), mix(h1(i+vec3(0,1,0)), h1(i+vec3(1,1,0)), f.x), f.y),
+               mix(mix(h1(i+vec3(0,0,1)), h1(i+vec3(1,0,1)), f.x), mix(h1(i+vec3(0,1,1)), h1(i+vec3(1,1,1)), f.x), f.y), f.z); }
+  float fbm(vec3 p){ float a = 0.5, s = 0.0; for (int i = 0; i < 4; i++) { s += a * vn(p); p = p * 2.03 + 1.7; a *= 0.5; } return s; }\n`;
+const T = { value: 0 };
+
+// ---------- world centrepieces: the black hole, the engine's drum, the dying star ----------
+function blackHole(R) {
+  const g = new THREE.Group();
+  g.add(new THREE.Mesh(new THREE.SphereGeometry(R, 48, 32), new THREE.MeshBasicMaterial({ color: 0x000000 })));
+  const disk = new THREE.Mesh(new THREE.RingGeometry(R * 1.3, R * 4.2, 128, 4), new THREE.ShaderMaterial({
+    side: THREE.DoubleSide, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uT: T, uR: { value: R } },
+    vertexShader: 'varying vec2 vP; void main(){ vP = position.xy; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: `varying vec2 vP; uniform float uT, uR;\n${NOISE}
+      void main(){ float r = length(vP) / uR, th = atan(vP.y, vP.x);
+        float tw = th + uT * 0.25 * pow(r / 1.3, -1.5);   // inner lanes turn faster (Kepler)
+        float n = fbm(vec3(cos(tw) * 2.0, sin(tw) * 2.0, log(r) * 4.0));
+        float band = smoothstep(1.3, 1.6, r) * (1.0 - smoothstep(2.8, 4.2, r));
+        vec3 c = mix(vec3(0.4, 0.7, 1.0), vec3(1.0, 0.75, 0.5), smoothstep(1.6, 3.6, r)) * (0.4 + 1.4 * n) * band * (1.0 + 0.5 * cos(th - 0.4));
+        gl_FragColor = vec4(c, 1.0); }` }));
+  disk.rotation.x = -Math.PI / 2 + 0.25; g.add(disk);
+  return g;
+}
+function gearDrum(R) {
+  const g = new THREE.Group(), m = new THREE.MeshStandardMaterial({ color: 0x5a3a22, emissive: 0x3a1a06, roughness: 0.7, metalness: 0.4 });
+  g.add(new THREE.Mesh(new THREE.TorusGeometry(R, R * 0.12, 16, 96), m));
+  for (let i = 0; i < 36; i++) { const t = new THREE.Mesh(new THREE.BoxGeometry(R * 0.12, R * 0.22, R * 0.18), m); const a = i / 36 * Math.PI * 2; t.position.set(Math.cos(a) * R * 1.12, Math.sin(a) * R * 1.12, 0); t.rotation.z = a; g.add(t); }
+  const core = new THREE.Mesh(new THREE.SphereGeometry(R * 0.35, 32, 24), new THREE.MeshBasicMaterial({ color: 0xff8a3a })); g.add(core);
+  g.userData.spin = 0.05; return g;
+}
+function dyingStar(R) {
+  const g = new THREE.Group();
+  g.add(new THREE.Mesh(new THREE.SphereGeometry(R, 48, 32), new THREE.ShaderMaterial({ uniforms: { uT: T },
+    vertexShader: 'varying vec3 vP, vN; void main(){ vP = position; vN = normalMatrix * normal; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: `varying vec3 vP, vN; uniform float uT;\n${NOISE}
+      void main(){ float n = fbm(vP * 0.35 + uT * 0.03); float rim = pow(1.0 - abs(normalize(vN).z), 2.0);
+        gl_FragColor = vec4(vec3(0.55, 0.16, 0.12) * (0.35 + n) + vec3(0.9, 0.4, 0.3) * rim, 1.0); }` })));
+  return g;
+}
+
+// ---------- islands: a craggy cone under a flat top, a few props on it, rocks drifting below ----------
+const islands = [];
+function makeIsland(i) {
+  const w = WORLDS[worldOf(i)], g = new THREE.Group(), R = 3.2;
+  const top = new THREE.CylinderGeometry(R, R * 0.96, 0.5, 40, 1); const tp = top.attributes.position;
+  for (let k = 0; k < tp.count; k++) { const x = tp.getX(k), z = tp.getZ(k), a = Math.atan2(z, x), s = 1 + 0.08 * Math.sin(a * 5 + i) + 0.05 * Math.sin(a * 11); tp.setX(k, x * s); tp.setZ(k, z * s); }
+  top.computeVertexNormals();
+  g.add(new THREE.Mesh(top, new THREE.MeshStandardMaterial({ color: w.top, roughness: 0.95, flatShading: true })));
+  const und = new THREE.ConeGeometry(R, 4.5, 40, 6); und.rotateX(Math.PI); und.translate(0, -2.5, 0); const up = und.attributes.position;
+  for (let k = 0; k < up.count; k++) { const x = up.getX(k), y = up.getY(k), z = up.getZ(k), a = Math.atan2(z, x), s = 1 + 0.18 * Math.sin(a * 6 + y * 2 + i) * (-y / 4.5); up.setXYZ(k, x * s, y, z * s); }
+  und.computeVertexNormals();
+  g.add(new THREE.Mesh(und, new THREE.MeshStandardMaterial({ color: w.side, roughness: 1, flatShading: true })));
+  // props: a hint that each layer has its own scenery (pillars, a lamp)
+  let r = 97 + i * 31; const rnd = () => ((r = (r * 16807) % 2147483647) / 2147483647);
+  for (let k = 0; k < 5; k++) { const h = 0.6 + rnd() * 1.8, p = new THREE.Mesh(new THREE.BoxGeometry(0.35, h, 0.35), new THREE.MeshStandardMaterial({ color: w.side, flatShading: true })); const a = rnd() * 6.28, d = 1.2 + rnd() * 1.6; p.position.set(Math.cos(a) * d, 0.25 + h / 2, Math.sin(a) * d); g.add(p); }
+  const lamp = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 8), new THREE.MeshBasicMaterial({ color: 0xffd27a })); lamp.position.set(0, 0.6, 0.4); g.add(lamp);
+  const pl = new THREE.PointLight(0xffc070, 6, 6, 2); pl.position.copy(lamp.position); g.add(pl);
+  for (let k = 0; k < 7; k++) { const s = 0.15 + rnd() * 0.45, d = new THREE.Mesh(new THREE.IcosahedronGeometry(s, 0), new THREE.MeshStandardMaterial({ color: w.side, flatShading: true })); d.position.set((rnd() - 0.5) * 5, -3 - rnd() * 4, (rnd() - 0.5) * 5); d.userData.ph = rnd() * 6; g.add(d); }
+  scene.add(g);
+  return { i, g, ph: rnd() * 6.28 };
+}
+for (let i = 0; i < LAYERS.length; i++) islands.push(makeIsland(i));
+
+// ---------- layouts: where each island is at time t ----------
+const WORLD_Y = [0, -80, -160];
+let centres = [];
+function buildCentres() {
+  centres.forEach((c) => scene.remove(c)); centres = [];
+  const n = S.worlds === 'one' ? 1 : 3;
+  for (let w = 0; w < n; w++) {
+    const kind = S.worlds === 'one' ? 'hole' : WORLDS[w].centre;
+    const c = kind === 'hole' ? blackHole(5) : kind === 'gear' ? gearDrum(9) : dyingStar(7);
+    c.userData.world = w; scene.add(c); centres.push(c);
+  }
+}
+// in a world: island k of n. "orbit": rings around the centre, deeper = further in and lower, turning faster.
+// "staircase": a descending helix in front of the centre, which stays put as a backdrop.
+function islandPos(i, t, out) {
+  const one = S.worlds === 'one', w = one ? 0 : worldOf(i), list = one ? LAYERS.map((_, k) => k) : WORLDS[w].layers, k = list.indexOf(i), n = list.length;
+  const base = one ? 0 : WORLD_Y[w], c = centrePos(w, out.clone ? new THREE.Vector3() : out);
+  if (S.layout === 'orbit') {
+    const R = 30 - 16 * (k / Math.max(1, n - 1)), om = 0.012 * Math.pow(30 / R, 1.5), a = k * 2.1 + t * om;   // Kepler-ish: inner ones faster
+    out.set(c.x + Math.cos(a) * R, base - k * (one ? 6 : 9) + 4, c.z + Math.sin(a) * R * 0.8);
+  } else {
+    const a = k * 0.95 - 0.8;
+    out.set(Math.sin(a) * 11, base - k * (one ? 7 : 11) + 6 + Math.sin(t * 0.3 + i) * 0.25, Math.cos(a) * 5 + 6);
+  }
+  return out;
+}
+function centrePos(w, out) {   // the world's centrepiece: in the middle of the orbits, or far behind the staircase
+  const one = S.worlds === 'one', base = one ? -20 : WORLD_Y[w] - 10;
+  return S.layout === 'orbit' ? out.set(0, base, 0) : out.set(0, base + 4, -45);
+}
+
+// ---------- scrolling: free upwards to anything you've reached; downwards only to what you've reached ----------
+let toastT = 0;
+function nudge(d) {
+  S.lastInput = performance.now();
+  const lim = S.reached;
+  let t = S.free ? S.target + d : S.target + Math.sign(d);
+  if (t > lim) { toastT = 2.4; t = lim; }
+  S.target = Math.max(0, Math.min(lim, t));
+}
+let acc = 0;
+stage.addEventListener('wheel', (e) => {
+  e.preventDefault();
+  if (S.free) nudge(e.deltaY * 0.004);
+  else { acc += e.deltaY; if (Math.abs(acc) > 120) { nudge(Math.sign(acc)); acc = 0; } }
+}, { passive: false });
+let drag = null;
+stage.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, yaw: S.yaw, t: S.target }; stage.setPointerCapture(e.pointerId); });
+stage.addEventListener('pointermove', (e) => {
+  if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (Math.abs(dx) > Math.abs(dy)) S.yaw = drag.yaw + dx * 0.005;
+  else if (S.free) { S.target = drag.t; nudge(-dy / stage.clientHeight * 4); }
+});
+stage.addEventListener('pointerup', () => { drag = null; });
+
+// ---------- controls ----------
+const btn = (on, data, text) => `<button class="k${on ? ' on' : ''}" data-${data}>${text}</button>`;
+function renderCtl() {
+  $('ctl').innerHTML = `
+    <div><h4>Layout</h4><div class="opts">${btn(S.layout === 'orbit', 'layout="orbit"', 'Islands orbit the centre')}${btn(S.layout === 'staircase', 'layout="staircase"', 'A staircase in front of it')}</div>
+      <div class="why">Orbit: deeper layers ride inner, lower, faster orbits, so going down is falling inward. Staircase: the centrepiece is a still backdrop.</div></div>
+    <div><h4>Worlds</h4><div class="opts">${btn(S.worlds === 'three', 'worlds="three"', 'Three worlds')}${btn(S.worlds === 'one', 'worlds="one"', 'One world for all ten')}</div>
+      <div class="why">Three: each world has its own centrepiece and sky, and crossing between worlds is a bigger event than crossing a layer.</div></div>
+    <div><h4>Scrolling</h4><div class="opts">${btn(S.free, 'free="1"', 'Free scroll')}${btn(!S.free, 'free="0"', 'Layer by layer')}</div>
+      <h4>Progress</h4><div class="opts">${btn(false, 'descend', 'Descend one layer')}${btn(false, 'reset', 'New day')}</div>
+      <div class="why">You can always go back up to a layer you've reached; down only as far as you've played.</div></div>`;
+}
+$('ctl').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if (d.layout) { S.layout = d.layout; buildCentres(); }
+  else if (d.worlds) { S.worlds = d.worlds; buildCentres(); }
+  else if (d.free !== undefined) S.free = d.free === '1';
+  else if ('descend' in d) { S.reached = Math.min(LAYERS.length - 1, S.reached + 1); S.target = S.reached; }
+  else if ('reset' in d) { S.reached = 0; S.target = 0; }
+  renderCtl(); drawDepth();
+});
+function drawDepth() {
+  const n = LAYERS.length;
+  $('depth').innerHTML = `<b style="height:${S.reached / (n - 1) * 100}%"></b>` + LAYERS.map((l, i) => `<em class="${i <= S.reached ? 'on' : ''}" style="top:${i / (n - 1) * 100}%">${l}</em>`).join('') + '<i id="depthMark"></i>';
+}
+
+// ---------- loop ----------
+function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize);
+const clock = new THREE.Clock(); let time = 0;
+const pA = new THREE.Vector3(), pB = new THREE.Vector3(), P = new THREE.Vector3(), C = new THREE.Vector3(), fogC = new THREE.Color();
+function frame() {
+  const dt = S.paused ? 0 : Math.min(clock.getDelta(), 0.1); time += dt; T.value = time;
+  if (!S.free && performance.now() - S.lastInput > 300) S.target = Math.round(S.target);
+  S.cur += (S.target - S.cur) * (1 - Math.exp(-dt * 2.6)); if (Math.abs(S.target - S.cur) < 1e-4) S.cur = S.target;
+  for (const isl of islands) { islandPos(isl.i, time, isl.g.position); isl.g.rotation.y = time * 0.02 + isl.ph; isl.g.children.forEach((c) => { if (c.userData.ph !== undefined) c.position.y += Math.sin(time * 0.6 + c.userData.ph) * 0.002; }); }
+  centres.forEach((c) => { centrePos(c.userData.world, c.position); if (c.userData.spin) c.rotation.z += c.userData.spin * dt; if (S.layout === 'staircase') c.scale.setScalar(2.2); else c.scale.setScalar(1); });
+  // the camera: between the two nearest layers, pulled back while travelling so you see the islands as islands
+  const a = Math.floor(S.cur), b = Math.min(LAYERS.length - 1, a + 1), f = S.cur - a, e = f * f * (3 - 2 * f);
+  islandPos(a, time, pA); islandPos(b, time, pB); P.lerpVectors(pA, pB, e);
+  const crossing = S.worlds === 'three' && worldOf(a) !== worldOf(b);
+  const pull = Math.sin(Math.PI * f) * (crossing ? 2.2 : 1);
+  const w = S.worlds === 'one' ? 0 : worldOf(Math.round(S.cur)); centrePos(w, C);
+  const out = new THREE.Vector3(P.x - C.x, 0, P.z - C.z); if (S.layout === 'staircase' || out.lengthSq() < 1) out.set(0, 0, 1); out.normalize();
+  out.applyAxisAngle(new THREE.Vector3(0, 1, 0), S.yaw + (S.layout === 'orbit' ? 0.3 : 0));
+  const dist = 13 + 16 * pull;
+  camera.position.copy(P).addScaledVector(out, dist).add(new THREE.Vector3(0, 4.5 + 6 * pull, 0));
+  const lk = S.layout === 'orbit' ? 0.22 : 0;   // in orbit, aim a little towards the centre so it stays behind the island
+  camera.lookAt(P.x + (C.x - P.x) * lk, P.y + 0.3 - 2 * pull + (C.y - P.y) * lk * 0.3, P.z + (C.z - P.z) * lk);
+  // each world's fog and sky; three worlds blend at the crossing
+  const wf = S.worlds === 'one' ? 0 : Math.max(0, Math.min(2, worldOf(a) + (crossing ? e : 0)));
+  const w0 = Math.floor(wf), w1 = Math.min(2, w0 + 1); fogC.setHex(WORLDS[w0].fog).lerp(new THREE.Color(WORLDS[w1].fog), wf - w0);
+  scene.fog.color.copy(fogC); scene.background.copy(fogC);
+  const L = Math.round(S.cur), W = WORLDS[S.worlds === 'one' ? 0 : worldOf(L)];
+  $('layer').innerHTML = `${LAYERS[L]}<small>${S.worlds === 'one' ? 'one world, around the black hole' : W.name + ' · ' + W.line}</small>`;
+  const dm = $('depthMark'); if (dm) dm.style.top = `calc(${S.cur / (LAYERS.length - 1) * 100}% - 2px)`;
+  toastT = Math.max(0, toastT - dt); $('toast').style.opacity = toastT > 0 ? 1 : 0;
+  renderer.render(scene, camera);
+  if (awake()) requestAnimationFrame(frame); else sleeping = true;
+}
+let shown = true, sleeping = false;
+const awake = () => shown && document.visibilityState === 'visible';
+const wake = () => { if (sleeping && awake()) { sleeping = false; clock.getDelta(); requestAnimationFrame(frame); } };
+addEventListener('message', (e) => { if (e.data && typeof e.data.visible === 'boolean') { shown = e.data.visible; wake(); } });
+document.addEventListener('visibilitychange', wake);
+window.__r12 = { S, renderer, camera, renderCtl, drawDepth, buildCentres, ready: () => true };
+buildCentres(); resize(); renderCtl(); drawDepth(); frame();
+</script>
+</body>
+</html>
