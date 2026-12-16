@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Endless pacing simulation: player profiles x frame multiplier x heart rules -> time to the kernel and the rings.
 
-Usage: python3 -I scripts/endless-sim.py [--runs N]
+Usage: python3 -I scripts/endless-sim.py [--runs N]   (defaults: the game's settings, 2000 runs, seed 1)
 
 Owner's targets (2026-11-27): a good player reaches the kernel in about 5 minutes, the rings in about 15, and about
 10% of good runs reach the Landauer limit (since 2026-12-06: a strong player sometimes does); the scale eases off
@@ -9,6 +9,7 @@ smoothly with depth (no step).
 Model, per prompt: 3 s reading, the profile's answer time, 6 s of dive / reveal / Unwind; a timeout costs the full
 watchdog (endlessAnswerMs at that depth) and a heart. Accepted answers land on a tier from the profile's mix and push
 `tier frames x k`. Hearts: start 3, max 3; a Bit Flip restores one; every `refill` frames earned restores one.
+A run ends when the hearts run out or at the bottom (the Landauer limit).
 The profiles are guesses (no play data yet): the table is for choosing k and refill, not a measurement.
 
 Prompts (2026-12-06): drawn like the game (src/core/pool-draw.ts with ENDLESS_POOL in src/core/modes.ts, mirrored in
@@ -16,6 +17,11 @@ STRETCHES and draw() below: keep them in step) from the approved categories in b
 in bank/entry.md. A prompt is missed with MISS_BY_ENTRY[entry] x the profile's miss factor (owner, 2026-12-06: these
 per-entry rates are the stated assumption until play data exists; the old flat rate was 6% for a good player).
 `--uniform` draws the old way (every approved category alike), for comparison.
+
+Retune (owner, 2026-12-15; docs/decisions.md round 2 (12)): the deep pull (+30 to k, linear from the rings to the
+bottom; Smooth's `pull`), a heart every 300 frames, and the easier deep draw (STRETCHES from the rings down). With
+`--runs 300` the default row reads: good kernel 5.4 min, rings 14.0 min (36%), bottom 10%; strong bottom 65%;
+casual bottom 0%.
 """
 import pathlib
 import random
@@ -78,8 +84,8 @@ STRETCHES = [
     (605, "os-systems", 3, 2.5),
     (705, "os-systems", 4, 3),
     (1035, "hardware-security-history", 4, 3.5),
-    (1325, "hardware-security-history", 5, 4),
-    (2030, "hardware-security-history", 5, 4.5),
+    (1325, "hardware-security-history", 4, 3.5),
+    (2030, "hardware-security-history", 5, 4),
 ]
 UNIFORM = "--uniform" in sys.argv
 
@@ -115,7 +121,7 @@ def run(profile, k, refill: int | None, rng: random.Random):
     depth = t = 0.0
     hearts, earned_since = 3, 0.0
     t_kernel = t_rings = None
-    while hearts > 0 and t < CAP_S:
+    while hearts > 0 and t < CAP_S and depth < BOTTOM:
         cat = draw(POOL, depth, recent, rng)
         recent = (recent + [cat[0]])[-COOLDOWN:]
         if rng.random() < min(1.0, MISS_BY_ENTRY[cat[2]] * miss_factor):
@@ -154,19 +160,23 @@ def summarize(name, k, refill, n, seed=1):
 
 
 class Smooth:
-    """The shipped curve (src/core/modes.ts endlessFrames): k0 / (1 + depth / D), never below the tier's own frames."""
+    """The shipped scale (src/core/modes.ts endlessScale / ENDLESS_FRAME_CURVE): k0 / (1 + depth / D), never below the
+    tier's own frames, plus the deep pull: 0 at the rings rising linearly to `pull` at the bottom."""
 
-    def __init__(self, k0: float, d: float):
-        self.k0, self.d, self.label = k0, d, f"{k0:g}/(1+d/{d:g})"
+    def __init__(self, k0: float, d: float, pull: float = 0):
+        self.k0, self.d, self.pull = k0, d, pull
+        self.label = f"{k0:g}/(1+d/{d:g})" + (f"+{pull:g}deep" if pull else "")
 
     def __call__(self, depth: float) -> float:
-        return max(1.0, self.k0 / (1 + depth / self.d))
+        deep = self.pull * min(1.0, max(0.0, (depth - RINGS) / (BOTTOM - RINGS)))
+        return max(1.0, self.k0 / (1 + depth / self.d)) + deep
 
 
 def main():
     n = int(sys.argv[sys.argv.index("--runs") + 1]) if "--runs" in sys.argv else 2000
-    ks = [1, 15, 20] if "--all" in sys.argv else [Smooth(36, 400), Smooth(38, 400)]
-    refills = (None, 100, 150, 250) if "--all" in sys.argv else (750, 1000)
+    # Defaults: the game's ENDLESS_FRAME_CURVE and ENDLESS_HEART_REFILL_FRAMES (src/core/modes.ts): keep them in step.
+    ks = [1, 15, 20] if "--all" in sys.argv else [Smooth(38, 400, pull=30)]
+    refills = (None, 100, 150, 250) if "--all" in sys.argv else (300,)
     for k in ks:
         for refill in refills:
             for name in PROFILES:

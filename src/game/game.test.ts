@@ -351,14 +351,17 @@ describe('game loop', () => {
       timeout();
       timeout();
       expect(g.hearts).toBe(1);
+      // A Bit Flip at the top also crosses a refill line (13 x 38 frames > ENDLESS_HEART_REFILL_FRAMES): count both.
+      const refills = Math.floor(rulesFor('endless').framesFor('bitflip', g.depth) / ENDLESS_HEART_REFILL_FRAMES);
       answer('bitflip');
-      expect(g.hearts).toBe(2);
+      expect(g.hearts).toBe(Math.min(ENDLESS_HEARTS, 1 + 1 + refills));
+      expect(refills).toBe(1);
       answer('bitflip');
       answer('bitflip');
       expect(g.hearts).toBe(ENDLESS_HEARTS);
     });
 
-    it('every 750 frames earned gives a heart back', () => {
+    it('every ENDLESS_HEART_REFILL_FRAMES (300) frames earned gives a heart back', () => {
       const { g, timeout, answer } = run();
       timeout();
       expect(g.hearts).toBe(2);

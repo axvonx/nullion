@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Endless pacing: below the rings each answer pulls harder, up to about ×35 frames at the bottom (against ×5), a heart comes back every 300 frames (was 1,000), and the prompts from the rings down are a little easier (minor)
+
 ## 0.24.0-alpha — 2026-12-14
 
 - Endless keeps the same 25 s per prompt at every depth instead of tightening to 16 s near the bottom (minor)
