@@ -240,6 +240,11 @@ what it found to the owner, or stop on it. The probes live in `art/void/pipeline
 - **A glow-only part must not take light.** A white emissive material lit by the sun stays bright whatever its
   emission, so a "dim" half never reads dim: give lights a near-black base, and measure brightness off the render
   when a value difference is the point.
+- **`gltf-transform optimize` merges flat materials into palette textures** (`PaletteMaterial001`...), so a viewer
+  that recolours by material name finds none: pass `--palette false` as well as `--flatten false --join false
+  --instance false`. (Worlds round, 2026-12-16.)
+- **A lamp mesh round a point light hides it.** Glow parts must not cast shadows (`visible_shadow = False`, set by
+  role in `pipeline/worlds_kit.py`); the kernel's lamp lit nothing until they didn't.
 
 - **Cloth crumples when pinned inside or right next to a rigid part.** Start the free rows clear of the part and
   join them with a small rigid piece (a knot, a cast-on row, a cap band). (`R10_WIP_BRIEF.md`)
@@ -295,3 +300,9 @@ what it found to the owner, or stop on it. The probes live in `art/void/pipeline
   deepest four layers), has a card, an island pool of 15, two reference boards, value thumbnails and colour keys
   (`art/void/cards/setpiece-blackhole/`; renders by `pipeline/bh_thumbs.py`, sheets by `pipeline/bh_sheet.py`). The
   scroll and layout blockouts are `pipeline/r12-worlds.src.html`.
+- The three worlds are built in 3D (2026-12-16): user space (the event loop), kernel and drivers (the scheduler) and
+  the black hole, with four or five islands each, from `pipeline/world_*.py` on the shared `pipeline/worlds_kit.py`
+  (geometry tagged by role; a design language maps roles to colours and shading). `pipeline/world_run.py` renders
+  every world in every language; `pipeline/r13-worlds.src.html` is the live viewer. Six design languages, each with
+  references, takes and a palette taken from the references (`pipeline/extract_palettes.py`), are in
+  `cards/worlds/languages.json` and `palettes.json`, waiting on the owner's pick.

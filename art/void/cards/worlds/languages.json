@@ -1,0 +1,399 @@
+{
+ "photo": {
+  "name": "Photographic glow",
+  "line_desc": "The black hole as the telescope saw it: a dark world lit by its own glowing disk, plausible materials, no outlines.",
+  "refs": [
+   "bh:1",
+   "bh:2"
+  ],
+  "takes": [
+   "lopsided-ring",
+   "folded-disk",
+   "lanes"
+  ],
+  "palette_from": "env/blackhole/refs/eht-m87.jpg: sky #0b0504 (area), glow #fbbd40 and #e66d05 (accents); greys for surfaces are not extracted.",
+  "shading": "photo",
+  "samples": 24,
+  "sky": "#0b0504",
+  "roles": {
+   "rock": {
+    "color": "#2a2622"
+   },
+   "top": {
+    "color": "#4a4440"
+   },
+   "cliff": {
+    "color": "#9a938c"
+   },
+   "wood": {
+    "color": "#5a4636"
+   },
+   "metal": {
+    "color": "#8a8580",
+    "metal": 0.8,
+    "rough": 0.4
+   },
+   "dark": {
+    "color": "#100c0a"
+   },
+   "lamp": {
+    "color": "#fbbd40",
+    "emit": 6
+   },
+   "glow": {
+    "color": "#fbbd40",
+    "emit": 3
+   },
+   "glow2": {
+    "color": "#e66d05",
+    "emit": 2.2
+   },
+   "disk": {
+    "color": "#fbbd40",
+    "emit": 1.3
+   },
+   "accent": {
+    "color": "#e66d05",
+    "emit": 1.5
+   },
+   "water": {
+    "color": "#160301",
+    "rough": 0.1
+   },
+   "paper": {
+    "color": "#d8d0c4"
+   }
+  }
+ },
+ "engraving": {
+  "name": "Engraving",
+  "line_desc": "Ink on paper: outlines, three flat greys, the paper itself as the light. Piranesi's prisons and Grandville's Laputa.",
+  "refs": [
+   "bh:8",
+   "el:8"
+  ],
+  "takes": [
+   "stairs-into-dark",
+   "inverted-dome"
+  ],
+  "palette_from": "env/blackhole/refs/piranesi-carceri-xiv.jpg area colours: paper #f3f1ed, light #adaaa4, mid #797670 and #625e59, dark #4a4642, ink #363330.",
+  "shading": "toon",
+  "steps": 3,
+  "sky": "#f3f1ed",
+  "view": "Standard",
+  "line": {
+   "color": "#363330",
+   "width": 1.3
+  },
+  "roles": {
+   "rock": {
+    "color": "#625e59"
+   },
+   "top": {
+    "color": "#adaaa4"
+   },
+   "cliff": {
+    "color": "#f3f1ed"
+   },
+   "wood": {
+    "color": "#797670"
+   },
+   "metal": {
+    "color": "#625e59"
+   },
+   "dark": {
+    "color": "#363330"
+   },
+   "lamp": {
+    "color": "#f3f1ed",
+    "emit": 1.0
+   },
+   "glow": {
+    "color": "#f3f1ed",
+    "emit": 1.0
+   },
+   "glow2": {
+    "color": "#adaaa4",
+    "emit": 1.0
+   },
+   "disk": {
+    "color": "#f3f1ed",
+    "emit": 1.0
+   },
+   "accent": {
+    "color": "#363330"
+   },
+   "water": {
+    "color": "#adaaa4"
+   },
+   "paper": {
+    "color": "#f3f1ed"
+   }
+  }
+ },
+ "woodblock": {
+  "name": "Woodblock",
+  "line_desc": "Flat colour in two tones, Prussian-blue outlines, a cream sky. Hokusai's waterwheel and lantern bridge.",
+  "refs": [
+   "el:3",
+   "el:6"
+  ],
+  "takes": [
+   "pouring",
+   "lantern-bridge"
+  ],
+  "palette_from": "hokusai-onden-waterwheel.jpg and hokusai-temma-lanterns.jpg: sky #e4d1a1, greens #758979 #51696f, ochres #c2ad87 #d5ba8c, blues #436782 #31566b, Prussian #0c2c55 (accents), outline #233641, lamp #edc98a (accent).",
+  "shading": "toon",
+  "steps": 2,
+  "sky": "#e4d1a1",
+  "view": "Standard",
+  "line": {
+   "color": "#233641",
+   "width": 1.5
+  },
+  "roles": {
+   "rock": {
+    "color": "#51696f"
+   },
+   "top": {
+    "color": "#758979"
+   },
+   "cliff": {
+    "color": "#ede4da"
+   },
+   "wood": {
+    "color": "#c2ad87"
+   },
+   "metal": {
+    "color": "#4f5f63"
+   },
+   "dark": {
+    "color": "#233641"
+   },
+   "lamp": {
+    "color": "#edc98a",
+    "emit": 1.2
+   },
+   "glow": {
+    "color": "#e7c384",
+    "emit": 1.1
+   },
+   "glow2": {
+    "color": "#d5ba8c",
+    "emit": 1.0
+   },
+   "disk": {
+    "color": "#ede4da",
+    "emit": 1.0
+   },
+   "accent": {
+    "color": "#0c2c55"
+   },
+   "water": {
+    "color": "#436782"
+   },
+   "paper": {
+    "color": "#ede4da"
+   }
+  }
+ },
+ "brass": {
+  "name": "Chiaroscuro brass",
+  "line_desc": "One warm light in brown dark; brass and gilt catch it, everything else falls away. Wright's orrery lecture and Pope's grand orrery.",
+  "refs": [
+   "sc:1",
+   "sc:2"
+  ],
+  "takes": [
+   "one-lamp",
+   "vitrine"
+  ],
+  "palette_from": "wright-orrery.jpg: sky #151716, darks #1b1a1a #2c241e, brown #504232; pope-grand-orrery.jpg accents: gilt #d49f55, bronze #9d6729, wood #73481e, deep #67300c, ivory #efeee8.",
+  "shading": "photo",
+  "samples": 24,
+  "light_scale": 0.35,
+  "sky": "#151716",
+  "roles": {
+   "rock": {
+    "color": "#2c241e"
+   },
+   "top": {
+    "color": "#504232"
+   },
+   "cliff": {
+    "color": "#a88f6b"
+   },
+   "wood": {
+    "color": "#73481e"
+   },
+   "metal": {
+    "color": "#d49f55",
+    "metal": 1.0,
+    "rough": 0.3
+   },
+   "dark": {
+    "color": "#1a1412"
+   },
+   "lamp": {
+    "color": "#efeee8",
+    "emit": 8
+   },
+   "glow": {
+    "color": "#d49f55",
+    "emit": 3
+   },
+   "glow2": {
+    "color": "#9d6729",
+    "emit": 3
+   },
+   "disk": {
+    "color": "#d49f55",
+    "emit": 1.2
+   },
+   "accent": {
+    "color": "#67300c"
+   },
+   "water": {
+    "color": "#1a1412",
+    "rough": 0.15
+   },
+   "paper": {
+    "color": "#efeee8"
+   }
+  }
+ },
+ "lantern": {
+  "name": "Lantern dusk",
+  "line_desc": "Blue-green dusk with warm lanterns as the only bright things; soft, no outlines. Sargent's Carnation, Lily, Lily, Rose.",
+  "refs": [
+   "el:7"
+  ],
+  "takes": [
+   "lantern-dusk"
+  ],
+  "palette_from": "sargent-carnation-lily.jpg: dusk #1e2f34 #2c4f5a #162f36 (area), greys #9899a7 #786b76; lanterns #e5ac8f #d99a80 #b65f4c from the warm bright pixels only (a targeted sample: neither median cut finds them).",
+  "shading": "photo",
+  "samples": 24,
+  "light_scale": 0.5,
+  "light_color": "#9899a7",
+  "sky": "#1e2f34",
+  "roles": {
+   "rock": {
+    "color": "#162f36"
+   },
+   "top": {
+    "color": "#2c4f5a"
+   },
+   "cliff": {
+    "color": "#9899a7"
+   },
+   "wood": {
+    "color": "#786b76"
+   },
+   "metal": {
+    "color": "#313a45",
+    "metal": 0.5,
+    "rough": 0.5
+   },
+   "dark": {
+    "color": "#121918"
+   },
+   "lamp": {
+    "color": "#e5ac8f",
+    "emit": 9
+   },
+   "glow": {
+    "color": "#d99a80",
+    "emit": 3
+   },
+   "glow2": {
+    "color": "#b65f4c",
+    "emit": 3
+   },
+   "disk": {
+    "color": "#e5ac8f",
+    "emit": 1.2
+   },
+   "accent": {
+    "color": "#b65f4c",
+    "emit": 1
+   },
+   "water": {
+    "color": "#284956",
+    "rough": 0.15
+   },
+   "paper": {
+    "color": "#c2acb1"
+   }
+  }
+ },
+ "board": {
+  "name": "Board and silkscreen",
+  "line_desc": "The world as a circuit board: solder-mask green, gold pads, white silkscreen, the BIOS's blue for light and its red bar for the one thing selected. Flat, thin dark outlines.",
+  "refs": [
+   "isl:1",
+   "isl:2",
+   "isl:3"
+  ],
+  "takes": [
+   "die-city",
+   "silkscreen",
+   "vga-blue"
+  ],
+  "palette_from": "phoenixbios-chip.jpg: greens #486354 #3a4c42 #26322c, silkscreen #d1d2bf, gold #b7aa5c (accent); zeptobars die: pink #c17176, dark #1b1a14; award-bios-setup.png: VGA blue #0000aa, red bar #790031, yellow-white #d7d6a3.",
+  "shading": "toon",
+  "steps": 3,
+  "sky": "#1b1a14",
+  "view": "Standard",
+  "line": {
+   "color": "#1b1a14",
+   "width": 1.0
+  },
+  "roles": {
+   "rock": {
+    "color": "#26322c"
+   },
+   "top": {
+    "color": "#486354"
+   },
+   "cliff": {
+    "color": "#d1d2bf"
+   },
+   "wood": {
+    "color": "#3a4c42"
+   },
+   "metal": {
+    "color": "#b7aa5c"
+   },
+   "dark": {
+    "color": "#1b1a14"
+   },
+   "lamp": {
+    "color": "#d7d6a3",
+    "emit": 1.4
+   },
+   "glow": {
+    "color": "#0000aa",
+    "emit": 1.4
+   },
+   "glow2": {
+    "color": "#c17176",
+    "emit": 1.2
+   },
+   "disk": {
+    "color": "#2020c0",
+    "emit": 1.3
+   },
+   "accent": {
+    "color": "#790031",
+    "emit": 1.0
+   },
+   "water": {
+    "color": "#174739"
+   },
+   "paper": {
+    "color": "#d1d2bf"
+   }
+  }
+ }
+}

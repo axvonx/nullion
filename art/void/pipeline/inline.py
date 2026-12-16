@@ -54,11 +54,11 @@ R8_ORDER = ["turned", "cloak", "costume", "lantern", "planes", "appliance", "tub
 ENV_ORDER = ["geode", "engine", "abyss"]
 
 
-def r8():
+def r8(only=None, env_only=None):
     """The rigged cast (round 8) for samples/r8-cast.html: every language in r8/ with a card.json, its characters'
     meshopt-compressed GLBs (made here when stale) and reports. R8_TEST=1 adds the rig test language."""
     import json, os, subprocess
-    ids = R8_ORDER + (["rigtest"] if os.environ.get("R8_TEST") == "1" else [])
+    ids = only or (R8_ORDER + (["rigtest"] if os.environ.get("R8_TEST") == "1" else []))
     out = []
     for lid in ids:
         d = root / "r8" / lid
@@ -80,7 +80,7 @@ def r8():
         colors = sorted({x for c in chars.values() for x in c["report"]["colors"]})
         out.append({"id": lid, "card": json.loads((d / "card.json").read_text()), "chars": chars, "colors": colors})
     envs = []
-    for eid in ENV_ORDER:   # round 10's sets: only those that pass blender/check_env.py
+    for eid in (env_only or ENV_ORDER):   # round 10's sets: only those that pass blender/check_env.py
         d = root / "env" / eid
         if not (d / "card.json").exists():
             continue
@@ -108,6 +108,28 @@ for src in sorted((root / "samples").glob("*.src.html")):
     s = src.read_text()
     if "%%R8%%" in s:
         s = s.replace("%%R8%%", r8())
+    if "%%R11%%" in s:   # round 11: the settled cast (WIP blend) in the Landauer abyss
+        import json as _j
+        d = _j.loads(r8(["wip"], ["abyss"]))
+        # CC0 photo textures the viewer lays over the set (triplanar): the pillars, the vents, the islands' undersides
+        # (manifest: refs/textures/manifest.jsonl; all CC0, Poly Haven and ambientCG)
+        T = {"rock": "refs/textures/ambientcg-Rock035/Rock035_1K-JPG_Color.jpg", "darkrock": "refs/textures/polyhaven-dark_rock/dark_rock_diff_1k.jpg",
+             "cliff": "refs/textures/polyhaven-cliff_side/cliff_side_diff_1k.jpg",
+             "sand": "refs/textures/polyhaven-aerial_sand/aerial_sand_diff_1k.jpg", "sandN": "refs/textures/polyhaven-aerial_sand/aerial_sand_nor_gl_1k.jpg",
+             "ash": "refs/textures/polyhaven-moon_dusted_02/moon_dusted_02_diff_1k.jpg", "coral": "refs/textures/polyhaven-coral_fort_wall_01/coral_fort_wall_01_diff_1k.jpg"}
+        d["tex"] = {k: "data:image/jpeg;base64," + b64(v) for k, v in T.items()}
+        s = s.replace("%%R11%%", _j.dumps(d))
+    if "%%R13%%" in s:   # the worlds, built (round 13): three set pieces, six design languages
+        import json as _j
+        isl = _j.loads((root / "env/worlds/islands.json").read_text())
+        langs13 = _j.loads((root / "env/worlds/languages.json").read_text())
+        W13 = [("userspace", "User space", "#4ea1ff"), ("kernel", "Kernel and drivers", "#5fd38a"),
+               ("blackhole", "Below the OS", "#b48cff")]
+        d = {"worlds": [{"id": i, "name": n, "color": c, "islands": isl, "glb": b64(f"env/worlds/{i}/{i}.opt.glb")}
+                        for i, n, c in W13],
+             "langs": {k: {f: v[f] for f in ("name", "shading", "steps", "sky", "line", "roles", "light_scale",
+                                             "light_color") if f in v} for k, v in langs13.items()}}
+        s = s.replace("%%R13%%", _j.dumps(d))
     if "%%LANGS%%" in s:
         s = s.replace("%%LANGS%%", langs())
     for k, v in subs.items():

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Nulland Void · worlds, built</title>
+<style>
+@font-face { font-family: 'Silkscreen'; src: url(%%FONT_SILK%%) format('woff2'); }
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; font-family: system-ui, sans-serif; color: #ebe6d6; }
+#stage { position: fixed; inset: 0; }
+canvas { display: block; }
+.bar { position: fixed; left: 0; right: 0; top: 0; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; padding: 8px 10px; background: linear-gradient(#000c, #0000); z-index: 2; }
+.bar b { font-family: 'Silkscreen', monospace; font-weight: 400; font-size: 9px; letter-spacing: .06em; color: #8b8598; margin: 0 4px 0 10px; }
+.bar button { font: inherit; font-size: 13px; color: #d8d2c3; background: #16131ccc; border: 1px solid #4f4861; padding: 3px 10px; cursor: pointer; }
+.bar button[aria-pressed=true] { color: #0b0a0f; background: var(--c, #ffb000); border-color: var(--c, #ffb000); }
+.rail { position: fixed; left: 12px; top: 64px; bottom: 60px; width: 210px; display: flex; flex-direction: column; gap: 2px; z-index: 2; overflow: auto; }
+.rail div { font-size: 12px; padding: 3px 8px; border-left: 3px solid var(--c); color: #8b8598; background: #0008; cursor: pointer; }
+.rail div.reached { color: #d8d2c3; }
+.rail div.cur { background: #fff2; color: #fff; }
+.rail div.locked { opacity: .45; cursor: not-allowed; }
+.rail .w { font-family: 'Silkscreen', monospace; font-size: 9px; color: var(--c); border: 0; background: none; padding: 10px 0 2px; cursor: default; }
+.card { position: fixed; right: 14px; bottom: 14px; max-width: 360px; background: #0b0a0fdd; border: 1px solid #4f4861; padding: 10px 12px; font-size: 14px; line-height: 1.4; z-index: 2; }
+.card h3 { font-family: 'Silkscreen', monospace; font-weight: 400; font-size: 11px; margin: 0 0 4px; color: var(--c); }
+.card .l { color: #8b8598; font-size: 12px; }
+.toast { position: fixed; left: 50%; bottom: 60px; transform: translateX(-50%); font-family: 'Silkscreen', monospace; font-size: 10px; color: #14111a; background: #ffb000; border: 2px solid #000; padding: 6px 9px; opacity: 0; transition: opacity .25s; pointer-events: none; z-index: 3; }
+.hint { position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); font-size: 12px; color: #8b8598; background: #0008; padding: 3px 10px; z-index: 2; }
+.load { position: fixed; inset: 0; display: grid; place-items: center; font-family: 'Silkscreen', monospace; font-size: 11px; color: #8b8598; z-index: 4; background: #000; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div class="bar" id="bar"></div>
+<div class="rail" id="rail"></div>
+<div class="card" id="card"></div>
+<div class="toast" id="toast">deeper opens as you play</div>
+<div class="hint">scroll or ↑ ↓: move island by island · drag: look around · "Descend" stands in for a day's answers</div>
+<div class="load" id="load">loading the worlds…</div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OutlineEffect } from 'three/addons/effects/OutlineEffect.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+
+const D = %%R13%%;
+const $ = (id) => document.getElementById(id);
+const WORLDS = D.worlds;   // top to bottom: userspace, kernel, blackhole
+const LANGS = D.langs;
+
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.AgXToneMapping;
+$('stage').appendChild(renderer.domElement);
+const outline = new OutlineEffect(renderer, { defaultThickness: 0.0035, defaultColor: [0, 0, 0] });
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 4000);
+function resize() { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+
+const S = { world: 0, lang: 'photo', stop: 0, target: 0, reached: 3, t: 0, yaw: 0, pitch: 0, paused: false, overview: false };
+window.__r13 = { S, scene, camera };
+
+// ---------- load the three worlds; each sits far apart on the X axis, only the current one is shown ----------
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const B64 = (b) => Uint8Array.from(atob(b), (c) => c.charCodeAt(0)).buffer;
+const ROLE_OF = (m) => (m && m.name || '').split('.')[0];
+const STOPS = [];   // { world, island (Object3D pivot), node, data }
+const W = [];
+
+function asRole(obj) { const r = obj.material && ROLE_OF(obj.material); return r; }
+
+for (const [wi, w] of WORLDS.entries()) {
+  const gltf = await loader.parseAsync(B64(w.glb), '');
+  const root = new THREE.Group(); root.add(gltf.scene); root.visible = false; scene.add(root);
+  const meshes = [];
+  gltf.scene.traverse((o) => { if (o.isMesh) { o.userData.role = asRole(o); o.userData.vcol = !!o.geometry.attributes.color; meshes.push(o); } });
+  const info = { id: w.id, root, meshes, islands: [], lanes: [], wheel: [], lens: [], centre: gltf.scene.getObjectByName('centre') };
+  // islands: re-parent each under a pivot at the world origin so it can orbit (its belts and arms end on the axis)
+  const isl = [];
+  gltf.scene.traverse((o) => { if (/^island\d+$/.test(o.name)) isl.push(o); });   // GLTFLoader drops the dots from node names
+  isl.sort((a, b) => a.userData.orbit_r < b.userData.orbit_r ? 1 : -1);   // outer (higher layer) first
+  for (const node of isl) {
+    const pivot = new THREE.Group(); gltf.scene.add(pivot); pivot.attach(node);
+    pivot.userData.base = 0; info.islands.push({ pivot, node, d: node.userData });
+    STOPS.push({ world: wi, node, pivot, d: node.userData });
+  }
+  gltf.scene.traverse((o) => {
+    if (o.name.startsWith('lane')) info.lanes.push(o);
+    if (/^lens(halo|under|rim)$/.test(o.name)) info.lens.push(o);
+    if (o.name.startsWith('wheel')) info.wheel.push(o);
+  });
+  // optical images turn to face you: wrap each in a pivot (turning the node itself would compose after its own tilt)
+  info.lens = info.lens.map((o) => { const p = new THREE.Group(); o.parent.add(p); p.position.copy(o.position); p.attach(o); return p; });
+  if (info.id === 'blackhole' && info.lens.length !== 3) throw new Error('black hole: expected 3 lens objects, found ' + info.lens.length);
+  W.push(info);
+}
+for (const w of W) if (w.wheel.length) {   // gather the wheel's parts under a pivot at its hub (Blender (0,0,15) -> Y-up)
+  const pivot = new THREE.Group(); pivot.position.set(0, 15, 0); w.centre.add(pivot);
+  for (const o of w.wheel) pivot.attach(o);
+  w.wheelPivot = pivot;
+}
+$('load').remove();
+
+// ---------- languages: recolour by role ----------
+const toonGrad = (n) => { const t = new THREE.DataTexture(new Uint8Array(n === 2 ? [90, 255] : [70, 160, 255]), n === 2 ? 2 : 3, 1, THREE.RedFormat); t.magFilter = t.minFilter = THREE.NearestFilter; t.needsUpdate = true; return t; };
+const lights = { amb: new THREE.AmbientLight(0xffffff, 0.1), key: new THREE.DirectionalLight(0xffffff, 2), fill: new THREE.DirectionalLight(0xffffff, 0.3), lamp: new THREE.PointLight(0xffffff, 0, 0, 1.6) };
+Object.values(lights).forEach((l) => scene.add(l));
+function applyLang() {
+  const L = LANGS[S.lang], toon = L.shading === 'toon', grad = toon ? toonGrad(L.steps || 3) : null;
+  scene.background = new THREE.Color(L.sky);
+  renderer.toneMapping = toon ? THREE.NoToneMapping : THREE.AgXToneMapping;
+  for (const w of W) for (const m of w.meshes) {
+    const r = L.roles[m.userData.role] || L.roles.cliff, role = m.userData.role;
+    const col = new THREE.Color(role === 'hole' ? '#000000' : r.color);
+    let mat;
+    if (role === 'hole') mat = new THREE.MeshBasicMaterial({ color: 0x000000 });
+    else if (r.emit) {
+      mat = new THREE.MeshBasicMaterial({ color: col.clone().multiplyScalar(toon ? 1 : Math.min(r.emit, 3) * 0.6), vertexColors: m.userData.vcol });
+      if (m.name.startsWith('lensunder') || m.parent?.name?.startsWith('lensunder')) { mat.depthTest = false; m.renderOrder = 10; }
+    } else if (toon) mat = new THREE.MeshToonMaterial({ color: col, gradientMap: grad });
+    else mat = new THREE.MeshStandardMaterial({ color: col, metalness: r.metal || 0, roughness: r.rough ?? 0.8 });
+    mat.userData.outlineParameters = { visible: !!L.line && !r.emit, color: L.line ? new THREE.Color(L.line.color).toArray() : [0, 0, 0], thickness: 0.0035 };
+    m.material = mat;
+  }
+  const lc = new THREE.Color(L.light_color || '#ffffff');
+  lights.key.color = lc; lights.fill.color = lc;
+  setWorldLights();
+  drawBar();
+}
+function setWorldLights() {
+  const L = LANGS[S.lang], id = W[S.world].id, sc = L.shading === 'photo' ? (L.light_scale ?? 1) : 1;
+  const off = W[S.world].root.position;
+  lights.lamp.intensity = 0; lights.amb.intensity = L.shading === 'toon' ? 0.9 : 0.12;
+  if (id === 'blackhole') { lights.key.position.set(off.x + 10, -40, -30); lights.key.intensity = 2.2 * sc; }   // the disk lights from below
+  if (id === 'userspace') { lights.key.position.set(off.x + 30, 20, 50); lights.key.intensity = 2.4 * sc; }
+  if (id === 'kernel') { lights.key.intensity = 0.15 * sc; lights.lamp.position.set(off.x, 3.6, 0); lights.lamp.intensity = 2600; }
+  lights.key.target.position.copy(off); lights.key.target.updateMatrixWorld();
+  lights.fill.position.set(off.x - 30, 30, -40); lights.fill.intensity = 0.3 * sc;
+}
+// Blender is Z-up; glTF is Y-up: the loader already converts, so orbits are around Y.
+
+// ---------- UI ----------
+function drawBar() {
+  const L = LANGS[S.lang];
+  $('bar').innerHTML = '<b>WORLD</b>' + WORLDS.map((w, i) => `<button data-w="${i}" style="--c:${w.color}" aria-pressed="${i === S.world}">${w.name}</button>`).join('')
+    + '<b>LANGUAGE</b>' + Object.entries(LANGS).map(([id, l]) => `<button data-l="${id}" aria-pressed="${id === S.lang}">${l.name}</button>`).join('')
+    + `<b>VIEW</b><button data-o aria-pressed="${S.overview}">Overview</button><button data-p aria-pressed="${S.paused}">Pause</button><button data-d>Descend</button><button data-r>Reset</button>`;
+}
+$('bar').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.w) { const wi = +b.dataset.w; const first = STOPS.findIndex((s) => s.world === wi); if (first <= S.reached) go(first, true); else toast(); }
+  else if (b.dataset.l) { S.lang = b.dataset.l; applyLang(); }
+  else if ('o' in b.dataset) { S.overview = !S.overview; drawBar(); }
+  else if ('p' in b.dataset) { S.paused = !S.paused; drawBar(); }
+  else if ('d' in b.dataset) { S.reached = Math.min(STOPS.length - 1, S.reached + 1); go(S.reached, true); }
+  else if ('r' in b.dataset) { S.reached = 0; go(0, true); }
+  drawRail();
+});
+function drawRail() {
+  let h = '', last = -1;
+  STOPS.forEach((s, i) => {
+    const w = WORLDS[s.world];
+    if (s.world !== last) { h += `<div class="w" style="--c:${w.color}">${w.name}</div>`; last = s.world; }
+    h += `<div data-i="${i}" style="--c:${w.color}" class="${i <= S.reached ? 'reached' : 'locked'} ${i === S.stop ? 'cur' : ''}">${s.d.layer} · ${s.d.label}</div>`;
+  });
+  $('rail').innerHTML = h;
+  const s = STOPS[S.stop], w = WORLDS[s.world];
+  $('card').style.setProperty('--c', w.color);
+  $('card').innerHTML = `<h3>${s.d.label}</h3><div class="l">${s.d.layer} · ${w.name}</div><div>${w.islands[s.d.id] ?? (() => { throw new Error('no description for ' + s.d.id); })()}</div>`;
+}
+$('rail').addEventListener('click', (e) => { const d = e.target.closest('[data-i]'); if (!d) return; const i = +d.dataset.i; if (i > S.reached) toast(); else go(i, true); });
+let toastT = 0; const toast = () => { toastT = 2.2; };
+function go(i, jump) {
+  if (i > S.reached) { toast(); i = S.reached; }
+  S.stop = Math.max(0, i);
+  const wi = STOPS[S.stop].world;
+  if (wi !== S.world) { S.world = wi; W.forEach((w, k) => w.root.visible = k === wi); setWorldLights(); drawBar(); }
+  drawRail();
+}
+let acc = 0;
+addEventListener('wheel', (e) => { acc += e.deltaY; if (Math.abs(acc) > 90) { go(S.stop + Math.sign(acc)); acc = 0; } }, { passive: true });
+addEventListener('keydown', (e) => { if (e.key === 'ArrowDown') go(S.stop + 1); if (e.key === 'ArrowUp') go(S.stop - 1); });
+let drag = null;
+addEventListener('pointerdown', (e) => { if (e.target === renderer.domElement) drag = { x: e.clientX, y: e.clientY, yaw: S.yaw, pitch: S.pitch }; });
+addEventListener('pointermove', (e) => { if (!drag) return; S.yaw = drag.yaw - (e.clientX - drag.x) * 0.005; S.pitch = Math.max(-0.3, Math.min(0.8, drag.pitch + (e.clientY - drag.y) * 0.003)); });
+addEventListener('pointerup', () => drag = null);
+addEventListener('message', (e) => { if (e.data && 'visible' in e.data) S.hidden = !e.data.visible; });
+
+// ---------- motion ----------
+const tmp = new THREE.Vector3(), camPos = new THREE.Vector3(0, 30, 90), camLook = new THREE.Vector3();
+W.forEach((w, k) => w.root.position.x = 0);
+W[0].root.visible = true;
+for (const w of W) for (const it of w.islands) it.base = Math.atan2(-it.node.position.z, it.node.position.x);   // its phase as built
+const clock = new THREE.Clock();
+function frame() {
+  requestAnimationFrame(frame);
+  if (S.hidden) return;
+  const dt = Math.min(clock.getDelta(), 0.05);
+  if (!S.paused) S.t += dt;
+  const w = W[S.world], t = S.t;
+  for (const it of w.islands) it.pivot.rotation.y = t * 0.05 * (it.d.speed || 0.5);
+  w.lanes.forEach((l, i) => l.rotation.y = t * 0.12 * Math.pow(1 + i * 0.25, -1.5));   // inner lanes faster
+  if (w.wheelPivot) {   // the event loop: one tick at a time (a 24th of a turn, then a pause)
+    const tick = Math.floor(t / 1.6), f = Math.min(1, (t / 1.6 - tick) * 2.5), ease = f * f * (3 - 2 * f);
+    w.wheelPivot.rotation.z = -(tick + ease) * Math.PI * 2 / 24;
+  }
+  // camera: follow the current island from outside its orbit, the centrepiece behind it
+  const s = STOPS[S.stop];
+  s.node.getWorldPosition(tmp);
+  const R = s.d.size || 4, out = new THREE.Vector3(tmp.x, 0, tmp.z).normalize();
+  const wantPos = S.overview
+    ? new THREE.Vector3(Math.sin(S.yaw) * 90, 28 + S.pitch * 40, Math.cos(S.yaw) * 90)
+    : tmp.clone().addScaledVector(out, R * 4.6).add(new THREE.Vector3(0, R * 3.0 + S.pitch * R * 3, 0)).applyAxisAngle(new THREE.Vector3(0, 1, 0), 0);
+  if (!S.overview) { const off = wantPos.clone().sub(tmp).applyAxisAngle(new THREE.Vector3(0, 1, 0), S.yaw); wantPos.copy(tmp).add(off); }
+  const wantLook = S.overview ? new THREE.Vector3(0, 2, 0) : tmp.clone().lerp(new THREE.Vector3(0, tmp.y, 0), 0.25);
+  const k = 1 - Math.exp(-dt * 2.5);
+  camPos.lerp(wantPos, k); camLook.lerp(wantLook, k);
+  camera.position.copy(camPos); camera.lookAt(camLook);
+  for (const o of w.lens) o.rotation.y = Math.atan2(camera.position.x, camera.position.z);   // optical images face you
+  toastT = Math.max(0, toastT - dt); $('toast').style.opacity = toastT > 0 ? 1 : 0;
+  if (LANGS[S.lang].line) outline.render(scene, camera); else renderer.render(scene, camera);
+}
+applyLang(); go(0, true); frame();
+</script>
+</body>
+</html>
