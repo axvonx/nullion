@@ -25,8 +25,11 @@ TAKES = {t["id"]: t for t in json.load(open(os.path.join(K.ROOT, "env", "concept
 # ---------------------------------------------------------------- materials by value (greys; emission for light)
 def mk(name, grey, emit=0.0):
     """A grey surface, or (emit > 0) a light: near-black base so the sun can't brighten it, only its own glow."""
-    if emit:
-        return K.mat("t-" + name, (0.02, 0.02, 0.02), emit, ecol=(grey, grey, grey))
+    if emit:   # and no specular: grazing sunlight glints off a flat lane and hides its own glow
+        m = K.mat("t-" + name, (0.02, 0.02, 0.02), emit, ecol=(grey, grey, grey))
+        b = next(n for n in m.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
+        b.inputs["Specular IOR Level"].default_value = 0.0
+        return m
     return K.mat("t-" + name, (grey, grey, grey))
 
 
@@ -55,23 +58,30 @@ def arc_ring(c, R, r, keep, mat, rot=(0, 0, 0), flat=1.0):
     return o
 
 
-def lanes(c, r0, r1, n, hi=2.4, lo=0.5):
+def lanes(c, r0, r1, n, hi=1.6, lo=0.06):
     """take lanes + doppler-side: thin rings with gaps; the left half of each brighter."""
     for i in range(n):
         R = r0 + (r1 - r0) * i / (n - 1)
         w = 0.18 + 0.25 * random.Random(i).random()
         f = 1 - i / n
         arc_ring(c, R, w, lambda x, y: x <= 0, mk(f"lh{i}", 1, hi * f + 0.2), flat=0.05)
-        arc_ring(c, R, w, lambda x, y: x > 0, mk(f"ll{i}", 1, lo * f + 0.1), flat=0.05)
+        arc_ring(c, R, w, lambda x, y: x > 0, mk(f"ll{i}", 1, lo * f + 0.01), flat=0.05)
 
 
-def hole(c, R):
-    """lopsided-ring + folded-disk: the hole, an over-arc bright on the left, a thin under-arc."""
+def hole(c, R, cam):
+    """lopsided-ring + folded-disk: the hole, an over-arc bright on the left, the lensed under-arc.
+
+    The under-arc is the disk's underside seen through the hole's lensing: an optical image, so it is drawn on the
+    camera's ray in front of the near lanes (scaled to keep its apparent size), not hidden behind them."""
     K.ball(c, R, "hole")
     face = (math.pi / 2, 0, 0)   # a ring in the XZ plane, facing a camera on -Y
     arc_ring(c, R * 1.3, R * 0.09, lambda x, y: y > 0 and x < -R * 0.4, mk("halo-hi", 1, 4.0), rot=face)
     arc_ring(c, R * 1.3, R * 0.06, lambda x, y: y > 0 and x >= -R * 0.4, mk("halo-lo", 1, 0.25), rot=face)
-    arc_ring(c, R * 1.06, R * 0.025, lambda x, y: y < -R * 0.5, mk("under", 1, 0.5), rot=face)
+    near = (c[1] - cam[1]) * 0.42   # put it 58% of the way from the hole toward the camera
+    t = 1 - near / (c[1] - cam[1])
+    at = tuple(cc + (k - cc) * (1 - t) for cc, k in zip(c, cam))
+    at = tuple(cam[i] + (c[i] - cam[i]) * t for i in range(3))
+    arc_ring(at, R * 1.12 * t, R * 0.07 * t, lambda x, y: y < -R * 0.35 * t, mk("under", 1, 1.4), rot=face)
     for k, s in enumerate((1.03, 1.08, 1.14)):   # a soft rim: the edge is a gradient (rings, never over the hole)
         arc_ring(c, R * s, R * 0.025, lambda x, y: True, mk(f"rim{k}", 1, 0.06 / (k + 1)), rot=face)
 
@@ -154,13 +164,14 @@ def draft(id, title, uses, layers):
        "horseshoe-isle", "dotted-light", "the-ferry", "die-city", "stairs-into-dark"], "Firmware to Ring −3")
 def bh_takes():
     c = (0, 0, 0)
-    hole(c, 4)
+    hole(c, 4, (6, -70, 9))
     lanes(c, 6.5, 30, 16)
     isles = [((-24, -6, 0.6), 3.4, 0), ((-11, -13, 0.4), 2.8, 1), ((9, -15, 0.3), 2.4, 2), ((19, -4, 0.2), 2.0, 3)]
     for p, r, s in isles:
         horseshoe(p, r, math.atan2(-70 - p[1], 6 - p[0]), seed=s)
     for (p1, r1, _), (p2, r2, _) in zip(isles, isles[1:]):   # bond wires hang from island to island
-        chain((p1[0] + r1 * 0.9, p1[1], p1[2]), (p2[0] - r2 * 0.9, p2[1], p2[2]), 3.0, n=34, name="wire", grey=0.45)
+        chain((p1[0] + r1 * 0.9, p1[1], p1[2] + r1 * 1.3), (p2[0] - r2 * 0.9, p2[1], p2[2] + r2 * 1.3), 1.6, n=60,
+              size=0.16, name="wire", grey=0.02)   # dark against the bright lanes, hung above the disk
     ferry((-14, -34, 0.1), 2.2, 0.3)
     K.sun((math.radians(115), 0, 0), 1.4)
     K.sun((math.radians(40), 0, math.radians(30)), 0.15)
@@ -171,7 +182,7 @@ def bh_takes():
        "doppler-side"], "Firmware to Ring −3")
 def bh_ferry():
     c = (0, 40, 3)
-    hole(c, 6)
+    hole(c, 6, (-10, -32, 2.2))
     lanes((0, 40, 0), 9, 60, 18)
     horseshoe((9, 10, 0.4), 3.0, math.atan2(-40, -19), seed=4)
     horseshoe((-14, 24, 0.4), 2.4, math.atan2(-58, 4), seed=5)

@@ -87,6 +87,8 @@ def drafts(world):
                 ("takes in it", ", ".join(E(TAKE[u]["name"]) for u in l["landed"]))]
         if l["missed"]:
             rows.append(("not yet", "; ".join(f'{E(TAKE[k]["name"])}: {E(v)}' for k, v in l["missed"].items())))
+        if l.get("next"):
+            rows.append(("next", E(l["next"])))
         if l.get("before"):
             rows.append(("before", f'<img class="before" src="{must(l["before"])}" alt="">'))
         out.append(item(f'env/concepts/v2/{d["id"]}.png', E(d["title"]), rows, chip="new" if l.get("new") else "revised"))

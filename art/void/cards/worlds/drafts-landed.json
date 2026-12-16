@@ -1,31 +1,98 @@
 {
-  "_how": "Written by looking at each render against the takes it names (2026-12-16). landed = visible in the render; missed = named but not readable yet.",
-  "bh-takes": {"world": "blackhole", "before": "env/blackhole/thumbs/sp-01.png",
-    "landed": ["lanes", "lopsided-ring", "dotted-light", "horseshoe-isle", "the-ferry"],
-    "missed": {"folded-disk": "the under-arc is too thin to read at this size", "doppler-side": "both halves of each lane saturate to white; the brighter side doesn't show in grey", "die-city": "the bond wires between islands are lost against the lanes", "stairs-into-dark": "same: the hanging links don't read"},
-    "note": "Against the first pick: the disk is lanes instead of a plate, the islands are pale cliffs round a dark core with lamp-dot rims instead of cones, and the reaper's ferry gives the scale."},
-  "bh-ferry": {"world": "blackhole", "new": true,
-    "landed": ["the-ferry", "lanes", "lopsided-ring", "horseshoe-isle"],
-    "missed": {"folded-disk": "the under-arc is hidden behind the near lanes", "doppler-side": "as above"},
-    "note": "New: the camera sits on the disk, so the lanes read as still water and the hole as a far shore; you arrive by boat, as in Böcklin. A calmer, more storied alternative to the overview pick."},
-  "el-takes": {"world": "userspace", "before": "env/concepts/userspace-wheel.png",
-    "landed": ["wheel-behind", "pouring", "belts", "lantern-bridge", "inverted-dome"],
-    "missed": {"lantern-dusk": "a colour take; it waits for the colour key"},
-    "note": "Against the first sketch: the near islands now hide the wheel's lower half, a house gives its size, belts show the loop drives each island, and the queue is a lantern procession over an arched bridge."},
-  "el-tower": {"world": "userspace", "new": true,
-    "landed": ["babel-tiers", "spiral-stair", "underside-machinery"],
-    "missed": {},
-    "note": "New: the stack as Bruegel's tower. Each layer is a tier that turns on its own; the Application tier is always scaffolded; broken-off terraces orbit as islands. The pale-old / dark-new split is still weak."},
-  "sc-takes": {"world": "kernel", "before": "env/concepts/kernel-orrery.png",
-    "landed": ["one-lamp", "vitrine", "offset-dials"],
-    "missed": {},
-    "note": "Against the first sketch: the spotlight from above is gone; the only light is the lamp in the middle, half hidden by a silhouette, so islands are lit only on their inner faces. The tracks are off-centre and cross; the reaper's bell stands on one arm."},
-  "sc-clock": {"world": "kernel", "new": true,
-    "landed": ["tiers-of-dials", "open-frame", "counter-wall", "offset-dials"],
-    "missed": {},
-    "note": "New: a tall astronomical clock where each tier keeps its own time; figures parade along a gallery at the tick (processes getting scheduled); a wall of counters at the base."},
-  "sc-carceri": {"world": "kernel", "new": true,
-    "landed": ["stairs-into-dark", "patch-cords", "lamp-wall"],
-    "missed": {"endless-drawers": "too small to read from this camera"},
-    "note": "New, and odd: a world with no centrepiece. Platforms on piers, joined by stairs and looping patch cords, dark against a pale distance. Could suit Drivers on their own (the bus)."}
+ "_how": "Written by looking at each render against the takes it names (2026-12-16). landed = visible in the render; missed = named but not readable yet.",
+ "bh-takes": {
+  "world": "blackhole",
+  "before": "env/blackhole/thumbs/sp-01.png",
+  "landed": [
+   "lanes",
+   "lopsided-ring",
+   "folded-disk",
+   "doppler-side",
+   "horseshoe-isle",
+   "dotted-light",
+   "the-ferry",
+   "die-city",
+   "stairs-into-dark"
+  ],
+  "missed": {},
+  "note": "Against the first pick: the disk is lanes instead of a plate, the islands are pale cliffs round a dark core with lamp-dot rims instead of cones, and the reaper's ferry gives the scale.",
+  "next": "The bright and dim halves meet at a hard straight seam; a gradient round each lane would read more like the reference."
+ },
+ "bh-ferry": {
+  "world": "blackhole",
+  "new": true,
+  "landed": [
+   "the-ferry",
+   "lanes",
+   "lopsided-ring",
+   "horseshoe-isle",
+   "folded-disk",
+   "doppler-side"
+  ],
+  "missed": {},
+  "note": "New: the camera sits on the disk, so the lanes read as still water and the hole as a far shore; you arrive by boat, as in Böcklin. A calmer, more storied alternative to the overview pick.",
+  "next": "The bright and dim halves meet at a hard straight seam; a gradient round each lane would read more like the reference."
+ },
+ "el-takes": {
+  "world": "userspace",
+  "before": "env/concepts/userspace-wheel.png",
+  "landed": [
+   "wheel-behind",
+   "pouring",
+   "belts",
+   "lantern-bridge",
+   "inverted-dome"
+  ],
+  "missed": {
+   "lantern-dusk": "a colour take; it waits for the colour key"
+  },
+  "note": "Against the first sketch: the near islands now hide the wheel's lower half, a house gives its size, belts show the loop drives each island, and the queue is a lantern procession over an arched bridge."
+ },
+ "el-tower": {
+  "world": "userspace",
+  "new": true,
+  "landed": [
+   "babel-tiers",
+   "spiral-stair",
+   "underside-machinery"
+  ],
+  "missed": {},
+  "note": "New: the stack as Bruegel's tower. Each layer is a tier that turns on its own; the Application tier is always scaffolded; broken-off terraces orbit as islands. The pale-old / dark-new split is still weak."
+ },
+ "sc-takes": {
+  "world": "kernel",
+  "before": "env/concepts/kernel-orrery.png",
+  "landed": [
+   "one-lamp",
+   "vitrine",
+   "offset-dials"
+  ],
+  "missed": {},
+  "note": "Against the first sketch: the spotlight from above is gone; the only light is the lamp in the middle, half hidden by a silhouette, so islands are lit only on their inner faces. The tracks are off-centre and cross; the reaper's bell stands on one arm."
+ },
+ "sc-clock": {
+  "world": "kernel",
+  "new": true,
+  "landed": [
+   "tiers-of-dials",
+   "open-frame",
+   "counter-wall",
+   "offset-dials"
+  ],
+  "missed": {},
+  "note": "New: a tall astronomical clock where each tier keeps its own time; figures parade along a gallery at the tick (processes getting scheduled); a wall of counters at the base."
+ },
+ "sc-carceri": {
+  "world": "kernel",
+  "new": true,
+  "landed": [
+   "stairs-into-dark",
+   "patch-cords",
+   "lamp-wall"
+  ],
+  "missed": {
+   "endless-drawers": "too small to read from this camera"
+  },
+  "note": "New, and odd: a world with no centrepiece. Platforms on piers, joined by stairs and looping patch cords, dark against a pale distance. Could suit Drivers on their own (the bus)."
+ }
 }

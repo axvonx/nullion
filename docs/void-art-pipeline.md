@@ -27,6 +27,25 @@ not used for this work: one Blender was shared by many agents.
 
 ## The steps
 
+**References are used, not collected (owner, 2026-12-16).** Every step that starts from references (a language's
+palettes and forms, an environment, a set piece) follows these rules:
+
+- **References come first.** No thumbnail or sketch starts before its reference board exists.
+- **The designer looks.** Whoever designs opens every image and writes the takes. An agent that fetches references
+  reports what is in each image (shapes, light, values, scale), never takes.
+- **Takes are named and concrete:** `id`, `name`, `seen` (what is in the picture, where), `rule` (what carries over),
+  `apply` (which element it changes). A take from a link-only work is written from memory and says so. Example:
+  `art/void/cards/worlds/takes.json`.
+- **Drafts cite takes.** Each draft lists the takes it uses; after rendering, the designer records which landed
+  (visible in the render) and which didn't, and why (example: `art/void/cards/worlds/drafts-landed.json`). A miss is
+  either fixed or left as a named next step; the review page shows the takes and what landed beside each draft.
+- **Numbers where a photo allows:** palettes extracted from the photo, proportions measured off it, values from a
+  downsampled copy, as the turned language did with the kokeshi and matryoshka.
+- **The kit follows the take.** When a take needs a shape the sketch kit can't make, add the helper (lanes, a
+  horseshoe isle, a hanging cable) instead of dropping the take.
+
+There is no check script for this yet; add one if takes start reaching no draft.
+
 | # | Step | Decides | Gate |
 |---|---|---|---|
 | 1 | Personality card | owner veto | none in code |
@@ -136,7 +155,7 @@ Three sets were built, one per stack layer: `geode` (Bandgap), `engine` (Kernel)
 
 1. **Reference board:** `env/<id>/refs.json`, 6–10 real works, each with `title`, `artist` or `maker`, `year`,
    `url`, `license`, `take`; images in `env/<id>/refs/` only when the licence allows. Unconfirmed dates or URLs are
-   marked "(guessed)".
+   marked "(guessed)". Then the takes, by the rules above, before step 2.
 2. **Value thumbnails:** `env/<id>/thumbs.png`, 8–12 greyscale block-outs from the stage camera with the four cast
    positions and light sources marked (for example `blender/env_abyss_thumbs.py`, laid out by
    `blender/env_abyss_sheet.py`). Agent picks; `env/<id>/card.json` records `thumb` and `thumb_why`; the owner may re-pick.
@@ -214,6 +233,13 @@ what it found to the owner, or stop on it. The probes live in `art/void/pipeline
    check with `ps -p`.
 
 ## Lessons
+
+- **References gathered alongside the sketches don't reach them.** In the worlds round (2026-12-16) the boards
+  arrived after the block-outs and changed none of them; the one-line takes were the fetcher's, and the kit could
+  not draw what they asked. Rebuilt from named takes, seven drafts changed visibly (the rules under "The steps").
+- **A glow-only part must not take light.** A white emissive material lit by the sun stays bright whatever its
+  emission, so a "dim" half never reads dim: give lights a near-black base, and measure brightness off the render
+  when a value difference is the point.
 
 - **Cloth crumples when pinned inside or right next to a rigid part.** Start the free rows clear of the part and
   join them with a small rigid piece (a knot, a cast-on row, a cap band). (`R10_WIP_BRIEF.md`)
