@@ -13,13 +13,15 @@ ID = "blackhole"
 R = 5.0                                  # the hole
 CAM = ((6, -72, 13), (-2, 0, 0), 30)     # the hero shot
 CLOSE = ((-15, -41, 9), (-11.4, -24.5, 1.0), 38)   # the guest house, close
-CLIFF = {"post-orchard": 0.45, "guest-house": 0.35, "smram": 0.55, "lighthouse": 0.4, "abyss": 0.9}
+SHOTS = {"reef": ((35, -5, 8), (27.8, 11.2, 1.0), 42)}   # the Bit Flip reef, close
+CLIFF = {"bitflip-reef": 0.3, "post-orchard": 0.45, "guest-house": 0.35, "smram": 0.55, "lighthouse": 0.4, "abyss": 0.9}
 ISLANDS = [  # id, name, layer, orbit radius, height, hero phase (deg), size
     ("post-orchard", "The POST orchard", "Firmware", 34, 1.5, -165, 4.2),
     ("guest-house", "The guest house", "Ring −1", 26.5, 1.0, -115, 3.6),
     ("smram", "SMRAM, the frozen room", "Ring −2", 20.5, 0.6, -60, 3.0),
     ("lighthouse", "The standby lighthouse", "Ring −3", 15.5, 0.3, -20, 2.6),
     ("abyss", "The Landauer abyss", "the floor", 11.5, 0.0, -140, 2.4),
+    ("bitflip-reef", "The Bit Flip reef", "Bit Flip, any layer", 30, 1.2, 22, 3.4),   # owner, 2026-12-16
 ]
 
 
@@ -141,6 +143,24 @@ def isl_abyss(at, s, rot, face):   # the cast's home: pillars, glowing corals
         a, d = rnd.random() * math.tau, rnd.random() * 1.5
         W.cone(at(math.cos(a) * d, math.sin(a) * d * 0.6 + 0.3, 0.25), 0.1, 0.02, 0.5 + rnd.random() * 0.4, "glow2", v=6)
     W.text("kT ln 2", at(0, 1.4, 0.3), 0.2, "paper", rot=rot)
+
+
+def isl_bitflip_reef(at, s, rot, face):   # one colour of coral; one head flipped and lit; ECC IN USE
+    rnd = random.Random(13)
+    heads = []
+    while len(heads) < 26:
+        u, v = rnd.uniform(-2.3, 2.3), rnd.uniform(-2.0, 1.6)
+        if u * u / 5.3 + v * v / 4.0 < 1 and all((u - a) ** 2 + (v - b) ** 2 > 0.3 for a, b in heads):
+            heads.append((u, v))
+    lit = 7
+    for k, (u, v) in enumerate(heads):
+        r = 0.2 + rnd.random() * 0.18
+        W.cyl(at(u, v, 0.2), r * 0.35, 0.4, "rock", v=6)                     # stalk
+        W.ball(at(u, v, 0.45 + r * 0.5), r, "lamp" if k == lit else "cliff", seg=10)   # the head
+    u, v = heads[lit]
+    W.torus(at(u, v, 0.62), 0.42, 0.03, "glow", name="flip-flash")        # the tiny flash, round the flipped head
+    W.box(at(1.9, 1.5, 0.55), (1.3, 0.06, 0.4), "paper")
+    W.text("ECC IN USE", at(1.9, 1.54, 0.55), 0.15, "dark", rot=rot)
 
 
 def build():

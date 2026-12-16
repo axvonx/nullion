@@ -31,6 +31,7 @@ if "export" in args:
 if hasattr(mod, "hero_lensing"):
     mod.hero_lensing()
 cams = {"hero": mod.CAM, "close": getattr(mod, "CLOSE", None)}
+cams.update(getattr(mod, "SHOTS", {}))   # a world's extra close-ups, e.g. the black hole's reef
 for l in langs:
     W.apply_language(l)
     for shot, c in cams.items():

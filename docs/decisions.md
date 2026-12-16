@@ -64,7 +64,9 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     and shown in six design languages (`docs/void-art-pipeline.md`, Status). **Design languages (owner,
     2026-12-16):** woodblock and chiaroscuro brass go forward; photographic glow, engraving, lantern dusk and board
     and silkscreen stay on file (`art/void/cards/worlds/languages.json`). Each world gets its own language, drawn
-    from the ones kept; the pairing is not drafted yet.
+    from the ones kept. **The pairing (owner, 2026-12-16):** woodblock for user space, chiaroscuro brass for kernel and
+    drivers, and a deeper, redder cut of the brass below the OS (`brass-deep`). The Bit Flip reef joins the black
+    hole as a sixth island (layer: any, from the Bit Flip tier), beside the standby lighthouse.
   - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
     hot water); (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be

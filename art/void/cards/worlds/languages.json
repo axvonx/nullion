@@ -395,5 +395,70 @@
     "color": "#d1d2bf"
    }
   }
+ },
+ "brass-deep": {
+  "name": "Brass, deep cut",
+  "line_desc": "Chiaroscuro brass for below the OS: the accretion disk is the one lamp, warmer and dimmer than the kernel's (the deeper, the redder the light), the sky nearer black.",
+  "refs": [
+   "sc:1",
+   "sc:2"
+  ],
+  "takes": [
+   "one-lamp",
+   "vitrine"
+  ],
+  "palette_from": "wright-orrery.jpg: sky #151716, darks #1b1a1a #2c241e, brown #504232; pope-grand-orrery.jpg accents: gilt #d49f55, bronze #9d6729, wood #73481e, deep #67300c, ivory #efeee8. Deep cut: the disk from gilt #d49f55 toward bronze #b5793a; sky #0c0b0a.",
+  "shading": "photo",
+  "samples": 24,
+  "light_scale": 0.22,
+  "sky": "#0c0b0a",
+  "roles": {
+   "rock": {
+    "color": "#2c241e"
+   },
+   "top": {
+    "color": "#504232"
+   },
+   "cliff": {
+    "color": "#a88f6b"
+   },
+   "wood": {
+    "color": "#73481e"
+   },
+   "metal": {
+    "color": "#d49f55",
+    "metal": 1.0,
+    "rough": 0.3
+   },
+   "dark": {
+    "color": "#1a1412"
+   },
+   "lamp": {
+    "color": "#efeee8",
+    "emit": 8
+   },
+   "glow": {
+    "color": "#d49f55",
+    "emit": 3
+   },
+   "glow2": {
+    "color": "#d49f55",
+    "emit": 2.4
+   },
+   "disk": {
+    "color": "#b5793a",
+    "emit": 1.0
+   },
+   "accent": {
+    "color": "#67300c"
+   },
+   "water": {
+    "color": "#1a1412",
+    "rough": 0.15
+   },
+   "paper": {
+    "color": "#efeee8"
+   }
+  }
  }
 }

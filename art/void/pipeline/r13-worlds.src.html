@@ -57,7 +57,8 @@ const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 4000);
 function resize() { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
 addEventListener('resize', resize); resize();
 
-const S = { world: 0, lang: 'photo', stop: 0, target: 0, reached: 3, t: 0, yaw: 0, pitch: 0, paused: false, overview: false };
+const PAIR = { userspace: 'woodblock', kernel: 'brass', blackhole: 'brass-deep' };   // owner, 2026-12-16
+const S = { paired: true, world: 0, lang: 'woodblock', stop: 0, target: 0, reached: 3, t: 0, yaw: 0, pitch: 0, paused: false, overview: false };
 window.__r13 = { S, scene, camera };
 
 // ---------- load the three worlds; each sits far apart on the X axis, only the current one is shown ----------
@@ -131,7 +132,7 @@ function setWorldLights() {
   const L = LANGS[S.lang], id = W[S.world].id, sc = L.shading === 'photo' ? (L.light_scale ?? 1) : 1;
   const off = W[S.world].root.position;
   lights.lamp.intensity = 0; lights.amb.intensity = L.shading === 'toon' ? 0.9 : 0.12;
-  if (id === 'blackhole') { lights.key.position.set(off.x + 10, -40, -30); lights.key.intensity = 2.2 * sc; }   // the disk lights from below
+  if (id === 'blackhole') { lights.key.position.set(off.x + 10, -40, -30); lights.key.intensity = 2.2 * Math.max(sc, 0.7); }   // the dark cuts still need to show the islands' tops   // the disk lights from below
   if (id === 'userspace') { lights.key.position.set(off.x + 30, 20, 50); lights.key.intensity = 2.4 * sc; }
   if (id === 'kernel') { lights.key.intensity = 0.15 * sc; lights.lamp.position.set(off.x, 3.6, 0); lights.lamp.intensity = 2600; }
   lights.key.target.position.copy(off); lights.key.target.updateMatrixWorld();
@@ -143,13 +144,14 @@ function setWorldLights() {
 function drawBar() {
   const L = LANGS[S.lang];
   $('bar').innerHTML = '<b>WORLD</b>' + WORLDS.map((w, i) => `<button data-w="${i}" style="--c:${w.color}" aria-pressed="${i === S.world}">${w.name}</button>`).join('')
-    + '<b>LANGUAGE</b>' + Object.entries(LANGS).map(([id, l]) => `<button data-l="${id}" aria-pressed="${id === S.lang}">${l.name}</button>`).join('')
+    + `<b>LOOK</b><button data-pair aria-pressed="${S.paired}">Paired</button>` + Object.entries(LANGS).map(([id, l]) => `<button data-l="${id}" aria-pressed="${id === S.lang}">${l.name}</button>`).join('')
     + `<b>VIEW</b><button data-o aria-pressed="${S.overview}">Overview</button><button data-p aria-pressed="${S.paused}">Pause</button><button data-d>Descend</button><button data-r>Reset</button>`;
 }
 $('bar').addEventListener('click', (e) => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.w) { const wi = +b.dataset.w; const first = STOPS.findIndex((s) => s.world === wi); if (first <= S.reached) go(first, true); else toast(); }
-  else if (b.dataset.l) { S.lang = b.dataset.l; applyLang(); }
+  else if (b.dataset.l) { S.lang = b.dataset.l; S.paired = false; applyLang(); }
+  else if ('pair' in b.dataset) { S.paired = !S.paired; if (S.paired) S.lang = PAIR[W[S.world].id]; applyLang(); }
   else if ('o' in b.dataset) { S.overview = !S.overview; drawBar(); }
   else if ('p' in b.dataset) { S.paused = !S.paused; drawBar(); }
   else if ('d' in b.dataset) { S.reached = Math.min(STOPS.length - 1, S.reached + 1); go(S.reached, true); }
@@ -174,7 +176,11 @@ function go(i, jump) {
   if (i > S.reached) { toast(); i = S.reached; }
   S.stop = Math.max(0, i);
   const wi = STOPS[S.stop].world;
-  if (wi !== S.world) { S.world = wi; W.forEach((w, k) => w.root.visible = k === wi); setWorldLights(); drawBar(); }
+  if (wi !== S.world) {
+    S.world = wi; W.forEach((w, k) => w.root.visible = k === wi);
+    if (S.paired) { S.lang = PAIR[W[wi].id] ?? (() => { throw new Error('no paired look for ' + W[wi].id); })(); applyLang(); }
+    else { setWorldLights(); drawBar(); }
+  }
   drawRail();
 }
 let acc = 0;
