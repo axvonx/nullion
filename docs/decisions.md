@@ -48,6 +48,16 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     pacing: ship the deep pull +30, a heart refill every 300 frames and an easier deep draw (the sim's numbers are in
     the session page). (13) the achievements mechanics draft stands. The owner then asked for 2–3 fleshed-out regions,
     less pixelated (sample E: Next to Nothing, Nulltopia, Nothing to See Here, under the Landauer limit).
+    *Round 3 (owner, 2026-12-15/16):* the cast is settled on the WIP blend and its making is recorded
+    (`docs/void-art-pipeline.md`); pixelation is off for now, to come back more precisely later. **Worlds:** the
+    Void's layers are grouped into **set pieces**, each a world around one centrepiece whose layers are islands that
+    orbit it (deeper = inner, lower, faster). Set pieces are picked at random, and each draws a few islands from its
+    own pool. Scrolling goes freely back up to any layer reached today, and down only as far as you have played; it
+    settles on the nearest island when you let go. The first set piece, the black hole (working name "Below the
+    horizon"), holds the deepest four layers (Firmware to Ring −3), with the Landauer abyss as its innermost island;
+    its composition is the edge-on disk with the lensed halo and falling debris streams. Islands going forward to
+    modelling: the POST orchard, the guest house, SMRAM and the Bit Flip reef. Two more set pieces are being drafted
+    for the layers above (`art/void/cards/`).
   - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
     hot water); (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be
