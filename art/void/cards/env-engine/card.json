@@ -1,0 +1,49 @@
+{
+ "id": "engine",
+ "name": "The drowned engine room",
+ "layer": "kernel",
+ "line": "The kernel's machine room after the flood: an iron catwalk over black water, the scheduler's brick furnace still burning at the water line under its gear train, half-drowned gear trains at the sides, page-table cabinets sinking along the walls and IRQ bells hanging in strings from the roof.",
+ "why_here": "The flood put out every lamp but the furnace, so the lantern creatures are the room's working light now: they drift between the bells, perch on the drowned gears and peer through their spokes, and the black water doubles every core.",
+ "thumb": 1,
+ "thumb_why": "The brightest value sits low and far behind the cast (the furnace at the water line), so the gear trains read as warm-edged silhouettes and its reflection runs toward the stage, while the creatures' cores own the foreground.",
+ "background": "#030405",
+ "fog": {
+  "color": "#140d0a",
+  "near": 7,
+  "far": 28
+ },
+ "key": {
+  "dir": [
+   -0.2,
+   -0.35,
+   0.92
+  ],
+  "color": "#9cc3c0",
+  "shadow": "#3a1c12"
+ },
+ "glow": 1.3,
+ "motes": {
+  "color": "#d08850",
+  "count": 140,
+  "size": 0.015,
+  "drift": [
+   0.01,
+   0.0,
+   0.04
+  ]
+ },
+ "palette": [
+  "#0b1214",
+  "#2b2b30",
+  "#4a2c1c",
+  "#5e3a22",
+  "#4b2016",
+  "#6e5624",
+  "#24403a",
+  "#ff7a2a",
+  "#9cc3c0",
+  "#55ff55"
+ ],
+ "refs": "refs.json",
+ "view_lift": 0.15
+}

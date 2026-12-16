@@ -1,0 +1,52 @@
+{
+ "id": "abyss",
+ "name": "The Landauer abyss",
+ "layer": "landauer",
+ "line": "A ledge of pale ash at the bottom of the stack, walled in by a radiator the size of a cliff and dead vent chimneys, open at the back onto the abyss where the idle black hole hangs with a dim, lopsided ring.",
+ "why_here": "Every erased bit's heat ends up down here and runs out; the lanterns carry the last of it. They gather at the two vents that still hold an ember to drink it, and drift along the ledge as almost the only light there is.",
+ "thumb": 2,
+ "thumb_why": "The fin walls close to a notch and the hole's ring sits in it behind the middle of the row: the one cold far light is behind the cast, so every lantern reads as a silhouette with its own warm core lighting the ash in front.",
+ "background": "#010204",
+ "fog": {
+  "color": "#03050a",
+  "near": 10,
+  "far": 90
+ },
+ "key": {
+  "dir": [
+   0.02,
+   0.997,
+   0.07
+  ],
+  "color": "#4f7890",
+  "shadow": "#0b0d14"
+ },
+ "glow": 1.6,
+ "motes": {
+  "color": "#8a9aa8",
+  "count": 260,
+  "size": 0.015,
+  "drift": [
+   0.01,
+   0.0,
+   -0.04
+  ]
+ },
+ "palette": [
+  "#010204",
+  "#0a0b0f",
+  "#1b1d22",
+  "#3d4148",
+  "#6b737c",
+  "#9ce0ff",
+  "#e8f4ff",
+  "#ff3a10",
+  "#ffb000"
+ ],
+ "refs": "refs.json",
+ "notes": {
+  "key_dir": "points from the cast toward the light (the hole, behind the set): the viewer's convention; flipped by the coordinator from the travel direction",
+  "motes": "marine snow: flakes of erased bits sinking slowly",
+  "static_lights": "baked: the hole's ring and disk, two ember vents, the lone bit over the drop, a few unerased bits glinting in the ash"
+ }
+}

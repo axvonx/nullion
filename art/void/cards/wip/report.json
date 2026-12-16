@@ -1,0 +1,140 @@
+{
+ "reaper": {
+  "char": "reaper",
+  "colors": [
+   "#050307",
+   "#14111a",
+   "#241a30",
+   "#3a2c4a",
+   "#7a4a2a",
+   "#b9c0cc",
+   "#efe6cc",
+   "#f0a040",
+   "#ffb000",
+   "#ffe25a",
+   "#fff2b8"
+  ],
+  "bones": 19,
+  "clips": {
+   "idle": 96,
+   "signature": 100,
+   "react": 60
+  },
+  "loops": [
+   "idle"
+  ],
+  "body_vertices": 772,
+  "cloth": {
+   "skirt": {
+    "vertices": 549,
+    "morphs": 131
+   },
+   "cape": {
+    "vertices": 221,
+    "morphs": 131
+   }
+  }
+ },
+ "nan": {
+  "char": "nan",
+  "colors": [
+   "#14111a",
+   "#5a3a80",
+   "#5f3f8a",
+   "#8a5fb8",
+   "#9a6bd0",
+   "#a8327e",
+   "#b9c0cc",
+   "#d8e4f0",
+   "#e8c4a8",
+   "#f0a040",
+   "#f2f0ea",
+   "#ff8fc8",
+   "#fff2b8"
+  ],
+  "bones": 23,
+  "clips": {
+   "idle": 72,
+   "signature": 96,
+   "react": 56
+  },
+  "loops": [
+   "idle"
+  ],
+  "body_vertices": 252,
+  "cloth": {
+   "swatch": {
+    "vertices": 135,
+    "morphs": 115
+   },
+   "scarf": {
+    "vertices": 78,
+    "morphs": 115
+   }
+  }
+ },
+ "bot": {
+  "char": "bot",
+  "colors": [
+   "#14111a",
+   "#3a4150",
+   "#7ee0a1",
+   "#b9c0cc",
+   "#c9c2b0",
+   "#f0ebde",
+   "#ff5f7a",
+   "#fff2b8"
+  ],
+  "bones": 9,
+  "clips": {
+   "idle": 48,
+   "signature": 73,
+   "react": 48
+  },
+  "loops": [
+   "idle"
+  ],
+  "body_vertices": 192,
+  "cloth": {
+   "tape": {
+    "vertices": 68,
+    "morphs": 87
+   }
+  }
+ },
+ "cow": {
+  "char": "cow",
+  "colors": [
+   "#14111a",
+   "#2a2530",
+   "#2f4466",
+   "#3a3036",
+   "#7a4a2a",
+   "#a8546a",
+   "#d2c7ae",
+   "#d6cbb0",
+   "#e8c6c0",
+   "#ef9aa3",
+   "#efe6cc",
+   "#f0ebde",
+   "#f3dc9a",
+   "#ffe25a"
+  ],
+  "bones": 17,
+  "clips": {
+   "idle": 120,
+   "signature": 132,
+   "react": 72
+  },
+  "loops": [
+   "idle"
+  ],
+  "body_vertices": 390,
+  "cloth": {
+   "saddle": {
+    "vertices": 165,
+    "morphs": 165
+   }
+  }
+ }
+}

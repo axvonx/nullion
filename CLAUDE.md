@@ -88,6 +88,7 @@ Game-version rules (owner, 2026-11-30; versioning had stalled because "release-w
 - `docs/writing.md`: the game's words in `writing/<surface>.md` and how code reads them.
 - `docs/events.md`: event days (draft spec): sky banners, event entities and screen effects keyed by `bank/themes.md`'s `event` column via `eventsOn` in `src/data/schedule.ts`; Cyber Monday is the pilot.
 - `docs/pins.md`: pins, the owner's "pin this" (`pins/<slug>.md`, one each: deferred work and watch-outs; a settled rule goes to its doc, a brainstorm to a design doc). The finishing commit deletes the pin and wakes what waits on it; `src/pins.test.ts` fails on a dangling `wake: pin:`.
+- `docs/void-art-pipeline.md`: how the Void's 3D characters and sets are made (personality card → thumbnails → procedural build → rig → textures → sets → viewer), with its lessons; scripts and cards snapshot in `art/void/`, the runnable copy in `.lavish/void-achievements/`. Cast settled on the WIP blend (2026-12-15).
 - `docs/decisions.md`: deferred decisions (don't lose these): world cull, hosting, other players' answers, achievements and True Endless, hearts and revives, Field Manual as a book, Settings, past runs, odd prompts (WIP).
 
 ## Rules that bite without reading the docs

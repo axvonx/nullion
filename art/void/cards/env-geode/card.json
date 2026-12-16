@@ -1,0 +1,16 @@
+{
+  "id": "geode",
+  "name": "The Geode",
+  "layer": "bandgap",
+  "line": "A cavern inside a geode of silicon and fluorite: rimstone pools step up to a wall of crystal points crossed by two glowing strata, with a dark gap between them.",
+  "why_here": "The two strata are the band diagram made into rock, and the lantern creatures carry light across the dark gap between them. As they drift over the still pools they are what lights the crystal faces, and nothing else here moves.",
+  "thumb": 1,
+  "thumb_why": "It shows the bandgap most plainly: a violet stratum low and a blue one high with a dark gap where the cast floats. The terraces give depth layers that pick up the creatures' light, and the set's bright values stay small points, so the creatures stay the brightest things in frame.",
+  "background": "#03040a",
+  "fog": {"color": "#070a14", "near": 8, "far": 30},
+  "key": {"dir": [0.0, 0.63, 0.77], "color": "#4f8fb8", "shadow": "#1a1230"},
+  "glow": 1.3,
+  "motes": {"color": "#8fd0f0", "count": 160, "size": 0.018, "drift": [0.0, 0.0, 0.015]},
+  "palette": ["#03040a", "#0e0c14", "#221f2e", "#433f55", "#5f7488", "#8a95a6", "#4b3a86", "#9a6bd0", "#64bce6", "#e6f8ff"],
+  "refs": "refs.json"
+}
