@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Void · the cast in the Landauer abyss, and the way down</title>
+<style>
+@font-face { font-family: 'Silkscreen'; src: url(%%FONT_SILK%%) format('woff2'); }
+@font-face { font-family: 'VT323'; src: url(%%FONT_VT%%) format('woff2'); }
+html, body { margin: 0; background: #0b0910; font-family: 'VT323', monospace; color: #ebe6d6; }
+.stage { position: relative; height: min(72vh, 720px); min-height: 420px; user-select: none; cursor: grab; overflow: hidden; touch-action: none; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.layer { position: absolute; left: 14px; top: 10px; font-family: 'Silkscreen', monospace; font-size: 13px; color: #ebe6d6; text-shadow: 2px 2px 0 #000; transition: opacity .3s; }
+.layer small { display: block; font-family: 'VT323', monospace; font-size: 18px; color: #8b8598; }
+.bound { position: absolute; left: 0; right: 0; height: 0; border-top: 2px dashed rgba(255,176,0,.55); pointer-events: none; }
+.bound span { position: absolute; right: 14px; top: -22px; font-family: 'Silkscreen', monospace; font-size: 10px; color: #ffb000; text-shadow: 2px 2px 0 #000; }
+.hint { position: absolute; left: 14px; bottom: 8px; font-size: 17px; color: #8b8598; text-shadow: 2px 2px 0 #000; }
+.depth { position: absolute; right: 10px; top: 40px; bottom: 40px; width: 6px; background: #1e1a29; border: 1px solid #000; }
+.depth i { position: absolute; left: -3px; width: 12px; height: 4px; background: #ffb000; border: 1px solid #000; }
+.ctl { background: #131118; border-top: 2px solid #000; border-bottom: 2px solid #000; padding: 10px 14px 14px; font-size: 17px; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 4px 18px; align-items: start; }
+.ctl > div { min-width: 0; }
+h4 { font-family: 'Silkscreen', monospace; font-size: 10px; color: #8fb7ff; font-weight: 400; margin: 12px 0 5px; text-transform: uppercase; }
+.ctl > div > h4:first-child { margin-top: 0; }
+.opts { display: flex; flex-wrap: wrap; gap: 4px; }
+button.k { font-family: 'Silkscreen', monospace; font-size: 9px; text-transform: uppercase; color: #ebe6d6; background: #1e1a29; border: 2px solid #000; padding: 6px 7px; cursor: pointer; box-shadow: 0 2px 0 #000; }
+button.k.on { background: #ffb000; color: #14111a; }
+.why { color: #8b8598; font-size: 15px; line-height: 1.1; margin-top: 4px; }
+.err { color: #ff6b5a; padding: 10px 16px; }
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="layer" id="layer"></div>
+  <div class="bound" id="bound"><span>kT ln 2</span></div>
+  <div class="depth" id="depth"><i id="depthMark"></i></div>
+  <div class="hint">scroll, drag up/down or ↑ ↓: pull back to the island, then on to the next layer · drag sideways to turn · click a character to see it react</div>
+</div>
+<aside class="ctl" id="ctl"></aside>
+<script type="application/json" id="data">%%R11%%</script>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const $ = (id) => document.getElementById(id);
+const D = JSON.parse($('data').textContent);
+const L = D.langs.find((l) => l.id === 'wip'), E = D.envs.find((e) => e.id === 'abyss');
+if (!L || !E) throw new Error('r11: needs the wip cast and the abyss set');
+const CHARS = ['reaper', 'nan', 'bot', 'cow'];
+const GAP = 2.1, MAXG = 22;   // 8 creature lights + the black hole's glow + 8 coral clusters + 5 light shafts
+// where each one stands at rest, and which way it faces (yaw 0 = towards the camera): a loose group, not a line-up
+const MARKS = { reaper: { x: -3.1, z: -1.0, yaw: 0.55 }, nan: { x: -1.05, z: 1.05, yaw: 0.25 }, bot: { x: 1.15, z: -0.45, yaw: -0.3 }, cow: { x: 3.35, z: 0.75, yaw: -1.05 } };
+
+// ---------- the two layers, stacked in world y ----------
+// each layer is a floating island; scrolling pulls back until the island is whole, travels down, and comes in again
+const BELOW = -30.0;
+const ISLAND_A = { x: 0, z: 0.5, rx: 11, rz: 9.5, y: 0, depth: 12 };   // the abyss, cut out as an oval around the ledge
+const ISLAND_B = { x: 0, z: 0, rx: 9, rz: 9, y: BELOW, depth: 9 };     // the empty layer below
+const LAYERS = [
+  { name: 'Landauer limit', line: 'the abyss · the cast lives here', floor: 0, bg: new THREE.Color(E.card.background), fog: [E.card.fog.color, E.card.fog.near, E.card.fog.far] },
+  { name: 'The layer below', line: 'empty: a placeholder for whatever comes next', floor: BELOW, bg: new THREE.Color('#07060d'), fog: ['#0a0812', 5, 34] },
+];
+
+// scroll state: s is 0 at the abyss, 1 at the layer below; target is where the input asks to go
+const S = { s: 0, target: 0, yaw: 0, snap: true, trans: 'island', shade: 1, lastInput: 0, live: false };
+// post-processing: each effect has its own switch and strength
+const P = { edge: false, edgePx: 2, creases: false, scope: 'all', grain: true, grainAmt: 0.035, grainPx: 1, bloom: true, bloomK: 0.55, vignette: true, fringe: false };
+
+// ---------- renderer ----------
+const stage = $('stage');
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+stage.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 200);
+const cast = new THREE.Group(); scene.add(cast);
+const b2t = (v) => new THREE.Vector3(v[0], v[2], -v[1]);   // Blender (Z up) -> three (Y up)
+const lightW = b2t(E.card.key.dir).normalize();
+
+const LD = { value: new THREE.Vector3() };
+const G = {
+  uGP: { value: Array.from({ length: MAXG }, () => new THREE.Vector3()) },
+  uGC: { value: Array.from({ length: MAXG }, () => new THREE.Color(0, 0, 0)) },
+  uGR: { value: new Array(MAXG).fill(1) },
+};
+const GLOW_GLSL = `uniform vec3 uGP[${MAXG}]; uniform vec3 uGC[${MAXG}]; uniform float uGR[${MAXG}]; uniform float uGlowK; varying vec3 vWPosX;
+  vec3 glowAt(vec3 P, vec3 Nv, float useN) {
+    vec3 g = vec3(0.0);
+    for (int i = 0; i < ${MAXG}; i++) {
+      vec3 d = uGP[i] - P; float a = clamp(1.0 - length(d) / max(uGR[i], 1e-3), 0.0, 1.0); a *= a;
+      float f = mix(1.0, 0.3 + 0.7 * max(dot(Nv, normalize((viewMatrix * vec4(d, 0.0)).xyz)), 0.0), useN);
+      g += uGC[i] * a * f;
+    }
+    return g;
+  }
+  vec3 glowW(vec3 P, vec3 Nw) {
+    vec3 g = vec3(0.0);
+    for (int i = 0; i < ${MAXG}; i++) {
+      vec3 d = uGP[i] - P; float a = clamp(1.0 - length(d) / max(uGR[i], 1e-3), 0.0, 1.0); a *= a;
+      g += uGC[i] * a * (0.2 + 0.8 * max(dot(Nw, normalize(d)), 0.0));
+    }
+    return g;
+  }\n`;
+const WPOS_VERT = (vs) => 'varying vec3 vWPosX, vWN;\n' + vs.replace('#include <project_vertex>', '#include <project_vertex>\nvWPosX = (modelMatrix * vec4(transformed, 1.0)).xyz;\nvWN = normalize(transpose(inverse(mat3(modelMatrix))) * normal);');
+
+function styled(orig, geo, U) {
+  const glow = orig.emissive && orig.emissive.getHex() !== 0;
+  if (glow) { const b = new THREE.MeshBasicMaterial({ color: orig.emissive, map: orig.emissiveMap || null }); b.userData.base = orig.emissive.clone(); return b; }
+  const m = new THREE.MeshLambertMaterial({
+    vertexColors: !!geo.attributes.color, map: orig.map || null, normalMap: orig.normalMap || null,
+    alphaTest: orig.alphaTest || (orig.transparent ? 0.5 : 0), side: orig.side,
+  });
+  if (orig.normalMap) m.normalScale.copy(orig.normalScale);
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, U);
+    sh.vertexShader = WPOS_VERT(sh.vertexShader);
+    sh.fragmentShader = `uniform float uBands, uRim, uSpec; uniform vec3 uShadow, uLight, uLightDir, uFill, uFillDir;\n` + GLOW_GLSL +
+      sh.fragmentShader.replace('#include <opaque_fragment>', `
+      {
+        vec3 N = normalize(normal); vec3 V = normalize(vViewPosition); vec3 L = normalize(uLightDir);
+        float lit = 0.34 + 0.66 * max(dot(N, L), 0.0);
+        if (uBands > 0.5) lit = 0.34 + 0.66 * clamp(floor((lit - 0.34) / 0.66 * uBands + 0.5) / uBands, 0.0, 1.0);
+        float t = (lit - 0.34) / 0.66;
+        vec3 col = diffuseColor.rgb * lit * mix(uShadow, uLight, t);
+        float sp = pow(max(dot(N, normalize(L + V)), 0.0), 48.0);
+        float rm = pow(1.0 - max(dot(N, V), 0.0), 3.0);
+        col += uLight * (sp * uSpec + rm * uRim * 0.6);
+        col += diffuseColor.rgb * glowAt(vWPosX, N, 1.0) * uGlowK;
+        col += diffuseColor.rgb * uFill * (0.25 + 0.75 * max(dot(N, normalize(uFillDir)), 0.0));   // a soft front fill: the set's key is behind them
+        outgoingLight = col;
+      }
+      #include <opaque_fragment>`);
+  };
+  return m;
+}
+function hullMaterial() {
+  const HU = { uOutline: { value: 0 } };
+  const m = new THREE.MeshBasicMaterial({ color: 0x000000, side: THREE.BackSide });
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, HU);
+    sh.vertexShader = 'uniform float uOutline;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed += normalize(normal) * uOutline;');
+  };
+  m.userData.HU = HU;
+  return m;
+}
+// CC0 photo textures (ambientCG, Poly Haven), laid on in world space from three sides (triplanar): no UVs needed
+const TL = new THREE.TextureLoader();
+const loadTex = (k, lin) => { const t = TL.load(D.tex[k]); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = lin ? THREE.NoColorSpace : THREE.SRGBColorSpace; t.anisotropy = 4; return t; };
+const TEX = { rock: loadTex('rock'), darkrock: loadTex('darkrock'), cliff: loadTex('cliff'), sand: loadTex('sand'), sandN: loadTex('sandN', true), ash: loadTex('ash'), coral: loadTex('coral') };
+// the set's fill: the key's direction, but a near-neutral cold colour (the key's teal tinted brown photos olive)
+const FILL_C = new THREE.Color(0.5, 0.55, 0.68);
+// weights from the smooth vertex normal (face normals from screen derivatives made the photo jump at every facet)
+const TRI = `
+  vec3 tri(sampler2D t, vec3 P, vec3 N, float s){ vec3 w = pow(abs(N), vec3(4.0)); w /= (w.x + w.y + w.z);
+    return texture2D(t, P.zy * s).rgb * w.x + texture2D(t, P.xz * s).rgb * w.y + texture2D(t, P.xy * s).rgb * w.z; }\n`;
+const KEY_C = new THREE.Color(E.card.key.color);
+function unlitGlow(params, k, expo = 1, lift = 0, opt = {}) {
+  const island = opt.island || null, det = opt.detail || null;
+  const m = new THREE.MeshBasicMaterial(params);
+  const bb = opt.bake || null;
+  const u = { ...G, uBox: { value: bb ? bb.box : new THREE.Vector4() }, uBoxOn: { value: bb ? 1 : 0 }, uMeanC: { value: bb ? bb.mean : new THREE.Color() }, uGlowK: { value: k }, uExpo: { value: expo }, uLift: { value: lift }, uIsl: { value: island ? new THREE.Vector4(island.x, island.z, island.rx, island.rz) : new THREE.Vector4() }, uIslOn: { value: island ? 1 : 0 },
+    uDet: { value: det ? det.tex : TEX.rock }, uDetOn: { value: det ? 1 : 0 }, uDetS: { value: det ? 1 / det.tile : 1 }, uDetK: { value: det ? det.k : 0 },
+    uAmb: { value: opt.amb || 0 }, uKeyW: { value: lightW }, uKeyC: { value: FILL_C }, uSat: { value: opt.sat ?? 1 }, uSandOn: { value: opt.sand ? 1 : 0 }, uSand: { value: TEX.sand }, uSandN: { value: TEX.sandN }, uAsh: { value: TEX.ash }, uKill: { value: opt.kill || new THREE.Vector4(0, 0, 0, 0) } };
+  m.onBeforeCompile = (sh) => {
+    Object.assign(sh.uniforms, u);
+    sh.vertexShader = WPOS_VERT(sh.vertexShader);
+    sh.fragmentShader = 'uniform float uExpo, uLift, uIslOn, uDetOn, uDetS, uDetK, uAmb, uBoxOn, uSat, uSandOn; uniform vec4 uIsl, uKill, uBox; uniform vec3 uMeanC; uniform sampler2D uDet, uSand, uSandN, uAsh; uniform vec3 uKeyW, uKeyC; varying vec3 vWN;\n' + GLOW_GLSL + TRI + sh.fragmentShader.replace('#include <opaque_fragment>',
+      `if (uKill.w > 0.0 && distance(vWPosX, uKill.xyz) < uKill.w) discard;   // the baked ring, replaced by the animated disk
+      if (uIslOn > 0.5) { vec2 q = (vWPosX.xz - uIsl.xy) / uIsl.zw; if (dot(q, q) > 1.0 || vWPosX.y < -1.2) discard; }
+      if (uBoxOn > 0.5) {   // past the edge of the floor's bake its last texels smear into streaks: fade to the bake's mean
+        float dOut = max(max(uBox.x - vWPosX.x, vWPosX.x - uBox.y), max(uBox.z - vWPosX.z, vWPosX.z - uBox.w));
+        float wOut = smoothstep(-0.8, 0.0, dOut); outgoingLight = mix(outgoingLight, uMeanC, wOut); diffuseColor.rgb = mix(diffuseColor.rgb, uMeanC, wOut);
+      }
+      vec3 Nw = normalize(vWN) * (gl_FrontFacing ? 1.0 : -1.0), base = diffuseColor.rgb;
+      if (uSandOn > 0.5) {   // sand ripples (Poly Haven aerial_sand, laid from above at 5 m a tile) and fine ash, over the bake and past it
+        vec2 uv = vWPosX.xz / 5.0;
+        vec3 sd = texture2D(uSand, uv).rgb, sm = textureLod(uSand, vec2(0.5), 20.0).rgb;
+        vec3 ash = texture2D(uAsh, vWPosX.xz / 0.6).rgb, am = textureLod(uAsh, vec2(0.5), 20.0).rgb;
+        float rip = dot(sd / max(sm, vec3(0.02)), vec3(0.333)), fine = dot(ash / max(am, vec3(0.02)), vec3(0.333));
+        outgoingLight *= mix(1.0, rip, 0.55) * mix(1.0, fine, 0.35);
+        vec3 nn = texture2D(uSandN, uv).rgb * 2.0 - 1.0;
+        Nw = normalize(Nw + vec3(nn.x, 0.0, -nn.y) * 0.8);   // the ripples catch the lamps and the fill
+      }
+      if (uDetOn > 0.5) {   // photo detail at true scale, normalised by its own mean (the last mip) so the bake keeps its value
+        vec3 tc = tri(uDet, vWPosX, Nw, uDetS), mean = textureLod(uDet, vec2(0.5), 20.0).rgb;
+        outgoingLight *= mix(vec3(1.0), tc / max(mean, vec3(0.02)), uDetK); base = tc;
+      }
+      outgoingLight += base * uAmb * uKeyC * (0.35 + 0.65 * max(dot(Nw, uKeyW), 0.0));   // fill from the key's direction, so the dark set reads
+      outgoingLight = mix(vec3(dot(outgoingLight, vec3(0.3, 0.59, 0.11))) * vec3(0.92, 0.97, 1.1), outgoingLight, uSat);   // grade: the bake's teal cast pulled to a cool neutral
+      ` + 'outgoingLight = pow(max(outgoingLight, vec3(0.0)), vec3(1.0 / (1.0 + uLift)));\nfloat kx = mix(uExpo, 1.0, smoothstep(0.35, 0.9, max(outgoingLight.r, max(outgoingLight.g, outgoingLight.b))));\noutgoingLight = outgoingLight * kx + (diffuseColor.rgb * uExpo + 0.06) * glowW(vWPosX, Nw) * uGlowK * 1.6;\n#include <opaque_fragment>');
+  };
+  return m;
+}
+
+// ---------- the boundary rock and the empty layer ----------
+const NOISE = `float h1(vec3 p){ return fract(sin(dot(p, vec3(12.9898, 78.233, 37.719))) * 43758.5453); }
+  float vn(vec3 p){ vec3 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f);
+    return mix(mix(mix(h1(i), h1(i+vec3(1,0,0)), f.x), mix(h1(i+vec3(0,1,0)), h1(i+vec3(1,1,0)), f.x), f.y),
+               mix(mix(h1(i+vec3(0,0,1)), h1(i+vec3(1,0,1)), f.x), mix(h1(i+vec3(0,1,1)), h1(i+vec3(1,1,1)), f.x), f.y), f.z); }\n`;
+const slabMat = new THREE.ShaderMaterial({
+  side: THREE.DoubleSide,
+  uniforms: { uTime: { value: 0 }, tCliff: { value: TEX.cliff }, uKeyW: { value: lightW }, uKeyC: { value: KEY_C } },
+  vertexShader: 'varying vec3 vW, vN; void main(){ vW = (modelMatrix * vec4(position, 1.0)).xyz; vN = normalize(transpose(inverse(mat3(modelMatrix))) * normal); gl_Position = projectionMatrix * viewMatrix * vec4(vW, 1.0); }',
+  fragmentShader: `varying vec3 vW, vN; uniform float uTime; uniform sampler2D tCliff; uniform vec3 uKeyW, uKeyC;\n${NOISE}${TRI}
+    void main(){
+      // the cliff photo (Poly Haven, 1.83 m a tile) at true scale, banded into ash beds by depth, with a rare ember in the rock
+      vec3 N = normalize(vN) * (gl_FrontFacing ? 1.0 : -1.0), tc = tri(tCliff, vW, N, 1.0 / 1.83);
+      tc = mix(vec3(dot(tc, vec3(0.3, 0.59, 0.11))), tc, 0.25) * vec3(0.82, 0.92, 1.12);   // the warm sandstone photo, cooled to the abyss's palette
+      float bed = fract(vW.y * 0.9 + vn(vW * vec3(0.3, 0.0, 0.3)) * 0.6); float line = smoothstep(0.0, 0.08, bed) * smoothstep(1.0, 0.88, bed);
+      vec3 c = tc * (0.10 + 0.55 * uKeyC * max(dot(N, uKeyW), 0.0) + 0.06 * max(-N.y, 0.0)) * (0.7 + 0.3 * line);
+      float em = step(0.9975, h1(floor(vW * 10.0))) * (0.6 + 0.4 * sin(uTime * 2.0 + h1(floor(vW * 10.0) + 3.0) * 6.28));
+      c += vec3(1.0, 0.23, 0.06) * em * 0.9;
+      gl_FragColor = vec4(c, 1.0);
+    }`,
+});
+// an island's underside: a craggy cone, its rim exactly the island's oval, tapering to a point
+function underside(I) {
+  const g = new THREE.ConeGeometry(1, 1, 56, 12, true); g.rotateX(Math.PI); g.translate(0, -0.5, 0);
+  const p = g.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) {
+    v.fromBufferAttribute(p, i); const t = -v.y, a = Math.atan2(v.z, v.x);
+    const n = 1 + t * (0.22 * Math.sin(a * 5 + t * 7) + 0.14 * Math.sin(a * 11 - t * 3) - 0.25 * t);
+    p.setXYZ(i, v.x * n, v.y * (1 + 0.3 * Math.sin(a * 3) * t), v.z * n);
+  }
+  g.computeVertexNormals();
+  const m = new THREE.Mesh(g, slabMat); m.scale.set(I.rx, I.depth, I.rz); m.position.set(I.x, I.y - 0.04, I.z); scene.add(m);
+  return m;
+}
+const undersides = [underside(ISLAND_A), underside(ISLAND_B)];
+// rocks drifting beneath each island, bobbing and turning slowly
+const debris = new THREE.Group(); scene.add(debris);
+function scatter(I, n, seed) {
+  let r = seed; const rnd = () => ((r = (r * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < n; i++) {
+    const size = 0.15 + rnd() ** 2 * 0.85, g = new THREE.IcosahedronGeometry(size, 1), p = g.attributes.position;
+    for (let k = 0; k < p.count; k++) p.setXYZ(k, p.getX(k) * (0.7 + 0.5 * rnd()), p.getY(k) * (0.6 + 0.5 * rnd()), p.getZ(k) * (0.7 + 0.5 * rnd()));
+    g.computeVertexNormals();
+    const m = new THREE.Mesh(g, slabMat), a = rnd() * Math.PI * 2, rr = 0.45 + rnd() * 0.95;
+    m.position.set(I.x + Math.cos(a) * I.rx * rr, I.y - 1.2 - rnd() * I.depth * 1.5, I.z + Math.sin(a) * I.rz * rr);
+    m.rotation.set(rnd() * 6, rnd() * 6, rnd() * 6);
+    m.userData = { y: m.position.y, ph: rnd() * 6.28, spin: (rnd() - 0.5) * 0.3 };
+    debris.add(m);
+  }
+}
+scatter(ISLAND_A, 46, 7); scatter(ISLAND_B, 34, 19);
+const belowMat = new THREE.ShaderMaterial({
+  uniforms: { uFog: { value: new THREE.Color(LAYERS[1].fog[0]) } },
+  vertexShader: 'varying vec3 vW; void main(){ vW = (modelMatrix * vec4(position, 1.0)).xyz; gl_Position = projectionMatrix * viewMatrix * vec4(vW, 1.0); }',
+  fragmentShader: `varying vec3 vW; uniform vec3 uFog;
+    void main(){
+      // an empty floor: a faint grid of dots, fading into the dark
+      vec2 g = abs(fract(vW.xz * 1.0) - 0.5); float dot_ = step(max(g.x, g.y), 0.035);
+      float fade = clamp(1.0 - length(vW.xz) / 6.5, 0.0, 1.0);
+      // a soft pool of light in the middle so the empty layer reads, and brighter dots
+      vec3 c = uFog + vec3(0.05, 0.045, 0.09) * pow(fade, 1.5) + vec3(0.32, 0.28, 0.48) * dot_ * fade;
+      gl_FragColor = vec4(c, 1.0);
+    }`,
+});
+const belowFloor = new THREE.Mesh(new THREE.CircleGeometry(1, 72), belowMat);
+belowFloor.rotation.x = -Math.PI / 2; belowFloor.scale.set(ISLAND_B.rx, ISLAND_B.rz, 1); belowFloor.position.set(ISLAND_B.x, BELOW, ISLAND_B.z); scene.add(belowFloor);
+
+// ---------- loading ----------
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+const b64buf = (b) => Uint8Array.from(atob(b), (c) => c.charCodeAt(0)).buffer;
+const parse = (b) => new Promise((res, rej) => loader.parse(b64buf(b), '', res, rej));
+
+function findLight(id, root, spec) {
+  const want = THREE.PropertyBinding.sanitizeNodeName(spec.node);
+  const node = root.getObjectByName(spec.node) || root.getObjectByName(want);
+  if (!node) throw new Error(`${id}: light node "${spec.node}" is not in the GLB`);
+  const meshes = []; node.traverse((o) => { if (o.isMesh) meshes.push(o); });
+  if (!meshes.length) throw new Error(`${id}: light node "${spec.node}" has no mesh`);
+  const m = meshes[0], geo = m.geometry; geo.computeBoundingBox();
+  const c = geo.boundingBox.getCenter(new THREE.Vector3());
+  let track;
+  if (m.isSkinnedMesh) {
+    const bi = geo.attributes.skinIndex.getX(0), bone = m.skeleton.bones[bi];
+    const off = c.clone().applyMatrix4(m.bindMatrix).applyMatrix4(m.skeleton.boneInverses[bi]);
+    track = (v) => v.copy(off).applyMatrix4(bone.matrixWorld);
+  } else track = (v) => v.copy(c).applyMatrix4(m.matrixWorld);
+  const glowMats = meshes.map((x) => x.material).filter((x) => x.isMeshBasicMaterial && x.userData.base);
+  return { spec, track, color: new THREE.Color(spec.color), glowMats, phase: Math.random() * 6.28 };
+}
+
+const chars = [];
+async function loadChar(id, k) {
+  const c = L.chars[id]; if (!c) throw new Error(`wip: no ${id}`);
+  const g = await parse(c.glb);
+  const root = g.scene, meshes = [], hulls = [], hull = hullMaterial();
+  const U = { uBands: { value: 0 }, uShadow: { value: new THREE.Color() }, uLight: { value: new THREE.Color() }, uRim: { value: 0 }, uSpec: { value: 0 }, uLightDir: LD, uGlowK: { value: 1 }, uFill: { value: new THREE.Color(0.5, 0.5, 0.56) }, uFillDir: { value: new THREE.Vector3(-0.35, 0.45, 0.82) }, ...G };
+  root.traverse((o) => { if (o.isMesh) meshes.push(o); });
+  for (const m of meshes) {
+    const geo = m.geometry;
+    const sheet = (!m.isSkinnedMesh && !!geo.morphAttributes.position) || (m.material.alphaTest > 0) || m.material.transparent;
+    m.material.side = sheet ? THREE.DoubleSide : THREE.FrontSide;
+    m.material = styled(m.material, geo, U);
+    m.frustumCulled = false;
+    if (sheet || m.material.isMeshBasicMaterial) continue;
+    const h = m.isSkinnedMesh ? new THREE.SkinnedMesh(geo, hull) : new THREE.Mesh(geo, hull);
+    if (m.isSkinnedMesh) h.bind(m.skeleton, m.bindMatrix);
+    if (m.morphTargetInfluences) h.morphTargetInfluences = m.morphTargetInfluences;
+    h.position.copy(m.position); h.quaternion.copy(m.quaternion); h.scale.copy(m.scale);
+    h.frustumCulled = false; m.parent.add(h); hulls.push(h);
+  }
+  const mixer = new THREE.AnimationMixer(root);
+  const actions = Object.fromEntries(g.animations.map((a) => [a.name, mixer.clipAction(a)]));
+  const loops = new Set(c.report.loops || ['idle']);
+  for (const [n, a] of Object.entries(actions)) if (!loops.has(n)) { a.setLoop(THREE.LoopOnce); a.clampWhenFinished = true; }
+  if (!actions.idle) throw new Error(`${id}: no idle clip`);
+  const ch = { id, k, root, mixer, actions, meshes, hulls, hull, U, cur: null, bones: {}, beh: { mode: 'rest', t: 0 }, added: [] };
+  root.traverse((o) => { if (o.isBone) ch.bones[o.name] = o; });
+  mixer.addEventListener('finished', (e) => { if (ch.cur === e.action) play(ch, 'idle'); });
+  const mk = MARKS[id]; if (!mk) throw new Error(`${id}: no mark`); root.position.set(mk.x, 0, mk.z); root.rotation.y = mk.yaw; cast.add(root);
+  root.updateMatrixWorld(true);
+  ch.top = new THREE.Box3().setFromObject(root).max.y;
+  const specs = (L.card.characters[id] || {}).lights || [];
+  if (specs.length > 2) throw new Error(`${id}: at most two lights`);
+  ch.lights = specs.map((s) => findLight(id, root, s));
+  play(ch, 'idle'); ch.actions.idle.time = Math.random() * ch.actions.idle.getClip().duration;   // out of step with each other
+  chars[k] = ch;
+}
+function play(ch, name) {
+  const next = ch.actions[name]; if (!next) throw new Error(`${ch.id}: no clip ${name}`);
+  next.reset().play();
+  if (ch.cur && ch.cur !== next) ch.cur.crossFadeTo(next, 0.18, false);
+  ch.cur = next;
+}
+function applyShade() {
+  const s = L.card.shading[S.shade];
+  for (const ch of chars) {
+    const U = ch.U;
+    U.uBands.value = s.bands || 0; U.uRim.value = s.rim || 0; U.uSpec.value = s.spec || 0;
+    U.uShadow.value.set(s.shadow || '#ffffff').multiply(new THREE.Color(E.card.key.shadow).lerp(new THREE.Color(1, 1, 1), 0.62));
+    U.uLight.value.set(s.light || '#ffffff').multiply(new THREE.Color(E.card.key.color).lerp(new THREE.Color(1, 1, 1), 0.45)).multiplyScalar(1.25);
+    ch.hull.color.set(s.outline ? s.outline.color : '#000');
+    ch.outlinePx = s.outline ? s.outline.px : 0;
+    for (const h of ch.hulls) h.visible = ch.outlinePx > 0;
+  }
+}
+
+let envRoot = null, motes = null;
+const HOLE = new THREE.Vector3(); let HOLE_R = 0, hole = null;
+const FLOOR_MEAN = new THREE.Color();
+function meanColor(img) {   // the image's average colour (8-bit sRGB in, linear out)
+  const cv = document.createElement('canvas'); cv.width = cv.height = 32; const cx = cv.getContext('2d'); cx.drawImage(img, 0, 0, 32, 32);
+  const d = cx.getImageData(0, 0, 32, 32).data; let r = 0, g = 0, b = 0;
+  for (let i = 0; i < d.length; i += 4) { r += d[i]; g += d[i + 1]; b += d[i + 2]; }
+  const n = d.length / 4; return new THREE.Color().setRGB(r / n / 255, g / n / 255, b / n / 255, THREE.SRGBColorSpace);
+}
+const DETAIL = {   // which set parts get which photo texture, at its real tile size (metres)
+  'abyss-cliffs': { tex: TEX.darkrock, tile: 2.4, k: 0.9, amb: 0.5 }, 'abyss-back': { tex: TEX.darkrock, tile: 2.4, k: 0.75, amb: 0.35 },
+  'abyss-vents': { tex: TEX.rock, tile: 0.9, k: 0.85, amb: 0.55 }, 'abyss-floor': { amb: 0.45, sand: true }, 'abyss-litter': { tex: TEX.darkrock, tile: 1.2, k: 0.7, amb: 0.45 },
+};
+async function loadEnv() {
+  const g = await parse(E.glb);
+  const hm = g.scene.getObjectByName('abyss-hole');
+  if (!hm) throw new Error('abyss: no abyss-hole mesh to centre the disk on');
+  hm.updateWorldMatrix(true, false); hm.geometry.computeBoundingBox();
+  const hb = hm.geometry.boundingBox.clone().applyMatrix4(hm.matrixWorld); hb.getCenter(HOLE); HOLE_R = Math.max(hb.max.x - hb.min.x, hb.max.y - hb.min.y) / 2;
+  // the floor's bake covers Blender x -9.5..9.5, y -6.5..8 (three: z -8..6.5); its mean colour carries on past that
+  const fl = g.scene.getObjectByName('abyss-floor');
+  if (!fl || !fl.material.map || !fl.material.map.image) throw new Error('abyss: the floor has no baked map');
+  FLOOR_MEAN.copy(meanColor(fl.material.map.image));
+  g.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    const om = o.material, geo = o.geometry, d = DETAIL[o.name] || {};
+    const emis = om.emissive && om.emissive.getHex() !== 0 && !om.map;
+    o.material = unlitGlow({
+      color: emis ? om.emissive : om.color, map: om.map || om.emissiveMap || null, vertexColors: !!geo.attributes.color,
+      side: om.side, transparent: om.transparent, opacity: om.opacity, alphaTest: om.alphaTest,
+    }, /hole/.test(o.name) ? 0 : E.card.glow * 1.6, emis ? 1 : (E.card.view_exposure ?? 1), 0.5, {   // the hole takes no light: it stays black
+      island: /hole|glow/.test(o.name) ? null : ISLAND_A, detail: d.tex ? d : null, amb: d.amb || 0, sand: !!d.sand, sat: /hole|glow/.test(o.name) ? 1 : 0.45,
+      kill: /glow/.test(o.name) ? new THREE.Vector4(HOLE.x, HOLE.y, HOLE.z, HOLE_R * 4) : null,
+      bake: o.name === 'abyss-floor' ? { box: new THREE.Vector4(-9.5, 9.5, -8, 6.5), mean: FLOOR_MEAN } : null,
+    });
+    o.frustumCulled = false;
+  });
+  scene.add(g.scene);
+  hole = makeHole(HOLE, HOLE_R);
+  floorMesh = g.scene.getObjectByName('abyss-floor'); envRoot = g.scene; envRoot.updateMatrixWorld(true);
+  addCap(); addCorals(floorMesh); addShafts();
+  if (E.card.motes) {
+    const m = E.card.motes, n = m.count, pos = new Float32Array(n * 3);
+    for (let i = 0; i < n; i++) { pos[i * 3] = (Math.random() - 0.5) * 18; pos[i * 3 + 1] = Math.random() * 5; pos[i * 3 + 2] = -7 + Math.random() * 10; }
+    const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    motes = new THREE.Points(geo, new THREE.PointsMaterial({ color: m.color, size: m.size || 0.02, transparent: true, opacity: 0.8, blending: THREE.AdditiveBlending, depthWrite: false }));
+    motes.userData.drift = b2t(m.drift); motes.frustumCulled = false; scene.add(motes);
+  }
+}
+
+// ---------- the black hole: an orbiting disk, the bright ring around the shadow, and a glow ----------
+// The disk is noise in polar coordinates that warps itself (domain warping) and turns faster near the hole (Keplerian,
+// angular speed ~ r^-1.5), so its streaks shear and curl like a fluid; the approaching side is brighter (Doppler beaming).
+const HOLE_GLSL = `varying vec3 vL; uniform float uTime, uR, uMode, uInt;\n${NOISE}
+  float fbm3(vec3 p){ float a = 0.5, s = 0.0; for (int i = 0; i < 4; i++) { s += a * vn(p); p = p * 2.03 + vec3(1.7, 9.2, 3.1); a *= 0.5; } return s; }
+  void main(){
+    float r = length(vL.xy) / uR, th = atan(vL.y, vL.x);
+    float rin = uMode < 0.5 ? 1.3 : 1.0, rout = uMode < 0.5 ? 3.8 : 1.7;
+    float tw = th + uTime * 0.32 * pow(max(r / rin, 0.6), -1.5);
+    vec3 P = vec3(cos(tw) * 2.4, sin(tw) * 2.4, log(r) * 5.0);
+    vec3 q = vec3(fbm3(P), fbm3(P + vec3(5.2, 1.3, 2.8)), 0.0);
+    float f = fbm3(P + 1.9 * q + vec3(0.0, 0.0, uTime * 0.06));
+    float lanes = 0.6 + 0.4 * sin(log(r) * 30.0 + f * 7.0);
+    float prof = uMode < 0.5
+      ? smoothstep(rin, rin * 1.08, r) * pow(rin / r, 2.2) * (1.0 - smoothstep(rout * 0.75, rout, r))
+      : exp(-pow((r - 1.05) / 0.045, 2.0)) * 1.6 + exp(-max(r - 1.05, 0.0) / 0.22) * 0.45 * step(1.0, r);
+    float dop = 1.0 + 0.6 * cos(th - 0.4);
+    vec3 col = mix(vec3(0.55, 0.85, 1.0), vec3(0.92, 0.97, 1.0), smoothstep(0.35, 0.85, f));
+    col = mix(col, vec3(1.0, 0.42, 0.18), smoothstep(2.4, 3.7, r) * 0.45);
+    gl_FragColor = vec4(col * prof * (0.3 + 1.7 * f * f) * lanes * dop * uInt, 1.0);
+  }`;
+const holeU = { uTime: { value: 0 } };
+function holeMat(R, mode, intensity) {
+  return new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+    uniforms: { uTime: holeU.uTime, uR: { value: R }, uMode: { value: mode }, uInt: { value: intensity } },
+    vertexShader: 'varying vec3 vL; void main(){ vL = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: HOLE_GLSL,
+  });
+}
+function makeHole(c, R) {
+  if (!(R > 0)) throw new Error('black hole: no radius');
+  const g = new THREE.Group(); g.position.copy(c); scene.add(g);
+  const disk = new THREE.Mesh(new THREE.RingGeometry(1.25 * R, 3.9 * R, 192, 8), holeMat(R, 0, 1.4));
+  disk.rotation.set(-Math.PI / 2 + 0.2, 0, 0.09);   // nearly edge-on from the ledge, a little lopsided
+  const ring = new THREE.Mesh(new THREE.RingGeometry(0.98 * R, 1.75 * R, 192, 2), holeMat(R, 1, 1.6)); ring.position.z = 0.05;
+  const glow = new THREE.Mesh(new THREE.PlaneGeometry(12 * R, 12 * R), new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uR: { value: R } },
+    vertexShader: 'varying vec2 vP; void main(){ vP = position.xy; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: 'varying vec2 vP; uniform float uR; void main(){ float d = length(vP) / uR; gl_FragColor = vec4(vec3(0.35, 0.62, 0.85) * 0.3 * exp(-max(d - 1.0, 0.0) * 1.1) * smoothstep(0.95, 1.1, d), 1.0); }',
+  }));
+  glow.position.z = -0.6;
+  g.add(glow, disk, ring);
+  return g;
+}
+
+// ---------- the island's ground cap: where the baked floor dips away (towards the pit), the island stays whole ----------
+let cap = null;
+function addCap() {
+  cap = new THREE.Mesh(new THREE.CircleGeometry(1, 128), unlitGlow({ color: FLOOR_MEAN.clone() }, E.card.glow * 1.6, 1, 0.5, { amb: 0.45, sand: true, sat: 0.45 }));   // same colour as the floor past its bake
+  cap.rotation.x = -Math.PI / 2; cap.scale.set(ISLAND_A.rx, ISLAND_A.rz, 1); cap.position.set(ISLAND_A.x, -0.07, ISLAND_A.z);
+  scene.add(cap);
+}
+
+// ---------- god rays: soft shafts of cold light falling from above (cards, since the source is off screen) ----------
+const shafts = [];
+const shaftU = { uTime: { value: 0 } };
+function addShafts() {
+  const SH = [[-3.15, 0.4, 0.9], [1.05, 0.2, 0.75], [-1.05, -2.6, 0.6], [4.6, -2.0, 0.7], [3.15, 1.2, 0.55]];   // x, z, strength
+  for (const [x, z, k] of SH) {
+    const h = 11, g = new THREE.CylinderGeometry(0.35, 1.25, h, 32, 12, true); g.translate(0, h / 2, 0);
+    const m = new THREE.Mesh(g, new THREE.ShaderMaterial({
+      transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.FrontSide,
+      uniforms: { uTime: shaftU.uTime, uK: { value: k }, uH: { value: h }, uSeed: { value: Math.random() * 10 } },
+      vertexShader: 'varying vec3 vN, vV, vP; void main(){ vP = position; vec4 w = modelMatrix * vec4(position, 1.0); vN = normalize(mat3(modelMatrix) * normal); vV = normalize(cameraPosition - w.xyz); gl_Position = projectionMatrix * viewMatrix * w; }',
+      fragmentShader: `varying vec3 vN, vV, vP; uniform float uTime, uK, uH, uSeed;\n${NOISE}
+        void main(){
+          float t = vP.y / uH;                                        // 0 at the ash, 1 at the top
+          float core = pow(abs(dot(normalize(vN), normalize(vV))), 2.0); // bright through the middle, soft at the edges
+          float a = atan(vP.z, vP.x);
+          float streak = 0.55 + 0.45 * vn(vec3(cos(a) * 3.0 + uSeed, sin(a) * 3.0, vP.y * 0.25 - uTime * 0.08));
+          float fade = smoothstep(0.0, 0.12, t) * (1.0 - smoothstep(0.55, 1.0, t));
+          gl_FragColor = vec4(vec3(0.62, 0.78, 1.0) * core * streak * fade * uK * 0.11, 1.0);
+        }`,
+    }));
+    m.position.set(x, -0.05, z); m.rotation.set(-0.16, 0, 0.2);   // leaning in from above and behind
+    scene.add(m);
+    shafts.push({ m, base: new THREE.Vector3(x, 0.4, z), k });
+  }
+}
+
+// ---------- glowing coral: clusters of sea-whip stalks with lit tips, each cluster a light on the ash around it ----------
+const corals = [];
+const coralU = { uTime: { value: 0 } };
+function coralMat(col, tip) {
+  return new THREE.ShaderMaterial({
+    uniforms: { uTime: coralU.uTime, uCol: { value: new THREE.Color(col) }, uTip: { value: tip ? 1 : 0 }, uPh: { value: Math.random() * 6.28 }, uK: { value: 1 }, uTex: { value: TEX.coral } },
+    vertexShader: 'varying float vT; varying vec3 vW, vN; void main(){ vT = uv.y; vW = (modelMatrix * vec4(position, 1.0)).xyz; vN = normalize(mat3(modelMatrix) * normal); gl_Position = projectionMatrix * viewMatrix * vec4(vW, 1.0); }',
+    fragmentShader: `varying float vT; varying vec3 vW, vN; uniform float uTime, uTip, uPh, uK; uniform vec3 uCol; uniform sampler2D uTex;\n${TRI}
+      void main(){
+        float pulse = (0.8 + 0.2 * sin(uTime * 1.3 + uPh)) * uK;   // a slow breath; uK drops when the reaper harvests it
+        // porous coral stone (Poly Haven coral_fort_wall_01) at 0.25 m a tile: the glow shows through its pores
+        float pore = dot(tri(uTex, vW, normalize(vN), 4.0), vec3(0.333));
+        vec3 stone = vec3(0.05, 0.055, 0.07) * (0.5 + pore);
+        vec3 c = uTip > 0.5 ? uCol * 2.6 * pulse : stone + uCol * 1.2 * pulse * pow(smoothstep(0.1, 1.0, vT), 1.5) * smoothstep(0.25, 0.75, pore + vT * 0.4);
+        gl_FragColor = vec4(c, 1.0);
+      }`,
+  });
+}
+function addCorals(floor) {
+  if (!floor) throw new Error('abyss: no abyss-floor mesh to stand the coral on');
+  const COLS = ['#7fd6ff', '#a9c8ff', '#8f9dff', '#c2a4ff', '#7fd6ff', '#ff7a3a', '#a9c8ff', '#e39cff'];
+  let r = 23; const rnd = () => ((r = (r * 16807) % 2147483647) / 2147483647);
+  const ray = new THREE.Raycaster(), down = new THREE.Vector3(0, -1, 0);
+  const near = (x, z) => Object.values(MARKS).some((m) => Math.hypot(x - m.x, z - m.z) < 1.4) || GRAZE.some(([gx, gz]) => Math.hypot(x - gx, z - gz) < 1.1);   // never on the cast's marks or the cow's grazing
+  let tries = 0;
+  while (corals.length < 8) {
+    if (++tries > 400) throw new Error('coral: could not place 8 clusters');
+    const x = (rnd() - 0.5) * 11, z = -3.4 + rnd() * 6.0;   // on the ledge the camera sees, not behind the walls
+    if (near(x, z) || corals.some((c) => Math.hypot(c.pos.x - x, c.pos.z - z) < 1.9)) continue;
+    ray.set(new THREE.Vector3(x, 12, z), down);
+    const hit = ray.intersectObject(floor, false)[0];
+    if (!hit || hit.point.y < -0.4 || hit.point.y > 0.6) continue;   // only on the ledge's ash
+    const col = COLS[corals.length], grp = new THREE.Group(); grp.position.copy(hit.point); scene.add(grp);
+    const stalk = coralMat(col, false), tipM = coralMat(col, true), n = 7 + Math.floor(rnd() * 6), tips = [];
+    for (let i = 0; i < n; i++) {
+      const h = 0.25 + rnd() * 0.55, g = new THREE.CylinderGeometry(0.012, 0.035, h, 6, 4); g.translate(0, h / 2, 0);
+      const m = new THREE.Mesh(g, stalk); m.position.set((rnd() - 0.5) * 0.5, 0, (rnd() - 0.5) * 0.5);
+      m.rotation.set((rnd() - 0.5) * 0.9, rnd() * 6, (rnd() - 0.5) * 0.9);
+      const tip = new THREE.Mesh(new THREE.SphereGeometry(0.03 + rnd() * 0.03, 8, 6), tipM); tip.position.y = h; m.add(tip); tips.push(tip);
+      grp.add(m);
+    }
+    corals.push({ grp, pos: hit.point.clone().add(new THREE.Vector3(0, 0.35, 0)), color: new THREE.Color(col), ph: rnd() * 6.28, k: 1, mats: [stalk, tipM], tips });
+  }
+}
+
+// ---------- living in the set: the cow grazes, the reaper harvests coral light, NaN knits faster when it does, the bot runs its loop ----------
+const GRAZE = [[3.35, 0.75], [4.4, -0.9], [3.1, -2.2], [3.9, 2.2], [4.6, 0.9]];   // the cow's patches of ash
+const BOT_LOOP = [[0.55, -1.05], [1.75, -1.05], [1.75, 0.15], [0.55, 0.15]];      // the bot's square, walked on the beat
+let floorMesh = null; const yCache = new Map(), fRay = new THREE.Raycaster(), DOWN = new THREE.Vector3(0, -1, 0);
+function floorY(x, z) {   // the ash's height under a point (cached on a 10 cm grid)
+  const key = Math.round(x * 10) + ',' + Math.round(z * 10); if (yCache.has(key)) return yCache.get(key);
+  fRay.set(new THREE.Vector3(x, 12, z), DOWN); const h = fRay.intersectObject(floorMesh, false)[0];
+  if (!h) throw new Error(`no ash under ${x.toFixed(2)}, ${z.toFixed(2)}`);
+  yCache.set(key, h.point.y); return h.point.y;
+}
+const wrapA = (a) => ((a + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI;
+function turnTo(ch, yaw, dt, rate = 2.2) { const r = ch.root, d = wrapA(yaw - r.rotation.y); r.rotation.y += Math.sign(d) * Math.min(Math.abs(d), dt * rate); return Math.abs(d) < 0.02; }
+function walkTo(ch, x, z, dt, speed = 0.55) {   // turn, then walk; true on arrival
+  const r = ch.root, dx = x - r.position.x, dz = z - r.position.z, d = Math.hypot(dx, dz);
+  if (d < 0.04) return true;
+  const want = Math.atan2(dx, dz), off = Math.abs(wrapA(want - r.rotation.y)); turnTo(ch, want, dt);
+  if (off < 0.45) { const st = Math.min(d, speed * dt); r.position.x += dx / d * st; r.position.z += dz / d * st; ch.gait += st * 10; ch.moving = true; }
+  return false;
+}
+// extra bone turns on top of the clips: undone before the mixer runs, so they never pile up on bones the clip doesn't key
+const _q = new THREE.Quaternion(), AX = { x: new THREE.Vector3(1, 0, 0), y: new THREE.Vector3(0, 1, 0), z: new THREE.Vector3(0, 0, 1) };
+function addTurn(ch, name, axis, ang) {
+  const b = ch.bones[name]; if (!b) throw new Error(`${ch.id}: no bone ${name} (has ${Object.keys(ch.bones).join(' ')})`);
+  const q = new THREE.Quaternion().setFromAxisAngle(AX[axis], ang); b.quaternion.multiply(q); ch.added.push([b, q]);
+}
+function undoTurns(ch) { for (let i = ch.added.length - 1; i >= 0; i--) { const [b, q] = ch.added[i]; b.quaternion.multiply(_q.copy(q).invert()); } ch.added.length = 0; }
+const byId = (id) => chars.find((c) => c.id === id);
+function behave(ch, dt) {
+  const B = ch.beh, mk = MARKS[ch.id]; B.t += dt; ch.moving = false;
+  if (!S.live) {   // off: everyone walks back to their mark and settles
+    if (walkTo(ch, mk.x, mk.z, dt)) turnTo(ch, mk.yaw, dt, 1.5);
+    B.mode = 'rest';
+  } else if (ch.id === 'cow') {
+    if (B.mode === 'rest' || B.mode === 'walk') { B.mode = 'walk'; const [gx, gz] = GRAZE[B.i ?? 0]; if (walkTo(ch, gx, gz, dt, 0.4)) { B.mode = 'graze'; B.t = 0; B.dur = 6 + Math.random() * 4; } }
+    else if (B.mode === 'graze' && B.t > B.dur) { B.i = ((B.i ?? 0) + 1 + Math.floor(Math.random() * 3)) % GRAZE.length; B.mode = 'walk'; }
+    ch.grazeK = THREE.MathUtils.damp(ch.grazeK || 0, B.mode === 'graze' ? 1 : 0, 3, dt);
+  } else if (ch.id === 'reaper') {
+    if (B.mode === 'rest' || (B.mode === 'pause' && B.t > 3)) {   // the nearest coral that has its light back
+      const free = corals.filter((c) => c.k > 0.95 && c !== B.last && Math.hypot(c.pos.x, c.pos.z) < 7);
+      if (!free.length) { B.mode = 'pause'; B.t = 0; }
+      else { const p = ch.root.position; free.sort((a, b) => a.pos.distanceTo(p) - b.pos.distanceTo(p)); B.c = free[0]; B.mode = 'walk'; }
+    }
+    if (B.mode === 'walk') {
+      const c = B.c.pos, p = ch.root.position, dx = p.x - c.x, dz = p.z - c.z, d = Math.hypot(dx, dz) || 1;
+      if (walkTo(ch, c.x + dx / d * 0.95, c.z + dz / d * 0.95, dt, 0.45)) { B.mode = 'face'; }
+    } else if (B.mode === 'face') {
+      if (turnTo(ch, Math.atan2(B.c.pos.x - ch.root.position.x, B.c.pos.z - ch.root.position.z), dt)) { play(ch, 'signature'); B.mode = 'cut'; B.cut = false; }
+    } else if (B.mode === 'cut') {
+      const a = ch.actions.signature, dur = a.getClip().duration;
+      if (!B.cut && a.time > dur * 0.45) { B.cut = true; B.c.k = 0.1; ch.boost = 1.2; const nan = byId('nan'); if (nan) { nan.beh.watch = 1; play(nan, 'signature'); } }
+      if (ch.cur !== a) { B.mode = 'pause'; B.t = 0; B.last = B.c; }
+    }
+  } else if (ch.id === 'bot') {
+    if (B.mode === 'rest') { B.mode = 'walk'; B.i = 0; }
+    const [tx, tz] = BOT_LOOP[B.i];
+    if (B.mode === 'walk' && walkTo(ch, tx, tz, dt, 0.5)) { B.mode = 'beat'; B.t = 0; if (B.i === 0) play(ch, 'signature'); }
+    else if (B.mode === 'beat' && B.t > (B.i === 0 ? ch.actions.signature.getClip().duration : 0.6)) { B.i = (B.i + 1) % BOT_LOOP.length; B.mode = 'walk'; }
+  } else if (ch.id === 'nan') {   // stays at her knitting; turns towards the reaper while it works, and back
+    const rp = byId('reaper'); B.watch = Math.max(0, (B.watch || 0) - dt / 6);
+    const look = rp && rp.beh.mode !== 'rest' ? Math.atan2(rp.root.position.x - ch.root.position.x, rp.root.position.z - ch.root.position.z) : mk.yaw;
+    if (walkTo(ch, mk.x, mk.z, dt)) turnTo(ch, THREE.MathUtils.lerp(mk.yaw, look, 0.6), dt, 0.8);
+  }
+  // walking: a bob and a waddle; the cow's legs swing; grazing: the neck goes down to the ash
+  const r = ch.root; ch.walkK = THREE.MathUtils.damp(ch.walkK || 0, ch.moving ? 1 : 0, 6, dt);
+  r.position.y = floorY(r.position.x, r.position.z) + Math.abs(Math.sin(ch.gait || 0)) * 0.03 * ch.walkK;
+  r.rotation.z = Math.sin(ch.gait || 0) * 0.05 * ch.walkK;
+  if (ch.id === 'cow') {
+    const g = ch.gait || 0, w = ch.walkK;
+    ['thigh0', 'thigh1', 'thigh2', 'thigh3'].forEach((n, i) => addTurn(ch, n, 'x', Math.sin(g + (i % 2 ? Math.PI : 0) + (i > 1 ? Math.PI : 0)) * 0.4 * w));
+    if (ch.grazeK > 0.01) { addTurn(ch, 'neck', 'x', COW_NECK * ch.grazeK * (1 + 0.05 * Math.sin(time * 7))); addTurn(ch, 'body', 'x', COW_BODY * ch.grazeK); }   // head to the ash, weight forward
+  }
+  ch.boost = Math.max(0, (ch.boost || 0) - dt / 4);
+}
+let COW_NECK = 1.2, COW_BODY = 0.15;   // checked side-on: + neck bows the head, + body tips the weight forward   // which way the neck bone bends down is checked by eye (see the verification list)
+
+// ---------- post-processing ----------
+// 1. the scene is drawn once into sceneRT (colour + depth); normals and the cast's mask are drawn at half size
+const sceneRT = new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter });
+sceneRT.depthTexture = new THREE.DepthTexture(1, 1);
+const normRT = new THREE.WebGLRenderTarget(1, 1, { minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter });
+const maskRT = new THREE.WebGLRenderTarget(1, 1, { minFilter: THREE.NearestFilter, magFilter: THREE.NearestFilter });
+const NORMAL = new THREE.MeshNormalMaterial(), WHITE = new THREE.MeshBasicMaterial({ color: 0xffffff }), BLACK = new THREE.Color(0, 0, 0), FLAT = new THREE.Color(0.5, 0.5, 1);
+
+// 2. edges: where depth or normals break, the picture is drawn in blocks; everywhere else it stays smooth.
+//    During the crossing the blocks grow over the whole frame (the pixel swell).
+const edgePass = new ShaderPass({
+  uniforms: {
+    tScene: { value: null }, tDepth: { value: null }, tNorm: { value: null }, tMask: { value: null },   // set below, after ShaderPass copies its uniforms
+    uRes: { value: new THREE.Vector2(1, 1) }, uBlock: { value: 3 }, uEdge: { value: 1 }, uCreases: { value: 1 }, uScope: { value: 0 }, uSwell: { value: 0 },
+    cameraNear: { value: 0.1 }, cameraFar: { value: 200 },
+  },
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+  fragmentShader: `#include <packing>
+    uniform sampler2D tScene, tDepth, tNorm, tMask; uniform vec2 uRes; uniform float uBlock, uEdge, uCreases, uScope, uSwell, cameraNear, cameraFar; varying vec2 vUv;
+    float zv(vec2 uv){ return -perspectiveDepthToViewZ(texture2D(tDepth, uv).x, cameraNear, cameraFar); }
+    vec3 nv(vec2 uv){ return texture2D(tNorm, uv).xyz * 2.0 - 1.0; }
+    void main(){
+      vec2 px = vUv * uRes;
+      if (uSwell > 0.001) {          // the crossing: the whole frame drops to big blocks and back
+        float B = floor(mix(1.0, 40.0, uSwell * uSwell));
+        vec2 bc = (floor(px / B) + 0.5) * B / uRes;
+        gl_FragColor = texture2D(tScene, bc); return;
+      }
+      vec4 c = texture2D(tScene, vUv);
+      if (uEdge < 0.5) { gl_FragColor = c; return; }
+      float B = uBlock;
+      vec2 bc = (floor(px / B) + 0.5) * B / uRes, o = vec2(B) / uRes;
+      float z = zv(bc); vec3 n = nv(bc);
+      float e = 0.0;
+      vec2 off[4] = vec2[4](vec2(o.x, 0.0), vec2(-o.x, 0.0), vec2(0.0, o.y), vec2(0.0, -o.y));
+      for (int i = 0; i < 4; i++) {
+        vec2 q = bc + off[i];
+        float zq = zv(q); e = max(e, step(0.035, abs(zq - z) / min(z, zq)));
+        if (uCreases > 0.5) e = max(e, step(0.35, 1.0 - dot(n, nv(q))));
+        if (uScope > 0.5) e *= max(texture2D(tMask, bc).r, texture2D(tMask, q).r);
+      }
+      gl_FragColor = e > 0.5 ? texture2D(tScene, bc) : c;
+    }`,
+}, 'tUnused');
+
+// ShaderPass copies its uniforms, and three.js can't copy render-target textures (they come out null): set them on the copy
+Object.assign(edgePass.uniforms.tScene, { value: sceneRT.texture }); Object.assign(edgePass.uniforms.tDepth, { value: sceneRT.depthTexture });
+Object.assign(edgePass.uniforms.tNorm, { value: normRT.texture }); Object.assign(edgePass.uniforms.tMask, { value: maskRT.texture });
+if (!edgePass.uniforms.tScene.value || !edgePass.uniforms.tDepth.value) throw new Error('edge pass: scene textures not wired');
+// 3. bloom on the lights, 4. back to sRGB, 5. film: grain, vignette, a colour fringe at the frame's edges
+const bloomPass = new UnrealBloomPass(new THREE.Vector2(256, 256), 0.55, 0.5, 0.82);
+const filmPass = new ShaderPass({
+  uniforms: { tDiffuse: { value: null }, uRes: { value: new THREE.Vector2(1, 1) }, uTime: { value: 0 }, uGrain: { value: 0.07 }, uGrainPx: { value: 1 }, uVig: { value: 0.35 }, uFringe: { value: 0 } },
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+  fragmentShader: `uniform sampler2D tDiffuse; uniform vec2 uRes; uniform float uTime, uGrain, uGrainPx, uVig, uFringe; varying vec2 vUv;
+    float h(vec3 p){ return fract(sin(dot(p, vec3(12.9898, 78.233, 151.7182))) * 43758.5453); }
+    // smooth value noise: grain clumps are spatially correlated, not per-pixel static
+    float vnz(vec2 p, float k){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
+      return mix(mix(h(vec3(i, k)), h(vec3(i + vec2(1, 0), k)), f.x), mix(h(vec3(i + vec2(0, 1), k)), h(vec3(i + vec2(1, 1), k)), f.x), f.y) - 0.5; }
+    float grain(vec2 px, float k){ return vnz(px / (0.8 * uGrainPx), k) * 0.75 + vnz(px / (1.9 * uGrainPx), k + 7.0) * 0.25; }
+    void main(){
+      vec2 d = vUv - 0.5;
+      vec3 c = texture2D(tDiffuse, vUv).rgb;
+      if (uFringe > 0.0) { vec2 sh = d * uFringe * 0.006; c.r = texture2D(tDiffuse, vUv + sh).r; c.b = texture2D(tDiffuse, vUv - sh).b; }
+      float l = dot(c, vec3(0.299, 0.587, 0.114));
+      // film grain, kept subtle: fine correlated noise centred on mid-grey, blended with soft light (Pegtop), which
+      // vanishes at black and fades in highlights, so it lives in the mid-tones; mostly shared across channels; new 24x a second
+      vec2 px = vUv * uRes; float fr = floor(uTime * 24.0);
+      float ns = grain(px, fr * 3.1);
+      vec3 nc = vec3(grain(px + 37.0, fr * 3.1 + 1.0), grain(px + 71.0, fr * 3.1 + 2.0), grain(px + 113.0, fr * 3.1 + 3.0));
+      vec3 b = clamp(0.5 + mix(vec3(ns), nc, 0.15) * uGrain * 4.0, 0.0, 1.0);
+      c = (1.0 - 2.0 * b) * c * c + 2.0 * b * c;
+      c *= 1.0 - uVig * smoothstep(0.25, 0.75, length(d * vec2(uRes.x / uRes.y, 1.0)) * 0.9);
+      gl_FragColor = vec4(max(c, 0.0), 1.0);
+    }`,
+});
+const composer = new EffectComposer(renderer);
+composer.addPass(edgePass); composer.addPass(bloomPass); composer.addPass(new OutputPass()); composer.addPass(filmPass);
+
+function applyPost() {
+  edgePass.uniforms.uEdge.value = P.edge ? 1 : 0; edgePass.uniforms.uBlock.value = P.edgePx * renderer.getPixelRatio();
+  edgePass.uniforms.uCreases.value = P.creases ? 1 : 0; edgePass.uniforms.uScope.value = P.scope === 'cast' ? 1 : 0;
+  bloomPass.enabled = P.bloom; bloomPass.strength = P.bloomK;
+  filmPass.uniforms.uGrain.value = P.grain ? P.grainAmt : 0; filmPass.uniforms.uGrainPx.value = P.grainPx * renderer.getPixelRatio();
+  filmPass.uniforms.uVig.value = P.vignette ? 0.38 : 0; filmPass.uniforms.uFringe.value = P.fringe ? 1 : 0;
+}
+
+// ---------- scrolling between layers ----------
+const clamp01 = (x) => Math.min(1, Math.max(0, x));
+const ease = (x) => x * x * (3 - 2 * x);
+const sm = (a, b, x) => ease(clamp01((x - a) / (b - a)));
+// pull: 0 at a layer, 1 when zoomed out to its whole island; travel: 0 at the abyss, 1 at the layer below
+function path(s) {
+  if (S.trans === 'straight') return { pull: 0, travel: ease(s), swell: 0 };
+  const pull = sm(0, 0.38, s) * (1 - sm(0.62, 1, s));
+  if (S.trans === 'cut') return { pull, travel: s < 0.5 ? 0 : 1, swell: clamp01(1 - Math.abs(s - 0.5) / 0.1) };
+  return { pull, travel: sm(0.38, 0.62, s), swell: 0 };
+}
+function nudge(ds) {
+  S.target = clamp01(S.target + ds); S.lastInput = performance.now();
+}
+stage.addEventListener('wheel', (e) => {
+  const goingOut = (S.target <= 0 && e.deltaY < 0) || (S.target >= 1 && e.deltaY > 0);
+  if (goingOut) return;                                 // at either end the page scrolls on as usual
+  e.preventDefault(); nudge(e.deltaY * 0.0011);
+}, { passive: false });
+addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowDown') { S.target = 1; e.preventDefault(); } if (e.key === 'ArrowUp') { S.target = 0; e.preventDefault(); }
+});
+let drag = null;
+stage.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, yaw: S.yaw, t: S.target, moved: false }; stage.setPointerCapture(e.pointerId); });
+stage.addEventListener('pointermove', (e) => {
+  if (!drag) return; const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+  if (Math.hypot(dx, dy) > 4) drag.moved = true;
+  if (Math.abs(dx) > Math.abs(dy)) S.yaw = drag.yaw + dx * 0.006;
+  else { S.target = clamp01(drag.t - dy / stage.clientHeight * 1.6); S.lastInput = performance.now(); }
+});
+stage.addEventListener('pointerup', (e) => {
+  if (drag && !drag.moved && S.s < 0.05) {
+    const r = stage.getBoundingClientRect(), x = e.clientX - r.left; let best = -1, bd = 1e9;
+    const y = e.clientY - r.top;
+    chars.forEach((ch, k) => { const p = ch.root.position.clone().setY(ch.root.position.y + 0.6).project(camera); const d = Math.hypot((p.x + 1) / 2 * r.width - x, (1 - p.y) / 2 * r.height - y); if (d < bd) { bd = d; best = k; } });
+    if (best >= 0 && bd < r.width / 9) { const ch = chars[best]; play(ch, ch.actions.react ? 'react' : 'signature'); }
+  }
+  drag = null;
+});
+
+// ---------- controls ----------
+const btn = (on, data, text) => `<button class="k${on ? ' on' : ''}" data-${data}>${text}</button>`;
+function renderCtl() {
+  $('ctl').innerHTML = `
+    <div><h4>Move between layers</h4><div class="opts">${btn(S.target === 0, 'go="0"', '↑ Landauer limit')}${btn(S.target === 1, 'go="1"', '↓ The layer below')}</div>
+      <h4>Scrolling</h4><div class="opts">${btn(S.snap, 'snap="1"', 'Settles on a layer')}${btn(!S.snap, 'snap="0"', 'Stops where you leave it')}</div>
+      <h4>Between layers</h4><div class="opts">${btn(S.trans === 'island', 'trans="island"', 'Pull back to the island, then on')}${btn(S.trans === 'cut', 'trans="cut"', 'Pull back, pixel dissolve')}${btn(S.trans === 'straight', 'trans="straight"', 'Straight down')}</div></div>
+    <div><h4>Edge pixels</h4><div class="opts">${btn(!P.edge, 'edge="0"', 'Off')}${[2, 3, 4, 6].map((n) => btn(P.edge && P.edgePx === n, `edge="${n}"`, n + ' px')).join('')}</div>
+      <div class="opts" style="margin-top:4px">${btn(P.creases, 'creases="1"', 'Outlines and creases')}${btn(!P.creases, 'creases="0"', 'Outlines only')}</div>
+      <div class="opts" style="margin-top:4px">${btn(P.scope === 'all', 'scope="all"', 'Everything')}${btn(P.scope === 'cast', 'scope="cast"', 'The cast only')}</div></div>
+    <div><h4>Film grain</h4><div class="opts">${btn(!P.grain, 'grain="0"', 'Off')}${[['Light', 0.02], ['Medium', 0.035], ['Heavy', 0.06]].map(([n, v]) => btn(P.grain && P.grainAmt === v, `grain="${v}"`, n)).join('')}</div>
+      <div class="opts" style="margin-top:4px">${btn(P.grainPx === 1, 'gpx="1"', 'Fine')}${btn(P.grainPx === 2, 'gpx="2"', 'Coarse')}</div>
+      <h4>Glow and lens</h4><div class="opts">${btn(P.bloom, 'bloom', 'Bloom')}${btn(P.vignette, 'vig', 'Vignette')}${btn(P.fringe, 'fringe', 'Colour fringe')}</div></div>
+    <div><h4>Cast shading</h4><div class="opts">${L.card.shading.map((s, i) => btn(S.shade === i, `shade="${i}"`, s.name)).join('')}</div>
+      <h4>Acting</h4><div class="opts">${['signature', 'react'].map((n) => btn(false, `all="${n}"`, 'All four: ' + n)).join('')}</div>
+      <h4>Living in the set</h4><div class="opts">${btn(!S.live, 'live="0"', 'Off: on their marks')}${btn(S.live, 'live="1"', 'On: graze, harvest, patrol')}</div></div>`;
+}
+$('ctl').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if (d.go !== undefined) S.target = +d.go;
+  else if (d.snap !== undefined) S.snap = d.snap === '1';
+  else if (d.trans) S.trans = d.trans;
+  else if (d.edge !== undefined) { P.edge = d.edge !== '0'; if (P.edge) P.edgePx = +d.edge; }
+  else if (d.creases !== undefined) P.creases = d.creases === '1';
+  else if (d.scope) P.scope = d.scope;
+  else if (d.grain !== undefined) { P.grain = d.grain !== '0'; if (P.grain) P.grainAmt = +d.grain; }
+  else if (d.gpx) P.grainPx = +d.gpx;
+  else if ('bloom' in d) P.bloom = !P.bloom;
+  else if ('vig' in d) P.vignette = !P.vignette;
+  else if ('fringe' in d) P.fringe = !P.fringe;
+  else if (d.shade !== undefined) { S.shade = +d.shade; applyShade(); }
+  else if (d.all) for (const ch of chars) if (ch.actions[d.all]) play(ch, d.all);
+  else if (d.live !== undefined) S.live = d.live === '1';
+  applyPost(); renderCtl();
+});
+
+// ---------- loop ----------
+function resize() {
+  const w = stage.clientWidth, h = stage.clientHeight, pr = renderer.getPixelRatio();
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+  sceneRT.setSize(w * pr, h * pr); normRT.setSize(Math.ceil(w * pr / 2), Math.ceil(h * pr / 2)); maskRT.setSize(Math.ceil(w * pr / 2), Math.ceil(h * pr / 2));
+  composer.setSize(w, h); bloomPass.resolution.set(w, h);
+  edgePass.uniforms.uRes.value.set(w * pr, h * pr); filmPass.uniforms.uRes.value.set(w * pr, h * pr);
+  applyPost();
+}
+addEventListener('resize', resize);
+const clock = new THREE.Clock(); let time = 0;
+const fogA = new THREE.Fog(LAYERS[0].fog[0], LAYERS[0].fog[1], LAYERS[0].fog[2]), fogB = new THREE.Fog(LAYERS[1].fog[0], LAYERS[1].fog[1], LAYERS[1].fog[2]);
+function drawInto(rt, override, clearColor, hide) {
+  const keep = [scene.background, scene.fog]; const vis = hide.map((o) => o.visible);
+  hide.forEach((o) => { o.visible = false; });
+  scene.background = clearColor; scene.fog = null; scene.overrideMaterial = override;
+  renderer.setRenderTarget(rt); renderer.clear(); renderer.render(scene, camera); renderer.setRenderTarget(null);
+  scene.overrideMaterial = null; scene.background = keep[0]; scene.fog = keep[1]; hide.forEach((o, i) => { o.visible = vis[i]; });
+}
+function frame() {
+  const dt = S.paused ? 0 : Math.min(clock.getDelta(), 0.1); time += dt;   // paused: the checks compare frames
+  for (const ch of chars) { undoTurns(ch); ch.mixer.update(dt); behave(ch, dt); }
+  // scroll: ease toward the target; with "settles on a layer", an idle half-way stop drifts to the nearer layer
+  if (S.snap && performance.now() - S.lastInput > 260 && !drag) S.target = S.target < 0.5 ? (S.target < 1e-3 ? 0 : S.target * 0.9) : (S.target > 1 - 1e-3 ? 1 : 1 - (1 - S.target) * 0.9);
+  S.s += (S.target - S.s) * (1 - Math.exp(-dt * 3.2)); if (Math.abs(S.target - S.s) < 1e-4) S.s = S.target;
+  const { pull, travel, swell } = path(S.s);
+  // framing: at a layer, its whole island in view from a little above; pulled back, the island floats small in the dark
+  const vf = THREE.MathUtils.degToRad(camera.fov) / 2, hf = Math.atan(Math.tan(vf) * camera.aspect);
+  const restD = Math.max(5.6 / Math.tan(hf), 3.2 / Math.tan(vf)), dist = restD + (72 - restD) * pull;   // at rest: the row large, the island's top filling the frame
+  const pitch = THREE.MathUtils.degToRad(9 + 18 * pull);
+  const ay = ISLAND_A.y + (ISLAND_B.y - ISLAND_A.y) * travel, az = ISLAND_A.z + (ISLAND_B.z - ISLAND_A.z) * travel;
+  camera.position.set(Math.sin(S.yaw) * Math.cos(pitch) * dist, ay + 0.8 + Math.sin(pitch) * dist, az + Math.cos(S.yaw) * Math.cos(pitch) * dist);
+  camera.lookAt(0, ay + 0.9 - 1.6 * pull, az);
+  if (S.cam) { camera.position.fromArray(S.cam.p); camera.lookAt(...S.cam.l); }   // the checks' close-ups (window.__r11.S.cam)
+  camera.updateMatrixWorld();
+  const y = camera.position.y;
+  LD.value.copy(lightW).transformDirection(camera.matrixWorldInverse);
+  for (const ch of chars) ch.hull.userData.HU.uOutline.value = (ch.outlinePx || 0) * (2 * dist * Math.tan(vf)) / stage.clientHeight;
+  // which layer we're at: background and fog switch half-way down, with the fog pushed back as the camera pulls away
+  const below = travel > 0.5, fk = Math.max(1, dist / restD);
+  scene.background = below ? LAYERS[1].bg : LAYERS[0].bg; scene.fog = below ? fogB : fogA;
+  fogA.near = LAYERS[0].fog[1] * fk; fogA.far = LAYERS[0].fog[2] * fk; fogB.near = LAYERS[1].fog[1] * fk * 2.5; fogB.far = LAYERS[1].fog[2] * fk * 2.5;
+  slabMat.uniforms.uTime.value = time;
+  // the creatures' lights
+  cast.updateMatrixWorld(true);
+  let gi = 0;
+  for (const ch of chars) for (const l of ch.lights) {
+    const pu = l.spec.pulse ? 1 - l.spec.pulse.depth * (0.5 + 0.5 * Math.sin(time * l.spec.pulse.hz * 6.2832 + l.phase)) : 1;
+    l.track(G.uGP.value[gi]); G.uGC.value[gi].copy(l.color).multiplyScalar((l.spec.intensity ?? 1) * pu * (1 + (ch.boost || 0)));   // (boost: the reaper's lure flares after a harvest)
+    G.uGR.value[gi] = Math.max((l.spec.radius || 1.2) * 2.2, 1.9) + Math.max(0, G.uGP.value[gi].y - ch.root.position.y) * 0.9;   // a lamp held high still reaches the ash   // the card's radii were set for close-ups; at set scale a lamp must reach the ash
+    for (const m of l.glowMats) m.color.copy(m.userData.base).multiplyScalar((0.55 + 0.45 * Math.min(l.spec.intensity ?? 1, 1)) * (0.75 + 0.25 * pu));
+    gi++;
+  }
+  if (gi > 8) throw new Error('more than 8 creature lights');
+  if (hole) {   // the hole's glow lights the back of the ledge
+    G.uGP.value[gi].copy(HOLE); G.uGC.value[gi].setRGB(0.45, 0.75, 1.0).multiplyScalar(0.9 + 0.1 * Math.sin(time * 0.7)); G.uGR.value[gi] = HOLE_R * 7; gi++;
+  }
+  for (const c of corals) {
+    c.k = Math.min(1, c.k + dt / 25);   // a harvested cluster grows its light back over ~25 s
+    for (const m of c.mats) m.uniforms.uK.value = c.k; for (const t of c.tips) t.scale.setScalar(0.3 + 0.7 * c.k);
+    G.uGP.value[gi].copy(c.pos); G.uGC.value[gi].copy(c.color).multiplyScalar(0.7 * c.k * (0.8 + 0.2 * Math.sin(time * 1.3 + c.ph))); G.uGR.value[gi] = 2.6; gi++;
+  }
+  coralU.uTime.value = time; shaftU.uTime.value = time;
+  for (const sft of shafts) { G.uGP.value[gi].copy(sft.base); G.uGC.value[gi].setRGB(0.42, 0.5, 0.62).multiplyScalar(sft.k); G.uGR.value[gi] = 2.2; gi++; }   // where a shaft lands, the ash is lit
+  for (; gi < MAXG; gi++) G.uGC.value[gi].setRGB(0, 0, 0);
+  if (S.onlyLight !== undefined) for (let i = 0; i < MAXG; i++) if (i !== S.onlyLight) G.uGC.value[i].setRGB(0, 0, 0);   // the light check: one lamp at a time
+  holeU.uTime.value = time;
+  for (const m of debris.children) { m.position.y = m.userData.y + Math.sin(time * 0.35 + m.userData.ph) * 0.3; m.rotation.y += m.userData.spin * dt; m.rotation.x += m.userData.spin * 0.4 * dt; }
+  if (motes) {
+    const a = motes.geometry.attributes.position, dr = motes.userData.drift;
+    for (let i = 0; i < a.count; i++) {
+      let x = a.getX(i) + dr.x * dt, yy = a.getY(i) + dr.y * dt + Math.sin(time * 0.7 + i) * 0.002, z = a.getZ(i) + dr.z * dt;
+      if (yy > 5) yy = 0; if (yy < 0) yy = 5; if (x > 9) x = -9; if (x < -9) x = 9;
+      a.setXYZ(i, x, yy, z);
+    }
+    a.needsUpdate = true;
+  }
+  // HUD: the layer's name, the boundary line where the rock's top is on screen, the depth marker
+  const lay = LAYERS[below ? 1 : 0];
+  $('layer').innerHTML = `${lay.name}<small>${lay.line}</small>`; $('layer').style.opacity = swell > 0.4 ? 0 : 1 - 0.6 * pull;
+  const bp = new THREE.Vector3(0, (ISLAND_A.y + ISLAND_B.y) / 2, 0).project(camera), by = (1 - bp.y) / 2 * stage.clientHeight;
+  $('bound').style.top = `${by}px`; $('bound').style.display = bp.z < 1 && by > 0 && by < stage.clientHeight ? '' : 'none';
+  $('depthMark').style.top = `calc(${S.s * 100}% - 2px)`;
+  // post: depth and colour, then (only when needed) normals and the cast's mask
+  edgePass.uniforms.uSwell.value = swell;
+  edgePass.uniforms.cameraNear.value = camera.near; edgePass.uniforms.cameraFar.value = camera.far;
+  renderer.setRenderTarget(sceneRT); renderer.render(scene, camera); renderer.setRenderTarget(null);
+  const extras = [motes, ...undersides, belowFloor, cap, ...corals.map((c) => c.grp), ...shafts.map((x) => x.m)].filter(Boolean);
+  if (P.edge && P.creases && swell < 0.001) drawInto(normRT, NORMAL, FLAT, [motes, hole, ...shafts.map((x) => x.m)].filter(Boolean));
+  if (P.edge && P.scope === 'cast' && swell < 0.001) drawInto(maskRT, WHITE, BLACK, [...extras, envRoot, hole, debris].filter(Boolean));
+  filmPass.uniforms.uTime.value = time;
+  composer.render(dt);
+  if (awake()) requestAnimationFrame(frame); else sleeping = true;
+}
+// sleep when the page scrolls this frame out of view (the review page posts {visible}) or the tab is hidden
+let shown = true, sleeping = false;
+const awake = () => shown && document.visibilityState === 'visible';
+const wake = () => { if (sleeping && awake()) { sleeping = false; clock.getDelta(); requestAnimationFrame(frame); } };
+addEventListener('message', (e) => { if (e.data && typeof e.data.visible === 'boolean') { shown = e.data.visible; wake(); } });
+document.addEventListener('visibilitychange', wake);
+
+window.__r11 = { get envRoot() { return envRoot; }, setNeck: (v, b) => { COW_NECK = v; if (b !== undefined) COW_BODY = b; }, corals, G, S, P, applyPost, renderCtl, chars, scene, renderer, sceneRT, composer, edgePass, bloomPass, filmPass, camera, ready: () => chars.filter(Boolean).length === 4 && !!envRoot };
+resize(); renderCtl();
+try {
+  await Promise.all([loadEnv(), ...CHARS.map((id, k) => loadChar(id, k))]);
+} catch (err) { const p = document.createElement('p'); p.className = 'err'; p.textContent = String(err); document.body.prepend(p); throw err; }
+applyShade();
+frame();
+</script>
+</body>
+</html>

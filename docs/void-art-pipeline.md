@@ -36,7 +36,7 @@ not used for this work: one Blender was shared by many agents.
 | 5 | Rig and clips | agent | `rig.py` weight check, `check_r8.py` |
 | 6 | Screen print and texture review | agent, then an independent reviewer | `check_r8.py`, budgets, `glb_colors.py` |
 | 7 | Environments | agent (owner may re-pick the thumbnail) | `check_env.py` |
-| 8 | The viewer | owner looks | `inline.py` and the viewer fail loudly |
+| 8 | The viewer | owner looks | `inline.py` and the viewer fail loudly; the viewer checks (below) |
 
 ### 1. Personality card
 
@@ -174,6 +174,44 @@ Three sets were built, one per stack layer: `geode` (Bandgap), `engine` (Kernel)
 - The viewer lights the cast with the set's `key`, draws the set unlit, and adds each character's declared lights
   every frame from the light node's position, on the body, the floor and the set (scaled by the set's `glow`). It
   throws if a light node is missing from the GLB, has no mesh, or a character declares more than two lights.
+
+## Checks along the way
+
+Each checkpoint below has to pass before its step counts as done. A check that only prints is not a check: report
+what it found to the owner, or stop on it. The probes live in `art/void/pipeline/viewer-checks/`. `run.sh <out>
+'<steps>'` starts a static server and a muted headless Chrome on a fresh profile, shoots each step to
+`r11-<name>.png`, prints the step's value and any console errors, and always stops both programs.
+
+1. **Card and thumbnails (steps 1–2).** The owner has seen and answered them; nothing is built on a pick the owner
+   has not made.
+2. **Build (step 4).** `kit.py` contact and silhouette checks pass. Look at one render from the camera the viewer
+   will use, not only the build camera.
+3. **Rig and clips (step 5).** `rig.py` weight check and `check_r8.py` pass. Play every clip once in the viewer
+   and look at its first, middle and last frame.
+4. **Textures (step 6).** `glb_colors.py` reads the colour attribute you meant to export. Look at the grain at
+   viewer distance as well as in the close-up. Write each downloaded texture into `refs/textures/manifest.jsonl`
+   (library, licence, URL, tile size, what it is used for) in the same step.
+5. **Sets (step 7).** `check_env.py` passes. Look at the set from the viewer's resting camera and from its
+   pulled-back camera; a cut or a missing bake shows as holes or smeared streaks at the edge.
+6. **Viewer, after every change:**
+   - **No console errors** (`shoot.mjs` prints them).
+   - **The subject is lit, measured on the subject.** `front-brightness.js` reads each character's front
+     (0–255). A dark figure against a lit set still averages fine over the whole frame, so the frame's mean is
+     not evidence. Round 11 had a reaper at about 20–40 while the frame was fine.
+   - **Each lamp lands where it is.** `lights-one-at-a-time.js` pauses the scene and turns on one light slot at a
+     time, then reports how much it lit and how far that lit patch's centre sits from the lamp on screen.
+     `ash-under-lamps.js` reads the ash directly under a lamp with it off and on. A lamp that adds nothing to the
+     ground under it is a bug; in round 11 it was a light radius commented out by a misplaced comment.
+   - **Colour cast.** Look for a tint that the textures don't explain. A teal key light times a warm photo texture
+     reads as olive or green; the set's fill and grade are kept near neutral for that reason.
+   - **Every view, looked at:** at rest, part-way, pulled back to the island, the layer below, and a close-up of
+     anything new (a pose, a behaviour, a texture). Pause (`S.paused`) before comparing two frames, or the
+     animation shows up as the difference.
+   - **Poses checked by eye from the side.** A bone's bend direction is a guess until a side-on shot shows it;
+     the cow's neck sign was found that way.
+   - **Behaviours return home.** With "living in the set" switched off, every character is back on its mark.
+7. **Stop your own programs.** Every headless Chrome and static server you started is stopped after the run;
+   check with `ps -p`.
 
 ## Lessons
 
