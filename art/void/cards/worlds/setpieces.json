@@ -1,0 +1,50 @@
+[
+  {
+    "id": "userspace",
+    "layers": ["Application", "Runtime", "Libraries", "OS userspace"],
+    "gist": "Where people's programs live: busy, lit, a little chaotic, everything waiting on something else.",
+    "centres": [
+      { "id": "wheel", "name": "The event loop", "idea": "A colossal wheel, half Ferris wheel, half mill wheel, turning one tick at a time; the islands ride round it. A queue of lanterns (callbacks) waits at the bottom to board.", "odd": "Now and then the wheel stalls (a blocking call) and every island turns to glare at the one that did it." },
+      { "id": "cloud", "name": "The cloud", "idea": "A huge cumulus with server racks showing through its gaps; the islands orbit it and it rains packets on them.", "odd": "A sign on its side: THERE IS NO CLOUD, IT'S JUST SOMEONE ELSE'S COMPUTER." },
+      { "id": "cursor", "name": "The cursor", "idea": "A monolith-sized text cursor standing in the dark, blinking; the islands orbit it like attention orbits a caret. It is the player's own cursor, seen from outside.", "odd": "It blinks slower when you stop typing, and faster when you're close to an answer." }
+    ],
+    "islands": [
+      ["Game of Life meadow", "Application", "the grass lives and dies by Conway's rules; a glider crosses it now and then"],
+      ["The settings maze", "Application", "a hedge maze of nested menus; the exit is under Advanced"],
+      ["The loading-spinner well", "Application", "a well whose water spins forever; nobody has seen the bottom load"],
+      ["The garbage collector's yard", "Runtime", "a cart sweeps up everything nothing points to; it stops the whole island while it works"],
+      ["The JIT forge", "Runtime", "the paths people walk most get hammered into glowing roads"],
+      ["Deadlock Diner", "Runtime", "five philosophers, five forks, no dinner"],
+      ["The node_modules canyon", "Libraries", "a canyon with no visible floor, its walls made of crates"],
+      ["The keystone", "Libraries", "a tall tower held up by one tiny brick someone maintains alone"],
+      ["The egg islands", "Libraries", "Big-Endian and Little-Endian, at war over which end of the egg to open"],
+      ["The daemon kennels", "OS userspace", "kennels of sleeping daemons; a cron alarm clock wakes one on schedule"],
+      ["Port Town", "OS userspace", "docks numbered 22, 80 and 443; a lighthouse on 53 answers questions about names"],
+      ["The /tmp beach", "OS userspace", "the tide wipes it clean at every reboot; sandcastles anyway"],
+      ["The Epoch Observatory", "OS userspace", "an astronomer counts the seconds since 1970, nervously, toward 2038"]
+    ]
+  },
+  {
+    "id": "kernel",
+    "layers": ["Kernel", "Drivers"],
+    "gist": "Where the operating system works: orderly, mechanical, strict about who may cross which line.",
+    "centres": [
+      { "id": "orrery", "name": "The scheduler", "idea": "A giant clockwork orrery; the islands ride its gear arms, and one spotlight gives each its time slice in turn.", "odd": "A low-priority island holds the lock a high-priority one needs, and the whole orrery visibly jams (priority inversion)." },
+      { "id": "storm", "name": "The interrupt storm", "idea": "A standing thunderhead; each lightning strike hits an island, which drops what it was doing to answer it.", "odd": "Some strikes are just the keyboard." },
+      { "id": "rings", "name": "The rings", "idea": "The protection rings made literal: concentric walls around a bright core (ring 0), islands orbiting between them, gates where a syscall may pass inward.", "odd": "Rings 1 and 2 are built, signposted and completely empty: almost nobody uses them." }
+    ],
+    "islands": [
+      ["The syscall toll gate", "Kernel", "the one narrow way from user space in; every request is checked"],
+      ["The OOM killer's yard", "Kernel", "when memory runs out, someone is chosen; the reaper works here"],
+      ["The page-table archive", "Kernel", "filing cabinets that say where everything really is"],
+      ["The panic room", "Kernel", "a room where everything stopped mid-motion under one red sign"],
+      ["The semaphore railway", "Kernel", "signal arms that let one train onto the shared track at a time"],
+      ["The fork orchard", "Kernel", "every tree splits into two identical trees when touched (the COW is delighted)"],
+      ["The interrupt bell field", "Drivers", "a bell rope for every IRQ line; someone is always ringing one"],
+      ["The USB bridge", "Drivers", "connects on the third try: wrong way, wrong way, right way"],
+      ["The printer swamp", "Drivers", "lp0 on fire (a real kernel message), and nobody is surprised"],
+      ["The DMA canal", "Drivers", "barges carry data straight past the town without asking the CPU"],
+      ["The blob vault", "Drivers", "sealed binary blobs that make things work; nobody may read them"]
+    ]
+  }
+]
