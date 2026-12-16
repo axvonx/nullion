@@ -327,12 +327,6 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
   invented names off the model, but sends 8 to 12% of real answers to the nightly batch instead of the live judge
   (`design/junk-probe/2026-12-05.md`).
 
-- **True Endless's name (2026-12-03):** working names agreed: the Nulland Void, nicknamed Nothing, with
-  Nulltopia as its main region. Also agreed: it is a stroll, arrivals have forms,
-  corruption is a rare event, and the Field Manual becomes three volumes (one home volume per
-  entry, one habitat strip per page), which can be built first. Still open: the copy lines, whether an
-  answer calls its subject into the scene, and which lore threads to keep. All of it is pinned in `docs/decisions.md` ("True Endless: name, fiction and shape").
-
 - **Setpieces (2026-12-02):** the reworks run in batches (`docs/art-style.md`, "Setpieces"); look at each batch in
   the browser as it lands. S5 is agreed and True Endless is exempt.
 - **Field Manual gaps (2026-12-02):** 58 world things have no page. They are listed exactly in `KNOWN_UNPAGED`

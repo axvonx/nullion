@@ -67,6 +67,29 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     from the ones kept. **The pairing (owner, 2026-12-16):** woodblock for user space, chiaroscuro brass for kernel and
     drivers, and a deeper, redder cut of the brass below the OS (`brass-deep`). The Bit Flip reef joins the black
     hole as a sixth island (layer: any, from the Bit Flip tier), beside the standby lighthouse.
+    *Round 4, the open questions (owner, 2026-12-16):* (1) **the worlds are a reconstruction:** everything erased
+    grows back into the machine it came from, the same stack rebuilt from memory and a little wrong (the islands'
+    funny business is the "sometimes wrong"); the settled commons (Nulltopia, the quarters, PID 0) is the floor, the
+    Landauer abyss grown into a town. (2) **The stroll goes up:** you arrive in the abyss and climb through the worlds
+    toward Application; the scroll rule flips (free down to the floor, up only as far as you have earned). (3) **One
+    black hole:** the exit wakes the world's hole, which takes the worlds from the floor up, the island you are on
+    last; the 2026-12-03 "a black hole flies in" is replaced. (4) **Landing:** you zoom into one island at a time while
+    the world orbits behind it; the cursor walks the island; each island has a terminal whose prompt comes from its
+    layer, and residents land on the island where they were answered. (5) **Arrivals:** every answer brings a resident
+    from the cast carrying the answer's name, its form set by the tier; an answer that is already an entity brings that
+    entity instead, with an arrival card in Volume III. (6) **Scope before shipping: medium:** two centrepieces per
+    world (the event loop and the tower; the scheduler and the clock or the carceri; the black hole and the ferry) and
+    three islands per layer. (7) **Into the game:** three.js from npm in its own lazily loaded chunk, fetched only at the
+    door; the debug build first, reached from the True Endless debug entry, with a budget before release of under 8 MB,
+    60 fps on a laptop and 30 on a mid-range phone. (8) **Pixelation:** decided from a side-by-side of each paired look
+    at three pixel sizes, ink lines drawn after the pixelation. (9) **The lines:** entering "Here goes Nothing"; the
+    reveal "You have reached the end of Endless." then "Nothing lies beyond."; in place of hearts "Nothing to lose";
+    the menu headline "Nothing is ticking." (sentence case); leaving "Nothing was lost." (10) **Lore:** threads (b) to
+    (e) stay beside the lead (a); undefined behaviour and the resort framing go on file; dreams as the day's residue and
+    an afterlife for dead tech are pinned as alternatives (`pins/void-lore-alternatives.md`). (11) **Quick jump** is
+    final as designed for Endless; inside the Void the scroll rule replaces it. (12) **The Void ships before
+    achievements:** the door is depth alone; The Full Stack and the Void's achievements come in the achievements
+    session.
   - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
     hot water); (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be
