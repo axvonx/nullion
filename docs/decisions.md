@@ -56,9 +56,10 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     settles on the nearest island when you let go. The first set piece, the black hole (working name "Below the
     horizon"), holds the deepest four layers (Firmware to Ring −3), with the Landauer abyss as its innermost island;
     its composition is the edge-on disk with the lensed halo and falling debris streams. Islands going forward to
-    modelling: the POST orchard, the guest house, SMRAM and the Bit Flip reef. The proposed split of the ten layers (not yet
-    answered) is user space (Application to OS userspace), kernel and drivers, and below the OS. Each world keeps its
-    alternatives until the owner picks (owner, 2026-12-16): user space the event loop or the tower; kernel and drivers the
+    modelling: the POST orchard, the guest house, SMRAM and the Bit Flip reef. The working split of the ten layers (owner,
+    2026-12-16) is user space (Application to OS userspace), kernel and drivers, and below the OS. The leads (owner,
+    2026-12-16): the event loop for user space, the scheduler for kernel and drivers, the overview pick for the black
+    hole. The alternatives stay on file: user space the event loop or the tower; kernel and drivers the
     scheduler, the clock or the carceri; below the OS the overview pick or the ferry (`art/void/cards/worlds/`).
   - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
