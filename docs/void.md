@@ -1,0 +1,187 @@
+# The Nulland Void
+
+The spec to build the Void from. It gathers the settled decisions; their history, with the owner's reasons and the
+options turned down, stays in `docs/decisions.md` under "True Endless: name, fiction and shape" (design session 2
+and rounds 2 to 5). Each section names the round it comes from. How the 3D characters and sets are made is
+`docs/void-art-pipeline.md`. Where a later round replaced an earlier one, only the later one is here.
+
+## What it is
+
+The Nulland Void is the realm under Endless's bottom, the Landauer limit. It replaces the working name "True
+Endless"; "Endless" keeps its name (2026-12-03). It is a separate stack from Endless, and its play-through is a
+**stroll** (`docs/modes.md`, "Words for a play-through").
+
+Names (working, 2026-12-03; nothing renamed in code):
+
+- the realm is **the Nulland Void** ("Null and Void");
+- everyone in it calls it **Nothing**, and the nickname carries the joke in copy;
+- **Nulltopia** is its main settled region or civilisation.
+
+**The lead story** (lore thread (a), 2026-12-03): Landauer's limit is the price of erasing a bit. Erasing means
+resetting to zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm.
+
+**The threads that support it** (2026-12-03; kept beside the lead in round 4):
+
+- (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be undone;
+- (c) reversible computing only stays free if it goes slowly, which is why this is a stroll;
+- (d) every null pointer points here, and the far side of `/dev/null` rains down;
+- (e) the natives are the falsy family (nil, None, undefined, NaN, void, the empty string, negative zero) and the
+  erased (unsaved documents, dropped tables, closed tabs).
+
+**The worlds are a reconstruction** (round 4): everything erased grows back into the machine it came from, the same
+stack rebuilt from memory and a little wrong. The islands' funny business is the "sometimes wrong". The settled
+commons (Nulltopia, the quarters, PID 0) is the floor: the Landauer abyss grown into a town.
+
+**Why the player is here** (2026-12-03): the player is a stack frame with a return address, the only thing here with
+somewhere to go back to. Each answer calls its subject back into the scene ("a thing is lost only when nothing refers
+to it").
+
+On file, not the lead (round 4): undefined behaviour and the resort framing. Pinned as alternatives to add alongside
+the lead: dreams as the day's residue and an afterlife for dead tech (`pins/void-lore-alternatives.md`).
+
+The wider lore brainstorm (how things get here, the Zero Page and the COWs, inversions, forms, corruption weather,
+region seeds) is in `docs/decisions.md`; it is material to draw from, not settled spec, except where a section below
+says so.
+
+## Getting in: the door
+
+The door is **depth alone**: reaching the Landauer limit in Endless (design session 2; round 4 (12)). Achievements
+do not gate it; the Void ships before them. Endless was retuned so a good player sometimes gets there (round 2 (12),
+shipped: `docs/modes.md`, Frames).
+
+**"Here goes Nothing"** (round 5 (1)): a floating black hole beside Endless's end card. It plays the same door as
+fast travel. The finale's own hole has gone by the time the card shows.
+
+**The door's timing** (round 5 (2)):
+
+1. the hole flies to the centre (0.9 s);
+2. the screen is pulled into it and darkens (by 2.4 s);
+3. the hole swells over everything as its glow dies (black at about 2.9 s);
+4. half a second of black;
+5. the Void fades in at the abyss (by 5.4 s).
+
+Never through white, no pop. The hole's look and pull are still to redo, after the finale's real black hole
+sequence (round 5).
+
+**Fast travel** (round 5 (3)): the same floating hole beside the prompt, in Endless only, once the player has been
+through "Here goes Nothing". Jumping saves the run (resumable) and marks it jumped, so depth achievements don't count
+for it.
+
+**Quick jump's rail** (round 2 (11); round 4 (11); round 5 (6)): quick jump is final as designed for Endless: stops
+unlock by best depth, a card explains each jump, a jumped run is marked and earns no depth achievements, and it lives
+in the menu (the Esc overlay) in the game's UI style. The hole replaces the Landauer stop; the rail keeps its depth
+stops. Inside the Void, the scroll rule replaces quick jump.
+
+**The hole is live 3D** (round 5 (4)): its canvas is made only while it is visible and torn down before the finale.
+It is tested beside the finale in real Chrome before building further (the prototype's hole blanked the finale in a
+headless browser; cause not found).
+
+## Worlds and islands
+
+The Void's layers are grouped into **set pieces** (round 3). Each is a world around one centrepiece, and the world's
+layers are islands that orbit it: deeper is inner, lower and faster. Set pieces are picked at random, and each draws a
+few islands from its own pool.
+
+**The three worlds** (round 3), splitting the ten layers:
+
+| World | Layers | Lead centrepiece | Second centrepiece (round 4 (6)) |
+|---|---|---|---|
+| User space | Application to OS userspace | the event loop | the tower |
+| Kernel and drivers | Kernel, Drivers | the scheduler | the clock or the carceri |
+| Below the OS ("Below the horizon", working name) | Firmware to Ring −3 | the black hole (the overview pick) | the ferry |
+
+The black hole's composition is the edge-on disk with the lensed halo and falling debris streams. Its innermost
+island is the Landauer abyss (round 3). Islands going forward to modelling: the POST orchard, the guest house, SMRAM
+and the Bit Flip reef. The Bit Flip reef is a sixth island of the black hole (layer: any, from the Bit Flip tier),
+beside the standby lighthouse (round 3).
+
+There is **one black hole** (round 4 (3)): the world's own. Its cards and references are in
+`art/void/cards/setpiece-blackhole/` and `art/void/cards/worlds/`.
+
+## The stroll
+
+**No clock, no hearts** (2026-12-03): no watchdog, no hearts. Looking is free, since only erasure costs.
+
+**Direction: up** (round 4 (2)): you arrive in the abyss and climb through the worlds toward Application. The scroll
+goes freely down to the floor, and up only as far as you have earned. It settles on the nearest island when you let go
+(round 3).
+
+**Landing** (round 4 (4)): you zoom into one island at a time while the world orbits behind it. The cursor walks the
+island. Each island has a terminal whose prompt comes from its layer; you take a prompt when you want one (design
+session 2 (1)).
+
+**Arrivals** (round 4 (5)): every accepted answer brings a resident from the cast carrying the answer's name, its
+form set by the tier. Answers have no art of their own, so a summon brings a drawable resident, not the thing (design
+session 2 (1)). An answer that is already an entity brings that entity instead, with an arrival card in Volume III of
+the Field Manual. Residents land on the island where they were answered.
+
+The Field Manual's Volume III (2026-12-03; built blank 2026-12-14, `docs/field-manual.md`, "Volumes") holds the Void's
+natives (full written pages: the falsy family, COWs, PID 0) and arrival cards (a slim card pointing to the upstairs
+page, collecting form stamps; a form's prose is one line for the whole realm). Its strip has one cell per region.
+
+**Leaving** (2026-12-03; round 4 (3)): you leave only by summoning the Landauer limit, the one irreversible act down
+here. Summoning it is `return`: popping the frame is the erasure. The exit wakes the world's hole, which takes the
+worlds from the floor up, the island you are on last. It must read as waking or paying the bill, not as destroying a
+place the player collects in. The end card shows what was found this visit.
+
+## The lines
+
+Exact copy (round 4 (9)):
+
+- entering: "Here goes Nothing"
+- the reveal: "You have reached the end of Endless." then "Nothing lies beyond."
+- in place of hearts: "Nothing to lose"
+- the menu headline: "Nothing is ticking." (sentence case)
+- leaving: "Nothing was lost."
+
+## The look
+
+**3D for the Void only** (round 2 (10)): three.js; upstairs stays 2D. Crossing from flat 2D to 3D at the Landauer
+limit is the reveal. The view is an overview that descends region by region, with a zoom into a close-up of one
+region (now the island landing above).
+
+**The cast** is settled on the WIP blend (round 3): lantern-creature forms, printed like a screen print, with flowing
+cloth, living motion and lights the clips act with (`docs/void-art-pipeline.md`).
+
+**A design language per world** (round 3, "Design languages" and "The pairing"):
+
+- user space: woodblock;
+- kernel and drivers: chiaroscuro brass;
+- below the OS: a deeper, redder cut of the brass (`brass-deep`).
+
+Photographic glow, engraving, lantern dusk and board and silkscreen stay on file
+(`art/void/cards/worlds/languages.json`).
+
+**Pixelation: none for the whole render** (round 5 (8)). Pixelating only the borders, or other partial treatments,
+are to be tried.
+
+**The UI** (round 5 (5)): the Void gets its own UI design language, not the game's buttons and panels. Directions
+for it come first; meanwhile the door and fast travel are built in the debug build with placeholder styling.
+
+## Tech and budget
+
+Round 4 (7):
+
+- three.js from npm, in its own lazily loaded chunk, fetched only at the door;
+- the debug build first, reached from the True Endless debug entry;
+- the budget before release: under 8 MB, 60 fps on a laptop and 30 on a mid-range phone.
+
+The door's hole canvas exists only while visible and is torn down before the finale (round 5 (4), above).
+
+## Scope before shipping
+
+Medium (round 4 (6)): two centrepieces per world (the table above) and three islands per layer.
+
+The Void ships before achievements (round 4 (12)): The Full Stack and the Void's achievements come in the
+achievements session.
+
+## Open
+
+- The Void's UI design language: directions not yet drawn (round 5 (5)).
+- Partial pixelation (borders only, or other treatments): to be tried (round 5 (8)).
+- The hole's look and pull: to redo after the finale's real black hole sequence (round 5).
+- Kernel and drivers' second centrepiece: the clock or the carceri (round 4 (6)).
+- Where the alternative lore framings would show (copy, a region, an event, Field Manual prose) without competing
+  with the lead (`pins/void-lore-alternatives.md`).
+- The Void's menu: whether it summons the Landauer limit as its exit (`docs/decisions.md`, "Menu").
+- The Full Stack and the Void's achievements: the achievements session (round 4 (12)).
