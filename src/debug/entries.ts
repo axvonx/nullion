@@ -10,6 +10,7 @@ import { BANK_LABEL, VERSION_LABEL } from '../version';
 import { GLITCH_LINES, TABLE_CHECK_ANIMS, type Demos } from './demos';
 import type { DebugHooks, StackChoice } from './menu';
 import { playerMode } from './player-mode';
+import { landInVoid } from './void-door';
 import { voidEntered } from './void-entered';
 import { scrollFinale } from './scroll-finale';
 import { quipPanel } from './quip-panel';
@@ -279,6 +280,14 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       get: () => voidEntered.isOn(),
       set: (v) => voidEntered.set(v),
       default: false,
+    },
+    {
+      id: 'events.landInVoid',
+      group: 'Events',
+      label: 'Land in the Void (its menu, without the door)',
+      kind: 'action',
+      keywords: 'nulland void menu lantern landing summon landauer',
+      run: () => void landInVoid(),
     },
     {
       id: 'events.playerMode',

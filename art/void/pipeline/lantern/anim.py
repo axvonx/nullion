@@ -3,7 +3,7 @@
 Squash, stretch and bend are mesh deformations (SimpleDeform modifiers keyed per frame), not image warps: the
 "Pixar" rubber the owner asked to try. Embers are particles shed from the mouth. Paper: ambientCG Paper003 (CC0).
 """
-import bpy, bmesh, math, sys, os, random
+import bpy, bmesh, json, math, sys, os, random
 from mathutils import Vector
 
 argv = sys.argv[sys.argv.index('--') + 1:]
@@ -220,7 +220,16 @@ def flicker(R, B, F, br, sd, bd, ps, n):
 def hero(R, B, F, br, sd, bd, ps, n):
     key(R, 'rotation_euler', 1, math.radians(-4), 1); key(br.outputs[0], 'default_value', 1, 1.05)
 
-CLIPS = {'hero': (1, hero), 'idle': (72, idle), 'walk': (44, walk), 'flyin': (54, flyin), 'launch': (54, launch), 'no': (40, no),
+def walkup(R, B, F, br, sd, bd, ps, n):
+    # walk's mirror for moving up a line: a dip first (anticipation), rise with a lean the other way, overshoot,
+    # stretch as it settles, right itself
+    seq = [(1, -0.45, 0, 0, 0), (6, -0.52, 2, -0.08, 0), (14, -0.07, -10, 0.18, 0.25), (19, 0.07, -6, 0.04, 0.1),
+           (23, 0.02, 4, -0.12, -0.12), (28, -0.02, -2, 0.05, 0.05), (34, 0.0, 0, -0.02, 0.0), (n, 0.0, 0, 0, 0)]
+    for f, z, tilt, st, bend in seq:
+        key(R, 'location', f, z, 2); key(R, 'rotation_euler', f, math.radians(tilt), 1); key(sd, 'factor', f, st); key(bd, 'angle', f, bend)
+    for f in (1, n): key(br.outputs[0], 'default_value', f, 1.0)
+
+CLIPS = {'hero': (1, hero), 'walkup': (44, walkup), 'idle': (72, idle), 'walk': (44, walk), 'flyin': (54, flyin), 'launch': (54, launch), 'no': (40, no),
          'select': (36, select), 'gust': (60, gust), 'flicker': (48, flicker)}
 
 for name, (n, fn) in CLIPS.items():
@@ -231,6 +240,19 @@ for name, (n, fn) in CLIPS.items():
     fn(R, B, F, br, sd, bd, ps, n); ease_all()
     if name == 'hero':  # large and close: the paper scan's detail at the size a fly-in would show it
         sc.render.resolution_x = sc.render.resolution_y = 1400; sc.camera.data.lens = 125; sc.eevee.taa_render_samples = 64
+    if os.environ.get('MENU'):
+        # for the Void's menu: the camera rides the lantern's travel, so a frame holds only its shape (lean,
+        # stretch, bend, light); the travel is saved as offsets for the menu to apply at any distance. Embers are
+        # drawn by the menu, so none here.
+        ps.render_type = 'NONE'
+        cam = sc.camera; c = cam.constraints.new('COPY_LOCATION'); c.target = R; c.use_offset = True
+        sc.render.resolution_x = sc.render.resolution_y = 448
+        sc.camera.data.lens = 50 * 640 / 448  # the same scale as the 640-wide clips: about 22 dither px tall at K = 7
+        offs = []
+        for f in range(1, n + 1):
+            sc.frame_set(f); offs.append([round(R.matrix_world.translation.x, 4), round(R.matrix_world.translation.z, 4)])
+        os.makedirs(f'{OUT}/{name}', exist_ok=True)
+        json.dump({'frames': n, 'offsets': offs}, open(f'{OUT}/{name}/offsets.json', 'w'))
     os.makedirs(f'{OUT}/{name}', exist_ok=True); sc.render.filepath = f'{OUT}/{name}/f'
     bpy.ops.render.render(animation=True)
     print('CLIP', name, n)

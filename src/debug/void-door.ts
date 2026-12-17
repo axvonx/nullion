@@ -8,9 +8,9 @@
  *     no clock running: the run's deadlines are wall-clock and never pause (docs/persistence.md, anti-cheese), so a
  *     jump mid-prompt would come back to a timed-out round. Jumping marks the run (`Game.jump`; it stays saved).
  *
- * The hole is torn down (its WebGL context with it) whenever it leaves the screen and before the finale. The Void
- * isn't in the game yet: the door lands on a placeholder that says so and leads back. three.js and the door's code
- * load only when a hole is first needed.
+ * The hole is torn down (its WebGL context with it) whenever it leaves the screen and before the finale. The door
+ * lands on the Void's menu (`ui/void-menu.ts`); its last line, summoning the Landauer limit, leads back (Void round 7
+ * (2)). three.js and the door's code load only when a hole is first needed.
  */
 import type { Game } from '../game/game';
 import { reducedMotion } from '../looks';
@@ -22,13 +22,26 @@ type Where = 'card' | 'prompt';
 
 /** Debug text (debug-only words stay in code, docs/writing.md); the label moves to writing/ when the door ships. */
 const LABEL = 'Here goes Nothing';
-const LANDING = { line: 'Nothing lies beyond.', note: 'The Void isn’t built yet: this is where the door lands.', back: 'Back' };
 
 const visible = (el: Element | null): el is HTMLElement => {
   if (!(el instanceof HTMLElement)) return false;
   const r = el.getBoundingClientRect();
   return r.width > 4 && r.height > 4 && getComputedStyle(el).visibility !== 'hidden' && getComputedStyle(el).display !== 'none';
 };
+
+/**
+ * Land in the Void without the door (the inspector's Events, and `?void=1`): the menu over black, fading in and out,
+ * for working on the Void's screens without playing Endless to the bottom first.
+ */
+export async function landInVoid(): Promise<void> {
+  const { VoidMenu } = await import('../ui/void-menu');
+  const fade = (el: HTMLElement, from: number, to: number) =>
+    el.animate([{ opacity: from }, { opacity: to }], { duration: reducedMotion() ? 0 : 600, fill: 'forwards' }).finished;
+  const menu = new VoidMenu({ reduced: reducedMotion, leave: () => void fade(menu.el, 1, 0).then(() => menu.destroy()) });
+  document.body.append(menu.el);
+  await fade(menu.el, 0, 1);
+  await menu.start();
+}
 
 export function mountVoidDoor(o: { hud: Hud; game: () => Game }) {
   let door: VoidDoor | null = null;
@@ -73,25 +86,20 @@ export function mountVoidDoor(o: { hud: Hud; game: () => Game }) {
     inVoid = true;
     at = null; // the door owns the hole until it lands (and takes it away); a fresh one shows on the way back
     if (from === 'prompt') o.game().jump();
-    const landing = document.createElement('div');
-    landing.style.cssText =
-      'position:fixed;inset:0;z-index:61;background:#000;display:grid;place-content:center;gap:18px;text-align:center;color:#ebe6d6;font:400 15px/1.4 system-ui,sans-serif;';
-    const line = Object.assign(document.createElement('div'), { textContent: LANDING.line });
-    line.style.fontSize = '22px';
-    const note = Object.assign(document.createElement('div'), { textContent: LANDING.note });
-    note.style.cssText = 'color:#8b8598;font:13px/1.4 system-ui,sans-serif;';
-    const back = Object.assign(document.createElement('button'), { type: 'button', textContent: LANDING.back });
-    back.style.cssText = 'justify-self:center;font:inherit;padding:6px 16px;background:#131118;color:#ebe6d6;border:1px solid #4f4861;cursor:pointer;';
-    landing.append(line, note, back);
-    await d.open(landing);
-    if (from === 'card') voidEntered.set(true);
-    back.addEventListener('click', () => {
-      d.restore();
-      landing.animate([{ opacity: 1 }, { opacity: 0 }], { duration: reducedMotion() ? 0 : 600, fill: 'forwards' }).finished.then(() => {
-        landing.remove();
-        inVoid = false;
-      });
+    const { VoidMenu } = await import('../ui/void-menu');
+    const menu = new VoidMenu({
+      reduced: reducedMotion,
+      leave: () => {
+        d.restore();
+        menu.el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: reducedMotion() ? 0 : 600, fill: 'forwards' }).finished.then(() => {
+          menu.destroy();
+          inVoid = false;
+        });
+      },
     });
+    await d.open(menu.el);
+    if (from === 'card') voidEntered.set(true);
+    await menu.start();
   };
 
   const tick = () => {
@@ -108,4 +116,5 @@ export function mountVoidDoor(o: { hud: Hud; game: () => Game }) {
     });
   };
   requestAnimationFrame(tick);
+  if (new URLSearchParams(location.search).has('void')) setTimeout(() => void landInVoid(), 1200);
 }

@@ -208,11 +208,16 @@ Round 4 (7):
 
 The door's hole canvas exists only while visible and is torn down before the finale (round 5 (4), above).
 
-**Built so far (2026-12-16, the debug build only):** the door. `src/render/void-hole.ts` is the hole (three.js; the
+**Built so far (the debug build only):** the door (2026-12-16) and the landing menu (2026-12-17). `src/render/void-hole.ts` is the hole (three.js; the
 only module that imports it, so three.js loads only when a hole first shows, in its own chunk; the release build
 carries none of it). `src/ui/void-door.ts` floats it and plays the door on the round 5 timings (reduced motion: a
-plain fade). `src/debug/void-door.ts` decides where it shows and lands on a placeholder ("Nothing lies beyond.", and
-Back) until the Void itself is in the game; the inspector's Events toggle "Been through the Void" sets the unlock
+plain fade). `src/debug/void-door.ts` decides where it shows and lands on the Void's menu, `src/ui/void-menu.ts` (round 7 (1)):
+lantern light, "Nothing is ticking.", the lantern flying in, walking, hopping, shaking its head at a line not built
+yet and now and then catching a gust; its last line summons the Landauer limit, asks once more, and the lantern
+launches away as the door gives the game back (round 7 (2)). The lantern is the atlas `src/ui/void-menu/lantern.png`
+and `lantern.json`, made by `art/void/pipeline/lantern/anim.py` (`MENU=1`) and `menupost.py`. Events → "Land in the
+Void" (or `?void=1`) opens the menu without the door; `--void-font` on `.void-menu` tries a font. The inspector's
+Events toggle "Been through the Void" sets the unlock
 (`void.entered`, `src/debug/void-entered.ts`). A jump marks the run (`Game.jump`: `jumped` in the run save, `j` in
 the run log). Fast travel shows only between rounds, when no clock runs: an Endless round's deadline is wall-clock and
 never pauses (`docs/persistence.md`, anti-cheese), so a jump mid-prompt would come back to a timed-out round
