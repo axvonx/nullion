@@ -7,8 +7,8 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
 - **World cull (decided 2026-11-27, done 2026-11-27).** Every world prop should be a Field Manual entity. The naming-desk cull (163, `by: "cull"`) and the ART-STYLE slate (83, `by: "art"`, `scripts/naming-apply-art.py`) were removed from the code in the art pass, with replacement props bringing every layer back to at least 20 scatter types. Keep it that way: **don't lower the 20-type minimum**, and a prop that should go is replaced, not left as unnamed scenery. New props get a draft page from `scripts/manual-from-desk.py` once named in the desk.
 - **Hosting (decided 2026-11-26): the site stays static on GitHub Pages.** Anything that needs shared state goes to a small separate API that the static site calls, for example a Cloudflare Worker with KV or D1. The site itself never moves to a server platform. That shared state means cross-player averages and percentiles, the rejected-guess counter, leaderboards, and account or Gist sync. Not built yet; `ROADMAP.md` has the player-data plan.
 
-- **Menu (owner, 2026-12-07; built, see `docs/gameplay-ui.md`):** still open: the Nulland Void's menu ("NOTHING IS
-  TICKING."? summoning the Landauer limit as its exit), whether menu headline text returns (the owner dropped "The
+- **Menu (owner, 2026-12-07; built, see `docs/gameplay-ui.md`):** still open: the Nulland Void's menu (its headline
+  "Nothing is ticking." is settled, Void round 4 (9); whether it summons the Landauer limit as its exit is open), whether menu headline text returns (the owner dropped "The
   clock is still ticking" under the big clock in review), and quick jump (`pins/quick-jump.md`).
 - **Other players' answers:** each row of the end-of-day backtrace will get a dropdown arrow that reveals what other players answered for that question (requested 2026-11-26). It needs server-side answer counts, so it waits for a backend. The row layout already leaves room for it.
 - **Achievements, progress & True Endless (pinned 2026-11-27; updated 2026-11-28):** reaching the Landauer limit (`2,500` frames) in Endless triggers a milestone ("You have reached the end of endless." → "But, there is a *true endless* beyond" — not real computing, fantasy/procedural layers + critters beyond). Stopping / claiming the milestone awards an achievement (part of a broader achievements/progress system to design); achievement holders unlock a sparkly rainbow fast-dive button at the start of Endless to blast straight down to the Landauer limit and continue into True Endless to collect entities and creatures. **Designated Landauer End Button for True Endless (pinned 2026-11-28):** lore-wise, True Endless is the machine's dreams and fantasies; True Endless will include a designated Landauer end button that summons the Landauer Limit to pull the machine back into reality, consuming everything on screen into the black-hole singularity and triggering the finale end screen.
@@ -105,6 +105,15 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     gets one spec, `docs/void.md`. (8) **Pixelation: none** for the whole render; pixelating only the borders, or other
     partial treatments, are to be tried. Still to redo: the hole's look and pull, after the finale's real black hole
     sequence.
+    *Round 6 (owner, 2026-12-16, same page, second take):* (1) **the hole and door are built from the second take:**
+    the finale's own black hole drawn small (its disk particles, palette, doppler side and pale-blue horizon, one game
+    pixel each) on a real 3D plane that sways, in a dithered dark pocket with a pulsing violet rim; the door wakes and
+    spins it up as it flies to the centre, darkens the screen, lifts the HUD onto orbits in the disk's plane that
+    spiral in, then the finale's black disc grows over everything. (2) **Pixelation: a dithered palette everywhere**
+    (a small palette with an ordered dither, no blocks), as a post pass. (3) "Here goes Nothing" is only on the end
+    card of a run that reached the bottom. (4) **Leaving** brings you back to the end card you came from, showing what
+    you found this visit and "Nothing was lost."; no second finale (replaces the 2026-12-03 exit into the finale).
+    (5) **Three islands per layer**, as written (twelve for the black hole's four layers).
   - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
     hot water); (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be

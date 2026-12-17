@@ -12,8 +12,8 @@ size: session
 
 A general way to jump to a chosen depth, with in-game explanations of what it is and what it costs. It would
 generalize the planned one-way **Fast-Dive to Landauer** button (`docs/decisions.md`, achievements and True Endless;
-`docs/ui-style.md`, L4 Hero Key) into "jump to any depth". Open: which modes get it (the Nulland Void is the natural
-home, since it has no clock or score; in Endless a jump would skip the frames that make the depth mean something),
+`docs/ui-style.md`, L4 Hero Key) into "jump to any depth". Open: which modes get it (not the Nulland Void: inside it the scroll rule replaces quick jump, Void round 4 (11) in
+`docs/decisions.md`; in Endless a jump would skip the frames that make the depth mean something),
 whether it is unlocked (by depth reached, like the Landauer button), and how the explanation is shown.
 
 Pinned in the pause-menu session (2026-12-07); the pause menu is where a critter-hunting player leaves after a jump.

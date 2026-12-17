@@ -49,8 +49,16 @@ The door is **depth alone**: reaching the Landauer limit in Endless (design sess
 do not gate it; the Void ships before them. Endless was retuned so a good player sometimes gets there (round 2 (12),
 shipped: `docs/modes.md`, Frames).
 
-**"Here goes Nothing"** (round 5 (1)): a floating black hole beside Endless's end card. It plays the same door as
-fast travel. The finale's own hole has gone by the time the card shows.
+**"Here goes Nothing"** (round 5 (1); round 6 (3)): a floating black hole beside the end card of an Endless run that
+reached the bottom (no other end card carries it). It plays the same door as fast travel. The finale's own hole has
+gone by the time the card shows.
+
+**The hole** (round 6 (1)): the finale's own black hole drawn small: its disk particles, palette, brighter
+approaching side and pale-blue horizon, one game pixel each, on a real 3D plane that sways. It sits in a dithered dark
+pocket with a pulsing violet rim, so it reads on any sky, and floats over its shadow. The door follows the finale's
+pull: the hole wakes and spins up as it flies to the centre, the screen darkens, the HUD lifts onto orbits in the
+disk's plane and spirals in, then the finale's black disc grows over everything. The prototype is
+`.lavish/void-achievements/void-door.html` (take 2).
 
 **The door's timing** (round 5 (2)):
 
@@ -119,10 +127,11 @@ The Field Manual's Volume III (2026-12-03; built blank 2026-12-14, `docs/field-m
 natives (full written pages: the falsy family, COWs, PID 0) and arrival cards (a slim card pointing to the upstairs
 page, collecting form stamps; a form's prose is one line for the whole realm). Its strip has one cell per region.
 
-**Leaving** (2026-12-03; round 4 (3)): you leave only by summoning the Landauer limit, the one irreversible act down
-here. Summoning it is `return`: popping the frame is the erasure. The exit wakes the world's hole, which takes the
-worlds from the floor up, the island you are on last. It must read as waking or paying the bill, not as destroying a
-place the player collects in. The end card shows what was found this visit.
+**Leaving** (2026-12-03; round 4 (3); round 6 (4)): you leave only by summoning the Landauer limit, the one
+irreversible act down here. Summoning it is `return`: popping the frame is the erasure. The exit wakes the world's
+hole, which takes the worlds from the floor up, the island you are on last. It must read as waking or paying the
+bill, not as destroying a place the player collects in. You land back on the end card you came from, now showing what
+was found this visit and "Nothing was lost."; there is no second finale.
 
 ## The lines
 
@@ -152,8 +161,9 @@ cloth, living motion and lights the clips act with (`docs/void-art-pipeline.md`)
 Photographic glow, engraving, lantern dusk and board and silkscreen stay on file
 (`art/void/cards/worlds/languages.json`).
 
-**Pixelation: none for the whole render** (round 5 (8)). Pixelating only the borders, or other partial treatments,
-are to be tried.
+**Pixelation: a dithered palette everywhere** (round 5 (8); round 6 (2)): no blocks; the colours are cut to a small
+palette with an ordered dither, as a post pass, so thin lines like brass's rings survive. Frame-edge and outline
+blocking were tried and set aside (`env/worlds/pixel/` in the runnable copy).
 
 **The UI** (round 5 (5)): the Void gets its own UI design language, not the game's buttons and panels. Directions
 for it come first; meanwhile the door and fast travel are built in the debug build with placeholder styling.
@@ -170,7 +180,8 @@ The door's hole canvas exists only while visible and is torn down before the fin
 
 ## Scope before shipping
 
-Medium (round 4 (6)): two centrepieces per world (the table above) and three islands per layer.
+Medium (round 4 (6)): two centrepieces per world (the table above) and three islands per layer, as written (round
+6 (5)): twelve for the black hole's four layers.
 
 The Void ships before achievements (round 4 (12)): The Full Stack and the Void's achievements come in the
 achievements session.
@@ -178,8 +189,6 @@ achievements session.
 ## Open
 
 - The Void's UI design language: directions not yet drawn (round 5 (5)).
-- Partial pixelation (borders only, or other treatments): to be tried (round 5 (8)).
-- The hole's look and pull: to redo after the finale's real black hole sequence (round 5).
 - Kernel and drivers' second centrepiece: the clock or the carceri (round 4 (6)).
 - Where the alternative lore framings would show (copy, a region, an event, Field Manual prose) without competing
   with the lead (`pins/void-lore-alternatives.md`).
