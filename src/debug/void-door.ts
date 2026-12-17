@@ -75,7 +75,7 @@ export function mountVoidDoor(o: { hud: Hud; game: () => Game }) {
     if (from === 'prompt') o.game().jump();
     const landing = document.createElement('div');
     landing.style.cssText =
-      'position:fixed;inset:0;z-index:61;background:#000;display:grid;place-content:center;gap:18px;text-align:center;color:#ebe6d6;font:400 14px/1.4 Silkscreen,monospace;';
+      'position:fixed;inset:0;z-index:61;background:#000;display:grid;place-content:center;gap:18px;text-align:center;color:#ebe6d6;font:400 15px/1.4 system-ui,sans-serif;';
     const line = Object.assign(document.createElement('div'), { textContent: LANDING.line });
     line.style.fontSize = '22px';
     const note = Object.assign(document.createElement('div'), { textContent: LANDING.note });
