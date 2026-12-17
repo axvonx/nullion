@@ -1,0 +1,4 @@
+/* The Void's font (owner, 2026-12-17, Void round 7 (4)): Cabin, a free humanist sans after Gill and Johnston, chosen
+   over Alegreya Sans, Fira Sans and Source Sans 3 on the landing menu. Latin, 400 only: the Void's words use nothing
+   else. SIL OFL 1.1, the licence beside the file (void-menu/cabin-OFL.txt). */
+@font-face { font-family: 'Void Cabin'; src: url('./void-menu/cabin-latin-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }

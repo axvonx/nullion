@@ -14,6 +14,7 @@
  * The HUD panels are the real elements, moved with the individual `translate`/`rotate`/`scale` properties (they
  * compose with the game's own transform animations instead of fighting them); `restore()` gives them back.
  */
+import './void-font.css';
 import './void-door.css';
 import { enforce } from '../core/enforce';
 import { HOLE } from '../render/black-hole';

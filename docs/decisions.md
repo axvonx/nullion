@@ -117,7 +117,8 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     *Round 7 (owner, 2026-12-17, `.lavish/void-achievements/void-open-questions.html`):* (1) **next:** the landing
     menu with the lantern, on the debug build. (2) **The way out** is the menu's last line: it summons the Landauer
     limit and asks once more first. (3) **Kernel and drivers' second centrepiece is the carceri** (Piranesi's prisons),
-    not the clock. (4) **The font:** free humanist sans candidates shown on the landing menu, picked by eye. (5) Where
+    not the clock. (4) **The font is Cabin** (SIL OFL 1.1), picked by eye on the landing menu over Alegreya Sans, Fira
+    Sans and Source Sans 3. (5) Where
     dreams and the afterlife show is decided when the stroll's lines are written. (6) The 2D world's re-draft with the
     Void's art process waits until the Void ships. The UI's look (lantern light), the lantern and the motion rule
     (rubber) were settled the same two days on `void-ui.html` and `void-lantern.html` (`docs/void.md`).

@@ -168,7 +168,7 @@ blocking were tried and set aside (`env/worlds/pixel/` in the runnable copy).
 **The UI** (round 5 (5)): the Void gets its own UI design language, not the game's buttons and panels.
 
 **Lantern light** (owner, 2026-12-16, from four directions and eight takes in `.lavish/void-achievements/void-ui.html`):
-no panels; words are light in the dark, in sentence case, in a humanist sans (Gill Sans stood in; a free one to pick)
+no panels; words are light in the dark, in sentence case, in a humanist sans (Cabin, round 7 (4); Gill Sans stood in)
 with a warm core and the hole's violet at the edge of the glow. Behind them, a dark pool and the lantern that marks
 the chosen line are dithered in a 4×4 ordered pattern at 2 screen pixels per dither pixel. A menu fades in through
 the dither, then its words come up.
@@ -216,7 +216,8 @@ lantern light, "Nothing is ticking.", the lantern flying in, walking, hopping, s
 yet and now and then catching a gust; its last line summons the Landauer limit, asks once more, and the lantern
 launches away as the door gives the game back (round 7 (2)). The lantern is the atlas `src/ui/void-menu/lantern.png`
 and `lantern.json`, made by `art/void/pipeline/lantern/anim.py` (`MENU=1`) and `menupost.py`. Events → "Land in the
-Void" (or `?void=1`) opens the menu without the door; `--void-font` on `.void-menu` tries a font. The inspector's
+Void" (or `?void=1`) opens the menu without the door; `--void-font` on `.void-menu` tries another font. The font is
+Cabin, bundled as a file (`src/ui/void-font.css`, `src/ui/void-menu/cabin-latin-400.woff2`, SIL OFL 1.1). The inspector's
 Events toggle "Been through the Void" sets the unlock
 (`void.entered`, `src/debug/void-entered.ts`). A jump marks the run (`Game.jump`: `jumped` in the run save, `j` in
 the run log). Fast travel shows only between rounds, when no clock runs: an Endless round's deadline is wall-clock and
@@ -234,7 +235,6 @@ achievements session.
 
 ## Open
 
-- Which free humanist sans replaces Gill Sans: candidates on the landing menu (round 7 (4)).
 - Where the alternative lore framings would show (copy, a region, an event, Field Manual prose) without competing
   with the lead: decided when the stroll's lines are written (round 7 (5), `pins/void-lore-alternatives.md`).
 - The Full Stack and the Void's achievements: the achievements session (round 4 (12)).

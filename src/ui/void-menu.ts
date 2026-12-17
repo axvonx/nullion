@@ -15,6 +15,7 @@
 import { enforce } from '../core/enforce';
 import atlasUrl from './void-menu/lantern.png?url';
 import atlas from './void-menu/lantern.json';
+import './void-font.css';
 import './void-menu.css';
 
 /** Debug text (debug-only words stay in code, docs/writing.md); moves to writing/ when the Void ships. */
