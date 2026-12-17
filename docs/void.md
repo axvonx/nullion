@@ -95,7 +95,7 @@ few islands from its own pool.
 | World | Layers | Lead centrepiece | Second centrepiece (round 4 (6)) |
 |---|---|---|---|
 | User space | Application to OS userspace | the event loop | the tower |
-| Kernel and drivers | Kernel, Drivers | the scheduler | the clock or the carceri |
+| Kernel and drivers | Kernel, Drivers | the scheduler | the carceri (round 7 (3)) |
 | Below the OS ("Below the horizon", working name) | Firmware to Ring −3 | the black hole (the overview pick) | the ferry |
 
 The black hole's composition is the edge-on disk with the lensed halo and falling debris streams. Its innermost
@@ -229,9 +229,7 @@ achievements session.
 
 ## Open
 
-- The Void's UI design language: directions not yet drawn (round 5 (5)).
-- Kernel and drivers' second centrepiece: the clock or the carceri (round 4 (6)).
+- Which free humanist sans replaces Gill Sans: candidates on the landing menu (round 7 (4)).
 - Where the alternative lore framings would show (copy, a region, an event, Field Manual prose) without competing
-  with the lead (`pins/void-lore-alternatives.md`).
-- The Void's menu: whether it summons the Landauer limit as its exit (`docs/decisions.md`, "Menu").
+  with the lead: decided when the stroll's lines are written (round 7 (5), `pins/void-lore-alternatives.md`).
 - The Full Stack and the Void's achievements: the achievements session (round 4 (12)).

@@ -3,6 +3,7 @@ kind: work
 pinned: 2026-12-16
 reviewed: 2026-12-16
 size: hour
+wake: when: the stroll's lines are written (owner, 2026-12-17, Void round 7 (5))
 ---
 # Two alternative framings for the Void's lore
 

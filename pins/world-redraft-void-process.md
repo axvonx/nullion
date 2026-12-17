@@ -3,7 +3,7 @@ kind: work
 pinned: 2026-12-15
 reviewed: 2026-12-15
 size: sweeping
-wake: when: the Nulland Void cast has a chosen design language (the round 8 rigged cast is settled)
+wake: when: the Nulland Void ships (owner, 2026-12-17, Void round 7 (6))
 ---
 # Re-draft the 2D world's critters and props with the Void's art process
 
