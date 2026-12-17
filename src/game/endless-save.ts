@@ -32,6 +32,8 @@ export interface RunResult {
   h: number;
   /** Ended early from the menu (2026-12-07; absent on older records and on runs that ran out of hearts). */
   a?: true;
+  /** Fast-travelled into the Void during the run (2026-12-16; absent otherwise and on older records). */
+  j?: true;
 }
 
 interface RunsFile {
@@ -54,6 +56,7 @@ const RUNS_CODEC: Codec<RunsFile> = {
       if (!r || typeof r.at !== 'number' || !Number.isInteger(r.s) || !count(r.d) || !count(r.m) || !count(r.h)) return bad('a bad run');
       if (typeof r.t !== 'object' || r.t === null || Array.isArray(r.t)) return bad('a bad run');
       if ('a' in r && r.a !== true) return bad('a bad run');
+      if ('j' in r && r.j !== true) return bad('a bad run');
       for (const [k, n] of Object.entries(r.t)) if (!isTierId(k) || !count(n) || n === 0) return bad('a bad run');
     }
     return j as RunsFile;
@@ -67,7 +70,7 @@ function resultOf(game: Game, now: number): RunResult {
     if (r.locked) t[r.locked.entry.tier] = (t[r.locked.entry.tier] ?? 0) + 1;
     else m++;
   }
-  return { at: now, s: game.seed, d: game.depth, t, m, h: game.hearts, ...(game.aborted ? { a: true as const } : {}) };
+  return { at: now, s: game.seed, d: game.depth, t, m, h: game.hearts, ...(game.aborted ? { a: true as const } : {}), ...(game.jumped ? { j: true as const } : {}) };
 }
 
 /**

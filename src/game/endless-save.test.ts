@@ -187,5 +187,45 @@ describe('endless run save', () => {
     mem.setItem('nullion.debug.endless.runs', JSON.stringify({ v: 1, runs: [{ at: 1, s: 1, d: 0, t: {}, m: 0, h: 3, a: 1 }] }));
     expect(loadRuns(openStore(mem, true)).kind).toBe('invalid');
   });
-});
 
+  it('a jumped run keeps its mark through a save and a resume, and is logged jumped when it ends', () => {
+    const mem = new MemStorage();
+    const store = openStore(mem, true);
+    const p = play(77);
+    p.answer();
+    p.g.jump();
+    const rev = p.g.rev;
+    p.g.jump(); // a second jump changes nothing
+    expect(p.g.rev).toBe(rev);
+    saveRun(store, p.g, 1);
+    const back = new Game(set, 3, { ...OPTS, seed: 77 });
+    expect(loadRun(store, back)).toEqual({ kind: 'resumed' });
+    expect(back.jumped).toBe(true);
+    p.timeout();
+    p.timeout();
+    p.timeout();
+    saveRun(store, p.g, 9);
+    const runs = loadRuns(store);
+    if (runs.kind !== 'runs') throw new Error(`expected a run log, got ${runs.kind}`);
+    expect(runs.runs[0]).toMatchObject({ s: 77, j: true });
+  });
+
+  it('a save from before the jumped mark resumes unjumped; a malformed mark is unreadable', () => {
+    const mem = new MemStorage();
+    const store = openStore(mem, true);
+    const p = play(78);
+    p.answer();
+    saveRun(store, p.g, 1);
+    const raw = mem.getItem('nullion.debug.endless.run');
+    if (raw === null) throw new Error('no saved run');
+    expect(JSON.parse(raw)).not.toHaveProperty('jumped');
+    const back = new Game(set, 3, { ...OPTS, seed: 78 });
+    expect(loadRun(store, back)).toEqual({ kind: 'resumed' });
+    expect(back.jumped).toBe(false);
+
+    mem.setItem('nullion.debug.endless.run', JSON.stringify({ ...JSON.parse(raw), jumped: false }));
+    expect(loadRun(store, new Game(set, 3, { ...OPTS, seed: 78 })).kind).toBe('invalid');
+    mem.setItem('nullion.debug.endless.runs', JSON.stringify({ v: 1, runs: [{ at: 1, s: 1, d: 0, t: {}, m: 0, h: 3, j: 1 }] }));
+    expect(loadRuns(openStore(mem, true)).kind).toBe('invalid');
+  });
+});

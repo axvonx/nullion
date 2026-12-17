@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- An Endless run remembers being jumped into the Nulland Void (in its save and the run log), for the door that is in the debug build for now. (minor)
+
 ## 0.25.0-alpha — 2026-12-16
 
 - Endless pacing: below the rings each answer pulls harder, up to about ×35 frames at the bottom (against ×5), a heart comes back every 300 frames (was 1,000), and the prompts from the rings down are a little easier (minor)

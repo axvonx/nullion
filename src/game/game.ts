@@ -64,6 +64,8 @@ export interface GameSnapshot {
   puzzle: number;
   mode?: StackMode;
   seed?: number;
+  /** A pooled run the player fast-travelled from (2026-12-16; absent otherwise and on older saves). */
+  jumped?: true;
   rounds: {
     q: string;
     locked?: SavedAnswer & { corrected: boolean; guess: string };
@@ -106,6 +108,11 @@ export class Game {
   phase: Phase = { kind: 'ready' };
   /** The player ended this run early from the menu (`abort`). Live only: an ended run's save is dropped. */
   aborted = false;
+  /**
+   * The player fast-travelled into the Nulland Void from this run (`jump`, docs/void.md): saved with the run, logged
+   * with it when it ends, so depth achievements can leave it out.
+   */
+  jumped = false;
   /**
    * Bumped on every state change (including rejected guesses, which don't move the phase), so the host can
    * persist cheaply by comparing it. Times are in the caller's clock: pass wall-clock ms to make deadlines
@@ -225,6 +232,19 @@ export class Game {
     }
     this.phase = { kind: 'done' };
     this.aborted = true;
+    this.rev++;
+  }
+
+  /**
+   * Mark this pooled run as jumped: the player took the fast-travel hole into the Void. The run itself carries on
+   * (saved, resumable); a second jump changes nothing.
+   */
+  jump(): void {
+    enforce(this.rules.promptSource === 'pool', `jump() on a ${this.mode} game: only pooled runs fast-travel`);
+    const p = this.phase;
+    enforce(p.kind !== 'ready' && p.kind !== 'done', `jump() from ${p.kind}`);
+    if (this.jumped) return;
+    this.jumped = true;
     this.rev++;
   }
 
@@ -395,6 +415,7 @@ export class Game {
       v: 2,
       puzzle: this.puzzle,
       ...(this.rules.promptSource === 'pool' ? { mode: this.mode, seed: this.seed } : {}),
+      ...(this.jumped ? { jumped: true as const } : {}),
       rounds: this.rounds.map((r) => ({
         q: r.question.id,
         ...(r.locked ? { locked: { name: r.locked.entry.name, tier: r.locked.entry.tier, corrected: r.locked.corrected, guess: r.locked.guess } } : {}),
@@ -425,6 +446,7 @@ export class Game {
     if (raw.v !== 1 && raw.v !== 2) return bad(`unknown version ${String(raw.v)}`);
     const v1 = raw.v === 1;
     if (raw.puzzle !== this.puzzle) return bad(`save is for puzzle ${String(raw.puzzle)}, not ${this.puzzle}`);
+    if ('jumped' in raw && (raw.jumped !== true || !pool)) return bad(`jumped must be true on a pooled run, got ${JSON.stringify(raw.jumped)}`);
     let expected: Question[];
     if (pool) {
       if (raw.mode !== this.mode) return bad(`save is a ${String(raw.mode)} run, not ${this.mode}`);
@@ -503,6 +525,7 @@ export class Game {
     }
     this.rounds.splice(0, this.rounds.length, ...rounds);
     this.phase = phase;
+    this.jumped = raw.jumped === true;
     this.rev++;
   }
 }
