@@ -115,8 +115,9 @@ a `Rig(bones, deform, rigid, cloth, clips, ...)`, and the script ends with `rig.
   in degrees, bone-local; every bone is keyed in every clip. Motion comes from joints: no whole-body bob, scale or
   wobble in place of acting.
 - **Rubber** (`Rig.rubber`, 0 to 1; the Void's motion rule, `docs/void.md` "Motion: rubber"): after the clips are
-  keyed, `rig._rubber` reads each bone's turning speed and keys its scale every 2 frames: stretched along the bone
-  while it turns fast, squashed for a beat when it stops hard, squatted just before a burst, volume kept. Carry bones
+  keyed, `rig._rubber` reads each bone's turning velocity and keys its scale every 2 frames, across the bone in the
+  direction its tip travels: longer that way while it moves fast, flatter that way on the stop frame, gathered against
+  the next move just before a burst; the bone's length gives back the volume. Carry bones
   are left rigid. `RUBBER_SCALE=0` in the environment builds without it, for a before and after; `RIG_VIDEO=1` also
   writes every frame of every clip (`r8/<lang>/<char>-<clip>/`) for videos. `Clip.interp` is `BEZIER`, `LINEAR` or `CONSTANT` (on twos).
 - **Cloth** (`Cloth(...)`): a single-layer subdivided sheet, pinned near the top (`pin`, `pin_z`, `pin_fade` or

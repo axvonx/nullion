@@ -113,10 +113,11 @@ def _armature(name, bones):
 
 
 def _rubber(arm, act, clip, amount, skip):
-    """Squash and stretch read off the motion itself, the same rule for every character (procedural, not hand-placed):
-    a bone stretches along its length while it turns fast (a smear) and squashes for a beat when it stops hard (the
-    settle), and squats just before a burst (anticipation), keeping its volume (x and z by 1/sqrt of y). Keyed every
-    2 frames on the bone's scale."""
+    """Squash and stretch built into the motion, the same rule for every character (procedural, not hand-placed).
+    Directional: a turning bone's tip travels across it (turning about the bone's x moves the tip along z, about z
+    along x), so the bone smears along that direction of travel while it moves fast, flattens along it on the frame
+    it stops (centred on the stop, not after it), and gathers against it just before a burst. Volume is kept (the
+    bone's length gives back what the cross-section takes). Keyed every 2 frames on the bone's scale."""
     if amount <= 0:
         return
     import math as _m
@@ -130,22 +131,27 @@ def _rubber(arm, act, clip, amount, skip):
             continue
         pb = arm.pose.bones[b]
         ev = lambda f: [_m.degrees(axes[i].evaluate(f)) if i in axes else 0.0 for i in range(3)]
-        speed = []
+        vel = []  # degrees per frame about bone x and z, centred
         for f in range(1, clip.length + 1):
             a0, a1 = ev(f - 0.5), ev(f + 0.5)
-            speed.append(_m.sqrt(sum((x - y) ** 2 for x, y in zip(a0, a1))))
-        if max(speed) < 0.5:
+            vel.append((a1[0] - a0[0], a1[2] - a0[2]))
+        spd = [_m.hypot(*v) for v in vel]
+        if max(spd) < 0.5:
             continue  # this bone barely moves in this clip
-        sm = [sum(speed[max(0, i - 1):i + 2]) / len(speed[max(0, i - 1):i + 2]) for i in range(len(speed))]
-        for i in range(0, clip.length, 2):
+        n = len(spd)
+        for i in range(0, n, 2):
             f = i + 1
-            stretch = min(1.0, sm[i] / 8.0) * 0.30
-            prev = sm[max(0, i - 3)]; drop = max(0.0, prev - sm[i])
-            squash = min(1.0, drop / 4.0) * 0.24
-            # anticipation: a squat just before a burst (the speed a few frames ahead far above the speed now)
-            ahead = max(sm[i + 1:i + 6] or [0.0]); antic = min(1.0, max(0.0, ahead - 2.5 * sm[i] - 1.0) / 6.0) * 0.18
-            y = 1 + amount * (stretch - squash - antic)
-            pb.scale = (1 / _m.sqrt(y), y, 1 / _m.sqrt(y)); pb.keyframe_insert("scale", frame=f)
+            # the direction of travel now, or (on a stop) the one it was travelling in
+            back = vel[max(0, i - 2)]; fwd = vel[min(n - 1, i + 2)]
+            vx, vz = vel[i] if spd[i] > 0.2 else back
+            m = _m.hypot(vx, vz) or 1.0
+            dx, dz = abs(vz) / m, abs(vx) / m  # share of the travel along bone x and along bone z
+            smear = min(1.0, spd[i] / 8.0) * 0.18
+            decel = max(0.0, _m.hypot(*back) - _m.hypot(*fwd)); stop = min(1.0, decel / 5.0) * 0.15
+            accel = max(0.0, _m.hypot(*fwd) - 2.0 * spd[i] - 1.0); antic = min(1.0, accel / 6.0) * 0.10
+            k = amount * (smear - stop - antic)  # >0 longer along travel, <0 flatter along it
+            sx, sz = 1 + k * dx, 1 + k * dz
+            pb.scale = (sx, 1 / (sx * sz), sz); pb.keyframe_insert("scale", frame=f)
         pb.scale = (1, 1, 1)
     # every bone keyed at rest scale in every clip, so a stretch never carries over when the viewer switches clips
     keyed = {fc.data_path.split('"')[1] for fc in _fcurves(act) if fc.data_path.endswith('"].scale')}

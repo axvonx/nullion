@@ -183,9 +183,11 @@ Embers fall from its mouth and trail behind any move.
 and stretches, Pixar-style, on the model itself rather than as a stretched image. The rules:
 
 - **Volume is kept.** Stretch along a part's length thins it across (by 1/√ of the stretch); squash fattens it.
-- **Speed stretches, stopping squashes.** A part stretches while it moves fast (a smear) and squashes for a beat when
-  it stops hard (the settle); it squats just before a burst (anticipation). It overshoots and settles, never stops
-  dead.
+- **Stretch has a direction, and it is part of the move** (owner, 2026-12-17: "build the stretch into the animation
+  instead of the reactionary look"). A part smears along the way it is travelling, on the frames it travels; it
+  flattens along that way on the frame it stops, not after; it gathers against the way it is about to go, just before
+  it goes. It overshoots and settles, never stops dead.
+- **A little, not jelly** (same day: "a little less stretchy"): at most about a sixth longer or shorter.
 - **Bend lags.** The far end follows the near end a beat late, so a turn or a shake curves the body (the lantern's
   crown behind its ring).
 - **How much is the character's.** Soft things are rubberier: the cow and NaN fully, the reaper sharply on its one fast
