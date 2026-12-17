@@ -165,8 +165,14 @@ Photographic glow, engraving, lantern dusk and board and silkscreen stay on file
 palette with an ordered dither, as a post pass, so thin lines like brass's rings survive. Frame-edge and outline
 blocking were tried and set aside (`env/worlds/pixel/` in the runnable copy).
 
-**The UI** (round 5 (5)): the Void gets its own UI design language, not the game's buttons and panels. Directions
-for it come first; meanwhile the door and fast travel are built in the debug build with placeholder styling.
+**The UI** (round 5 (5)): the Void gets its own UI design language, not the game's buttons and panels.
+
+**Lantern light** (owner, 2026-12-16, from four directions and eight takes in `.lavish/void-achievements/void-ui.html`):
+no panels; words are light in the dark, in sentence case, in a humanist sans (Gill Sans stood in; a free one to pick)
+with a warm core and the hole's violet at the edge of the glow. Behind them, a dark pool and the lantern that marks
+the chosen line are dithered in a 4×4 ordered pattern at 2 screen pixels per dither pixel. A menu fades in through
+the dither, then its words come up. The lantern itself is being designed through the art pipeline (sky lanterns are
+the lead; personality card and thumbnails first).
 
 ## Tech and budget
 
