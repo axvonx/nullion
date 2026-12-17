@@ -28,11 +28,16 @@ import {
 import { enforce } from '../core/enforce';
 import { DISK, HOLE, diskPoint } from './black-hole';
 
-/** The hole's canvas, in game pixels (big enough for the door's grown hole: its disk reaches 3.7 R). */
-export const SIZE = 128;
 /** Shadow radius in game pixels, floating beside the prompt or card, and once centred by the door (the finale's is 40). */
 export const R_REST = 8;
 export const R_DOOR = 15;
+/** How far the pocket reaches across, in R: its dithered edge at 4.5 R, then its violet rim one R beyond. */
+const POCKET_REACH = 5.5;
+/**
+ * The hole's square canvas, in game pixels: the door's grown hole fits whole, its pocket's rim the widest part (the
+ * disk reaches 3.7 R). Anything past the edge would be cut off flat, as the first build was (owner, 2026-12-16).
+ */
+export const SIZE = 2 * Math.ceil(R_DOOR * POCKET_REACH) + 4;
 
 /** What the door changes as it plays; at rest the hole runs on its own defaults. */
 export interface HoleState {
@@ -163,7 +168,7 @@ export class VoidHole {
   /** Draw one frame: `t` seconds since the hole appeared, `dt` since the last frame. */
   draw(t: number, dt: number, st: HoleState) {
     enforce(!this.destroyed, 'VoidHole.draw after destroy');
-    enforce(Number.isInteger(st.R) && st.R > 0, `VoidHole: radius ${st.R}`);
+    enforce(Number.isInteger(st.R) && st.R > 0 && st.R <= R_DOOR, `VoidHole: radius ${st.R} (1–${R_DOOR})`);
     this.phase += dt * st.spin;
     this.drawPocket(st.R, st.glow);
     // The camera sways, so the disk's tilt and its bright side change: about the finale's 30° tilt, ±5°.
@@ -238,7 +243,7 @@ export class VoidHole {
     g.clearRect(0, 0, SIZE, SIZE);
     const c = SIZE / 2;
     const solid = R * 3.3;
-    const edge = R * 4.5;
+    const edge = R * (POCKET_REACH - 1);
     for (let y = 0; y < SIZE; y++)
       for (let x = 0; x < SIZE; x++) {
         const d = Math.hypot(x + 0.5 - c, (y + 0.5 - c) / 0.66);
