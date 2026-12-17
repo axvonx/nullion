@@ -185,8 +185,8 @@ plain fade). `src/debug/void-door.ts` decides where it shows and lands on a plac
 Back) until the Void itself is in the game; the inspector's Events toggle "Been through the Void" sets the unlock
 (`void.entered`, `src/debug/void-entered.ts`). A jump marks the run (`Game.jump`: `jumped` in the run save, `j` in
 the run log). Fast travel shows only between rounds, when no clock runs: an Endless round's deadline is wall-clock and
-never pauses (`docs/persistence.md`, anti-cheese), so a jump mid-prompt would come back to a timed-out round (see
-Open). A real-browser check found the round 5 worry was the prototype's own CSS, not WebGL: a live 3D hole beside
+never pauses (`docs/persistence.md`, anti-cheese), so a jump mid-prompt would come back to a timed-out round
+(owner, 2026-12-16: between rounds only, settled). A real-browser check found the round 5 worry was the prototype's own CSS, not WebGL: a live 3D hole beside
 the finale is fine.
 
 ## Scope before shipping
@@ -200,8 +200,6 @@ achievements session.
 ## Open
 
 - The Void's UI design language: directions not yet drawn (round 5 (5)).
-- Fast travel and the clock: the hole shows between rounds only for now (no clock running then); showing it beside a
-  live prompt would need the round's clock to pause, which the anti-cheese rule forbids, or the round to be given up.
 - Kernel and drivers' second centrepiece: the clock or the carceri (round 4 (6)).
 - Where the alternative lore framings would show (copy, a region, an event, Field Manual prose) without competing
   with the lead (`pins/void-lore-alternatives.md`).
