@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+## 0.26.0-alpha — 2026-12-16
+
 - An Endless run remembers being jumped into the Nulland Void (in its save and the run log), for the door that is in the debug build for now. (minor)
 
 ## 0.25.0-alpha — 2026-12-16
