@@ -1,0 +1,9 @@
+/* The door to the Nulland Void (src/ui/void-door.ts). Its own layer over everything: the hole floats above the HUD. */
+.void-door { position: fixed; inset: 0; pointer-events: none; z-index: 60; }
+.void-door .void-hole, .void-door .void-hole-shadow { position: absolute; left: 0; top: 0; }
+.void-door-hit { position: absolute; pointer-events: auto; cursor: pointer; border: 0; padding: 0; background: none; border-radius: 50%; }
+.void-door-hit:focus-visible { outline: 2px dashed #c08af0; outline-offset: 4px; }
+/* Placeholder styling until the Void has its own design language (round 5 (5)). */
+.void-door-label { position: absolute; transform: translateX(-50%); white-space: nowrap; font: 400 12px/1 'Silkscreen', monospace;
+  letter-spacing: .04em; color: #fff1c8; text-shadow: 3px 0 #000, -3px 0 #000, 0 3px #000, 0 -3px #000; }
+.void-door-gulp { position: absolute; background: #000; border-radius: 50%; width: 0; height: 0; }

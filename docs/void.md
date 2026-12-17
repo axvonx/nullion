@@ -178,6 +178,17 @@ Round 4 (7):
 
 The door's hole canvas exists only while visible and is torn down before the finale (round 5 (4), above).
 
+**Built so far (2026-12-16, the debug build only):** the door. `src/render/void-hole.ts` is the hole (three.js; the
+only module that imports it, so three.js loads only when a hole first shows, in its own chunk; the release build
+carries none of it). `src/ui/void-door.ts` floats it and plays the door on the round 5 timings (reduced motion: a
+plain fade). `src/debug/void-door.ts` decides where it shows and lands on a placeholder ("Nothing lies beyond.", and
+Back) until the Void itself is in the game; the inspector's Events toggle "Been through the Void" sets the unlock
+(`void.entered`, `src/debug/void-entered.ts`). A jump marks the run (`Game.jump`: `jumped` in the run save, `j` in
+the run log). Fast travel shows only between rounds, when no clock runs: an Endless round's deadline is wall-clock and
+never pauses (`docs/persistence.md`, anti-cheese), so a jump mid-prompt would come back to a timed-out round (see
+Open). A real-browser check found the round 5 worry was the prototype's own CSS, not WebGL: a live 3D hole beside
+the finale is fine.
+
 ## Scope before shipping
 
 Medium (round 4 (6)): two centrepieces per world (the table above) and three islands per layer, as written (round
@@ -189,6 +200,8 @@ achievements session.
 ## Open
 
 - The Void's UI design language: directions not yet drawn (round 5 (5)).
+- Fast travel and the clock: the hole shows between rounds only for now (no clock running then); showing it beside a
+  live prompt would need the round's clock to pause, which the anti-cheese rule forbids, or the round to be given up.
 - Kernel and drivers' second centrepiece: the clock or the carceri (round 4 (6)).
 - Where the alternative lore framings would show (copy, a region, an event, Field Manual prose) without competing
   with the lead (`pins/void-lore-alternatives.md`).

@@ -30,6 +30,7 @@ export const KEY_NAMES = [
   'prefs',
   'settings',
   'looks.4',
+  'void.entered', // the player has been through "Here goes Nothing" (docs/void.md); the debug build only, for now
   // Debug builds only (the inspector's own state).
   'view',
   'registry',

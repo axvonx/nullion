@@ -10,6 +10,7 @@ import { BANK_LABEL, VERSION_LABEL } from '../version';
 import { GLITCH_LINES, TABLE_CHECK_ANIMS, type Demos } from './demos';
 import type { DebugHooks, StackChoice } from './menu';
 import { playerMode } from './player-mode';
+import { voidEntered } from './void-entered';
 import { scrollFinale } from './scroll-finale';
 import { quipPanel } from './quip-panel';
 import type { Entry } from './registry';
@@ -268,6 +269,16 @@ export function debugEntries(h: DebugHooks, demos: Demos, ui: InspectorUi): Entr
       get: () => scrollFinale.isOn(),
       set: (v) => scrollFinale.set(v),
       default: true,
+    },
+    {
+      id: 'events.voidEntered',
+      group: 'Events',
+      label: 'Been through the Void (fast-travel hole in Endless)',
+      kind: 'toggle',
+      keywords: 'nulland void door here goes nothing fast travel black hole unlock',
+      get: () => voidEntered.isOn(),
+      set: (v) => voidEntered.set(v),
+      default: false,
     },
     {
       id: 'events.playerMode',

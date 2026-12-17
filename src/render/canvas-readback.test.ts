@@ -13,6 +13,7 @@ import { describe, expect, it } from 'vitest';
 const EXEMPT: Record<string, string> = {
   'singularity.ts': 'the Endless finale draws on its own on-screen overlay canvases; it only reads the scene as a source',
   'singularity-orbit.ts': 'same overlay as singularity.ts',
+  'void-hole.ts': 'the door to the Void draws on its own overlay canvases (ui/void-door.ts), never into the scene',
 };
 
 const DIRS = ['src/render', 'src/layers'];

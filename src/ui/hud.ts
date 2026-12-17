@@ -1433,6 +1433,11 @@ ${REVEAL_HTML}`;
     }
   }
 
+  /** The finale has started for this game (it stays true on its victory card, until the next game). */
+  get finalePlayed(): boolean {
+    return this.singularityTriggered || this.singularity.isActive;
+  }
+
   /** Play the 4-act Landauer Limit Singularity Finale, culminating in the Endless Victory Card. */
   playSingularity(rows: RecordRow[], depth: number, puzzle: number, onCardRendered?: () => void) {
     if (!this.scene) throw new Error('Hud.playSingularity before bind()');

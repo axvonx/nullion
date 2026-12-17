@@ -339,6 +339,7 @@ async function boot() {
       }
     };
     settings.subscribe(() => restart());
+    (await import('./debug/void-door')).mountVoidDoor({ hud, game: () => game });
     const { mountDebugMenu } = await import('./debug/menu');
     mountDebugMenu({
       scene,
