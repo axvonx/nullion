@@ -90,6 +90,21 @@ Moved verbatim from CLAUDE.md on 2026-11-29 (it loads every session; feature ref
     final as designed for Endless; inside the Void the scroll rule replaces it. (12) **The Void ships before
     achievements:** the door is depth alone; The Full Stack and the Void's achievements come in the achievements
     session.
+    *Round 5, the door (owner, 2026-12-16, from prototypes recorded over the real game, `.lavish/void-achievements/void-door.html`):*
+    (1) **"Here goes Nothing"** is a floating black hole beside Endless's end card, playing the same door as fast
+    travel (the finale's own hole has gone by the time the card shows). (2) **The door:** the hole flies to the centre
+    (0.9 s), the screen is pulled into it and darkens (by 2.4 s), the hole swells over everything as its glow dies (black
+    at about 2.9 s), half a second of black, then the Void fades in at the abyss (by 5.4 s); never through white, no pop.
+    (3) **Fast travel:** the same floating hole beside the prompt, in Endless only, once the player has been through
+    "Here goes Nothing"; jumping saves the run (resumable) and marks it jumped, so depth achievements don't count for it.
+    (4) **The hole is live 3D,** its canvas made only while it is visible and torn down before the finale (the
+    prototype's blanked the finale in a headless browser; cause not found), tested beside the finale in real Chrome
+    before building further. (5) **Design language:** the Void gets its own UI language, not the game's buttons and
+    panels; directions come first, while the door and fast travel are built in the debug build with placeholder
+    styling. (6) **Quick jump's rail:** the hole replaces the Landauer stop; the rail keeps its depth stops. (7) The Void
+    gets one spec, `docs/void.md`. (8) **Pixelation: none** for the whole render; pixelating only the borders, or other
+    partial treatments, are to be tried. Still to redo: the hole's look and pull, after the finale's real black hole
+    sequence.
   - *Lore threads (owner, 2026-12-03: (a) is the lead story, the rest support it):* (a) Landauer's limit is the price of erasing a bit, erasing means resetting to
     zero, and the price is paid in heat, so every bit ever erased ended up here and the place is warm (the slab spa's
     hot water); (b) below the limit nothing can be erased, so nothing is lost: no hearts, and everything can be
