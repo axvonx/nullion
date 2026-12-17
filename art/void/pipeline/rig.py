@@ -76,6 +76,8 @@ class Rig:
     cloth: dict = field(default_factory=dict)
     clips: dict = field(default_factory=dict)
     colliders: dict = field(default_factory=dict)   # node -> bone: collision-only bodies (legs under a robe); not exported
+    rubber: float = 0.0                             # squash and stretch from motion (owner, 2026-12-17; the lantern's
+                                                    # rubber): 0 none, 1 full. See _rubber.
     carry: list = field(default_factory=list)       # bones that carry rigid parts but must not bend the body (props, a
                                                     # copy, a yarn ball): left out of the automatic weights
     fill_unweighted: bool = False    # give body vertices that automatic weights miss (scattered cones, studs, loose
@@ -108,6 +110,48 @@ def _armature(name, bones):
         eb[bname] = b
     bpy.ops.object.mode_set(mode="OBJECT")
     return arm
+
+
+def _rubber(arm, act, clip, amount, skip):
+    """Squash and stretch read off the motion itself, the same rule for every character (procedural, not hand-placed):
+    a bone stretches along its length while it turns fast (a smear) and squashes for a beat when it stops hard (the
+    settle), and squats just before a burst (anticipation), keeping its volume (x and z by 1/sqrt of y). Keyed every
+    2 frames on the bone's scale."""
+    if amount <= 0:
+        return
+    import math as _m
+    curves = {}
+    for fc in _fcurves(act):
+        if fc.data_path.endswith('"].rotation_euler'):
+            b = fc.data_path.split('"')[1]
+            curves.setdefault(b, {})[fc.array_index] = fc
+    for b, axes in curves.items():
+        if b in skip:
+            continue
+        pb = arm.pose.bones[b]
+        ev = lambda f: [_m.degrees(axes[i].evaluate(f)) if i in axes else 0.0 for i in range(3)]
+        speed = []
+        for f in range(1, clip.length + 1):
+            a0, a1 = ev(f - 0.5), ev(f + 0.5)
+            speed.append(_m.sqrt(sum((x - y) ** 2 for x, y in zip(a0, a1))))
+        if max(speed) < 0.5:
+            continue  # this bone barely moves in this clip
+        sm = [sum(speed[max(0, i - 1):i + 2]) / len(speed[max(0, i - 1):i + 2]) for i in range(len(speed))]
+        for i in range(0, clip.length, 2):
+            f = i + 1
+            stretch = min(1.0, sm[i] / 8.0) * 0.30
+            prev = sm[max(0, i - 3)]; drop = max(0.0, prev - sm[i])
+            squash = min(1.0, drop / 4.0) * 0.24
+            # anticipation: a squat just before a burst (the speed a few frames ahead far above the speed now)
+            ahead = max(sm[i + 1:i + 6] or [0.0]); antic = min(1.0, max(0.0, ahead - 2.5 * sm[i] - 1.0) / 6.0) * 0.18
+            y = 1 + amount * (stretch - squash - antic)
+            pb.scale = (1 / _m.sqrt(y), y, 1 / _m.sqrt(y)); pb.keyframe_insert("scale", frame=f)
+        pb.scale = (1, 1, 1)
+    # every bone keyed at rest scale in every clip, so a stretch never carries over when the viewer switches clips
+    keyed = {fc.data_path.split('"')[1] for fc in _fcurves(act) if fc.data_path.endswith('"].scale')}
+    for pb in arm.pose.bones:
+        if pb.name not in keyed:
+            pb.scale = (1, 1, 1); pb.keyframe_insert("scale", frame=1)
 
 
 def _keys(arm, clip_name, clip):
@@ -275,6 +319,13 @@ def build(lang, char, fn, out_root, sides=8):
 
     # clips
     acts = {name: _keys(arm, name, c) for name, c in rig.clips.items()}
+    _rs = float(os.environ.get("RUBBER_SCALE", "1"))
+    for name, c in rig.clips.items():
+        arm.animation_data.action = acts[name]  # keyframe_insert writes into the active action
+        _rubber(arm, acts[name], c, rig.rubber * _rs, set(rig.carry))
+        for fc in _fcurves(acts[name]):
+            for kp in fc.keyframe_points:
+                kp.interpolation = c.interp
 
     # cloth: simulate per clip, capture as shape keys, key them in a matching NLA track
     cloth_report = {}
@@ -433,6 +484,8 @@ def build(lang, char, fn, out_root, sides=8):
     report = {"char": char, "colors": sorted(cs), "bones": len(rig.bones), "clips": {k: c.length for k, c in rig.clips.items()}, "loops": [k for k, c in rig.clips.items() if c.loop],
               "body_vertices": len(body.data.vertices), "cloth": cloth_report}
     _strip(arm, rig, os.path.join(out, f"{char}-strip.png"))
+    if os.environ.get("RIG_VIDEO"):
+        _frames(arm, rig, out, char)
     _closeup(arm, os.path.join(out, f"{char}-close.png"))
     rp = os.path.join(out, "report.json")
     allr = json.load(open(rp)) if os.path.exists(rp) else {}
@@ -498,6 +551,36 @@ def _closeup(arm, path, size=720):
         bpy.data.objects.remove(o, do_unlink=True)
     for tr in arm.animation_data.nla_tracks:
         tr.mute = False
+
+
+def _frames(arm, rig, out, char, size=320):
+    """Every frame of every clip, same view as the strip: for videos on a review page (RIG_VIDEO=1)."""
+    sc = bpy.context.scene
+    sc.render.engine = "BLENDER_WORKBENCH"; sc.display.shading.light = "STUDIO"; sc.display.shading.color_type = "VERTEX"
+    sc.render.resolution_x = sc.render.resolution_y = size; sc.render.film_transparent = False
+    cam = bpy.data.objects.new("vcam", bpy.data.cameras.new("vcam")); sc.collection.objects.link(cam)
+    cam.data.type = "ORTHO"; cam.data.ortho_scale = 2.8
+    cam.location = (3.2, -5.5, 1.6); cam.rotation_euler = (math.radians(84), 0, math.radians(30)); sc.camera = cam
+    ad = arm.animation_data
+    for name, c in rig.clips.items():
+        for tr in ad.nla_tracks:
+            tr.mute = tr.name != name
+        for o in bpy.data.objects:
+            kd = getattr(getattr(o, "data", None), "shape_keys", None)
+            if kd and kd.animation_data:
+                for tr in kd.animation_data.nla_tracks:
+                    tr.mute = tr.name != name
+        d = os.path.join(out, f"{char}-{name}"); os.makedirs(d, exist_ok=True)
+        for f in range(1, c.length + 1):
+            for o in bpy.data.objects:
+                kd = getattr(getattr(o, "data", None), "shape_keys", None)
+                if kd:
+                    for kb in kd.key_blocks[1:]:
+                        kb.value = 0.0
+            sc.frame_set(f); sc.render.filepath = os.path.join(d, f"{f:04d}.png"); bpy.ops.render.render(write_still=True)
+    for tr in ad.nla_tracks:
+        tr.mute = False
+    bpy.data.objects.remove(cam, do_unlink=True)
 
 
 def _strip(arm, rig, path, per=6, size=260):

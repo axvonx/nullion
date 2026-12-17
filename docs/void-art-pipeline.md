@@ -113,7 +113,12 @@ a `Rig(bones, deform, rigid, cloth, clips, ...)`, and the script ends with `rig.
   lets scattered detail copy the nearest weight.
 - **Clips:** at least `idle` (loops), `signature` (the card's verb acted out) and `react` (when clicked). Rotations
   in degrees, bone-local; every bone is keyed in every clip. Motion comes from joints: no whole-body bob, scale or
-  wobble in place of acting. `Clip.interp` is `BEZIER`, `LINEAR` or `CONSTANT` (on twos).
+  wobble in place of acting.
+- **Rubber** (`Rig.rubber`, 0 to 1; the Void's motion rule, `docs/void.md` "Motion: rubber"): after the clips are
+  keyed, `rig._rubber` reads each bone's turning speed and keys its scale every 2 frames: stretched along the bone
+  while it turns fast, squashed for a beat when it stops hard, squatted just before a burst, volume kept. Carry bones
+  are left rigid. `RUBBER_SCALE=0` in the environment builds without it, for a before and after; `RIG_VIDEO=1` also
+  writes every frame of every clip (`r8/<lang>/<char>-<clip>/`) for videos. `Clip.interp` is `BEZIER`, `LINEAR` or `CONSTANT` (on twos).
 - **Cloth** (`Cloth(...)`): a single-layer subdivided sheet, pinned near the top (`pin`, `pin_z`, `pin_fade` or
   `pin_fn`), simulated per clip against the body and rigid parts (and `colliders`), exported as morph targets on an
   unskinned mesh. `gust` and `air` tune it; stiff materials are stiff cloth, not rigid. Idle cloth hangs and breathes;

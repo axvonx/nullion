@@ -11,6 +11,8 @@ This folder is the record, not the working copy:
 - `cards/`: the settled cast's `cards/wip/card.json`, `cards/wip/report.json` and `cards/wip/texture-review.md`;
   each set's `cards/env-<id>/card.json` and `cards/env-<id>/refs.json`; and `cards/textures-manifest.jsonl` (the
   CC0 photo textures used).
+- `pipeline/lantern/` and `cards/lantern/`: the Void UI's sky lantern (takes, personality card, thumbnails, master
+  study, sprite, the Blender build `anim.py` and its raw and in-game post `post.py`).
 
 The runnable working copy, with the models, renders, reference images and textures, is `.lavish/void-achievements/`
 (gitignored). The scripts resolve their data relative to that folder, so run them from there as

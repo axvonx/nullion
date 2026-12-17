@@ -171,8 +171,30 @@ blocking were tried and set aside (`env/worlds/pixel/` in the runnable copy).
 no panels; words are light in the dark, in sentence case, in a humanist sans (Gill Sans stood in; a free one to pick)
 with a warm core and the hole's violet at the edge of the glow. Behind them, a dark pool and the lantern that marks
 the chosen line are dithered in a 4×4 ordered pattern at 2 screen pixels per dither pixel. A menu fades in through
-the dither, then its words come up. The lantern itself is being designed through the art pipeline (sky lanterns are
-the lead; personality card and thumbnails first).
+the dither, then its words come up.
+
+**The lantern** (owner, 2026-12-17, three rounds in `.lavish/void-achievements/void-lantern.html`): a Pingxi sky
+lantern, paper over a bamboo ring with a wire cross and a burning fuel cell, built in Blender with a CC0 paper scan
+(ambientCG Paper003, 2K, enough for a close-up fly-in) and rendered to the dithered palette. It keeps seven motions:
+idle (folds in the flicker), walk to the next line, fly in, launch away, select (a hop), no (a shake) and a gust.
+Embers fall from its mouth and trail behind any move.
+
+**Motion: rubber** (owner, 2026-12-17, from the lantern; "as rendered"): everything that moves in the Void squashes
+and stretches, Pixar-style, on the model itself rather than as a stretched image. The rules:
+
+- **Volume is kept.** Stretch along a part's length thins it across (by 1/√ of the stretch); squash fattens it.
+- **Speed stretches, stopping squashes.** A part stretches while it moves fast (a smear) and squashes for a beat when
+  it stops hard (the settle); it squats just before a burst (anticipation). It overshoots and settles, never stops
+  dead.
+- **Bend lags.** The far end follows the near end a beat late, so a turn or a shake curves the body (the lantern's
+  crown behind its ring).
+- **How much is the character's.** Soft things are rubberier: the cow and NaN fully, the reaper sharply on its one fast
+  cut, the bot little (a machine). Paper is as rendered: alive at menu size, still paper.
+- **Acting first.** Rubber is read off the motion, so it adds to joints that act; it never replaces them with a
+  whole-body bob or wobble.
+
+The cast's clips get it from `Rig.rubber` (`docs/void-art-pipeline.md`, step 5); the lantern's are hand-keyed
+(squash, stretch and bend deformers).
 
 ## Tech and budget
 

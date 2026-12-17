@@ -1,0 +1,13 @@
+{
+  "draft": "lantern round 2: thumbnail 1 built in Blender (build.py frames), dithered (dither.py), walked in the viewer menu (prototype overlay)",
+  "takes": {
+    "mouth":     {"landed": true,  "how": "value rises crown to mouth in the render (0.42 to 0.86, measured); the flame is a white-hot cluster at the bottom centre"},
+    "shoulders": {"landed": true,  "how": "flat crown, shoulder 0.86 at 30%, ring 0.6; a crisp ring row a shade darker"},
+    "seams":     {"landed": false, "why": "rendered (brighter corner seams) but at 2 px per dither pixel the lantern is about 16 x 22 pixels and the seams dither away; next: a 1-pixel seam column drawn in the dither step, like the ring"},
+    "flame":     {"landed": true,  "how": "drawn in the dither step: the rendered flame sits inside opaque paper and never showed"},
+    "paper":     {"landed": true,  "how": "img/15's measured coral to yellow, the hole's violet in the crown's shade"},
+    "field":     {"landed": "partly", "how": "embers shed from the mouth wink out through the dither as they cool; no far siblings yet"},
+    "launch":    {"landed": true,  "how": "a spring walk with a slight overshoot; tilt frames from -16 to 16 degrees chosen by speed, a slow sway at rest"}
+  },
+  "study": {"ref": "img/15", "passes": 2, "iou": [0.867, 0.914], "note": "pass 1 was scored against a photo mask with the white flame as a hole; pass 2 filled it, widened the model 8% and leaned it 5 degrees. The remaining miss is a sag at the paper's lower left."}
+}

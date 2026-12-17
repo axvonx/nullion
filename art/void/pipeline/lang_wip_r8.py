@@ -276,7 +276,7 @@ def reaper(m):
                                      air=3.0, step=2),
                       "cape": Cloth(pin="chest", pin_z=0.9, pin_fade=0.12, mass=0.3, stiffness=16.0, bending=1.0,
                                     air=1.6, wind=(-0.4, 0.6, 0.0), gust=2.0, step=2)},
-               clips={"idle": idle, "signature": sig, "react": react})
+               clips={"idle": idle, "signature": sig, "react": react}, rubber=0.8)
 
 
 # ================================================================ NaN
@@ -488,7 +488,7 @@ def nan(m):
                                       collide_rigid=False, step=2),
                       "scarf": Cloth(pin="chest", pin_z=0.87, pin_fade=0.04, mass=0.45, stiffness=25.0, bending=1.5,
                                      air=3.0, step=2)},
-               clips={"idle": idle, "signature": sig, "react": react})
+               clips={"idle": idle, "signature": sig, "react": react}, rubber=0.9)
 
 
 # ================================================================ the kernel bot
@@ -637,7 +637,7 @@ def bot(m):
                carry=["shutter", "tick"],
                # card stock: stiff, light, very damped; it only swings when the box rocks
                cloth={"tape": Cloth(pin="torso", pin_z=1.07, mass=0.15, stiffness=40.0, bending=4.0, air=6.0, step=2)},
-               clips={"idle": idle, "signature": sig, "react": react})
+               clips={"idle": idle, "signature": sig, "react": react}, rubber=0.4)
 
 
 # ================================================================ COW
@@ -805,7 +805,7 @@ def cow(m):
                # heavy wool on a ridge pole: it hangs, sways with her and settles; the copy passes under it
                cloth={"saddle": Cloth(pin="body", pin_fn=lambda co: 1.0 if co.z > 1.04 else 0.0, mass=0.5,
                                       stiffness=22.0, bending=2.0, air=3.0, collide_rigid=False, step=2)},
-               clips={"idle": idle, "signature": sig, "react": react})
+               clips={"idle": idle, "signature": sig, "react": react}, rubber=1.0)
 
 
 CAST = {"reaper": reaper, "nan": nan, "bot": bot, "cow": cow}
