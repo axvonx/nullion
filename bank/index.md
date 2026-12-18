@@ -377,7 +377,7 @@
 | monitoring-system | Name a monitoring system | os-systems | approved | 262 | 261 | 99 |
 | network-protocol | Name a network protocol | os-systems | approved | 1221 | 1219 | 167 |
 | nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |
-| operating-system | Name an operating system | os-systems | approved | 2229 | 2208 | 26 |
+| operating-system | Name an operating system | os-systems | approved | 2229 | 2208 | 27 |
 | routing-protocol | Name a routing protocol | os-systems | approved | 99 | 97 | 8 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 143 | 141 | 12 |
 | self-hosted-app | Name a self-hosted app | os-systems | draft | 296 | 295 | 3 |

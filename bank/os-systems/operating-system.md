@@ -132,7 +132,7 @@ id: operating-system · domain: os-systems · status: approved
 ## Memory leak
 - OpenBSD
 - Solaris | Oracle Solaris | Solaris version 2.0 | Solaris 2.0 | OS/Net
-- Haiku | beos
+- Haiku
 - elementary OS | elementary (auto)
 - Windows 10 Mobile | Microsoft Windows 10 Mobile | Windows Phone 10 | Windows Phone 8.2 | Windows Phone 9 (auto)
 - MIUI | Me You I (auto)
@@ -954,7 +954,7 @@ id: operating-system · domain: os-systems · status: approved
 - OS ES (auto)
 - AmiKit (auto)
 - ArchOne (auto)
-- BeOS R5 (auto)
+- BeOS R5 | BeOS (auto)
 - Berkeley Timesharing System (auto)
 - Moon OS (auto)
 - Buildix (auto)
@@ -1122,7 +1122,7 @@ id: operating-system · domain: os-systems · status: approved
 - IBM 8100 DPCX | Distributed Processing Control eXecutive (auto)
 - ILIOS | InterLink Internet Operating System (auto)
 - A/ROSE | Apple Real-time Operating System Environment (auto)
-- BRLix | Famelix | Famelix GNU/Linux | Serbian GNU/Linux (auto)
+- BRLix | Famelix | Famelix GNU/Linux (auto)
 - Chippewa Operating System (auto)
 - NLTSS | Network Livermore Timesharing System | New Livermore Time Sharing System (auto)
 - OASIS operating system | Online Application System Interactive Software (auto)
@@ -2275,3 +2275,4 @@ id: operating-system · domain: os-systems · status: approved
 - Smartmovie (suggested: heisenbug)
 - TSS (suggested: race)
 - YouOS (suggested: heisenbug)
+- Serbian GNU/Linux
