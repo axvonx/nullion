@@ -9,6 +9,7 @@ player-facing release notes, when they exist, live in `writing/`.
 ## Unreleased
 
 - Sounds no longer click now and then at their very start: one-shot voices begin silent instead of at full level for a sample. (patch)
+- Clocks keep time: the desk clock's, event loop's and watchdog's hands step once a second instead of sweeping, and Ring −3's Management Engine beats once a second instead of every two. (patch)
 
 ## 0.26.1-alpha — 2026-12-17
 

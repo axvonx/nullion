@@ -326,7 +326,8 @@ const PROPS: EntityDef[] = [
     },
     {
       anim: (p, _w, _h, _v, t) => {
-        const a = t * 1.6 - Math.PI / 2;
+        // Steps once a second, an eighth of a turn, so its tick keeps time (owner, 2026-12-18).
+        const a = Math.floor(t) * (Math.PI / 4) - Math.PI / 2;
         p.l(6, 9, 6 + Math.cos(a) * 3, 9 + Math.sin(a) * 3, MG);
       },
       noFlip: true,

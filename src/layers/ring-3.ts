@@ -26,6 +26,9 @@ const CELLS = () =>
 const ON = '#ffffff';
 
 const OFF = '#000000';
+/** The Management Engine's core beats once a second, like a resting heart, so its beat keeps time (owner,
+ *  2026-12-18: clock-like sounds come more often). The entity and the background core share it. */
+const ME_BEAT = 2 * Math.PI;
 
 const PROPS: EntityDef[] = [
   ent('r3-vias', [[10, 10]], (p) => {
@@ -284,7 +287,7 @@ const ANCHORS: EntityDef[] = [
     },
     {
       anim: (p, _w, _h, _v, t) => {
-        const beat = Math.max(0, Math.sin(t * 3.2)) ** 6;
+        const beat = Math.max(0, Math.sin(t * ME_BEAT)) ** 6;
         p.r(19, 14, 6, 6, beat > 0.3 ? ON : OFF);
         p.frame(18, 13, 8, 8, ON);
       },
@@ -368,7 +371,7 @@ export const ringMinus3: LayerArt = {
     // The always-on core.
     const cx = R(b.w / 2);
     const cy = R(b.top + CORE_DY);
-    const beat = b.reduced ? 0.4 : Math.max(0, Math.sin(b.t * 3.2)) ** 6;
+    const beat = b.reduced ? 0.4 : Math.max(0, Math.sin(b.t * ME_BEAT)) ** 6;
     for (const off of [-5, 0, 5]) {
       fill(ctx, cx + 20, cy + off, b.w, 1, '#ffffff');
       fill(ctx, 0, cy + off, cx - 20, 1, '#ffffff');
