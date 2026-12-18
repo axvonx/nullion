@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-392 categories: 147 draft, 222 approved, 23 retired.
+392 categories: 147 draft, 221 approved, 24 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -313,7 +313,7 @@
 | programming-paradigm | Name a programming paradigm | languages-tools | approved | 114 | 112 | 8 |
 | python-builtin | Name a Python built-in | languages-tools | draft | 143 | 142 | 0 |
 | python-stdlib-module | Name a Python standard library module | languages-tools | approved | 325 | 323 | 1 |
-| refactoring | Name a refactoring | languages-tools | approved | 110 | 109 | 0 |
+| refactoring | Name a refactoring | languages-tools | retired | 110 | 109 | 0 |
 | ruby-gem | Name a Ruby gem | languages-tools | draft | 412 | 410 | 58 |
 | rust-crate | Name a Rust crate | languages-tools | approved | 894 | 893 | 40 |
 | software-license | Name a software license | languages-tools | approved | 945 | 943 | 40 |
