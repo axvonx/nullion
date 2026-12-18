@@ -174,7 +174,7 @@
 | windows-accessory | Name a program that came with Windows | everyday-computing | draft | 201 | 199 | 7 |
 | windows-version | Name a Windows version | everyday-computing | approved | 114 | 112 | 45 |
 | wireless-technology | Name a wireless technology (not cellular) | everyday-computing | draft | 81 | 80 | 9 |
-| xr-headset | Name a VR or AR headset | everyday-computing | approved | 110 | 108 | 33 |
+| xr-headset | Name a VR or AR headset | everyday-computing | approved | 111 | 108 | 33 |
 | 6502-instruction | Name a 6502 instruction | hardware-security-history | draft | 89 | 87 | 0 |
 | aapi-computing-pioneer | Name an Asian American or Pacific Islander computing pioneer | hardware-security-history | approved | 140 | 139 | 35 |
 | acpi-table | Name an ACPI table | hardware-security-history | approved | 80 | 79 | 4 |

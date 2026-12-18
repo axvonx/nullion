@@ -46,11 +46,11 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Bigscreen Beyond | Beyond (auto)
 - Sony Glasstron | Glasstron (auto)
 - Fove (auto)
-- StarVR (auto)
+- StarVR | StarVR One (auto)
 - North Focals | Focals (auto)
 - Avegant Glyph (auto)
 - Windows Mixed Reality | HP WMR headset [ 56 ] (auto)
-- Meta 1 (auto)
+- Meta 1 | Meta 1 Developer Kit (auto)
 - NVIS nVisor SX | NVIS nVisor SX [ 4 ] | nVisor SX (auto)
 - Orion (auto)
 - Project Haean | Project Haean glasses (auto)
@@ -64,13 +64,14 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Acer Windows Mixed Reality Headset (auto)
 - DAQRI Smart Glasses | DAQRI Smart Glasses by DAQRI (auto)
 - Engo Eyewear | Engo Eyewear from Microoled [ 60 ] (auto)
-- Eye-Trek (auto)
+- Eye-Trek | Olympus Eye-Trek (auto)
 - LG 360 VR (auto)
 - Razer OSVR HDK | Razer OSVR HDK 1.4 [ 14 ] (auto)
 - VRgineers VRHero | VRgineers VRHero 5K Plus (auto)
 - Cy-Visor (auto)
 
 ## Heisenbug
+- Sega VR
 - AntVR (auto)
 - VFX1 Headgear | Forte VFX1 | VFX1 (auto)
 - Daqri Smart Helmet | Daqri (auto)
@@ -85,7 +86,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Huawei VR Glass (auto)
 - Virtuality | Virtuality (product) | Virtuality VR | Virtuality 1000 | Virtuality 1000CS (auto)
 - Ivan Sutherland's head-mounted 3D display | Sword of Damocles (auto)
-- Samsung Galaxy Glasses (auto)
+- Samsung Galaxy Glasses | Galaxy Glasses (auto)
 - Epson Moverio | Epson Moverio BT-200 | Moverio (auto)
 - Project Iris | Google Project Iris (auto)
 - CastAR | Technical Illusions CastAR (auto)
@@ -100,7 +101,7 @@ id: xr-headset · domain: everyday-computing · status: approved
 - Headsight (auto)
 - Anduril EagleEye (auto)
 - Dell Visor (auto)
-- Atari Jaguar VR (auto)
+- Atari Jaguar VR | Jaguar VR (auto)
 - Play For Dream (auto)
 - Atheer AiR (auto)
 - Osterhout Design Group R-7 | ODG R-7 (auto)
@@ -125,8 +126,8 @@ id: xr-headset · domain: everyday-computing · status: approved
 - YVR | YVR 1 (auto)
 
 ## Bit Flip
-- Sega VR
-  note: Sega announced a VR headset for the Mega Drive/Genesis in 1993 but never released it. Sega publicly claimed the experience was 'too realistic' and players might hurt themselves, while testers reportedly suffered headaches and motion sickness.
+- OQPNVG
+  note: Oculus founder Palmer Luckey built it in 2022 as a tribute to Sword Art Online's NerveGear: a Meta Quest Pro fitted with three explosive charges, rigged so that dying in the game kills the wearer. A one-off, never sold.
 
 ## Inbox
 - Acer AH101 (suggested: heisenbug)
