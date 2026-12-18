@@ -11,6 +11,7 @@ function makeMockAudioContext() {
   let shaperCount = 0;
   let stopped = 0;
   const targets: number[][] = [];
+  const gains: { value: number; first: null | [number, number] }[] = [];
   const param = () => ({
     setValueAtTime() {},
     setTargetAtTime(...args: number[]) {
@@ -34,7 +35,17 @@ function makeMockAudioContext() {
       return Promise.resolve();
     }
     createGain() {
-      return { gain: param(), connect() {} };
+      // As in Web Audio: a gain param holds 1 until its first automation event (recorded for the starts-silent test).
+      const gain = {
+        ...param(),
+        value: 1,
+        first: null as null | [number, number],
+        setValueAtTime(v: number, at: number) {
+          gain.first ??= [v, at];
+        },
+      };
+      gains.push(gain);
+      return { gain, connect() {} };
     }
     createConvolver() {
       return { buffer: null, connect() {} };
@@ -97,7 +108,7 @@ function makeMockAudioContext() {
       };
     }
   }
-  return { MockAudioContext, targets, counts: () => ({ oscCount, noiseCount, pannerCount, shaperCount, stopped }) };
+  return { MockAudioContext, targets, gains, counts: () => ({ oscCount, noiseCount, pannerCount, shaperCount, stopped }) };
 }
 
 describe('sound engine', () => {
@@ -185,6 +196,33 @@ describe('sound engine', () => {
       expect(ctx.state).toBe('running');
       engine.playTier('bitflip', 'kernel');
       expect(counts().oscCount).toBeGreaterThan(before);
+    } finally {
+      (globalThis as unknown as { window: unknown }).window = prevWin;
+    }
+  });
+
+  it('one-shot voices start silent: no gain sits at 1 until an envelope that starts later (a sample would leak)', () => {
+    // A gain node holds 1 until its first automation event, and a source started between two samples can put one sample
+    // out before that event: a full-level click on a highpass noise burst, measured in about 1 in 200 renders (2026-12-18).
+    const { MockAudioContext, gains } = makeMockAudioContext();
+    const prevWin = globalThis.window;
+    (globalThis as unknown as { window: { AudioContext: unknown } }).window = { AudioContext: MockAudioContext };
+    try {
+      const engine = new SoundEngine();
+      engine.unlock();
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      const E = engine as any;
+      const ctx = E.ensureCtx();
+      expect(ctx).toBeTruthy();
+      const kit = E.kit(ctx);
+      const before = gains.length;
+      kit.voice({ freq: 440, at: 0.5, dur: 0.1 });
+      kit.voice({ freq: 440, at: 0.5, dur: 0.3, swell: true });
+      kit.fmVoice({ carrierHz: 440, modRatio: 2, modIndex: 300, at: 0.5, dur: 0.2 });
+      kit.noiseBurst({ at: 0.5, dur: 0.01, filterHz: 4000, type: 'highpass' });
+      const later = gains.slice(before).filter((g) => g.first && g.first[1] > ctx.currentTime);
+      expect(later.length).toBeGreaterThanOrEqual(5);
+      for (const g of later) expect(g.value, `a gain first automated at ${g.first![1]} s to ${g.first![0]}`).toBe(g.first![0]);
     } finally {
       (globalThis as unknown as { window: unknown }).window = prevWin;
     }

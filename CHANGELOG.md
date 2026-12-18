@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Sounds no longer click now and then at their very start: one-shot voices begin silent instead of at full level for a sample. (patch)
+
 ## 0.26.1-alpha — 2026-12-17
 
 - Firmware's beeper, the Kernel's interrupt bell and the Libraries' stamp move once every 2 s, slower than the world-sound limit, ready for their own sounds. (patch)

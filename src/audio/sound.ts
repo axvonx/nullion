@@ -320,6 +320,17 @@ interface HumBed {
   stop: () => void;
 }
 
+/**
+ * A gain node that starts at the envelopes' floor (0.0001). A gain holds 1 until its first automation event, and a
+ * source started between two samples can put one sample out before that event: a full-level click, measured on about
+ * 1 in 200 highpass noise bursts (2026-12-18, SFX lab round 11). One-shot voices build their envelopes on this.
+ */
+function silentGain(ctx: BaseAudioContext): GainNode {
+  const g = ctx.createGain();
+  g.gain.value = 0.0001;
+  return g;
+}
+
 export class SoundEngine {
   private ctx: BaseAudioContext | null = null;
   private master: GainNode | null = null;
@@ -812,7 +823,7 @@ export class SoundEngine {
     opts: VoiceOpts,
   ) {
     const osc = ctx.createOscillator();
-    const g = ctx.createGain();
+    const g = silentGain(ctx);
     this.applyWave(osc, opts.wave ?? 'pulse25');
     osc.frequency.setValueAtTime(opts.freq, opts.at);
     if (opts.toFreq !== undefined) {
@@ -870,7 +881,8 @@ export class SoundEngine {
     const car = ctx.createOscillator();
     const mod = ctx.createOscillator();
     const modGain = ctx.createGain();
-    const outGain = ctx.createGain();
+    modGain.gain.value = opts.modIndex;
+    const outGain = silentGain(ctx);
 
     car.type = 'sine';
     mod.type = 'sine';
@@ -1001,7 +1013,7 @@ export class SoundEngine {
       f.frequency.exponentialRampToValueAtTime(Math.max(40, opts.toFilterHz), opts.at + opts.dur);
     }
     if (opts.q && f.Q) f.Q.setValueAtTime(opts.q, opts.at);
-    const g = ctx.createGain();
+    const g = silentGain(ctx);
     const peak = opts.gain ?? 0.28;
     const atk = opts.attack ?? 0.004;
     g.gain.setValueAtTime(0.0001, opts.at);
