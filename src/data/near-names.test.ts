@@ -12,8 +12,8 @@ import { BANK_QUESTIONS, loadBankTerms, withBankStrip } from './bank';
  *
  * Known names: every name and alias in every bank file (drafts and Inboxes included) and design/inbox-rejected, plus
  * the Wikipedia computing titles in design/coverage/universe.tsv (depth 4 or less; local only, gitignored).
- * `npm run bank:near` regenerates the file (NEAR=1); it is too slow for bank:index, so a category approved since the
- * last run has no list (no refusals) until it is rerun. The plain test checks the file's shape only.
+ * `npm run bank:near` regenerates the file (NEAR=1); it is too slow for bank:index, so the plain test checks the
+ * file's shape, and fails when a category approved since the last run has no entry yet.
  */
 const REPO = new URL('../..', import.meta.url).pathname;
 const OUT = join(REPO, 'bank/near.json');
@@ -131,5 +131,13 @@ describe('bank/near.json', () => {
       expect(ids.has(id), `bank/near.json: ${id} is not an approved category (rerun npm run bank:near)`).toBe(true);
       for (const n of names) expect(normalize(n), `bank/near.json: ${id}: ${n} is not normalized`).toBe(n);
     }
+  });
+
+  // Approval is a hand edit of `status:`, so no pipeline step can run bank:near after it: this check is that step's
+  // reminder (pin bank-free-queue item 7, GitHub #10). Every approved category gets a key, an empty list included.
+  it('has an entry for every approved category', () => {
+    const near = JSON.parse(readFileSync(OUT, 'utf8')) as Record<string, string[]>;
+    const missing = BANK_QUESTIONS.map((q) => q.id).filter((id) => !(id in near));
+    expect(missing, 'approved since the last bank:near, so no known-name refusals: run npm run bank:near').toEqual([]);
   });
 });
