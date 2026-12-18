@@ -20,18 +20,21 @@ A named program, runtime or specified abstract machine that executes programs co
 - Forks and independent reimplementations with their own project name (PyPy, LuaJIT, Dalvik).
 - VMs embedded in a larger program or kernel (Ignition in V8, eBPF in Linux).
 - JIT-assisted VMs, provided they execute bytecode at some tier.
-- The VM by the name people use, not the language alone: CPython, not "Python".
+- The VM by the name people use, or the language's name meaning its reference VM (see Rulings).
 
 ## Out
 - System virtual machines and hypervisors: VirtualBox, VMware, KVM, Xen, Hyper-V.
 - Containers and sandboxes (Docker, gVisor, Firecracker): they run native code.
 - Hardware and CPU emulators: QEMU TCG, Bochs, MAME, 6502 emulators. They interpret a real ISA, not a bytecode.
-- Languages, compilers and file formats instead of the VM: Java, Python, javac, Cython, .class, .pyc.
+- Languages as such (a spec or a grammar), compilers and file formats instead of the VM: javac, Cython, .class, .pyc.
 - Individual opcodes or instructions (INVOKEVIRTUAL, LOAD_FAST) and VM flags or API calls (-Xmx, Py_Initialize).
 - AST-walking interpreters with no bytecode stage (Ruby 1.8 MRI, V8's pre-Ignition full-codegen).
 - IRs and shader ISAs that are not run by a VM (LLVM IR, SPIR-V, DXIL).
 - Regex engines, even bytecode-based ones (RE2, PCRE2), unless their docs call them a VM.
 - One-off or tutorial VMs with no project name, and versions of a named VM (Python 3.11, JDK 21).
+
+## Rulings
+- 2026-12-14 · a bare language name means its reference VM: "java" is the JVM, "ruby" YARV, "erlang" BEAM, "python" CPython (the matcher already accepts these through the entries' "<language> virtual machine" aliases) · by: owner (pin bank-free-queue item 11, GitHub #5)
 
 ## Examples
 - off-by-one: JVM, CPython, Lua, BEAM, CLR

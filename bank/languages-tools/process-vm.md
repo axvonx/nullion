@@ -10,7 +10,7 @@ id: process-vm · domain: languages-tools · status: approved
   note: it began as an April Fools' joke.
 
 ## Null pointer exception
-- CPython | python interpreter (auto)
+- CPython | python interpreter | Python VM | Python virtual machine (auto)
 - V8 | V8 (JavaScript engine) | V8 JavaScript engine | Google V8 | V8 engine (auto)
 - HotSpot | client vm | OpenJDK HotSpot | Java HotSpot | HotSpot JVM | HotSpot VM (auto)
 - Dalvik | Dalvik (software) | Dalvik VM (auto)
