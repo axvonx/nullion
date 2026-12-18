@@ -30,6 +30,7 @@ A named computational or decisional problem, taken to be hard, that a cryptograp
 
 ## Rulings
 - 2026-12-07 · complexity conjectures (ETH, UGC, P ≠ NP) stay out, and the prompt says so directly · by: owner (pin bank-free-queue item 3, GitHub #6)
+- 2026-12-17 · "says so directly" is a ✗ chip, "conjectures like P≠NP or ETH", not a prompt reword; planted clique stays in (a specific problem with a cryptographic use, not a complexity-class conjecture) · by: owner (Lavish pins-session (3))
 - 2026-12-09 · lattice problems is a family, not one answer: out until the redirect exists · by: align · owner may veto
 - 2026-12-09 · pairing-based assumptions is a family, not one answer: out until the redirect exists · by: align · owner may veto
 
