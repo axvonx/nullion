@@ -28,6 +28,7 @@ id: cms · domain: languages-tools · status: approved
 - Alfresco (auto)
 - SharePoint (auto)
 - GoDaddy Website Builder (auto)
+- Microsoft FrontPage | FrontPage (auto)
 
 ## Memory leak
 - Liferay (auto)
@@ -133,9 +134,10 @@ id: cms · domain: languages-tools · status: approved
 - Posterous (auto)
 - Squidoo (auto)
 - Vox (auto)
-- WebPlus (auto)
+- WebPlus | Serif WebPlus (auto)
 - XMLNuke (auto)
 - Primo (auto)
+- HUBzero (auto)
 
 ## Heisenbug
 - Ametys CMS | Ametys (auto)
@@ -252,6 +254,10 @@ id: cms · domain: languages-tools · status: approved
 - Readymag (auto)
 - Viaweb | Yahoo Store (auto)
 - HubPress (auto)
+- Traction TeamPage (auto)
+- Vialect (auto)
+- Maneno (auto)
+- MindTouch (auto)
 
 ## Bit Flip
 - Blosxom
@@ -261,17 +267,5 @@ id: cms · domain: languages-tools · status: approved
 - ReadMe (suggested: heisenbug)
 - Mintlify (suggested: heisenbug)
 - Helpjuice (suggested: heisenbug)
-- OpenKM (suggested: race)
-- Oracle WebCenter Content (suggested: race)
-- Elium (suggested: heisenbug)
 - Flok (suggested: heisenbug)
-- Traction TeamPage (suggested: heisenbug)
-- Vialect (suggested: heisenbug)
-- IBM FileNet Content Manager | IBM FileNet Content Management (suggested: race)
 - Shaoshiva (suggested: heisenbug)
-- AceMedia (suggested: heisenbug)
-- HUBzero (suggested: race)
-- Maneno (suggested: heisenbug)
-- Microsoft FrontPage (suggested: npe)
-- MindTouch (suggested: heisenbug)
-- Quark Publishing Platform NextGen (suggested: heisenbug)

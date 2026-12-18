@@ -8,7 +8,7 @@ id: emulator · domain: everyday-computing · status: approved
 
 ## Null pointer exception
 - PCSX2 | PlayStation 2 emulator | PS2 emulator (auto)
-- Mupen64Plus (auto)
+- Mupen64Plus | M64P (auto)
 - ZSNES | ZSNES SNES (auto)
 - PPSSPP | PlayStation Portable emulator | PSP emulator PPSSPP (auto)
 - Project64 | Project64 N64 (auto)
@@ -48,6 +48,8 @@ id: emulator · domain: everyday-computing · status: approved
 - Oricutron (auto)
 - Wabbitemu (auto)
 - Palm OS Emulator (auto)
+- Delta (auto)
+- SimNow (auto)
 
 ## Race condition
 - Mednafen (auto)
@@ -101,6 +103,7 @@ id: emulator · domain: everyday-computing · status: approved
 - GNGB | http://m.peponas.free.fr/gngb/ (auto)
 - plus4emu (auto)
 - Charon (auto)
+- Charon-SSP/SS20 | Charon-SSP/SS20 Freeware (auto)
 
 ## Heisenbug
 - SoftPC | Insignia SoftPC (auto)
@@ -194,29 +197,15 @@ id: emulator · domain: everyday-computing · status: approved
 - Q (auto)
 - VirtualAcorn (auto)
 - BizHawk (auto)
+- BASin | BASin by Paul Dunn (auto)
+- ZX Spin | ZX Spin by Paul Dunn (auto)
+- MacWorks XL (auto)
+- Spectre GCR (auto)
 
 ## Bit Flip
 - PearPC
   note: Released in 2004, it booted PowerPC Mac OS X on ordinary x86 PCs, slowly, a year before Apple announced its own move to Intel.
 
 ## Inbox
-- Delta (suggested: leak)
-- SimNow (suggested: leak)
-- ec64 (suggested: heisenbug)
-- BASin | BASin by Paul Dunn (suggested: heisenbug)
-- Charon-SSP/SS20 | Charon-SSP/SS20 Freeware (suggested: race)
-- Genymotion | Genymotion [ 7 ] (suggested: leak)
-- Microsoft Virtual PC (suggested: leak)
-- PSPCAP32 (suggested: heisenbug)
-- Pico XT (suggested: heisenbug)
-- TI-Nspire Emulator (suggested: heisenbug)
-- Windows Virtual PC (suggested: race)
-- ZX Spin | ZX Spin by Paul Dunn (suggested: heisenbug)
-- vic20emu (suggested: heisenbug)
 - Ceibo emulator (suggested: heisenbug)
-- GO64 (suggested: heisenbug)
-- MacWorks XL (suggested: heisenbug)
-- Minimig (suggested: heisenbug)
-- MuMuPlayer (suggested: heisenbug)
 - Simics (suggested: race)
-- Spectre GCR (suggested: heisenbug)

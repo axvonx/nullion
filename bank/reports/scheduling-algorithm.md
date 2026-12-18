@@ -133,6 +133,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/scheduling-algorithm.md: 2.
 - Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 03:02 UTC (Sonnet; its 11 unsure to Opus, which answered 11; precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Top-nodes algorithm, z/OS Workload Manager, Transposition-driven scheduling.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/scheduling-algorithm.md: 7.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.

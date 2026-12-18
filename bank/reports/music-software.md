@@ -418,3 +418,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/music-software.md: 8.
 - Left for you in the Inbox: 28 (28 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:44 UTC (Sonnet; its 11 unsure to Opus, which answered 11; precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.))
+
+- Accepted into their suggested tiers as (auto), no source names them (12): Conductive, DarwinTunes, Incredibox, NSynth, Patatap, SF-A2 Miki, Sachiko, Serato Scratch Live, Tone Rion, WildMIDI, Xwax, ZOLA Project.
+- Folded into an existing answer as an alias (6): Vocaloid 2 -> Vocaloid, Vocaloid 3 -> Vocaloid, Vocaloid 4 -> Vocaloid, Vocaloid 5 -> Vocaloid, Vocaloid 6 -> Vocaloid, Vocaloid Editor for Cubase -> Vocaloid.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/music-software.md: 7.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

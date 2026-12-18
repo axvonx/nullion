@@ -23,6 +23,9 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 - strict timestamp ordering (auto)
 - TLRW (auto)
 
+## Race condition
+- Index locking (auto)
+
 ## Heisenbug
 - TicToc (auto)
 - locks with ordered sharing (auto)
@@ -74,6 +77,3 @@ id: concurrency-control-protocol · domain: data-graphics-algorithms · status: 
 ## Bit Flip
 - Lehman-Yao B-link protocol
   note: Lehman and Yao's 1981 B-link tree adds right-link pointers so that searches take no locks at all, and PostgreSQL's B-tree indexes (nbtree) implement it to this day.
-
-## Inbox
-- Index locking (suggested: race)

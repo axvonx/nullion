@@ -47,6 +47,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Schlick's approximation (auto)
 - Spectral rendering (auto)
 - Sphere mapping (auto)
+- Bidirectional texture function (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -123,7 +124,3 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Lommel-Seeliger
   note: A lunar-surface reflectance law from 1887 that games still borrow.
-
-## Inbox
-- Bidirectional texture function (suggested: race)
-- Texture mapping (suggested: off-by-one)

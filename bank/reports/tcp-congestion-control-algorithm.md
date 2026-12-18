@@ -81,3 +81,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 0.
 - Left for you in the Inbox: 13 (12 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 03:03 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Proportional Rate Reduction (PRR), Slow Start, Congestion Window Validation (RFC 7661), TCP Alternative Backoff (ABE).
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 2.
+- Left for you in the Inbox: 7 (6 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

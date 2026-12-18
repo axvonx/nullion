@@ -1,0 +1,89 @@
+{
+ "CLSQL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): CakePHP (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:16 UTC",
+   "why": "CLSQL is a Common Lisp SQL interface with an object-oriented mapping layer (CLSQL-OODML)."
+  }
+ ],
+ "CakePHP": [
+  {
+   "first_why": "CakePHP is a web framework with built-in ORM; listed, but name is the framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): CakePHP (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:16 UTC",
+   "why": "Wikipedia lists it as ORM software; its built-in ORM is called CakePHP ORM."
+  }
+ ],
+ "Prisma Client Go": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): CakePHP (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:16 UTC",
+   "why": "Prisma Client Go is a Prisma-based Go ORM-style client; listed on awesome-go-orms."
+  }
+ ],
+ "WebObjects": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): CakePHP (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:16 UTC",
+   "why": "WebObjects includes Enterprise Objects Framework ORM; listed on Wikipedia ORM list."
+  }
+ ],
+ "beego": [
+  {
+   "first_why": "beego is a web framework with a bundled ORM; name refers to the framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): CakePHP (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:16 UTC",
+   "why": "Beego's bundled ORM is listed among Go ORMs and known by the framework name."
+  }
+ ],
+ "go-store": [
+  {
+   "first_why": "go-store is obscure; unclear whether it is a true ORM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): CakePHP (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:16 UTC",
+   "why": "Possibly a Redis key-value store, not an object-relational mapper; cannot verify."
+  }
+ ],
+ "relate": [
+  {
+   "first_why": "relate is an obscure Python ORM-like library; generic name, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): CakePHP (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:16 UTC",
+   "why": "Listed in Wikipedia's ORM comparison; the Wikipedia article is an unrelated namesake."
+  }
+ ],
+ "web2py": [
+  {
+   "first_why": "web2py is a web framework with a DAL ORM; name refers to the framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): CakePHP (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:16 UTC",
+   "why": "Wikipedia lists web2py's DAL as ORM software under the framework name."
+  }
+ ]
+}

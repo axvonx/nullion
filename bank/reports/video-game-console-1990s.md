@@ -165,3 +165,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/video-game-console-1990s.md: 1.
 - Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:02 UTC (Sonnet; its 11 unsure to Opus, which answered 11; precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/video-game-console-1990s.md: 8.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

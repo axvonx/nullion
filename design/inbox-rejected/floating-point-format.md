@@ -31,3 +31,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Extended precision (suggested: npe) — Generic concept (extended precision), not a specific named format; x87 extended covers the named one.
+
+## 2026-12-18
+
+- IEEE 854-1987 (suggested: race) — IEEE 854 is a radix-independent standard document, not a named format; out of scope.

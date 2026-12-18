@@ -10,6 +10,7 @@
  "switch statements": "switch statements code smell",
  "copy-paste programming": "copy-paste programming anti-pattern",
  "global data": "global data code smell",
+ "Deep Nesting": "deep nesting code smell arrow code",
  "message chains": "message chains code smell",
  "middle man": "middle man code smell",
  "mutable data": "mutable data code smell",
@@ -55,7 +56,6 @@
  "Coding by Exception": "coding by exception anti-pattern",
  "Programming by permutation": "Programming by permutation code smell",
  "Reinventing the square wheel": "Reinventing the square wheel anti-pattern",
- "Deep Nesting": "deep nesting code smell arrow code",
  "alternative classes with different interfaces": "alternative classes with different interfaces code smell",
  "incomplete library class": "incomplete library class code smell",
  "call super": "call super code smell",
@@ -122,5 +122,7 @@
  "database-as-IPC": "database as IPC anti-pattern",
  "Input Kluge": "input kluge anti-pattern software",
  "Ambiguous Viewpoint": "ambiguous viewpoint anti-pattern software architecture",
+ "Lazy Test": "Lazy Test xUnit test smell",
+ "Indirect Testing": "Indirect Testing test smell",
  "jaywalking": "Jaywalking SQL antipattern"
 }

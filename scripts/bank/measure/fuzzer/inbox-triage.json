@@ -1,0 +1,245 @@
+{
+ "AFL-abiondo": [
+  {
+   "first_why": "A GitHub user's AFL fork or variant; not clearly a named fuzzer.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AFL",
+   "outcome": "aliased to AFL",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Andrea Biondo's fork of AFL, a variant of it."
+  }
+ ],
+ "AHA-Fuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "AHA-Fuzz is a named research fuzzer listed on awesome-fuzzing."
+  }
+ ],
+ "BFF (Basic Fuzzing Framework)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "BFuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "BFuzz is a named fuzzer (browser fuzzer) listed in awesome-fuzzing."
+  }
+ ],
+ "CATS": [
+  {
+   "first_why": "CATS is a REST API fuzzer (Endava), but no source confirms it here.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Endava's CATS is a REST API fuzzer; fuzzing is its core purpose."
+  }
+ ],
+ "DR.FUZZ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "DR.FUZZ is a named research fuzzer (Dr. Fuzz) listed in awesome-fuzzing."
+  }
+ ],
+ "Eclipser (with AFL++)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FExM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "FExM is a named research fuzzer (Fuzzing with Extended Mutation, hybrid fuzzing)."
+  }
+ ],
+ "FOE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "FOE (Failure Observation Engine) is a CERT file fuzzer."
+  }
+ ],
+ "FoRTE-Research": [
+  {
+   "first_why": "FoRTE-Research is a GitHub group name (FoRTE-Research/FoRTE-FuzzBench), not a fuzzer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "A GitHub research group name, not a fuzzer."
+  }
+ ],
+ "FuzzNG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "FuzzNG is a named Linux kernel syscall fuzzing framework."
+  }
+ ],
+ "FuzzOrigin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "FuzzOrigin is a named research fuzzer listed in awesome-fuzzing."
+  }
+ ],
+ "Fuzzle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Fuzzle is a named research fuzzer that generates mazes for fuzzers."
+  }
+ ],
+ "Fuzzolic (AFL++, Z3)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "Fuzzolic (AFL++, fuzzy)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "QSYM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "QSYM is a concolic execution engine hybrid; scope excludes symbolic/concolic engines."
+  }
+ ],
+ "RGFuzz": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "RGFuzz is a named rule-based compiler fuzzer for Wasm runtimes and compilers."
+  }
+ ],
+ "Rehepapp": [
+  {
+   "first_why": "Rehepapp is listed as a fuzzer, but the name is obscure and unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Named fuzzer on a curated list; the novel article is a namesake."
+  }
+ ],
+ "Shellphish Fuzzer": [
+  {
+   "first_why": "Shellphish Fuzzer is a team's AFL-based tool; its name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Shellphish's AFL-wrapping fuzzer from Mechanical Phish, a named project."
+  }
+ ],
+ "WebGL Fuzzer": [
+  {
+   "first_why": "WebGL fuzzer by name; a generic description, not clearly a named tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Curated fuzzer list names it as a browser WebGL fuzzing tool."
+  }
+ ],
+ "WineAFL++": [
+  {
+   "of": "WineAFL",
+   "outcome": "left: alias of 'WineAFL', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "WineAFL++ is a variant of WineAFL, the Windows binary AFL port."
+  }
+ ],
+ "afl-compiler-fuzzer": [
+  {
+   "first_why": "afl-compiler-fuzzer is a repo name for compiler fuzzing; unclear if a named tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Groce's published AFL-based compiler fuzzer with its own name."
+  }
+ ],
+ "libafl_libfuzzer": [
+  {
+   "outcome": "left: the precision guard flagged it (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "LibAFL's libFuzzer-compatible drop-in fuzzer, a named FuzzBench fuzzer."
+  }
+ ],
+ "pythia_effect_bb": [
+  {
+   "first_why": "Pythia variant in FuzzBench; a configuration, possibly alias of Pythia.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Pythia",
+   "outcome": "aliased to Pythia",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "FuzzBench configuration variant of the Pythia fuzzer."
+  }
+ ]
+}

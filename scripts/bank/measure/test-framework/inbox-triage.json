@@ -1,0 +1,582 @@
+{
+ "API Sanity Checker": [
+  {
+   "first_why": "API Sanity Checker auto-generates API tests for C/C++ libraries; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Generates and runs unit tests for C and C++ libraries."
+  }
+ ],
+ "Agitar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Agitar (AgitarOne) is a commercial Java unit test generation/running tool listed on Wikipedia."
+  }
+ ],
+ "Alcyone SQL Unit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Alcyone SQL Unit is a Wikipedia-listed SQL unit testing framework."
+  }
+ ],
+ "Athena": [
+  {
+   "first_why": "Athena is an open source testing platform; unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Open source test automation platform with its own runner."
+  }
+ ],
+ "AutoTester": [
+  {
+   "first_why": "AutoTester is a Wikipedia article subject but may be a namesake; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "The company's Windows test automation tool was also named AutoTester."
+  }
+ ],
+ "Balder": [
+  {
+   "first_why": "Balder is listed as a unit testing framework but I can't confirm details.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Listed on Wikipedia's unit testing frameworks list; the Norse god article is a namesake."
+  }
+ ],
+ "Capybara": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Capybara is a Ruby acceptance-test driver library used inside RSpec/Cucumber, not a runner itself."
+  }
+ ],
+ "Code Tester for Oracle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Quest Code Tester for Oracle is a PL/SQL unit testing tool on Wikipedia's list."
+  }
+ ],
+ "Crawljax": [
+  {
+   "first_why": "Crawljax is a crawler used for web app testing; not clearly a test framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Web crawler for Ajax apps, not a test framework."
+  }
+ ],
+ "CyberTiggyr Test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "CyberTiggyr Test is a Common Lisp unit testing framework listed on Wikipedia."
+  }
+ ],
+ "Dapp.tools": [
+  {
+   "first_why": "Dapp.tools includes dapp test for Solidity, but it's a toolkit, not clearly a framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Dapptools' dapp test runs and reports Solidity tests."
+  }
+ ],
+ "ECATT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "SAP eCATT is an extended computer aided test tool that defines and runs tests."
+  }
+ ],
+ "Eggplant Functional": [
+  {
+   "first_why": "Commercial GUI automation tool; scope covers frameworks, borderline for commercial GUI testers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "GUI test automation tool that runs scripted tests."
+  }
+ ],
+ "FIT (Framework for Integrated Test)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:55 UTC",
+   "why": ""
+  }
+ ],
+ "FReT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "FReT is a Fortran unit testing framework listed on Wikipedia."
+  }
+ ],
+ "Foundry": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Foundry (forge test) is a Solidity testing framework with its own runner."
+  }
+ ],
+ "FsUnit": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "FsUnit is an F# assertion/matcher syntax layer over NUnit/xUnit, not a runner."
+  }
+ ],
+ "Java Device Test Suite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Java Device Test Suite is a test harness/framework for Java ME devices."
+  }
+ ],
+ "Katalon Studio": [
+  {
+   "first_why": "Katalon Studio is a commercial test automation platform; borderline framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Test automation tool that builds, runs and reports tests."
+  }
+ ],
+ "LBRTW UT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "LBRTW UT is a Wikipedia-listed unit testing framework."
+  }
+ ],
+ "Legland's MUnit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Legland's MUnit is a MATLAB unit test framework listed on Wikipedia."
+  }
+ ],
+ "Oracle Application Testing Suite": [
+  {
+   "first_why": "Commercial testing suite; borderline whether it counts as a framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Oracle's functional and load test automation suite."
+  }
+ ],
+ "Pact": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Pact is a consumer-driven contract testing tool, not a general test framework."
+  }
+ ],
+ "Probo": [
+  {
+   "first_why": "Probo is a user-automated testing tool; unclear if framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "A continuous integration service, which the scope excludes."
+  }
+ ],
+ "Puppetry": [
+  {
+   "first_why": "Puppetry is a Puppeteer-based test builder; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Codeless E2E test builder that generates and runs Jest/Puppeteer tests."
+  }
+ ],
+ "QF-Test": [
+  {
+   "first_why": "Commercial GUI test automation tool; borderline against framework scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "GUI test automation tool with its own runner and reports."
+  }
+ ],
+ "Quality Gate One Studio": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Quality Gate One Studio is a Wikipedia-listed unit testing tool."
+  }
+ ],
+ "Ranorex Studio": [
+  {
+   "first_why": "Commercial GUI test automation tool; borderline against framework scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "GUI test automation tool with its own runner and reports."
+  }
+ ],
+ "React Native Testing Library": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "React Native Testing Library is a utility library for rendering and querying, not a runner."
+  }
+ ],
+ "SOAtest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Parasoft SOAtest is a named testing tool on the Wikipedia frameworks list."
+  }
+ ],
+ "STAF (Software Testing Automation Framework)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:55 UTC",
+   "why": ""
+  }
+ ],
+ "Sahi": [
+  {
+   "first_why": "Sahi is a web automation/testing tool; borderline whether it counts as a framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Web test automation tool with its own test runner and reports."
+  }
+ ],
+ "SilkTest": [
+  {
+   "first_why": "Silk Test is a commercial functional test tool; borderline framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Functional and GUI test automation tool that runs tests."
+  }
+ ],
+ "SoapUI": [
+  {
+   "first_why": "SoapUI is an API functional testing tool, listed on Wikipedia; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "API testing tool that defines, runs and reports test suites."
+  }
+ ],
+ "Spec Explorer": [
+  {
+   "first_why": "Model-based testing tool from Microsoft; may not be a runner framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Microsoft model-based testing tool that generates and runs tests."
+  }
+ ],
+ "Squish": [
+  {
+   "first_why": "Squish is a commercial GUI test automation tool; borderline framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "froglogic's GUI test automation tool with its own runner."
+  }
+ ],
+ "Suitest": [
+  {
+   "first_why": "Suitest is a commercial test automation tool for smart TV apps; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Test automation tool for TV apps; listed among testing frameworks."
+  }
+ ],
+ "SureAssert": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "SureAssert is a Java unit testing tool listed on Wikipedia."
+  }
+ ],
+ "TBrun": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "TBrun is a Wikipedia-listed unit test tool (LDRA) that runs and reports tests."
+  }
+ ],
+ "TPT": [
+  {
+   "first_why": "TPT is a model-based testing tool; the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Time Partition Testing, a model-based tool for embedded tests."
+  }
+ ],
+ "Test Studio": [
+  {
+   "first_why": "Telerik Test Studio is a commercial test automation tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Telerik test automation tool that writes, runs and reports automated tests"
+  }
+ ],
+ "Test::Builder": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Test::Builder is the Perl backend that tests are built on, listed on Wikipedia."
+  }
+ ],
+ "Test::DBUnit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Test::DBUnit is a Perl database unit testing module listed on Wikipedia."
+  }
+ ],
+ "TestIt": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "TestIt is a Wikipedia-listed unit testing framework."
+  }
+ ],
+ "TestPartner": [
+  {
+   "first_why": "Commercial automated testing product; borderline for framework scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Micro Focus automated GUI testing product."
+  }
+ ],
+ "Testify": [
+  {
+   "first_why": "Testify is a Go toolkit with assertions, mocks and suites; may be assertions only.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Go assertion and mock toolkit; go test does the running."
+  }
+ ],
+ "Testim": [
+  {
+   "first_why": "Testim is a commercial AI test automation platform; borderline framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Test automation platform that authors, runs and reports tests."
+  }
+ ],
+ "Testing Library": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Testing Library is a DOM query/utility family, not a runner; used with Jest."
+  }
+ ],
+ "Topaz for Total Test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Topaz for Total Test is a mainframe unit testing tool listed on Wikipedia."
+  }
+ ],
+ "UFT One": [
+  {
+   "first_why": "Commercial functional testing tool; borderline against framework scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "OpenText functional test automation tool, formerly QuickTest Professional; runs and reports tests"
+  }
+ ],
+ "Unified Functional Testing": [
+  {
+   "first_why": "UFT is a commercial functional test automation tool; borderline framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Micro Focus functional test automation tool, formerly QuickTest Professional."
+  }
+ ],
+ "VectorCAST/C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "VectorCAST/C is a commercial C unit testing tool listed on Wikipedia."
+  }
+ ],
+ "Visual Test": [
+  {
+   "first_why": "Historical Microsoft Visual Test automation tool; borderline framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Historical Microsoft automated GUI testing tool for writing and running tests"
+  }
+ ],
+ "Watir": [
+  {
+   "first_why": "Watir is a Ruby web browser automation library for tests; borderline, a driver.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Browser automation driver; tests run under RSpec and similar runners."
+  }
+ ],
+ "go test": [
+  {
+   "of": "Go's testing package",
+   "outcome": "left: alias of \"Go's testing package\", which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "go test runs Go's testing package tests; same answer."
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "Altair Guide": [
+  {
+   "first_why": "Obscure online map service; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Listed as a named online map service"
+  }
+ ],
+ "BGS Groundhog Desktop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "BGS Groundhog Desktop is geomodelling software, a geoscience GIS-like tool."
+  }
+ ],
+ "BenMAP": [
+  {
+   "first_why": "Environmental health impact tool using GIS; main purpose not mapping.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Health impact estimation tool; mapping is not its main purpose"
+  }
+ ],
+ "Chandigarh Landstack": [
+  {
+   "first_why": "GIS-based land records platform; a government platform, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Named GIS-based land records platform"
+  }
+ ],
+ "Conservation Geoportal": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Online geoportal of GIS data, a named web mapping project."
+  }
+ ],
+ "DeepMap": [
+  {
+   "first_why": "Self-driving mapping company; software but company-focused.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "HD mapping software for self-driving vehicles, route planning category"
+  }
+ ],
+ "Epi Map": [
+  {
+   "first_why": "Epi Map is epidemiology mapping software; identity uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "CDC epidemiology GIS program"
+  }
+ ],
+ "Etak": [
+  {
+   "first_why": "Defunct mapping company with navigation tech; company vs software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Etak Navigator was a pioneering car navigation system"
+  }
+ ],
+ "European Atlas of the Seas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Named web-based atlas, a web mapping project."
+  }
+ ],
+ "Ferret": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Ferret is earth science visualization software for gridded geodata."
+  }
+ ],
+ "GIS Live DVD": [
+  {
+   "first_why": "Live DVD bundling GIS software; a distribution, not a program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Generic term for a software bundle, not a named program"
+  }
+ ],
+ "GMS": [
+  {
+   "first_why": "Groundwater Modeling System; hydrology modeling, borderline GIS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Groundwater modeling software, not primarily mapping; ambiguous acronym"
+  }
+ ],
+ "GenGIS": [
+  {
+   "first_why": "Bioinformatics geographic visualization software; borderline but spatial.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Geographic visualization GIS for genomic data"
+  }
+ ],
+ "Geo-Wiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Geo-Wiki is a named collaborative land cover mapping platform."
+  }
+ ],
+ "GeoBase": [
+  {
+   "first_why": "Listed GIS software, but disambiguation page; subject unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Telogis GeoBase routing and mapping engine, listed GIS software"
+  }
+ ],
+ "GeoNames": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "GeoNames is a geographical database/geocoding project, listed among web map services."
+  }
+ ],
+ "GeoPlanet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "GeoPlanet was Yahoo's geodata/geocoding web service project."
+  }
+ ],
+ "GeoSTAC": [
+  {
+   "first_why": "Esri-related GIS data and tools set; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Named GIS toolset with its own article"
+  }
+ ],
+ "GlobeXplorer": [
+  {
+   "first_why": "Imagery distribution company/service; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Online aerial imagery web map service"
+  }
+ ],
+ "ICEBlock": [
+  {
+   "first_why": "Crowdsourced ICE sighting app; mapping app but contested and unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Map app for reporting sightings; categorized as GIS and web mapping"
+  }
+ ],
+ "LandView": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "LandView is a mapping software for census/environmental data."
+  }
+ ],
+ "Landmap": [
+  {
+   "first_why": "Former spatial data download service; service not clearly software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Spatial data download service, which is data rather than software"
+  }
+ ],
+ "MarineTraffic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "MarineTraffic is a named online ship tracking map service."
+  }
+ ],
+ "Microsoft Research Maps": [
+  {
+   "first_why": "Repository of aerial imagery; mostly data, borderline web map.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Formerly TerraServer, an imagery web map service"
+  }
+ ],
+ "MoPilot": [
+  {
+   "first_why": "Obscure navigation software; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Mobile web portal, not navigation or map software"
+  }
+ ],
+ "Multi-Agency Geographic Information for the Countryside": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "MAGIC is a named GIS web mapping service for the countryside."
+  }
+ ],
+ "Namaa": [
+  {
+   "first_why": "Obscure online map service; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Listed as a named online map service"
+  }
+ ],
+ "Navizon": [
+  {
+   "first_why": "Wi-Fi positioning service; geographic technology but not clearly a map/GIS program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Crowdsourced positioning software; main purpose is geographic location"
+  }
+ ],
+ "Nearmap": [
+  {
+   "first_why": "Aerial imagery company with maps product; company-focused.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Aerial imagery web map platform known by this name"
+  }
+ ],
+ "OneGeology": [
+  {
+   "first_why": "Geological map web portal project; borderline data project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Collaborative geological web mapping project"
+  }
+ ],
+ "OpenCelliD": [
+  {
+   "first_why": "Open cell tower location database; data project, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Collaborative geodata collection project for cell tower locations"
+  }
+ ],
+ "Relate": [
+  {
+   "first_why": "Listed web map service but obscure; namesake ambiguity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Lowercase table fragment; the article is a counselling charity"
+  }
+ ],
+ "SITPA-IDEAS": [
+  {
+   "first_why": "Regional spatial data infrastructure geoportal; unclear if software.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Asturias territorial information geoportal, a web GIS map service"
+  }
+ ],
+ "SOTA Mapping Project": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "SOTA Mapping Project is a web mapping tool site."
+  }
+ ],
+ "Sightsmap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Sightsmap is a named web map overlay tool on Google Maps."
+  }
+ ],
+ "Spyglass": [
+  {
+   "first_why": "Navigation and AR app; Spyglass name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Mobile navigation and augmented reality app"
+  }
+ ],
+ "Street Finder": [
+  {
+   "first_why": "Street Finder article subject unclear; possibly a street map product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Rand McNally Street Finder, 1995 Windows digital mapping software"
+  }
+ ],
+ "TerraGo": [
+  {
+   "first_why": "TerraGo is a geospatial PDF software company; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "TerraGo GeoPDF mapping software line (Toolbar, Publisher, Edge), named by brand"
+  }
+ ],
+ "Territorial Environmental Information System of the Colombian Amazon": [
+  {
+   "first_why": "SIAT-AC is a Colombian Amazon geographic information system; likely a real GIS project, but obscure and unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "SIAT-AC: named environmental GIS and geoportal platform for Colombian Amazon"
+  }
+ ],
+ "VMDS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "VMDS is a GIS software package (Wikipedia GIS software category)."
+  }
+ ],
+ "WeoGeo": [
+  {
+   "first_why": "WeoGeo was a company with a geodata marketplace and a software service; unclear whether it counts as a program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "WeoGeo geodata marketplace and map-data platform, later Trimble"
+  }
+ ],
+ "geo.be": [
+  {
+   "first_why": "Belgian geoportal; a portal rather than clearly a program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Belgian national geoportal, a web map service"
+  }
+ ]
+}

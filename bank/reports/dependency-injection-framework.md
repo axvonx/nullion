@@ -256,3 +256,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/dependency-injection-framework.md: 8.
 - Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 02:11 UTC (Sonnet; its 18 unsure to Opus, which answered 17; precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Hyperf, LoopBack, ActiveJ, Bootique, DroidParts, GraphQL Modules, Ts.ED.
+- Folded into an existing answer as an alias (1): Spring Boot -> Spring Framework.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/dependency-injection-framework.md: 7.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -35,7 +35,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - probabilistic programming (auto)
 - combinatory logic (auto)
 - answer set programming (auto)
-- tacit programming (auto)
+- tacit programming | Point-free programming (auto)
 - Class-based (auto)
 - Higher-order programming | Higher-order (auto)
 - Parallel programming model (auto)
@@ -72,6 +72,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - Signal programming (auto)
 - Message passing (auto)
 - Structured concurrency (auto)
+- Natural language programming (auto)
 
 ## Heisenbug
 - concurrent constraint logic programming (auto)
@@ -113,7 +114,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - process-oriented programming (auto)
 - feature-oriented programming (auto)
 - invariant-based programming (auto)
-- process calculus (auto)
+- process calculus | Process algebra (auto)
 - synchronous programming (auto)
 - pi-calculus | π-calculus (auto)
 - Linda coordination model (auto)
@@ -127,6 +128,7 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - von Neumann languages | Von Neumann programming languages (auto)
 - Attribute-oriented (auto)
 - Example-centric programming (auto)
+- Grammar-oriented programming (auto)
 
 ## Bit Flip
 - choreographic programming
@@ -135,9 +137,4 @@ id: programming-paradigm · domain: languages-tools · status: approved
 ## Inbox
 - Petri net (suggested: race)
 - Quantum computing (suggested: race)
-- EUP (suggested: heisenbug)
 - Origami programming | FOSD origami (suggested: heisenbug)
-- ROOP (suggested: heisenbug)
-- Shared memory (suggested: leak)
-- Grammar-oriented programming (suggested: heisenbug)
-- Natural language programming (suggested: race)

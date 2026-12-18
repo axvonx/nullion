@@ -87,15 +87,7 @@
    "when": "2026-12-06"
   }
  ],
- "QJSEngine": [
-  {
-   "source": "https://github.com/linusg/ecmascript-wiki",
-   "text": "https://doc.qt.io/qt-6/qjsengine.html",
-   "via": "authority-finds.py (javascript-engine.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "QuickJS-WASI": [
+ "QuickJS": [
   {
    "source": "https://gist.github.com/guest271314/bd292fc33e1b30dede0643a283fadc6a",
    "text": "quickjs-wasi",

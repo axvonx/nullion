@@ -18,3 +18,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://derevenets.com (suggested: heisenbug) — A URL, not a typeable tool name.
 - https://github.com/iba2000/Disassembler-Borg2 (suggested: heisenbug) — A URL, not a typeable tool name.
 - https://github.com/opsxcq/disassembler-borg (suggested: heisenbug) — A URL, not a typeable tool name.
+
+## 2026-12-18
+
+- bin2ml (suggested: heisenbug) — Extracts ML features from binaries via radare2; not itself a disassembler.

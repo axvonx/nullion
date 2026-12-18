@@ -163,14 +163,6 @@
    "when": "2026-12-06"
   }
  ],
- "Binary Ninja": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Binary_Ninja",
-   "text": "Reverse-engineering platform developed by Vector 35 Inc",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Black Duck": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -222,14 +214,6 @@
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "CAST Highlight",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "CMetrics ⚠️": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "CMetrics ⚠️",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -295,14 +279,6 @@
    "text": "scan-build",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Closure Compiler": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
-   "text": "Google's Closure Compiler",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Codacy": [
@@ -729,14 +705,6 @@
    "when": "2026-12-06"
   }
  ],
- "Emerge": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "emerge",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Enlightn": [
   {
    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
@@ -858,14 +826,6 @@
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Fortitude",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Foundeo": [
-  {
-   "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
-   "text": "Foundeo",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -1110,14 +1070,6 @@
    "when": "2026-12-07"
   }
  ],
- "Jedi": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "jedi",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Jlint": [
   {
    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
@@ -1158,14 +1110,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "kube-linter",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Kubeval": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "Kubeval",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1284,35 +1228,11 @@
    "when": "2026-12-06"
   }
  ],
- "Malcat": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "Malcat",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Manalyze": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "Manalyze",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "MegaLinter": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Mega-Linter",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "MemBrowse": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "MemBrowse",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -1322,14 +1242,6 @@
    "text": "Meziantou.Analyzer",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Mobb": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "Mobb",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
   }
  ],
  "Moose": [
@@ -1360,14 +1272,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "Nagelfar",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Nauz File Detector": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "Nauz File Detector",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1410,14 +1314,6 @@
    "when": "2026-12-06"
   }
  ],
- "OSV-Scanner": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "OSV-Scanner",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "OWASP LAPSE": [
   {
    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
@@ -1448,14 +1344,6 @@
    "text": "OWASP Orizon Project",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "ObjectCenter": [
-  {
-   "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
-   "text": "ObjectCenter",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
   }
  ],
  "OpenStaticAnalyzer": [
@@ -1606,14 +1494,6 @@
    "text": "PITSS.CON",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "PREfix and PREfast": [
-  {
-   "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
-   "text": "PREfix and PREfast",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "PT Application Inspector": [
@@ -1896,14 +1776,6 @@
    "when": "2026-12-06"
   }
  ],
- "Rector": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "rector",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Reek": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2072,14 +1944,6 @@
    "when": "2026-12-06"
   }
  ],
- "Scorecard": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "scorecard",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "SecureAssist": [
   {
    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
@@ -2094,14 +1958,6 @@
    "text": "English code analysis platform",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Sentar": [
-  {
-   "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
-   "text": "Sentar",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
   }
  ],
  "Sentinel Source": [
@@ -2835,14 +2691,6 @@
    "when": "2026-12-06"
   }
  ],
- "cargo-deny": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "cargo-deny",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "cargo-geiger": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2883,14 +2731,6 @@
    "when": "2026-12-07"
   }
  ],
- "chart-testing": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "chart-testing",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "codespell": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -2917,14 +2757,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "composer-dependency-analyser",
-   "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "cpp-linter-action": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "cpp-linter-action",
    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -3273,14 +3105,6 @@
    "when": "2026-12-06"
   }
  ],
- "kubeconform": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "kubeconform",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "lacheck": [
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
@@ -3359,14 +3183,6 @@
   {
    "source": "https://github.com/caramelomartins/awesome-linters",
    "text": "markdownlint",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "mbake": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "mbake",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -3605,14 +3421,6 @@
   {
    "source": "https://github.com/analysis-tools-dev/static-analysis",
    "text": "pyscn",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "pyupgrade": [
-  {
-   "source": "https://github.com/analysis-tools-dev/static-analysis",
-   "text": "pyupgrade",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

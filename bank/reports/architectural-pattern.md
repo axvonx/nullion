@@ -186,3 +186,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Three-layer architecture -> layered architecture.
 - Rejected to design/inbox-rejected/architectural-pattern.md: 0.
 - Left for you in the Inbox: 56 (56 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:06 UTC (Sonnet; its 47 unsure to Opus, which answered 47; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (50): Data lakehouse, Primary-replica, Circuit Breaker, Claim Check, Command-side replica, Distributed Data Management Architecture, Distributed Relational Database Architecture, Federated Identity, Gateway Aggregation, Gateway Offloading, Gateway Routing, Microservice chassis, Multiple service instances per host, Self registration, Sequential Convoy, Service Template, Service deployment platform, Service instance per Container, Service instance per VM, Service instance per host, Static Content Hosting, Transaction log tailing, Transactional outbox, Valet Key, 3rd Party Registration, Ambassador, Asynchronous Request-Reply, Bulkhead, Cache-Aside, Choreography, Compensating Transaction, Compute Resource Consolidation, External Configuration Store, Gatekeeper, Geode, Health Endpoint Monitoring, Queue-Based Load Leveling, Sharding, Domain inventory, Enterprise inventory, Front controller, Hybrid transactional/analytical processing, Transactional inbox and outbox, JAMstack, Naked Objects, Node graph architecture, Polyglot persistence, Resource-oriented computing, Service normalization pattern, Sidecar proxy.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/architectural-pattern.md: 6.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

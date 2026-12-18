@@ -20,3 +20,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - OpenTelemetry Rust | https://github.com/open-telemetry/opentelemetry-rust (suggested: leak) — Telemetry SDK, not a logging library.
 - whylogs | https://github.com/whylabs/whylogs (suggested: heisenbug) — ML data profiling and monitoring, not diagnostic logging.
 - Java Logging Framework by the Object Guy (suggested: heisenbug) — Descriptive page-link fragment, not a clear library name.
+
+## 2026-12-18
+
+- debug (suggested: race) — Generic word 'debug', a log level or topic, not a library.
+- Exceptionless (suggested: race) — Error and event tracking service; error trackers are out
+- p6spy (suggested: heisenbug) — JDBC proxy that intercepts SQL; a tracer, not a diagnostic logging library
+- PSR-3 (suggested: race) — PSR-3 is an interface specification, not a published library.
+- Symfony MonologBundle | https://github.com/symfony/monolog-bundle (suggested: race) — Symfony integration bundle for Monolog, not a logging library itself
+- Logrusly (suggested: heisenbug) — Logrus hook shipping logs to the Loggly service; a transport add-on
+- slog-datadog (suggested: heisenbug) — slog-datadog is a handler sending logs to Datadog, a sink adapter.
+- slog-loki (suggested: heisenbug) — slog-loki is a handler sending logs to Loki, a sink adapter.
+- slog-sentry (suggested: heisenbug) — slog-sentry is a handler sending logs to Sentry, a sink adapter.
+- slog-slack (suggested: heisenbug) — slog-slack is a handler sending logs to Slack, a sink adapter.

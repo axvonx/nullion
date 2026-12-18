@@ -168,3 +168,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - BEAT (suggested: heisenbug) — Not a known consensus protocol; BEAT is a namesake with no evidence.
 - Interactive Consistency (suggested: race) — Interactive consistency is a problem/property, not a named protocol.
 - XRP Ledger (suggested: race) — XRP Ledger is a product; its protocol is RPCA, not this name.
+
+## 2026-12-18
+
+- OmniLedger | Kokoris-Kogias et al (suggested: race) — Sharded ledger system; its consensus protocol is ByzCoinX, so OmniLedger is the product
+- TTP | Kopetz and Grunsteidl (suggested: heisenbug) — Time-Triggered Protocol is a fieldbus communication protocol, not a consensus algorithm.

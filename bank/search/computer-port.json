@@ -35,6 +35,7 @@
  "TRS connector": "TRS connector audio plug",
  "3.5mm TRS": "3.5 mm TRS audio jack connector",
  "Pin header": "pin header electronics connector",
+ "TRRS connector": "TRRS connector audio jack",
  "BNC connector": "BNC connector coaxial",
  "Schuko": "Schuko CEE 7/4 power plug",
  "SCART": "SCART connector audio video",
@@ -86,6 +87,12 @@
  "Keystone module": "Keystone module network jack",
  "Palm Universal Connector": "Palm Universal Connector PDA serial",
  "PoweredUSB": "PoweredUSB connector POS",
+ "CoaXPress": "CoaXPress video interface connector",
+ "Gigabit Video Interface": "Gigabit Video Interface GVIF connector",
+ "Feature connector": "feature connector computer port",
+ "HSSI": "HSSI High-Speed Serial Interface connector",
+ "OpenLDI": "OpenLDI Open LVDS Display Interface",
+ "Unified Display Interface": "Unified Display Interface UDI connector",
  "DB13W3": "DB13W3 connector",
  "SATA Express": "SATA Express connector",
  "very-high-density cable interconnect": "Very-high-density cable interconnect VHDCI connector",
@@ -165,5 +172,7 @@
  "TERA": "TERA connector hardware",
  "TagConnect": "TagConnect programming connector",
  "VESA Plug and Display": "VESA Plug and Display connector",
+ "DiiVA": "DiiVA display connector",
+ "Video-in video-out": "Video-in video-out VIVO connector",
  "XJACK": "XJACK connector"
 }

@@ -1,0 +1,14 @@
+{
+ "OSTree": [
+  {
+   "first_why": "OSTree is git-like content-addressed OS update system; versions filesystem trees but not a classic VCS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Git-like content-addressed system with commits and refs that versions file trees"
+  }
+ ]
+}

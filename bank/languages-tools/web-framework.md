@@ -90,7 +90,7 @@ id: web-framework · domain: languages-tools · status: approved
 - Ext JS | Sencha Ext JS (auto)
 - JavaServer Faces (auto)
 - Laminas | Zend Framework (auto)
-- Lift (auto)
+- Lift | Liftweb (auto)
 - Pylons (auto)
 - Quixote (auto)
 - Rack (auto)
@@ -112,9 +112,11 @@ id: web-framework · domain: languages-tools · status: approved
 - Blazor (auto)
 - Hono | Hono.js (auto)
 - JHipster (auto)
-- Jakarta Faces (auto)
+- Jakarta Faces | Jakarta Server Faces (auto)
 - Quasar | Quasar Framework (auto)
 - Spring Web Flow (auto)
+- Eclipse Mojarra (auto)
+- Windows Communication Foundation (auto)
 
 ## Race condition
 - Knockback.js | knockback (auto)
@@ -161,6 +163,8 @@ id: web-framework · domain: languages-tools · status: approved
 - RESTHeart (auto)
 - Servant (auto)
 - Vapor (auto)
+- Crypton (auto)
+- Oracle Application Express (auto)
 
 ## Heisenbug
 - mrhttp (auto)
@@ -261,22 +265,17 @@ id: web-framework · domain: languages-tools · status: approved
 - Web Dynpro | Dynpro (auto)
 - Apache Wink | Wink toolkit (auto)
 - XINS | XML Interface for Network Services (auto)
+- Fuse Services Framework (auto)
+- Nodal (auto)
+- Ozone Widget Framework | OWF (auto)
+- WCF Data Services | ADO.NET Data Services | Astoria (auto)
 
 ## Bit Flip
 - Seaside
   note: Seaside is a Smalltalk web framework built on continuations, so a multi-page web flow is written as ordinary sequential code that 'calls' a page and waits for its answer; Avi Bryant co-created it and later built DabbleDB with it.
 
 ## Inbox
-- Eclipse Mojarra (suggested: leak)
 - ASP.NET AJAX (suggested: leak)
-- CGI.pm (suggested: heisenbug)
-- Crypton (suggested: race)
-- Fuse Services Framework (suggested: heisenbug)
 - Microsoft Silverlight (suggested: race)
 - Neos Flow (suggested: heisenbug)
-- Nodal (suggested: heisenbug)
 - OpenSilver (suggested: heisenbug)
-- Oracle Application Express (suggested: race)
-- Ozone Widget Framework (suggested: heisenbug)
-- WCF Data Services (suggested: heisenbug)
-- Windows Communication Foundation (suggested: leak)

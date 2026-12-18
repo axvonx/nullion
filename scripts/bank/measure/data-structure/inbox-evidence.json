@@ -161,13 +161,6 @@
    "when": "2026-12-06"
   }
  ],
- "Boundary representation": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Bucket queue": [
   {
    "source": "https://en.wikipedia.org/wiki/Bucket_queue",
@@ -270,14 +263,6 @@
    "when": "2026-12-07"
   }
  ],
- "Dexel": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Dexel",
-   "text": "Dexel",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Difference bound matrix": [
   {
    "source": "https://en.wikipedia.org/wiki/Difference_bound_matrix",
@@ -290,14 +275,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Directory_information_tree",
    "text": "Directory information tree",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Distance matrix": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Distance_matrix",
-   "text": "Square matrix containing the distances between elements in a set",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -528,14 +505,6 @@
    "when": "2026-12-07"
   }
  ],
- "I/O request packet": [
-  {
-   "source": "https://en.wikipedia.org/wiki/I/O_request_packet",
-   "text": "Data structures used in Microsoft Windows for I/O operations",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "IBLT": [
   {
    "source": "unknown",
@@ -555,14 +524,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Inode",
    "text": "Data structure in a Unix file system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Integration tree": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Integration_tree",
-   "text": "Graph visualising software GUI components",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -795,14 +756,6 @@
    "when": "2026-12-07"
   }
  ],
- "Nef polygon": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Nef_polygon",
-   "text": "Set of polygons in mathematics",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "OLAP cube": [
   {
    "source": "https://en.wikipedia.org/wiki/OLAP_cube",
@@ -910,14 +863,6 @@
    "text": "Partition refinement",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Passive data structure": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Passive_data_structure",
-   "text": "Another term for record",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Persistent array": [
@@ -1183,14 +1128,6 @@
    "when": "2026-12-07"
   }
  ],
- "Shortest-path tree": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Shortest-path_tree",
-   "text": "Type of spanning tree",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Skyline matrix": [
   {
    "source": "https://en.wikipedia.org/wiki/Skyline_matrix",
@@ -1212,14 +1149,6 @@
    "text": "sparse array",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Spatial twist continuum": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Spatial_twist_continuum",
-   "text": "Dual representation of a hexahedral mesh",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Spiral storage": [
@@ -1335,14 +1264,6 @@
    "when": "2026-12-07"
   }
  ],
- "Triangle strip": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Triangle_strip",
-   "text": "Set of triangles with shared vertices in a triangle mesh",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Triangulated irregular network": [
   {
    "source": "https://en.wikipedia.org/wiki/Triangulated_irregular_network",
@@ -1386,14 +1307,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Unrooted binary tree": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Unrooted_binary_tree",
-   "text": "Unrooted binary tree",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Use-define chain": [
@@ -1474,13 +1387,6 @@
   }
  ],
  "bounded stack": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bucket array": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -1863,6 +1769,14 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "record": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Passive_data_structure",
+   "text": "Another term for record",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "self-balancing binary search tree": [

@@ -1,0 +1,164 @@
+{
+ "EPUB": [
+  {
+   "first_why": "EPUB is a packaging/ebook format using XHTML; not clearly a markup language.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Ebook packaging format; the content markup inside is XHTML."
+  }
+ ],
+ "MCDL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "MCDL is a chemical structure descriptor language; unsure if markup, but named vocabulary."
+  }
+ ],
+ "Microsoft Office 2003 XML formats": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "XML vocabularies (WordprocessingML 2003) count as markup languages per owner ruling."
+  }
+ ],
+ "Page Interchange Language": [
+  {
+   "first_why": "Page Interchange Language is a page description format, likely out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Page layout and description language; page description languages are out."
+  }
+ ],
+ "QML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "QML is a declarative UI markup language with documentation."
+  }
+ ],
+ "RFT": [
+  {
+   "first_why": "RFT ambiguous; likely Rich Format Text, unclear documentation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "IBM DCA Revisable-Form Text, a document markup used by DisplayWrite."
+  }
+ ],
+ "SHOE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "SHOE is an HTML-based ontology markup language."
+  }
+ ],
+ "SKiCal": [
+  {
+   "first_why": "SKiCal is an obscure iCalendar-related XML proposal; unclear status.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Named markup language for event calendar data; listed among document markup languages."
+  }
+ ],
+ "SPL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Structured Product Labeling is an XML document vocabulary (HL7)."
+  }
+ ],
+ "SPML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "SPML is an XML-based provisioning vocabulary; XML vocabularies are In."
+  }
+ ],
+ "Universal Document Output": [
+  {
+   "first_why": "Universal Document Output obscure; unclear whether a markup language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "UDO, a lightweight source markup language converted to many output formats."
+  }
+ ],
+ "WADL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "WADL is an XML vocabulary describing web applications."
+  }
+ ],
+ "WSDL": [
+  {
+   "outcome": "left: the precision guard flagged it (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.)",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "WSDL is an XML vocabulary for describing web services."
+  }
+ ],
+ "XSL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "XSL is a stylesheet/transform language family, excluded like XSLT."
+  }
+ ],
+ "Xml:tm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Xml:tm is a named XML-based translation vocabulary listed under XML markup languages."
+  }
+ ],
+ "Xupl": [
+  {
+   "first_why": "Xupl is an obscure XML-based markup; unverified specification.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Named alternative markup syntax for XML; listed among document markup languages."
+  }
+ ]
+}

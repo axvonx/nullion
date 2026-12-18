@@ -1,24 +1,10 @@
 {
- "BLAKE2": [
-  {
-   "source": "owner",
-   "via": "chip review 2026-12-14: cryptographic hashes are out of the non-cryptographic prompt",
-   "when": "2026-12-14"
-  }
- ],
  "CRC-32K": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Chaskey": [
-  {
-   "source": "owner",
-   "via": "chip review 2026-12-14: cryptographic hashes are out of the non-cryptographic prompt",
-   "when": "2026-12-14"
   }
  ],
  "CityHash128": [
@@ -65,13 +51,6 @@
    "text": "Crap8",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "Edon-R": [
-  {
-   "source": "owner",
-   "via": "chip review 2026-12-14: cryptographic hashes are out of the non-cryptographic prompt",
-   "when": "2026-12-14"
   }
  ],
  "FNV-1a": [
@@ -180,13 +159,6 @@
    "text": "Lookup2_x86",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "MD5": [
-  {
-   "source": "owner",
-   "via": "chip review 2026-12-14: cryptographic hashes are out of the non-cryptographic prompt",
-   "when": "2026-12-14"
   }
  ],
  "MUM/mir": [
@@ -370,34 +342,6 @@
    "when": "2026-12-07"
   }
  ],
- "RIPEMD": [
-  {
-   "source": "owner",
-   "via": "chip review 2026-12-14: cryptographic hashes are out of the non-cryptographic prompt",
-   "when": "2026-12-14"
-  }
- ],
- "SHA-1": [
-  {
-   "source": "owner",
-   "via": "chip review 2026-12-14: cryptographic hashes are out of the non-cryptographic prompt",
-   "when": "2026-12-14"
-  }
- ],
- "SHA-256": [
-  {
-   "source": "owner",
-   "via": "chip review 2026-12-14: cryptographic hashes are out of the non-cryptographic prompt",
-   "when": "2026-12-14"
-  }
- ],
- "SHA-3": [
-  {
-   "source": "owner",
-   "via": "chip review 2026-12-14: cryptographic hashes are out of the non-cryptographic prompt",
-   "when": "2026-12-14"
-  }
- ],
  "T1HA0 (32-bit big-endian)": [
   {
    "source": "https://github.com/Cyan4973/smhasher",
@@ -484,29 +428,6 @@
    "text": "Hash algorithm on the FastTrack network",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "VHASH-32": [
-  {
-   "source": "https://github.com/Cyan4973/smhasher",
-   "text": "VHASH_32",
-   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "VHASH-64": [
-  {
-   "source": "https://github.com/Cyan4973/smhasher",
-   "text": "VHASH_64",
-   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "VMAC": [
-  {
-   "source": "owner",
-   "via": "chip review 2026-12-14: cryptographic hashes are out of the non-cryptographic prompt",
-   "when": "2026-12-14"
   }
  ],
  "X17": [

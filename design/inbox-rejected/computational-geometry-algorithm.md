@@ -169,3 +169,22 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - low-dimensional linear programming (suggested: race) — Descriptive phrase; Seidel's LP is the named method.
 - Pitteway triangulation (suggested: heisenbug) — Pitteway triangulation names a resulting triangulation object, not a method.
+
+## 2026-12-18
+
+- Nearest neighbour algorithm (suggested: npe) — Generic heuristic (TSP/ML); not specifically computational geometry; too ambiguous.
+- Dynamic convex hull (suggested: heisenbug) — Problem or data-structure class, not a single named algorithm
+- Point in polygon (suggested: npe) — Problem name; the crossing-number and winding-number tests are the methods
+- Largest Inscribed k-gon | 2D Inscribed k-gon as part of Polygon demo (suggested: leak) — Problem or shape name from a CGAL demo, not a method
+- Ham sandwich cut | Ham sandwich problem (suggested: race) — Theorem or problem, not a named algorithm
+- Oriented Bounding Box | cgal:obb-26b (suggested: leak) — Geometric object or CGAL package ID, not a method
+- Polygon Mesh Boolean Operations | cgal:pmp-boolop-26b (suggested: race) — Generic operation name or package title
+- Half-plane intersection | half-planes (suggested: race) — Problem name, not a named algorithm
+- k-nearest neighbors algorithm (suggested: npe) — General machine learning/search algorithm, not specifically computational geometry.
+- Oriented minimum bounding box (suggested: race) — Geometric object; rotating calipers is the method
+- Convex layers (suggested: race) — Structure; onion peeling is the method
+- Convex volume approximation (suggested: heisenbug) — Problem name, not a specific algorithm
+- Digital Morse theory (suggested: heisenbug) — Theory framework, not a named geometric algorithm
+- Dubins path (suggested: race) — A curve or path type, not a method
+- Kinetic Euclidean minimum spanning tree (suggested: heisenbug) — Kinetic data structure or problem
+- Well-separated pair decomposition (suggested: heisenbug) — Decomposition or data structure, not a method

@@ -42,3 +42,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - exponential filters (suggested: race) — Generic phrase, no specific named algorithm.
+
+## 2026-12-18
+
+- CIELAB transform (suggested: heisenbug) — Colour space conversion, not a named filter; category lists colour-space transforms though, ambiguous.
+- Harris corner detector | Harris operator (suggested: leak) — Corner detector, not edge filter; feature detector rather than image filter.
+- Shapiro (suggested: heisenbug) — Bare surname; not a filter name by itself.
+- Structure tensor | Structure tensor Generalized structure tensor (suggested: race) — Feature-analysis tensor descriptor, not a pixel-transforming filter.
+- Zero-crossing (suggested: leak) — Zero-crossing is a criterion, not a named filter.

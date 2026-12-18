@@ -435,3 +435,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cms.md: 2.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:08 UTC (Sonnet; its 16 unsure to Opus, which answered 14; precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Traction TeamPage, Vialect, HUBzero, Maneno, Microsoft FrontPage, MindTouch.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cms.md: 6.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

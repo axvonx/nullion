@@ -1,0 +1,56 @@
+{
+ "Boeing 787": [
+  {
+   "first_why": "Real 248-day overflow bug, but the line names only the aircraft, not the bug.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Aircraft name, not a bug; the 248-day overflow bug is separate."
+  }
+ ],
+ "HP 3000": [
+  {
+   "first_why": "HP 3000 had date bugs (e.g. 2027/2028 calendar), but the line names only the product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Computer product name, not a named date bug."
+  }
+ ],
+ "Lotus 1-2-3": [
+  {
+   "first_why": "Lotus 1-2-3 has the 1900 leap-year bug, but the line names only the product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Spreadsheet product; its 1900 leap-year bug needs a bug name."
+  }
+ ],
+ "Year 2007 problem": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Concerns 2007 daylight-saving rule changes, which are out of scope."
+  }
+ ],
+ "leap years": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Generic concept of leap years, not a named bug."
+  }
+ ]
+}

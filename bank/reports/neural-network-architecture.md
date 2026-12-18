@@ -229,6 +229,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/neural-network-architecture.md: 0.
 - Left for you in the Inbox: 14 (13 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:32 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): CoDi, Neural modeling fields, Word2Vec.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/neural-network-architecture.md: 9.
+- Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## neural-network-architecture
 _Name a neural network architecture_
 

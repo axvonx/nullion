@@ -10,6 +10,7 @@
  "HSTCP-LP": "HSTCP-LP HighSpeed TCP Low Priority congestion control",
  "HyStart++": "HyStart++ TCP slow start congestion control",
  "C2TCP": "C2TCP flexible cellular TCP delay",
+ "Slow Start": "TCP slow start congestion control",
  "TCP-NV": "TCP-NV congestion control algorithm",
  "TCP-LP": "TCP-LP low priority congestion control algorithm",
  "Veno": "TCP Veno congestion control algorithm",
@@ -51,5 +52,8 @@
  "TCP ABE": "TCP ABE congestion control",
  "TCP-FIT": "TCP-FIT congestion control",
  "D-TCP": "D-TCP TCP congestion control",
+ "Proportional Rate Reduction (PRR)": "TCP proportional rate reduction PRR congestion window",
+ "Congestion Window Validation (RFC 7661)": "TCP congestion window validation RFC 7661",
+ "TCP Alternative Backoff (ABE)": "TCP Alternative Backoff ABE congestion control",
  "LEDBAT": "LEDBAT low extra delay background transport congestion control"
 }

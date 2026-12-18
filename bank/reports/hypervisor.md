@@ -312,3 +312,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/hypervisor.md: 2.
 - Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:56 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): vkernel, SIMMON, SVISTA, Red Hat Virtualization, Sun xVM, EmbeddedXEN, Proxmox Virtual Environment, UTM.
+- Folded into an existing answer as an alias (2): VMware Infrastructure -> VMware ESXi, VMware vSphere -> VMware ESXi.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/hypervisor.md: 2.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -95,7 +95,7 @@ id: design-pattern · domain: languages-tools · status: approved
 - thread-specific storage | Thread-Local Storage | TLS (auto)
 - load shedding (auto)
 - Aggregate | Aggregate pattern (auto)
-- Dispose pattern (auto)
+- Dispose pattern | IDisposable pattern (auto)
 - Entity component system | ECS (auto)
 - Health Check (auto)
 - Lazy Load (auto)
@@ -110,7 +110,8 @@ id: design-pattern · domain: languages-tools · status: approved
 - Sharding (auto)
 - Strangler Fig pattern (auto)
 - Hierarchical Model–View–Controller | HMVC (auto)
-- Target–Action (auto)
+- Target–Action | target-action mechanism (auto)
+- Mixin (auto)
 
 ## Race condition
 - identity map (auto)
@@ -233,9 +234,3 @@ id: design-pattern · domain: languages-tools · status: approved
 ## Bit Flip
 - strangler fig | Strangler
   note: Martin Fowler named it in 2004 after the strangler fig vines he saw in Queensland's rainforest, which grow around a host tree until they replace it, as a metaphor for gradually replacing a legacy system.
-
-## Inbox
-- Enterprise Integration Patterns (suggested: race)
-- Mixin (suggested: leak)
-- Point of delivery (suggested: heisenbug)
-- Skeleton (suggested: race)

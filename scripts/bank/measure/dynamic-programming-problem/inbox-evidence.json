@@ -1,12 +1,4 @@
 {
- "Approximate string matching": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Dynamic_programming",
-   "text": "Approximate string matching",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Bellman–Ford": [
   {
    "source": "https://en.wikipedia.org/wiki/Dynamic_programming",
@@ -131,14 +123,6 @@
    "when": "2026-12-06"
   }
  ],
- "Multiple subset sum": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Multiple_subset_sum",
-   "text": "Mathematical optimization problem",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "RNA secondary structure prediction": [
   {
    "source": "https://en.wikipedia.org/wiki/Dynamic_programming",
@@ -171,12 +155,12 @@
    "when": "2026-12-06"
   }
  ],
- "Wrapping": [
+ "edit distance": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Dynamic_programming",
-   "text": "Wrapping",
-   "via": "authority-finds.py (dynamic-programming-problem.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "text": "Approximate string matching",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "knapsack problem": [
@@ -192,6 +176,14 @@
    "source": "https://en.wikipedia.org/wiki/Dynamic_programming",
    "text": "cut",
    "via": "authority-finds.py (dynamic-programming-problem.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "subset sum": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Multiple_subset_sum",
+   "text": "Mathematical optimization problem",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ]

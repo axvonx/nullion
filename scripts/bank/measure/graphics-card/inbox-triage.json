@@ -1,0 +1,41 @@
+{
+ "ATI Radeon Xpress 200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Radeon RX Vega 64 Liquid (Listed on Wikipedia's AMD GPU list, but it is a liquid-cooled variant of the Radeon RX Vega 64, so it is a variant of an existing product rather than a separate entry; the plain RX Vega 64 / Vega name covers it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Radeon Xpress 200 is a real ATI integrated graphics chipset product line."
+  }
+ ],
+ "ATI Radeon Xpress 3200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Radeon RX Vega 64 Liquid (Listed on Wikipedia's AMD GPU list, but it is a liquid-cooled variant of the Radeon RX Vega 64, so it is a variant of an existing product rather than a separate entry; the plain RX Vega 64 / Vega name covers it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Radeon Xpress 3200 is a real ATI integrated graphics product."
+  }
+ ],
+ "PowerVR Rogue": [
+  {
+   "first_why": "PowerVR Rogue is a GPU architecture/series; borderline between microarchitecture and product family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Radeon RX Vega 64 Liquid (Listed on Wikipedia's AMD GPU list, but it is a liquid-cooled variant of the Radeon RX Vega 64, so it is a variant of an existing product rather than a separate entry; the plain RX Vega 64 / Vega name covers it.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Rogue is PowerVR's Series6+ microarchitecture; microarchitectures are out of scope"
+  }
+ ],
+ "Radeon RX Vega 64 Liquid": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on Wikipedia's AMD GPU list, but it is a liquid-cooled variant of the Radeon RX Vega 64, so it is a variant of an existing product rather than a separate entry; the plain RX Vega 64 / Vega name covers it.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Radeon RX Vega 64 Liquid (Listed on Wikipedia's AMD GPU list, but it is a liquid-cooled variant of the Radeon RX Vega 64, so it is a variant of an existing product rather than a separate entry; the plain RX Vega 64 / Vega name covers it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Real named AMD card: Radeon RX Vega 64 Liquid Cooled edition, a specific model."
+  }
+ ]
+}

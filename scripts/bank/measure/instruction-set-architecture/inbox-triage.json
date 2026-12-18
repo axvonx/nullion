@@ -1,0 +1,673 @@
+{
+ "65CE02": [
+  {
+   "first_why": "6502 variant chip; implementation versus ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Single 6502-family chip implementation"
+  }
+ ],
+ "683XX": [
+  {
+   "first_why": "Family of 68k-based chips; not a distinct ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Family of 68k-based chips, not a distinct ISA"
+  }
+ ],
+ "ARCtangent": [
+  {
+   "first_why": "Early name of ARC architecture; may be alias of ARC.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ARC",
+   "outcome": "aliased to ARC",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Early name of ARC's ISA before ARCompact"
+  }
+ ],
+ "B1000 series": [
+  {
+   "first_why": "Burroughs machine series with microprogrammed S-languages; ISA status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Microprogrammed machine series with per-language S-languages, no single ISA"
+  }
+ ],
+ "BESM-1": [
+  {
+   "first_why": "Soviet machine; may alias BESM or be separate ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "First Soviet BESM machine with its own instruction set"
+  }
+ ],
+ "BESM-2": [
+  {
+   "first_why": "Soviet machine; may alias BESM or be separate ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "BESM-1",
+   "outcome": "left: alias of 'BESM-1', which is no tiered answer",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Production successor sharing the BESM-1 design"
+  }
+ ],
+ "Book E": [
+  {
+   "first_why": "PowerPC embedded architecture spec; possibly an ISA variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Power ISA",
+   "outcome": "aliased to PowerPC",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "PowerPC embedded architecture variant of Power ISA"
+  }
+ ],
+ "C500": [
+  {
+   "first_why": "Ambiguous name; evidence is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Ambiguous; Infineon C500 is an 8051-compatible chip family"
+  }
+ ],
+ "CDC 7600": [
+  {
+   "first_why": "One machine; ISA is CDC 6600 family, so alias or reject.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CDC 6600",
+   "outcome": "aliased to CDC 6600",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Machine largely compatible with the CDC 6600 ISA"
+  }
+ ],
+ "CDC Cyber 180": [
+  {
+   "first_why": "Cyber 180 architecture is distinct ISA, but also a product line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Cyber 180 is a distinct 64-bit architecture"
+  }
+ ],
+ "CDC Cyber 200": [
+  {
+   "first_why": "Cyber 200 descends from STAR-100; product line versus ISA unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CDC STAR-100",
+   "outcome": "aliased to CDC STAR-100",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Cyber 203/205 extend the STAR-100 vector ISA"
+  }
+ ],
+ "CDC Cyber 70/170": [
+  {
+   "first_why": "CDC series name; ISA is 6600-derived family.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "CDC Cyber 70/170 is listed as a distinct ISA family"
+  }
+ ],
+ "CEVA-TeakLite-4": [
+  {
+   "first_why": "CEVA core generation; may be alias of TeakLite.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CEVA-TeakLite",
+   "outcome": "left: alias of 'CEVA-TeakLite', which is no tiered answer",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Generation of the TeakLite DSP ISA"
+  }
+ ],
+ "CEVA-X": [
+  {
+   "first_why": "CEVA DSP core family; ISA versus core unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "CEVA DSP architecture family with its own ISA"
+  }
+ ],
+ "CEVA-XC": [
+  {
+   "first_why": "CEVA DSP core family; ISA versus core unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "CEVA communications DSP architecture with distinct ISA"
+  }
+ ],
+ "CEVA-XC4000": [
+  {
+   "first_why": "DSP core product name; unclear whether it counts as a distinct ISA.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "CEVA DSP core product, not a named ISA"
+  }
+ ],
+ "CEVA-XM4": [
+  {
+   "first_why": "Vision DSP core name; unclear whether it counts as a distinct ISA.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "CEVA vision DSP core product, not a named ISA"
+  }
+ ],
+ "CSIRAC": [
+  {
+   "first_why": "Single early computer; ISA scope doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Unique machine with its own instruction set"
+  }
+ ],
+ "Cell Broadband Engine Architecture": [
+  {
+   "first_why": "Cell's SPU architecture is real, but the name covers the whole chip design.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Cell Broadband Engine Architecture is IBM's named architecture spec"
+  }
+ ],
+ "ConnX BBE16": [
+  {
+   "first_why": "Tensilica DSP built on Xtensa; core or extension.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Tensilica DSP core/extension built on Xtensa"
+  }
+ ],
+ "ConnX D2": [
+  {
+   "first_why": "Tensilica DSP built on Xtensa; core or extension.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Tensilica DSP core/extension built on Xtensa"
+  }
+ ],
+ "DSP16A": [
+  {
+   "first_why": "Lucent DSP16 family ISA or one core; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DSP16",
+   "outcome": "aliased to DSP16",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Variant of the Lucent/AT&T DSP16 ISA"
+  }
+ ],
+ "Eclipse": [
+  {
+   "outcome": "left: the precision guard flagged it (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Data General Eclipse is a real minicomputer ISA, Nova successor."
+  }
+ ],
+ "GE-645": [
+  {
+   "first_why": "Single GE machine; ISA scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GE-600 series",
+   "outcome": "aliased to GE-600 series",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Modified GE-635 implementing the GE-600 ISA"
+  }
+ ],
+ "HD6309": [
+  {
+   "first_why": "Chip with extended 6809 ISA; one implementation.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 6809",
+   "outcome": "aliased to 6809",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Hitachi chip with an extended 6809 instruction set"
+  }
+ ],
+ "HD64180": [
+  {
+   "first_why": "Z80-superset chip; implementation versus ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Z80",
+   "outcome": "aliased to Z80",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Z180 chip implementing a slightly extended Z80 ISA"
+  }
+ ],
+ "HT RISC": [
+  {
+   "first_why": "Obscure; can't verify it as a distinct ISA.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Obscure name; cannot verify that it is an ISA"
+  }
+ ],
+ "Honeywell 6180": [
+  {
+   "first_why": "Honeywell 6000 series machine; may alias a shared ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GE-600 series",
+   "outcome": "aliased to GE-600 series",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Honeywell 6000 machine implementing the GE-600 ISA"
+  }
+ ],
+ "Honeywell Bull DPS-8000": [
+  {
+   "first_why": "Product line name; ISA status unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Mainframe product line, not a named ISA"
+  }
+ ],
+ "Honeywell DPS-8": [
+  {
+   "first_why": "Honeywell machine line; ISA versus product unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GE-600 series",
+   "outcome": "aliased to GE-600 series",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Later implementation of the GE-600/Honeywell 6000 ISA"
+  }
+ ],
+ "Honeywell DPS-8M": [
+  {
+   "first_why": "Emulator-derived name of DPS-8 system; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GE-600 series",
+   "outcome": "aliased to GE-600 series",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Multics DPS-8 variant of the same 36-bit ISA"
+  }
+ ],
+ "Independence architecture processors": [
+  {
+   "first_why": "Motorola architecture family; unclear whether it is a named ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Description of a processor family, not a typeable ISA name"
+  }
+ ],
+ "Intel 80286": [
+  {
+   "of": "x86",
+   "outcome": "aliased to x86",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "A CPU model implementing x86, which is out as a single chip."
+  }
+ ],
+ "Intel iAPX": [
+  {
+   "first_why": "iAPX 432 is a real ISA, but the bare name also covers x86 chips.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "iAPX 432",
+   "outcome": "aliased to Intel iAPX 432",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Intel's iAPX name; its ISA meaning is iAPX 432"
+  }
+ ],
+ "MCS-41": [
+  {
+   "first_why": "Intel MCS-41 family; ISA status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MCS-48",
+   "outcome": "aliased to MCS-48",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "UPI-41 peripheral controllers use an MCS-48-derived ISA"
+  }
+ ],
+ "Motorola 6801": [
+  {
+   "first_why": "Chip in 6800 family; likely alias of 6800.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Motorola 6800",
+   "outcome": "aliased to 6800",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "6800-family chip with a slightly extended 6800 ISA"
+  }
+ ],
+ "Motorola MC1431x0": [
+  {
+   "first_why": "Chip family name; can't confirm it as a distinct ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Motorola chip family part number"
+  }
+ ],
+ "NS32008": [
+  {
+   "first_why": "NS32000 family chip; may alias NS32000.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NS32000",
+   "outcome": "aliased to NS32000",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Chip variant of the NS32000 ISA"
+  }
+ ],
+ "NSC800": [
+  {
+   "first_why": "Z80-compatible chip; implementation versus ISA.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Z80-compatible chip implementation, not its own ISA"
+  }
+ ],
+ "Oak DSP Core": [
+  {
+   "first_why": "DSP Group core; ISA versus core unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "DSP Group Oak core defines its own DSP ISA"
+  }
+ ],
+ "POWER1": [
+  {
+   "first_why": "Real POWER ISA generation; also a chip name.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Power ISA",
+   "outcome": "aliased to PowerPC",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "POWER1 implements the original POWER architecture"
+  }
+ ],
+ "POWER2": [
+  {
+   "first_why": "Real POWER ISA generation; also a chip name.",
+   "found_n": 3,
+   "judge": "opus",
+   "of": "Power ISA",
+   "outcome": "aliased to PowerPC",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "POWER2 is a chip implementing the POWER architecture"
+  }
+ ],
+ "PowerPC AS": [
+  {
+   "first_why": "PowerPC variant ISA used by IBM RS64; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerPC",
+   "outcome": "aliased to PowerPC",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "IBM's AS/400 variant of the PowerPC ISA"
+  }
+ ],
+ "SC140e": [
+  {
+   "first_why": "StarCore-family core, not clearly an ISA of its own; owner should decide.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "StarCore core implementation, not a separate ISA"
+  }
+ ],
+ "SC3400": [
+  {
+   "first_why": "StarCore-family core, not clearly an ISA of its own; owner should decide.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "StarCore core implementation, not a separate ISA"
+  }
+ ],
+ "SC3850": [
+  {
+   "first_why": "StarCore-family core, not clearly an ISA of its own; owner should decide.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "StarCore core implementation, not a separate ISA"
+  }
+ ],
+ "SC3900FP": [
+  {
+   "first_why": "StarCore-family core, not clearly an ISA of its own; owner should decide.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "StarCore core implementation, not a separate ISA"
+  }
+ ],
+ "SX-3": [
+  {
+   "first_why": "NEC SX supercomputer generation; may alias NEC SX.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "One NEC SX machine generation, not a named ISA"
+  }
+ ],
+ "SX-4": [
+  {
+   "first_why": "NEC SX supercomputer generation; may alias NEC SX.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "One NEC SX machine generation, not a named ISA"
+  }
+ ],
+ "SX-ACE": [
+  {
+   "first_why": "NEC SX supercomputer generation; may alias NEC SX.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "NEC supercomputer model, a product rather than an ISA"
+  }
+ ],
+ "Simplified Instructional Computer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "SIC and SIC/XE are a named teaching-machine ISA."
+  }
+ ],
+ "TMS34010": [
+  {
+   "first_why": "TI graphics processor with its own ISA, but named for one chip.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Own programmable ISA (also run by TMS34020), named like 6502 or Z80"
+  }
+ ],
+ "VISC architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Soft Machines' VISC virtual ISA, listed in the ISA comparison."
+  }
+ ],
+ "dsPIC30F": [
+  {
+   "first_why": "Chip family; may be alias of dsPIC.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "dsPIC",
+   "outcome": "left: alias of 'dsPIC', which is no tiered answer",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Chip family implementing the dsPIC ISA"
+  }
+ ],
+ "dsPIC33": [
+  {
+   "first_why": "Chip family; may be alias of dsPIC.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "dsPIC",
+   "outcome": "left: alias of 'dsPIC', which is no tiered answer",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:58 UTC",
+   "why": "Chip family implementing the dsPIC ISA"
+  }
+ ]
+}

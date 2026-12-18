@@ -1,0 +1,104 @@
+{
+ "Cerbero Profiler": [
+  {
+   "first_why": "Cerbero Profiler is a malware analysis suite with disassembler; unclear fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Cerbero's suite includes the Carbon interactive disassembler and a decompiler."
+  }
+ ],
+ "EDB (Evan's Debugger)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:53 UTC",
+   "why": ""
+  }
+ ],
+ "LDasm": [
+  {
+   "outcome": "left: the precision guard flagged it (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "LDasm is a named length disassembler engine."
+  }
+ ],
+ "OllyDbg": [
+  {
+   "first_why": "OllyDbg is a debugger with a disassembler; listed in Wikipedia's Disassemblers category, but scope excludes debuggers' commands.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Named debugger with a built-in disassembler; listed in Wikipedia's Disassemblers category."
+  }
+ ],
+ "Online Disassembler": [
+  {
+   "outcome": "left: the precision guard flagged it (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Online Disassembler (ODA) is a named web disassembler."
+  }
+ ],
+ "PE Explorer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "PE Explorer includes a disassembler; real named program."
+  }
+ ],
+ "Relyze": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Relyze is a named binary analysis tool with disassembly and decompilation-like features."
+  }
+ ],
+ "UQBT": [
+  {
+   "outcome": "left: the precision guard flagged it (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "UQBT includes a decompiler/binary translator; known name; accepted as UQBT."
+  }
+ ],
+ "angr": [
+  {
+   "first_why": "angr is a binary analysis framework; lifts to VEX IR, disassembly via Capstone; not clearly a disassembler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.)",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "angr disassembles binaries and ships a named decompiler, also used in angr-management."
+  }
+ ],
+ "bin2ml": [
+  {
+   "first_why": "bin2ml is a binary-to-ML feature extraction tool, not clearly a disassembler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Extracts ML features from binaries via radare2; not itself a disassembler."
+  }
+ ]
+}

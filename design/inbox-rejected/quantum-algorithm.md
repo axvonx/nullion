@@ -34,3 +34,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - van Dam and Sasaki (suggested: heisenbug) — Author names only, not an algorithm name.
+
+## 2026-12-18
+
+- Random Circuit Sampling (suggested: leak) — A sampling task and supremacy benchmark, not a named algorithm.
+- Class Group (suggested: race) — Names a problem (class group computation), not the algorithm.
+- Hidden Nonlinear Structures (suggested: heisenbug) — A problem family heading, not a named algorithm.
+- Lattice Problems by Filtering (suggested: heisenbug) — Descriptive zoo heading for a problem area, not an algorithm name.
+- exponential sum (suggested: heisenbug) — Mathematical object or problem; generic, not an algorithm name.
+- graph collision (suggested: race) — Names the problem, not a named algorithm.
+- graph sparsification (suggested: heisenbug) — Names a problem or task, not a named quantum algorithm.
+- Principal ideal problem | principal ideal (suggested: race) — Number-theory problem solved by Hallgren's algorithm; not an algorithm name.
+- Counterfactual quantum computation (suggested: race) — An interaction-free computation phenomenon or protocol, not an algorithm.

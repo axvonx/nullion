@@ -1,0 +1,647 @@
+{
+ "3rd Party Registration": [
+  {
+   "first_why": "Service discovery pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io service-discovery pattern."
+  }
+ ],
+ "Ambassador": [
+  {
+   "first_why": "Azure sidecar-like pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogued out-of-process proxy pattern."
+  }
+ ],
+ "Asynchronous Request-Reply": [
+  {
+   "first_why": "Azure communication pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogued communication pattern."
+  }
+ ],
+ "Bulkhead": [
+  {
+   "first_why": "Resilience isolation pattern; borderline system-level.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogued resilience isolation pattern."
+  }
+ ],
+ "Cache-Aside": [
+  {
+   "first_why": "Caching pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure cloud design pattern catalogue entry for the caching data-access structure."
+  }
+ ],
+ "Choreography": [
+  {
+   "first_why": "Distributed coordination style; plausible but ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogue pattern: decentralised service coordination; the dance article is a namesake."
+  }
+ ],
+ "Circuit Breaker": [
+  {
+   "first_why": "Resilience design pattern listed in catalogues; arguably component-level, not system shape.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Inter-service resilience pattern in the Azure and microservices.io catalogues."
+  }
+ ],
+ "Claim Check": [
+  {
+   "first_why": "Messaging pattern in Azure catalogue; more integration idiom than system shape.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Catalogued messaging pattern in the Azure catalogue and EIP literature."
+  }
+ ],
+ "Collaboration-oriented architecture": [
+  {
+   "first_why": "COA is a Jericho Forum enterprise concept; borderline architecture style, not a common pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Jericho Forum security approach, not a system-structure pattern."
+  }
+ ],
+ "Command-side replica": [
+  {
+   "first_why": "Obscure microservices.io data pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io data-management pattern for service data structure."
+  }
+ ],
+ "Compensating Transaction": [
+  {
+   "first_why": "Distributed transaction pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Catalogued distributed-transaction pattern (Azure, saga-related) structuring multi-service workflows."
+  }
+ ],
+ "Component-based Scalable Logical Architecture": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "CBSLA is an obscure named architecture of one product, not a common pattern."
+  }
+ ],
+ "Compute Resource Consolidation": [
+  {
+   "first_why": "Azure compute pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure cloud design pattern catalogue entry about deployment structure."
+  }
+ ],
+ "Data lakehouse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Lakehouse is a named data architecture pattern in literature."
+  }
+ ],
+ "Distributed Data Management Architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Listed on Wikipedia architectural pattern page; real named architecture."
+  }
+ ],
+ "Distributed Relational Database Architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Listed on Wikipedia architectural pattern page; real named architecture."
+  }
+ ],
+ "Domain inventory": [
+  {
+   "first_why": "SOA design pattern from Erl's catalogue; service-inventory scope, not clearly architectural style.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "SOA design pattern from Erl's published catalogue."
+  }
+ ],
+ "Enterprise inventory": [
+  {
+   "first_why": "SOA design pattern from Erl's catalogue; borderline architectural scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "SOA design pattern from Erl's published catalogue."
+  }
+ ],
+ "External Configuration Store": [
+  {
+   "first_why": "Azure configuration pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure cloud design pattern catalogue entry; system-level configuration structure."
+  }
+ ],
+ "Federated Identity": [
+  {
+   "first_why": "Azure catalogue pattern; identity delegation, borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogue pattern for delegating authentication across systems."
+  }
+ ],
+ "Front controller": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Front controller is a PoEAA web presentation pattern; listed in Wikipedia architectural pattern category."
+  }
+ ],
+ "Gatekeeper": [
+  {
+   "first_why": "Azure security pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogue pattern: broker host fronting services; the occupation article is a namesake."
+  }
+ ],
+ "Gateway Aggregation": [
+  {
+   "first_why": "Azure gateway pattern; borderline system-level.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure gateway pattern structuring client-to-service communication."
+  }
+ ],
+ "Gateway Offloading": [
+  {
+   "first_why": "Azure gateway pattern; borderline system-level.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure gateway pattern structuring cross-cutting concerns."
+  }
+ ],
+ "Gateway Routing": [
+  {
+   "first_why": "Azure gateway pattern; borderline system-level.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure gateway pattern for routing requests to services."
+  }
+ ],
+ "Geode": [
+  {
+   "first_why": "Azure geo-distribution pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogue pattern for geo-distributed deployment; the mineral is a namesake."
+  }
+ ],
+ "Health Endpoint Monitoring": [
+  {
+   "first_why": "Azure monitoring pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure cloud design pattern catalogue entry."
+  }
+ ],
+ "Hybrid transactional/analytical processing": [
+  {
+   "first_why": "HTAP is a database/application architecture by Gartner; borderline architectural pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Named Gartner application/data architecture combining OLTP and analytics."
+  }
+ ],
+ "JAMstack": [
+  {
+   "first_why": "JAMstack is a named web architecture, but also arguably a stack/product bundle.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Named web architecture style, not a single product."
+  }
+ ],
+ "Messaging": [
+  {
+   "first_why": "Generic word; microservices.io category, ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Generic word naming a category, not one specific pattern."
+  }
+ ],
+ "Microservice chassis": [
+  {
+   "first_why": "microservices.io pattern; framework-ish, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io pattern, not a specific product."
+  }
+ ],
+ "Multiple service instances per host": [
+  {
+   "first_why": "Deployment pattern from microservices.io; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io deployment pattern; deployment structure is in scope."
+  }
+ ],
+ "Naked Objects": [
+  {
+   "first_why": "Naked objects is an architectural pattern per Pawson, but borderline as object-level.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Architectural pattern defined in Pawson's thesis and book."
+  }
+ ],
+ "Node graph architecture": [
+  {
+   "first_why": "Node graph architecture is a named design, but obscure and loosely defined.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Named software architecture; Wikipedia categorises it under software architecture."
+  }
+ ],
+ "Polyglot persistence": [
+  {
+   "first_why": "Polyglot persistence is a data-storage architecture approach; borderline pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Named data-storage architecture approach described by Fowler and Sadalage."
+  }
+ ],
+ "Primary-replica": [
+  {
+   "first_why": "Replication pattern, not clearly system-level architecture; master-slave alias possible.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Master-slave replication architecture; Wikipedia lists it under distributed computing architecture."
+  }
+ ],
+ "Queue-Based Load Leveling": [
+  {
+   "first_why": "Azure messaging pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogue pattern: queue buffering between tasks and services."
+  }
+ ],
+ "Rate Limiting": [
+  {
+   "first_why": "Traffic-control technique; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Traffic-control technique, not a system structure."
+  }
+ ],
+ "Resource-oriented computing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Resource-oriented computing is described as an architectural pattern; ROC/REST-related style."
+  }
+ ],
+ "Self registration": [
+  {
+   "first_why": "Service discovery pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io service-discovery pattern."
+  }
+ ],
+ "Sequential Convoy": [
+  {
+   "first_why": "Azure messaging pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure messaging pattern in the catalogue."
+  }
+ ],
+ "Service Template": [
+  {
+   "first_why": "microservices.io pattern; template tooling-ish, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io catalogued pattern."
+  }
+ ],
+ "Service deployment platform": [
+  {
+   "first_why": "Deployment pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io deployment pattern."
+  }
+ ],
+ "Service instance per Container": [
+  {
+   "first_why": "Deployment pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io deployment pattern."
+  }
+ ],
+ "Service instance per VM": [
+  {
+   "first_why": "Deployment pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io deployment pattern."
+  }
+ ],
+ "Service instance per host": [
+  {
+   "first_why": "Deployment pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io deployment pattern."
+  }
+ ],
+ "Service normalization pattern": [
+  {
+   "first_why": "SOA design pattern from Erl's catalogue; borderline architectural scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "SOA design pattern from Erl's published catalogue."
+  }
+ ],
+ "Sharding": [
+  {
+   "first_why": "Data partitioning pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Catalogued data-partitioning architecture pattern; Wikipedia lists it under software design patterns."
+  }
+ ],
+ "Sidecar proxy": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Sidecar is a well-known cloud distributed-systems pattern; proxy variant is a recognised form."
+  }
+ ],
+ "Static Content Hosting": [
+  {
+   "first_why": "Azure cloud pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogued cloud pattern."
+  }
+ ],
+ "Transaction log tailing": [
+  {
+   "first_why": "Data integration technique; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "microservices.io data-flow pattern."
+  }
+ ],
+ "Transactional inbox and outbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Transactional outbox/inbox is a well-known distributed messaging architecture pattern."
+  }
+ ],
+ "Transactional outbox": [
+  {
+   "first_why": "Reliable messaging pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Well-known microservices.io reliable messaging pattern."
+  }
+ ],
+ "Valet Key": [
+  {
+   "first_why": "Azure cloud pattern; borderline architectural.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Azure catalogued access pattern."
+  }
+ ],
+ "Windows DNA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Windows DNA is a Microsoft product-specific architecture, out of scope."
+  }
+ ],
+ "Zero trust architecture": [
+  {
+   "first_why": "Zero trust is a security model; architecture named, but arguably a principle rather than a pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Security model and principle, not a software system structure."
+  }
+ ]
+}

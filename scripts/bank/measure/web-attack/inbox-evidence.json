@@ -101,14 +101,6 @@
    "when": "2026-12-06"
   }
  ],
- "Downgrade attack": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
-   "text": "Downgrade attack",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Email injection": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
@@ -152,14 +144,6 @@
   {
    "source": "https://owasp.org/www-community/attacks/",
    "text": "Form action hijacking",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Form grabbing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
-   "text": "Form grabbing",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -265,14 +249,6 @@
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Pharming": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Pharming",
-   "text": "Form of cyberattack",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Pixel stealing attack": [

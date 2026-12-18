@@ -149,3 +149,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Zheng et al (suggested: heisenbug) — Author citation fragment, not an attack name.
 - Zhou et al (suggested: heisenbug) — Author citation fragment, not an attack name.
 - Zimerman et al (suggested: heisenbug) — Author citation fragment, not an attack name.
+
+## 2026-12-18
+
+- Meltdown-PK and Meltdown-BND (suggested: leak) — Compound of two Meltdown variants; not a single typeable name
+- Spectre-BTB-SA-IP and Spectre-BTB-SA-OP (suggested: heisenbug) — Compound of two Spectre taxonomy variants; not a single name
+- Timer-Free L3 Cache (suggested: race) — Paper-title fragment describing a technique, not a named attack

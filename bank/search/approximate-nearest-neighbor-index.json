@@ -44,6 +44,7 @@
  "RPForest": "RPForest random projection forest",
  "Scalar Quantizer": "scalar quantizer vector compression nearest neighbor search",
  "pgvectorscale": "pgvectorscale PostgreSQL extension DiskANN index",
+ "Knowhere": "Knowhere Milvus vector search library",
  "spectral hashing": "spectral hashing binary codes nearest neighbor",
  "NN-Descent": "NN-Descent k-nearest neighbor graph construction",
  "SPANN": "SPANN memory disk hybrid vector search",
@@ -99,5 +100,6 @@
  "Multiscale Quantization": "Multiscale Quantization approximate nearest neighbor vector search",
  "PilotANN": "PilotANN approximate nearest neighbor search",
  "Projective Clustering Product Quantization": "Projective Clustering Product Quantization PCPQ nearest neighbor search",
+ "VQLite": "VQLite approximate nearest neighbor search library",
  "balanced box-decomposition tree": "balanced box-decomposition tree approximate nearest neighbor"
 }

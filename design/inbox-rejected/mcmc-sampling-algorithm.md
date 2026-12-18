@@ -44,3 +44,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - msis (suggested: heisenbug) — msis is a multiple-try/importance function, not an MCMC sampler; unclear library function
 - annealed importance sampling | sample_annealed_importance_chain (suggested: race) — Annealed importance sampling is importance sampling, not MCMC proper
 - Dynamic Monte Carlo method (suggested: race) — Kinetic Monte Carlo for chemical dynamics; not a target-distribution sampler
+
+## 2026-12-18
+
+- UncalibratedLangevin (suggested: race) — TFP API class name; scope excludes API calls, like EnsembleSampler
+- adjusted_mclmc_dynamic (suggested: heisenbug) — Blackjax file name, not a name a player would type

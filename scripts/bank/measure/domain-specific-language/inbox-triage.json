@@ -1,0 +1,511 @@
+{
+ "ActionScript": [
+  {
+   "first_why": "ActionScript is a scripting language for Flash; Wikipedia lists it as DSL, but arguably general-purpose",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "General-purpose ECMAScript language for writing arbitrary programs, not one domain"
+  }
+ ],
+ "ActionScript 3.0": [
+  {
+   "of": "ActionScript",
+   "outcome": "left: alias of 'ActionScript', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Version of ActionScript; versions count as parent"
+  }
+ ],
+ "Agora": [
+  {
+   "first_why": "Agora is a prototype-based language; not clearly domain-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "General-purpose prototype-based research language"
+  }
+ ],
+ "BPEL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "BPEL is a named business process execution language"
+  }
+ ],
+ "BUGS (Bayesian inference Using Gibbs Sampling)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:13 UTC",
+   "why": ""
+  }
+ ],
+ "Binary Modular Dataflow Machine": [
+  {
+   "first_why": "BMDFM is a dataflow parallel-programming language; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Parallel runtime system, not a domain language"
+  }
+ ],
+ "Biological Dynamics Markup Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "BDML is a named XML-based markup language for biological dynamics"
+  }
+ ],
+ "BracketLang": [
+  {
+   "first_why": "BracketLang is obscure; documentation and domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Unknown name; no source identifies it or its domain"
+  }
+ ],
+ "CA-IDEAL": [
+  {
+   "first_why": "CA-IDEAL is a 4GL for Datacom database apps; obscure, domain fit unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "4GL tied to Datacom database applications; narrow domain"
+  }
+ ],
+ "CL (IBM i Control Language)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:13 UTC",
+   "why": ""
+  }
+ ],
+ "CLEO": [
+  {
+   "first_why": "CLEO is an early Cambridge business language; domain fit unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "General business programming language, COBOL-like; not domain-limited"
+  }
+ ],
+ "Clarion": [
+  {
+   "first_why": "Clarion is a 4GL for database apps; borderline general-purpose",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Database business-application 4GL; Wikipedia lists it as domain-specific"
+  }
+ ],
+ "Collaborative human interpreter": [
+  {
+   "first_why": "Collaborative human interpreter is a crowdsourcing concept; unclear whether a language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Proposed language for human-based computation; Wikipedia lists it as domain-specific"
+  }
+ ],
+ "DQL (Doctrine Query Language)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:13 UTC",
+   "why": ""
+  }
+ ],
+ "Data Access Language": [
+  {
+   "first_why": "Data Access Language is obscure; could be a generic label",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Apple's SQL-based database access query language"
+  }
+ ],
+ "DialogOS": [
+  {
+   "first_why": "DialogOS is a dialog system tool with graphical language; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "A dialog-system IDE/tool, not a named language"
+  }
+ ],
+ "EEL": [
+  {
+   "first_why": "EEL is ambiguous; could be Extensible Embeddable Language or audio effect language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Ambiguous: general embeddable EEL or Cockos audio EEL2"
+  }
+ ],
+ "Energy Systems Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Energy Systems Language is Odum's named diagram modeling notation"
+  }
+ ],
+ "FML (Fuzzy Markup Language)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:13 UTC",
+   "why": ""
+  }
+ ],
+ "GAUSS": [
+  {
+   "first_why": "GAUSS is a matrix programming language for statistics; borderline like MATLAB/R",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Numerical/statistical matrix language like MATLAB; Out rule"
+  }
+ ],
+ "GNU Data Language": [
+  {
+   "first_why": "GDL is an IDL-compatible array language for data analysis; borderline like R",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "IDL-compatible numerical array language; general-purpose like MATLAB"
+  }
+ ],
+ "Grasshopper": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Grasshopper is a visual language for parametric design in Rhino"
+  }
+ ],
+ "Kodu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Kodu is a visual language for game creation"
+  }
+ ],
+ "LINC-8": [
+  {
+   "first_why": "LINC-8 is a LINC computer variant; likely not a language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "A DEC computer, not a language"
+  }
+ ],
+ "LPC": [
+  {
+   "first_why": "LPC is a MUD-oriented language; domain-specific but arguably general-purpose",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "C-like general-purpose language merely used for MUDs"
+  }
+ ],
+ "M#": [
+  {
+   "first_why": "M# is a Microsoft-related DSL for modeling; uncertain identification",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "M# identity unclear; evidence points elsewhere"
+  }
+ ],
+ "MUMPS": [
+  {
+   "first_why": "MUMPS is database-oriented but used as a general-purpose language",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "General-purpose language with built-in database; used for arbitrary programs"
+  }
+ ],
+ "Object Description Language": [
+  {
+   "first_why": "Object Description Language is ambiguous; multiple uses",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "COM type-library interface schema, like protobuf IDL which scope excludes"
+  }
+ ],
+ "OpenEdge Advanced Business Language": [
+  {
+   "first_why": "OpenEdge ABL is a 4GL for business database apps; borderline",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Data-centric business 4GL; Wikipedia lists it as domain-specific"
+  }
+ ],
+ "Pascal Script": [
+  {
+   "first_why": "Pascal Script is an embedded scripting language; domain unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "General embeddable Pascal scripting, no specific domain"
+  }
+ ],
+ "Processing": [
+  {
+   "first_why": "Processing is for visual arts but built on Java; borderline",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Java-based general-purpose language; arts focus does not limit domain"
+  }
+ ],
+ "Programmable Macro Language": [
+  {
+   "first_why": "Programmable Macro Language is a generic label, perhaps a specific product language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "AVEVA PML, plant-design software customization language"
+  }
+ ],
+ "Progress 4GL": [
+  {
+   "of": "OpenEdge Advanced Business Language",
+   "outcome": "left: alias of 'OpenEdge Advanced Business Language', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Progress 4GL is the former name of OpenEdge ABL"
+  }
+ ],
+ "RDF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "RDF is a data model, not a language for instructions"
+  }
+ ],
+ "STELLA": [
+  {
+   "first_why": "STELLA is a system dynamics modeling tool; language status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Visual language for system dynamics modeling, one domain"
+  }
+ ],
+ "Scene description language": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Scene description language is a generic category label, not a named language"
+  }
+ ],
+ "Speakeasy": [
+  {
+   "first_why": "Speakeasy is a numerical computing environment; borderline like MATLAB",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Numerical computing environment like MATLAB; Out rule"
+  }
+ ],
+ "Sterling/Informatics": [
+  {
+   "first_why": "Sterling/Informatics is obscure; domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Looks like a vendor name; specific language unclear"
+  }
+ ],
+ "Substation Configuration Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "SCL is the IEC 61850 XML configuration language for substations"
+  }
+ ],
+ "SysML": [
+  {
+   "first_why": "SysML is a modeling language described as general-purpose; scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Systems engineering modeling language, domain-specific UML profile"
+  }
+ ],
+ "UML-RSDS": [
+  {
+   "first_why": "UML-RSDS is a model-transformation language; plausible but obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Named model-transformation and specification language"
+  }
+ ],
+ "Ubercode": [
+  {
+   "first_why": "Ubercode is a general-purpose RAD language; domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "General-purpose RAD language"
+  }
+ ],
+ "Universal Interface Language": [
+  {
+   "first_why": "Unclear whether this is a computing DSL or a constructed human language; the article is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Unknown component-integration language; cannot confirm it is a language"
+  }
+ ],
+ "VDML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "OMG-standardized modeling language for value delivery, with a published specification; a domain-specific modeling language."
+  }
+ ],
+ "YASS": [
+  {
+   "first_why": "YASS is obscure; identity and domain unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Bioinformatics software tool, not a language"
+  }
+ ],
+ "webMethods Flow": [
+  {
+   "first_why": "webMethods Flow is an integration language; obscure, domain fit uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Graphical integration/service-orchestration language for webMethods"
+  }
+ ]
+}

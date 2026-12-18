@@ -18,3 +18,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Stochastic approximation (suggested: race) — Broad family for stochastic optimization/root-finding; not a single named method.
+
+## 2026-12-18
+
+- Segner's method | J. A. De Segner (suggested: heisenbug) — Person's name; Segner is known for a rule-of-signs proof, not a method.

@@ -54,3 +54,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/lock.md: 2.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 03:00 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 2/4; flagged (stayed in the Inbox): mtx_pool (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.); Data Locking (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Code locking, Wound-Wait.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/lock.md: 3.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

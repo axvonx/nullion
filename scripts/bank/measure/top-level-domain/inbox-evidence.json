@@ -705,14 +705,6 @@
    "when": "2026-12-06"
   }
  ],
- ".bangla": [
-  {
-   "source": "https://en.wikipedia.org/wiki/.bangla",
-   "text": "Internationalized country code top-level domain of Bangladesh",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  ".barclaycard": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -955,14 +947,6 @@
   {
    "source": "https://www.iana.org/domains/root/db",
    "text": "blackfriday",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- ".blockchain": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "blockchain",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2917,14 +2901,6 @@
    "when": "2026-12-06"
   }
  ],
- ".fur": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
-   "text": "fur",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  ".futbol": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -3005,14 +2981,6 @@
    "text": "genting",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- ".geo": [
-  {
-   "source": "https://en.wikipedia.org/wiki/.geo",
-   "text": "Generic top-level domain",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  ".gift": [
@@ -4701,14 +4669,6 @@
    "when": "2026-12-06"
   }
  ],
- ".ngo and .ong": [
-  {
-   "source": "https://en.wikipedia.org/wiki/.ngo_and_.ong",
-   "text": "Internet top-level domains",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  ".nissay": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -5857,14 +5817,6 @@
    "text": "sfr",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- ".shabaka": [
-  {
-   "source": "https://en.wikipedia.org/wiki/.shabaka",
-   "text": "Arabic top-level domain",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  ".sharp": [
@@ -7575,6 +7527,12 @@
    "text": "‏السعودية.‎ Arabic xn--mgberp4a5d4ar",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/AlSaudiah",
+   "text": "Internationalized country code top-level domain for Saudi Arabia",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  ".العليان": [
@@ -7598,6 +7556,12 @@
    "source": "https://www.iana.org/domains/root/db",
    "text": "‏امارات.‎ Arabic xn--mgbaam7a8h",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Emarat",
+   "text": "Top-level domain",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -7670,6 +7634,12 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--ngbc5azd [ 16 ]",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/.shabaka",
+   "text": "Arabic top-level domain",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -7838,6 +7808,12 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
    "text": "xn--54b7fta0cc [ 20 ]",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/.bangla",
+   "text": "Internationalized country code top-level domain of Bangladesh",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -8723,14 +8699,6 @@
    "when": "2026-12-06"
   }
  ],
- "AlSaudiah": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AlSaudiah",
-   "text": "Internationalized country code top-level domain for Saudi Arabia",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Audi": [
   {
    "source": "https://www.iana.org/domains/root/db",
@@ -8848,14 +8816,6 @@
    "source": "https://snapshot.internetx.com/en/these-tlds-do-not-exist-anymore/",
    "text": "dunlop",
    "via": "authority-finds.py (top-level-domain.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Emarat": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Emarat",
-   "text": "Top-level domain",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

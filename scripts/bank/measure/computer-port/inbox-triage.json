@@ -1,0 +1,370 @@
+{
+ "CoaXPress": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "CoaXPress is a coax-based interface standard with defined connectors (DIN 1.0/2.3, BNC) used for cameras."
+  }
+ ],
+ "Digital Control Bus": [
+  {
+   "first_why": "Digital Control Bus is a proprietary MIDI-like port on Yamaha gear; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.)",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Proprietary Yamaha MIDI-like port, a real named physical port."
+  }
+ ],
+ "Digital Interface for Video and Audio": [
+  {
+   "of": "DiiVA",
+   "outcome": "left: alias of 'DiiVA', which is no tiered answer",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Full name of DiiVA."
+  }
+ ],
+ "DiiVA": [
+  {
+   "first_why": "DiiVA is a standard over HDMI-style connector/Cat6A; connector status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Digital display interface with its own connector; Wikipedia files it under digital display connectors."
+  }
+ ],
+ "Feature connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "VGA feature connector is a real internal graphics card header connector."
+  }
+ ],
+ "GBIC": [
+  {
+   "first_why": "GBIC is a transceiver module, not exactly a connector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.)",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Pluggable transceiver port on network equipment, named by its standard."
+  }
+ ],
+ "Gigabit Video Interface": [
+  {
+   "first_why": "GVIF is a serial video link standard; connector-named status unclear.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "GVIF is listed among computer and audiovisual connectors on Wikipedia."
+  }
+ ],
+ "HSSI": [
+  {
+   "first_why": "HSSI is a serial interface with 50-pin connector; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Router serial interface whose standard defines its own 50-pin connector."
+  }
+ ],
+ "IDC": [
+  {
+   "first_why": "IDC is a termination method; used on ribbon connectors, not a port per se.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.)",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Insulation-displacement connector, a named connector family used on ribbon cables."
+  }
+ ],
+ "MHF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "MHF is a miniature RF connector listing mislinked; not a computer port answer."
+  }
+ ],
+ "Mini-jack": [
+  {
+   "of": "3.5 mm TRS jack",
+   "outcome": "left: alias of '3.5 mm TRS jack', which is no tiered answer",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Minijack is another name for the 3.5 mm phone jack."
+  }
+ ],
+ "OpenLDI": [
+  {
+   "first_why": "OpenLDI is a digital video interface with DVI-style connector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Display interface that defines its own connector; filed under digital display connectors."
+  }
+ ],
+ "PC Card": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "PC Card is an expansion card standard, an internal slot-like bus."
+  }
+ ],
+ "Planar Crown connector": [
+  {
+   "first_why": "Planar Crown is an RF connector; computer link unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Test-equipment RF connector, not a computer port or connector."
+  }
+ ],
+ "Pogo pin": [
+  {
+   "first_why": "Pogo pin is a contact mechanism, not a named port.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Spring-loaded contact mechanism, not a named port or connector."
+  }
+ ],
+ "RP-SMA": [
+  {
+   "first_why": "RP-SMA is an RF antenna connector on Wi-Fi gear; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SMA connector",
+   "outcome": "aliased to SMA connector",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Reverse-polarity variant of the SMA antenna connector."
+  }
+ ],
+ "SCSI": [
+  {
+   "of": "SCSI 50-pin",
+   "outcome": "left: alias of 'SCSI 50-pin', which is no tiered answer",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SCSI connector is the SCSI port; category lists SCSI 50-pin."
+  }
+ ],
+ "SDI": [
+  {
+   "first_why": "SDI is a signal standard usually carried on BNC; connector status borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Signal standard carried on BNC; it names no connector of its own."
+  }
+ ],
+ "SHV": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SHV is a high-voltage RF connector, not a computer port."
+  }
+ ],
+ "SMC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SMC is an RF connector, not a computer port."
+  }
+ ],
+ "Small Form-factor Pluggable (SFP)": [
+  {
+   "first_why": "SFP is a transceiver module cage; borderline connector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SFP cage ports on switches are a named physical pluggable interface."
+  }
+ ],
+ "TDIF": [
+  {
+   "first_why": "TDIF uses a DB-25 connector; audio interface named by standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Tascam audio signal standard carried on a DB-25; it is not its own connector."
+  }
+ ],
+ "TRRS connector": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "TRRS connector is a real four-conductor audio jack plug."
+  }
+ ],
+ "TRS phone connector": [
+  {
+   "of": "3.5 mm TRS jack",
+   "outcome": "left: alias of '3.5 mm TRS jack', which is no tiered answer",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "TRS phone connector is the same family as TRS jack."
+  }
+ ],
+ "Telephone jack and plug": [
+  {
+   "first_why": "Generic telephone jack and plug; covers RJ-11 family.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RJ-11",
+   "outcome": "aliased to RJ-11",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Generic name for the modular telephone jack, best mapped to RJ-11."
+  }
+ ],
+ "Triax": [
+  {
+   "of": "Triaxial",
+   "outcome": "left: alias of 'Triaxial', which is no tiered answer",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Triax is short form of triaxial connector."
+  }
+ ],
+ "Triaxial": [
+  {
+   "first_why": "Triaxial is a cable type; triax connectors exist but name is cable-ish.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Names a cable type, not a connector; the article only redirects to Wiktionary."
+  }
+ ],
+ "Twinax": [
+  {
+   "first_why": "Twinax is a cable type with connectors; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.)",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Twinax connectors and ports on IBM midrange terminals are a real named connector."
+  }
+ ],
+ "Unified Display Interface": [
+  {
+   "first_why": "UDI is a video interface specification using HDMI-style connectors.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Display interface with its own defined connector; filed under digital display connectors."
+  }
+ ],
+ "VIVO": [
+  {
+   "first_why": "VIVO is a video-in video-out port capability, not a connector.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Video-in video-out",
+   "outcome": "left: alias of 'Video-in video-out', which is no tiered answer",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Abbreviation of Video-in video-out."
+  }
+ ],
+ "Video-in video-out": [
+  {
+   "first_why": "VIVO is a port capability standard, not a named connector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Mini-DIN video port on graphics cards; filed under analog video connectors."
+  }
+ ],
+ "X2 transceiver": [
+  {
+   "first_why": "X2 is a 10G transceiver module form factor; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.)",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "10G pluggable transceiver port form factor on routers and switches."
+  }
+ ],
+ "Zoomed Video port": [
+  {
+   "first_why": "Zoomed Video is a bus on PC Card slots, not a connector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Video bus inside the PC Card slot, not a connector of its own."
+  }
+ ]
+}

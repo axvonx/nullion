@@ -1,0 +1,14 @@
+{
+ "PostgreSQL memory contexts": [
+  {
+   "first_why": "Real arena/region allocator (palloc, MemoryContext) in PostgreSQL, but a C-style region allocator; scope fit uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 03:00 UTC",
+   "why": "PostgreSQL's named region allocator (MemoryContext/palloc); arena allocators are in scope."
+  }
+ ]
+}

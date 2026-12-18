@@ -1,0 +1,104 @@
+{
+ "Epoch Capabilities Index": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Epoch AI's named composite benchmark of AI model capabilities."
+  }
+ ],
+ "LAMMPS Benchmarks": [
+  {
+   "first_why": "LAMMPS benchmark set exists, but may be workloads within LAMMPS, not a named suite.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Standard LAMMPS benchmark problem set, widely used in HPC performance comparisons."
+  }
+ ],
+ "Lighthouse": [
+  {
+   "first_why": "Web page quality auditing tool; borderline benchmarking tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Google Lighthouse measures web page performance; the Wikipedia namesake is unrelated."
+  }
+ ],
+ "PageSpeed Insights": [
+  {
+   "first_why": "Web page performance analysis tool; measures quality, not clearly a benchmark or load tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Google tool that measures and scores web page performance."
+  }
+ ],
+ "Speedof.me": [
+  {
+   "first_why": "Internet speed test service; measures bandwidth, borderline benchmark tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.)",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Named internet speed test measuring network bandwidth performance."
+  }
+ ],
+ "TPTP (Test & Performance Tools Platform)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "YSlow": [
+  {
+   "first_why": "Web page performance analyzer; not clearly a benchmark under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Yahoo web page performance grading tool, a named performance tester."
+  }
+ ],
+ "httping": [
+  {
+   "first_why": "Ping-like HTTP latency measuring tool; borderline benchmarking tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Named tool measuring HTTP request latency, an HTTP benchmarking utility."
+  }
+ ],
+ "slowhttptest": [
+  {
+   "first_why": "Slow HTTP DoS testing tool; load-testing-adjacent, borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Slow-HTTP denial-of-service vulnerability tester, not a performance benchmark."
+  }
+ ]
+}

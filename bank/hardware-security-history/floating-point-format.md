@@ -25,6 +25,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - FP4 | float4 (auto)
 - s10e5 | s10e5 C++ class (auto)
 - Binary Integer Decimal (auto)
+- Minifloat | Floating point Reduced precision Minifloat (auto)
 
 ## Heisenbug
 - MXFP6 (auto)
@@ -80,6 +81,7 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - PMBus Linear-11 | Linear-11 (auto)
 - FP6 | float6 (auto)
 - IEEE 754-2008 binary256 (auto)
+- Largenum (auto)
 
 ## Bit Flip
 - Microsoft Binary Format | MBF | MS Binary Format
@@ -87,7 +89,6 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 
 ## Inbox
 - Extended precision (long double) (suggested: leak)
-- Minifloat | Floating point Reduced precision Minifloat (suggested: race)
 - IEEE 754 double-precision (binary64) | IEEE 754 double-precision (suggested: off-by-one)
 - IEEE 754 single-precision (binary32) | IEEE 754 single-precision (suggested: off-by-one)
 - IEEE 754 binary32 (single precision) | 32-bit floating point (suggested: off-by-one)
@@ -102,5 +103,3 @@ id: floating-point-format · domain: hardware-security-history · status: approv
 - FP8 E4M3 FNUZ (HIP_R_8F_E4M3_FNUZ) | HIP_R_8F_E4M3_FNUZ (suggested: heisenbug)
 - FP8 E5M2 (HIP_R_8F_E5M2) | HIP_R_8F_E5M2 (suggested: leak)
 - FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ) | HIP_R_8F_E5M2_FNUZ (suggested: heisenbug)
-- Largenum (suggested: heisenbug)
-- IEEE 854-1987 (suggested: race)

@@ -115,13 +115,14 @@ id: web-browser · domain: everyday-computing · status: approved
 - Torch Browser (auto)
 - DuckDuckGo Private Browser (auto)
 - Wii Internet Channel | wii.nintendo.com/ (auto)
-- 360 Secure Browser (auto)
+- 360 Secure Browser | 360 Safe Browser (auto)
 - Meta Quest Browser | Oculus Browser (auto)
 - MultiWeb Internet Browser | MultiWeb (auto)
 - Naenara (auto)
 - Nokia Xpress (auto)
 - Redcore (auto)
 - Voyager (auto)
+- PlayStation Broadband Navigator (auto)
 
 ## Heisenbug
 - ViolaWWW (auto)
@@ -240,6 +241,8 @@ id: web-browser · domain: everyday-computing · status: approved
 - MacChoro (auto)
 - SpaceTime (auto)
 - XB Browser (auto)
+- Activate (auto)
+- Tuber (auto)
 
 ## Bit Flip
 - Erwise
@@ -247,8 +250,5 @@ id: web-browser · domain: everyday-computing · status: approved
 
 ## Inbox
 - LibreLynx Lite (suggested: heisenbug)
-- Activate (suggested: heisenbug)
 - MSN TV (suggested: race)
 - WebTV | www.webtv.com/ (suggested: leak)
-- PlayStation Broadband Navigator (suggested: race)
-- Tuber (suggested: heisenbug)

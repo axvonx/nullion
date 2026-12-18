@@ -71,14 +71,6 @@
    "when": "2026-12-07"
   }
  ],
- "Effect": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
-   "text": "https://github.com/effect-ts/effect",
-   "via": "authority-finds.py (dependency-injection-framework.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "FoalTS": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
@@ -110,14 +102,6 @@
    "when": "2026-12-06"
   }
  ],
- "GetX": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
-   "text": "getx",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "GraphQL Modules": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
@@ -138,22 +122,6 @@
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
    "text": "hyperf",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Iris": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
-   "text": "https://github.com/kataras/iris",
-   "via": "authority-finds.py (dependency-injection-framework.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Laravel": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
-   "text": "laravel",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -214,14 +182,6 @@
    "when": "2026-12-07"
   }
  ],
- "Provider": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
-   "text": "provider",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Puzzle.NFactory": [
   {
    "source": "https://www.hanselman.com/blog/ListOfNETDependencyInjectionContainersIOC",
@@ -246,7 +206,7 @@
    "when": "2026-12-06"
   }
  ],
- "Spring Boot": [
+ "Spring Framework": [
   {
    "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
    "text": "spring-boot",
@@ -282,22 +242,6 @@
   {
    "source": "https://github.com/Col-E/Useful-Things/blob/master/libs/dependency-injection.md",
    "text": "https://github.com/zsoltherpai/feather",
-   "via": "authority-finds.py (dependency-injection-framework.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "https://github.com/cellbang/cell": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
-   "text": "https://github.com/cellbang/cell",
-   "via": "authority-finds.py (dependency-injection-framework.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "https://github.com/go-masonry/mortar": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/dependency-injection",
-   "text": "https://github.com/go-masonry/mortar",
    "via": "authority-finds.py (dependency-injection-framework.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

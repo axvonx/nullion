@@ -243,3 +243,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/error-code.md: 4.
 - Left for you in the Inbox: 8 (7 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:54 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/error-code.md: 5.
+- Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

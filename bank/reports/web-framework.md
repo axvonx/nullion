@@ -224,3 +224,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/web-framework.md: 1.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:57 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Eclipse Mojarra, Crypton, Fuse Services Framework, Nodal, Oracle Application Express, Ozone Widget Framework, WCF Data Services, Windows Communication Foundation.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/web-framework.md: 1.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

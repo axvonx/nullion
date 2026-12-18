@@ -333,3 +333,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): MSX2+ -> MSX, Sinclair ZX Spectrum +2 -> ZX Spectrum.
 - Rejected to design/inbox-rejected/home-computer-1980s.md: 5.
 - Left for you in the Inbox: 54 (54 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:57 UTC (Sonnet; its 28 unsure to Opus, which answered 28; precision check 9/10; flagged (stayed in the Inbox): PCW (Evidence is only a disambiguation page. Bare 'PCW' is an abbreviation for the Amstrad PCW (a kept-style family name), but it is not a distinct machine name, so it counts as an alias/abbreviation.))
+
+- Accepted into their suggested tiers as (auto), no source names them (36): Imagination Machine, Integral PC, Interact Model One, Ivel Z3, Panasonic JR-800, VTech CreatiVision, Cobra 1, Compucolor II, Cortex, Iskra-1030, Thomson TO16, West PC-800, GEM 1000, Link 480Z, NASCOM 3, MikroMikko, Pied Piper Communicator 1, Actrix, Canon Cat, D8000, Dimension 68000, E'Lite, Gorenje Dialog, Great Wall 0520CH, Juku E5101, Laser 128, Lola 8, MAŤO, Max-80, Micro-80, NDR Klein-Computer, Philips NMS 1205, Solution 16, Sord IS-11, Sord M23P, Zenith Eazy PC.
+- Folded into an existing answer as an alias (5): Atari Mega ST -> Atari ST, Timex Sinclair 2048 -> Timex Sinclair 2068, Seltron 200 -> VTech Laser 200, TX8000 -> VTech Laser 200, Technosys -> Aamber Pegasus.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/home-computer-1980s.md: 8.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

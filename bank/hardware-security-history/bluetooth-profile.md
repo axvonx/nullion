@@ -42,6 +42,7 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - Ranging Profile (auto)
 - Reconnection Configuration Profile (auto)
 - Multi-Profile Specification (auto)
+- Mesh Profile | Bluetooth Mesh Profile (auto)
 
 ## Heisenbug
 - HCRP | Hardcopy Cable Replacement Profile | Hardcopy Cable Replacement (auto)
@@ -98,12 +99,9 @@ id: bluetooth-profile · domain: hardware-security-history · status: approved
 - Voice Assistant Profile (auto)
 - HVAC Integration NLC Profile (auto)
 - Extended Service Discovery Profile (auto)
+- Networked Lighting Control Profile | Bluetooth® Networked Lighting Control (auto)
+- IrMC Synchronization Profile | IrMC (auto)
 
 ## Bit Flip
 - ICP | Intercom Profile
   note: The Intercom Profile, from Bluetooth's original 'three-in-one phone' vision, let two phones talk directly as walkie-talkies without any cellular network, and was later withdrawn.
-
-## Inbox
-- Networked Lighting Control Profile | Bluetooth® Networked Lighting Control (suggested: heisenbug)
-- Mesh Profile (suggested: race)
-- IrMC Synchronization Profile | IrMC (suggested: heisenbug)

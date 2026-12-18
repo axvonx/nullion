@@ -1,0 +1,56 @@
+{
+ "EFAIL": [
+  {
+   "first_why": "EFAIL is a named attack on S/MIME and OpenPGP email encryption, but product-style vulnerability name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Named attack using CBC/CFB malleability gadgets against OpenPGP and S/MIME"
+  }
+ ],
+ "ROCA": [
+  {
+   "first_why": "ROCA is a named vulnerability in Infineon key generation; scope excludes product-named bugs, but attack is named.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Return of Coppersmith's Attack: named factoring attack on weak RSA keygen"
+  }
+ ],
+ "SigSpoof": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 3/3",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "SigSpoof is a GnuPG signature-spoofing bug, a vulnerability not a cryptanalytic method."
+  }
+ ],
+ "TEMPEST": [
+  {
+   "first_why": "TEMPEST is a codename for emanation side-channel attacks; may be a standard rather than an attack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/3",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "NSA emanation-security standard codename, not an attack method"
+  }
+ ],
+ "Traffic analysis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Traffic analysis is a named cryptanalytic attack family, listed in Wikipedia's Cryptographic attacks category."
+  }
+ ]
+}

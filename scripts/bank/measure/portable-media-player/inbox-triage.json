@@ -1,0 +1,154 @@
+{
+ "Iriver E-series": [
+  {
+   "of": "iRiver",
+   "outcome": "aliased to iRiver",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "E-series is a family of iriver players; the line is iRiver."
+  }
+ ],
+ "Lasonic": [
+  {
+   "outcome": "left: the precision guard flagged it (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Lasonic is a real portable audio player brand listed in Wikipedia's portable audio players category."
+  }
+ ],
+ "Linux4Nano": [
+  {
+   "first_why": "Linux4Nano is an iPod nano Linux port; fits iPodLinux-like firmware, unsourced.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Linux4Nano was a project porting Linux to the iPod nano, like iPodLinux."
+  }
+ ],
+ "Panasonic Shockwave": [
+  {
+   "first_why": "Panasonic Shockwave was a real portable CD player line, but unsourced; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Panasonic Shockwave was a named portable CD player line."
+  }
+ ],
+ "Play-Yan": [
+  {
+   "first_why": "Play-Yan is a GBA SP media player cartridge, an accessory; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Game Boy cartridge accessory; accessories and console add-ons are out."
+  }
+ ],
+ "Pocket Disc": [
+  {
+   "first_why": "Pocket Disc was a portable CD-sized storage/player format; unclear if a media player line.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Pocket Disc was a flexi-disc record format, not a player."
+  }
+ ],
+ "Pocket Rockers": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Pocket Rockers is a Fisher-Price portable audio player line, a named product line."
+  }
+ ],
+ "Rio Volt": [
+  {
+   "first_why": "Rio Volt was a real Rio CD/MP3 player line, but unsourced; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Rio Volt was Rio's portable CD/MP3 player line, sold as its own line."
+  }
+ ],
+ "S1 MP3 player": [
+  {
+   "first_why": "Wikipedia lists S1 MP3 player, an obscure Chinese generic brand; line vs model unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Generic Chinese S1 MP3 player design; Wikipedia article in Digital audio players."
+  }
+ ],
+ "Toshiba Walky": [
+  {
+   "first_why": "Toshiba Walky was a real Toshiba portable cassette/audio line, but unsourced; verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Toshiba Walky was Toshiba's portable cassette player line."
+  }
+ ],
+ "iHiFi 760/960": [
+  {
+   "of": "iHiFi",
+   "outcome": "left: alias of 'iHiFi', which is no tiered answer",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Model numbers of the iHiFi line; models are never answers."
+  }
+ ],
+ "iHiFi 770": [
+  {
+   "of": "iHiFi",
+   "outcome": "left: alias of 'iHiFi', which is no tiered answer",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Model number of the iHiFi line; models are never answers."
+  }
+ ],
+ "iHiFi 770C": [
+  {
+   "of": "iHiFi",
+   "outcome": "left: alias of 'iHiFi', which is no tiered answer",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Model number of the iHiFi line; models are never answers."
+  }
+ ],
+ "iHiFi 800": [
+  {
+   "of": "iHiFi",
+   "outcome": "left: alias of 'iHiFi', which is no tiered answer",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Model number of the iHiFi line; models are never answers."
+  }
+ ]
+}

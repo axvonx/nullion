@@ -1,0 +1,158 @@
+{
+ "Speak": [
+  {
+   "first_why": "Wikipedia lists a Unix utility named speak; obscure, unverified as standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Historical Research Unix speak(1) command for Votrax speech synthesis"
+  }
+ ],
+ "aplay": [
+  {
+   "first_why": "Real ALSA alsa-utils command with man page, but not a standard Unix toolset.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "alsa-utils command with man page; standard on Linux systems"
+  }
+ ],
+ "bg": [
+  {
+   "first_why": "Job-control builtin; standalone wrapper exists on some systems only.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Job-control builtin; only generic wrapper scripts exist, same class as cd"
+  }
+ ],
+ "fc": [
+  {
+   "first_why": "POSIX utility, shell builtin; standalone program on some systems only.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "History builtin; standalone copies are generic wrappers only, like cd"
+  }
+ ],
+ "fg": [
+  {
+   "first_why": "Job-control builtin; standalone wrapper exists on some systems only.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Job-control builtin; only generic wrapper scripts exist, same class as cd"
+  }
+ ],
+ "getopts": [
+  {
+   "first_why": "POSIX utility, shell builtin; standalone wrapper on some systems only.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Shell builtin; standalone copies are generic wrappers only, like cd"
+  }
+ ],
+ "jobs": [
+  {
+   "first_why": "Job-control builtin; standalone wrapper exists on some systems only.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Job-control builtin; only generic wrapper scripts exist, same class as cd"
+  }
+ ],
+ "makedepend": [
+  {
+   "first_why": "Real X11/imake tool with man page; standard-toolset status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Standard X11/imake build utility shipped on many Unix systems"
+  }
+ ],
+ "type": [
+  {
+   "first_why": "POSIX utility, usually a builtin; standalone only on some systems.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Builtin; only generic exec wrappers like macOS /usr/bin/cd, same class as excluded cd"
+  }
+ ],
+ "ulimit": [
+  {
+   "first_why": "POSIX-listed builtin; no recorded source; standalone status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Shell builtin; standalone copies are generic wrappers only, like cd"
+  }
+ ],
+ "umask": [
+  {
+   "first_why": "POSIX utility, mostly a builtin; scope excludes builtins without standalone program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Shell builtin; standalone copies are only generic wrappers, like the excluded cd"
+  }
+ ],
+ "unalias": [
+  {
+   "first_why": "POSIX utility, builtin; scope lists alias as out; owner should rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Companion of the excluded alias builtin; same class, no real standalone program"
+  }
+ ],
+ "wait": [
+  {
+   "first_why": "POSIX utility but normally a shell builtin; standalone status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Shell builtin; standalone copies are generic wrappers only, like cd"
+  }
+ ]
+}

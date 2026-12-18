@@ -92,13 +92,6 @@
    "when": "2026-12-07"
   }
  ],
- "Meltdown-PK and Meltdown-BND": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Native BHI": [
   {
    "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
@@ -166,6 +159,12 @@
    "text": "Spectre variant 1",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
+   "text": "Spectre-PHT-CA-OP",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Spectre (CVE-2017-5715, variant 2)": [
@@ -184,26 +183,11 @@
    "when": "2026-12-07"
   }
  ],
- "Spectre-BTB-SA-IP and Spectre-BTB-SA-OP": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Spectre-LAM": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Spectre-PHT-CA-OP": [
-  {
-   "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
-   "text": "Spectre-PHT-CA-OP",
-   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "SpectreRSB (CVE-2018-15572)": [
@@ -234,14 +218,6 @@
   {
    "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
    "text": "CVE-2019-11135",
-   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Timer-Free L3 Cache": [
-  {
-   "source": "https://arxiv.org/html/2505.04896v1",
-   "text": "Timer-Free L3 Cache",
    "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

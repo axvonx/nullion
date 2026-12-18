@@ -1,0 +1,360 @@
+{
+ "AEGIS (SIEM platform)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "ARTEMIS (pentest platform)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "ASSIST": [
+  {
+   "outcome": "left: the precision guard flagged it (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "ASSIST is an IBM assembler-language system, an assembler not a language"
+  }
+ ],
+ "Bigloo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Bigloo is a Scheme implementation, counts as Scheme dialect"
+  }
+ ],
+ "Business Rules!": [
+  {
+   "first_why": "Business Rules! is a product/language of unclear status",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "BASIC-derived business programming language, listed on language catalogue"
+  }
+ ],
+ "CORN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "CORN is a listed programming language"
+  }
+ ],
+ "Concise Command Language": [
+  {
+   "first_why": "Concise Command Language is a command language; scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "TOPS-10/20 shell command language; shell languages are in scope"
+  }
+ ],
+ "Conversational Programming System": [
+  {
+   "first_why": "CPS is a PL/I-based time-sharing system and language; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "IBM time-sharing system offering PL/I subset and BASIC; implementation"
+  }
+ ],
+ "FOR TRANSIT": [
+  {
+   "of": "Fortran",
+   "outcome": "left: proposed as an alias of Fortran (a confirmed line: the owner applies)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "FOR TRANSIT is a FORTRAN version for IBM 650"
+  }
+ ],
+ "Gen": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Gen is an application development environment, not a language"
+  }
+ ],
+ "IBM 1401 Symbolic Programming System": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "A symbolic programming system is an assembler, which is out of scope"
+  }
+ ],
+ "IRIS (AI orchestrator)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "JANUS (AI control threshold)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "Ket": [
+  {
+   "first_why": "Ket is a quantum programming language/software but evidence is a disambiguation",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Ket is a quantum programming language"
+  }
+ ],
+ "LETA (AI assistant)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "LIL": [
+  {
+   "first_why": "LIL exists (Little Implementation Language; also Lil for Decker), but evidence is only a disambiguation page",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Little Implementation Language, PDP-11 systems language by Plauger"
+  }
+ ],
+ "LibreLogo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "LibreLogo is a Logo dialect in LibreOffice"
+  }
+ ],
+ "LispMe": [
+  {
+   "of": "Scheme",
+   "outcome": "aliased to Scheme",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "LispMe is a Scheme implementation for Palm OS"
+  }
+ ],
+ "ML/I": [
+  {
+   "first_why": "ML/I is a macro processor; may count as a language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "General-purpose macro programming language, categorized as macro programming language"
+  }
+ ],
+ "Namespace Routing Language": [
+  {
+   "first_why": "Namespace Routing Language is a routing specification, not clearly a programming language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "XML schema routing standard, not a programming language"
+  }
+ ],
+ "NeoBook": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "NeoBook is a real multimedia authoring tool with its own scripting language"
+  }
+ ],
+ "Notify Hub (messaging gateway)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "ObjectVision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "ObjectVision was a Borland forms-based programming environment, listed as a language"
+  }
+ ],
+ "PEBL": [
+  {
+   "first_why": "PEBL is a software program with a scripting language; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Psychology Experiment Building Language, an interpreted programming language"
+  }
+ ],
+ "Perfect Developer": [
+  {
+   "first_why": "Perfect Developer is a tool using the Perfect specification language",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Formal methods tool; its language is Perfect, not this name"
+  }
+ ],
+ "Petriscript": [
+  {
+   "first_why": "Petriscript is a Petri net scripting language, status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Scripting language for automating Petri net tools"
+  }
+ ],
+ "Phantom": [
+  {
+   "first_why": "Phantom language existence uncertain; namesake risk",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Phantom: 1990s interpreted distributed language based on Modula-3"
+  }
+ ],
+ "SPL": [
+  {
+   "first_why": "SPL (Share Programming Language, Shakespeare PL) ambiguous; no clear single subject",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Names real languages: HP SPL, Shakespeare Programming Language"
+  }
+ ],
+ "Sola Access Information Language": [
+  {
+   "first_why": "Sola Access Information Language is of unclear status",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Financial trading protocol, not a programming language"
+  }
+ ],
+ "Southampton BASIC System": [
+  {
+   "of": "BASIC",
+   "outcome": "aliased to BASIC",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Early BASIC system, a BASIC implementation"
+  }
+ ],
+ "Spacecraft command language": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Generic category of languages, not a single named language"
+  }
+ ],
+ "Standard Interchange Language": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Standard Interchange Language is a data interchange format"
+  }
+ ],
+ "SuperWaba": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "SuperWaba is a Java-like language and platform for handhelds"
+  }
+ ],
+ "System/34 BASIC": [
+  {
+   "of": "BASIC",
+   "outcome": "aliased to BASIC",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "System/34 BASIC is a BASIC implementation"
+  }
+ ],
+ "elastiC World": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "run": "precision check 8/10, second sample 5/7; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): ASSIST (ASSIST (computing) is an IBM mainframe assembler program (an assembler), which is out of scope; source lines are Visual Assist, a different thing.); PEBL (The found line refers to PEBL the open source software program (psychology experiment battery); the Wikipedia article is software, though it has a PEBL scripting language; the listed item is software, not a language.); SPL (No source line; ambiguous disambiguation page. SPL (Stack Programming Language / Spiral/Shakespeare variants) cannot be confirmed as one specific language, so unsure.); elastiC World (Listed on the language list, but 'elastiC World' looks like a variant/site name of elastiC, the language; elastiC itself is the language name, so this is an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "elastiC is a real scripting language; 'World' is the site name"
+  }
+ ]
+}

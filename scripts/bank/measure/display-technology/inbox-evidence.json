@@ -172,14 +172,6 @@
    "when": "2026-12-06"
   }
  ],
- "Cathodoluminescence": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Electronic_visual_display",
-   "text": "Cathodoluminescence",
-   "via": "authority-finds.py (display-technology.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Computer-generated holography": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Display_technology",
@@ -289,14 +281,6 @@
    "text": "Electronic paper technology",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "FD Trinitron": [
-  {
-   "source": "https://en.wikipedia.org/wiki/FD_Trinitron/WEGA",
-   "text": "Flat version of the Trinitron picture tube",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Ferroelectric LCD (FLCD)": [
@@ -417,14 +401,6 @@
    "when": "2026-12-07"
   }
  ],
- "InTru3D": [
-  {
-   "source": "https://en.wikipedia.org/wiki/InTru3D",
-   "text": "Stereoscopic 3D",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Indiglo": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Display_technology",
@@ -482,14 +458,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/LED_film",
    "text": "LED film",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "LED wallpaper": [
-  {
-   "source": "https://en.wikipedia.org/wiki/LED_wallpaper",
-   "text": "LED wallpaper",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1009,6 +977,14 @@
   {
    "source": "https://en.wikipedia.org/wiki/Vector_monitor",
    "text": "Type of display device",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "cathode ray tube": [
+  {
+   "source": "https://en.wikipedia.org/wiki/FD_Trinitron/WEGA",
+   "text": "Flat version of the Trinitron picture tube",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }

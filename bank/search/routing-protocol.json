@@ -20,6 +20,7 @@
  "PIM-SSM": "PIM-SSM Protocol Independent Multicast Source-Specific Multicast",
  "AMRoute": "AMRoute ad hoc multicast routing protocol",
  "GeoGRID": "GeoGRID geographic routing protocol wireless ad hoc",
+ "LISP": "LISP Locator/ID Separation Protocol routing",
  "HSLS": "HSLS Hazy Sighted Link State routing protocol",
  "BGMP": "BGMP Border Gateway Multicast Protocol",
  "abiding geocast": "Abiding Geocast routing protocol ad hoc networks",
@@ -97,5 +98,6 @@
  "GGP": "GGP Gateway-to-Gateway Protocol routing",
  "Netsukuku": "Netsukuku mesh network routing protocol",
  "PAROLI": "PAROLI ad hoc network routing protocol",
+ "MeshCore": "MeshCore LoRa mesh networking",
  "DCN Hello": "DCN Hello routing protocol"
 }

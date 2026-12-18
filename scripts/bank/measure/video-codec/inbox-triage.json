@@ -1,0 +1,579 @@
+{
+ "2D-plus-depth": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "2D-plus-depth is a stereoscopic 3D representation format, not a compression codec."
+  }
+ ],
+ "ANSI/SCTE 24-22 2013": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Standard document number, not a typeable codec name"
+  }
+ ],
+ "APNG": [
+  {
+   "first_why": "Animated image format; FFmpeg video codec but image-oriented",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Animated PNG; FFmpeg implements it as a video codec"
+  }
+ ],
+ "AVS1-P10": [
+  {
+   "first_why": "AVS1 part 10 (mobile video); part-level name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "AVS1 part 10 is mobile speech/audio coding, not video"
+  }
+ ],
+ "AVS1-P2": [
+  {
+   "first_why": "AVS+ is real; unclear if separate from AVS",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AVS",
+   "outcome": "aliased to AVS",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "AVS1 part 2 video; AVS+ is its broadcast profile"
+  }
+ ],
+ "AVS1-P7": [
+  {
+   "first_why": "AVS1 part 7 video profile; unclear if counted separately from AVS",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AVS",
+   "outcome": "aliased to AVS",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "AVS part 7 (AVS-M), mobile video part of the AVS standard"
+  }
+ ],
+ "AVS2-P2": [
+  {
+   "first_why": "AVS2 part 2 video; part-level name, unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AVS2",
+   "outcome": "aliased to AVS2",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Part 2 is the video part of AVS2"
+  }
+ ],
+ "AVS2-P3": [
+  {
+   "first_why": "AVS2 part 3 (audio-related part); doubtful as video codec",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "AVS2 part 3 is audio coding"
+  }
+ ],
+ "AVS3-P2": [
+  {
+   "first_why": "AVS3 part 2 video; part-level name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AVS3",
+   "outcome": "aliased to AVS3",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Part 2 is the video part of AVS3"
+  }
+ ],
+ "AV_CODEC_ID_ARBC": [
+  {
+   "first_why": "FFmpeg ID for Gryphon's Anim Compressor; real but name is identifier",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Gryphon's Anim Compressor, a real FFmpeg video codec"
+  }
+ ],
+ "AV_CODEC_ID_ARGO": [
+  {
+   "first_why": "FFmpeg ID for Argonaut Games video codec; name is identifier",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Argonaut Games video codec, decoded by FFmpeg"
+  }
+ ],
+ "AV_CODEC_ID_FMVC": [
+  {
+   "first_why": "FM Screen Capture Codec; real but ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "FM Screen Capture Codec, a real video codec"
+  }
+ ],
+ "AV_CODEC_ID_FRWU": [
+  {
+   "first_why": "Forward Uncompressed; not compression",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Forward Uncompressed does no compression"
+  }
+ ],
+ "AV_CODEC_ID_MTS2": [
+  {
+   "first_why": "MS Expression Encoder Screen codec; ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "MS Expression Encoder Screen codec, a real video codec"
+  }
+ ],
+ "AV_CODEC_ID_MV30": [
+  {
+   "first_why": "MidiVid 3.0 codec; ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "MidiVid 3.0, a real video codec; FFmpeg codec ID"
+  }
+ ],
+ "AV_CODEC_ID_MVDV": [
+  {
+   "first_why": "MidiVid VQ codec; ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "MidiVid VQ, a real video codec; FFmpeg codec ID"
+  }
+ ],
+ "AV_CODEC_ID_MVHA": [
+  {
+   "first_why": "MidiVid Archive codec; ID given as name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "MidiVid Archive, a real lossless video codec; FFmpeg codec ID"
+  }
+ ],
+ "BRender PIX": [
+  {
+   "first_why": "Image format used as video codec in FFmpeg",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "BRender PIX is a still image format, not video compression"
+  }
+ ],
+ "CD+G": [
+  {
+   "first_why": "Karaoke graphics format, not clearly a video codec",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "CD+G is a karaoke subcode graphics format, not video compression"
+  }
+ ],
+ "CRI": [
+  {
+   "first_why": "Cintel RAW image format; not clearly video compression",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Cintel RAW is a scanner still-image format"
+  }
+ ],
+ "DPX": [
+  {
+   "first_why": "Image/frame sequence format; mostly uncompressed",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "DPX is a still frame format, mostly uncompressed"
+  }
+ ],
+ "GIF": [
+  {
+   "first_why": "Image format with animation; borderline video codec",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Animated GIF; FFmpeg implements it as a video codec"
+  }
+ ],
+ "Game Boy Advance Video": [
+  {
+   "outcome": "left: the precision guard flagged it (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Game Boy Advance Video is a real video format with its own compression for GBA."
+  }
+ ],
+ "H.264/SVC": [
+  {
+   "of": "H.264",
+   "outcome": "aliased to H.264",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "SVC is an Annex G extension of H.264/AVC; variant of H.264."
+  }
+ ],
+ "JPEG 2000": [
+  {
+   "first_why": "Motion JPEG 2000 is video use; borderline",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Motion JPEG 2000 is a standard video codec, used in DCI cinema"
+  }
+ ],
+ "JPEG XL Animated": [
+  {
+   "first_why": "Animated JPEG XL; image format variant",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Animated JPEG XL, implemented as a video codec in FFmpeg"
+  }
+ ],
+ "LJPEG": [
+  {
+   "first_why": "Lossless JPEG; image codec used in video",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Lossless JPEG is a still-image codec"
+  }
+ ],
+ "NETVC": [
+  {
+   "first_why": "IETF working group/effort, not clearly a released codec",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "IETF video codec effort; Wikipedia files it under free video codecs"
+  }
+ ],
+ "PNG": [
+  {
+   "first_why": "Still image format; borderline video codec",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.)",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "PNG is a QuickTime/AVI video compressor, common for alpha video"
+  }
+ ],
+ "ProRes RAW": [
+  {
+   "first_why": "ProRes variant for raw; maybe alias of ProRes",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Apple ProRes",
+   "outcome": "aliased to ProRes",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Raw variant within the Apple ProRes family"
+  }
+ ],
+ "QOI": [
+  {
+   "first_why": "Still image format; borderline video codec",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Still image format, not used as a video codec"
+  }
+ ],
+ "RLE": [
+  {
+   "first_why": "Run-length encoding; generic, though MS RLE video codec exists",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "RLE video codecs exist (Microsoft RLE, QuickTime 'rle ')"
+  }
+ ],
+ "SANM": [
+  {
+   "first_why": "LucasArts Smush video codec; real but obscure name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "LucasArts SMUSH v2 (SANM) game video codec"
+  }
+ ],
+ "SGA video": [
+  {
+   "first_why": "Real FFmpeg codec (Sega SGA game video); naming unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Digital Pictures SGA game video codec, decoded by FFmpeg"
+  }
+ ],
+ "SMV": [
+  {
+   "first_why": "Ambiguous name; FFmpeg Sierra/SMV video codec",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "AV_CODEC_ID_SMV is Selectable Mode Vocoder, an audio codec"
+  }
+ ],
+ "Sunplus JPEG Codecs": [
+  {
+   "first_why": "Sunplus JPEG codecs are a family of MJPEG-like camera codecs; not a single clear name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Family description, not a single named codec"
+  }
+ ],
+ "Targa Y216": [
+  {
+   "first_why": "Uncompressed Targa Y216 format; not compression",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Uncompressed Pinnacle TARGA YUV format, not compression"
+  }
+ ],
+ "TechSmith Screen Capture Codec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "TechSmith Screen Capture Codec is a real screen-recording video codec"
+  }
+ ],
+ "WMV HD": [
+  {
+   "of": "VC-1",
+   "outcome": "aliased to VC-1",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "WMV HD is Microsoft's branding for WMV9 profile, which is VC-1."
+  }
+ ],
+ "WMVA": [
+  {
+   "first_why": "WMV Advanced Profile FourCC; possibly variant of WMV",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VC-1",
+   "outcome": "aliased to VC-1",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "WMV Advanced Profile FourCC, standardized as VC-1"
+  }
+ ],
+ "WMVP": [
+  {
+   "first_why": "WMV Image FourCC; variant of Windows Media Video",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Windows Media Video",
+   "outcome": "aliased to WMV",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "FourCC for WMV Image codec, a Windows Media Video variant"
+  }
+ ],
+ "WVP2": [
+  {
+   "first_why": "WMV Image v2 FourCC; variant of Windows Media Video",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Windows Media Video",
+   "outcome": "aliased to WMV",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "FourCC for WMV Image v2, a Windows Media Video variant"
+  }
+ ],
+ "YUV4": [
+  {
+   "first_why": "YUV4 is an FFmpeg-listed raw/uncompressed format; unclear if it counts as a codec.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Uncompressed YUV 4:2:0 format, not compression"
+  }
+ ],
+ "ZPEG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "ZPEG is a real proprietary motion video compression technology."
+  }
+ ],
+ "v210": [
+  {
+   "first_why": "Uncompressed 10-bit YUV format, not compression",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Uncompressed 10-bit 4:2:2 YUV format, not compression"
+  }
+ ],
+ "v210x": [
+  {
+   "first_why": "Uncompressed 10-bit YUV variant, not compression",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Uncompressed 10-bit YUV variant, not compression"
+  }
+ ],
+ "v308": [
+  {
+   "first_why": "Uncompressed 4:4:4 YUV format, not compression",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Uncompressed packed 4:4:4 YUV format"
+  }
+ ],
+ "v408": [
+  {
+   "first_why": "v408 is an uncompressed packed YUV 4:4:4:4 pixel format, not really a compression codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Uncompressed packed 4:4:4:4 YUVA format"
+  }
+ ],
+ "v410": [
+  {
+   "first_why": "v410 is an uncompressed packed YUV 4:4:4 10-bit format, not a compression codec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 3/9; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AV_CODEC_ID_ARGO (This is an FFmpeg enum constant (API symbol), not the codec name; the codec is Argonaut Games Video, which would be the proper entry. Constants never count.); GIF (GIF is an image format (LZW-compressed), not a video codec; FFmpeg ID alias does not make it one.); APNG (Animated PNG is an image format; FFmpeg has a codec ID but it is not a video compression codec in the usual sense; borderline, rejected as image format.); AV_CODEC_ID_MVHA (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid Archive Codec, which would be the proper entry.); JPEG XL Animated (Animated mode of the JPEG XL image format, not a separate video codec; just an FFmpeg ID variant of JPEG XL.); AV_CODEC_ID_MV30 (FFmpeg enum constant, an API symbol rather than a name; the codec is MidiVid 3.0, which would be the proper entry.); AV_CODEC_ID_FMVC (FFmpeg enum constant, an identifier rather than a codec name. The codec itself is FM Screen Capture Codec (FMVC).); PNG (Still-image format, not a video compression codec, even though FFmpeg handles it as a frame codec. Out of scope; tier too easy anyway.); Game Boy Advance Video (A container/cartridge video format (Wikipedia article), not a named compression codec; it's a product format rather than a codec.); AV_CODEC_ID_ARBC (FFmpeg enum constant (macro/API symbol), not a name. The codec is Arbc (Gryphon's Anim Compressor), which would be the proper entry.); AV_CODEC_ID_MTS2 (FFmpeg enum constant, not a codec name. The codec is MS Expression Encoder Screen (MTS2).); AV_CODEC_ID_MVDV (FFmpeg enum constant, not a codec name. The codec is MidiVid VQ (MVDV).)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Uncompressed packed 10-bit 4:4:4 format"
+  }
+ ]
+}

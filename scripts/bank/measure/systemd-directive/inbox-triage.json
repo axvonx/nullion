@@ -1,0 +1,26 @@
+{
+ "OOMRules": [
+  {
+   "first_why": "Not a systemd directive I know; may be a fragment of OOMPolicy or ManagedOOM*.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "nothing accepted",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Unknown key; reconstructed evidence only; may be newer resource-control directive."
+  }
+ ],
+ "RootDirectoryFileDescriptor": [
+  {
+   "first_why": "Not a known directive; RootDirectory= and RootImage= exist, but this name doesn't.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Likely transient D-Bus-only property (passes fd), not a unit-file key."
+  }
+ ]
+}

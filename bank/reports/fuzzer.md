@@ -269,3 +269,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (14): afl_random_favored -> AFL, AFLplusplus Frida mode -> AFL++, AFLplusplus QEMU mode -> AFL++, aflplusplus_um_parallel -> AFL++, aflplusplus_um_prioritize -> AFL++, aflplusplus_um_prioritize_75 -> AFL++, aflplusplus_um_random -> AFL++, aflplusplus_um_random_75 -> AFL++, aflpp_random_default -> AFL++, aflpp_random_no_favs -> AFL++, aflpp_random_wrs -> AFL++, aflpp_random_wrs_rf -> AFL++, aflpp_random_wrs_rf_rp -> AFL++, aflpp_random_wrs_rp -> AFL++.
 - Rejected to design/inbox-rejected/fuzzer.md: 3.
 - Left for you in the Inbox: 24 (20 unsure, 4 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:54 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 9/10; flagged (stayed in the Inbox): libafl_libfuzzer (A libFuzzer-compatible drop-in front end built on LibAFL, listed as a FuzzBench directory name; it is a directory/variant name of LibAFL/libFuzzer, not a distinct entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): CATS, WebGL Fuzzer, AHA-Fuzz, BFuzz, DR.FUZZ, FExM, FuzzNG, FuzzOrigin, Fuzzle, RGFuzz, Rehepapp, FOE, Shellphish Fuzzer, afl-compiler-fuzzer.
+- Folded into an existing answer as an alias (2): AFL-abiondo -> AFL, pythia_effect_bb -> Pythia.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/fuzzer.md: 2.
+- Left for you in the Inbox: 6 (2 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

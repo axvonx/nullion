@@ -178,3 +178,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/numerical-quadrature-rule.md: 6.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:32 UTC (Sonnet; its 4 unsure to Opus, which answered 3; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Bayesian quadrature, Riemann sum, Sparse grids, Recursive Monotone Stable Quadrature.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/numerical-quadrature-rule.md: 1.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

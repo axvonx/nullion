@@ -1,0 +1,53 @@
+{
+ "Azure DevOps Server": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:07 UTC",
+   "why": "Azure DevOps Server is a self-hosted CI server (formerly TFS), listed in the Wikipedia comparison."
+  }
+ ],
+ "CDS": [
+  {
+   "first_why": "CDS is an open-source CI/CD platform from OVHcloud, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:07 UTC",
+   "why": "OVHcloud CDS, open-source CI/CD automation platform listed in awesome-ci."
+  }
+ ],
+ "CloudBees": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 02:07 UTC",
+   "why": "CloudBees is a company; its products (CloudBees CI) are the CI answers, not the vendor."
+  }
+ ],
+ "FinalBuilder": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 02:07 UTC",
+   "why": "FinalBuilder is a build automation tool, not a CI server; scope excludes build tools."
+  }
+ ],
+ "SourceHut": [
+  {
+   "first_why": "SourceHut is a forge with builds.sr.ht CI; scope excludes forges unless CI named separately.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 02:07 UTC",
+   "why": "Forge platform; its CI counts only as builds.sr.ht."
+  }
+ ]
+}

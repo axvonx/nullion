@@ -1,0 +1,71 @@
+{
+ "Codehaus": [
+  {
+   "first_why": "Codehaus hosted projects (SVN, some git); git hosting role uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Historical project host; offered Git alongside Subversion before closing in 2015."
+  }
+ ],
+ "Disroot": [
+  {
+   "first_why": "Disroot offers a Gitea instance, but it is a privacy service, not primarily a git host.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Runs a public git hosting service, like Codeberg; Wikibooks lists it as a host."
+  }
+ ],
+ "Mozdev.org": [
+  {
+   "first_why": "Mozdev hosted Mozilla projects, mainly CVS/SVN; git support unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Real defunct project host, but unclear whether it ever offered git."
+  }
+ ],
+ "SEUL": [
+  {
+   "first_why": "SEUL hosting listed in comparison; git role unclear and obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Linux group project host, mainly CVS; no git role confirmed."
+  }
+ ],
+ "Upsource": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "JetBrains code review/browsing tool; it did not host repositories itself."
+  }
+ ],
+ "gitweb.freedesktop.org": [
+  {
+   "first_why": "A freedesktop.org gitweb host serving repos; viewer name versus host is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Hostname of a gitweb viewer instance, not a named hosting service."
+  }
+ ]
+}

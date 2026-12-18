@@ -1,0 +1,37 @@
+{
+ "Harvey–Hoeven algorithm": [
+  {
+   "of": "Harvey–van der Hoeven",
+   "outcome": "left: alias of 'Harvey–van der Hoeven', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Same algorithm as Harvey–van der Hoeven, a shortened name."
+  }
+ ],
+ "Mixed-level Toom–Cook": [
+  {
+   "first_why": "Mixed-level Toom–Cook is a real Toom–Cook variant, but a separate answer is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Toom-Cook",
+   "outcome": "aliased to Toom–Cook multiplication",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Variant of Toom–Cook listed in complexity tables; same family."
+  }
+ ],
+ "Number-theoretic transform": [
+  {
+   "first_why": "NTT is a transform used in multiplication, not itself a named multiplication algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "A transform used inside multiplication, not itself a multiplication algorithm."
+  }
+ ]
+}

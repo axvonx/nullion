@@ -29,11 +29,11 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - ciphertext-only attack | ciphertext-only (auto)
 - meet-in-the-middle attack | meet-in-the-middle (auto)
 - oracle attack (auto)
-- CRIME (auto)
+- CRIME | Compression Ratio Info-leak Made Easy (auto)
 - downgrade attack | protocol downgrade attack | protocol downgrade (auto)
 - preimage attack (auto)
-- BEAST (auto)
-- FREAK (auto)
+- BEAST | Browser Exploit Against SSL/TLS (auto)
+- FREAK | Factoring RSA Export Keys (auto)
 - DROWN attack | DROWN (auto)
 - random number generator attack (auto)
 - Spectre | Spectre attack (auto)
@@ -53,6 +53,8 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Fluhrer-Mantin-Shamir attack | RC4-Attack-FMS (auto)
 - SSL stripping (auto)
 - Coppersmith's method | Coppersmith method (auto)
+- ROCA | ROCA vulnerability (auto)
+- Traffic analysis (auto)
 
 ## Race condition
 - evil maid attack | evil maid (auto)
@@ -66,6 +68,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - KRACK | key reinstallation attack (auto)
 - Pohlig–Hellman algorithm (auto)
 - Reflection attack (auto)
+- EFAIL (auto)
 
 ## Heisenbug
 - 3-subset meet-in-the-middle attack (auto)
@@ -81,7 +84,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - cube attack (auto)
 - time/memory/data tradeoff attack (auto)
 - unknown key-share attack | UKS (auto)
-- XSL attack (auto)
+- XSL attack | extended sparse linearization attack (auto)
 - Turingery (auto)
 - Davies attack (auto)
 - gardening | gardening (cryptanalysis) (auto)
@@ -96,7 +99,7 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Hellman time-memory tradeoff | Hellman tradeoff (auto)
 - Pollard's kangaroo | Pollard's lambda method (auto)
 - Joux multicollision attack (auto)
-- Bellcore attack (auto)
+- Bellcore attack | Boneh-DeMillo-Lipton attack (auto)
 - Håstad's broadcast attack | Hastad broadcast attack (auto)
 - common modulus attack (auto)
 - Evict+Time | Evict and Time (auto)
@@ -136,9 +139,9 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Banburismus (auto)
 - triple handshake attack (auto)
 - second-preimage attack (auto)
-- baby-step giant-step (auto)
+- baby-step giant-step | BSGS (auto)
 - Fermat's factorization attack (auto)
-- ROBOT attack (auto)
+- ROBOT attack | Return Of Bleichenbacher's Oracle Threat (auto)
 - power analysis | differential power analysis | simple power analysis | DPA (auto)
 - Dragonblood (auto)
 - Plundervolt (auto)
@@ -152,10 +155,3 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 ## Bit Flip
 - Bar mitzvah attack
   note: Itsik Mantin named it in 2015 because the RC4 invariance weakness it exploits, found in 2001, had just turned 13.
-
-## Inbox
-- ROCA | ROCA vulnerability (suggested: leak)
-- Traffic analysis (suggested: leak)
-- TEMPEST (suggested: leak)
-- EFAIL (suggested: race)
-- SigSpoof (suggested: heisenbug)

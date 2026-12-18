@@ -1083,3 +1083,26 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - A005224 (suggested: race) — Bare A-number, not a typeable name.
 - A005439 (suggested: race) — Bare A-number, not a typeable name.
 - A006003 (suggested: race) — Bare A-number, not a typeable name.
+
+## 2026-12-18
+
+- Fractal sequence (suggested: heisenbug) — A property class of sequences, not one named sequence with a rule.
+- k-regular sequence (suggested: race) — A class of sequences, like automatic sequences, not one sequence.
+- Characteristic function of 0 | A000007 (suggested: heisenbug) — Unnamed OEIS entry identified only by description.
+- Smallest prime >= n | A000015 (suggested: heisenbug) — Unnamed OEIS entry identified only by description.
+- Initial digit of 2^n | A000030 (suggested: heisenbug) — Unnamed OEIS entry identified only by description.
+- 2^n + 1 | A000051 (suggested: race) — Formula description with no common name.
+- Sum of partition numbers | A000070 (suggested: heisenbug) — Unnamed OEIS entry identified only by description.
+- Fibonacci numbers minus one | A000071 (suggested: leak) — Descriptive OEIS title derived from Fibonacci, no common name.
+- Sum-of-four-squares representation count | A000118 (suggested: race) — Unnamed OEIS entry identified only by description.
+- Regions formed by diagonals of a convex n-gon | A000127 (suggested: race) — Unnamed OEIS entry identified only by description.
+- Rooted non-separable planar maps with n edges | A000139 (suggested: heisenbug) — Unnamed OEIS entry identified only by description.
+- Directed graphs | A000273 (suggested: race) — Terse OEIS description, not a sequence name.
+- Rooted planar bridgeless cubic maps | A000309 (suggested: heisenbug) — Unnamed OEIS entry identified only by description.
+- n^n | A000312 (suggested: race) — Formula with no common sequence name.
+- Products of consecutive primes | A002386 (suggested: race) — Descriptive phrase; mismatched A-number; no common name.
+- Arithmetico-geometric sequence | Arithmetico-geometric (suggested: race) — General sequence type, generally non-integer.
+- Sums of squares (suggested: race) — Vague generic description, not a named sequence.
+- Cunningham chain (suggested: race) — Finite prime chains, a structure, not one integer sequence.
+- Sign sequence (suggested: heisenbug) — Generic term for any ±1 sequence; no defining rule
+- Square-difference-free set (suggested: race) — Studied as sets with a property, not a named enumerated sequence

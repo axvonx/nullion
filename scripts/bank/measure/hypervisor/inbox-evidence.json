@@ -333,14 +333,6 @@
    "when": "2026-12-06"
   }
  ],
- "SubVirt": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Hypervisor",
-   "text": "SubVirt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Sun xVM": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
@@ -425,17 +417,7 @@
    "text": "VMware ESXi Server 5.5",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "VMware Fusion": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
-   "text": "VMware Fusion 2.0",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "VMware Infrastructure": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
    "text": "VMware Infrastructure",
@@ -451,6 +433,32 @@
   {
    "source": "https://en.wikipedia.org/wiki/Category:Virtualization_software",
    "text": "VMware Infrastructure",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
+   "text": "VMware vSphere",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Hypervisor",
+   "text": "VMware vSphere",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtualization_software",
+   "text": "VMware vSphere",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VMware Fusion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
+   "text": "VMware Fusion 2.0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -479,26 +487,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
    "text": "VMware Workstation 7.0 and 8.0",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "VMware vSphere": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
-   "text": "VMware vSphere",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Hypervisor",
-   "text": "VMware vSphere",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Virtualization_software",
-   "text": "VMware vSphere",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -589,20 +577,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Category:Virtualization_software",
    "text": "Vkernel",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "vx32": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Virtualization_software",
-   "text": "Vx32",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Virtualization_software_for_Linux",
-   "text": "Vx32",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

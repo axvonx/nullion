@@ -1113,3 +1113,109 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - CONFIG_KXSD9_I2C (suggested: heisenbug) — Individual device driver (KXSD9 I2C interface).
 - CONFIG_KXSD9_SPI (suggested: heisenbug) — Individual device driver (KXSD9 SPI interface).
 - CONFIG_eLIA (suggested: heisenbug) — Individual device driver symbol, not a feature.
+
+## 2026-12-18
+
+- CONFIG_6PACK (suggested: heisenbug) — Single AX.25 serial driver, not a driver family
+- CONFIG_EDAC_ATOMIC_SCRUB (suggested: race) — Hidden arch helper symbol, not a named feature.
+- CONFIG_EDAC_DEBUG (suggested: leak) — Debug knob of EDAC; bare CONFIG_ symbol.
+- CONFIG_EDAC_DEBUG_VERBOSE (suggested: heisenbug) — Verbose debug sub-option, not a feature.
+- CONFIG_EDAC_DECODE_MCE (suggested: heisenbug) — MCE decoding helper sub-option under EDAC.
+- CONFIG_EDAC_DUMMY (suggested: race) — Dummy test driver sub-option, not a feature.
+- CONFIG_EDAC_INTEL_BFF_RESET (suggested: heisenbug) — Vendor-specific hardware workaround, not a feature.
+- CONFIG_EDAC_LEGACY_SYSFS (suggested: leak) — Legacy interface sub-option of EDAC.
+- CONFIG_EDAC_MCE (suggested: race) — Hidden glue symbol, not a named feature.
+- CONFIG_EDAC_MCE_INJ (suggested: heisenbug) — MCE injection debug sub-option.
+- CONFIG_ELAN_CPUFREQ (suggested: race) — Individual CPU-specific cpufreq driver, not a feature or family.
+- CONFIG_EROFS_FAULT_INJECTION (suggested: heisenbug) — Sub-option of EROFS, not a feature
+- CONFIG_EROFS_FS_BACKED_BY_FILE (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_ONDEMAND (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_PAGE_CACHE_SHARE (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_PCPU_KTHREAD (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_POSIX_ACL (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_SECURITY (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_XATTR (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_ZIP (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_ZIP_DEFLATE (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_ZIP_LZMA (suggested: heisenbug) — EROFS sub-option
+- CONFIG_EROFS_FS_ZIP_ZSTD (suggested: heisenbug) — EROFS sub-option
+- CONFIG_ERRATA_ANDES (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATA_MIPS (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATA_SIFIVE (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATA_STARFIVE_JH7100 (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATA_THEAD (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATA_THEAD_CMO (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATA_THEAD_GHOSTWRITE (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATA_THEAD_MAE (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATA_THEAD_PBMT (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATA_THEAD_PMU (suggested: heisenbug) — CPU errata workaround, not a feature
+- CONFIG_ERRATUM_NEED_TO_RELOAD_MMUCTR (suggested: heisenbug) — CPU erratum workaround, not a feature
+- CONFIG_ERRSEQ_KUNIT_TEST (suggested: heisenbug) — Individual KUnit test option, not a feature
+- CONFIG_ES7000_CLUSTERED_APIC (suggested: heisenbug) — Platform-specific APIC option, not a feature family
+- CONFIG_ETHERNET (suggested: npe) — Menu grouping of ethernet vendor drivers, a heading.
+- CONFIG_ETM4X_IMPDEF_FEATURE (suggested: heisenbug) — Implementation-defined CPU tracing sub-option
+- CONFIG_ETRAX_ETHERNET (suggested: leak) — Architecture-specific device driver option
+- CONFIG_ETRAX_ETHERNET_GBIT (suggested: heisenbug) — Architecture-specific device driver option
+- CONFIG_ETRAX_ETHERNET_LPSLAVE (suggested: heisenbug) — Architecture-specific device driver option
+- CONFIG_ETRAX_FAST_TIMER (suggested: race) — Architecture-specific hardware timer option
+- CONFIG_ETRAX_GPIO (suggested: leak) — Architecture-specific device driver option
+- CONFIG_ETRAX_I2C (suggested: race) — Architecture-specific device driver option
+- CONFIG_ETRAX_I2C_EEPROM (suggested: race) — ETRAX board-specific device driver, not a feature; CONFIG_ symbol form
+- CONFIG_ETRAX_IDE (suggested: race) — ETRAX board-specific IDE driver; CONFIG_ symbol form
+- CONFIG_ETRAX_IOP_FW_LOAD (suggested: heisenbug) — ETRAX firmware loader, board-specific; CONFIG_ symbol form
+- CONFIG_ETRAX_KGDB (suggested: race) — ETRAX-specific KGDB hook, not a feature; CONFIG_ symbol form
+- CONFIG_ETRAX_L2CACHE (suggested: race) — ETRAX-specific L2 cache option; CONFIG_ symbol form
+- CONFIG_ETRAX_MMC_IOP (suggested: heisenbug) — ETRAX board-specific MMC driver; CONFIG_ symbol form
+- CONFIG_ETRAX_NANDFLASH (suggested: heisenbug) — ETRAX board-specific NAND driver; CONFIG_ symbol form
+- CONFIG_ETRAX_PARPORT (suggested: heisenbug) — ETRAX board-specific parport driver; CONFIG_ symbol form
+- CONFIG_ETRAX_RS485 (suggested: race) — ETRAX board-specific RS485 option; CONFIG_ symbol form
+- CONFIG_ETRAX_RTC (suggested: heisenbug) — ETRAX board-specific RTC driver; CONFIG_ symbol form
+- CONFIG_ETRAX_SERIAL (suggested: leak) — ETRAX board-specific serial driver; CONFIG_ symbol form
+- CONFIG_ETRAX_SERIAL_FAST_TIMER (suggested: heisenbug) — ETRAX serial sub-option; CONFIG_ symbol form
+- CONFIG_ETRAX_SPI_GPIO (suggested: heisenbug) — ETRAX board-specific SPI GPIO option; CONFIG_ symbol form
+- CONFIG_ETRAX_SPI_MMC (suggested: heisenbug) — ETRAX board-specific SPI MMC option; CONFIG_ symbol form
+- CONFIG_ETRAX_STREAMCOPROC (suggested: heisenbug) — ETRAX board-specific coprocessor driver; CONFIG_ symbol form
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL (suggested: heisenbug) — ETRAX board-specific serial driver; CONFIG_ symbol form
+- CONFIG_ETRAX_USB_HOST (suggested: race) — ETRAX board-specific USB host driver; CONFIG_ symbol form
+- CONFIG_ETRAX_VIRTUAL_GPIO (suggested: heisenbug) — ETRAX board-specific virtual GPIO; CONFIG_ symbol form
+- CONFIG_ETRAX_WATCHDOG (suggested: race) — ETRAX board-specific watchdog driver; CONFIG_ symbol form
+- CONFIG_EXPORTFS_BLOCK_OPS (suggested: heisenbug) — Internal helper sub-option of exportfs, not a named feature
+- CONFIG_EXT2_FS_POSIX_ACL (suggested: race) — ext2 sub-option and CONFIG_ symbol form, not its own feature
+- CONFIG_EXT2_FS_SECURITY (suggested: race) — ext2 sub-option and CONFIG_ symbol form, not its own feature
+- CONFIG_EXT2_FS_XATTR (suggested: race) — ext2 sub-option and CONFIG_ symbol form, not its own feature
+- CONFIG_EXT2_FS_XIP (suggested: heisenbug) — ext2 XIP sub-option, long removed; CONFIG_ symbol form
+- CONFIG_EXT3_FS_POSIX_ACL (suggested: race) — ext3 sub-option and CONFIG_ symbol form, not its own feature
+- CONFIG_EXT3_FS_SECURITY (suggested: race) — ext3 sub-option and CONFIG_ symbol form, not its own feature
+- CONFIG_EXT3_FS_XATTR (suggested: race) — ext3 sub-option and CONFIG_ symbol form, not its own feature
+- CONFIG_EXT4DEV_FS_POSIX_ACL (suggested: heisenbug) — Old ext4dev sub-option; CONFIG_ symbol form
+- CONFIG_EXT4DEV_FS_SECURITY (suggested: heisenbug) — Old ext4dev sub-option; CONFIG_ symbol form
+- CONFIG_EXT4DEV_FS_XATTR (suggested: heisenbug) — Old ext4dev sub-option; CONFIG_ symbol form
+- CONFIG_EXT4_FS_POSIX_ACL (suggested: race) — ext4 sub-option and CONFIG_ symbol form, not its own feature
+- CONFIG_EXTRA_FIRMWARE (suggested: leak) — Build-time firmware file list, a build option, not a feature
+- CONFIG_EXYNOS_IOMMU (suggested: leak) — Individual SoC IOMMU driver
+- CONFIG_EXYNOS_MIPI_DSI (suggested: leak) — Individual SoC display driver
+- CONFIG_EXYNOS_THERMAL (suggested: race) — Individual SoC thermal driver
+- CONFIG_KALLSYMS_SELFTEST (suggested: heisenbug) — Test option for kallsyms, not a feature
+- CONFIG_KERNEL_4M_PAGES (suggested: heisenbug) — Page-size build option, not a feature
+- CONFIG_KERNEL_BZIP2 (suggested: race) — Kernel image compression choice is a build option
+- CONFIG_KERNEL_ELF (suggested: heisenbug) — Kernel image format is a build option
+- CONFIG_KERNEL_GZIP (suggested: npe) — Kernel image compression choice is a build option
+- CONFIG_KERNEL_LZ4 (suggested: race) — Kernel image compression choice; a build option, not a feature
+- CONFIG_KERNEL_LZMA (suggested: race) — Kernel image compression choice; a build option, not a feature
+- CONFIG_KERNEL_LZO (suggested: race) — Kernel image compression choice; a build option, not a feature
+- CONFIG_KERNEL_NOBP (suggested: heisenbug) — s390 default for branch prediction mode, mirrors the nobp boot parameter
+- CONFIG_KERNEL_UNCOMPRESSED (suggested: heisenbug) — Kernel image compression choice; a build option, not a feature
+- CONFIG_KERNEL_XZ (suggested: npe) — Kernel image compression choice; a build option, not a feature
+- CONFIG_KERNEL_ZSTD (suggested: leak) — Kernel image compression choice; a build option, not a feature
+- CONFIG_KEYBOARD_ATKBD (suggested: leak) — Individual AT keyboard driver, not a driver family
+- CONFIG_KEYBOARD_GPIO (suggested: npe) — Individual GPIO buttons driver
+- CONFIG_KEYBOARD_MATRIX (suggested: leak) — Individual GPIO matrix keypad driver
+- CONFIG_KEYSTONE_NAVIGATOR_DMA (suggested: heisenbug) — Individual TI SoC DMA driver
+- CONFIG_KEYSTONE_NAVIGATOR_QMSS (suggested: heisenbug) — Individual TI SoC queue manager driver
+- CONFIG_KIRKWOOD_CLK (suggested: race) — Board-specific clock driver.
+- CONFIG_KIRKWOOD_LEGACY (suggested: race) — Board support option for a specific platform.
+- CONFIG_KLP_BUILD (suggested: heisenbug) — Livepatch build option, not a feature.
+- CONFIG_KPC2000_CORE (suggested: heisenbug) — Driver for a single device.
+- CONFIG_KUNPENG_HCCS (suggested: heisenbug) — Vendor-specific hardware driver.
+- CONFIG_KVM_MMU_AUDIT (suggested: heisenbug) — KVM MMU debug audit option.
+- CONFIG_KVM_PROVE_MMU (suggested: heisenbug) — KVM MMU debug validation option.

@@ -212,14 +212,6 @@
    "when": "2026-12-07"
   }
  ],
- "Family History Research Wiki": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
-   "text": "Family History Research Wiki",
-   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "FamilySearch Research Wiki": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
@@ -236,6 +228,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_wikis",
    "text": "FamilySearch Research Wiki",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Family History Research Wiki",
    "via": "authority-finds.py (wiki.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -299,14 +297,6 @@
    "text": "GCwiki",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "GNOWSYS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GNOWSYS",
-   "text": "GNOWSYS",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Gardenology.org": [
@@ -503,14 +493,6 @@
    "under": "Wikipedia Category:Wikis (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Mangapedia": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Mangapedia",
-   "text": "Japanese online encyclopedia",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Marefa": [
@@ -771,27 +753,11 @@
    "when": "2026-12-06"
   }
  ],
- "Scandalpedia": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Scandalpedia",
-   "text": "Political website",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "ScrewTurn Wiki": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "ScuttlePad": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ScuttlePad",
-   "text": "ScuttlePad",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "ShoutWiki": [

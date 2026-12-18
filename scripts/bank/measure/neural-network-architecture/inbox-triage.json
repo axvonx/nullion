@@ -1,0 +1,152 @@
+{
+ "CoDi": [
+  {
+   "first_why": "CoDi is a cellular automaton model for spiking networks; could count as an architecture, owner to judge.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Named cellular-automaton spiking neural network design, filed under artificial neural networks."
+  }
+ ],
+ "DeepFace": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "DeepFace is a facial recognition system, effectively an individual trained model."
+  }
+ ],
+ "FaceNet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "FaceNet is a specific facial recognition system and trained model, not a family."
+  }
+ ],
+ "Fast weights": [
+  {
+   "first_why": "Fast weights is a concept or mechanism, not clearly a named architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "A mechanism or concept; the architecture is the fast weight programmer."
+  }
+ ],
+ "LipNet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "LipNet is a specific lip-reading model, an individual trained model."
+  }
+ ],
+ "NETtalk": [
+  {
+   "first_why": "NETtalk is a named ANN system, but it is a specific trained application.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "A specific trained network for pronunciation, so an individual model."
+  }
+ ],
+ "Neural modeling fields": [
+  {
+   "first_why": "Neural modeling fields is a named neural framework, borderline as an architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Perlovsky's named neural framework, also called maximum likelihood artificial neural networks."
+  }
+ ],
+ "Neural radiance field (NeRF)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "PVLV": [
+  {
+   "first_why": "PVLV is a computational neuroscience learning model, not clearly an architecture.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Neuroscience learning model of Pavlovian conditioning, not a network architecture."
+  }
+ ],
+ "T5": [
+  {
+   "outcome": "left: the precision guard flagged it (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "T5 is a named encoder-decoder transformer family."
+  }
+ ],
+ "TabPFN": [
+  {
+   "first_why": "TabPFN is a transformer-based foundation model; trained model versus architecture is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Individual pretrained foundation model; the architecture family is the PFN."
+  }
+ ],
+ "VALL-E": [
+  {
+   "first_why": "VALL-E is a neural codec language model; may be a trained model.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Microsoft's trained speech synthesis model, so an individual model or software."
+  }
+ ],
+ "Word2Vec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Word2Vec is a named shallow neural network architecture family (CBOW, skip-gram)."
+  }
+ ],
+ "dbr :Neural_field": [
+  {
+   "first_why": "Neural field is a real model family, but the line is a malformed dbr entry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): T5 (T5 is a named Transformer encoder-decoder model family from Google, but the listed evidence describes a series of large language models, i.e. trained models/checkpoints, which are out of scope; it is a specific model line rather than a distinct architecture beyond Transformer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Malformed DBpedia resource string, not a name a player would type."
+  }
+ ]
+}

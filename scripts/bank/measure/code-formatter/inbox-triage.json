@@ -1,0 +1,552 @@
+{
+ "Atlas fmt": [
+  {
+   "first_why": "Atlas schema fmt is a subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Atlas CLI subcommand; scope excludes subcommands"
+  }
+ ],
+ "Atom Beautify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Atom Beautify is a multi-language beautifier package for Atom."
+  }
+ ],
+ "CodeQL query format": [
+  {
+   "first_why": "CodeQL subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "CodeQL CLI subcommand; scope excludes subcommands"
+  }
+ ],
+ "Duster": [
+  {
+   "first_why": "Duster is a PHP lint and fix wrapper; formatter status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Laravel wrapper that runs linters and fixers, not itself a formatter"
+  }
+ ],
+ "Gdtoolkit": [
+  {
+   "first_why": "gdtoolkit bundles gdformat with a linter; may be a toolkit, not a formatter.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "gdformat",
+   "outcome": "aliased to gdformat",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Project and package name that ships gdformat"
+  }
+ ],
+ "Joker": [
+  {
+   "first_why": "Joker is a Clojure interpreter and linter with a format mode.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Clojure interpreter and linter; formatting is only a mode"
+  }
+ ],
+ "Mago": [
+  {
+   "first_why": "Mago is a PHP toolchain with formatter and linter.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "PHP toolchain with a first-class formatter, like Biome"
+  }
+ ],
+ "PSScriptAnalyzer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "PSScriptAnalyzer is a PowerShell linter, though it has a formatting mode; primarily a checker."
+  }
+ ],
+ "Pretty Diff": [
+  {
+   "first_why": "Pretty Diff is a code beautifier and diff tool; borderline on scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Real code beautifier and diff tool; beautifiers are in scope."
+  }
+ ],
+ "ReScript format": [
+  {
+   "first_why": "ReScript subcommand; scope excludes subcommands.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "ReScript CLI subcommand; scope excludes subcommands"
+  }
+ ],
+ "Terraform": [
+  {
+   "first_why": "Terraform is the whole product; only its fmt subcommand counts.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Infrastructure tool, not a formatter; only its fmt subcommand formats."
+  }
+ ],
+ "TypeSpec": [
+  {
+   "first_why": "TypeSpec is a language; its formatter is a subcommand.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "A language; its formatter is the tsp format subcommand."
+  }
+ ],
+ "XML Indent": [
+  {
+   "first_why": "Generic XML indent listing; unclear if a named tool or just a function.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.)",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "xmlindent, a real XML stream reformatter written in C."
+  }
+ ],
+ "bicep format": [
+  {
+   "first_why": "Subcommand of bicep; scope excludes subcommands.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Bicep CLI subcommand; scope excludes subcommands"
+  }
+ ],
+ "buf": [
+  {
+   "first_why": "buf is a broader protobuf tool whose format subcommand does the formatting.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Protobuf toolchain with formatting as a core feature, like Biome"
+  }
+ ],
+ "caddy fmt": [
+  {
+   "first_why": "Subcommand of caddy; scope excludes subcommands.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Caddy subcommand; scope excludes subcommands"
+  }
+ ],
+ "crystal tool format": [
+  {
+   "first_why": "Crystal subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Crystal compiler subcommand; scope excludes subcommands"
+  }
+ ],
+ "cue fmt": [
+  {
+   "first_why": "CUE subcommand; scope excludes subcommands.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "CUE CLI subcommand; scope excludes subcommands"
+  }
+ ],
+ "d2 fmt": [
+  {
+   "first_why": "d2 subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "D2 CLI subcommand; scope excludes subcommands"
+  }
+ ],
+ "dcm:format": [
+  {
+   "outcome": "left: the precision guard flagged it (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "DCM (Dart Code Metrics) has a format command; dcm_format is a conform formatter."
+  }
+ ],
+ "dhall format": [
+  {
+   "first_why": "Dhall subcommand; scope excludes subcommands.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Dhall CLI subcommand; scope excludes subcommands"
+  }
+ ],
+ "dune fmt": [
+  {
+   "first_why": "Dune subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Dune build-system subcommand; scope excludes subcommands"
+  }
+ ],
+ "dune format-dune-file": [
+  {
+   "first_why": "Dune subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Dune build-system subcommand; scope excludes subcommands"
+  }
+ ],
+ "forge fmt": [
+  {
+   "first_why": "Foundry forge subcommand; scope excludes subcommands.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Foundry forge subcommand; scope excludes subcommands"
+  }
+ ],
+ "format-all": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "format-all is an Emacs multi-language formatter package."
+  }
+ ],
+ "format-all-the-code": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "An Emacs package that runs other formatters; a wrapper, not a formatter itself."
+  }
+ ],
+ "futhark fmt": [
+  {
+   "first_why": "Futhark subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Futhark compiler subcommand; scope excludes subcommands"
+  }
+ ],
+ "gci": [
+  {
+   "first_why": "gci orders Go imports; whether that counts as formatting is unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Go import-layout formatter; golangci-lint classes it as a formatter"
+  }
+ ],
+ "goimports-reviser": [
+  {
+   "first_why": "Import reorderer for Go; borderline formatter.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Go formatter that rewrites import layout"
+  }
+ ],
+ "isort": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "isort rewrites Python import layout and is listed with Python formatters."
+  }
+ ],
+ "jupyterlab-code-formatter": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "A JupyterLab extension wrapping formatters, not a formatter itself."
+  }
+ ],
+ "md-padding": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "md-padding is a real Markdown formatter that pads CJK/Latin spacing."
+  }
+ ],
+ "muon": [
+  {
+   "first_why": "muon is a Meson implementation with an fmt mode.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Meson build implementation; fmt is only a subcommand"
+  }
+ ],
+ "npm-groovy-lint": [
+  {
+   "first_why": "npm-groovy-lint is a linter with a formatting mode.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Linter with autofix; scope counts these as linters"
+  }
+ ],
+ "pug-beautify": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "pug-beautify is a real Pug beautifier package."
+  }
+ ],
+ "raco fmt": [
+  {
+   "first_why": "raco fmt is a Racket formatter, but written as a subcommand.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "raco subcommand invocation; scope excludes subcommands"
+  }
+ ],
+ "reorder-python-imports": [
+  {
+   "first_why": "Import reorderer for Python; borderline formatter.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Python formatter that rewrites import layout, like isort"
+  }
+ ],
+ "roc fmt": [
+  {
+   "first_why": "Roc subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Roc compiler subcommand; scope excludes subcommands."
+  }
+ ],
+ "rumdl": [
+  {
+   "first_why": "rumdl is a Markdown linter with formatting.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.)",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Markdown linter and formatter; its project calls itself a formatter."
+  }
+ ],
+ "rune fmt": [
+  {
+   "first_why": "Rune subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Rune subcommand; scope excludes subcommands."
+  }
+ ],
+ "shed": [
+  {
+   "first_why": "Shed is a Python source rewriter/refactorer, not clearly a layout formatter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Python tool that canonicalises code, wrapping black and isort."
+  }
+ ],
+ "sqlparse": [
+  {
+   "first_why": "sqlparse is a library with a format function; scope excludes library calls.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Python parsing library; its format function is a library call"
+  }
+ ],
+ "toml-sort": [
+  {
+   "first_why": "toml-sort sorts keys; borderline layout formatter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Rewrites TOML into a canonical sorted, formatted layout; a named tool."
+  }
+ ],
+ "uiua fmt": [
+  {
+   "first_why": "Uiua subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Uiua subcommand; scope excludes subcommands."
+  }
+ ],
+ "usort": [
+  {
+   "first_why": "usort is an import sorter for Python; borderline formatter.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Python import sorter, widely listed and used as a formatter."
+  }
+ ],
+ "v fmt": [
+  {
+   "first_why": "V subcommand; scope excludes subcommands.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "V subcommand; scope excludes subcommands."
+  }
+ ],
+ "veryl fmt": [
+  {
+   "first_why": "Veryl subcommand; scope excludes subcommands.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Veryl subcommand; scope excludes subcommands."
+  }
+ ],
+ "xmllint": [
+  {
+   "first_why": "xmllint is a libxml2 tool whose pretty-print is a side feature.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Has a --format pretty-print mode, like jq's in-scope pretty-printing."
+  }
+ ]
+}

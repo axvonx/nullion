@@ -258,3 +258,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Lobachevsky method -> Graeffe's method.
 - Rejected to design/inbox-rejected/numerical-root-finding-method.md: 1.
 - Left for you in the Inbox: 8 (7 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:32 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Quasi-Newton methods.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/numerical-root-finding-method.md: 1.
+- Left for you in the Inbox: 6 (5 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

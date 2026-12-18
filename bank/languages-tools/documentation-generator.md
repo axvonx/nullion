@@ -70,6 +70,9 @@ id: documentation-generator · domain: languages-tools · status: approved
 - CWEB (auto)
 - protoc-gen-doc (auto)
 - Mkd (auto)
+- NSwag (auto)
+- drf-yasg (auto)
+- dartdoc_modern (auto)
 
 ## Heisenbug
 - mandown (auto)
@@ -104,11 +107,13 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Docpress (auto)
 - GrazeDocs (auto)
 - Teedoc (auto)
-- Starlight (auto)
+- Starlight | Astro Starlight (auto)
 - Rspress (auto)
 - Couscous (auto)
 - MarkBind (auto)
 - Orchid (auto)
+- SourceKitten | sourcekitten 1 (auto)
+- xyd (auto)
 
 ## Bit Flip
 - TestDox
@@ -116,15 +121,7 @@ id: documentation-generator · domain: languages-tools · status: approved
 
 ## Inbox
 - JDiff (suggested: heisenbug)
-- NSwag (suggested: race)
-- drf-yasg (suggested: race)
-- DocOps Collection (suggested: heisenbug)
 - Flexible REST API Visualizer (suggested: heisenbug)
 - OST (suggested: race)
-- The API Handyman (suggested: heisenbug)
 - coreapi 1 (suggested: leak)
-- dartdoc_modern (suggested: race)
 - Notabene (suggested: race)
-- SourceKitten | sourcekitten 1 (suggested: heisenbug)
-- swagger-oss | swagger-oss 2 (suggested: heisenbug)
-- xyd (suggested: heisenbug)

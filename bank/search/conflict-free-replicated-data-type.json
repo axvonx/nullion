@@ -9,6 +9,7 @@
  "OR-Set": "OR-Set observed-remove set CRDT",
  "counter": "counter CRDT conflict-free replicated data type",
  "RW-Set": "RW-Set remove-wins set CRDT",
+ "Op-based counter": "Op-based counter conflict-free replicated data type",
  "Max-register": "max-register CRDT replicated data type",
  "Riak DT map": "Riak DT map convergent replicated data type",
  "Bounded counter": "bounded counter CRDT",
@@ -31,5 +32,6 @@
  "Fugue": "Fugue CRDT text sequence interleaving",
  "PN-Set": "PN-Set positive-negative set CRDT",
  "Logoot": "Logoot CRDT sequence",
+ "Replayable Event Graph": "Replayable Event Graph CRDT",
  "Kleppmann's replicated tree": "Kleppmann replicated tree move operation CRDT"
 }

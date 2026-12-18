@@ -79,14 +79,6 @@
    "when": "2026-12-06"
   }
  ],
- "AppleSearch": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AppleSearch",
-   "text": "AppleSearch",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "BTDigg": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_search_engines",
@@ -331,14 +323,6 @@
    "text": "DeepPeep",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Deepfish": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microsoft_Live_Labs_Deepfish",
-   "text": "Software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Deja News": [
@@ -1339,14 +1323,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Scour_Inc.",
    "text": "Former multimedia Internet search engine company",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Scout": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Scout_%28travel_website%29",
-   "text": "Travel website, search engine",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }

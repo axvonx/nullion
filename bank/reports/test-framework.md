@@ -255,3 +255,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/test-framework.md: 7.
 - Left for you in the Inbox: 55 (53 unsure, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:55 UTC (Sonnet; its 28 unsure to Opus, which answered 28; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (43): Agitar, Balder, Dapp.tools, Foundry, Katalon Studio, SOAtest, Sahi, SilkTest, SoapUI, Squish, Suitest, SureAssert, TBrun, TPT, Test::Builder, Test::DBUnit, Testim, VectorCAST/C, FReT, Legland's MUnit, TestIt, API Sanity Checker, Alcyone SQL Unit, Code Tester for Oracle, CyberTiggyr Test, LBRTW UT, Quality Gate One Studio, Topaz for Total Test, Unified Functional Testing, Athena, Puppetry, AutoTester, ECATT, Eggplant Functional, Java Device Test Suite, Oracle Application Testing Suite, QF-Test, Ranorex Studio, Spec Explorer, TestPartner, Test Studio, UFT One, Visual Test.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/test-framework.md: 9.
+- Left for you in the Inbox: 3 (1 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

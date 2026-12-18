@@ -138,6 +138,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/procedural-noise-function.md: 5.
 - Left for you in the Inbox: 8 (6 unsure, 2 titles to name, 0 clash with a tiered name).
 
+### 2026-12-18 01:33 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Wavelet turbulence.
+- Folded into an existing answer as an alias (3): Inigo Quilez derivative noise -> Inigo Quilez gradient noise, Matérn random field -> Gaussian random field, Smooth Voronoi noise -> Worley noise.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/procedural-noise-function.md: 0.
+- Left for you in the Inbox: 4 (2 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 12/20 also have an acceptable tier. Not members: none.

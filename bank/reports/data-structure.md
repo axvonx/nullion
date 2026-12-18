@@ -228,3 +228,105 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): proper binary tree -> binary tree.
 - Rejected to design/inbox-rejected/data-structure.md: 4.
 - Left for you in the Inbox: 44 (39 unsure, 1 titles to name, 4 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:28 UTC (Sonnet; its 29 unsure to Opus, which answered 29; precision check 6/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 4 more flagged); flagged (stayed in the Inbox): Hash filter (Wikipedia's Hash filter is a hashing-based filtering technique/concept, not an established named data structure; unclear and generic.); Edge-weighted graph (A graph variant (a property of a graph), listed on NIST DADS; not a distinct named data structure, just a weighted graph. Tier 'leak' would be too high anyway.); Data control block (IBM mainframe DCB is a control block describing a dataset (a struct for one file's access), more an API/system struct than a recognized data-structure kind.); XML tree (Just a tree representation of an XML document (a DOM-like tree); a generic tree instance, not a distinct named kind. Tier off-by-one is wrong.); weighted digraph (NIST DADS lists it, but it is a graph type/variant (directed graph with weights), a plain graph concept rather than a distinct structure; alias of directed graph/graph.); Grid (Bare 'Grid' is a disambiguation page; the spatial index is 'grid (spatial index)' and the bare name is too generic/ambiguous.); Block addressing index (No source line and no article; not a recognized named data structure, unsure it exists.); Frame (Bare 'Frame' is a disambiguation page and too generic; the AI frame is a knowledge representation concept, ambiguous with stack frame, so not a clear named structure answer.); Level set (Level set is a mathematical concept/method for shape representation; the data-structure article is a namesake and it is not a recognized data structure kind.); Task Control Block (A TCB is a per-thread kernel record (a subsystem's own struct for one object), not a general data structure kind; falls under 'a single subsystem's own struct type'.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Blockchain, Oblivious data structure, Block availability map, Code property graph, Compressed data structure, File Control Block, Luleå algorithm, Packed storage matrix, Pile, Program Segment Prefix, Quaject, Schreier vector, Shadow table, Shared snapshot objects, Triangulated irregular network.
+- Folded into an existing answer as an alias (1): Passive data structure -> record.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (2): bounded stack -> stack, Dyadic tree -> binary tree.
+- Rejected to design/inbox-rejected/data-structure.md: 11.
+- Left for you in the Inbox: 17 (10 unsure, 2 proposed aliases, 1 titles to name, 4 clash with a tiered name, 0 the matcher can't key: none).
+
+## data-structure
+_Name a data structure_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | pending |  |
+| harvest | done | 0 |
+| filter | done | 80 |
+| compare | done | 0 |
+| escalate | done | 39 |
+| merge | done | 37 |
+| aliases | failed | 68 |
+| recall | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Pipeline report
+
+Generated 2026-12-18 03:12 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py data-structure` exited 1: data-structure: FAILED: haiku failed after 2 attempts: ValueError: alias keys not entry names exactly as listed: ['virtual method table', 'forwarding information base']**
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 147, pass B kept 152 of 593 harvested lines |
+| link coverage | PASS | 266/485 answers have an article (28 found now) (55%); score.py looks up the rest itself |
+| head recall (re-source: no drop) | PASS | 65/65 -> 65/65 probe answers playable; misses: none |
+| precision (added answers) | PASS | 9/10 sampled additions are members |
+| answer count | PASS | 500 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
+| source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 10 | 1 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 46 | 29 |
+| Memory leak | 71 | 35 |
+| Race condition | 106 | 58 |
+| Heisenbug | 266 | 203 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 17.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## data-structure
+_Name a data structure_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | pending |  |
+| harvest | done | 0 |
+| filter | done | 80 |
+| compare | done | 0 |
+| escalate | done | 39 |
+| merge | done | 37 |
+| aliases | failed | 34 |
+| recall | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |

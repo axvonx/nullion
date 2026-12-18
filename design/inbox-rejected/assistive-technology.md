@@ -53,3 +53,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Same Language Subtitling (suggested: leak) — Subtitling technique, not a computer assistive technology product.
 - Leachim (suggested: heisenbug) — Teaching robot of 1970s, not assistive technology.
 - Open Interface North America (suggested: race) — Company, not a technology or product.
+
+## 2026-12-18
+
+- Auracast (suggested: heisenbug) — Bluetooth broadcast audio standard, a protocol rather than a computer assistive aid.
+- Talking clock (suggested: race) — Standalone talking clock is not for using a computer.
+- Forbrain (suggested: heisenbug) — Forbrain is an auditory feedback headset for speech/attention, not computer accessibility.
+- switches (suggested: leak) — Generic term 'switches', not a named product; too vague.
+- 911 Tapping Protocol (suggested: heisenbug) — Emergency phone-call procedure, not a computing assistive technology.
+- Soundhawk (suggested: heisenbug) — Soundhawk is a general hearing-enhancement wearable, not specifically assistive.
+- Tapete (suggested: heisenbug) — Talking-book cassette media format; formats are out of scope.
+- Total Conversation (suggested: race) — ITU-T telecommunications standard; standards are out of scope.

@@ -500,3 +500,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Safe and Sophie Germain primes -> Sophie Germain primes.
 - Rejected to design/inbox-rejected/integer-sequence.md: 23.
 - Left for you in the Inbox: 38 (32 unsure, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:30 UTC (Sonnet; its 30 unsure to Opus, which answered 30; precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Divisor function σ, integer square root sequence, Catalan's triangle, Centered polyhedral number, Divisor summatory function, Langford pairing, Pillai sequence, Sidon sequence.
+- Folded into an existing answer as an alias (1): Binomial(n,4) -> pentatope numbers.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/integer-sequence.md: 20.
+- Left for you in the Inbox: 9 (3 unsure, 0 proposed aliases, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

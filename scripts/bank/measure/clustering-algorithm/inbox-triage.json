@@ -1,0 +1,86 @@
+{
+ "Conceptual clustering": [
+  {
+   "first_why": "Paradigm covering COBWEB etc., not a single named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Dendrite method (No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Paradigm covering COBWEB and others, not a single algorithm"
+  }
+ ],
+ "Dendrite method": [
+  {
+   "first_why": "Real 1960s clustering method (Dendrite method), obscure; confirm it is a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Dendrite method (No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Caliński–Harabasz 1974 MST-based clustering method, a real named algorithm"
+  }
+ ],
+ "Expectation–maximization algorithm": [
+  {
+   "first_why": "EM is a general estimation algorithm; scope lists GMM fit by EM, not EM itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Dendrite method (No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Widely named as EM clustering; Wikipedia lists it under cluster analysis algorithms"
+  }
+ ],
+ "Fuzzy clustering": [
+  {
+   "first_why": "Category of methods (fuzzy c-means is the algorithm); generic type name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Dendrite method (No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Family of methods; fuzzy c-means is the named algorithm"
+  }
+ ],
+ "Information bottleneck method": [
+  {
+   "first_why": "Information bottleneck is a general method; used for clustering but not clearly a clustering algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Dendrite method (No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Tishby's method used for clustering (agglomerative/sequential IB); listed as clustering algorithm"
+  }
+ ],
+ "Model-based clustering": [
+  {
+   "first_why": "Generic approach name; scope lists Gaussian mixture models as the algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Dendrite method (No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Generic approach; specific algorithms like GMM by EM are answers"
+  }
+ ],
+ "Sequence clustering": [
+  {
+   "first_why": "Broad topic (sequence clustering), not clearly a single named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Dendrite method (No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Task or topic (clustering biological sequences), not a named algorithm"
+  }
+ ]
+}

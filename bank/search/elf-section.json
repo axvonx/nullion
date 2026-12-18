@@ -28,6 +28,7 @@
  ".SUNW_ctf": "Compact C Type Format SUNW_ctf ELF section",
  ".SUNW_ldynsym": "Solaris local dynamic symbol table ELF section",
  ".SUNW_move": "Solaris SUNW_move ELF section move records",
+ "SUNW_ancillary_strtab": "Solaris SUNW_ancillary_strtab ELF section",
  ".gnu.hash": "ELF .gnu.hash GNU symbol hash table section",
  ".note.stapsdt": "SystemTap SDT .note.stapsdt section probes",
  ".stapsdt.base": "SystemTap .stapsdt.base section probe base address",
@@ -101,5 +102,9 @@
  ".SUNW_symtabnsort": "Solaris SUNW_symtabnsort ELF section symbol table sort",
  ".SUNW_symtabsort": "Solaris SUNW_symtabsort ELF section symbol table sort",
  ".SUNW_symtlssort": "Solaris SUNW_symtlssort ELF section symbol TLS sort",
+ "SUNW_heap": "Solaris SUNW_heap ELF section",
+ "SUNW_phname": "Solaris SUNW_phname ELF section",
+ "SUNW_reloc": "Solaris SUNW_reloc ELF section",
+ "SUNW_version": "Solaris SUNW_version ELF section",
  ".tm_clone_table": "GCC transactional memory .tm_clone_table section"
 }

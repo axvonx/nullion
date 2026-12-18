@@ -6,15 +6,16 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - coin change | minimum coin change | coin change problem | change-making problem | making change (auto)
 - longest common subsequence | LCS (auto)
 - knapsack problem | knapsack | 0/1 knapsack | 0-1 knapsack | 0/1 Knapsack Problem (auto)
-- edit distance | minimum edit distance | Levenshtein distance | Levenshtein | Wagner-Fischer algorithm | Weighted edit distance (auto)
+- edit distance | minimum edit distance | Levenshtein distance | Levenshtein | Wagner-Fischer algorithm | Weighted edit distance | Approximate string matching (auto)
 - longest increasing subsequence | LIS (auto)
+- Fibonacci sequence (auto)
 
 ## Works on my machine
 - egg dropping problem | egg dropping puzzle | egg drop problem | egg drop
   note: two eggs, 100 floors, 14 drops. the interview question that taught a generation to break eggs on the job.
 
 ## Null pointer exception
-- subset sum | sum of subset | subset sum dynamic | subset sum problem (auto)
+- subset sum | sum of subset | subset sum dynamic | subset sum problem | Multiple subset sum (auto)
 - sequence alignment | sequence alignment problem (auto)
 - traveling salesman problem | travelling salesman problem | TSP | traveling salesman | TSP bitmask DP | travelling salesperson problem | traveling salesperson problem (auto)
 - maximum subarray problem | Kadane's algorithm | maximum subarray (auto)
@@ -23,7 +24,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Floyd–Warshall | Floyd–Warshall algorithm | Shortest path Floyd-Warshall (auto)
 - Bellman–Ford | Bellman–Ford algorithm | SPFA | Bellman (auto)
 - word break | word break problem (auto)
-- longest palindromic subsequence (auto)
+- longest palindromic subsequence | LPS (auto)
 - optimal binary search tree | optimal BST | OBST (auto)
 - longest common substring | longest common string | longest common substring problem (auto)
 - partition problem | minimum partition | number partitioning (auto)
@@ -33,16 +34,16 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - regex matching | regex match | regular expression matching (auto)
 - bounded knapsack problem | Bounded knapsack (auto)
 - weighted interval scheduling | weighted job scheduling (auto)
-- longest bitonic subsequence (auto)
+- longest bitonic subsequence | LBS (auto)
 - maximum sum increasing subsequence (auto)
 - longest palindromic substring (auto)
 
 ## Memory leak
 - integer partition (auto)
 - Viterbi algorithm | Viterbi (auto)
-- Multiple sequence alignment (auto)
+- Multiple sequence alignment | MSA (auto)
 - Minimum Cost Path (auto)
-- Minimum Number of Jumps to Reach End (auto)
+- Minimum Number of Jumps to Reach End | Jump Game II (auto)
 
 ## Race condition
 - dynamic time warping | DTW (auto)
@@ -51,8 +52,9 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Baum–Welch algorithm (auto)
 - Shortest path in a DAG (auto)
 - Longest Alternating Subsequence (auto)
-- Maximum Size Square Sub-matrix with All 1s (auto)
+- Maximum Size Square Sub-matrix with All 1s | maximal square (auto)
 - RNA secondary structure prediction | RNA structure prediction (auto)
+- Binomial coefficient | n choose k | nCr (auto)
 
 ## Heisenbug
 - optimal polygon triangulation (auto)
@@ -94,9 +96,4 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
   note: Donald Knuth and Michael Plass's 1981 paper 'Breaking Paragraphs into Lines' describes TeX's total-fit algorithm, which uses dynamic programming to choose line breaks for a whole paragraph at once and still sets TeX's paragraphs today.
 
 ## Inbox
-- Binomial coefficient (suggested: race)
-- Approximate string matching (suggested: leak)
-- Fibonacci sequence (suggested: off-by-one)
-- Wrapping (suggested: race)
 - Fibonacci numbers | fib (suggested: npe)
-- Multiple subset sum (suggested: heisenbug)

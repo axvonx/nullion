@@ -34,3 +34,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Larrabee (suggested: race) — Larrabee is an Intel microarchitecture, out of scope; never released as product.
 - Evans & Sutherland ES-1 (suggested: heisenbug) — ES-1 is a supercomputer, not a graphics card.
 - NVIDIA RTX (suggested: npe) — Nvidia RTX is a rendering platform/brand, not a specific card; feature-like.
+
+## 2026-12-18
+
+- PowerVR Rogue (suggested: race) — Rogue is PowerVR's Series6+ microarchitecture; microarchitectures are out of scope

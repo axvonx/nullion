@@ -1,4 +1,18 @@
 {
+ "ACES": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_G22_AP1_SCENE",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_SRGB_AP1_SCENE",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "ACES2065-1": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -27,14 +41,6 @@
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_ACESPROXY",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ARIB STD-B67": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.oetf_ARIBSTDB67",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -79,34 +85,24 @@
    "when": "2026-12-07"
   }
  ],
+ "Adobe RGB (1998)": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_G22_ADOBERGB_SCENE",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_LIN_ADOBERGB_SCENE",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "Apple Log": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.log_decoding_AppleLogProfile",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "BT.1886": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.eotf_BT1886",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "BT.2100 HLG": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.oetf_BT2100_HLG",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "BT.2100 PQ": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.oetf_BT2100_PQ",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -123,14 +119,6 @@
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_BT470_625",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Blackmagic Film Generation 5 OETF": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.oetf_BlackmagicFilmGeneration5",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -217,6 +205,14 @@
    "when": "2026-12-06"
   }
  ],
+ "CIE XYZ": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_LIN_CIEXYZD65_SCENE",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "CIECAM02": [
   {
    "source": "unknown",
@@ -285,14 +281,6 @@
    "when": "2026-12-07"
   }
  ],
- "Coding-independent code points (CICP)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Coding-independent_code_points",
-   "text": "\"Coding-independent code points\"",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "ColorADD": [
   {
    "source": "unknown",
@@ -307,18 +295,16 @@
    "when": "2026-12-06"
   }
  ],
- "Component video": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_color_spaces_and_their_uses",
-   "text": "component video",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "DCI-P3": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_P3_D65",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_LIN_P3D65_SCENE",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -338,18 +324,18 @@
    "when": "2026-12-06"
   }
  ],
- "DICOM GSDF": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.eotf_DICOMGSDF",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "DaVinci Intermediate OETF": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.oetf_DaVinciIntermediate",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Display P3": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_SRGB_P3D65_SCENE",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -389,6 +375,12 @@
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_ERIMM_RGB",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.log_encoding_ERIMMRGB",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -440,58 +432,10 @@
    "when": "2026-12-07"
   }
  ],
- "G18 Rec.709 Scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_G18_REC709_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "G22 ACES AP1 Scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_G22_AP1_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "G22 Adobe RGB Scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_G22_ADOBERGB_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "G22 Rec.709 Scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_G22_REC709_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "GoPro Protune Native": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_PROTUNE_NATIVE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "H.273 / SMPTE ST 428-1": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.eotf_H273_ST428_1",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "H.273 22 Unspecified": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_H273_22_UNSPECIFIED",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -516,14 +460,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "HLG (BT.2100)": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.eotf_BT2100_HLG",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "HSL": [
@@ -577,28 +513,24 @@
    "text": "High dynamic range standard that was jointly developed by the BBC and NHK",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.oetf_ARIBSTDB67",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.oetf_BT2100_HLG",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "IPT Ragoo 2021": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.XYZ_to_IPT_Ragoo2021",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ITU-R BT.2100 HLG": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.eotf_inverse_BT2100_HLG",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ITU-R BT.2100 PQ": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.eotf_inverse_BT2100_PQ",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -658,46 +590,6 @@
    "when": "2026-12-07"
   }
  ],
- "Linear Adobe RGB Scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_LIN_ADOBERGB_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Linear CIE XYZ D65 Scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_LIN_CIEXYZD65_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Linear P3-D65 Scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_LIN_P3D65_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Linear Rec.2020 Scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_LIN_REC2020_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Linear Rec.709 Scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_LIN_REC709_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Log3G10": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
@@ -726,14 +618,6 @@
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.log_decoding_MiLog",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Multiplexed Analogue Components (MAC)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/RGB_color_spaces",
-   "text": "Multiplexed Analogue Components",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -826,14 +710,6 @@
    "when": "2026-12-06"
   }
  ],
- "PQ (BT.2100)": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.eotf_BT2100_PQ",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "PQ (Perceptual Quantizer)": [
   {
    "source": "unknown",
@@ -854,14 +730,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Pivoted Log": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.log_decoding_PivotedLog",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Practical Color Coordinate System": [
@@ -981,10 +849,52 @@
    "when": "2026-12-06"
   }
  ],
+ "Rec. 2020": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_LIN_REC2020_SCENE",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "Rec. 2020 (BT.2020)": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_BT2020",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rec. 2100": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.eotf_inverse_BT2100_HLG",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.eotf_inverse_BT2100_PQ",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rec. 709": [
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_G18_REC709_SCENE",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_G22_REC709_SCENE",
+   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
+   "text": "colour.models.RGB_COLOURSPACE_LIN_REC709_SCENE",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1041,12 +951,10 @@
    "text": "colour.models.eotf_ST2084",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "SMPTE ST 428-1": [
+  },
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.eotf_inverse_H273_ST428_1",
+   "text": "colour.models.oetf_BT2100_PQ",
    "via": "authority-finds.py (color-space.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1196,22 +1104,6 @@
    "when": "2026-12-07"
   }
  ],
- "colour.models.log_decoding_LLog": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.log_decoding_LLog",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "colour.models.log_encoding_ERIMMRGB": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.log_encoding_ERIMMRGB",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "iCAM": [
   {
    "source": "unknown",
@@ -1233,23 +1125,7 @@
    "when": "2026-12-07"
   }
  ],
- "sRGB AP1 scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_SRGB_AP1_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "sRGB P3 D65 scene": [
-  {
-   "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
-   "text": "colour.models.RGB_COLOURSPACE_SRGB_P3D65_SCENE",
-   "via": "authority-finds.py (color-space.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "sRGB Rec.709 scene": [
+ "sRGB": [
   {
    "source": "https://colour.readthedocs.io/en/latest/generated/colour.RGB_COLOURSPACES.html",
    "text": "colour.models.RGB_COLOURSPACE_SRGB_REC709_SCENE",

@@ -738,3 +738,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/map-software.md: 5.
 - Left for you in the Inbox: 42 (42 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:44 UTC (Sonnet; its 29 unsure to Opus, which answered 29; precision check 9/10; flagged (stayed in the Inbox): Spyglass (Navigation/AR app is a general tool app; evidence is only a disambiguation page, and it is not clearly a map/GIS program.))
+
+- Accepted into their suggested tiers as (auto), no source names them (35): VMDS, Navizon, GeoBase, GeoNames, Altair Guide, SITPA-IDEAS, geo.be, Namaa, BGS Groundhog Desktop, Chandigarh Landstack, Conservation Geoportal, DeepMap, Epi Map, Etak, European Atlas of the Seas, Ferret, GenGIS, Geo-Wiki, GeoPlanet, GeoSTAC, GlobeXplorer, ICEBlock, LandView, MarineTraffic, Microsoft Research Maps, Multi-Agency Geographic Information for the Countryside, Nearmap, OneGeology, OpenCelliD, SOTA Mapping Project, Sightsmap, Street Finder, TerraGo, Territorial Environmental Information System of the Colombian Amazon, WeoGeo.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/map-software.md: 6.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

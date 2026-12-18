@@ -89,3 +89,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Esperanto QWERTY (suggested: race) — XKB variant identifier, not a layout name
 - thorn (suggested: heisenbug) — Name of a letter, not a layout
 - underdots (suggested: heisenbug) — Diacritic input variant name, not a layout
+
+## 2026-12-18
+
+- Velotype (suggested: heisenbug) — Chorded keyboard device; Wikipedia categorizes it under computer keyboard models.
+- Latam (suggested: leak) — XKB identifier, excluded; not a layout name as people use it.

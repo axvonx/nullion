@@ -204,3 +204,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/bootloader.md: 1.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:51 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 0/2; flagged (stayed in the Inbox): LinuxBoot (LinuxBoot is a firmware runtime that uses a Linux kernel as the boot payload in place of UEFI DXE; it is firmware, not a loader. It is listed in the Wikipedia comparison, but the scope puts firmware out. Tier would be heisenbug-level if kept.); Ventoy (Ventoy is a tool that creates multi-boot USB drives holding ISO images. That makes it an installer or live-image tool, which the scope excludes. It bundles GRUB2 and similar loaders but is not a loader itself. Tier 'Memory leak' would be plausible for a niche entry, but it does not apply here.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/bootloader.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

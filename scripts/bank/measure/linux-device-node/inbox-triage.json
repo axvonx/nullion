@@ -1,0 +1,11 @@
+{
+ "/dev/X0R": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Listed exactly in kernel devices documentation as a fixed node path; not a numbered instance."
+  }
+ ]
+}

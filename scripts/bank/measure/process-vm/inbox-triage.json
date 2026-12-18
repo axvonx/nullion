@@ -1,0 +1,153 @@
+{
+ "Adobe Flash Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Flash Player ran ActionScript bytecode in AVM; scope names Flash's AVM2/Tamarin, so it fits."
+  }
+ ],
+ "Common Intermediate Language": [
+  {
+   "first_why": "CIL is the bytecode of the CLR, not a VM itself; the CLR is the machine.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "CIL is the bytecode the CLR runs, not a VM."
+  }
+ ],
+ "Common Language Infrastructure": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "CLI is a specification of runtime environments, not a VM itself; CLR is the VM."
+  }
+ ],
+ "DoJa": [
+  {
+   "first_why": "Java platform for i-mode phones with a JVM; it is a profile, not clearly a VM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Java profile/API platform for i-mode phones, not a named VM."
+  }
+ ],
+ "Genetix": [
+  {
+   "first_why": "In Wikipedia's Virtual machines category; unclear whether it executes bytecode.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.)",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Hodson's minimal VM running programs in its own compact instruction set."
+  }
+ ],
+ "IronPython": [
+  {
+   "first_why": "Implementation compiles to CLR IL via DLR; runs on the CLR, not its own bytecode VM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Python implementation compiling to CLR IL; the CLR executes it, no own VM."
+  }
+ ],
+ "IronRuby": [
+  {
+   "first_why": "Implementation on the CLR/DLR; no VM of its own, like IronPython.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Ruby implementation on the CLR/DLR; it has no bytecode VM of its own."
+  }
+ ],
+ "Java Optimized Processor": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "A hardware Java processor, not a software VM; hardware is out of scope."
+  }
+ ],
+ "O-code": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "O-code is an intermediate code, not a named VM; the BCPL VM is the Intcode/Cintcode interpreter."
+  }
+ ],
+ "RiscLua": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "A Lua port to RISC OS; it is the Lua VM and not a separate VM."
+  }
+ ],
+ "SQLite": [
+  {
+   "first_why": "Database with an internal bytecode VM, but not usually called a VM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.)",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "SQLite runs compiled SQL as bytecode in its VDBE virtual machine, per its docs."
+  }
+ ],
+ "SWI-Prolog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "SWI-Prolog executes compiled code on its own WAM-derived virtual machine."
+  }
+ ],
+ "StoffelVM [ 3 ]": [
+  {
+   "first_why": "Name with footnote marker; StoffelVM is an MPC VM, obscure, and the line is malformed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "StoffelVM, an MPC bytecode VM; the footnote marker is not part of the name."
+  }
+ ],
+ "StoffelVM [ 8 ]": [
+  {
+   "first_why": "Same as 5, with a footnote marker; the name is StoffelVM.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "StoffelVM",
+   "outcome": "left: alias of 'StoffelVM', which is no tiered answer",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Same StoffelVM with a different footnote marker."
+  }
+ ]
+}

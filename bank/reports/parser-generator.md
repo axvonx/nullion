@@ -344,3 +344,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/parser-generator.md: 1.
 - Left for you in the Inbox: 20 (19 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:48 UTC (Sonnet; its 15 unsure to Opus, which answered 15; precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): LPeg, Parboiled, CSLY, PyLeri, Lambda PEG, Parser Objects, PyPy rlib, chilon, grammar::peg, peg.rkt, xtc.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/parser-generator.md: 5.
+- Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

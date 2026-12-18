@@ -31,14 +31,6 @@
    "when": "2026-12-07"
   }
  ],
- "Alexaphone": [
-  {
-   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
-   "text": "Alexaphone",
-   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "AliGenie": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
@@ -91,14 +83,6 @@
   {
    "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
    "text": "Apertus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "AutoGPT": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
-   "text": "AutoGPT",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -438,6 +422,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Google Gemini": [
+  {
+   "source": "https://en.wikipedia.org/wiki/LaMDA",
+   "text": "Google large language models family",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
  "Google Now": [
   {
    "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
@@ -577,14 +569,6 @@
    "when": "2026-12-07"
   }
  ],
- "Knowledge Navigator": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
-   "text": "Knowledge Navigator",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Kruti": [
   {
    "source": "https://en.wikipedia.org/wiki/Kruti",
@@ -599,14 +583,6 @@
    "text": "Kuki",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "LaMDA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/LaMDA",
-   "text": "Google large language models family",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Lenny": [
@@ -951,14 +927,6 @@
    "when": "2026-12-07"
   }
  ],
- "Rhasspy": [
-  {
-   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
-   "text": "https://github.com/rhasspy",
-   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "SEPIA": [
   {
    "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
@@ -1025,14 +993,6 @@
    "text": "Tencent Yuanbao",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "The Digital Village": [
-  {
-   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
-   "text": "The Digital Village",
-   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Tmall Genie": [

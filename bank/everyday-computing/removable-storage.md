@@ -51,7 +51,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Mini CD | 8cm CD (auto)
 - Archival Disc | Optical Disc Archive (auto)
 - DVD-RAM (auto)
-- SuperDisk | LS-120 | LS-120/LS-240 (auto)
+- SuperDisk | LS-120 | LS-120/LS-240 | LS-R (auto)
 - CD+G | CD+Graphics | CDG (auto)
 - DVD-Audio | DVD-A (auto)
 - GD-ROM | Giga Disc (auto)
@@ -81,6 +81,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - LV-ROM (auto)
 - RDX (auto)
 - Versatile Multilayer Disc (auto)
+- Shaped compact disc (auto)
 
 ## Heisenbug
 - MD Data (auto)
@@ -135,7 +136,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - SyQuest SyJet | SyJet (auto)
 - Quick Disk (auto)
 - Stacked Volumetric Optical Disc (auto)
-- CD-ROM XA (auto)
+- CD-ROM XA | CD-XA (auto)
 - Nintendo 64DD disk | 64DD (auto)
 - Caleb UHD144 | UHD144 (auto)
 - PDD (auto)
@@ -146,25 +147,18 @@ id: removable-storage · domain: everyday-computing · status: approved
 - High Fidelity Pure Audio (auto)
 - PMCD (auto)
 - SD Blu-ray (auto)
+- Famicom Disk System disk (auto)
+- RL01/RL02 (auto)
+- Thor-CD (auto)
 
 ## Bit Flip
 - DiscoVision
   note: DiscoVision was MCA's brand for the first consumer optical video disc, the format later sold as LaserDisc, and its first North American title was Jaws in December 1978.
 
 ## Inbox
-- Famicom Disk System disk (suggested: heisenbug)
 - MGT (SAM Coupé) (suggested: race)
 - Astron Card (suggested: heisenbug)
-- Gray Audograph (suggested: heisenbug)
 - Holographic Versatile Card (suggested: heisenbug)
 - IVDR (suggested: heisenbug)
-- LS-R (suggested: heisenbug)
-- Laserfilm (suggested: heisenbug)
-- MSD Super Disk (suggested: heisenbug)
 - Music Screeners (suggested: heisenbug)
-- NCR CRAM (suggested: heisenbug)
-- RK05 (suggested: heisenbug)
-- RL01/RL02 (suggested: heisenbug)
-- Shaped compact disc (suggested: race)
-- Thor-CD (suggested: heisenbug)
 - XDCAM (suggested: race)

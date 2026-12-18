@@ -1,12 +1,4 @@
 {
- "AceMedia": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AceMedia",
-   "text": "Content Management Software Package",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Acquia": [
   {
    "source": "unknown",
@@ -210,21 +202,6 @@
    "when": "2026-12-06"
   }
  ],
- "Elium": [
-  {
-   "source": "https://www.wikipedia.org/wiki/Category:Content_management_systems",
-   "text": "Elium",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 163",
-   "text": "Elium",
-   "under": "Wikipedia Category:Content management systems (article titles)",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Episerver": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_content_management_systems",
@@ -322,14 +299,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IBM FileNet Content Manager": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Talk:List_of_content_management_systems",
-   "text": "IBM FileNet Content Management",
-   "via": "authority-finds.py (cms.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "ILCH CMS": [
@@ -497,34 +466,6 @@
    "when": "2026-12-06"
   }
  ],
- "OpenKM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_content_management_systems",
-   "text": "OpenKM",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://handwiki.org/wiki/Software:List_of_content_management_systems",
-   "text": "OpenKM",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 332",
-   "text": "OpenKM",
-   "under": "Wikipedia Category:Content management systems (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 630",
-   "text": "OpenKM",
-   "under": "Wikipedia Category:Free content management systems (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "OpenText TeamSite": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_content_management_systems",
@@ -581,20 +522,6 @@
    "when": "2026-12-06"
   }
  ],
- "Oracle WebCenter Content": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_content_management_systems",
-   "text": "Oracle WebCenter Content",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://handwiki.org/wiki/Software:List_of_content_management_systems",
-   "text": "Oracle WebCenter Content",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Payload": [
   {
    "source": "model memory",
@@ -617,14 +544,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Quark Publishing Platform NextGen": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Quark_Publishing_Platform_NextGen",
-   "text": "Quark Publishing Platform NextGen",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Read the Docs": [

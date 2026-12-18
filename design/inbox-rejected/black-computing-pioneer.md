@@ -27,3 +27,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Paris Adkins-Jackson (suggested: heisenbug) — Epidemiologist, not computing.
 - Patricia Ramsey (suggested: heisenbug) — Physician and medical dean, not computing.
 - Valerie Ashby (suggested: heisenbug) — Polymer chemist, not computing.
+
+## 2026-12-18
+
+- Angela Benton (suggested: race) — Notable as a tech businesswoman and founder, not for technical computing work.
+- Evelyn Nicol (suggested: heisenbug) — Microbiologist and immunologist; no documented computing work.

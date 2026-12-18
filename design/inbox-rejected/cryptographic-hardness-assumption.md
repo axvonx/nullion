@@ -16,3 +16,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - gap (suggested: heisenbug) — Fragment from a parsed table; not a name.
 - integer (suggested: leak) — Fragment of 'integer factorization'; not a name by itself.
 - k-SAT (suggested: race) — Generic NP-complete problem, not a cryptographic assumption.
+
+## 2026-12-18
+
+- One-way functions (suggested: npe) — Scope excludes one-way functions; a general primitive, not a specific named problem.

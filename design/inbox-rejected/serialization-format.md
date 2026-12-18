@@ -1347,3 +1347,208 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MicroDVD (suggested: heisenbug) — Subtitle file format, not data serialization.
 - Molden (suggested: heisenbug) — Quantum chemistry output file format; not general serialization.
 - TenDRA Distribution Format (suggested: heisenbug) — Compiler intermediate representation, not a data serialization format.
+
+## 2026-12-18
+
+- A2L (suggested: heisenbug) — ASAM ECU description file; domain file format, not a general serialization format
+- AutomationML | AML (suggested: heisenbug) — Domain-specific XML vocabulary for engineering data, not its own encoding
+- ATFX (suggested: heisenbug) — Domain-specific ASAM XML vocabulary for measurement data
+- ODX (suggested: heisenbug) — Domain-specific XML vocabulary for vehicle diagnostics
+- Atom | application/atom+xml (suggested: race) — Syndication XML vocabulary, not a serialization format; lookup is chemistry namesake
+- CellML | application/cellml+xml (suggested: heisenbug) — Domain XML markup for biological models
+- CityJSON | application/city+json (suggested: heisenbug) — Domain schema over JSON for city models
+- COSE | application/cose (suggested: race) — Signing and encryption message structure; security formats are out
+- DICOM | application/dicom (suggested: race) — Medical imaging standard and file format, not a general serialization format
+- DICOM JSON | application/dicom+json (suggested: race) — JSON representation of DICOM; domain schema over JSON
+- DICOM XML | application/dicom+xml (suggested: race) — XML representation of DICOM; domain schema over XML
+- EMMA | application/emma+xml (suggested: heisenbug) — Domain XML annotation vocabulary
+- FDF | application/fdf (suggested: race) — PDF form data file format; domain-specific
+- FDT | application/fdt+xml (suggested: heisenbug) — FLUTE protocol XML schema, not a serialization format
+- FHIR JSON | application/fhir+json (suggested: leak) — FHIR resources over JSON; domain schema
+- FHIR XML | application/fhir+xml (suggested: leak) — FHIR resources over XML; domain schema
+- FITS | application/fits (suggested: race) — Astronomy image and data file format, not a general serialization format
+- GML | application/gml+xml (suggested: race) — Geography XML vocabulary; domain schema
+- GRIB | application/grib (suggested: heisenbug) — Meteorological data file format, domain-specific
+- HL7 v2 XML | application/hl7v2+xml (suggested: heisenbug) — HL7 v2 messages over XML; domain schema
+- IGES | application/iges (suggested: heisenbug) — CAD data exchange file format, domain-specific
+- InkML | application/inkml+xml (suggested: heisenbug) — Domain XML vocabulary for digital ink
+- IPFIX | application/ipfix (suggested: heisenbug) — Network flow export protocol, not a serialization format
+- JWT | application/jwt (suggested: race) — Security token format layered on JSON, not a general serialization format
+- MARCXML | application/marcxml+xml (suggested: heisenbug) — Domain vocabulary for MARC records on XML, not a serialization format
+- mbox | application/mbox (suggested: leak) — Email mailbox storage file format, not structured-data serialization
+- METS | application/mets+xml (suggested: heisenbug) — Metadata schema expressed in XML; domain vocabulary, not a format
+- MODS | application/mods+xml (suggested: heisenbug) — Bibliographic metadata schema in XML; domain vocabulary
+- NLSML | application/nlsml+xml (suggested: heisenbug) — Speech-recognition result markup vocabulary on XML
+- OpenPGP | application/pgp-keys (suggested: race) — Encryption and signing message format; cryptographic formats are out
+- PIDF | application/pidf+xml (suggested: heisenbug) — Presence-information vocabulary on XML, not a serialization format
+- PKCS #10 | application/pkcs10 (suggested: heisenbug) — Cryptographic certificate request structure defined in ASN.1; domain schema
+- PKCS #12 | application/pkcs12 (suggested: race) — Cryptographic key and certificate archive format; out of scope
+- PKCS #7 | application/pkcs7-mime (suggested: heisenbug) — Cryptographic message syntax; encryption and signature format, out
+- PKCS #8 | application/pkcs8 (suggested: heisenbug) — Private-key structure defined in ASN.1; cryptographic domain schema
+- X.509 | application/pkix-cert (suggested: race) — Certificate standard using ASN.1/DER, not a serialization format
+- X.509 CRL | application/pkix-crl (suggested: heisenbug) — Revocation list structure in ASN.1; cryptographic domain schema
+- PLS | application/pls+xml (suggested: heisenbug) — Pronunciation lexicon vocabulary on XML
+- SARIF | application/sarif+json (suggested: race) — Static-analysis results vocabulary on JSON, not a serialization format
+- SBML | application/sbml+xml (suggested: heisenbug) — Systems biology model vocabulary on XML
+- SD-JWT | application/sd-jwt (suggested: heisenbug) — Selective-disclosure token format built on JWT
+- SDP | application/sdp (suggested: race) — Session description protocol syntax for media sessions, not serialization
+- SensML | application/sensml+cbor (suggested: heisenbug) — Sensor-measurement vocabulary carried over JSON, CBOR or XML
+- SPDX JSON | application/spdx+json (suggested: leak) — SBOM vocabulary serialized as JSON; domain schema
+- SPDX 3.0 JSON-LD | application/spdx3+json (suggested: race) — SBOM vocabulary serialized as JSON-LD; domain schema
+- STIX | application/stix+json (suggested: race) — Threat-intelligence vocabulary on JSON, not a serialization format
+- SWID CBOR | application/swid+cbor (suggested: heisenbug) — Software ID tag vocabulary encoded in CBOR; domain schema
+- SWID XML | application/swid+xml (suggested: heisenbug) — XML vocabulary for software ID tags, not a serialization format itself
+- TZif | application/tzif (suggested: heisenbug) — Domain-specific timezone database file format, not general serialization
+- HAL | application/vnd.hal+xml (suggested: race) — Hypermedia convention layered on JSON/XML, a vocabulary not a format
+- LAS | application/vnd.las (suggested: race) — Domain-specific lidar point-cloud file format, not serialization format
+- LAZ | application/vnd.laszip (suggested: heisenbug) — Compressed lidar file format; domain file and compression format
+- MCAP | application/vnd.mcap (suggested: race) — Log container for already-serialized messages, not a serialization format
+- MDL Molfile | application/vnd.mdl (suggested: heisenbug) — Chemical structure file format, domain-specific not serialization
+- MIF | application/vnd.mif (suggested: heisenbug) — FrameMaker document interchange file format, domain-specific
+- PMTiles | application/vnd.pmtiles (suggested: heisenbug) — Map tile archive container, not a serialization format
+- Shapefile | application/vnd.shp (suggested: race) — GIS vector file format, domain-specific not serialization
+- XLIFF | application/xliff+xml (suggested: race) — XML vocabulary for localization, an application of XML
+- YIN | application/yin+xml (suggested: heisenbug) — XML syntax of YANG schema language; schema language is out
+- CityJSON Text Sequences | city+json-seq (suggested: heisenbug) — Domain-specific JSON sequence of CityJSON features, a vocabulary
+- CloudEvents JSON | cloudevents+json (suggested: race) — Event vocabulary encoded in JSON, not a format of its own
+- CloudEvents batch JSON | cloudevents-batch+json (suggested: heisenbug) — Batch variant of CloudEvents JSON vocabulary, not a format
+- CLUE XML | clue+xml (suggested: heisenbug) — XML data model for telepresence, domain vocabulary
+- CLUE info XML | clue_info+xml (suggested: heisenbug) — XML info vocabulary for CLUE, domain vocabulary
+- CoAP group JSON | coap-group+json (suggested: heisenbug) — JSON configuration vocabulary for CoAP groups
+- COSE Key (suggested: heisenbug) — Key structure defined in CBOR, a data structure not a format
+- COSE Key Set (suggested: heisenbug) — Key set structure in CBOR, a data structure not a format
+- CSTA (XML) | csta+xml (suggested: heisenbug) — Telephony protocol XML vocabulary, not a serialization format
+- CBOR Web Token (CWT) | cwt (suggested: heisenbug) — Token type built on CBOR, not a serialization format itself
+- E57 (suggested: heisenbug) — ASTM 3D imaging file format, domain-specific
+- GFF3 (suggested: race) — Domain-specific genomics file format, not a general serialization format
+- glTF JSON | gltf+json (suggested: heisenbug) — 3D asset format built on JSON, an application vocabulary
+- GLB | gltf-binary (suggested: heisenbug) — Binary container for glTF 3D assets, domain file format
+- HL7 v2 (suggested: race) — Healthcare messaging standard, not a general serialization format
+- JSON Resource Descriptor | jrd+json (suggested: heisenbug) — Application document vocabulary on JSON, not its own encoding
+- JSCalendar | jscalendar+json (suggested: heisenbug) — Calendar data model expressed in JSON, application vocabulary
+- JSContact | jscontact+json (suggested: heisenbug) — Contact data model expressed in JSON, application vocabulary
+- JSON Web Key (JWK) | jwk+json (suggested: race) — Key representation vocabulary on JSON, not a serialization format
+- CoRE Link Format | link-format (suggested: heisenbug) — Web-link description format for CoAP, application-specific
+- Linkset (suggested: heisenbug) — Link-set document vocabulary, application-specific
+- BinHex | mac-binhex40 (suggested: race) — Binary-to-text encoding and archive format, not structured data
+- OBJ | model/obj (suggested: npe) — 3D geometry file format, domain-specific
+- COLLADA | model/vnd.collada+xml (suggested: race) — XML-based 3D asset vocabulary, domain-specific file format
+- MoML | model/vnd.moml+xml (suggested: heisenbug) — XML modeling vocabulary for Ptolemy, application-specific
+- OpenGEX | model/vnd.opengex (suggested: heisenbug) — 3D scene exchange file format, domain-specific
+- USDA | model/vnd.usda (suggested: race) — USDA here is a 3D scene ASCII file variant, not a serialization format name.
+- multipart/appledouble (suggested: heisenbug) — MIME multipart type for AppleDouble; a media type, not a named format.
+- CDISC ODM | odm+xml (suggested: heisenbug) — XML vocabulary for clinical data, application-specific
+- OPC UA NodeSet | opc-nodeset+xml (suggested: heisenbug) — XML information-model vocabulary, application-specific
+- PROV-XML | provenance+xml (suggested: heisenbug) — XML vocabulary for provenance data, application-specific
+- PROV-N | provenance-notation (suggested: heisenbug) — Notation for the PROV model, domain-specific vocabulary
+- SARIF (JSON) | sarif+json (suggested: leak) — Static-analysis results vocabulary on JSON, application-specific
+- SCIP (suggested: race) — Code-index schema on Protocol Buffers, application-specific
+- SenML-ETCH+CBOR (suggested: heisenbug) — SenML FETCH/PATCH variant, application media type
+- SenML-ETCH+JSON (suggested: heisenbug) — SenML FETCH/PATCH variant, application media type
+- SensML+CBOR (suggested: heisenbug) — Sensor streaming vocabulary on CBOR, application-specific
+- WAP Service Indication | text/vnd.wap.si (suggested: heisenbug) — WAP push message vocabulary, application-specific
+- WAP Service Loading | text/vnd.wap.sl (suggested: heisenbug) — WAP push message type built on XML, not a serialization format
+- BioPAX (RDF/XML) | vnd.biopax.rdf+xml (suggested: heisenbug) — Domain pathway vocabulary expressed in RDF/XML, not its own encoding
+- ChemDraw XML (CDXML) | vnd.chemdraw+xml (suggested: heisenbug) — Chemical drawing document format built on XML
+- CycloneDX JSON | vnd.cyclonedx+json (suggested: race) — SBOM vocabulary expressed in JSON, not a serialization format
+- CycloneDX XML | vnd.cyclonedx+xml (suggested: race) — SBOM vocabulary expressed in XML, not a serialization format
+- Data Package JSON | vnd.datapackage+json (suggested: heisenbug) — Dataset metadata descriptor in JSON; an application of JSON
+- Frictionless Data Resource JSON | vnd.dataresource+json (suggested: heisenbug) — Dataset metadata descriptor in JSON; an application of JSON
+- EPrints XML | vnd.eprints.data+xml (suggested: heisenbug) — Application-specific XML export schema
+- MHEG-5 | vnd.etsi.mheg5 (suggested: heisenbug) — Multimedia presentation standard, not a data serialization format
+- Trusted Service List (XML) | vnd.etsi.tsl+xml (suggested: heisenbug) — Domain document type, XML instance; not a serialization format itself
+- Trusted Service List (DER) | vnd.etsi.tsl.der (suggested: heisenbug) — Domain document type encoded in DER; not a format itself
+- StationXML | vnd.fdsn.stationxml+xml (suggested: heisenbug) — Seismic metadata XML schema; domain vocabulary, not a serialization format
+- SFD | vnd.font-fontforge-sfd (suggested: heisenbug) — FontForge font file format, not a serialization format
+- KMZ | vnd.google-earth.kmz (suggested: race) — Zipped KML container; compression wrapper
+- HAL+XML | vnd.hal+xml (suggested: heisenbug) — Hypermedia linking convention over XML, not an encoding
+- QBO | vnd.intu.qbo (suggested: race) — Quicken financial file type, per-application format
+- QFX | vnd.intu.qfx (suggested: race) — Quicken financial file type, per-application format
+- IPNS Record | vnd.ipfs.ipns-record (suggested: heisenbug) — Protobuf-encoded record type, not a standalone serialization format
+- ISO 11783-10 Task Data | vnd.iso11783-10+zip (suggested: heisenbug) — Zip-packaged agricultural task data; domain file type
+- LAS JSON | vnd.las.las+json (suggested: heisenbug) — Well-log data vocabulary in JSON; domain application of JSON
+- LAS XML | vnd.las.las+xml (suggested: heisenbug) — Well-log data vocabulary in XML; domain application of XML
+- OpenPrintTag | vnd.openprinttag (suggested: heisenbug) — Domain-specific filament tag data; not a general serialization format
+- SyncML | vnd.syncml+xml (suggested: race) — Data synchronization protocol, not a serialization format
+- WMLC | vnd.wap.wmlc (suggested: heisenbug) — Compiled WML document; markup content type, not a general format
+- YANG data in CBOR | yang-data+cbor (suggested: heisenbug) — Encoding of YANG data using existing CBOR; not a separate format
+- YANG data in JSON | yang-data+json (suggested: heisenbug) — Encoding of YANG data using existing JSON; not a separate format
+- YANG data in XML | yang-data+xml (suggested: heisenbug) — Encoding of YANG data using existing XML; not a separate format
+- CDFX | CDFX+XML (suggested: race) — Calibration data exchange schema built on XML
+- text/directory | RFC 2425 (suggested: heisenbug) — MIME type name for the directory profile, not a player-facing format name
+- Atom Syndication Format | RFC 4287 (suggested: leak) — Web syndication document format, not a serialization format
+- JSON Web Signature | RFC 7515 (suggested: leak) — Signature container standard; security format, like the out-of-scope encryption formats
+- JSON Web Key | RFC 7517 (suggested: race) — Crypto key representation in JSON; application of JSON
+- ASAM ATF | application/ATF (suggested: heisenbug) — Domain-specific measurement data transport format
+- ASAM ATFX | application/ATFX (suggested: heisenbug) — Domain-specific XML measurement data format
+- ASAM CDFX | application/CDFX+XML (suggested: heisenbug) — Calibration data XML schema; duplicate of CDFX
+- application/LXF (suggested: heisenbug) — Bare media type name; no format identified behind it
+- ASAM MDF 4 | application/MF4 (suggested: race) — Domain measurement file format, not a general serialization format
+- application/ODA (suggested: leak) — Office document architecture; document format, and a media type name
+- ActivityStreams 2.0 (JSON) | application/activity+json (suggested: race) — JSON vocabulary for social activities, not its own encoding
+- Andrew Inset | application/andrew-inset (suggested: heisenbug) — Andrew toolkit compound document format, not data serialization
+- TimeStampedData | application/timestamped-data (suggested: heisenbug) — CMS content type built on ASN.1, not a standalone format
+- USP Msg (TR-369) | application/vnd.bbf.usp.msg (suggested: race) — Protocol message type encoded in protobuf, not a format
+- USP Msg JSON (TR-369) | application/vnd.bbf.usp.msg+json (suggested: race) — Protocol message in JSON; an application of JSON
+- Base64 | https://doi.org/10.17487/RFC4648 (suggested: npe) — Binary-to-text encoding, not structured data serialization
+- Blink IDB value wrapper | vnd.blink-idb-value-wrapper (suggested: heisenbug) — Chrome-internal IndexedDB wrapper, not a named format
+- vnd.publishare-delta-tree (suggested: heisenbug) — Obscure media type token, no identifiable format
+- Argument Interchange Format (suggested: heisenbug) — Argument ontology or vocabulary, not an encoding
+- BMS | Be-Music Source (suggested: heisenbug) — Rhythm-game chart file format, not data serialization
+- BioPAX (suggested: heisenbug) — OWL pathway ontology, a vocabulary rather than an encoding
+- BXF | Broadcast Exchange Format (suggested: heisenbug) — Industry XML schema, not its own encoding
+- CAEX (suggested: heisenbug) — Industry XML schema for plant engineering
+- CCP4 (suggested: heisenbug) — Crystallography map file format, domain-specific
+- CDXML (suggested: heisenbug) — Chemistry drawing XML vocabulary
+- CDX | CDX Format (suggested: heisenbug) — Chemical drawing file format, domain-specific
+- CGNS (suggested: heisenbug) — CFD data standard built on HDF5, domain file format
+- CLIMAT (suggested: heisenbug) — Meteorological report code, not data serialization
+- CRAM (suggested: race) — Genomics alignment file format, domain-specific
+- Channel Definition Format (CDF) | Channel Definition Format (suggested: heisenbug) — XML push-channel vocabulary, not its own encoding
+- FictionBook (suggested: heisenbug) — E-book document format, not a structured-data serialization format
+- General Exchange Format (suggested: heisenbug) — SMPTE media container for video exchange, not data serialization
+- Industry Foundation Classes (suggested: leak) — Building information data model, not a general serialization format
+- Ink Serialized Format (suggested: heisenbug) — Application file format for stylus ink, not general serialization
+- Intrusion Detection Message Exchange Format (IDMEF) | Intrusion Detection Message Exchange Format (suggested: heisenbug) — XML vocabulary for intrusion alerts, not its own encoding
+- Intuit Interchange Format (IIF) | Intuit Interchange Format (suggested: heisenbug) — QuickBooks-specific import file format, application format
+- Job Definition Format (JDF) | Job Definition Format (suggested: heisenbug) — XML vocabulary for print jobs, not a serialization format
+- KMEHR (suggested: heisenbug) — Belgian health record XML standard, a schema not encoding
+- LIDO (suggested: heisenbug) — XML schema for museum objects; schemas are out
+- Legal Electronic Data Exchange Standard (LEDES) | Legal Electronic Data Exchange Standard (suggested: heisenbug) — Legal billing data standard, domain record format
+- M3U (suggested: race) — Playlist file format, not a data serialization format
+- METAR (suggested: heisenbug) — Aviation weather report code, not data serialization
+- MPP (suggested: heisenbug) — Microsoft Project application file format
+- MT940 (suggested: heisenbug) — SWIFT bank statement message type, domain message format
+- MacBinary (suggested: heisenbug) — Mac file archive/transfer container, not structured-data serialization
+- Management Information Format (MIF) | Management Information Format (suggested: heisenbug) — Component description file format for management, application-specific
+- MAB | Maschinelles Austauschformat für Bibliotheken (suggested: heisenbug) — Library cataloguing record format, domain-specific
+- Meta Content Framework (suggested: heisenbug) — Knowledge representation metadata language, not a serialization format
+- Metro 2 | Metro 2 format (suggested: heisenbug) — Credit reporting record layout, domain-specific file format
+- Object Description Language (suggested: race) — Microsoft interface description language without its own encoding
+- OpenDocument (suggested: leak) — Office document file format, not data serialization
+- OpenLR (suggested: heisenbug) — Domain location-referencing standard, not general serialization
+- OpenOffice.org XML (suggested: race) — Office document file format, not data serialization
+- OPDS | Open Publication Distribution System (suggested: heisenbug) — Atom-based catalog syndication vocabulary, not its own encoding
+- PDB (suggested: race) — Palm OS application database container, ambiguous name
+- PFA | Portable Format for Analytics (suggested: heisenbug) — JSON-based analytics model language, not a serialization format
+- RSS (suggested: npe) — RSS is a feed family, an XML application rather than a general serialization format.
+- Really Simple Discovery (suggested: heisenbug) — Service discovery convention built on XML; not a general serialization format.
+- SFZ (suggested: heisenbug) — Instrument definition file for synthesizers; not general structured-data serialization.
+- SPKAC (suggested: heisenbug) — Certificate signing request data format; narrow, not a serialization format.
+- Sitemaps (suggested: race) — Sitemaps is a URL listing protocol using XML; not a general format.
+- UNIDOC (suggested: heisenbug) — XML vocabulary for business transactions, not a general serialization format
+- Unified Font Object (UFO) | Unified Font Object (suggested: race) — UFO is a font source format; not general serialization.
+- Universal Business Language (UBL) | Universal Business Language (suggested: leak) — XML business-document vocabulary, not a serialization format itself
+- Universal File Format (suggested: heisenbug) — Domain-specific CAE file format, not a data serialization format
+- Universal Subtitle Format (USF) | Universal Subtitle Format (suggested: race) — Subtitle file format, domain-specific, not serialization format
+- Value Change Dump (VCD) | Value change dump (suggested: race) — EDA simulation dump file format, domain-specific
+- Variable Message Format (VMF) | Variable Message Format (suggested: race) — Military message standard, domain-specific, not general serialization format
+- Variant Call Format (VCF) | Variant Call Format (suggested: race) — Genomics file format, domain-specific, not serialization format
+- Video Ad Serving Template (VAST) | Video Ad Serving Template (suggested: race) — XML ad-metadata vocabulary, not a serialization format
+- WXXM (suggested: heisenbug) — Weather XML data model; lookup is a radio station namesake
+- Well-known text (WKT) for coordinate reference systems | Well-known text representation of coordinate reference systems (suggested: race) — Domain-specific CRS text notation, not general serialization format
+- XBRL (suggested: race) — XML reporting vocabulary/taxonomy standard, not a serialization format
+- XML/EDIFACT (suggested: heisenbug) — XML vocabulary for EDIFACT messages, domain-specific
+- XML Metadata Interchange (XMI) | XML Metadata Interchange (suggested: race) — XML vocabulary for UML model interchange, domain-specific
+- XPDL (suggested: race) — Workflow process definition language, not serialization format
+- XRDS (suggested: heisenbug) — XML resource discovery document vocabulary, domain-specific

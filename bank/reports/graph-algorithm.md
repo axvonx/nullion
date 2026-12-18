@@ -101,3 +101,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Eulerian circuit -> Hierholzer's algorithm, Topological generations -> Kahn's algorithm.
 - Rejected to design/inbox-rejected/graph-algorithm.md: 29.
 - Left for you in the Inbox: 76 (70 unsure, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:30 UTC (Sonnet; its 61 unsure to Opus, which answered 60; precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): DAG shortest paths, PANTHER, Capacity Scaling Minimum Cost Flow, Flood fill, Auction algorithm, Collaborative diffusion, Hoshen–Kopelman algorithm, Kleene's algorithm, Label propagation algorithm.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/graph-algorithm.md: 52.
+- Left for you in the Inbox: 15 (9 unsure, 0 proposed aliases, 6 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

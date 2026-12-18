@@ -1,0 +1,34 @@
+{
+ "Diffie–Hellman assumption": [
+  {
+   "of": "Diffie-Hellman problem",
+   "outcome": "aliased to Diffie-Hellman problem",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Same assumption under another name; CDH/DDH are the separate variants."
+  }
+ ],
+ "Knapsack problem": [
+  {
+   "first_why": "Generic knapsack problem; scope names subset sum and Merkle–Hellman knapsack, not this exact name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "subset sum",
+   "outcome": "left: alias of 'subset sum', which is no tiered answer",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "In cryptography, knapsack problem means the subset-sum problem behind knapsack cryptosystems."
+  }
+ ],
+ "One-way functions": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Scope excludes one-way functions; a general primitive, not a specific named problem."
+  }
+ ]
+}

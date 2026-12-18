@@ -25,3 +25,26 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Raw Video | AV_CODEC_ID_RAWVIDEO (suggested: race) — Uncompressed video, not a named compression codec
 - B-MAC (suggested: heisenbug) — Analog satellite TV transmission system, not a compression codec.
 - TDVision (suggested: heisenbug) — A company, not a codec.
+
+## 2026-12-18
+
+- ANSI/SCTE 24-22 2013 (suggested: heisenbug) — Standard document number, not a typeable codec name
+- AVS1-P10 (suggested: heisenbug) — AVS1 part 10 is mobile speech/audio coding, not video
+- AVS2-P3 (suggested: heisenbug) — AVS2 part 3 is audio coding
+- BRender PIX | AV_CODEC_ID_BRENDER_PIX (suggested: heisenbug) — BRender PIX is a still image format, not video compression
+- CD+G | AV_CODEC_ID_CDGRAPHICS (suggested: race) — CD+G is a karaoke subcode graphics format, not video compression
+- CRI | AV_CODEC_ID_CRI (suggested: heisenbug) — Cintel RAW is a scanner still-image format
+- DPX | AV_CODEC_ID_DPX (suggested: leak) — DPX is a still frame format, mostly uncompressed
+- AV_CODEC_ID_FRWU (suggested: heisenbug) — Forward Uncompressed does no compression
+- LJPEG | AV_CODEC_ID_LJPEG (suggested: leak) — Lossless JPEG is a still-image codec
+- QOI | AV_CODEC_ID_QOI (suggested: heisenbug) — Still image format, not used as a video codec
+- SMV | AV_CODEC_ID_SMV (suggested: heisenbug) — AV_CODEC_ID_SMV is Selectable Mode Vocoder, an audio codec
+- Targa Y216 | AV_CODEC_ID_TARGA_Y216 (suggested: heisenbug) — Uncompressed Pinnacle TARGA YUV format, not compression
+- v210 | AV_CODEC_ID_V210 (suggested: race) — Uncompressed 10-bit 4:2:2 YUV format, not compression
+- v210x | AV_CODEC_ID_V210X (suggested: heisenbug) — Uncompressed 10-bit YUV variant, not compression
+- v308 | AV_CODEC_ID_V308 (suggested: heisenbug) — Uncompressed packed 4:4:4 YUV format
+- v408 | AV_CODEC_ID_V408 (suggested: heisenbug) — Uncompressed packed 4:4:4:4 YUVA format
+- v410 | AV_CODEC_ID_V410 (suggested: heisenbug) — Uncompressed packed 10-bit 4:4:4 format
+- YUV4 | AV_CODEC_ID_YUV4 (suggested: heisenbug) — Uncompressed YUV 4:2:0 format, not compression
+- Sunplus JPEG Codecs (suggested: heisenbug) — Family description, not a single named codec
+- 2D-plus-depth (suggested: heisenbug) — 2D-plus-depth is a stereoscopic 3D representation format, not a compression codec.

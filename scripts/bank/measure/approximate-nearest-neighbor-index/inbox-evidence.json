@@ -7,14 +7,6 @@
    "when": "2026-12-06"
   }
  ],
- "Cluster with Auctions for Vector Search": [
-  {
-   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
-   "text": "Cluster with Auctions for Vector Search",
-   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Dolphinn": [
   {
    "source": "https://github.com/erikbern/ann-benchmarks",
@@ -61,22 +53,6 @@
    "when": "2026-12-06"
   }
  ],
- "Faiss + Intel SVS": [
-  {
-   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
-   "text": "CPU Faiss + Intel SVS",
-   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Faiss with NVIDIA cuVS": [
-  {
-   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
-   "text": "GPU Faiss + NVIDIA cuVS",
-   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "GNAT": [
   {
    "source": "model memory",
@@ -119,6 +95,11 @@
    "text": "IVFADC+R",
    "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "IVF-SQ": [
@@ -134,13 +115,6 @@
    "text": "IVFADC",
    "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "IVFPQR": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Intel SVS": [
@@ -259,25 +233,10 @@
    "when": "2026-12-06"
   }
  ],
- "PDX": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "PilotANN": [
   {
    "source": "https://github.com/dangkhoasdc/awesome-vector-database",
    "text": "PilotANN",
-   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Practical near neighbor search via group testing": [
-  {
-   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
-   "text": "Practical near neighbor search via group testing",
    "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -320,28 +279,12 @@
    "when": "2026-12-06"
   }
  ],
- "Residual Quantization with Implicit Neural Codebooks": [
-  {
-   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
-   "text": "Residual Quantization with Implicit Neural Codebooks",
-   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "SW-graph": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Scalable Nearest Neighbor Search with Compact Codes": [
-  {
-   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
-   "text": "Scalable Nearest Neighbor Search with Compact Codes",
-   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Scalar Quantizer": [

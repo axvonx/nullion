@@ -1,0 +1,1193 @@
+{
+ "106C Colour Video Sport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "First-generation dedicated console model."
+  }
+ ],
+ "3D Gamate": [
+  {
+   "first_why": "Possibly a Gamate variant; unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Cannot tell if separate console or Gamate variant"
+  }
+ ],
+ "406-6 Color TV Sports Video Game": [
+  {
+   "first_why": "Model-numbered first-generation console; unclear if distinct.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-gen dedicated console model"
+  }
+ ],
+ "41N": [
+  {
+   "first_why": "Obscure first-gen model code; cannot confirm a distinct console name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "4200n": [
+  {
+   "first_why": "Bare model number; likely a dedicated console but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation console under its model number."
+  }
+ ],
+ "4A Video Game": [
+  {
+   "first_why": "Possible first-gen dedicated console; name unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-gen dedicated console"
+  }
+ ],
+ "4A-8": [
+  {
+   "first_why": "Model code from first-gen list; unclear if typeable name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "6IN": [
+  {
+   "first_why": "Bare model code; unverified as a console name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "7N TV game": [
+  {
+   "first_why": "Obscure first-gen unit; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-gen dedicated console"
+  }
+ ],
+ "ApeXtreme": [
+  {
+   "first_why": "Cancelled console; scope covers consoles released for play.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Cancelled vaporware console, never released for play"
+  }
+ ],
+ "Apple Bandai Pippin": [
+  {
+   "of": "Pippin",
+   "outcome": "left: alias of 'Pippin', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Full maker-branded name of the Pippin."
+  }
+ ],
+ "Atari 2600+": [
+  {
+   "first_why": "2023 re-release of the Atari 2600; unclear whether it counts separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Atari 2600",
+   "outcome": "aliased to Atari 2600",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "2023 hardware re-release and clone of the Atari 2600"
+  }
+ ],
+ "Audiosonic": [
+  {
+   "first_why": "Brand-like name; may be a console or a maker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Electronics brand that made Pong clones, not one console"
+  }
+ ],
+ "BN/CL-1010": [
+  {
+   "first_why": "Model code; unclear if a console name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "BTVG-JM888": [
+  {
+   "first_why": "Model code of a Pong clone; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed Pong-clone console"
+  }
+ ],
+ "C-2600 Colour": [
+  {
+   "first_why": "Pong-clone model; may be variant of another console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-gen colour Pong-clone console"
+  }
+ ],
+ "C-4010": [
+  {
+   "first_why": "Bare model number; may be a variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "C-4016": [
+  {
+   "first_why": "Bare model number; may be a variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "C4002": [
+  {
+   "first_why": "Bare model number; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "C4003": [
+  {
+   "first_why": "Bare model number; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "CT510": [
+  {
+   "first_why": "Listed in console categories, but I can't confirm what CT510 is.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Lenovo eBox, a Chinese motion-control home console from 2012"
+  }
+ ],
+ "CTX-2000 programmable video computer": [
+  {
+   "first_why": "Real-looking early programmable console, but long descriptive name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed early programmable home console"
+  }
+ ],
+ "CX-303": [
+  {
+   "first_why": "Model code; possibly Atari-related, unclear distinct console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "CX-336 Game Cassette System": [
+  {
+   "first_why": "Possibly a cassette-based dedicated system; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-gen cartridge-based console"
+  }
+ ],
+ "CX.302": [
+  {
+   "first_why": "Model code; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "CX.340": [
+  {
+   "first_why": "Model code; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Maker model name of a listed first-gen console"
+  }
+ ],
+ "Colour Cartridge": [
+  {
+   "first_why": "Generic name; may be variant of another console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-gen cartridge console"
+  }
+ ],
+ "Colour Cartridge SD050": [
+  {
+   "first_why": "Model variant; may alias another entry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "May be the same unit as Colour Cartridge or a distinct model"
+  }
+ ],
+ "Colour Programmable SD070": [
+  {
+   "first_why": "Model variant; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation dedicated console under its model name."
+  }
+ ],
+ "Colour Video Sport": [
+  {
+   "first_why": "Generic product name; could be a real dedicated console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation dedicated console."
+  }
+ ],
+ "Colour Video Sport 106C": [
+  {
+   "first_why": "Variant of Colour Video Sport probably.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Colour Video Sport",
+   "outcome": "left: alias of 'Colour Video Sport', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Model-number variant of Colour Video Sport."
+  }
+ ],
+ "Colourscore II": [
+  {
+   "first_why": "Possibly a real dedicated console; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Videomaster Colourscore II, a real first-generation dedicated console."
+  }
+ ],
+ "Computerized Ping Pong kit": [
+  {
+   "first_why": "Reads like a description rather than a name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation kit console under its product name."
+  }
+ ],
+ "Control-Vision": [
+  {
+   "first_why": "Hasbro's VHS-based console project, probably never released.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Vaporware; Hasbro never released it, and the scope requires released consoles"
+  }
+ ],
+ "Convoy 7600": [
+  {
+   "first_why": "Likely related to Gamatic 7600; may be regional name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation console, a distinct branded product."
+  }
+ ],
+ "D-5614": [
+  {
+   "first_why": "Bare model code; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation console under its maker's model name."
+  }
+ ],
+ "Elektor TV Games Computer": [
+  {
+   "first_why": "Hobbyist programmable computer; borderline console or PC.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Wikipedia categorises it as a first-generation video game console"
+  }
+ ],
+ "FS-404": [
+  {
+   "first_why": "Bare model code; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation console under its maker's model name."
+  }
+ ],
+ "Gamatic 7600": [
+  {
+   "first_why": "Possibly same console as Convoy 7600; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation dedicated console."
+  }
+ ],
+ "Game Brain": [
+  {
+   "first_why": "Atari Game Brain appears real; short form's standing unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Atari Game Brain console; player-typeable short form."
+  }
+ ],
+ "GamePop": [
+  {
+   "first_why": "BlueStacks Android microconsole; borderline against phones/tablets exclusion.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "BlueStacks Android microconsole, a TV console, not a phone or tablet."
+  }
+ ],
+ "Giochi TV ART.0400/0412": [
+  {
+   "first_why": "Italian product code; unclear as typeable name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed Italian first-generation console under its model name."
+  }
+ ],
+ "HK 1350": [
+  {
+   "first_why": "Bare model number; likely a dedicated console but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Model name of a first-generation dedicated console listed on Wikipedia's list"
+  }
+ ],
+ "Hide Away Colour TV game": [
+  {
+   "first_why": "Likely variant of Hide-Away TV Game.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Hide-Away TV Game",
+   "outcome": "left: alias of 'Hide-Away TV Game', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Colour variant of Hide-Away TV Game."
+  }
+ ],
+ "Hide-Away TV Game": [
+  {
+   "first_why": "Possible real dedicated console; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation dedicated console."
+  }
+ ],
+ "Hockey Pong": [
+  {
+   "first_why": "Generic title-like name; could be a console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation dedicated console."
+  }
+ ],
+ "JV 1002": [
+  {
+   "first_why": "Bare model number; likely a dedicated console but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Model name of a first-generation dedicated console listed on Wikipedia's list"
+  }
+ ],
+ "Mega Drive/Genesis Mini": [
+  {
+   "first_why": "Mini retro re-release; unclear if it counts separately from Mega Drive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Official Sega dedicated mini console, a separate product from the Mega Drive"
+  }
+ ],
+ "Mera-Elzab": [
+  {
+   "first_why": "Polish maker name possibly; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Polish manufacturer name, not a console."
+  }
+ ],
+ "Most Exciting Home Video Game": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "First-generation dedicated home console listed on Wikipedia."
+  }
+ ],
+ "Nintendo Television": [
+  {
+   "first_why": "Unclear whether a console or a TV set.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Could be a TV set with a built-in console; identity unclear."
+  }
+ ],
+ "Nuon": [
+  {
+   "first_why": "Nuon is a DVD/chip platform; player hardware status unclear.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Chip platform built into DVD players, not a console itself"
+  }
+ ],
+ "Nvidia Shield": [
+  {
+   "first_why": "Android device line; handheld or TV box, borderline for scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Original 2013 name of the Shield Portable Android handheld"
+  }
+ ],
+ "Nvidia Shield TV": [
+  {
+   "first_why": "Android TV streaming box; borderline console.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Android microconsole, in Wikipedia's eighth-generation console category"
+  }
+ ],
+ "OC 5000": [
+  {
+   "first_why": "Model number only; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Model name of a first-generation dedicated console listed on Wikipedia's list"
+  }
+ ],
+ "OC 6000": [
+  {
+   "first_why": "Model number only; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Model name of a first-generation dedicated console listed on Wikipedia's list"
+  }
+ ],
+ "OC 7000 Bataille de Tanks": [
+  {
+   "first_why": "Real-looking French dedicated console; long name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed French first-generation dedicated console."
+  }
+ ],
+ "OnLive": [
+  {
+   "first_why": "Cloud gaming service; its microconsole is borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Cloud gaming service and company; its hardware is the OnLive Game System"
+  }
+ ],
+ "OnLive Game System": [
+  {
+   "first_why": "Microconsole for a streaming service; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "OnLive's microconsole hardware for the TV"
+  }
+ ],
+ "P/ECE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Aquaplus handheld on the handheld console list."
+  }
+ ],
+ "Pandora": [
+  {
+   "first_why": "Linux handheld, close to a PC-based handheld, which is out of scope.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "OpenPandora ARM Linux handheld game console, in the handheld console list"
+  }
+ ],
+ "Plug It In & Play TV Games": [
+  {
+   "first_why": "Product line of plug-in units, not one console.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Generic product type of many plug-in units, not one console"
+  }
+ ],
+ "Plug-&-Play TV Games": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "A series of generic plug-and-play devices, not one console."
+  }
+ ],
+ "Pong & Tank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "First-generation dedicated console."
+  }
+ ],
+ "Pong Doubles": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "First-generation dedicated console."
+  }
+ ],
+ "RCA Nuon": [
+  {
+   "first_why": "Dubious: Nuon was not an RCA first-generation console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "RCA DVD players with Nuon chips, not a console"
+  }
+ ],
+ "SD 90": [
+  {
+   "first_why": "Bare model number; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Model name of a first-generation dedicated console listed on Wikipedia's list"
+  }
+ ],
+ "Select-A-Game Machine": [
+  {
+   "first_why": "Possibly real dedicated console; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Entex Select-A-Game Machine, a real tabletop console."
+  }
+ ],
+ "Super Famicom Naizou TV SF1": [
+  {
+   "first_why": "Sharp TV with built-in SNES; hardware variant of Super Famicom.",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Super Famicom",
+   "outcome": "aliased to Super Nintendo Entertainment System",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Sharp TV with a built-in Super Famicom, a hardware variant"
+  }
+ ],
+ "TELE-SET GTV 881": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Real first-generation dedicated console, listed by Wikipedia."
+  }
+ ],
+ "TV Game EP460": [
+  {
+   "first_why": "Model code; listed as EP 460, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation console under its model name."
+  }
+ ],
+ "TV Master Mark II": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "First-generation dedicated console model."
+  }
+ ],
+ "TV Master Mk 8": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "First-generation dedicated console model."
+  }
+ ],
+ "TV Master Mk IV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "First-generation dedicated console model."
+  }
+ ],
+ "TV Scoreboard 60-3052": [
+  {
+   "first_why": "Model number of a product line; unclear if distinct.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct Radio Shack first-generation console model"
+  }
+ ],
+ "TV Scoreboard 60-3055": [
+  {
+   "first_why": "Model number of a product line; unclear if distinct.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct Radio Shack first-generation console model"
+  }
+ ],
+ "TV Scoreboard 60-3056": [
+  {
+   "first_why": "Model number of a product line; unclear if distinct.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct Radio Shack first-generation console model"
+  }
+ ],
+ "TV Scoreboard 60-3057": [
+  {
+   "first_why": "Model number of a product line; unclear if distinct.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct Radio Shack first-generation console model"
+  }
+ ],
+ "TV Scoreboard 60-3060": [
+  {
+   "first_why": "Model number of a product line; unclear if distinct.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct Radio Shack first-generation console model"
+  }
+ ],
+ "TV Scoreboard 60-3061": [
+  {
+   "first_why": "Model number of a product line; unclear if distinct.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct Radio Shack first-generation console model"
+  }
+ ],
+ "TV Scoreboard 60-9001": [
+  {
+   "first_why": "Model number of a product line; unclear if distinct.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct Radio Shack first-generation console model"
+  }
+ ],
+ "TVG 200": [
+  {
+   "first_why": "Model number only; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Model name of a first-generation dedicated console listed on Wikipedia's list"
+  }
+ ],
+ "TVG 209": [
+  {
+   "first_why": "Model number only; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Model name of a first-generation dedicated console listed on Wikipedia's list"
+  }
+ ],
+ "TVG-3600 1/MKII/MKIII": [
+  {
+   "first_why": "Combines several models in one string; not a single typeable name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Several models in one string; split into TVG-3600 to keep it"
+  }
+ ],
+ "Tank II": [
+  {
+   "first_why": "Listed first-generation console, but I can't confirm which maker's Tank II it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation home dedicated console."
+  }
+ ],
+ "Tele-Match Cassette": [
+  {
+   "first_why": "Tele-Match family; unclear whether the models are separate answers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation home console by maker's name"
+  }
+ ],
+ "Tele-Match Cassette 1": [
+  {
+   "first_why": "Tele-Match variant; unclear if separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct first-generation console model in the Tele-Match series"
+  }
+ ],
+ "Tele-Match Cassette 2": [
+  {
+   "first_why": "Tele-Match variant; unclear if separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct first-generation console model in the Tele-Match series"
+  }
+ ],
+ "Tele-Match Cassette 3": [
+  {
+   "first_why": "Tele-Match variant; unclear if separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct first-generation console model in the Tele-Match series"
+  }
+ ],
+ "Tele-Match Cassette 4": [
+  {
+   "first_why": "Tele-Match variant; unclear if separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct first-generation console model in the Tele-Match series"
+  }
+ ],
+ "Tele-Match Cassette B": [
+  {
+   "first_why": "Tele-Match variant; unclear if separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct first-generation console model in the Tele-Match series"
+  }
+ ],
+ "Tele-Match Cassette C": [
+  {
+   "first_why": "Tele-Match variant; unclear if separate.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Distinct first-generation console listed by its own model name"
+  }
+ ],
+ "Teleball-Cassetten-System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Real German first-generation dedicated console with cassettes."
+  }
+ ],
+ "Teleplay": [
+  {
+   "first_why": "Generic name; the console's identity is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-gen console name; the Wikipedia article is a namesake"
+  }
+ ],
+ "Unisonic": [
+  {
+   "first_why": "Brand name, not clearly one console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Manufacturer brand, not one console"
+  }
+ ],
+ "Video Action": [
+  {
+   "first_why": "Listed on Wikipedia, but generic title and I can't verify the unit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation dedicated console."
+  }
+ ],
+ "Video Ball Game Kit": [
+  {
+   "first_why": "Listed first-generation unit; generic kit name, can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation kit console."
+  }
+ ],
+ "Video World Of Sports": [
+  {
+   "first_why": "Possibly a Telstar-series variant; unclear whether separate or an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Listed first-generation dedicated console."
+  }
+ ],
+ "W TV 4": [
+  {
+   "first_why": "Model designation only; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Model name of a first-generation dedicated console listed on Wikipedia's list"
+  }
+ ],
+ "XGameStation series": [
+  {
+   "first_why": "Hobbyist kit series; borderline between console and computer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Hobbyist console kits, categorised as sixth-generation consoles"
+  }
+ ],
+ "Xbox One X": [
+  {
+   "of": "Xbox One",
+   "outcome": "aliased to Xbox One",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Hardware revision of Xbox One."
+  }
+ ],
+ "video sports": [
+  {
+   "first_why": "Generic lowercase title; can't verify which unit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Name of a first-generation dedicated console listed on Wikipedia's list"
+  }
+ ]
+}

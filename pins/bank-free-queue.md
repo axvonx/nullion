@@ -21,6 +21,8 @@ modifying the bank. In order:
    (display-technology, cad-software, media-player, text-editor, ode-solver, game-engine were blocked in 8f00d00e).
    Pipeline edits go in a worktree. **Code done 2026-12-14** (`f64a9609`); what is left is the run itself,
    `inbox-triage.py --approved` over the approved bank (it is also pin sibling-pass's wake).
+   **Run done 2026-12-17:** 207 approved categories, 2,540 accepted as (auto), 386 aliased, 1,970 rejected to
+   `design/inbox-rejected/`, 1,831 left; three aliases for confirmed lines wait in REVIEW.md. Sibling-pass's wake is met.
 2. **Retire `refactoring`** (status line), and check that retired categories really stop being served
    (map-projection was seen in play while retired; noted on #6). **Done 2026-12-17** (`f7156ca6`): the pool is
    approved-only, and map-projection's sighting came from a saved run, which keeps its own prompts.

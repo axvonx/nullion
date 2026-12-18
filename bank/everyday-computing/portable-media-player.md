@@ -23,7 +23,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 ## Memory leak
 - Yoto | Yoto (audio player) (auto)
 - Apple iPod OS | iPod OS (auto)
-- Cowon JetAudio (auto)
+- Cowon JetAudio | JetAudio (auto)
 - Sansa Clip (auto)
 
 ## Race condition
@@ -37,7 +37,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - HipZip (auto)
 - Playaway (auto)
 - Samsung Pebble (auto)
-- VideoNow (auto)
+- VideoNow | Tiger VideoNow (auto)
 
 ## Heisenbug
 - iPodLinux (auto)
@@ -47,11 +47,11 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Olympus m:robe | m:robe (auto)
 - TrekStor Vibez | Vibez (auto)
 - Mpio | Mpio digital audio player (auto)
-- MPMan (auto)
+- MPMan | Saehan MPMan (auto)
 - Zvue | Handheld Entertainment Zvue (auto)
 - Sony Signature Series | Sony Signature (auto)
 - Archos Jukebox | Archos Jukebox Recorder | Jukebox Recorder (auto)
-- iRiver | iRiver H10 series | iRiver H100 series | iRiver H300 series | iRiver iFP series | iRiver E100 | iRiver P7 | iRiver Spinn | iRiver X20 | iRiver iFP (auto)
+- iRiver | iRiver H10 series | iRiver H100 series | iRiver H300 series | iRiver iFP series | iRiver E100 | iRiver P7 | iRiver Spinn | iRiver X20 | iRiver iFP | Iriver E-series (auto)
 - Creative MuVo | MuVo (auto)
 - Cowon iAudio | iAudio | Cowon | Cowon X9 (auto)
 - Diamond Rio | Rio | Rio Audio | Rio 500 | Rio PMP300 | Rio Riot | Rio Forge | Rio Carbon | Rio Karma (auto)
@@ -68,7 +68,7 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Samsung Galaxy Player | Galaxy Player (auto)
 - Zune software (auto)
 - Jewel Pod (auto)
-- Philips Expanium (auto)
+- Philips Expanium | Expanium (auto)
 - IXI | IXI (digital audio player) (auto)
 - Aiwa CassetteBoy | CassetteBoy (auto)
 - VAIO Pocket | Sony VAIO Pocket (auto)
@@ -87,23 +87,20 @@ id: portable-media-player · domain: everyday-computing · status: approved
 - Sony Rolly | Rolly (auto)
 - Stereobelt (auto)
 - MiniDisc player | MiniDisc (auto)
+- S1 MP3 player (auto)
+- Toshiba Walky (auto)
+- Panasonic Shockwave (auto)
+- Rio Volt (auto)
+- Linux4Nano (auto)
+- Pocket Rockers (auto)
 
 ## Bit Flip
 - Personal Jukebox | Compaq PJB | PJB-100
   note: Compaq's research lab built the first hard-disk MP3 player, sold from 1999 as the PJB-100, about two years before the iPod.
 
 ## Inbox
-- S1 MP3 player (suggested: heisenbug)
-- Toshiba Walky (suggested: heisenbug)
-- Panasonic Shockwave (suggested: heisenbug)
-- Rio Volt (suggested: heisenbug)
-- Linux4Nano (suggested: heisenbug)
 - Lasonic (suggested: race)
 - iHiFi 760/960 (suggested: heisenbug)
 - iHiFi 770 (suggested: heisenbug)
 - iHiFi 770C (suggested: heisenbug)
 - iHiFi 800 (suggested: heisenbug)
-- Iriver E-series (suggested: race)
-- Play-Yan (suggested: heisenbug)
-- Pocket Disc (suggested: heisenbug)
-- Pocket Rockers (suggested: heisenbug)

@@ -1,0 +1,59 @@
+{
+ "Direct Graphics Access": [
+  {
+   "first_why": "DGA is an X11 extension for direct framebuffer access; borderline graphics API.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Direct Graphics Access is a Wikipedia article about a Windows-era/Atari-style direct framebuffer access technique, not a named API for issuing GPU commands; the evidence is only a page title match. Not a clear graphics API, so it's out of scope.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Direct Graphics Access (Direct Graphics Access is a Wikipedia article about a Windows-era/Atari-style direct framebuffer access technique, not a named API for issuing GPU commands; the evidence is only a page title match. Not a clear graphics API, so it's out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "X11 extension API for direct graphics framebuffer access, like DirectDraw."
+  }
+ ],
+ "Renesis Player": [
+  {
+   "first_why": "Renesis Player is a 3D player/engine product; unclear if it's an API.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Direct Graphics Access (Direct Graphics Access is a Wikipedia article about a Windows-era/Atari-style direct framebuffer access technique, not a named API for issuing GPU commands; the evidence is only a page title match. Not a clear graphics API, so it's out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Freeware SVG player application, not a programming interface for rendering."
+  }
+ ],
+ "VDPAU": [
+  {
+   "first_why": "VDPAU is a GPU video decode/presentation API; compute-adjacent, not strictly rendering.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Direct Graphics Access (Direct Graphics Access is a Wikipedia article about a Windows-era/Atari-style direct framebuffer access technique, not a named API for issuing GPU commands; the evidence is only a page title match. Not a clear graphics API, so it's out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Video decode acceleration API, not a rendering or compute API."
+  }
+ ],
+ "VTK": [
+  {
+   "first_why": "VTK is a visualization toolkit built on OpenGL, not a GPU command API itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Direct Graphics Access (Direct Graphics Access is a Wikipedia article about a Windows-era/Atari-style direct framebuffer access technique, not a named API for issuing GPU commands; the evidence is only a page title match. Not a clear graphics API, so it's out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Listed 3D graphics library with a rendering API; fits the Cairo library precedent."
+  }
+ ],
+ "X11": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Direct Graphics Access (Direct Graphics Access is a Wikipedia article about a Windows-era/Atari-style direct framebuffer access technique, not a named API for issuing GPU commands; the evidence is only a page title match. Not a clear graphics API, so it's out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "X11 is a windowing system protocol, not a GPU rendering API."
+  }
+ ]
+}

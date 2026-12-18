@@ -240,3 +240,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Terminal -> Terminal.app.
 - Rejected to design/inbox-rejected/terminal-emulator.md: 1.
 - Left for you in the Inbox: 19 (19 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:55 UTC (Sonnet; its 11 unsure to Opus, which answered 5; precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): iSH, Kaku, AlphaCom, CBterm.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/terminal-emulator.md: 3.
+- Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

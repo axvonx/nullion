@@ -117,14 +117,6 @@
    "when": "2026-12-06"
   }
  ],
- "Collaboration-oriented architecture": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Collaboration-oriented_architecture",
-   "text": "Collaboration-oriented architecture",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Command-side replica": [
   {
    "source": "https://microservices.io/patterns/",
@@ -147,14 +139,6 @@
    "text": "Competing Consumers",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Component-based Scalable Logical Architecture": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Component-based_Scalable_Logical_Architecture",
-   "text": "Component-based Scalable Logical Architecture",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Compute Resource Consolidation": [
@@ -373,14 +357,6 @@
    "when": "2026-12-07"
   }
  ],
- "Messaging": [
-  {
-   "source": "https://microservices.io/patterns/",
-   "text": "Messaging",
-   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Microservice chassis": [
   {
    "source": "https://microservices.io/patterns/",
@@ -433,14 +409,6 @@
   {
    "source": "https://learn.microsoft.com/azure/architecture/patterns/",
    "text": "Queue-Based Load Leveling",
-   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Rate Limiting": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns",
-   "text": "Rate limiting",
    "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -707,26 +675,10 @@
    "when": "2026-12-07"
   }
  ],
- "Windows DNA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Windows_DNA",
-   "text": "Windows DNA",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "XRX": [
   {
    "source": "https://en.wikipedia.org/wiki/XRX_%28web_application_architecture%29",
    "text": "XRX (web application architecture)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Zero trust architecture": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Zero_trust_architecture",
-   "text": "Systems security model",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }

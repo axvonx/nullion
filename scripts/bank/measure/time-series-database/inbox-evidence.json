@@ -31,22 +31,6 @@
    "when": "2026-12-06"
   }
  ],
- "Circonus": [
-  {
-   "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
-   "text": "https://www.circonus.com",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "CloudWatch": [
-  {
-   "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
-   "text": "https://aws.amazon.com/cloudwatch/",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Heroic": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
@@ -69,14 +53,6 @@
    "text": "Khronus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Librato": [
-  {
-   "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
-   "text": "https://www.librato.com/",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "LinDB": [
@@ -119,34 +95,10 @@
    "when": "2026-12-06"
   }
  ],
- "Netdata": [
-  {
-   "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
-   "text": "https://my-netdata.io/",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Newts": [
   {
    "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
    "text": "http://opennms.github.io/newts/",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Outlyer": [
-  {
-   "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
-   "text": "https://www.outlyer.com/",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "PipelineDB": [
-  {
-   "source": "https://github.com/xephonhq/awesome-time-series-database",
-   "text": "https://github.com/pipelinedb/pipelinedb",
    "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -173,14 +125,6 @@
    "text": "Sidewinder",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "SignalFx": [
-  {
-   "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
-   "text": "https://signalfx.com",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "TempoIQ": [
@@ -223,14 +167,6 @@
    "when": "2026-12-07"
   }
  ],
- "Wavefront": [
-  {
-   "source": "https://ondataengineering.github.io/tech-categories/time-series-databases",
-   "text": "https://www.wavefront.com/",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Xephon-K": [
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
@@ -267,14 +203,6 @@
   {
    "source": "https://github.com/xephonhq/awesome-time-series-database",
    "text": "https://github.com/richardartoul/tsdb-layer",
-   "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "https://github.com/traildb/traildb": [
-  {
-   "source": "https://github.com/xephonhq/awesome-time-series-database",
-   "text": "https://github.com/traildb/traildb",
    "via": "authority-finds.py (time-series-database.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

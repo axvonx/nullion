@@ -98,3 +98,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Nvidia RTX Spark (suggested: heisenbug) — RTX Spark is a product, not an architecture.
 - SER 1.0 (suggested: heisenbug) — SER is Shader Execution Reordering, a feature, not an architecture.
 - SER 2.0 (suggested: heisenbug) — SER 2.0 is a feature version, not an architecture.
+
+## 2026-12-18
+
+- Vera Rubin (suggested: npe) — Vera Rubin is a person; the architecture is Rubin
+- Intel i752 | i752 (suggested: heisenbug) — Single Intel graphics chip or product, not an architecture
+- AMD Horus (suggested: heisenbug) — Opteron HyperTransport interconnect chip, not a GPU

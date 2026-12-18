@@ -1,0 +1,47 @@
+{
+ "SUNW_ancillary_strtab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Solaris linker special section SUNW_ancillary_strtab; vendor-specific ELF section in Oracle docs."
+  }
+ ],
+ "SUNW_heap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "SUNW_heap is a Solaris linker special section, vendor-specific ELF."
+  }
+ ],
+ "SUNW_phname": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "SUNW_phname is a Solaris linker special section, vendor-specific ELF."
+  }
+ ],
+ "SUNW_reloc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "SUNW_reloc is a Solaris linker special section, vendor-specific ELF."
+  }
+ ],
+ "SUNW_version": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/5",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "SUNW_version is a Solaris linker special section, vendor-specific ELF."
+  }
+ ]
+}

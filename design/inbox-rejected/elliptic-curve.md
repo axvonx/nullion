@@ -106,3 +106,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RFC 9645 (suggested: heisenbug) — RFC reference, not a curve
 - draft-kalosha-stb-tls13 (suggested: heisenbug) — Draft document name, not a curve
 - draft-kalosha-stb-tls13-01 (suggested: heisenbug) — Draft document version, not a curve
+
+## 2026-12-18
+
+- BLS (suggested: leak) — Curve family category on neuromancer.sk, not a specific named curve.
+- KSS (suggested: heisenbug) — Family label (Kachisa-Schaefer-Scott), not a specific named curve.
+- MNT (suggested: leak) — Family label (Miyaji-Nakabayashi-Takano), not a specific curve; MNT4-753 is.
+- NUMS (suggested: race) — Category of curves (NUMS) on catalogues, not a specific curve name.

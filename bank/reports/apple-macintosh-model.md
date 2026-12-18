@@ -323,3 +323,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Power Mac G4 -> Power Macintosh G4.
 - Rejected to design/inbox-rejected/apple-macintosh-model.md: 1.
 - Left for you in the Inbox: 17 (10 unsure, 7 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:51 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (8): Macintosh Centris/Quadra 610 -> Macintosh Quadra 610, Macintosh Centris/Quadra 650 -> Macintosh Quadra 650, Power Mac G4 Graphite -> Power Macintosh G4, Power Mac G4 Quicksilver -> Power Macintosh G4, PowerBook 1400c/cs -> PowerBook 1400, Xserve G4 Cluster Node -> Xserve G4, Xserve G5 Cluster Node -> Xserve G5, iBook G3 Snow 14-inch -> iBook G3.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/apple-macintosh-model.md: 0.
+- Left for you in the Inbox: 9 (2 unsure, 0 proposed aliases, 7 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

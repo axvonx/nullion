@@ -37,6 +37,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - TDD | Telecommunications device for the deaf (auto)
 - Closed captioning (auto)
 - on-screen keyboard | OSK (auto)
+- Text-to-speech (auto)
 
 ## Memory leak
 - Leitor de Telas (auto)
@@ -53,6 +54,7 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Be My Eyes (auto)
 - Seeing AI (auto)
 - Speechify (auto)
+- Augmentative and alternative communication | AAC (auto)
 
 ## Race condition
 - Liblouis (auto)
@@ -81,6 +83,11 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Audio induction loop (auto)
 - ReWalk (auto)
 - Argus II retinal prosthesis | Argus retinal prosthesis | Argus II (auto)
+- accessiBe (auto)
+- UserWay (auto)
+- Dragon Dictation (auto)
+- Speakable Items (auto)
+- Xbox Adaptive Controller (auto)
 
 ## Heisenbug
 - Window-Eyes (auto)
@@ -187,29 +194,14 @@ id: assistive-technology · domain: everyday-computing · status: approved
 - Virtual Magnifying Glass (auto)
 - Voice Finger (auto)
 - WIMATS (auto)
+- Cognitive orthotics (auto)
+- Tazti (auto)
+- AlterEgo (auto)
 
 ## Bit Flip
 - Optophone
   note: Invented by Edmund Fournier d'Albe in 1913, the optophone scanned printed text and turned the letters into musical tones that a blind reader learned to recognise, making it one of the first reading machines for the blind.
 
 ## Inbox
-- accessiBe (suggested: race)
-- Augmentative and alternative communication (suggested: leak)
-- Auracast (suggested: heisenbug)
-- Cognitive orthotics (suggested: heisenbug)
 - macOS Accessibility | Mac OS X Accessibility; (suggested: race)
-- Talking clock (suggested: race)
-- Text-to-speech (suggested: npe)
-- Forbrain (suggested: heisenbug)
 - Spoken (suggested: heisenbug)
-- Tazti (suggested: heisenbug)
-- UserWay (suggested: race)
-- switches (suggested: leak)
-- 911 Tapping Protocol (suggested: heisenbug)
-- AlterEgo (suggested: heisenbug)
-- Dragon Dictation (suggested: race)
-- Soundhawk (suggested: heisenbug)
-- Speakable Items (suggested: race)
-- Tapete (suggested: heisenbug)
-- Total Conversation (suggested: race)
-- Xbox Adaptive Controller (suggested: race)

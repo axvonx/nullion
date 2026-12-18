@@ -38,3 +38,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Square matrix (suggested: npe) — Square matrix is a mathematical object, not a named data structure.
 - Upper triangular matrix (suggested: heisenbug) — Upper triangular matrix is a mathematical matrix type, not a data structure.
 - Win32 Thread Information Block (suggested: race) — A specific Windows per-thread struct; an instance-like system structure, not a recognized general design.
+
+## 2026-12-18
+
+- Boundary representation | boundary-based representation (suggested: heisenbug) — Solid-modeling representation scheme; winged-edge and half-edge are the data structures.
+- bucket array (suggested: race) — Component of a hash table, not a separate named design.
+- Dexel (suggested: race) — Volume element unit like a voxel, not a data structure.
+- Distance matrix (suggested: race) — Mathematical matrix of distances, not a named storage design.
+- I/O request packet (suggested: race) — IRP is a Windows driver packet structure, an API-like instance, not a design.
+- Integration tree (suggested: race) — Integration tree is a GUI visualisation graph, not a recognized data structure.
+- Nef polygon (suggested: heisenbug) — Mathematical polygon class, not a data structure.
+- Shortest-path tree (suggested: leak) — Graph-theory construct produced by an algorithm, not a storage design.
+- Spatial twist continuum (suggested: heisenbug) — Dual of a hexahedral mesh used in meshing theory, not a data structure.
+- Triangle strip (suggested: off-by-one) — Graphics rendering primitive or vertex ordering, not a data-storage structure.
+- Unrooted binary tree (suggested: race) — Graph-theory and phylogenetics object, not a computing data structure.

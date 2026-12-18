@@ -1,0 +1,227 @@
+{
+ "AntennaPod": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Podcast app, not general media player; arguably but podcast client"
+  }
+ ],
+ "CinePlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "CinePlayer is a media player application for DCP"
+  }
+ ],
+ "DVD Player": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Generic DVD player term/hardware; Windows DVD Player ambiguous; namesake page is hardware"
+  }
+ ],
+ "Freemake Music Box": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Freemake Music Box is a desktop music player app"
+  }
+ ],
+ "Gnash": [
+  {
+   "first_why": "Gnash plays SWF Flash files; Flash player, not clearly media player",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Free SWF player app, listed in Wikipedia's media players categories"
+  }
+ ],
+ "Juice Box": [
+  {
+   "first_why": "Juice Box is a Wikipedia media player article title but obscure; verify",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Mattel Juice Box is a hardware handheld media player toy"
+  }
+ ],
+ "MX Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "MX Player is a well-known video player app; page describes streaming platform"
+  }
+ ],
+ "ModPlug Player": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "ModPlug Player is a tracker music player application"
+  }
+ ],
+ "Music": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Generic word; Sony Xperia Music app, not distinct name"
+  }
+ ],
+ "Music MiniPlayer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Music MiniPlayer is a macOS music player app"
+  }
+ ],
+ "OverDrive Media Console": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "OverDrive Media Console is a Windows media player for audiobooks"
+  }
+ ],
+ "ProgDVB": [
+  {
+   "first_why": "ProgDVB is a digital TV viewing app with player functions",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows app for viewing and playing digital TV streams"
+  }
+ ],
+ "QLab": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "QLab is live show control software, not a media player"
+  }
+ ],
+ "QuickTime Alternative": [
+  {
+   "first_why": "QuickTime Alternative is a codec pack with Media Player Classic",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Codec pack, not a player application itself"
+  }
+ ],
+ "SageTV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "SageTV is a media center application"
+  }
+ ],
+ "SonicStage": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "SonicStage is a Sony Windows music player and manager"
+  }
+ ],
+ "Sony Connect Player": [
+  {
+   "outcome": "left: the precision guard flagged it (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Sony Connect Player is a Sony music player software"
+  }
+ ],
+ "Squeezelite": [
+  {
+   "first_why": "Squeezelite is a headless player client for Logitech Media Server",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).)",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Software audio player that renders streams itself, not a remote-control front-end"
+  }
+ ],
+ "Style Jukebox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Style Jukebox is a Windows music player app"
+  }
+ ],
+ "Video Disk Recorder": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "VDR is a DVR/recording server, not a player"
+  }
+ ],
+ "Xawtv": [
+  {
+   "first_why": "Xawtv is a TV viewer app, not a typical media player",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "X11 TV and video viewer, packaged under video players"
+  }
+ ],
+ "aplay": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "aplay is a command-line ALSA audio file player"
+  }
+ ],
+ "xwax": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "xwax is DJ vinyl emulation software, not a media player"
+  }
+ ]
+}

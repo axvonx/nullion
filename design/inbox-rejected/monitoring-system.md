@@ -83,3 +83,26 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Net-SNMP (suggested: race) — Net-SNMP is an SNMP agent and tool suite implementing a protocol, not a monitoring system.
 - SpeedFan (suggested: leak) — SpeedFan is a local hardware sensor and fan control utility, not a monitoring system.
 - sysstat (suggested: race) — sysstat is a local performance statistics tool collection, not a monitoring system.
+
+## 2026-12-18
+
+- N-able (suggested: leak) — Company name; its products are N-central and N-sight
+- WANGuard Flow (suggested: race) — Andrisoft DDoS detection sensor; a security component, out of scope
+- WANGuard Sniff (suggested: race) — Andrisoft DDoS packet sensor; a security component, out of scope
+- CheckLink (suggested: heisenbug) — Likely W3C link checker, not a monitoring system
+- Engineer's Toolkit (suggested: heisenbug) — SolarWinds bundle of network utilities, not one system
+- Express Metrix (suggested: heisenbug) — Company making software asset management, not monitoring
+- IT Search (suggested: heisenbug) — Generic phrase or tagline, not a product name
+- TelAlert from CalAmp (suggested: heisenbug) — Alert notification and paging software, not a monitoring system
+- VSS Monitoring 5 (suggested: heisenbug) — VSS Monitoring is network packet broker hardware, versioned string.
+- Cymphonix Network Composer (suggested: heisenbug) — Bandwidth shaping and content filtering appliance, not a monitoring system.
+- KubeStellar Console (suggested: heisenbug) — Multi-cluster Kubernetes management console, not a monitoring system.
+- Microsoft Network Monitor (suggested: race) — Packet capture and analyzer tool, not an alerting monitoring system.
+- Seitendiff Watcher (suggested: heisenbug) — Web page change detector, not host or service monitoring.
+- UCD-SNMP | UCD SNMP public domain tools (suggested: leak) — SNMP agent and tools suite; protocol tooling, out of scope.
+- arguspy (suggested: heisenbug) — Collection of Nagios plugins in Python; plugins are out of scope.
+- skipole-monitor 1 (suggested: heisenbug) — Name has a stray version suffix; not typable as a clean name
+- bmon (suggested: heisenbug) — Interactive local bandwidth viewer, like top; process-viewer exclusion
+- HWiNFO (suggested: heisenbug) — Local hardware info/sensor viewer, not alerting monitoring system for hosts or services.
+- Network UPS Tools (suggested: race) — UPS power device control, not monitoring of hosts or services
+- smartmontools (suggested: race) — Disk utility toolkit; smartd is a component, not a monitoring system

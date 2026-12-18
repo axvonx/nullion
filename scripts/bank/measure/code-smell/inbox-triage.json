@@ -1,0 +1,20 @@
+{
+ "Indirect Testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Indirect Testing is a named test smell from the Meszaros xUnit Test Patterns catalogue."
+  }
+ ],
+ "Lazy Test": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Lazy Test is a named test smell (van Deursen/Meszaros): several tests check the same method."
+  }
+ ]
+}

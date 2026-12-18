@@ -1,0 +1,71 @@
+{
+ "Approximate string matching": [
+  {
+   "of": "edit distance",
+   "outcome": "aliased to edit distance",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Approximate string matching is classically solved by edit-distance DP; same kind."
+  }
+ ],
+ "Binomial coefficient": [
+  {
+   "first_why": "Computing binomial coefficients via Pascal's triangle is DP, but not a standard named DP problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Computing binomial coefficients is a standard textbook DP counting problem."
+  }
+ ],
+ "Fibonacci numbers": [
+  {
+   "first_why": "Same as Fibonacci sequence: a DP teaching example, not a standard named DP problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Fibonacci sequence",
+   "outcome": "left: alias of 'Fibonacci sequence', which is no tiered answer",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Same problem as Fibonacci sequence."
+  }
+ ],
+ "Fibonacci sequence": [
+  {
+   "first_why": "Fibonacci is the classic DP illustration, but it's a sequence, not an optimization or counting problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Nth Fibonacci number is the canonical DP problem; Wikipedia lists it."
+  }
+ ],
+ "Multiple subset sum": [
+  {
+   "of": "subset sum",
+   "outcome": "aliased to subset sum",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Multiple subset sum is a variant of subset sum, solved with DP; the scope counts kinds once."
+  }
+ ],
+ "Wrapping": [
+  {
+   "first_why": "Likely word wrapping (Knuth–Plass DP), but the page is a disambiguation; name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Bare fragment; the real answer would be word wrap (Knuth–Plass)."
+  }
+ ]
+}

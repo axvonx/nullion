@@ -1,0 +1,23 @@
+{
+ "Barber": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:54 UTC",
+   "why": "Barber is a Handlebars-style template engine for Ember/Rust-ish ecosystems, listed on awesome-template-engine."
+  }
+ ],
+ "Manifold": [
+  {
+   "first_why": "Manifold is a Java compiler plugin with template feature (ManTL); not clearly a standalone engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:54 UTC",
+   "why": "Manifold is a Java compiler-plugin framework; its template engine is ManTL"
+  }
+ ]
+}

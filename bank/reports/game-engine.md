@@ -184,6 +184,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/game-engine.md: 1.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:29 UTC (Sonnet; its 17 unsure to Opus, which answered 16; precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Zero Engine, Lumos, Vectarine, Lumino, Inferno, Mini Pixel, Echo, Limitless Engine, cubacadabra.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/game-engine.md: 7.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Pipeline report
 
 Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `approved`: approval is the owner's call.

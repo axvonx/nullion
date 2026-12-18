@@ -1,0 +1,1164 @@
+{
+ "ACE Live VoIP Monitoring": [
+  {
+   "first_why": "ACE Live is VoIP monitoring product; name is descriptive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "OPNET ACE Live, a real network and VoIP performance monitoring product."
+  }
+ ],
+ "API Status Check": [
+  {
+   "first_why": "API Status Check is a status-monitoring service; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Real service that monitors API status and alerts on outages."
+  }
+ ],
+ "Aggregate Network Manager": [
+  {
+   "first_why": "Aggregate Network Manager is a real-sounding network monitor; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Real commercial network monitoring and management product."
+  }
+ ],
+ "Allegro Network Multimeter": [
+  {
+   "first_why": "Allegro Network Multimeter is a traffic measurement appliance; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Allegro Packets network traffic monitoring appliance; real product."
+  }
+ ],
+ "Atera": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Atera is a commercial RMM platform with monitoring and alerting of hosts."
+  }
+ ],
+ "AthTek NetWalk Enterprise Edition": [
+  {
+   "first_why": "AthTek NetWalk is a network monitor, but edition name is a variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "AthTek NetWalk network traffic monitor; edition name, no base answer present."
+  }
+ ],
+ "BitDive": [
+  {
+   "first_why": "BitDive is obscure; cannot verify what it does.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Java APM and observability tool listed on awesome-monitoring"
+  }
+ ],
+ "Capsa": [
+  {
+   "first_why": "Capsa is a network analyzer/packet sniffer; borderline monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Colasoft Capsa: network analyzer with real-time monitoring and alarms"
+  }
+ ],
+ "Capsa Free": [
+  {
+   "of": "Capsa",
+   "outcome": "left: alias of 'Capsa', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Free edition of Capsa, same product."
+  }
+ ],
+ "Cedexis Radar": [
+  {
+   "first_why": "Cedexis Radar is real-user performance/CDN measurement, not host monitoring clearly.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Real-user monitoring of CDN and cloud performance; a named measurement system"
+  }
+ ],
+ "CheckLink": [
+  {
+   "first_why": "CheckLink is obscure; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Likely W3C link checker, not a monitoring system"
+  }
+ ],
+ "Checkmate": [
+  {
+   "first_why": "Checkmate: several tools by this name; unclear which one is monitoring.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Checkmate by BlueWave Labs: open-source uptime and server monitor"
+  }
+ ],
+ "Collectl": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Collectl is a real performance data collector/monitor, listed in Monitoring packages."
+  }
+ ],
+ "Cymphonix Network Composer": [
+  {
+   "first_why": "Cymphonix Network Composer is traffic management appliance; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Bandwidth shaping and content filtering appliance, not a monitoring system."
+  }
+ ],
+ "Engineer's Toolkit": [
+  {
+   "first_why": "Engineer's Toolkit is a SolarWinds toolset, not a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "SolarWinds bundle of network utilities, not one system"
+  }
+ ],
+ "Express Metrix": [
+  {
+   "first_why": "Express Metrix is a Fluke/Network Instruments product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Company making software asset management, not monitoring"
+  }
+ ],
+ "Eye-on Bandwidth": [
+  {
+   "first_why": "Eye-on Bandwidth is a bandwidth monitor; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Named bandwidth monitor on SLAC network monitoring list"
+  }
+ ],
+ "FlowMon": [
+  {
+   "first_why": "FlowMon is a NetFlow probe/monitoring product; borderline component versus system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Flowmon: flow-based network monitoring platform"
+  }
+ ],
+ "Flowtriq": [
+  {
+   "first_why": "Flowtriq is obscure; likely DDoS detection, unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown product; may be DDoS detection, which is out of scope"
+  }
+ ],
+ "GEM Network Monitoring": [
+  {
+   "first_why": "GEM Network Monitoring is a generic descriptive name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown product with a generic-sounding name"
+  }
+ ],
+ "GMS Live Expert": [
+  {
+   "first_why": "GMS Live Expert is a Gigamon/network analysis tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Cannot identify product or vendor"
+  }
+ ],
+ "GlassWire": [
+  {
+   "first_why": "GlassWire is a network monitor and firewall for desktops; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Network usage monitor with graphs and alerts"
+  }
+ ],
+ "Graphical Network Monitor": [
+  {
+   "first_why": "Descriptive name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Generic descriptive name; cannot identify the specific product."
+  }
+ ],
+ "HPE Network Node Manager i (NNMi)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:02 UTC",
+   "why": ""
+  }
+ ],
+ "HWiNFO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Local hardware info/sensor viewer, not alerting monitoring system for hosts or services."
+  }
+ ],
+ "Hard Disk Sentinel": [
+  {
+   "first_why": "Single-host disk health monitor with alerts; borderline against scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Named host disk-health monitor with alerts and reports"
+  }
+ ],
+ "Harpia": [
+  {
+   "first_why": "Listed on awesome-monitoring but unknown; could be a real monitor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown entry on a monitoring list; the bird article is a namesake"
+  }
+ ],
+ "IBM Director": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "IBM Director was a named systems management and monitoring product."
+  }
+ ],
+ "IPAudit": [
+  {
+   "first_why": "IPAudit is a network traffic monitor; borderline versus alerting systems.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Network activity monitor with traffic reports"
+  }
+ ],
+ "IPCopper": [
+  {
+   "first_why": "IPCopper is a network traffic monitoring product; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Packet capture appliance; unclear if it monitors and alerts"
+  }
+ ],
+ "IR Collaborate": [
+  {
+   "first_why": "IR Collaborate is an Iris/network analysis product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Integrated Research unified-communications monitoring suite"
+  }
+ ],
+ "ISDNwatch": [
+  {
+   "first_why": "ISDN line monitor tool; obscure, can't confirm it's a monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ISDN line tool; cannot confirm monitoring with alerts"
+  }
+ ],
+ "IT Search": [
+  {
+   "first_why": "IT Search unclear; may be search tool, not monitoring.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Generic phrase or tagline, not a product name"
+  }
+ ],
+ "InterMapper Flows": [
+  {
+   "first_why": "InterMapper Flows is a NetFlow add-on to InterMapper; component.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "InterMapper",
+   "outcome": "aliased to InterMapper",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Flow add-on to InterMapper"
+  }
+ ],
+ "Interface Traffic Indicator": [
+  {
+   "first_why": "Descriptive name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Freeware SNMP interface traffic monitor; real named tool."
+  }
+ ],
+ "KubeStellar Console": [
+  {
+   "first_why": "KubeStellar Console is a multi-cluster management console; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Multi-cluster Kubernetes management console, not a monitoring system."
+  }
+ ],
+ "Link Quality at a Glance": [
+  {
+   "first_why": "Link Quality at a Glance descriptive name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown tool with a descriptive name; cannot verify."
+  }
+ ],
+ "Microsoft Network Monitor": [
+  {
+   "first_why": "Microsoft Network Monitor is a packet analyzer, not alerting monitor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Packet capture and analyzer tool, not an alerting monitoring system."
+  }
+ ],
+ "Monitoring Genie": [
+  {
+   "first_why": "Monitoring Genie is obscure; cannot confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Cannot identify this product"
+  }
+ ],
+ "Moon": [
+  {
+   "first_why": "Moon on awesome-monitoring list; likely a real monitor but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown entry on a monitoring list; can't confirm it is a system"
+  }
+ ],
+ "N-able": [
+  {
+   "first_why": "N-able is a company with RMM and monitoring products, not one system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Company name; its products are N-central and N-sight"
+  }
+ ],
+ "NetFlow Auditor": [
+  {
+   "first_why": "NetFlow Auditor is a flow analysis product; borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Network flow monitoring and anomaly alerting product"
+  }
+ ],
+ "NetFlow Tracker": [
+  {
+   "first_why": "NetFlow Tracker is a flow analyzer, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Crannog/Fluke NetFlow Tracker: flow monitoring product"
+  }
+ ],
+ "NetMedic": [
+  {
+   "first_why": "NetMedic is a network diagnostic product; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "VitalSigns Net.Medic: connection performance monitor"
+  }
+ ],
+ "NetQoS VoIP Monitor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "NetQoS product monitoring VoIP quality, alerts and reports."
+  }
+ ],
+ "NetVizura NetFlow Analyzer": [
+  {
+   "first_why": "NetVizura is a NetFlow analyzer; borderline network monitor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "NetFlow traffic monitoring product with dashboards and alerts."
+  }
+ ],
+ "Network Performance Advisor": [
+  {
+   "first_why": "Network Performance Advisor is a SolarWinds-style product name; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Likely a network diagnostic tool; monitoring role unclear."
+  }
+ ],
+ "Network Performance Daily": [
+  {
+   "first_why": "Network Performance Daily is likely a report tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown; possibly a report rather than a system."
+  }
+ ],
+ "Network UPS Tools": [
+  {
+   "first_why": "NUT monitors UPS power and alerts; borderline whether it counts.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "UPS power device control, not monitoring of hosts or services"
+  }
+ ],
+ "Noction Flow Analyzer": [
+  {
+   "first_why": "Noction Flow Analyzer is a flow analytics product; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Noction flow-based network traffic monitoring product"
+  }
+ ],
+ "OPNET Panorama": [
+  {
+   "first_why": "OPNET Panorama is an application performance monitoring product; likely valid but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "OPNET application performance monitoring product"
+  }
+ ],
+ "OSSMon": [
+  {
+   "of": "OSSMon",
+   "outcome": "left: alias of 'OSSMon', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "OSSMon 2 is a version of OSSMon."
+  }
+ ],
+ "Observer": [
+  {
+   "first_why": "Observer is a network analyzer; name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Network Instruments/VIAVI Observer: network performance monitoring"
+  }
+ ],
+ "OpenXtra": [
+  {
+   "first_why": "OpenXtra was a network monitoring product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Possibly a vendor name rather than a product; cannot verify."
+  }
+ ],
+ "Opservo": [
+  {
+   "first_why": "Opservo listed on awesome-monitoring but I can't verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown product; cannot verify"
+  }
+ ],
+ "Oracle Enterprise Manager Ops Center": [
+  {
+   "first_why": "Ops Center is a systems management suite with monitoring; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Oracle systems management suite that monitors hosts and raises alerts."
+  }
+ ],
+ "Orion IP SLA Monitor": [
+  {
+   "first_why": "Orion IP SLA Monitor is a SolarWinds module, component.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SolarWinds Orion",
+   "outcome": "aliased to SolarWinds Orion",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Module of SolarWinds Orion"
+  }
+ ],
+ "Orion VoIP Monitor": [
+  {
+   "first_why": "Orion VoIP Monitor is a SolarWinds module, component.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SolarWinds Orion",
+   "outcome": "aliased to SolarWinds Orion",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Module of SolarWinds Orion"
+  }
+ ],
+ "PSentry": [
+  {
+   "first_why": "PSentry is a server/process monitor I vaguely recall; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown product; cannot verify"
+  }
+ ],
+ "Performance Monitor": [
+  {
+   "first_why": "Windows Performance Monitor is a local tool; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Windows perfmon collects counters, logs them and raises alerts"
+  }
+ ],
+ "PingPlotter": [
+  {
+   "first_why": "PingPlotter is a network latency monitor; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Network latency and path monitor with alerts"
+  }
+ ],
+ "Plenet Network Management": [
+  {
+   "first_why": "Plenet is a network management product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown network management product; cannot verify."
+  }
+ ],
+ "Prognosis": [
+  {
+   "first_why": "Prognosis is a real Integrated Research monitoring product, but the evidence may be a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Integrated Research Prognosis is a real monitoring product"
+  }
+ ],
+ "Prometheus Alertmanager": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Prometheus Alertmanager is a distinct alerting component experts name."
+  }
+ ],
+ "Raritan PowerIQ": [
+  {
+   "first_why": "Raritan PowerIQ is data center power monitoring software; borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Data-center power monitoring with alerts and dashboards"
+  }
+ ],
+ "ResponseNetworks": [
+  {
+   "first_why": "ResponseNetworks was a performance monitoring vendor; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Possibly a vendor rather than a named system; unverified."
+  }
+ ],
+ "SIPNMS": [
+  {
+   "first_why": "Obscure SIP network management tool; plausibly a monitor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Network management and monitoring system for SIP networks"
+  }
+ ],
+ "SMARTHawk 4": [
+  {
+   "first_why": "SMARTHawk disk SMART monitor; narrow scope, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Disk health monitor with alerts; versioned product name"
+  }
+ ],
+ "ScriptLogic Perspective": [
+  {
+   "first_why": "ScriptLogic Perspective was a Windows monitoring tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Cannot confirm what the product did"
+  }
+ ],
+ "Seitendiff Watcher": [
+  {
+   "first_why": "Seitendiff Watcher is a page change watcher; not clearly monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Web page change detector, not host or service monitoring."
+  }
+ ],
+ "Sematext Logs": [
+  {
+   "first_why": "Sematext Logs is a component of Sematext Cloud.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Sematext",
+   "outcome": "left: alias of 'Sematext', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Logs component of Sematext Cloud"
+  }
+ ],
+ "Server Monitor": [
+  {
+   "first_why": "Generic title; unclear which product the article covers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Apple's Server Monitor remotely watched Xserve hardware health"
+  }
+ ],
+ "SevOne NetFlow": [
+  {
+   "first_why": "SevOne NetFlow is a module of SevOne; component.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SevOne",
+   "outcome": "aliased to SevOne",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "NetFlow module of SevOne"
+  }
+ ],
+ "Simple Infrastructure Capacity Monitor": [
+  {
+   "first_why": "Simple Infrastructure Capacity Monitor unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown tool with a descriptive name; cannot verify."
+  }
+ ],
+ "SysUptime": [
+  {
+   "first_why": "SysUptime is a network monitoring product but obscure; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "SysUpTime: network and service monitoring product"
+  }
+ ],
+ "TelAlert from CalAmp": [
+  {
+   "first_why": "TelAlert is alert notification software; unclear it monitors.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Alert notification and paging software, not a monitoring system"
+  }
+ ],
+ "UCD-SNMP": [
+  {
+   "first_why": "UCD-SNMP is an SNMP agent suite, later Net-SNMP; protocol tooling.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "SNMP agent and tools suite; protocol tooling, out of scope."
+  }
+ ],
+ "VSS Monitoring 5": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "VSS Monitoring is network packet broker hardware, versioned string."
+  }
+ ],
+ "Vigilix": [
+  {
+   "first_why": "Vigilix is a remote monitoring product, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown product; cannot verify"
+  }
+ ],
+ "Visual Performance Manager": [
+  {
+   "first_why": "Visual Performance Manager is a Visual Networks product; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Visual Networks network performance monitoring product."
+  }
+ ],
+ "VisualPulse": [
+  {
+   "first_why": "VisualPulse is a network monitoring product; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Visualware VisualPulse: network and service monitoring with alerts"
+  }
+ ],
+ "WANGuard Flow": [
+  {
+   "first_why": "WANGuard Flow is a DDoS and traffic monitoring module.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Andrisoft DDoS detection sensor; a security component, out of scope"
+  }
+ ],
+ "WANGuard Sniff": [
+  {
+   "first_why": "WANGuard Sniff is a packet-sniffing module of WANGuard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Andrisoft DDoS packet sensor; a security component, out of scope"
+  }
+ ],
+ "WHSR Host Uptime Monitor": [
+  {
+   "first_why": "WHSR uptime monitor is likely a web hosting review tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Real hosting uptime monitoring service with checks and alerts."
+  }
+ ],
+ "WebMetrics": [
+  {
+   "first_why": "WebMetrics generic name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Webmetrics website monitoring service, later acquired by Neustar"
+  }
+ ],
+ "WebMon": [
+  {
+   "first_why": "WebMon generic name; unclear which product.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Generic name; several unrelated tools share it"
+  }
+ ],
+ "WebPerform": [
+  {
+   "first_why": "WebPerform web performance tool; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Cannot identify the product"
+  }
+ ],
+ "WebSite up or down 2": [
+  {
+   "first_why": "Website up or down checker; versioned title, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Obscure versioned site checker; unclear name"
+  }
+ ],
+ "WebWalk": [
+  {
+   "first_why": "Webwalk web monitoring tool unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Web performance monitoring tool listed by SLAC network monitoring task force."
+  }
+ ],
+ "arguspy": [
+  {
+   "first_why": "Obscure Nagios-related Python tool; unclear whether a monitoring system or library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Collection of Nagios plugins in Python; plugins are out of scope."
+  }
+ ],
+ "bmon": [
+  {
+   "first_why": "bmon is a local bandwidth monitor; not clearly a monitoring system with alerts.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Interactive local bandwidth viewer, like top; process-viewer exclusion"
+  }
+ ],
+ "dpad": [
+  {
+   "first_why": "Unknown tool on awesome list; Wikipedia D-pad is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Unknown entry on a monitoring list; the D-pad article is a namesake"
+  }
+ ],
+ "ntopng": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ntopng is a named network traffic monitoring system with web dashboards and alerts."
+  }
+ ],
+ "pingometer": [
+  {
+   "first_why": "Old ping-based network tool; unclear if full monitoring system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Pingometer: uptime and ping monitoring service with alerts"
+  }
+ ],
+ "sFlow-RT": [
+  {
+   "first_why": "sFlow-RT is real-time analytics engine for sFlow; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "InMon real-time sFlow analytics engine with metrics and alerting"
+  }
+ ],
+ "skipole-monitor 1": [
+  {
+   "first_why": "Obscure tool with version string; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Name has a stray version suffix; not typable as a clean name"
+  }
+ ],
+ "smartmontools": [
+  {
+   "first_why": "Disk SMART utilities with daemon alerts; borderline, a component-like tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Disk utility toolkit; smartd is a component, not a monitoring system"
+  }
+ ],
+ "trafd": [
+  {
+   "first_why": "trafd is a traffic collection daemon, closer to a collector.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "BSD traffic accounting and monitoring daemon"
+  }
+ ],
+ "vnStat": [
+  {
+   "first_why": "Local network traffic logger; no alerting; borderline though in Wikipedia System monitors.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Network traffic monitor in Wikipedia's System monitors category"
+  }
+ ]
+}

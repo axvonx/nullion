@@ -29,3 +29,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - ExpressCard (suggested: leak) — ExpressCard is an internal expansion slot card standard, out of scope.
+
+## 2026-12-18
+
+- MHF (suggested: race) — MHF is a miniature RF connector listing mislinked; not a computer port answer.
+- SHV (suggested: heisenbug) — SHV is a high-voltage RF connector, not a computer port.
+- SMC (suggested: heisenbug) — SMC is an RF connector, not a computer port.
+- SDI | Serial digital interface (suggested: race) — Signal standard carried on BNC; it names no connector of its own.
+- TDIF (suggested: race) — Tascam audio signal standard carried on a DB-25; it is not its own connector.
+- Triaxial (suggested: race) — Names a cable type, not a connector; the article only redirects to Wiktionary.
+- Planar Crown connector (suggested: heisenbug) — Test-equipment RF connector, not a computer port or connector.
+- Pogo pin (suggested: leak) — Spring-loaded contact mechanism, not a named port or connector.
+- Zoomed Video port (suggested: heisenbug) — Video bus inside the PC Card slot, not a connector of its own.

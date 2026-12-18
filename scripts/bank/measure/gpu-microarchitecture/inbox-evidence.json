@@ -1,12 +1,4 @@
 {
- "AMD Horus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AMD_Horus",
-   "text": "AMD Horus",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "ATI Mach": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
@@ -293,14 +285,6 @@
    "when": "2026-12-07"
   }
  ],
- "Intel i752": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units",
-   "text": "i752",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Intel740": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units",
@@ -369,38 +353,6 @@
    "when": "2026-12-06"
   }
  ],
- "Navi 1x": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
-   "text": "Navi 1X",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Navi 2x": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
-   "text": "Navi 2X",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Navi 3X": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
-   "text": "Navi 3X",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Navi 4X": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
-   "text": "Navi 4X",
-   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "PICA200": [
   {
    "source": "https://en.wikipedia.org/wiki/PICA200",
@@ -453,12 +405,44 @@
    "when": "2026-12-06"
   }
  ],
+ "RDNA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+   "text": "Navi 1X",
+   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RDNA 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+   "text": "Navi 2X",
+   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RDNA 3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+   "text": "Navi 3X",
+   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "RDNA 3.5": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "RDNA 4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+   "text": "Navi 4X",
+   "via": "authority-finds.py (gpu-microarchitecture.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "RSX": [
@@ -563,14 +547,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
    "text": "UDNA",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Vera Rubin": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_eponyms_of_Nvidia_GPU_microarchitectures",
-   "text": "Vera Rubin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

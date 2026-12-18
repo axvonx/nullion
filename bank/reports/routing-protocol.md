@@ -205,3 +205,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Segment Routing -> SR-MPLS.
 - Rejected to design/inbox-rejected/routing-protocol.md: 0.
 - Left for you in the Inbox: 8 (4 unsure, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 03:01 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): LISP, MeshCore.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/routing-protocol.md: 1.
+- Left for you in the Inbox: 5 (1 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -203,3 +203,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/computational-geometry-algorithm.md: 2.
 - Left for you in the Inbox: 30 (30 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:26 UTC (Sonnet; its 22 unsure to Opus, which answered 21; precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Beam tracing, Ray casting, Optimal Transportation Curve Reconstruction, Kinetic space partition, Seidel's algorithm, Kinetic Surface Reconstruction, Discrete skeleton evolution, Grassfire transform, Jump flooding algorithm.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/computational-geometry-algorithm.md: 16.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

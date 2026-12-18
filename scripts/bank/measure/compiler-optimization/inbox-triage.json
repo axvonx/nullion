@@ -1,0 +1,33 @@
+{
+ "Constant folding and propagation": [
+  {
+   "first_why": "Combines two optimizations (constant folding, constant propagation); not a single answer, may need splitting.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "constant folding",
+   "outcome": "aliased to constant folding",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Common combined name; Wikipedia's constant folding article covers both under that title."
+  }
+ ],
+ "Defunctionalization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Defunctionalization is a named compile-time program transformation, used in compilers to eliminate higher-order functions."
+  }
+ ],
+ "Inline caching": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:09 UTC",
+   "why": "Inline caching is a named runtime optimization listed in Wikipedia's Compiler optimizations category."
+  }
+ ]
+}

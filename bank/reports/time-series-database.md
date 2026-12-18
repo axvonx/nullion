@@ -183,3 +183,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): M3 -> M3DB.
 - Rejected to design/inbox-rejected/time-series-database.md: 2.
 - Left for you in the Inbox: 18 (18 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:35 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Lindorm, Argus, Thanos, Informix TimeSeries, μts.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/time-series-database.md: 9.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -28,3 +28,25 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Windows CE Palm-size PC | Devices named " Palm-size PC (suggested: heisenbug) — Constructed fragment of a device class, not a Windows version name.
 - Windows CE Handheld PC | Devices named "handheld PC (suggested: heisenbug) — Constructed fragment of a device class, not a Windows version name.
+
+## 2026-12-18
+
+- Handheld PC (suggested: race) — Windows CE device form factor, not an OS version name
+- Palm-size PC (suggested: race) — Windows CE device form factor, not an OS version name
+- Albany (suggested: heisenbug) — Codename for a Microsoft consumer software bundle, not Windows
+- Alexandria (suggested: heisenbug) — Not a Windows codename
+- Anaheim (suggested: heisenbug) — Codename for Chromium-based Edge, a browser
+- April Test Release (suggested: heisenbug) — Pre-release test build, not a version
+- Cascadia (suggested: heisenbug) — Codename for Windows Terminal, a component
+- Denali (suggested: heisenbug) — Codename for SQL Server 2012
+- Everett (suggested: heisenbug) — Codename for Visual Studio .NET 2003
+- Falcon (suggested: heisenbug) — Codename for Microsoft Message Queuing
+- Fiji (suggested: heisenbug) — Fiji became Media Center TV Pack, an add-on, not a Windows version
+- Frosting (suggested: heisenbug) — Frosting was Plus! for Windows 95, an add-on pack
+- Hermes (suggested: heisenbug) — Hermes was Systems Management Server, not Windows
+- KittyHawk (suggested: heisenbug) — KittyHawk was Visual Studio LightSwitch
+- Rainier (suggested: heisenbug) — Rainier was Visual Studio .NET 2002
+- Utopia (suggested: heisenbug) — Utopia was Microsoft Bob
+- Viper (suggested: heisenbug) — Viper was Microsoft Transaction Server
+- EBS 2008 (suggested: race) — Essential Business Server 2008 is a Windows Server-based product, not a Windows version itself.
+- Embedded Compact Extended (suggested: race) — Single-board computer form factor, not Windows

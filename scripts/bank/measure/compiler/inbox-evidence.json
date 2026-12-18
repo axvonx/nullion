@@ -132,14 +132,6 @@
    "when": "2026-12-06"
   }
  ],
- "Cranelift": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cranelift",
-   "text": "Compiler backend written in Rust",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Cray C/C++": [
   {
    "source": "unknown",
@@ -683,14 +675,6 @@
    "when": "2026-12-06"
   }
  ],
- "LuaJIT": [
-  {
-   "source": "https://en.wikipedia.org/wiki/LuaJIT",
-   "text": "Just-in-time compiler for the Lua programming language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "MCP COBOL": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_compilers",
@@ -944,27 +928,6 @@
    "when": "2026-12-07"
   }
  ],
- "Psyco": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_compilers",
-   "text": "Psyco",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_compilers",
-   "text": "Psyco",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 759",
-   "text": "Psyco",
-   "under": "refs/wikipedia-lists/List_of_compilers.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "PyPy": [
   {
    "source": "batch-00.txt line 763",
@@ -1002,14 +965,6 @@
    "when": "2026-12-06"
   }
  ],
- "Ragel": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Ragel",
-   "text": "Finite state machine compiler",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Rakudo": [
   {
    "source": "https://en.wikipedia.org/wiki/Rakudo",
@@ -1030,14 +985,6 @@
    "text": "RealView Compilation Tools",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Regulus Grammar Compiler": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Regulus_Grammar_Compiler",
-   "text": "Regulus Grammar Compiler",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Retro Forth": [
@@ -1330,14 +1277,6 @@
    "source": "https://en.wikipedia.org/wiki/Comparison_of_compilers",
    "text": "ciforth [ 83 ] [ 84 ] [ 85 ]",
    "via": "authority-finds.py (compiler.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "esbuild": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Esbuild",
-   "text": "Open-source JavaScript module bundler written in Go",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

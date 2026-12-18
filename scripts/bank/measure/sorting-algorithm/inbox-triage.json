@@ -1,0 +1,14 @@
+{
+ "K-way merge": [
+  {
+   "first_why": "Merges k sorted lists; in sorting category but a merge step, not clearly a sort or merge sort variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:34 UTC",
+   "why": "Merge procedure combining already-sorted lists; a component of merge sort, not a sort."
+  }
+ ]
+}

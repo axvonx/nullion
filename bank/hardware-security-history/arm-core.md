@@ -71,6 +71,7 @@ id: arm-core · domain: hardware-security-history · status: approved
 - Exynos M1 | Samsung Exynos M1 (auto)
 - ARM710a (auto)
 - Sheeva (auto)
+- Mongoose | Samsung Mongoose (auto)
 
 ## Heisenbug
 - C1-Nano | Arm C1-Nano (auto)
@@ -144,7 +145,7 @@ id: arm-core · domain: hardware-security-history · status: approved
 - FA726TE | Faraday FA726TE (auto)
 - FMP626TE (auto)
 - FA606TE | Faraday FA606TE (auto)
-- K12 (auto)
+- K12 | AMD K12 (auto)
 - Marvell PJ4 | Marvell P4J | PJ4 (auto)
 - Broadcom Brahma-B15 | Brahma-B15 (auto)
 - HiSilicon TaiShan v110 | TaiShan v110 (auto)
@@ -155,7 +156,5 @@ id: arm-core · domain: hardware-security-history · status: approved
   note: ARM1 was the first ARM processor (Acorn, 1985); it worked first time, and it drew so little power that it kept running with its supply disconnected, powered only by leakage through its I/O pins.
 
 ## Inbox
-- Mongoose (suggested: race)
 - X-Gene 2 (suggested: heisenbug)
 - X-Gene 3 | X-Gene 3 [ 76 ] (suggested: heisenbug)
-- AMULET (suggested: heisenbug)

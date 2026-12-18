@@ -1,0 +1,126 @@
+{
+ "Cluster with Auctions for Vector Search": [
+  {
+   "first_why": "Paper title on clustering with auctions for vector search; method name unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Paper title, not a typeable method name"
+  }
+ ],
+ "Faiss + Intel SVS": [
+  {
+   "first_why": "Faiss with Intel SVS is an integration config; SVS itself is the ANN library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Faiss backend integration config, not a distinct index design"
+  }
+ ],
+ "Faiss with NVIDIA cuVS": [
+  {
+   "first_why": "Faiss with cuVS is a GPU backend integration, not a separate design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Faiss GPU backend integration config, not a distinct design"
+  }
+ ],
+ "IVFPQR": [
+  {
+   "of": "IVF-PQ",
+   "outcome": "aliased to IVF-PQ",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "IVFPQR is IVFPQ with refinement; a variant of IVF-PQ, class name in FAISS."
+  }
+ ],
+ "Knowhere": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Knowhere is Milvus's vector search engine, listed in ann-benchmarks."
+  }
+ ],
+ "PDX": [
+  {
+   "first_why": "PDX is a vertical data layout for vector search (CWI), not clearly an index.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "PDX is a vertical data layout used under indexes, not an index"
+  }
+ ],
+ "Practical near neighbor search via group testing": [
+  {
+   "first_why": "Paper title on group testing for near neighbor search; not a typeable method name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Paper title; the method's name is FLINNG"
+  }
+ ],
+ "RAFT": [
+  {
+   "first_why": "RAFT is NVIDIA's GPU library containing ANN algorithms; now cuVS; not clearly an index itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "NVIDIA RAFT GPU ANN library (CAGRA, IVF-PQ), named in ann-benchmarks"
+  }
+ ],
+ "Residual Quantization with Implicit Neural Codebooks": [
+  {
+   "first_why": "QINCo is a quantization method; this is its paper title, not name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Paper title; the method's name is QINCo"
+  }
+ ],
+ "Scalable Nearest Neighbor Search with Compact Codes": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Paper title, not a named index; a sentence-like title."
+  }
+ ],
+ "VQLite": [
+  {
+   "first_why": "VQLite is a small vector quantization library; unclear if it is a named ANN index.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:23 UTC",
+   "why": "Vector-quantization ANN search library listed on awesome-vector-search"
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+{
+ "1000BASE-T1": [
+  {
+   "first_why": "PHY type defined in 802.3bp, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3bp",
+   "outcome": "aliased to 802.3bp",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "The only PHY 802.3bp defines; usual name for that amendment"
+  }
+ ],
+ "1000BASE-X": [
+  {
+   "first_why": "PHY family defined in 802.3z, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3z",
+   "outcome": "aliased to 802.3z",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "PHY family defined by 802.3z Gigabit Ethernet"
+  }
+ ],
+ "100BASE-FX": [
+  {
+   "first_why": "PHY type from 802.3u, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3u",
+   "outcome": "aliased to Fast Ethernet",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "PHY variant defined by 802.3u Fast Ethernet"
+  }
+ ],
+ "100BASE-T1": [
+  {
+   "first_why": "PHY type from 802.3bw, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3bw",
+   "outcome": "aliased to 802.3bw",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "The only PHY 802.3bw defines"
+  }
+ ],
+ "100BASE-T2": [
+  {
+   "first_why": "PHY type from 802.3y, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3y",
+   "outcome": "aliased to 802.3y",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "The only PHY 802.3y defines"
+  }
+ ],
+ "100BASE-T4": [
+  {
+   "first_why": "PHY type from 802.3u, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3u",
+   "outcome": "aliased to Fast Ethernet",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "PHY variant defined by 802.3u Fast Ethernet"
+  }
+ ],
+ "100BASE-TX": [
+  {
+   "first_why": "PHY type from 802.3u, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3u",
+   "outcome": "aliased to Fast Ethernet",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "PHY variant defined by 802.3u Fast Ethernet"
+  }
+ ],
+ "100G/40G Ethernet": [
+  {
+   "first_why": "Common name for 802.3ba, but not an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3ba",
+   "outcome": "aliased to 100 Gigabit Ethernet",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Common name of the 802.3ba amendment"
+  }
+ ],
+ "10BASE-F": [
+  {
+   "first_why": "PHY family from 802.3j, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3j",
+   "outcome": "aliased to 802.3j",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "PHY family defined by 802.3j"
+  }
+ ],
+ "10BASE-FB": [
+  {
+   "first_why": "PHY type from 802.3j, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3j",
+   "outcome": "aliased to 802.3j",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "PHY variant defined by 802.3j"
+  }
+ ],
+ "10BASE-FL": [
+  {
+   "first_why": "PHY type from 802.3j, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3j",
+   "outcome": "aliased to 802.3j",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "PHY variant defined by 802.3j"
+  }
+ ],
+ "10BASE-T": [
+  {
+   "first_why": "PHY type from 802.3i, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3i",
+   "outcome": "aliased to 802.3i",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "The only PHY 802.3i defines; its usual name"
+  }
+ ],
+ "10BASE-T1L": [
+  {
+   "first_why": "PHY type from 802.3cg, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3cg",
+   "outcome": "aliased to 802.3cg",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "PHY variant defined by 802.3cg"
+  }
+ ],
+ "10BASE-T1S": [
+  {
+   "first_why": "PHY type from 802.3cg, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3cg",
+   "outcome": "aliased to 802.3cg",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "PHY variant defined by 802.3cg"
+  }
+ ],
+ "10GBASE-CX4": [
+  {
+   "first_why": "PHY type from 802.3ak, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3ak",
+   "outcome": "aliased to 802.3ak",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "The only PHY 802.3ak defines"
+  }
+ ],
+ "10GBASE-LRM": [
+  {
+   "first_why": "PHY type from 802.3aq, not named by an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3aq",
+   "outcome": "aliased to 802.3aq",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "The only PHY 802.3aq defines"
+  }
+ ],
+ "802.11au": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "No 802.11au exists; the source means 802.1Qau"
+  }
+ ],
+ "802.11av": [
+  {
+   "first_why": "802.3av is real; 802.11av is doubtful",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "No 802.11av amendment exists; scraped 'av' fragment"
+  }
+ ],
+ "802.11bt": [
+  {
+   "first_why": "Bare 'bt' from a Wikipedia list; unclear that 802.11bt exists as a project.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Fragment 'bt' is 802.3bt (PoE); 802.11bt is a wrong expansion"
+  }
+ ],
+ "802.11bu": [
+  {
+   "first_why": "Bare 'bu' from a Wikipedia list; unclear that 802.11bu exists as a project.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Fragment 'bu' is 802.1Qbu/802.3bu; 802.11bu is a wrong expansion"
+  }
+ ],
+ "802.11by": [
+  {
+   "first_why": "Bare 'by' from a Wikipedia list; unclear that 802.11by exists as a project.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Fragment 'by' is 802.3by (25G Ethernet); 802.11by is a wrong expansion"
+  }
+ ],
+ "802.1DP [ edit ]": [
+  {
+   "first_why": "Real 802.1DP, but the text includes an [edit] scrape artifact",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.1DP",
+   "outcome": "left: alias of '802.1DP', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Real 802.1DP aerospace TSN project; strip the [edit] artifact"
+  }
+ ],
+ "EPON": [
+  {
+   "first_why": "Common name for 802.3ah; not an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3ah",
+   "outcome": "aliased to Ethernet in the first mile",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "EPON is the PON part of 802.3ah, Ethernet in the First Mile"
+  }
+ ],
+ "Edge Virtual Bridging": [
+  {
+   "first_why": "Common name for 802.1Qbg amendment",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.1Qbg",
+   "outcome": "left: alias of '802.1Qbg', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Name of the 802.1Qbg amendment"
+  }
+ ],
+ "Ethernet (IEEE 802.3)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  }
+ ],
+ "Ethernet in the First Mile (IEEE 802.3ah)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  }
+ ],
+ "IEEE 802.1 Time-Sensitive Networking": [
+  {
+   "first_why": "TSN is a task group and project family, not a single number",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "IEEE 802.1 TSN task group and the standard family it defines"
+  }
+ ],
+ "IEEE 802.11ab": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "No 802.11ab exists; the source means 802.1AB"
+  }
+ ],
+ "IEEE 802.11ag": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "No 802.11ag exists; the source means 802.1ag"
+  }
+ ],
+ "IEEE 802.11be (Extremely High Throughput)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  }
+ ],
+ "IEEE 802.1AC-2012": [
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Dated edition of 802.1AC"
+  }
+ ],
+ "IEEE 802.1AC-2016": [
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Dated edition of 802.1AC"
+  }
+ ],
+ "IEEE 802.1AC-2016/Cor 1-2018": [
+  {
+   "of": "802.1AC",
+   "outcome": "left: alias of '802.1AC', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Corrigendum revision of 802.1AC; version string"
+  }
+ ],
+ "IEEE 802.1B-1992": [
+  {
+   "of": "802.1B",
+   "outcome": "left: alias of '802.1B', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Dated edition of 802.1B"
+  }
+ ],
+ "IEEE 802.1E-1990": [
+  {
+   "of": "802.1E",
+   "outcome": "left: alias of '802.1E', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Dated edition of 802.1E"
+  }
+ ],
+ "IEEE 802.1F-1993": [
+  {
+   "of": "802.1F",
+   "outcome": "left: alias of '802.1F', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Dated edition of 802.1F"
+  }
+ ],
+ "IEEE 802.1G-1996": [
+  {
+   "of": "802.1G",
+   "outcome": "left: alias of '802.1G', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Dated edition of 802.1G"
+  }
+ ],
+ "IEEE 802.21 (Media Independent Handover)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  }
+ ],
+ "IsoEthernet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "IsoEthernet is the common name of IEEE 802.9"
+  }
+ ],
+ "Li-Fi (IEEE 802.11bb)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  }
+ ],
+ "MAC Bridges": [
+  {
+   "of": "802.1D",
+   "outcome": "aliased to 802.1D",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "802.1D is titled MAC Bridges"
+  }
+ ],
+ "Multiple Registration Protocol": [
+  {
+   "first_why": "Name of 802.1ak amendment; not an 802 number",
+   "found_n": 3,
+   "judge": "opus",
+   "of": "802.1ak",
+   "outcome": "left: alias of '802.1ak', which is no tiered answer",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Name of the 802.1ak amendment"
+  }
+ ],
+ "P802.1aa": [
+  {
+   "first_why": "Project designation with P prefix; may be a withdrawn draft",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Real IEEE 802.1 project, an amendment to 802.1X"
+  }
+ ],
+ "P802.1r": [
+  {
+   "first_why": "Project designation with P prefix; may be a withdrawn draft",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "802.1r, real 802.1 amendment project (GPRP), listed on IEEE 802.1 page"
+  }
+ ],
+ "P802.1y": [
+  {
+   "first_why": "Project designation with P prefix; may be a withdrawn draft",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "802.1y, real 802.1D maintenance amendment project listed on IEEE 802.1 page"
+  }
+ ],
+ "P802.1z": [
+  {
+   "first_why": "Project designation with P prefix; may be a withdrawn draft",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "802.1z, real 802.1 project listed on IEEE 802.1 page; withdrawn still counts"
+  }
+ ],
+ "StarLAN": [
+  {
+   "first_why": "StarLAN was standardized as 802.3e (1BASE5); owner should decide whether it is its own answer or an alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.3e",
+   "outcome": "aliased to 802.3e",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "StarLAN 1BASE5 is the common name of the 802.3e amendment"
+  }
+ ],
+ "Ultra High Reliability (UHR)": [
+  {
+   "first_why": "Name of the 802.11bn project; not an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.11bn",
+   "outcome": "aliased to 802.11bn",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Ultra High Reliability is the 802.11bn project name"
+  }
+ ],
+ "Virtual Bridged Local Area Networks (802.1Q)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  }
+ ],
+ "Wake-up Radio (WUR)": [
+  {
+   "first_why": "Name of the 802.11ba amendment; not an 802 number",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "802.11ba",
+   "outcome": "aliased to 802.11ba",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Wake-up Radio is the 802.11ba amendment name"
+  }
+ ],
+ "Wi-Fi 4 (802.11n)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  }
+ ],
+ "Wi-Fi 5 (802.11ac)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  }
+ ]
+}

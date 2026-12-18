@@ -22,3 +22,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Astalavista | Astalavista.box.sk (suggested: race) — Astalavista is a security website with a search function, not a general engine.
 - TEK search engine (suggested: heisenbug) — Generic title for a search engine technology, not a named product.
 - TREX search engine (suggested: heisenbug) — SAP TREX is an enterprise search library/server component, out of scope.
+
+## 2026-12-18
+
+- AppleSearch (suggested: heisenbug) — Desktop/server file search for AppleShare, out of scope.
+- Deepfish | Microsoft Live Labs Deepfish (suggested: heisenbug) — Mobile web browser experiment, not a search engine.
+- Scout (suggested: heisenbug) — Travel fare booking search, not a web index.

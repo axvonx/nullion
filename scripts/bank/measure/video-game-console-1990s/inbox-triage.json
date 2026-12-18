@@ -1,0 +1,134 @@
+{
+ "Children's Discovery System": [
+  {
+   "first_why": "Mattel educational handheld; release date unverified and may duplicate line 4.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Mattel handheld introduced 1981, before the 1990s."
+  }
+ ],
+ "Dendy": [
+  {
+   "first_why": "Russian Famicom clone line from 1992; clone family, not clearly a single console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Russian Famiclone console sold under its own name from 1992."
+  }
+ ],
+ "Mattel Children's Discovery System": [
+  {
+   "first_why": "Same product as line 3 under its full name; dates unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Same 1981 Mattel product; before the 1990s."
+  }
+ ],
+ "PC-50x family": [
+  {
+   "first_why": "Family of Famiclones; unclear whether it is a named single console.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Pong console family from 1977; outside the decade."
+  }
+ ],
+ "Palmtex Portable Videogame System": [
+  {
+   "first_why": "Handheld whose release year is unverified, possibly 1989 or 1990.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Palmtex handheld introduced 1984, before the 1990s."
+  }
+ ],
+ "Pegasus": [
+  {
+   "first_why": "Polish Famiclone of the 1990s; clone naming and date unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.)",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Polish Famiclone home console of the 1990s under its own name."
+  }
+ ],
+ "PocketStation": [
+  {
+   "first_why": "1998 PlayStation peripheral with its own games; add-on versus console is unclear.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.)",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "1998 handheld that runs its own games; listed among handheld consoles."
+  }
+ ],
+ "TeraDrive": [
+  {
+   "first_why": "1991 Mega Drive and PC hybrid; console status is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "IBM PC-compatible home computer with built-in Mega Drive, not standalone console."
+  }
+ ],
+ "Terebikko": [
+  {
+   "first_why": "Bandai 1995 video-tape toy; unclear it runs game software as a console.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Bandai Terebikko introduced 1988, before the 1990s."
+  }
+ ],
+ "Turnir": [
+  {
+   "first_why": "Obscure Famiclone-type console; release date and status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Soviet Pong console from 1978; outside the decade."
+  }
+ ],
+ "Zemmix": [
+  {
+   "first_why": "Korean MSX-based console; release date and console-versus-computer status need checking.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/3; flagged (stayed in the Inbox): PocketStation (PocketStation (1999) is a memory card peripheral/handheld add-on that needs a PlayStation, so it is out as an add-on rather than a standalone console.); Pegasus (Pegasus is a Polish Famicom/NES clone (early 1990s) and the Wikipedia article is a clone console; the generic name is ambiguous and it is a variant of the NES hardware, so rejected.); Dendy (Dendy is a Russian clone of the NES/Famicom (1992), a regional hardware clone of a pre-1990 console design; the source lists it as a series of consoles, but it is better treated as a Famicom clone and not a distinct 1990s console entry. Unsure it fits, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "MSX-based machine first released 1985; outside decade and computer-derived."
+  }
+ ]
+}

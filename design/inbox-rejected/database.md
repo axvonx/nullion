@@ -38,3 +38,22 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Tokyo Tyrant (suggested: heisenbug) — Tokyo Tyrant is a server frontend for Tokyo Cabinet.
 - Microsoft Analysis Services (suggested: leak) — OLAP component of SQL Server, not a standalone DBMS.
 - TinySPARQL (suggested: heisenbug) — File indexing and search tool, a SPARQL store component, not a DBMS
+
+## 2026-12-18
+
+- Bitcask (suggested: race) — Riak's storage backend; scope excludes storage engines of a DBMS
+- Manticore Search (suggested: race) — Search engine; scope excludes search engines
+- Marqo (suggested: heisenbug) — Vector search engine; scope excludes search engines
+- UniData / UniVerse (suggested: race) — Two products combined in one line
+- Vespa (suggested: leak) — Search/serving engine; scope excludes search engines
+- Shore-MT (suggested: heisenbug) — Storage manager component, not a full DBMS
+- ToplingDB (suggested: heisenbug) — RocksDB fork storage engine; scope excludes storage engines
+- DeepDB (suggested: heisenbug) — Sold as a MySQL storage engine replacing InnoDB; component, out of scope
+- Magma (suggested: heisenbug) — Couchbase's storage engine; component of a DBMS
+- Artade (suggested: heisenbug) — Biological data collection, not a DBMS
+- Brix (suggested: heisenbug) — Protein structure data collection, not a DBMS
+- CAMPUS (suggested: heisenbug) — Plastics material-property data collection, not a DBMS
+- DIMA (suggested: heisenbug) — Protein domain interaction data collection, not a DBMS
+- Islander (suggested: heisenbug) — Genomic islands data collection, not a DBMS
+- Leiden Open Variation Database (suggested: heisenbug) — Variant-curation web application and data collection, not a DBMS
+- SPIKE (suggested: heisenbug) — A biology database of data, not a DBMS

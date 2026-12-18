@@ -1,0 +1,80 @@
+{
+ "Automatic mutual exclusion": [
+  {
+   "first_why": "Parallel programming paradigm replacing locks with atomic sections; not clearly a lock type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (stayed in the Inbox): mtx_pool (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.); Data Locking (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:00 UTC",
+   "why": "Programming paradigm replacing locks with atomic sections, not a lock"
+  }
+ ],
+ "Code locking": [
+  {
+   "first_why": "Oracle Solaris locking strategy (code vs data locking); a design approach, not clearly a named lock type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/4; flagged (stayed in the Inbox): mtx_pool (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.); Data Locking (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:00 UTC",
+   "why": "Named Solaris locking scheme: one lock guards a code region, like the big kernel lock"
+  }
+ ],
+ "Data Locking": [
+  {
+   "first_why": "Solaris locking strategy concept, not clearly a named lock type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.)",
+   "run": "precision check 2/4; flagged (stayed in the Inbox): mtx_pool (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.); Data Locking (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:00 UTC",
+   "why": "Named Solaris locking scheme: locks guard data structures rather than code"
+  }
+ ],
+ "Distributed lock manager": [
+  {
+   "first_why": "Distributed lock manager is a system/component; borderline against distributed lock.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (stayed in the Inbox): mtx_pool (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.); Data Locking (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:00 UTC",
+   "why": "Lock-managing system component, not a type of lock itself"
+  }
+ ],
+ "Double-ended synchronization": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/4; flagged (stayed in the Inbox): mtx_pool (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.); Data Locking (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:00 UTC",
+   "why": "Synchronization of double-ended queue ends; control scheme, not a lock type."
+  }
+ ],
+ "Wound-Wait": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/4; flagged (stayed in the Inbox): mtx_pool (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.); Data Locking (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:00 UTC",
+   "why": "Wound-wait is a named deadlock-avoiding ww mutex scheme; ww mutex is in scope."
+  }
+ ],
+ "mtx_pool": [
+  {
+   "first_why": "FreeBSD mutex pool facility; real but more an API/pool than a lock type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.)",
+   "run": "precision check 2/4; flagged (stayed in the Inbox): mtx_pool (FreeBSD mtx_pool(9) is an API for a pool of mutexes (a facility/functions), not a named lock kind; it is a binding of mutex.); Data Locking (Generic granularity concept (lock data vs code) from Oracle docs; duplicates the idea of fine-grained locking rather than a named kind of lock.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:00 UTC",
+   "why": "FreeBSD pool mutexes, a lock type listed in locking(9)"
+  }
+ ]
+}

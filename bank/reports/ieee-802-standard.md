@@ -243,3 +243,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): ISO/IEC 8802-5 -> Token Ring.
 - Rejected to design/inbox-rejected/ieee-802-standard.md: 2.
 - Left for you in the Inbox: 52 (44 unsure, 8 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:58 UTC (Sonnet; its 32 unsure to Opus, which answered 32; precision check 2/6; flagged (stayed in the Inbox): P802.1y (P-prefixed draft form of 802.1y, a variant spelling of the 802.1y number rather than a distinct standard name.); P802.1z (P-prefixed draft form of 802.1z, a variant spelling of the 802.1z number rather than a distinct standard name.); P802.1r (P-prefixed draft form of 802.1r (GARP Proposed Extensions), a variant spelling of the 802.1r number rather than a distinct standard name.); P802.1aa (A draft project designation (P prefix) for an 802.1 amendment, listed on the Wikipedia IEEE 802.1 page; it duplicates the form 802.1aa, which is a withdrawn/merged project number, so counts as the P-prefixed variant rather than a separate standard name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): IEEE 802.1 Time-Sensitive Networking, IsoEthernet.
+- Folded into an existing answer as an alias (21): 1000BASE-T1 -> 802.3bp, 1000BASE-X -> 802.3z, 100BASE-FX -> Fast Ethernet, 100BASE-T1 -> 802.3bw, 100BASE-T2 -> 802.3y, 100BASE-T4 -> Fast Ethernet, 100BASE-TX -> Fast Ethernet, 100G/40G Ethernet -> 100 Gigabit Ethernet, 10BASE-F -> 802.3j, 10BASE-FB -> 802.3j, 10BASE-FL -> 802.3j, 10BASE-T -> 802.3i, 10BASE-T1L -> 802.3cg, 10BASE-T1S -> 802.3cg, 10GBASE-CX4 -> 802.3ak, 10GBASE-LRM -> 802.3aq, EPON -> Ethernet in the first mile, Ultra High Reliability (UHR) -> 802.11bn, Wake-up Radio (WUR) -> 802.11ba, MAC Bridges -> 802.1D, StarLAN -> 802.3e.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/ieee-802-standard.md: 7.
+- Left for you in the Inbox: 22 (14 unsure, 0 proposed aliases, 8 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

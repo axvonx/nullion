@@ -42,7 +42,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - 3Dc | ATI2 (auto)
 - RGTC | Red Green Texture Compression (auto)
 - LATC | Luminance Alpha Texture Compression (auto)
-- Crunch | CRN (auto)
+- Crunch | CRN | Crunch (DXT1) | RGB Crunched DXT1 | Crunch (ETC1) | RGB Crunched ETC | Crunch (DXT5) | RGBA Crunched DXT5 | Crunch (ETC2A) | RGBA Crunched ETC2 (auto)
 - RGBE (auto)
 - GNF (auto)
 - DXT2 (auto)
@@ -56,11 +56,5 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
   note: 3dfx open-sourced FXT1 in 1999 to beat the patented S3TC; S3TC became DXT and won, and Nvidia bought 3dfx's assets the next year.
 
 ## Inbox
-- Block linear (suggested: heisenbug)
 - VQ texture (suggested: race)
 - ETC2 RGB8A1 (punch-through alpha) | RGB + 1-bit Alpha Compressed ETC2 4 bits (suggested: race)
-- Crunch (DXT1) | RGB Crunched DXT1 (suggested: race)
-- Crunch (ETC1) | RGB Crunched ETC (suggested: race)
-- Crunch (DXT5) | RGBA Crunched DXT5 (suggested: race)
-- Crunch (ETC2A) | RGBA Crunched ETC2 (suggested: heisenbug)
-- UASTC PAT (suggested: heisenbug)

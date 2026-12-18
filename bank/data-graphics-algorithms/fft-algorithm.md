@@ -19,6 +19,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Goertzel algorithm (auto)
 - Sparse FFT | SFFT (auto)
 - cache-oblivious FFT | cache-oblivious (auto)
+- Sparse Fourier transform (auto)
 
 ## Heisenbug
 - Bailey's FFT algorithm | four-step FFT | Bailey's FFT (auto)
@@ -62,7 +63,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Singleton FFT (auto)
 - Temperton FFT (auto)
 - Sorensen real-valued FFT (auto)
-- radix-2^2 FFT (auto)
+- radix-2^2 FFT | radix-2² (auto)
 - chirp transform algorithm (auto)
 - radix-4 Stockham FFT (auto)
 - Good-Thomas algorithm | Prime-factor FFT algorithm | prime-factor FFT | Good-Thomas | Good-Thomas FFT | prime-factor algorithm | PFA (auto)
@@ -70,7 +71,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Schönhage-Strassen (auto)
 - split-radix FFT | Split-radix FFT algorithm (auto)
 - Schönhage-Strassen transform (auto)
-- cyclotomic fast Fourier transform (auto)
+- cyclotomic fast Fourier transform | cyclotomic FFT (auto)
 - irrational base discrete weighted transform | IBDWT (auto)
   note: Crandall and Fagin's 1994 IBDWT does multiplication modulo a Mersenne number without zero-padding, and it is the FFT at the heart of GIMPS's Prime95, which has found every record Mersenne prime since 1996.
 - Bruun's algorithm (auto)
@@ -79,7 +80,3 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Danielson-Lanczos algorithm | Danielson-Lanczos FFT
   note: Danielson and Lanczos published a recursive halving FFT in 1942 for X-ray crystallography computations, 23 years before Cooley and Tukey's 1965 paper.
-
-## Inbox
-- Group FFT | Group FFTs (suggested: race)
-- Sparse Fourier transform (suggested: race)

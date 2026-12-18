@@ -41,7 +41,7 @@ id: web-server · domain: languages-tools · status: approved
 - WildFly | JBoss AS | JBoss Application Server (auto)
 - Zope | Zope Application Server (auto)
 - IBM WebSphere Application Server (auto)
-- Oracle WebLogic Server (auto)
+- Oracle WebLogic Server | WLS (auto)
 - Windows httpd | Windows httpd 1.4 (auto)
 
 ## Race condition
@@ -66,6 +66,9 @@ id: web-server · domain: languages-tools · status: approved
 - SAP NetWeaver Application Server | SAP NetWeaver AS (auto)
 - IBM WebSphere Application Server Community Edition | WASCE (auto)
 - Twisted Web (auto)
+- SAP NetWeaver | NetWeaver (auto)
+- Virtuoso Universal Server (auto)
+- RoadRunner (auto)
 
 ## Heisenbug
 - micro_httpd (auto)
@@ -137,23 +140,14 @@ id: web-server · domain: languages-tools · status: approved
 - TivoWeb (auto)
 - WWW Interactive Multipurpose Server | WIMS (auto)
 - Webduino (auto)
+- Perlbal (auto)
+- Mobile Web Server (auto)
 
 ## Bit Flip
 - khttpd
   note: khttpd was a web server that ran inside the Linux kernel itself; it shipped in the 2.4 kernel and was removed during the 2.5 development series.
 
 ## Inbox
-- SAP NetWeaver | NetWeaver (suggested: race)
 - OpenLink Virtuoso (suggested: race)
-- Perlbal (suggested: heisenbug)
 - Twisted (suggested: race)
-- Wt (suggested: heisenbug)
-- Virtuoso Universal Server (suggested: race)
-- Eventlet (suggested: leak)
-- eventlet.wsgi (suggested: race)
-- gevent (suggested: leak)
-- gevent.pywsgi (suggested: race)
-- Netius (suggested: heisenbug)
 - Copyparty (suggested: race)
-- Mobile Web Server (suggested: heisenbug)
-- RoadRunner (suggested: race)

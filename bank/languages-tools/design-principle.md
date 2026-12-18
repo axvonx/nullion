@@ -30,7 +30,7 @@ id: design-principle · domain: languages-tools · status: approved
 - YAGNI | You aren't gonna need it | You ain't gonna need it | YAGNI principle (auto)
 - Separation of content and presentation | Separation of presentation and content (auto)
 - Command–query separation | CQS (auto)
-- Three-click rule (auto)
+- Three-click rule | 3-click rule (auto)
 - defence in depth | Defense in depth (auto)
 - Separation of duties | segregation of duties (auto)
 - Principle of least astonishment | POLA | Principle of least surprise | Rule of least surprise (auto)
@@ -69,6 +69,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Minimize the accessibility of classes and members | Minimize accessibility of classes and members (auto)
 - Everything is a file (auto)
 - Privilege separation (auto)
+- The Zen of Python | Zen of Python (auto)
 
 ## Race condition
 - Gall's law (auto)
@@ -77,6 +78,8 @@ id: design-principle · domain: languages-tools · status: approved
 - Boy Scout Rule (auto)
 - Separation of mechanism and policy (auto)
 - Design by contract | DbC | Programming by contract (auto)
+- Local-first software (auto)
+- Offensive programming (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)
@@ -95,7 +98,7 @@ id: design-principle · domain: languages-tools · status: approved
 - Shannon's maxim (auto)
 - Rule of representation (auto)
 - Single level of abstraction principle (auto)
-- Rule of least power (auto)
+- Rule of least power | Principle of least power (auto)
 - Principle of orthogonal design (auto)
 - PACELC | PACELC design principle (auto)
 - Waterbed theory (auto)
@@ -114,6 +117,8 @@ id: design-principle · domain: languages-tools · status: approved
 - Service granularity principle (auto)
 - Service reusability principle (auto)
 - Service statelessness principle (auto)
+- Crash-only software | Crash-only design (auto)
+- Open implementation (auto)
 
 ## Bit Flip
 - Mechanical sympathy
@@ -122,9 +127,4 @@ id: design-principle · domain: languages-tools · status: approved
 ## Inbox
 - Avoid premature optimization (suggested: npe)
 - DRY (Don't Repeat Yourself) | Keep things DRY (suggested: npe)
-- Local-first software (suggested: race)
-- Offensive programming (suggested: race)
 - Tolerant Reader (suggested: race)
-- The Zen of Python | Zen of Python (suggested: leak)
-- Crash-only software (suggested: heisenbug)
-- Open implementation (suggested: heisenbug)

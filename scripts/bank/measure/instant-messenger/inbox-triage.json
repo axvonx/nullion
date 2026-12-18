@@ -1,0 +1,519 @@
+{
+ "AmIRC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC client for Amiga, not in scope"
+  }
+ ],
+ "Bersirc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC client, not in scope"
+  }
+ ],
+ "BitchX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC client, not a messenger by itself; IRC clients are not in scope list"
+  }
+ ],
+ "Boogie Chat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "XMPP chat client listed on xmpp.org"
+  }
+ ],
+ "Dtella": [
+  {
+   "first_why": "P2P chat/file sharing for campus networks; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Campus Direct Connect file-sharing network, not a messenger"
+  }
+ ],
+ "EFnet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC network, not a messenger service or client"
+  }
+ ],
+ "EncroChat": [
+  {
+   "first_why": "Encrypted phone/messaging network; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Encrypted messaging network and phones; messaging was its core use"
+  }
+ ],
+ "Ferdium": [
+  {
+   "first_why": "Ferdium aggregates messaging services; a client wrapper, not clearly a messenger itself",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Multi-service messaging client (Franz fork); multi-network clients are in scope"
+  }
+ ],
+ "Fluux": [
+  {
+   "first_why": "Fluux is XMPP server/platform tooling; likely out of scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Fluux may be ProcessOne's ejabberd hosting (server) or its newer client"
+  }
+ ],
+ "Fluxer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Instant messaging and VoIP software"
+  }
+ ],
+ "Freenode": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC network, not a messenger service or client"
+  }
+ ],
+ "GameSurge": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC network, not a messenger service or client"
+  }
+ ],
+ "Google Messages": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Google's RCS/SMS messaging app, a real messenger client"
+  }
+ ],
+ "Google Spaces": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Google group messaging app, discontinued"
+  }
+ ],
+ "GreenJab": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "XMPP client listed on xmpp.org"
+  }
+ ],
+ "IMPP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Instant Messaging and Presence Protocol, an IM protocol family"
+  }
+ ],
+ "IRCnet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC network, not a messenger service or client"
+  }
+ ],
+ "Jabber.org": [
+  {
+   "first_why": "Public Jabber server, service rather than messenger itself",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Public Jabber IM service people signed up to"
+  }
+ ],
+ "JabberCat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "XMPP client listed on xmpp.org"
+  }
+ ],
+ "KakaoGroup": [
+  {
+   "outcome": "left: the precision guard flagged it (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Korean group messaging app"
+  }
+ ],
+ "LeafChat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC client, not in scope"
+  }
+ ],
+ "Liaotianbao": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Chinese messaging app"
+  }
+ ],
+ "Libera Chat": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC network, not a messenger service or client"
+  }
+ ],
+ "Linphone": [
+  {
+   "first_why": "SIP softphone with IM; primarily voice/video calling",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "SIP client with IM; Wikipedia categorizes it as an instant messaging client"
+  }
+ ],
+ "MSN Chat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Microsoft's web chat service, real chat service"
+  }
+ ],
+ "Marco Polo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Video messaging app, real messenger service"
+  }
+ ],
+ "Migme": [
+  {
+   "first_why": "Social/messaging platform company; main purpose unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Formerly mig33, a mobile chat and IM community"
+  }
+ ],
+ "MySMS": [
+  {
+   "first_why": "SMS sync service; SMS-based, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Cross-platform texting app; SMS standards are out, not apps"
+  }
+ ],
+ "Nokia Mail and Nokia Chat": [
+  {
+   "first_why": "Nokia Chat was a mobile chat service, but bundled with mail; name is a combined title.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Combined article title for two products; not a typable answer"
+  }
+ ],
+ "OSCAR TOC": [
+  {
+   "outcome": "left: the precision guard flagged it (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "AOL TOC protocol, real IM protocol"
+  }
+ ],
+ "Omegle": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Random stranger chat website, not a messenger in the IM sense."
+  }
+ ],
+ "Romeo": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Social network and dating community; main purpose not messaging."
+  }
+ ],
+ "Rubika": [
+  {
+   "first_why": "Iranian super-app with messenger; main purpose mixed social media, video.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Iranian instant messenger; categorized as an IM client"
+  }
+ ],
+ "RusNet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC network, not a messenger service or client"
+  }
+ ],
+ "Serval Project": [
+  {
+   "first_why": "Mesh telephony project with messaging; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Serval Mesh offers MeshMS text messaging; listed among IM protocols"
+  }
+ ],
+ "Siemens OpenScape": [
+  {
+   "first_why": "Enterprise unified communications; messenger status borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Enterprise UC with IM, like Lync, which the scope includes"
+  }
+ ],
+ "Skype protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Skype's wire protocol carried IM; protocols are an in-scope sub-kind."
+  }
+ ],
+ "Smuxi": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IRC client; IRC is not listed as in scope here, though borderline."
+  }
+ ],
+ "Snapchat": [
+  {
+   "first_why": "Snapchat is a social/messaging app; main purpose debatable",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Primarily a messaging app; listed in IM comparisons"
+  }
+ ],
+ "Snow": [
+  {
+   "first_why": "Snow is an obscure listed IM protocol/client; unclear",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Listed messenger on three IM comparison pages; the article is a namesake"
+  }
+ ],
+ "Stravaganza": [
+  {
+   "first_why": "Listed XMPP software; unclear whether client or server",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "XMPP server software; servers are out of scope"
+  }
+ ],
+ "Symphony": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Symphony is a real secure workplace messaging platform for finance."
+  }
+ ],
+ "Unmute": [
+  {
+   "first_why": "Mobile voice messaging app; voice-message chat borderline, obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Voice-message app, not text messaging"
+  }
+ ],
+ "V&V Messenger": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "XMPP messenger listed on xmpp.org"
+  }
+ ],
+ "Yo": [
+  {
+   "first_why": "Yo sent only 'Yo' messages; messaging app but minimal, ambiguous with disambiguation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).)",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Yo app: a messaging app people used to message each other"
+  }
+ ],
+ "Zipit Wireless Messenger": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "A hardware device, not a messenger service, client or protocol."
+  }
+ ],
+ "Zumbl": [
+  {
+   "first_why": "Online chat service, but may be random video chat rather than IM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Random stranger video chat site, not an instant messenger"
+  }
+ ],
+ "another.im": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "XMPP messaging app listed on xmpp.org"
+  }
+ ],
+ "comic": [
+  {
+   "of": "Microsoft Comic Chat",
+   "outcome": "aliased to Microsoft Comic Chat",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Short form of Microsoft Comic Chat, an IRC client"
+  }
+ ],
+ "dm3": [
+  {
+   "first_why": "dm3 messaging protocol, obscure; verify",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Web3 messaging protocol listed among IM protocols"
+  }
+ ],
+ "rcirc": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Emacs IRC client, not a messenger by scope"
+  }
+ ]
+}

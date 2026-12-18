@@ -29,3 +29,22 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Category (suggested: heisenbug) — Ambiguous bare word 'category'; not a language feature as listed.
 - BSAVE (suggested: heisenbug) — BSAVE is a BASIC command/statement, not really a language feature construct.
 - Correlated subquery (suggested: leak) — Correlated subquery is an SQL query form, not a language feature construct.
+
+## 2026-12-18
+
+- Exception handling syntax (suggested: npe) — Comparison article title; exception handling is the feature.
+- Iteration in programming (suggested: off-by-one) — Descriptive article title; the feature is iteration.
+- Linear syntax (suggested: race) — Comparison section term, not a named language feature.
+- Partially implicit | Typing/Expression/Partially implicit (suggested: heisenbug) — Rosetta task path fragment, not a feature name.
+- Classless (suggested: race) — Bare adjective from comparison table; prototype-based is the feature.
+- Distributed computing | distributed (suggested: race) — Computing paradigm/field, not a language feature.
+- Dynamic (suggested: race) — Bare ambiguous adjective; fragment of dynamic typing or dispatch.
+- structured (suggested: leak) — Bare adjective; structured programming is a paradigm.
+- C file input/output (suggested: npe) — Standard library facility description, not a language feature name.
+- C signal handling (suggested: leak) — Standard library facility description, not a named feature.
+- Hierarchical and recursive queries in SQL (suggested: race) — Descriptive article title; recursive CTE is the feature.
+- Managed Extensions for C++ (suggested: heisenbug) — Language dialect/extension set, not a single feature.
+- Module SQL (suggested: race) — SQL binding style/language, not a language feature.
+- scanf (suggested: npe) — C library function, not a language feature.
+- Turtle graphics (suggested: leak) — Graphics method/library, not a language feature.
+- Update (suggested: race) — Generic bare word; SQL statement better named UPDATE statement.

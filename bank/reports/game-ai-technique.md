@@ -178,3 +178,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Deep Q-learning -> Q-learning.
 - Rejected to design/inbox-rejected/game-ai-technique.md: 1.
 - Left for you in the Inbox: 33 (32 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:28 UTC (Sonnet; its 24 unsure to Opus, which answered 24; precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Player-experience modeling, Soar, Crytek's Target Tracks Perception System, Interest Search, Neural Replicator Dynamics, Smart Zones.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/game-ai-technique.md: 22.
+- Left for you in the Inbox: 5 (4 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

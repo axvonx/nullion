@@ -38,3 +38,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - AnyHLS | https://github.com/AnyDSL/anyhls (suggested: heisenbug) — AnyHLS is a high-level synthesis library, not an HDL.
+
+## 2026-12-18
+
+- AMPLE (suggested: leak) — Mentor Graphics AMPLE is a tool scripting language, not an HDL
+- Hierarchical Asynchronous Circuit Kompiler Toolkit (suggested: heisenbug) — Names the HACKT toolkit, not its HAC language
+- PyCoRAM (suggested: heisenbug) — Python CoRAM memory-architecture framework, not a hardware language
+- http://darkroom-lang.org (suggested: heisenbug) — A URL, not a name; Darkroom is an image-processing language anyway.
+- BSDL | Boundary scan description language (suggested: race) — Describes boundary-scan test features, not hardware for simulation or synthesis

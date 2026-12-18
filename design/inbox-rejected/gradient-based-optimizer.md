@@ -21,3 +21,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - SdcaOptimizer (suggested: race) — SDCA is dual coordinate ascent, not a gradient-based parameter optimizer; also an API symbol.
 - Method of moving asymptotes (suggested: heisenbug) — MMA is a convex-approximation structural optimization method, not a gradient-update optimizer by scope.
+
+## 2026-12-18
+
+- Dark (suggested: heisenbug) — Likely the docs theme toggle (Light/Dark), not an optimizer
+- Polyak step size | optax.scale_by_polyak (suggested: race) — Step-size rule, akin to learning-rate schedules, which are out of scope

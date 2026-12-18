@@ -58,13 +58,14 @@ id: logging-library · domain: languages-tools · status: approved
 - plog (auto)
 - zlog (auto)
 - log4c (auto)
-- CocoaLumberjack (auto)
+- CocoaLumberjack | DDLog (auto)
 - go-log (auto)
 - log15 (auto)
 - Signale (auto)
 - XCGLogger (auto)
 - caarlos0/log (auto)
 - EasyLogger | https://github.com/armink/EasyLogger (auto)
+- tint (auto)
 
 ## Heisenbug
 - log4shib (auto)
@@ -104,26 +105,15 @@ id: logging-library · domain: languages-tools · status: approved
 - phuslu/log (auto)
 - zkits-logger (auto)
 - Timber (auto)
+- Perf4J (auto)
 
 ## Bit Flip
 - NanoLog
   note: Stanford's NanoLog, by Stephen Yang, Seo Jin Park and John Ousterhout and presented at USENIX ATC 2018, logs with a median latency of about 7 nanoseconds by extracting static log text at compile time and formatting messages later, offline.
 
 ## Inbox
-- Perf4J (suggested: heisenbug)
-- debug (suggested: race)
-- Exceptionless (suggested: race)
-- p6spy (suggested: heisenbug)
-- PSR-3 (suggested: race)
-- tint (suggested: race)
 - Pulse | https://github.com/kean/Pulse (suggested: race)
-- Symfony MonologBundle | https://github.com/symfony/monolog-bundle (suggested: race)
-- Logrusly (suggested: heisenbug)
-- slog-datadog (suggested: heisenbug)
 - slog-logrus (suggested: race)
-- slog-loki (suggested: heisenbug)
 - slog-multi (suggested: heisenbug)
-- slog-sentry (suggested: heisenbug)
-- slog-slack (suggested: heisenbug)
 - slog-zap (suggested: race)
 - slog-zerolog (suggested: race)

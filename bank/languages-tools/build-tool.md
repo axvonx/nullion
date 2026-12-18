@@ -45,7 +45,7 @@ id: build-tool · domain: languages-tools · status: approved
 - Stack | Haskell Stack (auto)
 - Buildr (auto)
 - Phing (auto)
-- Buildroot (auto)
+- Buildroot | OpenWrt Buildroot (auto)
 
 ## Race condition
 - Premake | premake4 | premake5 (auto)
@@ -115,6 +115,3 @@ id: build-tool · domain: languages-tools · status: approved
 
 ## Inbox
 - Yocto Project (suggested: leak)
-- Open Build Service (suggested: heisenbug)
-- OpenWrt Buildroot (suggested: heisenbug)
-- Incredibuild (suggested: race)

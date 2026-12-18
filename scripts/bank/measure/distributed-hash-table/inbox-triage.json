@@ -1,0 +1,130 @@
+{
+ "BitTorrent": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "A protocol/client, not a DHT itself; Mainline DHT is the answer."
+  }
+ ],
+ "Chimera": [
+  {
+   "outcome": "left: the precision guard flagged it (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Chimera is a known structured P2P overlay/DHT library (Tapestry/Pastry-based)."
+  }
+ ],
+ "Cjdns": [
+  {
+   "first_why": "Cjdns uses a DHT for routing; but is a network, not named as DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Mesh IPv6 network that uses a DHT internally, not named as one"
+  }
+ ],
+ "Elliptics": [
+  {
+   "first_why": "Elliptics uses DHT-style distributed storage; unclear if named as DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Yandex storage explicitly designed as a ring-based distributed hash table"
+  }
+ ],
+ "Freenet": [
+  {
+   "first_why": "Scope lists Freenet's key routing; bare Freenet is the system, not the DHT.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Freenet's key routing",
+   "outcome": "left: alias of \"Freenet's key routing\", which is no tiered answer",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Players name Freenet for its key-based routing DHT"
+  }
+ ],
+ "GNUnet": [
+  {
+   "first_why": "GNUnet uses a R5N DHT, but bare name is the framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.)",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "GNUnet's R5N DHT; key-based routing overlay, commonly named as GNUnet DHT"
+  }
+ ],
+ "I2P": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Anonymity network; uses Kademlia netDb but not named as a DHT."
+  }
+ ],
+ "IPFS": [
+  {
+   "first_why": "Scope accepts IPFS DHT; bare IPFS is the whole system.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "IPFS Kademlia DHT",
+   "outcome": "aliased to IPFS Kademlia DHT",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Bare IPFS names the system whose DHT is in scope"
+  }
+ ],
+ "Tox": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Messaging protocol; uses a DHT but is not itself one."
+  }
+ ],
+ "Tuotu": [
+  {
+   "first_why": "Obscure; cannot confirm it is a DHT design.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "File-sharing client, not a named DHT design or system"
+  }
+ ],
+ "YaCy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "P2P search engine using a DHT, not a DHT design."
+  }
+ ],
+ "etree": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:27 UTC",
+   "why": "Listed as a Wikipedia DHT page link, but it is a music archive, not a DHT."
+  }
+ ]
+}

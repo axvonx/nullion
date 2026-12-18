@@ -56,6 +56,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Hyde (auto)
 - Ikiwiki (auto)
 - Farvardin (auto)
+- Apache Doxia | Doxia (auto)
 
 ## Heisenbug
 - 20ful (auto)
@@ -370,7 +371,7 @@ id: static-site-generator · domain: languages-tools · status: approved
 - Scroll (auto)
 - Slick (auto)
 - Tapestry (auto)
-- Harp (auto)
+- Harp | Harp.js (auto)
 - Finch (auto)
 - Hydrogen (auto)
 - Expose (auto)
@@ -390,4 +391,3 @@ id: static-site-generator · domain: languages-tools · status: approved
 
 ## Inbox
 - Umi | umijs (suggested: leak)
-- Apache Doxia | Doxia (suggested: race)

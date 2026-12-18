@@ -29,3 +29,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - D for Xcode (suggested: heisenbug) — D for Xcode is a plugin for Xcode.
 - Eclipse GDT (suggested: heisenbug) — Eclipse GDT is a plugin for Eclipse.
 - Integrated Project Support Environment (suggested: heisenbug) — Generic concept of project support environments, not a named product.
+
+## 2026-12-18
+
+- IBM Rational Software Modeler | Rational Software Modeler (suggested: heisenbug) — UML modelling tool, not a programming IDE with build and debug.
+- SOFA (suggested: heisenbug) — SOFA is a simulation framework, not an IDE.
+- URBI (suggested: heisenbug) — Robotics middleware platform and scripting language, not an IDE.
+- Interactive C (suggested: heisenbug) — C dialect and compiler for robot boards, not a named IDE.
+- Rodin Platform | Rodin tool (suggested: heisenbug) — Event-B formal modelling and proof tool, not a programming IDE.
+- TeXShop (suggested: heisenbug) — TeX editor for documents, not a programming IDE.

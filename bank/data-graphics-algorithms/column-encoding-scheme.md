@@ -15,6 +15,9 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Gorilla (auto)
 - Plain (auto)
 
+## Memory leak
+- Huffman coding (auto)
+
 ## Race condition
 - FastLanes (auto)
 - AZ64 (auto)
@@ -72,7 +75,3 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 ## Bit Flip
 - Varint-G8IU
   note: Varint-G8IU was introduced in the CIKM 2011 paper 'SIMD-Based Decoding of Posting Lists' from Amazon's A9, co-authored by Alexander Stepanov, creator of the C++ Standard Template Library.
-
-## Inbox
-- Huffman coding (suggested: leak)
-- Variant Shredding (suggested: race)

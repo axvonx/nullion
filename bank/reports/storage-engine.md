@@ -194,3 +194,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/storage-engine.md: 3.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:34 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 2/3; flagged (stayed in the Inbox): whippet-db (Found only on an awesome-db list; I can't confirm it's a real, named storage engine. Unsure it exists, so rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): InfinityDB, Perst.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/storage-engine.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

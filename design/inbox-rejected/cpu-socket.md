@@ -23,3 +23,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Slot 1 (suggested: leak) — Slot 1 is explicitly out: edge-connector slot.
 - Slot 2 (suggested: race) — Slot 2 is explicitly out: cartridge slot.
 - Slot A (suggested: leak) — Slot A is explicitly out: AMD cartridge slot.
+
+## 2026-12-18
+
+- mP6 (suggested: heisenbug) — Rise mP6 is a CPU model that used Socket 7.
+- Mobile Module Connector (suggested: heisenbug) — Board-to-board module connector, like the cartridge slots the scope excludes.
+- Slot B (suggested: heisenbug) — Edge-connector slot, like Slot 1, Slot A and Slot 2, which the scope excludes.

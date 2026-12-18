@@ -34,6 +34,7 @@
  "dotTrace": "JetBrains dotTrace .NET performance profiler",
  "Unity Profiler": "Unity game engine Profiler",
  "Chrome DevTools": "Chrome DevTools performance profiler",
+ "YourKit Java Profiler": "YourKit Java Profiler",
  "SystemTap": "SystemTap Linux tracing",
  "KCachegrind": "KCachegrind Callgrind viewer",
  "jemalloc": "jemalloc memory allocator profiling",
@@ -89,7 +90,7 @@
  "Intel Parallel Studio": "Intel Parallel Studio XE performance analysis tools",
  "Adobe Scout": "Adobe Scout Flash profiler",
  "CodeXL": "AMD CodeXL GPU profiler",
- "YourKit Java Profiler": "YourKit Java Profiler",
+ "Performance Analyzer": "Oracle Developer Studio Performance Analyzer profiler",
  "Bootchart": "Bootchart Linux boot performance",
  "Arm MAP": "Arm MAP Linux profiler Arm Forge",
  "llcstat": "llcstat BCC last-level cache eBPF",
@@ -135,5 +136,8 @@
  "NVIDIA Nsight Compute": "NVIDIA Nsight Compute CUDA kernel profiler",
  "conprof": "conprof continuous profiling Go",
  "fgprof": "fgprof Go wall clock profiler",
+ "BitDive": "BitDive profiler",
+ "PyLiveUpdate": "PyLiveUpdate Python profiler",
+ "Test & Performance Tools Platform": "Eclipse Test and Performance Tools Platform TPTP profiler",
  "Quantify": "Quantify Rational performance profiler"
 }

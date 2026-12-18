@@ -20,3 +20,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Overlap–save (suggested: leak) — Overlap-save is a convolution block method, not an FFT algorithm.
 - RustFFT (suggested: leak) — RustFFT is a library, out of scope.
 - SciPy (suggested: race) — SciPy is a software library, not an algorithm.
+
+## 2026-12-18
+
+- Group FFT | Group FFTs (suggested: race) — Generic class of transforms over finite groups, not a named DFT algorithm

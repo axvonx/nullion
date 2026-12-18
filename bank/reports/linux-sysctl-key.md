@@ -217,3 +217,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): sched_util_clamp_max -> kernel.sched_util_clamp_max.
 - Rejected to design/inbox-rejected/linux-sysctl-key.md: 5.
 - Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 02:59 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): protected_hardlinks, protected_regular, reboot-cmd, sched_energy_aware, sched_schedstats, sched_util_clamp_min, sched_util_clamp_min_rt_default, shm_rmid_forced, max_rcu_stall_to_panic, mem_profiling, movable_gigantic_pages, nmi_wd_lpm_factor, nr_trim_pages, unaligned-trap.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-sysctl-key.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

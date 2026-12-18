@@ -168,6 +168,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 1.
 - Left for you in the Inbox: 22 (22 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:58 UTC (Sonnet; its 21 unsure to Opus, which answered 21; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Christopher Wylie.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 21.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 16/16 sampled answers are members (100%); 13/16 also have an acceptable tier. Not members: none.

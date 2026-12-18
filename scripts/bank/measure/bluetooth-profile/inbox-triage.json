@@ -1,0 +1,32 @@
+{
+ "IrMC Synchronization Profile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "IrMC Synchronization (SYNCH) Profile is a real Bluetooth profile, listed on Wikipedia's profile list."
+  }
+ ],
+ "Mesh Profile": [
+  {
+   "first_why": "Mesh Profile is a SIG spec, but scope excludes Mesh models; could be a protocol-level spec.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Mesh Profile (MshPRF) is an adopted SIG profile spec; Out excludes only mesh models."
+  }
+ ],
+ "Networked Lighting Control Profile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Real Bluetooth SIG profile specification (NLCP), listed in SIG acronyms list."
+  }
+ ]
+}

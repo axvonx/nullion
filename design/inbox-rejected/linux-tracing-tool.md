@@ -34,3 +34,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - ftrace_ops | The ftrace_ops structure (suggested: heisenbug) — Internal kernel struct, not a tool
+
+## 2026-12-18
+
+- Generic Ring Buffer | The Generic Ring Buffer (suggested: race) — Ring buffer documentation page title, not a named tool.
+- Coresight CPU Debug Module (suggested: heisenbug) — Debug module that dumps the PC on lockup, not a tracer.
+- Flame Graphs (suggested: npe) — Flame graphs visualize sampled profiles; out per scope.
+- FlameScope (suggested: race) — FlameScope visualizes sampled profiles; out per scope.
+- HiSilicon PCIe Tune and Trace device (suggested: heisenbug) — Traces PCIe bus TLP traffic, not execution; like packet capture.
+- perf_event_open | You call the perf_event_open system call (suggested: heisenbug) — A syscall underlying perf, not a tracing tool itself; alias text is a sentence.

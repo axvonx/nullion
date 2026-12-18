@@ -84,9 +84,4 @@ id: memory-consistency-model · domain: os-systems · status: approved
   note: Bershad and Zekauskas's 1991 model for CMU's Midway DSM: shared data is guaranteed consistent only when you acquire the specific lock bound to it.
 
 ## Inbox
-- Causal+ consistency | Causal+ consistency [ 21 ] [ 22 ] (suggested: race)
 - Delta consistency (suggested: race)
-- Fork consistency (suggested: race)
-- Strong consistency (suggested: npe)
-- Vector-field consistency (suggested: heisenbug)
-- Safe semantics (suggested: heisenbug)

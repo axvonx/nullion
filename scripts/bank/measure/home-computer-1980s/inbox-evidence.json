@@ -13,6 +13,12 @@
    "text": "Home computer first produced in New Zealand",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
+   "text": "Technosys",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
   }
  ],
  "Actrix": [
@@ -79,7 +85,7 @@
    "when": "2026-12-06"
   }
  ],
- "Atari Mega ST": [
+ "Atari ST": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
@@ -213,14 +219,6 @@
    "text": "Colour Genie",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Commodore LCD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Commodore_LCD",
-   "text": "Home computer",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Commodore SuperPET": [
@@ -1479,14 +1477,6 @@
    "when": "2026-12-06"
   }
  ],
- "SAPI-1": [
-  {
-   "source": "https://en.wikipedia.org/wiki/SAPI-1",
-   "text": "Computer released in Czechoslovakia in 1980",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Salora Fellow": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
@@ -1579,36 +1569,12 @@
    "when": "2026-12-06"
   }
  ],
- "Seltron 200": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
-   "text": "Seltron 200",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Sharp MZ series": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
    "text": "Sharp MZ",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Sharp QT-8B": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Sharp_QT-8B",
-   "text": "Sharp QT-8B",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Shin-ei Companion FY-2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Shin-ei_Companion_FY-2",
-   "text": "Shin-ei Companion FY-2",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Sinclair PC200": [
@@ -1727,14 +1693,6 @@
    "when": "2026-12-06"
   }
  ],
- "TIM-600": [
-  {
-   "source": "https://en.wikipedia.org/wiki/TIM-600",
-   "text": "1987 personal computer",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "TK80": [
   {
    "source": "https://en.wikipedia.org/wiki/TK80",
@@ -1819,30 +1777,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/TRS-80_Model_4",
    "text": "1983 personal computer",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "TX8000": [
-  {
-   "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
-   "text": "TX8000",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Technosys": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
-   "text": "Technosys",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Tekpix": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Tekpix",
-   "text": "Product from the Brazilian company Tecnomania",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1959,14 +1893,6 @@
    "when": "2026-12-06"
   }
  ],
- "Thorn EMI Liberator": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Thorn_EMI_Liberator",
-   "text": "Thorn EMI Liberator",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Tiki 100": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
@@ -2005,7 +1931,7 @@
    "when": "2026-12-06"
   }
  ],
- "Timex Sinclair 2048": [
+ "Timex Sinclair 2068": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
    "text": "Timex Sinclair 2048",
@@ -2124,6 +2050,18 @@
    "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
    "text": "VTech Laser 200",
    "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Home_computers",
+   "text": "Seltron 200",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.oocities.org/peterochocki/computers/1980comp/index.htm",
+   "text": "TX8000",
+   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -2248,14 +2186,6 @@
    "source": "https://en.wikipedia.org/wiki/Zenith_Eazy_PC",
    "text": "All-in-one IBM PC compatible computer (1987–1990)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "epocalc": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_home_computers",
-   "text": "epocalc",
-   "via": "authority-finds.py (home-computer-1980s.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ]

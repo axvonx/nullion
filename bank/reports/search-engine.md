@@ -241,6 +241,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/search-engine.md: 5.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:45 UTC (Sonnet; its 10 unsure to Opus, which answered 9; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (13): Galaxy, MonsterCrawler, RankDex, Priyo, All the Internet, Secret Search Engine Labs, Taganode Local Search Engine, Yahoo! Directory, eTBLAST, GoTo, Google Squared, Gooya, Whole Travel.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/search-engine.md: 3.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## search-engine
 _Name a search engine_
 

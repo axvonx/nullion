@@ -1,0 +1,156 @@
+{
+ "1600SW": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "1600SW is a fragment; not a recognized machine name."
+  }
+ ],
+ "AN/FSQ-32": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "AN/FSQ-32 was a SAGE-derived command system, not a supercomputer."
+  }
+ ],
+ "AN/FSQ-7": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Air-defense SAGE computer, not called a supercomputer."
+  }
+ ],
+ "CDC Cyber": [
+  {
+   "outcome": "left: the precision guard flagged it (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.)",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "CDC Cyber series described as supercomputers; Cyber 205 was vector supercomputer."
+  }
+ ],
+ "Colossus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Colossus was a codebreaking computer, ambiguous disambiguation page, not a supercomputer."
+  }
+ ],
+ "Cray CS6400": [
+  {
+   "first_why": "Cray CS6400 was a SPARC enterprise server, in supercomputer category; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "CS6400 was a SPARC enterprise server, the forerunner of Sun's E10000."
+  }
+ ],
+ "Cray S-MP": [
+  {
+   "first_why": "Cray S-MP was a Floating Point Systems-derived SPARC server, borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "S-MP was a SPARC SMP server, not a supercomputer."
+  }
+ ],
+ "Cray XMS": [
+  {
+   "first_why": "Cray XMS was a 1990 minisupercomputer; scope fit uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Cray vector machine from 1990, categorised as a vector supercomputer."
+  }
+ ],
+ "ENIAC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "ENIAC is an early general computer, not a supercomputer."
+  }
+ ],
+ "ERA 1103": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "ERA 1103 was a scientific mainframe, not called a supercomputer."
+  }
+ ],
+ "IBM 7950 Harvest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "IBM 7950 Harvest was built 1962 as a supercomputer-class Stretch system."
+  }
+ ],
+ "Origin 2000": [
+  {
+   "first_why": "Origin 2000 was a ccNUMA server used in ASCI Blue Mountain; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.)",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Scalable ccNUMA system on TOP500, basis of ASCI Blue Mountain, 1996."
+  }
+ ],
+ "SGI Challenge": [
+  {
+   "first_why": "SGI Challenge was a server line; sometimes minisupercomputer; unclear fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "SGI Challenge was a server line; the scope rules out servers."
+  }
+ ],
+ "SGI Origin 2000": [
+  {
+   "of": "Origin 2000",
+   "outcome": "left: alias of 'Origin 2000', which is no tiered answer",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Same machine as Origin 2000 with vendor prefix."
+  }
+ ],
+ "STARAN": [
+  {
+   "first_why": "STARAN was an associative array processor; not clearly a supercomputer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "run": "precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Goodyear massively parallel associative processor (1972), precursor of the Goodyear MPP."
+  }
+ ]
+}

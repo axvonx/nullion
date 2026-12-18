@@ -38,7 +38,7 @@ id: state-management-library · domain: languages-tools · status: approved
 - Ampersand.js (auto)
 - Jotai | jotai.js (auto)
 - ng-redux (auto)
-- BLoC (auto)
+- BLoC | Business Logic Component (auto)
 - React Easy State | https://github.com/solkimicreb/react-easy-state | Easy State (auto)
 - Riverpod (auto)
 
@@ -70,6 +70,9 @@ id: state-management-library · domain: languages-tools · status: approved
 - vue-reactive-store (auto)
 - wxMiniStore | wxMiniStore 一个基于微信小程序的mini全局状态管理库 (auto)
 - wxappStore | wxappStore 微信小程序全局状态管理，并提供Vuex的开发体验 (auto)
+- Redux ORM (auto)
+- Jumpsuit (auto)
+- vuex-redux | vuex-redux Make Redux as simple as Vuex (auto)
 
 ## Heisenbug
 - Fulcro (auto)
@@ -152,28 +155,20 @@ id: state-management-library · domain: languages-tools · status: approved
 - redux-lightweight (auto)
 - rex-state | rex-state The simplest state management tool for React (auto)
 - stamen | stamen A React state management library based on Hooks (auto)
+- Vuex-Alt (auto)
+- angular-model (auto)
+- reim | https://github.com/IniZio/reim (auto)
+- hez | https://github.com/linq2js/hez (auto)
+- alfa | https://github.com/lsm/alfa (auto)
+- elfi | https://github.com/madx/elfi (auto)
+- react-simplified (auto)
 
 ## Bit Flip
 - Flummox
   note: Flummox's author Andrew Clark deprecated his own Flux library in favour of Redux, which he helped shape and whose README credits him, and he later joined the React core team.
 
 ## Inbox
-- Redux ORM (suggested: race)
-- vuex-observable (suggested: race)
-- Vuex-Alt (suggested: heisenbug)
-- angular-model (suggested: heisenbug)
 - Easy React State (suggested: heisenbug)
-- easy | easy The easiest state manager for Flutter (suggested: heisenbug)
-- https://dakpan.houf.io/usage.html (suggested: heisenbug)
-- reim | https://github.com/IniZio/reim (suggested: heisenbug)
-- hez | https://github.com/linq2js/hez (suggested: heisenbug)
-- alfa | https://github.com/lsm/alfa (suggested: heisenbug)
-- elfi | https://github.com/madx/elfi (suggested: heisenbug)
-- Jumpsuit (suggested: race)
-- linkstate | linkstate Bind events to state. Works with Preact and React (suggested: race)
 - react-loadable-context (suggested: heisenbug)
-- react-simplified (suggested: heisenbug)
 - react-singleton-hook (suggested: heisenbug)
 - react-storage-context (suggested: race)
-- vue-entity-adapter (suggested: heisenbug)
-- vuex-redux | vuex-redux Make Redux as simple as Vuex (suggested: race)

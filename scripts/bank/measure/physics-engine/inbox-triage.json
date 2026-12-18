@@ -1,0 +1,14 @@
+{
+ "MSC Adams": [
+  {
+   "first_why": "Multibody dynamics simulator; scope covers multibody engines but is commercial CAE software, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Multibody dynamics program with its own solver; scope admits programs, not built on another engine"
+  }
+ ]
+}

@@ -166,6 +166,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/woman-in-computing.md: 1.
 - Left for you in the Inbox: 46 (46 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 02:04 UTC (Sonnet; its 28 unsure to Opus, which answered 27; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): Ginni Rometty, Gwen Bell, Janet Emerson Bashen, Joan Clarke, Katherine Johnson, Natalya Kaspersky, Roberta Williams, Roya Mahboob, Safiya Umoja Noble, Sandra Kurtzig, Sarah Sharp, Susan Kare, Amanda Chessell, Amy D. Wohl, Anne Ogborn, Carmen Domene, Carol Frieze, Caroline Lair, Natasha Sayce-Zelem, Beatrice Cave-Brown-Cave, Cathy Edwards, Confidence Staveley, Dwana Franklin-Davis, Mariana Costa Checa, María Dolores Gómez Castro, Nicole-Reine Lepaute, Sarah Jamie Lewis, Ying Lu, Alberta Devor, Amanda Askell, Brianna Wu, Christine Darden, Diane Greene, Elizabeth F. Churchill, Ewin Tang, Maddy Thorson, Megan Smith, Meghan Chayka.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/woman-in-computing.md: 7.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## woman-in-computing
 _Name a woman in computing_
 

@@ -47,6 +47,7 @@
  "Technical debt": "technical debt software engineering",
  "Cohesion": "software cohesion metric",
  "Coupling": "software coupling metric",
+ "change failure rate": "DORA change failure rate software delivery",
  "Comment density": "source code comment density metric",
  "Cycle time": "software cycle time delivery metric",
  "Defect removal rate": "defect removal rate software quality metric",
@@ -64,8 +65,6 @@
  "Cost per line of code": "cost per line of code software metric",
  "Karp–Flatt metric": "Karp Flatt metric parallel performance",
  "Object point": "object points software size estimation",
- "Chidamber and Kemerer metrics": "Chidamber and Kemerer object-oriented metrics suite",
- "change failure rate": "DORA change failure rate software delivery",
  "number of arguments": "number of arguments per method software metric",
  "use case points": "use case points software effort estimation",
  "Weighted Micro Function Points": "Weighted Micro Function Points software size metric",
@@ -101,5 +100,7 @@
  "DSQI": "DSQI design structure quality index software metric",
  "Corrective Commit Probability": "corrective commit probability software maintenance metric",
  "Instruction path length": "instruction path length IPL performance metric",
+ "Chidamber and Kemerer metrics": "Chidamber and Kemerer object-oriented metrics suite",
+ "WEAVE score": "WEAVE score aspect oriented software metric",
  "Halstead effort": "Halstead effort software metric"
 }

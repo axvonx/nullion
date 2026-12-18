@@ -45,3 +45,30 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - wasm-language-tools (suggested: race) — Language server tooling; IDE feature.
 - Code Insight (suggested: race) — Delphi IDE code completion feature.
 - Radare2 (suggested: race) — Reverse-engineering framework and disassembler, not primarily a static analysis tool for bugs.
+
+## 2026-12-18
+
+- Kubeval (suggested: race) — Validates Kubernetes config manifests, not code
+- Malcat (suggested: heisenbug) — Binary reverse-engineering and malware analysis, not bug or vulnerability finding
+- Manalyze (suggested: heisenbug) — PE malware triage, not code bug or vulnerability analysis
+- Nauz File Detector (suggested: leak) — File type and packer identifier
+- OSV-Scanner (suggested: leak) — Dependency vulnerability lookup from lockfiles, not code analysis
+- PREfix and PREfast (suggested: race) — Two separate tools combined; each counts on its own
+- cargo-deny (suggested: race) — Checks dependency licences and advisories, not code
+- chart-testing (suggested: heisenbug) — Helm chart lint and install testing, config not code
+- Emerge (suggested: heisenbug) — Code structure visualiser and metrics, not a bug finder
+- Jedi (suggested: race) — Python autocompletion library for IDEs
+- kubeconform (suggested: heisenbug) — Validates Kubernetes manifests, config not code
+- mbake (suggested: race) — Primarily a Makefile formatter
+- pyupgrade (suggested: leak) — pyupgrade rewrites code syntax; a refactoring tool, not an analyser.
+- Rector (suggested: race) — Automated PHP refactoring and upgrade tool
+- Scorecard (suggested: race) — Rates repository security practices, not code
+- CMetrics ⚠️ (suggested: heisenbug) — Code metrics only, no bug finding
+- Foundeo (suggested: heisenbug) — Vendor name; its ColdFusion scanner product is Fixinator
+- MemBrowse (suggested: heisenbug) — Firmware memory-footprint reporting, not bug or style finding
+- Mobb (suggested: heisenbug) — Auto-fixes other scanners' findings; not an analyser itself
+- ObjectCenter (suggested: heisenbug) — C/C++ development environment with runtime error checking
+- Sentar (suggested: heisenbug) — Vendor name, not a tool name
+- Closure Compiler | Google's Closure Compiler (suggested: leak) — JavaScript compiler/optimiser; compilers are out of scope
+- cpp-linter-action (suggested: race) — GitHub Action wrapping clang-tidy and clang-format; not an analyser
+- Binary Ninja (suggested: leak) — Disassembler and reverse-engineering platform, not a bug finder

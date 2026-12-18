@@ -15,14 +15,6 @@
    "when": "2026-12-07"
   }
  ],
- "Exceptionless": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/logging?page=1",
-   "text": "exceptionless",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Logfire": [
   {
    "source": "https://awesome-python.com/categories/logging/",
@@ -37,28 +29,6 @@
    "text": "Loggifier",
    "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Logrusly": [
-  {
-   "source": "https://awesome-go.com/logging/",
-   "text": "logrusly",
-   "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "PSR-3": [
-  {
-   "source": "https://www.github.com/topics/logging",
-   "text": "psr-3",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://awesome.ecosyste.ms/topics/logging?page=1",
-   "text": "psr-3",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Perf4J": [
@@ -93,14 +63,6 @@
    "when": "2026-12-07"
   }
  ],
- "Symfony MonologBundle": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/logging?page=1",
-   "text": "https://github.com/symfony/monolog-bundle",
-   "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "XCGLogger": [
   {
    "source": "https://awesome.ecosyste.ms/topics/logging?page=1",
@@ -131,26 +93,6 @@
    "text": "https://github.com/charmbracelet/log",
    "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "debug": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Java_logging_framework",
-   "text": "DEBUG",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://www.github.com/topics/logging",
-   "text": "debug",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://www.libhunt.com/topic/logging",
-   "text": "debug",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "glg": [
@@ -193,14 +135,6 @@
    "when": "2026-12-07"
   }
  ],
- "p6spy": [
-  {
-   "source": "https://awesome.ecosyste.ms/topics/logging?page=1",
-   "text": "p6spy",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "phuslu/log": [
   {
    "source": "https://awesome-go.com/logging/",
@@ -217,14 +151,6 @@
    "when": "2026-12-06"
   }
  ],
- "slog-datadog": [
-  {
-   "source": "https://awesome-go.com/logging/",
-   "text": "slog-datadog",
-   "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "slog-logrus": [
   {
    "source": "https://awesome-go.com/logging/",
@@ -233,34 +159,10 @@
    "when": "2026-12-07"
   }
  ],
- "slog-loki": [
-  {
-   "source": "https://awesome-go.com/logging/",
-   "text": "slog-loki",
-   "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "slog-multi": [
   {
    "source": "https://awesome-go.com/logging/",
    "text": "slog-multi",
-   "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "slog-sentry": [
-  {
-   "source": "https://awesome-go.com/logging/",
-   "text": "slog-sentry",
-   "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "slog-slack": [
-  {
-   "source": "https://awesome-go.com/logging/",
-   "text": "slog-slack",
    "via": "authority-finds.py (logging-library.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

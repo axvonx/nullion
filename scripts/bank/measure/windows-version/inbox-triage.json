@@ -1,0 +1,531 @@
+{
+ "Albany": [
+  {
+   "first_why": "Microsoft codename; not clearly a Windows project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Codename for a Microsoft consumer software bundle, not Windows"
+  }
+ ],
+ "Alexandria": [
+  {
+   "first_why": "Microsoft codename; not clearly a Windows project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Not a Windows codename"
+  }
+ ],
+ "Anaheim": [
+  {
+   "first_why": "Microsoft codename; not clearly a Windows project",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Codename for Chromium-based Edge, a browser"
+  }
+ ],
+ "Andromeda": [
+  {
+   "first_why": "Windows mobile-shell project codename, status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Cancelled Windows Core OS project for foldables, publicly named"
+  }
+ ],
+ "April Test Release": [
+  {
+   "first_why": "Early test release name; unclear whether it counts as a version",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Pre-release test build, not a version"
+  }
+ ],
+ "Cascades": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Listed among Windows versions; cannot confirm which release"
+  }
+ ],
+ "Cascadia": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Codename for Windows Terminal, a component"
+  }
+ ],
+ "Cedar": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Cannot confirm the product this codename belongs to"
+  }
+ ],
+ "Champagne": [
+  {
+   "first_why": "Windows Mobile codename, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.)",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Windows Mobile release codename listed on the Windows Mobile page"
+  }
+ ],
+ "Denali": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Codename for SQL Server 2012"
+  }
+ ],
+ "Detroit": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Cannot confirm the product this codename belongs to"
+  }
+ ],
+ "EBS 2008": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Essential Business Server 2008 is a Windows Server-based product, not a Windows version itself."
+  }
+ ],
+ "Embedded Compact Extended": [
+  {
+   "first_why": "Embedded Compact Extended is a Windows Embedded Compact-related product; membership unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Single-board computer form factor, not Windows"
+  }
+ ],
+ "Everett": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Codename for Visual Studio .NET 2003"
+  }
+ ],
+ "Falcon": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Codename for Microsoft Message Queuing"
+  }
+ ],
+ "Fiji": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Fiji became Media Center TV Pack, an add-on, not a Windows version"
+  }
+ ],
+ "Firefly": [
+  {
+   "first_why": "Windows Mobile codename, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Cannot tie Firefly to a specific Windows Mobile release"
+  }
+ ],
+ "Frosting": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Frosting was Plus! for Windows 95, an add-on pack"
+  }
+ ],
+ "Handheld PC": [
+  {
+   "first_why": "Windows CE device class, not clearly a Windows version name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Windows CE device form factor, not an OS version name"
+  }
+ ],
+ "Helsinki": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Microsoft codename; cannot confirm it was a Windows version"
+  }
+ ],
+ "Hermes": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Hermes was Systems Management Server, not Windows"
+  }
+ ],
+ "KittyHawk": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "KittyHawk was Visual Studio LightSwitch"
+  }
+ ],
+ "Kratos": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Microsoft codename; cannot identify which product it named"
+  }
+ ],
+ "Palm-size PC": [
+  {
+   "first_why": "Windows CE device class, not clearly a Windows version name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Windows CE device form factor, not an OS version name"
+  }
+ ],
+ "Pocket PC": [
+  {
+   "first_why": "Device platform on Windows CE; Pocket PC 2000/2002 are real releases",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.)",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Pocket PC 2000/2002 are discontinued Windows releases, precursors of Windows Mobile"
+  }
+ ],
+ "Rainier": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Rainier was Visual Studio .NET 2002"
+  }
+ ],
+ "Utopia": [
+  {
+   "first_why": "Codename; Windows link unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Utopia was Microsoft Bob"
+  }
+ ],
+ "Vail": [
+  {
+   "first_why": "Likely Windows Home Server 2011 codename; unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Codename of Windows Home Server 2011, a named server release"
+  }
+ ],
+ "Vanadium": [
+  {
+   "first_why": "Possibly Windows 10 20H1 codename; unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Windows 10",
+   "outcome": "aliased to Windows 10",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Codename of the Windows 10 19H2 feature update"
+  }
+ ],
+ "Venus": [
+  {
+   "first_why": "Windows CE/Mobile codename, unverified",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Windows CE",
+   "outcome": "aliased to Windows CE",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Windows CE set-top project for Chinese TV"
+  }
+ ],
+ "Verve": [
+  {
+   "first_why": "Windows CE/Mobile codename, unverified",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "CE/Mobile codename; cannot tie it to a release"
+  }
+ ],
+ "Viper": [
+  {
+   "first_why": "Viper was a Microsoft codename, possibly Windows-related (Windows Media Services?), unclear if a Windows version.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Viper was Microsoft Transaction Server"
+  }
+ ],
+ "Windows 10 IoT": [
+  {
+   "first_why": "Real Windows 10 variant; edition-like",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Embedded Windows line, like Windows Embedded Standard"
+  }
+ ],
+ "Windows 10 IoT Core": [
+  {
+   "first_why": "Real Windows 10 variant; may count as an edition",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Windows 10 IoT",
+   "outcome": "left: alias of 'Windows 10 IoT', which is no tiered answer",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Core is one variant of Windows 10 IoT"
+  }
+ ],
+ "Windows 9x": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Windows 9x is the common name for Windows 95/98/Me family; real named line."
+  }
+ ],
+ "Windows Holographic": [
+  {
+   "first_why": "Real Windows 10 variant for HoloLens; edition-like",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Windows platform for HoloLens, listed among Windows versions"
+  }
+ ],
+ "Windows Mobile for Automotive": [
+  {
+   "first_why": "Real Windows Mobile line, but possibly an edition",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Discontinued Windows CE-based automotive release"
+  }
+ ],
+ "Windows NT Server": [
+  {
+   "first_why": "Real NT product name, but may be an edition rather than a version",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Windows NT",
+   "outcome": "aliased to Windows NT",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Server product of NT 3.x/4.0, an edition rather than a separate version"
+  }
+ ],
+ "Windows PE": [
+  {
+   "first_why": "Real Windows component/OS, but not a numbered version",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).)",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Standalone minimal Windows, listed among Windows versions"
+  }
+ ],
+ "Windows Polaris": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Windows Polaris was a real Windows 10 variant project/codename (lightweight Windows 10 build), named publicly."
+  }
+ ],
+ "Windows Small Business Server 2003": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Named released Server product, listed as a Windows version"
+  }
+ ],
+ "Windows Small Business Server 2008": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Named released Server product, listed as a Windows version"
+  }
+ ],
+ "Windows Storage Server": [
+  {
+   "first_why": "Real server product line; could be treated as an edition",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Named Windows server release line, listed among Windows versions"
+  }
+ ],
+ "Windows Thin PC": [
+  {
+   "first_why": "Real Windows 7-based release; may be an edition",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Separately released Windows 7-based OS"
+  }
+ ],
+ "Windows Unified Data Storage Server": [
+  {
+   "first_why": "Real server product, may be an edition",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "Named Server 2003-based storage release, listed among Windows versions"
+  }
+ ]
+}

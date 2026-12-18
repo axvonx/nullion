@@ -358,3 +358,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): MRI -> YARV.
 - Rejected to design/inbox-rejected/process-vm.md: 2.
 - Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:48 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 2/5; flagged (stayed in the Inbox): SQLite (SQLite is a database engine. It does have an internal bytecode VM (VDBE), but the answer names the database rather than the VM, so it is out of scope as listed.); Genetix (Genetix is a Wikipedia article in Category:Virtual machines, but the evidence shows only a generic 'Virtual machine' line and no sign it runs bytecode. It is not shown to be a bytecode VM.); StoffelVM [ 3 ] (The name carries a footnote marker '[ 3 ]', a spelling variant of 'StoffelVM'. The listed form is not a clean answer name. I cannot confirm the project's details beyond the source line.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Adobe Flash Player, SWI-Prolog.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/process-vm.md: 8.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

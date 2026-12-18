@@ -73,6 +73,12 @@
    "text": "Buildroot",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Build_automation",
+   "text": "OpenWrt Buildroot",
+   "via": "authority-finds.py (build-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "DUB": [
@@ -89,14 +95,6 @@
    "text": "FASTBuild",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Incredibuild": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Incredibuild",
-   "text": "Grid computing software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "LTIB": [
@@ -123,20 +121,6 @@
    "when": "2026-12-06"
   }
  ],
- "Open Build Service": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
-   "text": "Open Build Service",
-   "via": "authority-finds.py (build-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Build_automation",
-   "text": "Open Build Service",
-   "via": "authority-finds.py (build-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "OpenEmbedded": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Build_automation",
@@ -149,14 +133,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
    "text": "OpenMake Software Meister",
-   "via": "authority-finds.py (build-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "OpenWrt Buildroot": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Build_automation",
-   "text": "OpenWrt Buildroot",
    "via": "authority-finds.py (build-tool.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

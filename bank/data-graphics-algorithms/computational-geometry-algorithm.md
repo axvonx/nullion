@@ -13,6 +13,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Cohen–Sutherland algorithm | Cohen Sutherland | Cohen–Sutherland line clipping | Clipping Line clipping Cohen–Sutherland (auto)
 - winding number test | winding number algorithm (auto)
 - separating axis theorem | separating axis test (auto)
+- Ray casting (auto)
 
 ## Memory leak
 - Ramer–Douglas–Peucker algorithm | Douglas–Peucker | Douglas-Peucker algorithm | Ramer-Douglas-Peucker algorithm | Ramer-Douglas-Peucker | RDP (auto)
@@ -37,6 +38,9 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Boustrophedon cell decomposition | Boustrophedon (auto)
 - Delaunay refinement (auto)
 - Greedy triangulation (auto)
+- Seidel's algorithm | Seidel (auto)
+- Grassfire transform (auto)
+- Jump flooding algorithm | JFA (auto)
 
 ## Heisenbug
 - Melkman's algorithm | Melkman's simple polygon hull (auto)
@@ -115,41 +119,21 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Kinetic closest pair (auto)
 - Kinetic convex hull (auto)
 - Kinetic smallest enclosing disk (auto)
-- Newest vertex bisection (auto)
+- Newest vertex bisection | NVB (auto)
 - Tutte embedding | Tutte's barycentric embedding (auto)
+- Beam tracing (auto)
+- Optimal Transportation Curve Reconstruction | 2D Optimal Transportation Curve Reconstruction (auto)
+- Kinetic space partition (auto)
+- Kinetic Surface Reconstruction | cgal:ol-kinetic-reconstruction-26b (auto)
+- Discrete skeleton evolution (auto)
 
 ## Bit Flip
 - Chazelle's triangulation
   note: Bernard Chazelle's 1991 algorithm triangulates a simple polygon in linear time, settling a major open problem, yet it is so intricate that it is widely described as never having been practically implemented.
 
 ## Inbox
-- Beam tracing (suggested: heisenbug)
-- Nearest neighbour algorithm (suggested: npe)
 - Warnock algorithm (suggested: race)
-- Dynamic convex hull (suggested: heisenbug)
-- Point in polygon (suggested: npe)
-- Ray casting (suggested: npe)
-- Largest Inscribed k-gon | 2D Inscribed k-gon as part of Polygon demo (suggested: leak)
-- Optimal Transportation Curve Reconstruction | 2D Optimal Transportation Curve Reconstruction (suggested: heisenbug)
-- Ham sandwich cut | Ham sandwich problem (suggested: race)
-- Kinetic space partition (suggested: heisenbug)
 - MAE1 (suggested: heisenbug)
 - RANSAC (suggested: race)
-- Seidel's algorithm | Seidel (suggested: race)
-- Oriented Bounding Box | cgal:obb-26b (suggested: leak)
 - Kinetic Shape Partition | cgal:ol-kinetic-partition-26b (suggested: heisenbug)
-- Kinetic Surface Reconstruction | cgal:ol-kinetic-reconstruction-26b (suggested: heisenbug)
-- Polygon Mesh Boolean Operations | cgal:pmp-boolop-26b (suggested: race)
-- Half-plane intersection | half-planes (suggested: race)
-- k-nearest neighbors algorithm (suggested: npe)
-- Oriented minimum bounding box (suggested: race)
-- Convex layers (suggested: race)
-- Convex volume approximation (suggested: heisenbug)
-- Digital Morse theory (suggested: heisenbug)
-- Discrete skeleton evolution (suggested: heisenbug)
-- Dubins path (suggested: race)
-- Grassfire transform (suggested: race)
-- Jump flooding algorithm (suggested: race)
-- Kinetic Euclidean minimum spanning tree (suggested: heisenbug)
 - Local convex hull (suggested: heisenbug)
-- Well-separated pair decomposition (suggested: heisenbug)

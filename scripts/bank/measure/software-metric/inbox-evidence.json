@@ -29,14 +29,6 @@
    "when": "2026-12-07"
   }
  ],
- "Complexity": [
-  {
-   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
-   "text": "Complexity",
-   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Corrective Commit Probability": [
   {
    "source": "https://en.wikipedia.org/wiki/Software_metric",
@@ -153,14 +145,6 @@
    "text": "Number of lines of code",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Maintainability": [
-  {
-   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
-   "text": "Maintainability",
-   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Object point": [

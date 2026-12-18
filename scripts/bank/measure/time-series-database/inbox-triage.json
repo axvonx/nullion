@@ -1,0 +1,186 @@
+{
+ "Argus": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Argus is eBay/Salesforce time-series monitoring and alerting system, listed in awesome TSDB list"
+  }
+ ],
+ "Circonus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Circonus is a monitoring platform, not a named store"
+  }
+ ],
+ "CloudWatch": [
+  {
+   "first_why": "CloudWatch is monitoring service with metrics store; not clearly a database",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Monitoring service, not primarily a database; monitoring systems are out of scope"
+  }
+ ],
+ "Informix TimeSeries": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Informix TimeSeries is a named time-series storage feature, listed on Wikipedia TSDB page"
+  }
+ ],
+ "Librato": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Librato is a metrics monitoring SaaS, not a named store"
+  }
+ ],
+ "Lindorm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Alibaba Cloud Lindorm is a multi-model DB with a time-series engine; real, but borderline"
+  }
+ ],
+ "Netdata": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Netdata is a monitoring agent, not primarily a store"
+  }
+ ],
+ "Outlyer": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Outlyer is a monitoring SaaS, not a named store"
+  }
+ ],
+ "PipelineDB": [
+  {
+   "first_why": "PipelineDB is streaming SQL on PostgreSQL, not primarily time-series storage",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Streaming SQL on PostgreSQL, not a time-series store"
+  }
+ ],
+ "SignalFx": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "SignalFx is a monitoring SaaS, not a store by name"
+  }
+ ],
+ "Thanos": [
+  {
+   "first_why": "Thanos is long-term storage for Prometheus; store or not is ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Prometheus long-term metrics store, like Cortex in the examples; not the Marvel villain"
+  }
+ ],
+ "Wavefront": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Wavefront is a monitoring and analytics service, not a named store"
+  }
+ ],
+ "https://github.com/mattbostock/timbala": [
+  {
+   "outcome": "left: the precision guard flagged it (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.)",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Timbala is a distributed time-series database; name is timbala, not URL"
+  }
+ ],
+ "https://github.com/mixer/uts": [
+  {
+   "first_why": "Mixer's uts is an obscure project; name and nature unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "μts",
+   "outcome": "left: alias of 'μts', which is no tiered answer",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Repo URL of Mixer's μts project"
+  }
+ ],
+ "https://github.com/pinusdb/pinusdb": [
+  {
+   "outcome": "left: the precision guard flagged it (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "PinusDB is a real time-series database; name is pinusdb, not URL"
+  }
+ ],
+ "https://github.com/richardartoul/tsdb-layer": [
+  {
+   "first_why": "tsdb-layer is a small FoundationDB-based project; name is not distinct",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.)",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Richard Artoul's experimental TSDB built on FoundationDB, named project"
+  }
+ ],
+ "https://github.com/traildb/traildb": [
+  {
+   "first_why": "TrailDB stores event series per user; not clearly timestamped measurements",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "TrailDB stores user event trails, not timestamped measurements"
+  }
+ ],
+ "μts": [
+  {
+   "first_why": "μts is an obscure project; real nature unclear, hard to type",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/8; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (A bare URL, not a name. The project's name is Timbala (a Prometheus-compatible distributed TSDB); the URL form is not an answer.); https://github.com/richardartoul/tsdb-layer (A bare URL, not a name. The project is tsdb-layer, a prototype, and the URL form is not an answer.); https://github.com/pinusdb/pinusdb (A bare URL, not a name. The project name is PinusDB; the URL form is not an answer players could type.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Mixer's time-series store, listed in a curated TSDB list"
+  }
+ ]
+}

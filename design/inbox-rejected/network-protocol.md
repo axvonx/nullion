@@ -1295,3 +1295,24 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - SMS (suggested: npe) — Messaging service, not a network protocol itself
 - TADIL-J (suggested: heisenbug) — TADIL-J is a message standard, not a protocol itself.
 - Uni-DSL (suggested: heisenbug) — Uni-DSL is a DSL technology/chipset family, not a protocol.
+
+## 2026-12-18
+
+- X.25 PAD | X.25 Packet Assembler/Disassembler Protocol (suggested: leak) — A PAD is a device; its protocols are X.3/X.28/X.29.
+- EIA-422 (suggested: race) — Electrical signalling standard, not a communication protocol.
+- EIA-423 (suggested: heisenbug) — Electrical signalling standard, not a communication protocol.
+- RS-485 (suggested: race) — Electrical multipoint signalling standard, not a protocol.
+- INETPHONE | RFC 1789 (suggested: heisenbug) — Informational telephony architecture description, not a named protocol
+- HSTS | RFC 6797 (suggested: race) — Policy carried in an HTTP header field, not a protocol
+- ADSL (suggested: leak) — DSL access technology, physical-layer service, not a protocol per se.
+- AppleShare (suggested: leak) — Apple file-server product implementing AFP, not a protocol
+- Autocrypt (suggested: heisenbug) — Autocrypt is an email encryption key-exchange convention, not a network protocol.
+- Broadcast and Multicast Service (suggested: heisenbug) — CDMA network service or interface, not a named protocol
+- CDMA2000 (suggested: leak) — Family of 3G mobile standards, not a single protocol
+- Circuit Switched Data (suggested: heisenbug) — GSM bearer service, not a named protocol
+- DLNA (suggested: race) — Trade group and set of interoperability guidelines, not a protocol
+- End System Multicast (suggested: race) — Research streaming system/software, not a specified protocol
+- EtherChannel (suggested: race) — Cisco aggregation feature; the protocol is PAgP
+- JIDM | Joint Inter-Domain Management (suggested: heisenbug) — Management specification/architecture, not a protocol.
+- OpenPGP (suggested: race) — Message format standard; formats are out
+- UnAPI (suggested: heisenbug) — Web API specification; APIs are out

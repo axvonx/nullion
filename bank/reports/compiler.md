@@ -257,3 +257,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/compiler.md: 1.
 - Left for you in the Inbox: 27 (27 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:10 UTC (Sonnet; its 13 unsure to Opus, which answered 13; precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.))
+
+- Accepted into their suggested tiers as (auto), no source names them (20): Digital Mars, Oracle C compiler, pForth, Gforth, Atlast, noForth, Oracle Fortran, GNU Guile, GNU Smalltalk, Gambas, ROSE, Scheme 48, BASIC-PLUS, Elements, Gauche, Harmony Compiler, Icarus Verilog, Impulse C, PACT, Triton.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 6.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

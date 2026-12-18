@@ -1,0 +1,299 @@
+{
+ "AI Mode": [
+  {
+   "outcome": "left: the precision guard flagged it (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.)",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Google's conversational AI Mode in Search is a chat assistant"
+  }
+ ],
+ "Alexaphone": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Not a known assistant; likely a wiki-page oddity"
+  }
+ ],
+ "AutoGPT": [
+  {
+   "first_why": "Autonomous agent framework; conversational? borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Autonomous goal-running agent framework, not a conversational assistant"
+  }
+ ],
+ "Claude Code": [
+  {
+   "first_why": "Coding agent used via chat in terminal; borderline product of Claude",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Named Anthropic agent product you converse with in natural language"
+  }
+ ],
+ "Cluely": [
+  {
+   "first_why": "Company name; its product is an AI assistant, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.)",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Cluely is a named real-time AI assistant product"
+  }
+ ],
+ "Devin AI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Devin is a named AI software engineer agent you converse with"
+  }
+ ],
+ "ElliQ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "ElliQ is a voice companion robot assistant"
+  }
+ ],
+ "Fred": [
+  {
+   "first_why": "Fred chatbot exists but name is ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Fred (chatbot) has an article in Category:Chatbots"
+  }
+ ],
+ "Friend": [
+  {
+   "first_why": "AI companion pendant named Friend; plausible but ambiguous name",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Friend AI companion pendant, in Wikipedia Category:Chatbots"
+  }
+ ],
+ "GLM 5.2": [
+  {
+   "of": "Z.ai",
+   "outcome": "left: alias of 'Z.ai', which is no tiered answer",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Model version name; counts only as alias of its product"
+  }
+ ],
+ "Humane AI Pin": [
+  {
+   "first_why": "AI wearable device with voice assistant; hardware product, borderline scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Voice-driven AI assistant device; players would name it as the assistant"
+  }
+ ],
+ "Internxt AI": [
+  {
+   "first_why": "Obscure; unclear if a conversational assistant",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.)",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Listed in German Wikipedia's list of chatbots; Internxt's AI chat assistant"
+  }
+ ],
+ "Kalliope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Kalliope is an open-source voice-controlled assistant"
+  }
+ ],
+ "Knowledge Navigator": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Apple concept video, not a real program"
+  }
+ ],
+ "LaMDA": [
+  {
+   "of": "Bard",
+   "outcome": "aliased to Google Gemini",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Model name; LaMDA counts only as alias of its product"
+  }
+ ],
+ "Lenovo Smart Assistant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Lenovo Smart Assistant is a voice assistant smart speaker"
+  }
+ ],
+ "Muse": [
+  {
+   "first_why": "Meta Muse Spark assistant; name uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Muse, Meta's AI agent; Muse Spark is in Category:Chatbots"
+  }
+ ],
+ "Muse Glimmer": [
+  {
+   "first_why": "Unclear; possibly a Meta model name, not verified",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Muse",
+   "outcome": "left: alias of 'Muse', which is no tiered answer",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Variant in Meta's Muse family; listed among chatbots"
+  }
+ ],
+ "Musio": [
+  {
+   "first_why": "Conversational social robot; hardware, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Musio is a social robot built for spoken conversation"
+  }
+ ],
+ "OpenAI Codex": [
+  {
+   "first_why": "Coding agent/model name; ambiguous between model and product",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Codex is now OpenAI's conversational coding agent product"
+  }
+ ],
+ "OpenEvidence": [
+  {
+   "first_why": "Medical AI Q&A platform; chat-like but borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.)",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Clinicians ask OpenEvidence questions conversationally; it is an LLM assistant"
+  }
+ ],
+ "Prody Parrot": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Prody Parrot is a named desktop assistant that speaks"
+  }
+ ],
+ "Rabbit R1": [
+  {
+   "first_why": "AI assistant device; hardware, voice-driven, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Rabbit r1 is a voice AI personal assistant device"
+  }
+ ],
+ "Rhasspy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Rhasspy is a voice toolkit/framework, out of scope"
+  }
+ ],
+ "SEPIA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "SEPIA is an open-source voice assistant framework/assistant"
+  }
+ ],
+ "Talkie": [
+  {
+   "first_why": "Language model name; chat product Talkie also exists, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.)",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Talkie is also MiniMax's AI companion chat app"
+  }
+ ],
+ "The Digital Village": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Website/community, not a chatbot"
+  }
+ ],
+ "Xiaoi": [
+  {
+   "outcome": "left: the precision guard flagged it (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.)",
+   "run": "precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:38 UTC",
+   "why": "Xiao-i is a Chinese chatbot/assistant brand"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "Bidirectional texture function": [
+  {
+   "first_why": "BTF is a surface appearance representation/model, not clearly a shading technique; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 01:34 UTC",
+   "why": "Measured, data-driven reflectance model used to shade surfaces; sits beside analytic reflectance models"
+  }
+ ],
+ "Texture mapping": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 01:34 UTC",
+   "why": "Texture mapping is a texture/sampling method, excluded by scope; not a shading technique itself."
+  }
+ ]
+}

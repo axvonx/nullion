@@ -1,0 +1,269 @@
+{
+ "AQUACADE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "AQUACADE is an NSA SIGINT satellite program name revealed through leaked documents."
+  }
+ ],
+ "CATSMI Project": [
+  {
+   "first_why": "CATSMI Project is a listed name, but its nature and leak status are unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Listed covername; nature and owning agency unverified."
+  }
+ ],
+ "CHIMNEYPOT": [
+  {
+   "outcome": "left: the precision guard flagged it (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.)",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "CHIMNEYPOT is a GCHQ/NSA Snowden-leaked program for monitoring/forwarding of embassy and network data."
+  }
+ ],
+ "CROSSHAIR": [
+  {
+   "first_why": "CROSSHAIR is a leaked NSA-related name, but its nature is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "NSA cooperative HF direction-finding network named in leaked documents."
+  }
+ ],
+ "DORIAN": [
+  {
+   "first_why": "DORIAN is listed, but I can't verify what it is or its leak.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Manned Orbiting Laboratory security compartment, declassified; not an NSA/GCHQ program."
+  }
+ ],
+ "EWOKFRENZY": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "EWOKFRENZY is a leaked GCHQ/NSA Android and iOS app exploitation project for Angry Birds-type apps."
+  }
+ ],
+ "EgotisticalGoat and EgotisticalGiraffe": [
+  {
+   "first_why": "Two codenames joined together; EgotisticalGoat and EgotisticalGiraffe are each separate answers, not one.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Two codenames joined in one entry; each is a separate answer."
+  }
+ ],
+ "Gold Phone": [
+  {
+   "first_why": "Gold Phone is a listed name, but I can't verify whether it's a codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Possibly a secure phone designation rather than a program codename."
+  }
+ ],
+ "HUSH PUPPY": [
+  {
+   "first_why": "HUSH PUPPY is not a known leaked NSA/GCHQ codename; possibly a misremembering.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Unsourced model memory; no known leaked NSA/GCHQ program by this name."
+  }
+ ],
+ "Hammerchant / Hammerstein": [
+  {
+   "first_why": "Combined entry; HAMMERSTEIN is already in scope, and Hammerchant is a separate tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Combined entry of two separate codenames."
+  }
+ ],
+ "JUMPSEAT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "JUMPSEAT is an NSA/NRO SIGINT satellite program name revealed in leaked documents."
+  }
+ ],
+ "ODDJOB": [
+  {
+   "first_why": "ODDJOB is a GCHQ-related name (Windows implant/tool?) but I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "NSA implant framework leaked in the Shadow Brokers dumps."
+  }
+ ],
+ "Olympic Games": [
+  {
+   "first_why": "Olympic Games is the Stuxnet operation, a US program that leaked, but NSA involvement is unclear and it is not an SIGINT codename.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Joint NSA/Israel Stuxnet operation codename, made public through leaks."
+  }
+ ],
+ "Operation Ivy Bells": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Ivy Bells was a Cold War submarine tapping operation, not a leaked NSA/GCHQ codename."
+  }
+ ],
+ "PATTERNTRACER": [
+  {
+   "first_why": "PATTERNTRACER is a listed name, but I can't verify its nature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Electrospaces listing only; cannot confirm agency or leak status."
+  }
+ ],
+ "POPPY": [
+  {
+   "first_why": "POPPY is an NSA SIGINT satellite program, but its leak status is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "NRO/NRL ELINT satellite program, declassified rather than leaked."
+  }
+ ],
+ "QUILL": [
+  {
+   "first_why": "QUILL is a listed name, but I can't verify its nature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "NRO experimental radar satellite, declassified, not leaked NSA/GCHQ."
+  }
+ ],
+ "SIGINT Enabling Project": [
+  {
+   "outcome": "left: the precision guard flagged it (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.)",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "SIGINT Enabling Project is the umbrella program for BULLRUN, leaked in 2013 documents."
+  }
+ ],
+ "SPINALTAP": [
+  {
+   "first_why": "SPINALTAP is listed, but I can't confirm its nature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Electrospaces listing only; cannot confirm agency or leak status."
+  }
+ ],
+ "TICKETWINDOW": [
+  {
+   "first_why": "TICKETWINDOW is a listed NSA collection program, but I can't verify details.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "GCHQ cable-data sharing program revealed in Snowden documents."
+  }
+ ],
+ "TORUS": [
+  {
+   "first_why": "TORUS is a listed NSA name, but I can't verify details.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Possibly a commercial multibeam antenna name, not a program codename."
+  }
+ ],
+ "TRUMPET": [
+  {
+   "first_why": "TRUMPET is a listed name, but I can't verify its nature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "NRO SIGINT satellite, not an NSA/GCHQ program from leaked documents."
+  }
+ ],
+ "Unified Targeting Tool": [
+  {
+   "first_why": "Unified Targeting Tool is a leaked NSA tool, but a descriptive name rather than a codename.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.)",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Named NSA targeting tool revealed by Snowden leaks."
+  }
+ ],
+ "XCONCORD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "XCONCORD is an NSA/GCHQ-leaked tool named in leaked documents."
+  }
+ ]
+}

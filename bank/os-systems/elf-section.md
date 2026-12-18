@@ -41,6 +41,7 @@ id: elf-section · domain: os-systems · status: approved
 - .SUNW_ctf | CTF (auto)
 - .SUNW_ldynsym (auto)
 - .SUNW_move (auto)
+- SUNW_ancillary_strtab (auto)
 
 ## Heisenbug
 - .gnu.hash (auto)
@@ -116,14 +117,11 @@ id: elf-section · domain: os-systems · status: approved
 - .SUNW_symtabnsort (auto)
 - .SUNW_symtabsort (auto)
 - .SUNW_symtlssort (auto)
+- SUNW_heap (auto)
+- SUNW_phname (auto)
+- SUNW_reloc (auto)
+- SUNW_version (auto)
 
 ## Bit Flip
 - .tm_clone_table
   note: GCC's crtstuff startup code adds deregister_tm_clones and register_tm_clones, which manage the .tm_clone_table for GCC's rarely used -fgnu-tm transactional-memory support, so these functions appear in the disassembly of almost every GCC-built Linux executable.
-
-## Inbox
-- SUNW_ancillary_strtab (suggested: race)
-- SUNW_heap (suggested: heisenbug)
-- SUNW_phname (suggested: heisenbug)
-- SUNW_reloc (suggested: heisenbug)
-- SUNW_version (suggested: heisenbug)

@@ -31,3 +31,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Cygwin (suggested: leak) — Cygwin is a Unix-like environment; its manager is setup.exe/apt-cyg, not Cygwin itself.
 - Application Packaging Standard (suggested: heisenbug) — Application Packaging Standard is a specification, not a manager.
 - Deno (suggested: leak) — Deno is a JavaScript runtime, not a package manager.
+
+## 2026-12-18
+
+- Leiningen (suggested: leak) — Clojure build tool; scope excludes build systems that fetch dependencies.
+- RepoFlow (suggested: heisenbug) — Artifact repository server, i.e. a registry; scope excludes registries.
+- Cygwin Package Manager | Cygwin 's package manager (suggested: race) — A description, not a name; the manager is Cygwin setup.
+- OST (suggested: heisenbug) — Listed as an ecosyste.ms registry; registries are out of scope.
+- EDOS (suggested: heisenbug) — EDOS was a research project on dependency checking, not a package manager.
+- GNOME Software (suggested: race) — Graphical app-store front end; scope excludes app stores.
+- Software Updater (suggested: race) — Ubuntu's update GUI only applies updates; not a package manager.

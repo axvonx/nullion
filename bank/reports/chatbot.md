@@ -168,6 +168,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/chatbot.md: 1.
 - Left for you in the Inbox: 28 (28 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:38 UTC (Sonnet; its 14 unsure to Opus, which answered 14; precision check 6/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Internxt AI (Only evidence is a German list line with no article. Unsure it is a distinct named chatbot rather than a feature of the Internxt storage service, so reject.); Xiaoi (The Wikipedia line is about the company Xiao-i, an enterprise, not a specific chatbot. Xiaoi the bot exists but the evidence supports only the company; also close to Xiaoice, so risk of confusion.); OpenEvidence (Described as a medical information platform; it is a search/answer tool for clinicians, and the evidence does not show it is presented as a chatbot or assistant.); Cluely (Wikipedia describes Cluely as a company; its product is a cheating/meeting assistant overlay, not clearly a conversational chatbot. Line is a company description.); Talkie (Talkie is a language model of pre-1931 English, a model rather than a chat product; the Wikipedia article match is a namesake, so it is not a clear assistant.); AI Mode (A feature of Google Search, not a standalone named assistant; the scope excludes search features and it is a generic-sounding label.); Claude Code (A coding agent tool, but it is listed on List of chatbots; still it is a CLI coding agent product of the Claude family and not a distinct conversational assistant; treat as variant of Claude.))
+
+- Accepted into their suggested tiers as (auto), no source names them (13): Humane AI Pin, Friend, OpenAI Codex, SEPIA, Kalliope, Devin AI, ElliQ, Fred, Lenovo Smart Assistant, Muse, Musio, Prody Parrot, Rabbit R1.
+- Folded into an existing answer as an alias (1): LaMDA -> Google Gemini.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/chatbot.md: 5.
+- Left for you in the Inbox: 9 (9 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## chatbot
 _Name a chatbot or AI assistant_
 

@@ -377,3 +377,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (5): Chinese Wikipedia -> Wikipedia, Bambara Wikipedia -> Wikipedia, Bhojpuri Wikipedia -> Wikipedia, Gujarati Wikipedia -> Wikipedia, Russian Wikipedia -> Wikipedia.
 - Rejected to design/inbox-rejected/wiki.md: 5.
 - Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:49 UTC (Sonnet; its 8 unsure to Opus, which answered 7; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Document360, Coda, Guru, Enlace Hacktivista, Hackpad, PlanetPhysics, Portland Pattern Repository, SlideWiki, WikID, WikiPilipinas, WikiShia, WikiToLearn, WikiTribune, Wikifavelas, Yellowikis.
+- Folded into an existing answer as an alias (1): Family History Research Wiki -> FamilySearch Research Wiki.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/wiki.md: 4.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

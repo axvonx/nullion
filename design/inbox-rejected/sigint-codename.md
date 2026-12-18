@@ -41,3 +41,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Operation Cyber Condition Zebra (suggested: heisenbug) — Not an NSA or GCHQ leaked codename.
 - SANDWEDGE | Operation Sandwedge (suggested: heisenbug) — 1971 Nixon-era plan, not NSA or GCHQ.
 - SAVILLE (suggested: race) — Crypto algorithm, not a leaked surveillance program.
+
+## 2026-12-18
+
+- DORIAN (suggested: leak) — Manned Orbiting Laboratory security compartment, declassified; not an NSA/GCHQ program.
+- QUILL (suggested: race) — NRO experimental radar satellite, declassified, not leaked NSA/GCHQ.
+- POPPY (suggested: heisenbug) — NRO/NRL ELINT satellite program, declassified rather than leaked.
+- TRUMPET (suggested: heisenbug) — NRO SIGINT satellite, not an NSA/GCHQ program from leaked documents.
+- EgotisticalGoat and EgotisticalGiraffe (suggested: leak) — Two codenames joined in one entry; each is a separate answer.
+- Hammerchant / Hammerstein (suggested: race) — Combined entry of two separate codenames.
+- Operation Ivy Bells (suggested: race) — Ivy Bells was a Cold War submarine tapping operation, not a leaked NSA/GCHQ codename.

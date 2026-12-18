@@ -76,10 +76,8 @@ id: socket-address-family · domain: os-systems · status: approved
 - AF_NETGRAPH | PF_NETGRAPH | Netgraph (auto)
 - AF_QIPCRTR | qrtr | PF_QIPCRTR (auto)
 - AF_MPLS | MPLS (auto)
+- AF_SECURITY (auto)
 
 ## Bit Flip
 - AF_CHAOS | PF_CHAOS | CHAOSnet
   note: AF_CHAOS is the 4.2BSD family for Chaosnet, MIT's Lisp Machine network, and Chaosnet still survives as the DNS 'CH' class used by queries such as 'dig CH TXT version.bind'.
-
-## Inbox
-- AF_SECURITY (suggested: heisenbug)

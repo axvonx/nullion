@@ -1,0 +1,50 @@
+{
+ "Miden": [
+  {
+   "first_why": "Miden is a STARK zkVM; fits the ZK accepts line but not the logic-calculus scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "STARK zkVM, not a formal logic proof calculus under the binding scope"
+  }
+ ],
+ "Modulo Zero": [
+  {
+   "first_why": "Modulo Zero is obscure and may be a ZK project; it is not a logic calculus.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Zero-knowledge project from a ZK list, not a logic proof calculus"
+  }
+ ],
+ "PLONK": [
+  {
+   "first_why": "PLONK is a real succinct argument system, but the scope covers formal logic calculi.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Cryptographic SNARK, not a formal logic calculus; the binding scope excludes it"
+  }
+ ],
+ "RISC Zero": [
+  {
+   "first_why": "RISC Zero is a STARK-based zkVM; it fits the accepts line but not the scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "STARK-based zkVM, not a formal logic proof calculus under the scope"
+  }
+ ]
+}

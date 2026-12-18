@@ -56,7 +56,7 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/dasda | /dev/dasdb (auto)
 - /dev/cciss/c0d0 | /dev/cciss/c0d1 (auto)
 - /dev/dvb/adapter0/frontend0 (auto)
-- /dev/apm_bios (auto)
+- /dev/apm_bios | advanced power management (auto)
 - /dev/vmmon (auto)
 - /dev/systrace (auto)
 - /dev/sexec (auto)
@@ -81,7 +81,7 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/i2c-0 | /dev/i2c-1 (auto)
 - /dev/watchdog | watchdog timer (auto)
 - /dev/nvidiactl (auto)
-- /dev/hwrng (auto)
+- /dev/hwrng | hardware RNG (auto)
 - /dev/rfkill (auto)
 - /dev/parport0 | /dev/parport1 (auto)
 - /dev/input/js0 | /dev/input/js1 (auto)
@@ -124,18 +124,16 @@ id: linux-device-node · domain: os-systems · status: approved
   note: Kernel virtual memory as a file, finally removed from Linux in 5.13.
 - /dev/kmsg (auto)
   note: The kernel log buffer: reads follow printk records, writes inject new ones.
-- /dev/ppp (auto)
+- /dev/ppp | point-to-point protocol (auto)
 - /dev/btrfs-control (auto)
 - /dev/infiniband/uverbs0 | /dev/infiniband/uverbs1 (auto)
-- /dev/tpm (auto)
+- /dev/tpm | trusted platform module (auto)
 - /dev/psaux (auto)
 - /dev/3dfx (auto)
 - /dev/agpgart (auto)
 - /dev/dri/card0 | /dev/dri/card1 | card0 (auto)
+- /dev/X0R (auto)
 
 ## Bit Flip
 - /dev/scanners/cuecat
   note: devices.txt's misc minor 206, reserved for the CueCat, a free barcode wand from 2000.
-
-## Inbox
-- /dev/X0R (suggested: heisenbug)

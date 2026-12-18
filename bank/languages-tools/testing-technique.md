@@ -69,7 +69,7 @@ id: testing-technique · domain: languages-tools · status: approved
 - acceptance test-driven development | ATDD (auto)
 - gray-box testing | grey-box testing (auto)
 - chaos engineering | chaos testing | chaos experiments (auto)
-- data-driven testing (auto)
+- data-driven testing | DDT (auto)
 - volume testing (auto)
 - ad hoc testing (auto)
 - non-functional testing (auto)
@@ -111,6 +111,10 @@ id: testing-technique · domain: languages-tools · status: approved
 - Dynamic application security testing | DAST (auto)
 - Hardware-in-the-loop testing | Hardware-in-the-loop simulation | HIL (auto)
 - Interactive application security testing | IAST (auto)
+- Loop coverage (auto)
+- Component-based usability testing (auto)
+- Lightweight software test automation (auto)
+- Static application security testing | SAST (auto)
 
 ## Heisenbug
 - lazy systematic unit testing (auto)
@@ -154,20 +158,10 @@ id: testing-technique · domain: languages-tools · status: approved
   note: Holcombe and Ipate proved that under its design-for-test conditions Stream X-machine testing finds every fault, so testing can show correctness, not just bugs.
 
 ## Inbox
-- Loop coverage (suggested: race)
 - Attack patterns (suggested: race)
 - Static code analysis (suggested: npe)
-- Spiral testing | Spiral (suggested: leak)
-- V-model (suggested: npe)
-- Component-based usability testing (suggested: race)
 - Delta debugging (suggested: race)
 - Fagan inspection (suggested: race)
-- Lightweight software test automation (suggested: race)
-- Pluralistic walkthrough (suggested: race)
 - RITE Method (suggested: race)
-- Self-healing test automation (suggested: race)
-- Service virtualization (suggested: race)
 - Software inspection (suggested: race)
-- Static application security testing (suggested: race)
-- Tester-driven development (suggested: heisenbug)
 - Trace table (suggested: leak)

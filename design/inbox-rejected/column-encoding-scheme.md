@@ -13,3 +13,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - SZ3 | SZ3 Lossy Compressor (suggested: heisenbug) — Lossy floating-point compressor codec in ClickHouse, a codec not a column encoding.
+
+## 2026-12-18
+
+- Variant Shredding (suggested: race) — Parquet layout splitting semi-structured fields into columns, not a value encoding

@@ -56,11 +56,12 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Aging (auto)
 - Generic Cell Rate Algorithm | GCRA (auto)
 - Low-latency queuing | LLQ (auto)
+- z/OS Workload Manager | Workload Manager (auto)
 
 ## Heisenbug
 - Proportional-fair scheduling | PF scheduler (auto)
 - Generalized processor sharing | GPS (auto)
-- Adaptive partition scheduler (auto)
+- Adaptive partition scheduler | Adaptive partitioning scheduler (auto)
 - Pinwheel scheduling (auto)
 - N-Step-SCAN (auto)
 - FSCAN (auto)
@@ -149,28 +150,20 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Lottery scheduling | lottery | ticket scheduling (auto)
 - FINO (auto)
 - Kyber | kyber-iosched | Kyber scheduler (auto)
-- BEAM scheduler (auto)
+- BEAM scheduler | Erlang scheduler (auto)
 - Tetris | Tetris scheduler (auto)
 - Interleaved polling with adaptive cycle time | IPACT (auto)
 - Drift plus penalty (auto)
-- DRM scheduler (auto)
+- DRM scheduler | Direct Rendering Manager scheduler (auto)
 - Hilbert curve scheduling (auto)
 - Time-driven priority (auto)
+- Top-nodes algorithm (auto)
+- Transposition-driven scheduling (auto)
 
 ## Bit Flip
 - Anticipatory scheduler | AS scheduler | Anticipatory I/O scheduler
   note: It deliberately left the disk idle for a few milliseconds after a read, betting the same process would soon ask for a nearby block, and this beat serving the next queued request; it was Linux's default I/O scheduler from 2.6.0 until CFQ replaced it in 2.6.18.
 
 ## Inbox
-- Top-nodes algorithm (suggested: heisenbug)
 - Best-fit bin packing (suggested: race)
 - Bin-packing scheduling (suggested: race)
-- Activity selection problem (suggested: race)
-- Modified Due Date | Modified due-date scheduling heuristic (suggested: heisenbug)
-- z/OS Workload Manager | Workload Manager (suggested: race)
-- Fractional job scheduling (suggested: heisenbug)
-- Loop scheduling (suggested: race)
-- Pilot job (suggested: race)
-- Priority inheritance (suggested: leak)
-- Scheduler activations (suggested: heisenbug)
-- Transposition-driven scheduling (suggested: heisenbug)

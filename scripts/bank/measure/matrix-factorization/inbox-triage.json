@@ -1,0 +1,185 @@
+{
+ "Archetypal analysis": [
+  {
+   "first_why": "Archetypal analysis is a matrix-factorization-like method, but not a classical named decomposition; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Constrained low-rank factorization X≈XBA (Cutler–Breiman); literature treats it alongside NMF."
+  }
+ ],
+ "Hessenberg reduction (gehrd)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "Jordan–Chevalley decomposition": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Wikipedia Matrix decompositions category; writes matrix as semisimple plus nilpotent parts, a named decomposition."
+  }
+ ],
+ "LQ decomposition (gelqf)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "LU decomposition (tridiagonal)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "QL decomposition (geqlf)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "QR decomposition (geqrf)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "QR with column pivoting (geqp3)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "RQ decomposition (gerqf)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "SVD of bidiagonal matrix (bdsdc)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "SVD of bidiagonal matrix (bdsqr)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "Schur decomposition (gees)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "Tomasi–Kanade factorization": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Tomasi–Kanade factorization factors measurement matrix via SVD into shape and motion; named factorization."
+  }
+ ],
+ "banded LU (gbtrf)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "bidiagonal reduction (gebrd)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "blocked QR (geqrt)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "eigendecomposition (geev)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "eigendecomposition, expert driver (geevx)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "recursive QR (geqrt3)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "singular value decomposition (gesdd)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ]
+}

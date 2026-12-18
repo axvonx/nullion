@@ -1,0 +1,167 @@
+{
+ "Extended precision (long double)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP16 half precision (HIP_R_16F)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP32 single precision (HIP_R_32F)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP4 E2M1 (HIP_R_4F_E2M1)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP6 E2M3 (HIP_R_6F_E2M3)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP6 E3M2 (HIP_R_6F_E3M2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP64 double precision (HIP_R_64F)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP8 E4M3 (HIP_R_8F_E4M3)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP8 E4M3 FNUZ (HIP_R_8F_E4M3_FNUZ)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP8 E5M2 (HIP_R_8F_E5M2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "IEEE 754 binary32 (single precision)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "IEEE 754 double-precision (binary64)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "IEEE 754 single-precision (binary32)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "IEEE 854-1987": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "IEEE 854 is a radix-independent standard document, not a named format; out of scope."
+  }
+ ],
+ "Largenum": [
+  {
+   "first_why": "Largenum on mrob's float formats page; unclear if it is a defined floating-point format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Named entry on Munafo's floating-point formats list; obscure software format still counts"
+  }
+ ],
+ "Minifloat": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Minifloat is a named class of reduced-precision floating-point formats, listed on Wikipedia."
+  }
+ ],
+ "bfloat16 (HIP_R_16BF)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ]
+}

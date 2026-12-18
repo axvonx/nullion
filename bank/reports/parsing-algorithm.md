@@ -175,3 +175,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/parsing-algorithm.md: 1.
 - Left for you in the Inbox: 11 (10 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:32 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (5): Tomita parser -> GLR parser, Scannerless GLR -> GLR parser, Generalized LR parsing -> GLR parser, SGLR -> GLR parser, Scannerless generalized LR parsing -> GLR parser.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/parsing-algorithm.md: 4.
+- Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

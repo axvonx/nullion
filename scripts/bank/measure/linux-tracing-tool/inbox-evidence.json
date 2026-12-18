@@ -44,14 +44,6 @@
    "when": "2026-12-06"
   }
  ],
- "Coresight CPU Debug Module": [
-  {
-   "source": "https://docs.kernel.org/6.15/trace/index.html",
-   "text": "Coresight CPU Debug Module",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "DProbes": [
   {
    "source": "https://en.wikipedia.org/wiki/Dprobes",
@@ -83,42 +75,6 @@
    "when": "2026-12-06"
   }
  ],
- "Flame Graphs": [
-  {
-   "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
-   "text": "Flame Graphs",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
-   "text": "Flame Graphs",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "FlameScope": [
-  {
-   "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
-   "text": "Flame Scope",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
-   "text": "Flame Scope",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Generic Ring Buffer": [
-  {
-   "source": "https://docs.kernel.org/6.15/trace/index.html",
-   "text": "The Generic Ring Buffer",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Hardware Trace Macro": [
   {
    "source": "unknown",
@@ -131,14 +87,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "HiSilicon PCIe Tune and Trace device": [
-  {
-   "source": "https://docs.kernel.org/6.15/trace/index.html",
-   "text": "HiSilicon PCIe Tune and Trace device",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Kernel markers": [
@@ -366,14 +314,6 @@
    "text": "perf ftrace",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "perf_event_open": [
-  {
-   "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
-   "text": "You call the perf_event_open system call",
-   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "ptrace": [

@@ -143,3 +143,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Flash Core Module (suggested: heisenbug) — IBM storage product (flash drive module), not a memory technology.
 - Nano Memory (suggested: heisenbug) — Huawei memory card format, out as a memory card.
 - P2 (suggested: heisenbug) — P2 is a memory card format, out under storage media.
+
+## 2026-12-18
+
+- CXL memory (suggested: heisenbug) — Memory attached over the CXL interconnect, not a memory technology
+- Geer tube (suggested: heisenbug) — Early colour television display tube, not computer memory
+- Direct-view bistable storage tube (suggested: race) — Display storage tube for CRT terminals, not computer memory
+- Electronic quantum holography (suggested: heisenbug) — Quantum storage concept; the scope excludes quantum memory
+- Holographic data storage (suggested: race) — Holographic data storage is a storage medium, out by default.
+- Reflective memory (suggested: race) — Networked shared-memory scheme, not a storage technology
+- Thin film (suggested: race) — Thin film is a general material technique, not a memory technology.
+- NoRMA (suggested: heisenbug) — Memory access architecture model like NUMA, not a technology
+- Linear Flash (suggested: race) — PC Card memory card format, which belongs to removable storage
+- ULLtraDIMM (suggested: race) — ULLtraDIMM is a single product, out per scope.

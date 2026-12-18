@@ -46,3 +46,32 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TrekStor (suggested: heisenbug) — TrekStor still trading
 - IBM Microelectronics (suggested: race) — A division of IBM, not a standalone company.
 - ProCurve (suggested: leak) — Division of HP, not an independent company.
+
+## 2026-12-18
+
+- Crucial Technology (suggested: npe) — A Micron brand or division, never an independent company.
+- Daewoo (suggested: leak) — Successor firms still trade under the Daewoo name.
+- MIPS Technologies (suggested: leak) — Still operates as MIPS after acquisitions.
+- Planar Systems (suggested: race) — Still operates as Planar under Leyard.
+- Plextor (suggested: race) — Brand still in use under its owners and licensees.
+- Visioneer (suggested: leak) — Visioneer scanners are still sold under the name.
+- Zenith Electronics (suggested: npe) — Still exists as an LG subsidiary under its own name.
+- Seventeam (suggested: heisenbug) — Taiwanese power supply maker, still trading.
+- Simmtronics (suggested: heisenbug) — Indian hardware company, still trading.
+- Umax (suggested: heisenbug) — Umax still trades under its own name.
+- ClearCube (suggested: race) — ClearCube still trades under its own name
+- Computing-Tabulating-Recording Company (suggested: race) — Renamed to IBM, not defunct; pre-computer tabulators
+- Crypto AG (suggested: race) — Cipher machine maker, not computer hardware
+- Dehomag (suggested: race) — Punched-card subsidiary renamed IBM Deutschland; still exists
+- Enfora (suggested: heisenbug) — Telecom wireless module maker, not computer hardware
+- Eurocom Corporation (suggested: heisenbug) — Eurocom still trades under its own name
+- Grayshift (suggested: heisenbug) — Grayshift is a forensics firm; it was merged into Magnet Forensics, and it is not a computer hardware maker.
+- Hypercom (suggested: leak) — Payment terminal maker, not computer hardware
+- Lytro (suggested: race) — Lytro made light field cameras, not computer hardware.
+- Monroe Systems for Business (suggested: race) — Still trades under its own name
+- Network General (suggested: race) — Network General made network analysis software and tools; not a computer hardware maker.
+- Silicon Gaming (suggested: heisenbug) — Slot machine maker, not computer hardware.
+- Syntax-Brillian Corporation (suggested: heisenbug) — Consumer LCD TV maker, not computer hardware.
+- Telefunken (suggested: leak) — Telefunken brand is still sold under licence.
+- Videx (suggested: race) — Videx still trades under its own name, now in access control.
+- ZUK Mobile (suggested: race) — Smartphone brand, not a computer hardware company.

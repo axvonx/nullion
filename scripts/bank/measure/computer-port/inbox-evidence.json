@@ -461,14 +461,6 @@
    "when": "2026-12-06"
   }
  ],
- "MHF": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "MHF",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "MMCX": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
@@ -553,14 +545,6 @@
    "when": "2026-12-06"
   }
  ],
- "PC Card": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PC_Card",
-   "text": "Expansion card standard for laptop computers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Palm Multi-Connector": [
   {
    "source": "https://en.wikipedia.org/wiki/Palm_Multi-Connector",
@@ -585,22 +569,6 @@
    "when": "2026-12-07"
   }
  ],
- "Planar Crown connector": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Planar_Crown_connector",
-   "text": "Planar Crown connector",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Pogo pin": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Pogo_pin",
-   "text": "Type of electrical connector mechanism",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "PoweredUSB": [
   {
    "source": "https://en.wikipedia.org/wiki/PoweredUSB",
@@ -609,12 +577,12 @@
    "when": "2026-12-07"
   }
  ],
- "RP-SMA": [
+ "RJ-11": [
   {
-   "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "RP-SMA",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "https://en.wikipedia.org/wiki/Telephone_jack_and_plug",
+   "text": "Connectors for wiring of telephone equipment",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "RP-TNC": [
@@ -645,36 +613,6 @@
    "when": "2026-12-06"
   }
  ],
- "SDI": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_video_connectors",
-   "text": "Serial digital interface",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 82",
-   "text": "Serial digital interface",
-   "under": "Wikipedia Category:Computer connectors (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 146",
-   "text": "Serial digital interface",
-   "under": "Wikipedia Category:Audiovisual connectors (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "SHV": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "SHV",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "SMA": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
@@ -683,18 +621,18 @@
    "when": "2026-12-06"
   }
  ],
- "SMB": [
+ "SMA connector": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "SMB",
+   "text": "RP-SMA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
  ],
- "SMC": [
+ "SMB": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "SMC",
+   "text": "SMB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -725,14 +663,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
    "text": "superMHL",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "TDIF": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "TDIF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -799,26 +729,10 @@
    "when": "2026-12-07"
   }
  ],
- "Telephone jack and plug": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Telephone_jack_and_plug",
-   "text": "Connectors for wiring of telephone equipment",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Triax": [
   {
    "source": "https://en.wikipedia.org/wiki/D-subminiature",
    "text": "Triax",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Triaxial": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D-subminiature",
-   "text": "Triaxial",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -873,14 +787,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/X2_transceiver",
    "text": "10 gigabit per second modular fiber optic interface intended for use in routers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Zoomed Video port": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Zoomed_video_port",
-   "text": "Unidirectional video bus allowing laptops to display real-time video",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }

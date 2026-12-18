@@ -47,11 +47,11 @@ id: window-manager · domain: os-systems · status: approved
 - Wayfire (auto)
 - Mutter | Mutter (software) | mutter wm | gnome mutter (auto)
 - IceWM (auto)
-- Project Looking Glass (auto)
+- Project Looking Glass | Looking Glass (auto)
 - herbstluftwm (auto)
 - stumpwm (auto)
 - labwc (auto)
-- spectrwm (auto)
+- spectrwm | scrotwm (auto)
 - Wingo (auto)
 - 2bwm (auto)
 - Budgie WM (auto)
@@ -72,10 +72,12 @@ id: window-manager · domain: os-systems · status: approved
 - sowm (auto)
 - Waybox (auto)
 - WMX (auto)
+- GNOME Kiosk (auto)
+- steamcompmgr | steamcompmgr [ citation needed ] (auto)
 
 ## Heisenbug
 - CTWM (auto)
-- olwm | OpenLook Window Manager (auto)
+- olwm | OpenLook Window Manager | OLWM/OLVWM (auto)
 - FLWM | Fast Light Window Manager (auto)
 - Swm (auto)
 - WindowLab (auto)
@@ -153,6 +155,7 @@ id: window-manager · domain: os-systems · status: approved
 - woodland | https://github.com/DiogenesN/woodland (auto)
 - wio | https://gitlab.com/Rubo/wio (auto)
 - Canoe | https://github.com/roblillack/canoe (auto)
+- PlayWM | PlayWM [ citation needed ] (auto)
 
 ## Bit Flip
 - Scwm | Scheme Configurable Window Manager
@@ -160,15 +163,9 @@ id: window-manager · domain: os-systems · status: approved
 
 ## Inbox
 - GNOME Shell (suggested: leak)
-- Mir (suggested: npe)
-- GNOME Kiosk (suggested: race)
 - ZWM: (suggested: heisenbug)
-- OLWM/OLVWM (suggested: race)
-- PlayWM | PlayWM [ citation needed ] (suggested: heisenbug)
 - https://github.com/codic12/worm (suggested: heisenbug)
 - https://github.com/igalmarino/pila (suggested: heisenbug)
 - https://github.com/jcs/progman (suggested: heisenbug)
 - https://github.com/mangowm/mango (suggested: heisenbug)
-- Noctalia | https://noctalia.dev/umbriel (suggested: heisenbug)
 - UDE | https://udeproject.sourceforge.net/ (suggested: heisenbug)
-- steamcompmgr | steamcompmgr [ citation needed ] (suggested: race)

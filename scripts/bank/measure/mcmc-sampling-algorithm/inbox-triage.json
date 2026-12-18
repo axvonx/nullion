@@ -1,0 +1,131 @@
+{
+ "Differential Evolution Metropolis (DEMetropolis)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "Laplace Dynamic HMC": [
+  {
+   "first_why": "Laplace-based dynamic HMC for latent Gaussian models, but it is a blackjax module name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Laplace HMC",
+   "outcome": "left: alias of 'Laplace HMC', which is no tiered answer",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Dynamic-trajectory-length variant of Laplace HMC"
+  }
+ ],
+ "Laplace HMC": [
+  {
+   "first_why": "Laplace HMC is a real HMC variant, but the name is a blackjax module.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Real HMC variant using an embedded Laplace approximation (Margossian et al.)"
+  }
+ ],
+ "Marginal Latent Gaussian": [
+  {
+   "first_why": "Marginal latent Gaussian sampler is a real MCMC method, but the name is a module.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Real MCMC sampler for latent Gaussian models (Titsias-Papaspiliopoulos)"
+  }
+ ],
+ "Metropolis light transport": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Metropolis light transport is a named Metropolis-Hastings-based rendering algorithm."
+  }
+ ],
+ "Multicanonical ensemble": [
+  {
+   "first_why": "Multicanonical ensemble is the ensemble; the sampling method is multicanonical sampling, which is listed.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "multicanonical sampling",
+   "outcome": "aliased to multicanonical sampling",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Wikipedia article covers the multicanonical sampling method under this name"
+  }
+ ],
+ "NUTS (BlackJAX)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "NUTS (NumPyro)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/4",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:31 UTC",
+   "why": ""
+  }
+ ],
+ "Schrödinger–Föllmer sampler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Schrödinger–Föllmer sampler is a named sampling method, though not strictly a Markov chain."
+  }
+ ],
+ "Snaper HMC": [
+  {
+   "of": "Hamiltonian Monte Carlo",
+   "outcome": "aliased to Hamiltonian Monte Carlo",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "SNAPER HMC is an adaptive HMC scheme; the name given is an API call."
+  }
+ ],
+ "UncalibratedLangevin": [
+  {
+   "first_why": "Langevin kernel in TFP; likely an MALA kernel, but the name is an API class.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "TFP API class name; scope excludes API calls, like EnsembleSampler"
+  }
+ ],
+ "adjusted_mclmc_dynamic": [
+  {
+   "first_why": "Adjusted MCLMC is a real MCMC method, but this is a file name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Blackjax file name, not a name a player would type"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "SizeProbabilistic": [
+  {
+   "first_why": "libCacheSim lists it, but it looks like an admission/size rule; unclear if a named policy.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "libCacheSim admission filter (size-based probabilistic admit), not a named eviction policy"
+  }
+ ],
+ "Working Set": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Working set page-replacement algorithm, listed on Wikipedia as a named replacement policy."
+  }
+ ]
+}

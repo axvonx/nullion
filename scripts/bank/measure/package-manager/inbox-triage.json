@@ -1,0 +1,183 @@
+{
+ "#inqlude": [
+  {
+   "of": "Inqlude",
+   "outcome": "left: alias of 'Inqlude', which is no tiered answer",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Same project with a stray hash; Inqlude is a Qt library archive/manager."
+  }
+ ],
+ "CPM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "CPM is a C++ package manager (CMake Package Manager), listed in awesome-package-manager."
+  }
+ ],
+ "Cygwin Package Manager": [
+  {
+   "first_why": "Cygwin uses setup.exe and apt-cyg; it has no distinct program name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "A description, not a name; the manager is Cygwin setup."
+  }
+ ],
+ "EDOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "EDOS was a research project on dependency checking, not a package manager."
+  }
+ ],
+ "GNOME Software": [
+  {
+   "first_why": "GNOME Software is a graphical front end to package managers, like an app store.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Graphical app-store front end; scope excludes app stores."
+  }
+ ],
+ "Leiningen": [
+  {
+   "first_why": "Clojure build tool with dependency management; scope excludes build systems like Maven.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Clojure build tool; scope excludes build systems that fetch dependencies."
+  }
+ ],
+ "OST": [
+  {
+   "first_why": "OST on ecosyste.ms registries is probably a registry, not a manager.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Listed as an ecosyste.ms registry; registries are out of scope."
+  }
+ ],
+ "PlatformIO": [
+  {
+   "first_why": "PlatformIO is an embedded development ecosystem with a library manager; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "PlatformIO's pio package manager installs libraries, platforms and toolchains with dependencies."
+  }
+ ],
+ "RepoFlow": [
+  {
+   "first_why": "RepoFlow is a package repository manager, i.e. a registry, not a client.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Artifact repository server, i.e. a registry; scope excludes registries."
+  }
+ ],
+ "Rpmdrake": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Rpmdrake is the graphical front end of urpmi for installing packages."
+  }
+ ],
+ "Software Updater": [
+  {
+   "first_why": "Ubuntu Software Updater is a GUI front end to apt; borderline front end.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Ubuntu's update GUI only applies updates; not a package manager."
+  }
+ ],
+ "Stable": [
+  {
+   "outcome": "left: the precision guard flagged it (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Pony-stable is the Pony language's dependency manager, a real package manager."
+  }
+ ],
+ "Ubuntu Software Center": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Ubuntu Software Center is an app store, which the scope excludes."
+  }
+ ],
+ "Ultimatix": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Ultamatix is a real Ubuntu/Debian tool that installs packages and apps."
+  }
+ ],
+ "Web Platform Installer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Web Platform Installer was a Microsoft tool that installed web software with its dependencies."
+  }
+ ],
+ "XPM": [
+  {
+   "first_why": "XPM is an xmake package manager, or a pixmap format; unclear which.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "xpm, the xPack Package Manager, installs binary dev-tool packages."
+  }
+ ],
+ "progsbase": [
+  {
+   "first_why": "progsbase is a code-generation platform; unclear whether it counts as a package manager.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:17 UTC",
+   "why": "Code-generation library platform; unclear whether it ships a package manager."
+  }
+ ]
+}

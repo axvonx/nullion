@@ -15,14 +15,6 @@
    "when": "2026-12-07"
   }
  ],
- "Bufferbloat": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bufferbloat",
-   "text": "Network latency caused by excessive packet buffering",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Byzantine fault": [
   {
    "source": "https://en.wikipedia.org/wiki/Byzantine_fault",
@@ -43,22 +35,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Fandango_on_core",
    "text": "Out-of-bounds pointer effects",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Freeze": [
-  {
-   "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
-   "text": "freeze",
-   "via": "authority-finds.py (bug.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Green lightning": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Green_lightning_%28computing%29",
-   "text": "Computer screen bug which became a feature",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }

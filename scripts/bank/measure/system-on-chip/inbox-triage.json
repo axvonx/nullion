@@ -1,0 +1,430 @@
+{
+ "APQ8030AB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Real Snapdragon APQ8030AB SoC; citation marker is junk"
+  }
+ ],
+ "APQ8074AA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Real Snapdragon 800-series SoC model, listed on Wikipedia"
+  }
+ ],
+ "APQ8074AB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Real Snapdragon 800-series SoC model, listed on Wikipedia"
+  }
+ ],
+ "Alpha 21364": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Alpha 21364 is a CPU with integrated memory controller; mainly a microprocessor"
+  }
+ ],
+ "Apple M6": [
+  {
+   "first_why": "Apple M6 has Wikipedia page; announced status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Apple silicon SoC series with its own Wikipedia article"
+  }
+ ],
+ "Azure Sphere": [
+  {
+   "first_why": "Azure Sphere is a platform, though MediaTek MT3620 chip exists",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Software and computing platform; the chip is the MT3620"
+  }
+ ],
+ "BCM21xxx": [
+  {
+   "first_why": "Broadcom BCM21xxx family placeholder; real family but generic wildcard name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Wildcard placeholder for a part range, not a typeable chip name"
+  }
+ ],
+ "BOOM (Berkeley Out-of-Order Machine)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:02 UTC",
+   "why": ""
+  }
+ ],
+ "Dimensity 9600 Pro": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "MediaTek Dimensity flagship SoC with source listing"
+  }
+ ],
+ "Durango": [
+  {
+   "first_why": "Durango is Xbox One SoC codename; plausible but no source, Wikipedia namesake",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Xbox One SoC codename, same kind as accepted Scarlett"
+  }
+ ],
+ "Emotion Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Emotion Engine integrates CPU, vector units, DMA and I/O; PS2 SoC"
+  }
+ ],
+ "HiSilicon Hi1610 and Hi1612": [
+  {
+   "first_why": "Two chips combined in one line; Kirin Hi1610/Hi1612 are real",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Two chips combined in one line; each should be listed separately"
+  }
+ ],
+ "Juice Box": [
+  {
+   "first_why": "Juice Box is a Samsung Exynos-based chip codename; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Mattel media player, a device that uses a Samsung chip"
+  }
+ ],
+ "Kirin 9010S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Real Huawei Kirin SoC variant"
+  }
+ ],
+ "Lahaina": [
+  {
+   "first_why": "Lahaina is Snapdragon 888 platform codename; ambiguous and not a chip name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Snapdragon 888",
+   "outcome": "aliased to Snapdragon 888",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Qualcomm codename for the Snapdragon 888"
+  }
+ ],
+ "Liverpool (PS4 APU)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:02 UTC",
+   "why": ""
+  }
+ ],
+ "Lockhart": [
+  {
+   "first_why": "Lockhart was Xbox Series S codename; ambiguous, no source",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Xbox Series S SoC codename, same kind as accepted Scarlett"
+  }
+ ],
+ "MCST-R500S": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "MCST-R500S is a Russian SPARC-based SoC"
+  }
+ ],
+ "MSX-Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "MSX-Engine is a single-chip system integrating MSX components"
+  }
+ ],
+ "MT6761V": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Real MediaTek SoC variant used in Helio A20/A22"
+  }
+ ],
+ "MT6763T": [
+  {
+   "of": "Helio P23",
+   "outcome": "left: alias of 'Helio P23', which is no tiered answer",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "MT6763T is the Helio P23T variant"
+  }
+ ],
+ "QUICC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Motorola QUICC is integrated communications controller family, like PowerQUICC"
+  }
+ ],
+ "Qualcomm Snapdragon 7s/7+ Gen 2": [
+  {
+   "first_why": "Combined entry for two chips Snapdragon 7s Gen 2 and 7+ Gen 2",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Two chips combined in one line; each should be listed separately"
+  }
+ ],
+ "Qualcomm Snapdragon 808 and 810": [
+  {
+   "first_why": "Combined entry of two chips; Snapdragon 808 and 810 are real",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Two chips combined in one line; each should be listed separately"
+  }
+ ],
+ "RZ1717": [
+  {
+   "first_why": "Samsung RZ1717 listed in SoC list; obscure, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Unknown entry; cannot tell if chip or device model"
+  }
+ ],
+ "SA9000P • AI Accelerator": [
+  {
+   "first_why": "Qualcomm automotive AI accelerator listing with bullet text; name unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "SA9000P is a real Qualcomm automotive AI accelerator SoC"
+  }
+ ],
+ "SM4850 [ 83 ]": [
+  {
+   "first_why": "Qualcomm model number with citation junk; real model uncertain",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Cannot confirm which Snapdragon uses SM4850"
+  }
+ ],
+ "SM6650 [ 134 ]": [
+  {
+   "first_why": "Qualcomm model number with citation junk",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Snapdragon 6 Gen 4",
+   "outcome": "aliased to Qualcomm Snapdragon 6 Gen 4",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Part number for the Snapdragon 6 Gen 4"
+  }
+ ],
+ "SM6850 [ 137 ]": [
+  {
+   "first_why": "Qualcomm model number with citation junk",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Cannot confirm which Snapdragon uses SM6850"
+  }
+ ],
+ "SM7635 [ 179 ]": [
+  {
+   "first_why": "Qualcomm model number with citation junk",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Snapdragon 7s Gen 3",
+   "outcome": "left: alias of 'Snapdragon 7s Gen 3', which is no tiered answer",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Part number for the Snapdragon 7s Gen 3"
+  }
+ ],
+ "SM8425": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Qualcomm SM8425 is a real Snapdragon part number"
+  }
+ ],
+ "ST33K": [
+  {
+   "first_why": "ST33K is a secure-element MCU; SoC status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Secure MCU with on-chip memory, crypto and peripherals"
+  }
+ ],
+ "SW6100": [
+  {
+   "first_why": "Two parts in one line; SW6100 is Qualcomm Snapdragon-related wearable chip",
+   "found_n": 2,
+   "judge": "opus",
+   "of": "Snapdragon Wear 4100",
+   "outcome": "left: alias of 'Snapdragon Wear 4100', which is no tiered answer",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Part number for the Snapdragon Wear 4100 and 4100+"
+  }
+ ],
+ "Snapdragon W5/W5+ Gen 2": [
+  {
+   "first_why": "Combined W5 and W5+ Gen 2 wearable platforms",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Two platforms combined in one line, with citation junk"
+  }
+ ],
+ "TMS320F28xx": [
+  {
+   "outcome": "left: the precision guard flagged it (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "TI TMS320F28xx C2000 MCU family with integrated peripherals"
+  }
+ ],
+ "VIA WonderMedia WM8505/8650": [
+  {
+   "first_why": "Combined WonderMedia WM8505 and WM8650 SoCs; real but two chips",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Two chips combined in one line; each should be listed separately"
+  }
+ ],
+ "X1-26-101": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Snapdragon X chip model number, real"
+  }
+ ],
+ "X2E-90-100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Snapdragon X2 Elite Extreme model number, real"
+  }
+ ],
+ "Xiaomi Xring O3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Xiaomi XRING SoC line, real"
+  }
+ ],
+ "iconX G310": [
+  {
+   "first_why": "Samsung iconX earbud chip; product vs chip unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:02 UTC",
+   "why": "Samsung earbuds product, a device rather than a chip"
+  }
+ ]
+}

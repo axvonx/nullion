@@ -7,6 +7,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Gaussian random field": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "Gradient noise (Gonzalez)": [
   {
    "source": "model memory",
@@ -15,17 +23,9 @@
    "when": "2026-12-06"
   }
  ],
- "Inigo Quilez derivative noise": [
+ "Inigo Quilez gradient noise": [
   {
    "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Matérn random field": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -54,7 +54,7 @@
    "when": "2026-12-06"
   }
  ],
- "Smooth Voronoi noise": [
+ "Wavelet turbulence": [
   {
    "source": "model memory",
    "under": "probe.json",
@@ -62,7 +62,7 @@
    "when": "2026-12-06"
   }
  ],
- "Wavelet turbulence": [
+ "Worley noise": [
   {
    "source": "model memory",
    "under": "probe.json",

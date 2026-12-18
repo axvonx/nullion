@@ -70,10 +70,11 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Optical neural network (auto)
 - Dehaene–Changeux model (auto)
 - Detection Transformer (DETR) | Detection Transformer (auto)
-- Flow-based generative model (auto)
+- Flow-based generative model | normalizing flow (auto)
 - Latent diffusion model (auto)
 - Neural field (auto)
 - Neural operators (auto)
+- Word2Vec (auto)
 
 ## Heisenbug
 - differentiable neural computer | DNC (auto)
@@ -164,23 +165,13 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Spatial neural network | dbr :Spatial_neural_network (auto)
 - RAMnets (auto)
 - Unorganised machine | Unorganized machine (auto)
+- CoDi (auto)
+- Neural modeling fields (auto)
 
 ## Bit Flip
 - compositional pattern-producing network | CPPN
   note: Kenneth Stanley's 2007 networks of mixed activation functions painted Picbreeder's images and, through HyperNEAT, wired the weights of other neural networks.
 
 ## Inbox
-- dbr :Neural_field (suggested: race)
-- Fast weights (suggested: heisenbug)
-- CoDi (suggested: heisenbug)
-- DeepFace (suggested: race)
-- FaceNet (suggested: race)
-- LipNet (suggested: heisenbug)
-- NETtalk (suggested: heisenbug)
-- Neural modeling fields (suggested: heisenbug)
 - Neural radiance field (NeRF) | Neural radiance field (suggested: leak)
-- PVLV (suggested: heisenbug)
 - T5 (suggested: leak)
-- TabPFN (suggested: heisenbug)
-- VALL-E (suggested: heisenbug)
-- Word2Vec (suggested: race)

@@ -104,3 +104,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://www.iso.org/standard/74165.html (suggested: heisenbug) — URL, not a format name
 - https://www.iso.org/standard/80985.html (suggested: heisenbug) — URL, not a format name
 - squaref (suggested: heisenbug) — Data format sample qualifier or term, not a texture compression format
+
+## 2026-12-18
+
+- Block linear (suggested: heisenbug) — NVIDIA memory tiling layout, not a compression format
+- UASTC PAT (suggested: heisenbug) — Field or fragment within UASTC spec, not a separate format

@@ -91,3 +91,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Runscope (suggested: heisenbug) — Runscope is an API monitoring service, not a framework.
 - TestU01 (suggested: heisenbug) — TestU01 tests random number generators statistically, not software test framework.
 - Test Template Framework (suggested: heisenbug) — Test Template Framework is a formal methods technique, not a tool.
+
+## 2026-12-18
+
+- Capybara (suggested: leak) — Capybara is a Ruby acceptance-test driver library used inside RSpec/Cucumber, not a runner itself.
+- FsUnit (suggested: heisenbug) — FsUnit is an F# assertion/matcher syntax layer over NUnit/xUnit, not a runner.
+- Pact (suggested: leak) — Pact is a consumer-driven contract testing tool, not a general test framework.
+- Testify (suggested: race) — Go assertion and mock toolkit; go test does the running.
+- React Native Testing Library (suggested: leak) — React Native Testing Library is a utility library for rendering and querying, not a runner.
+- Testing Library | The Testing Library (suggested: leak) — Testing Library is a DOM query/utility family, not a runner; used with Jest.
+- Watir | http://watir.com/ (suggested: race) — Browser automation driver; tests run under RSpec and similar runners.
+- Crawljax (suggested: heisenbug) — Web crawler for Ajax apps, not a test framework.
+- Probo (suggested: heisenbug) — A continuous integration service, which the scope excludes.

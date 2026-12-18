@@ -21,3 +21,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Google Play Integrity (suggested: race) — Device attestation API, not licence-enforcing DRM; closer to anti-cheat/integrity.
 - Trident Media Guard (suggested: heisenbug) — Company detecting P2P infringement for HADOPI; monitoring service, not copy protection.
+
+## 2026-12-18
+
+- Copy Control Information (suggested: race) — Generic field/concept of copy control metadata, not a named scheme.
+- Information Rights Management (suggested: leak) — Generic term for a class of document DRM, not one named scheme.
+- Pirate Pay (suggested: heisenbug) — Disrupts torrent swarms; it does not restrict copying or use to licence holders.

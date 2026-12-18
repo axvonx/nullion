@@ -50,3 +50,25 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PDP-6 / PDP-10 / DECSYSTEM-20 (suggested: race) — Composite of several ISAs, not a single typeable answer.
 - Transport-triggered architecture | Transport-triggered (suggested: race) — A class of architecture, not a specific named ISA.
 - Alternate Instruction Set (suggested: heisenbug) — A mode or extension, not an ISA.
+
+## 2026-12-18
+
+- B1000 series (suggested: heisenbug) — Microprogrammed machine series with per-language S-languages, no single ISA
+- C500 (suggested: heisenbug) — Ambiguous; Infineon C500 is an 8051-compatible chip family
+- 683XX (suggested: race) — Family of 68k-based chips, not a distinct ISA
+- NSC800 (suggested: race) — Z80-compatible chip implementation, not its own ISA
+- SX-3 (suggested: heisenbug) — One NEC SX machine generation, not a named ISA
+- SX-4 (suggested: heisenbug) — One NEC SX machine generation, not a named ISA
+- SX-ACE (suggested: heisenbug) — NEC supercomputer model, a product rather than an ISA
+- 65CE02 (suggested: heisenbug) — Single 6502-family chip implementation
+- ConnX BBE16 | ConnX BBE16 [ 203 ] (suggested: heisenbug) — Tensilica DSP core/extension built on Xtensa
+- ConnX D2 | ConnX D2 [ 203 ] (suggested: heisenbug) — Tensilica DSP core/extension built on Xtensa
+- Honeywell Bull DPS-8000 (suggested: heisenbug) — Mainframe product line, not a named ISA
+- SC140e (suggested: heisenbug) — StarCore core implementation, not a separate ISA
+- SC3400 (suggested: race) — StarCore core implementation, not a separate ISA
+- SC3850 (suggested: race) — StarCore core implementation, not a separate ISA
+- CEVA-XC4000 (suggested: race) — CEVA DSP core product, not a named ISA
+- CEVA-XM4 (suggested: race) — CEVA vision DSP core product, not a named ISA
+- Independence architecture processors (suggested: heisenbug) — Description of a processor family, not a typeable ISA name
+- Motorola MC1431x0 (suggested: heisenbug) — Motorola chip family part number
+- SC3900FP (suggested: heisenbug) — StarCore core implementation, not a separate ISA

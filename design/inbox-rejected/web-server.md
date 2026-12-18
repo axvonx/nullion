@@ -24,3 +24,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - AlphaKnot (suggested: heisenbug) — AlphaKnot is a protein-knot database site, not web server software.
 - GeoServer (suggested: race) — GeoServer is a GIS server running in a servlet container, not a web server.
 - WampServer (suggested: npe) — WampServer is a stack bundle (Apache, MySQL, PHP), not a server itself.
+
+## 2026-12-18
+
+- Wt (suggested: heisenbug) — C++ web toolkit, a framework not named as a server
+- Eventlet (suggested: leak) — Concurrency library; server is a module within it
+- eventlet.wsgi (suggested: race) — Module path, an API name rather than a server name
+- gevent (suggested: leak) — Coroutine library, not named as a server
+- gevent.pywsgi (suggested: race) — Module path, an API name rather than a server name
+- Netius (suggested: heisenbug) — Python network library, not named as a server

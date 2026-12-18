@@ -48,3 +48,18 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - SkyGrabber (suggested: heisenbug) — Satellite data interception software, not a file-sharing network or client.
 - Smash (suggested: heisenbug) — Web file transfer service, not P2P.
 - XCOM Data Transport (suggested: heisenbug) — Mainframe client-server file transfer software, not P2P.
+
+## 2026-12-18
+
+- libp2p (suggested: heisenbug) — General P2P networking library, not a file-sharing network or client
+- opentracker (suggested: race) — Tracker server software, not a network, protocol or client
+- Alluvium (suggested: race) — Peercasting streaming system, not file sharing
+- Didiom (suggested: heisenbug) — Audio place-shifting streaming service, not file sharing
+- File Service Protocol (suggested: heisenbug) — Client-server file transfer protocol, excluded by scope
+- JXTA (suggested: race) — General-purpose P2P framework, not a file-sharing network
+- MVGroup (suggested: heisenbug) — A tracker community site, per-instance, not a network or client.
+- Ono (suggested: heisenbug) — Vuze plugin for peer locality, not a network or client
+- Peer Name Resolution Protocol (suggested: heisenbug) — P2P name resolution protocol, not file sharing
+- PROPPER | Proactive network provider participation for P2P (suggested: heisenbug) — ISP-cooperation scheme for P2P traffic, not a sharing network or client.
+- VeryCD (suggested: race) — A website/community hosting eMule links, not a network or client.
+- YouTorrent (suggested: heisenbug) — Torrent search website, not a network, protocol or client

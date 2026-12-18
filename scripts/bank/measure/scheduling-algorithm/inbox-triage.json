@@ -1,0 +1,143 @@
+{
+ "Activity selection problem": [
+  {
+   "first_why": "Interval scheduling optimization problem; a problem, not clearly a computing scheduler",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Optimization problem, not a named scheduling algorithm or policy"
+  }
+ ],
+ "Best-fit bin packing": [
+  {
+   "first_why": "Bin-packing heuristic; scope names bin-packing as in Borg, but this is a generic algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Named placement heuristic; Borg scores machines best-fit for cluster scheduling"
+  }
+ ],
+ "Bin-packing scheduling": [
+  {
+   "first_why": "Scope lists bin-packing as in Borg; generic name, not a distinct named algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Scope explicitly lists bin-packing as in Borg under cluster scheduling"
+  }
+ ],
+ "Fractional job scheduling": [
+  {
+   "first_why": "Operations-research job scheduling with preemption; computing use unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Operations-research problem class, not a named computing scheduler"
+  }
+ ],
+ "Loop scheduling": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Loop scheduling is compiler/parallel loop transformation or iteration distribution, not a named scheduler"
+  }
+ ],
+ "Modified Due Date": [
+  {
+   "first_why": "Job-shop tardiness heuristic; likely operations-research, though listed under processor scheduling category",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Job-shop tardiness heuristic; operations research, ruled out like Johnson's rule"
+  }
+ ],
+ "Pilot job": [
+  {
+   "first_why": "Pilot job is a multilevel scheduling technique in grid computing; not a named algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Names a grid placeholder job and technique, not a scheduling policy"
+  }
+ ],
+ "Priority inheritance": [
+  {
+   "first_why": "Real-time protocol preventing priority inversion; a synchronization protocol, not clearly a scheduling algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Lock protocol against priority inversion, not a scheduling policy"
+  }
+ ],
+ "Scheduler activations": [
+  {
+   "first_why": "Kernel-user threading mechanism affecting scheduling; mechanism rather than a named policy",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel-to-user threading mechanism, not a scheduling policy"
+  }
+ ],
+ "Top-nodes algorithm": [
+  {
+   "first_why": "Wikipedia scheduling article, but likely multiprocessor/OR scheduling; computing use unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Named heuristic for scheduling task graphs onto distributed processors"
+  }
+ ],
+ "Transposition-driven scheduling": [
+  {
+   "first_why": "Parallel search load-balancing technique; real but borderline as a scheduling algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Named work-distribution scheduling technique for parallel search runtimes"
+  }
+ ],
+ "z/OS Workload Manager": [
+  {
+   "first_why": "IBM z/OS WLM is a real goal-based scheduler component, but may count as a product",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/5; flagged (stayed in the Inbox): Best-fit bin packing (Generic bin-packing heuristic, not itself a scheduler; no source line names it. Cluster bin-packing is covered as a concept, but this is an OR/packing algorithm, not a named scheduling policy.); Bin-packing scheduling (Generic descriptive phrase, not a named algorithm or scheduler; no source evidence. The scope lists bin-packing (as in Borg) only as a sub-kind descriptor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "z/OS kernel component that sets workload dispatching priorities, not a job runner"
+  }
+ ]
+}

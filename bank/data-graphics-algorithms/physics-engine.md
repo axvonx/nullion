@@ -14,7 +14,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Matter.js (auto)
 - Obi (auto)
 - Godot Physics (auto)
-- Unity Physics (auto)
+- Unity Physics | DOTS Physics (auto)
 - MuJoCo | MuJoCo Physics | Multi-Joint dynamics with Contact (auto)
 
 ## Memory leak
@@ -40,6 +40,7 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - CryPhysics | CryPhysics by CryTek (auto)
 - SOFA (auto)
 - Cyclone Physics | https://github.com/idmillington/cyclone-physics (auto)
+- MSC Adams | Adams (auto)
 
 ## Heisenbug
 - Meqon (auto)
@@ -88,6 +89,3 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Digital Molecular Matter
   note: Pixelux's finite-element engine made wood splinter, glass shatter and metal bend in real time for Star Wars: The Force Unleashed in 2008.
-
-## Inbox
-- MSC Adams (suggested: race)

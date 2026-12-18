@@ -1,0 +1,1033 @@
+{
+ "Adyghe": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Adyghe layout, listed on the QWERTY variants page"
+  }
+ ],
+ "Afrikaans": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Afrikaans (South African) QWERTY variant"
+  }
+ ],
+ "Arabic Intellark": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Named Arabic Latin-script layout listed on Wikipedia."
+  }
+ ],
+ "Armenian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Armenian layout, listed on both Wikipedia pages"
+  }
+ ],
+ "Assamese": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Assamese layout (InScript family), listed by Microsoft"
+  }
+ ],
+ "Belgian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Belgian national layout (AZERTY variant)"
+  }
+ ],
+ "Belgian French": [
+  {
+   "first_why": "Possibly a variant of Belgian; Microsoft lists it separately",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Belgian French layout, distinct from Belgian (Period)/(Comma)"
+  }
+ ],
+ "British English": [
+  {
+   "first_why": "Probably the UK QWERTY variant; naming and duplication unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "UK national QWERTY layout, named by language"
+  }
+ ],
+ "Buginese": [
+  {
+   "first_why": "Language name only; Windows Buginese layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Buginese; language-named layouts are in scope."
+  }
+ ],
+ "Bulgarian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Bulgarian national layout"
+  }
+ ],
+ "Catalan": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Catalan layout"
+  }
+ ],
+ "Central Atlas Tamazight": [
+  {
+   "first_why": "Windows layout named by language only; borderline under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Real Windows keyboard layout named by language; scope allows language names."
+  }
+ ],
+ "Central Kurdish": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Central Kurdish layout, listed by Microsoft"
+  }
+ ],
+ "Cherokee Nation": [
+  {
+   "first_why": "Cherokee layout, but 'Nation' may be a Microsoft label",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Cherokee Nation layout, distinct from Cherokee Phonetic"
+  }
+ ],
+ "Czech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Czech national layout"
+  }
+ ],
+ "Danish": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Danish national layout"
+  }
+ ],
+ "Dutch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Dutch national layout"
+  }
+ ],
+ "ETAOI keyboard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "ETAOI is a frequency-ordered key arrangement with its own Wikipedia article."
+  }
+ ],
+ "Esperanto": [
+  {
+   "first_why": "Esperanto layout exists; 'epo' is an XKB code.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Esperanto keyboard layout exists; the epo XKB code is not a name."
+  }
+ ],
+ "Estonian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Estonian national layout"
+  }
+ ],
+ "Ethiopic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Ethiopic (Ge'ez) script layout"
+  }
+ ],
+ "EurKEY Colemak-DH": [
+  {
+   "first_why": "EurKEY-based Colemak-DH variant; may duplicate Colemak-DH",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Colemak-DH",
+   "outcome": "aliased to Colemak-DH",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Colemak-DH with EurKEY symbol layers; a variant"
+  }
+ ],
+ "Faroese": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Faroese layout, with Faeroese alias"
+  }
+ ],
+ "Finnish": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Finnish national layout"
+  }
+ ],
+ "Galician": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Galician layout"
+  }
+ ],
+ "Greek": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Greek national keyboard layout, named for its language"
+  }
+ ],
+ "Greek Latin": [
+  {
+   "first_why": "Windows Greek Latin layout; relation to Greek unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Greek Latin layout for Latin typing in Greece"
+  }
+ ],
+ "Greenlandic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Greenlandic layout"
+  }
+ ],
+ "Guarani": [
+  {
+   "first_why": "Language name only; Windows Guarani layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Guarani; language-named layouts are in scope."
+  }
+ ],
+ "Gujarati": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Gujarati script layout"
+  }
+ ],
+ "Hausa": [
+  {
+   "first_why": "Language name only; Windows Hausa layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Hausa; language-named layouts are in scope."
+  }
+ ],
+ "Hawaiian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Hawaiian layout"
+  }
+ ],
+ "Hungarian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Hungarian national layout"
+  }
+ ],
+ "Igbo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Igbo layout"
+  }
+ ],
+ "Irish": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Irish layout"
+  }
+ ],
+ "Italian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Italian national layout"
+  }
+ ],
+ "Japanese (JIS)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Japanese JIS kana layout, explicitly in scope"
+  }
+ ],
+ "Kannada": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Kannada script layout"
+  }
+ ],
+ "Kazakh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Kazakh layout"
+  }
+ ],
+ "Kyrgyz Cyrillic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Kyrgyz Cyrillic layout"
+  }
+ ],
+ "Latam": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "XKB identifier, excluded; not a layout name as people use it."
+  }
+ ],
+ "Lisu": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Lisu layout, listed by Microsoft"
+  }
+ ],
+ "Lithuanian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Lithuanian layout"
+  }
+ ],
+ "Lithuanian IBM": [
+  {
+   "first_why": "IBM variant of Lithuanian; counted separately or not is unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Lithuanian",
+   "outcome": "left: alias of 'Lithuanian', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "IBM variant of the Lithuanian national layout"
+  }
+ ],
+ "Lule Sámi": [
+  {
+   "first_why": "Language name only; listed among QWERTY variants but not a layout name by itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Lule Sámi listed as a named QWERTY language variant layout."
+  }
+ ],
+ "Luxembourgish": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Luxembourgish layout"
+  }
+ ],
+ "Macedonian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Macedonian layout"
+  }
+ ],
+ "Malayalam": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Malayalam script layout"
+  }
+ ],
+ "Maltese": [
+  {
+   "first_why": "Bare language name; Maltese layout exists but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Maltese national keyboard layout; language-named layouts are in scope"
+  }
+ ],
+ "Marathi": [
+  {
+   "first_why": "Language name only; Marathi layouts exist (InScript).",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Marathi layout for Devanagari script"
+  }
+ ],
+ "Meitei": [
+  {
+   "first_why": "Language name only; Meitei input methods exist.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Meitei script keyboard layout, listed among layouts"
+  }
+ ],
+ "Mongolian": [
+  {
+   "first_why": "Language name only; Windows Mongolian layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Mongolian Cyrillic layout"
+  }
+ ],
+ "Myanmar": [
+  {
+   "first_why": "Country/language name only; Myanmar layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Myanmar layout for Burmese script"
+  }
+ ],
+ "Māori": [
+  {
+   "first_why": "Language name only; Windows Maori layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Māori layout, named by language"
+  }
+ ],
+ "Nepali": [
+  {
+   "first_why": "Language name only; Windows Nepali layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Nepali Devanagari layout"
+  }
+ ],
+ "New Tai Lue": [
+  {
+   "first_why": "Script name; Windows New Tai Lue layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows New Tai Lue script layout"
+  }
+ ],
+ "New Zealand": [
+  {
+   "first_why": "Country name only; regional QWERTY variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "New Zealand regional QWERTY variant with macrons"
+  }
+ ],
+ "Nico Touch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Named Japanese touch layout listed on Wikipedia's layout list."
+  }
+ ],
+ "Nordic": [
+  {
+   "first_why": "Regional label only; not clearly a named layout.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Nordic shared QWERTY layout variant, listed as a layout"
+  }
+ ],
+ "Northern Sámi": [
+  {
+   "first_why": "Language name only; Sámi layouts exist.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Northern Sámi keyboard layout, named by language"
+  }
+ ],
+ "OADG 109A (Japanese)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:43 UTC",
+   "why": ""
+  }
+ ],
+ "PC 106 (Japanese)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:43 UTC",
+   "why": ""
+  }
+ ],
+ "Printing Telegraph": [
+  {
+   "first_why": "Historical telegraph keyboard; unclear if a named layout or just a device.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Historical layout in Wikipedia's list of Latin-script keyboard layouts."
+  }
+ ],
+ "SS 1452 (Swedish)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:43 UTC",
+   "why": ""
+  }
+ ],
+ "Sakha": [
+  {
+   "first_why": "Windows layout named by language only; ambiguous with the people/region.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Sakha; language-named layouts are in scope."
+  }
+ ],
+ "Scottish Gaelic": [
+  {
+   "first_why": "Language name only; Windows Scottish Gaelic layout exists.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Scottish Gaelic layout"
+  }
+ ],
+ "Serbian": [
+  {
+   "first_why": "Language name only; Serbian layouts exist.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Serbian national layout, Latin or Cyrillic"
+  }
+ ],
+ "Sesotho sa Leboa": [
+  {
+   "first_why": "Windows layout named by language only; borderline under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Real Windows keyboard layout named by language; scope allows language names."
+  }
+ ],
+ "Setswana": [
+  {
+   "first_why": "Windows layout named by language only; not distinctive as a layout name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Setswana; language-named layouts are in scope."
+  }
+ ],
+ "Sinhala": [
+  {
+   "first_why": "Language name only; Sinhala layouts exist.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Sinhala keyboard layout, named by language"
+  }
+ ],
+ "Skolt Sámi": [
+  {
+   "first_why": "Language name only; listed among QWERTY variants, unclear as a standalone layout name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Skolt Sámi listed as a named QWERTY language variant layout."
+  }
+ ],
+ "Slovak": [
+  {
+   "first_why": "Language name only; Slovak QWERTZ variant.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Slovak national QWERTZ layout"
+  }
+ ],
+ "Slovenian": [
+  {
+   "first_why": "Language name only; Slovenian QWERTZ variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Slovenian national QWERTZ layout"
+  }
+ ],
+ "Sora": [
+  {
+   "first_why": "Windows layout named by language only; ambiguous with other meanings.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Sora, for the Sora script."
+  }
+ ],
+ "Southern Sámi": [
+  {
+   "first_why": "Language name only; listed among QWERTY variants, unclear as a standalone layout name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Listed QWERTY language variant; language-named layouts are in scope."
+  }
+ ],
+ "Spanish": [
+  {
+   "first_why": "Language name only; Spanish QWERTY variant.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Spanish national QWERTY layout"
+  }
+ ],
+ "Swedish": [
+  {
+   "first_why": "Language name only; Swedish QWERTY variant.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Swedish national QWERTY layout"
+  }
+ ],
+ "Syriac": [
+  {
+   "first_why": "Language name only; Windows Syriac layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Syriac script layout"
+  }
+ ],
+ "Tai Le": [
+  {
+   "first_why": "Windows layout named by script/language only; borderline under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Real Windows keyboard layout for the Tai Le script."
+  }
+ ],
+ "Tajik": [
+  {
+   "first_why": "Language name only; Tajik layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows ships a keyboard layout named Tajik; scope allows language-named layouts."
+  }
+ ],
+ "Tamil": [
+  {
+   "first_why": "Language name; specific layout is Tamil 99.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Tamil layout, distinct from Tamil 99; language-named layouts are in."
+  }
+ ],
+ "Tatar": [
+  {
+   "first_why": "Language name only; Windows Tatar layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Tatar; language-named layouts are in scope."
+  }
+ ],
+ "Telugu": [
+  {
+   "first_why": "Language name only; Telugu layouts exist.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Telugu; language-named layouts are in scope."
+  }
+ ],
+ "Thai": [
+  {
+   "first_why": "Language name; real layouts are Kedmanee and Pattachote.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Thai national layout name; the th XKB code is not a name."
+  }
+ ],
+ "Tibetan": [
+  {
+   "first_why": "Language name only; Tibetan layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Tibetan; language-named layouts are in scope."
+  }
+ ],
+ "Tifinagh": [
+  {
+   "first_why": "Script name; Windows Tifinagh layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows Tifinagh layout; script-named layouts are in scope."
+  }
+ ],
+ "Turkish": [
+  {
+   "first_why": "Language name; real layouts are Turkish Q and F.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Turkish national layout name, listed among Latin-script layouts."
+  }
+ ],
+ "Turkmen": [
+  {
+   "first_why": "Language name only; Windows Turkmen layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Turkmen; language-named layouts are in scope."
+  }
+ ],
+ "Ukrainian": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Ukrainian national layout"
+  }
+ ],
+ "Uyghur": [
+  {
+   "first_why": "Language name only; Windows Uyghur layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Uyghur; language-named layouts are in scope."
+  }
+ ],
+ "Uzbek Cyrillic": [
+  {
+   "first_why": "Windows layout name; script-specific, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Uzbek Cyrillic; script-specific layouts are in."
+  }
+ ],
+ "Velotype": [
+  {
+   "first_why": "Real chorded keyboard system; may be a brand/model.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Chorded keyboard device; Wikipedia categorizes it under computer keyboard models."
+  }
+ ],
+ "Vietnamese": [
+  {
+   "first_why": "Language name only; Vietnamese layouts exist.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Vietnamese national keyboard layout on Windows and Latin-script lists."
+  }
+ ],
+ "Welsh": [
+  {
+   "first_why": "Language name only; Welsh QWERTY variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Welsh QWERTY variant is a named national layout."
+  }
+ ],
+ "Wolof": [
+  {
+   "first_why": "Language name only; Windows Wolof layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Wolof; language-named layouts are in scope."
+  }
+ ],
+ "Yoruba": [
+  {
+   "first_why": "Language name only; Windows Yoruba layout exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Windows keyboard layout named Yoruba; language-named layouts are in scope."
+  }
+ ]
+}

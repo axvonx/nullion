@@ -127,41 +127,6 @@
    "when": "2026-12-07"
   }
  ],
- "EPUB": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
-   "text": "EPUB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_document-markup_languages",
-   "text": "ePub",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 12",
-   "text": "EPUB",
-   "under": "jgm/pandoc/src/Text/Pandoc/Readers (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 60",
-   "text": "EPUB",
-   "under": "jgm/pandoc/src/Text/Pandoc/Writers (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 1068",
-   "text": "EPUB",
-   "under": "Wikipedia Category:Document-centric XML-based standards (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Edge Side Includes": [
   {
    "source": "https://en.wikipedia.org/wiki/Edge_Side_Includes",
@@ -465,14 +430,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Petri_Net_Markup_Language",
    "text": "Petri Net Markup Language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Page Interchange Language": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Page_Interchange_Language",
-   "text": "Page Interchange Language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -887,14 +844,6 @@
    "under": "Wikipedia Category:Markup languages (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "XSL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/XSL",
-   "text": "XML stylesheet language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Xml:tm": [

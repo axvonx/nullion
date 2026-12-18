@@ -1,0 +1,160 @@
+{
+ "Azure DevOps Services": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Microsoft's hosted work item/bug tracking service, listed in issue-tracker comparison."
+  }
+ ],
+ "GLPI": [
+  {
+   "first_why": "ITSM/asset management with ticketing; helpdesk rather than bug tracker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Wikipedia lists it under bug and issue tracking software and comparison."
+  }
+ ],
+ "HP Application Lifecycle Management": [
+  {
+   "first_why": "ALM suite with defect tracking; overlaps Quality Center, test management excluded.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP Quality Center",
+   "outcome": "left: alias of 'HP Quality Center', which is no tiered answer",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Quality Center was renamed HP ALM from version 11."
+  }
+ ],
+ "HP Quality Center": [
+  {
+   "first_why": "Test/ALM suite with defect tracking; scope excludes test-case management.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.)",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Widely used enterprise defect tracker; in bug-tracking category."
+  }
+ ],
+ "Networked Help Desk": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Helpdesk software, not a defect tracker."
+  }
+ ],
+ "OTOBO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Helpdesk/ITSM ticketing system, not bug tracking."
+  }
+ ],
+ "OTRS": [
+  {
+   "first_why": "Helpdesk ticket system; not primarily defect tracking.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Ticket and issue tracking system; listed in bug-tracking category."
+  }
+ ],
+ "Omnitracker": [
+  {
+   "first_why": "Ticketing/ITSM system also used for issue tracking; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Ticketing and issue-tracking system with its own article."
+  }
+ ],
+ "OpenText Quality Center": [
+  {
+   "first_why": "Test management suite with defect module; same as HP Quality Center.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP Quality Center",
+   "outcome": "left: alias of 'HP Quality Center', which is no tiered answer",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Same product, renamed after the OpenText acquisition."
+  }
+ ],
+ "PTC Integrity": [
+  {
+   "first_why": "ALM platform with issue tracking; name is a product, borderline fit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "MKS/PTC Integrity includes named issue and defect tracking."
+  }
+ ],
+ "StarTeam": [
+  {
+   "first_why": "Version control/ALM suite with change request tracking; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Integrated change request tracking; listed in issue-tracker comparison."
+  }
+ ],
+ "Targetprocess": [
+  {
+   "first_why": "Agile project management tool with bug tracking; borderline task board versus defect tracker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Commercial agile tool with dedicated bug entities and tracking."
+  }
+ ],
+ "TeamForge": [
+  {
+   "first_why": "Collaboration ALM platform with tracker; listed in Wikipedia bug tracking category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "ALM platform with tracker; in bug-tracking category."
+  }
+ ],
+ "Zammad": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Customer support ticketing system, not a bug tracker."
+  }
+ ]
+}

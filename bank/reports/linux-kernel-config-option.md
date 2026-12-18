@@ -364,3 +364,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (9): CONFIG_EXT2_FS -> ext2, CONFIG_EXT3_FS -> ext3, CONFIG_EXT4DEV_FS -> ext4, CONFIG_EXT4_FS -> ext4, CONFIG_KASAN_GENERIC -> KASAN, CONFIG_KASAN_HW_TAGS -> KASAN, CONFIG_KASAN_SW_TAGS -> KASAN, CONFIG_KEXEC_CORE -> kexec, CONFIG_KEXEC_FILE -> kexec.
 - Rejected to design/inbox-rejected/linux-kernel-config-option.md: 1089.
 - Left for you in the Inbox: 234 (234 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 03:02 UTC (Sonnet; its 132 unsure to Opus, which answered 132; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): CONFIG_EXTCON, CONFIG_KERNEL_MODE_NEON, CONFIG_KEXEC_HANDOVER, CONFIG_KEXEC_JUMP, CONFIG_KEY_DH_OPERATIONS, CONFIG_KMEMCHECK, CONFIG_KMEMTRACE.
+- Folded into an existing answer as an alias (38): CONFIG_KCSAN -> KCSAN, CONFIG_KVM -> KVM, CONFIG_KVM_AMD -> KVM, CONFIG_KVM_SMM -> KVM, CONFIG_KVM_VFIO -> KVM, CONFIG_KVM_XEN -> KVM, CONFIG_6LOWPAN -> 6LoWPAN, CONFIG_6LOWPAN_IPHC -> 6LoWPAN, CONFIG_6LOWPAN_NHC -> 6LoWPAN, CONFIG_6LOWPAN_NHC_DEST -> 6LoWPAN, CONFIG_6LOWPAN_NHC_FRAGMENT -> 6LoWPAN, CONFIG_6LOWPAN_NHC_HOP -> 6LoWPAN, CONFIG_6LOWPAN_NHC_IPV6 -> 6LoWPAN, CONFIG_6LOWPAN_NHC_MOBILITY -> 6LoWPAN, CONFIG_6LOWPAN_NHC_ROUTING -> 6LoWPAN, CONFIG_6LOWPAN_NHC_UDP -> 6LoWPAN, CONFIG_9P_FS -> 9P, CONFIG_9P_FSCACHE -> 9P, CONFIG_9P_FS_POSIX_ACL -> 9P, CONFIG_9P_FS_SECURITY -> 9P, CONFIG_ECRYPT_FS -> eCryptfs, CONFIG_EFIVAR_FS -> efivarfs, CONFIG_EPOLL -> epoll, CONFIG_EROFS_FS -> EROFS, CONFIG_EXFAT_FS -> exFAT, CONFIG_EXT4_FS_SECURITY -> ext4, CONFIG_EXT4_FS_XATTR -> ext4, CONFIG_EXT4_USE_FOR_EXT2 -> ext4, CONFIG_EXT4_USE_FOR_EXT23 -> ext4, CONFIG_KGDB_SERIAL_CONSOLE -> KGDB, CONFIG_KRETPROBES -> kprobes, CONFIG_KVM_ARM_HOST -> KVM, CONFIG_KVM_BOOK3S_32 -> KVM, CONFIG_KVM_BOOK3S_64 -> KVM, CONFIG_KVM_BOOK3S_64_HV -> KVM, CONFIG_KVM_BOOK3S_64_PR -> KVM, CONFIG_KVM_BOOK3S_PR -> KVM, CONFIG_KVM_INTEL -> KVM.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/linux-kernel-config-option.md: 103.
+- Left for you in the Inbox: 86 (86 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

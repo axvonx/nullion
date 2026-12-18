@@ -1,0 +1,101 @@
+{
+ "ARM Development Studio 5": [
+  {
+   "first_why": "Arm's toolchain suite with a debugger; IDE-like product, not a debugger by name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Eclipse-based IDE toolchain suite; IDEs as a whole are out."
+  }
+ ],
+ "Bochs": [
+  {
+   "first_why": "Bochs is an emulator with built-in debugger; primarily an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Described as a portable emulator and PC debugger; built-in debugger widely used."
+  }
+ ],
+ "Cheat Engine": [
+  {
+   "first_why": "Cheat Engine is a memory scanner with a debugger; borderline kind.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Memory scanner and debugger with breakpoints and stepping."
+  }
+ ],
+ "IKARUS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "IKARUS is a real debugger listed in Wikipedia's Category:Debuggers."
+  }
+ ],
+ "Java Platform Debugger Architecture": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "JPDA is the Java debugging architecture; commonly named, though it is a framework."
+  }
+ ],
+ "Nexus": [
+  {
+   "first_why": "Nexus is the embedded debug standard (IEEE-ISTO 5001), not a program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Nexus is an embedded debug interface standard, not a program."
+  }
+ ],
+ "OLIVER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "OLIVER is a historical debugger listed on Wikipedia's memory debugger page."
+  }
+ ],
+ "Script Debugger": [
+  {
+   "first_why": "Script Debugger is a Mac AppleScript editor; Microsoft Script Debugger is a different real debugger.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Late Night Software's AppleScript editor has breakpoints, stepping and variable inspection."
+  }
+ ],
+ "Simics": [
+  {
+   "first_why": "Simics is a full-system simulator with debugging; not primarily a debugger.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Full-system simulator listed in Wikipedia Category:Debuggers; known for reverse debugging."
+  }
+ ]
+}

@@ -14,7 +14,7 @@ id: code-smell · domain: languages-tools · status: approved
 - switch statements | switch statement | switch smell (auto)
 - copy-paste programming | copy-paste | Copy-and-paste programming (auto)
 - global data (auto)
-- Deep Nesting (auto)
+- Deep Nesting | arrow code (auto)
 
 ## Null pointer exception
 - message chains | message-chain (auto)
@@ -36,7 +36,7 @@ id: code-smell · domain: languages-tools · status: approved
 - shotgun surgery | shotgun (auto)
 - parallel inheritance hierarchies | Parallel Hierarchies (auto)
 - anemic domain model | Anemic Model | Anemic (auto)
-- flag argument (auto)
+- flag argument | flag parameter (auto)
 - golden hammer | Law of the instrument (auto)
 - base class depends on subclass (auto)
 - inconsistent names (auto)
@@ -58,7 +58,7 @@ id: code-smell · domain: languages-tools · status: approved
 - erratic test | Flaky Test (auto)
 - Object Cesspool (auto)
 - Clever Code (auto)
-- Circular Dependency (auto)
+- Circular Dependency | cyclic dependency (auto)
 
 ## Race condition
 - slow tests (auto)
@@ -134,11 +134,9 @@ id: code-smell · domain: languages-tools · status: approved
 - database-as-IPC (auto)
 - Input Kluge (auto)
 - Ambiguous Viewpoint (auto)
+- Lazy Test (auto)
+- Indirect Testing (auto)
 
 ## Bit Flip
 - jaywalking
   note: In Bill Karwin's book SQL Antipatterns (2010), storing comma-separated lists in a column is called Jaywalking because it avoids the intersection, meaning the many-to-many intersection table.
-
-## Inbox
-- Lazy Test (suggested: heisenbug)
-- Indirect Testing (suggested: heisenbug)

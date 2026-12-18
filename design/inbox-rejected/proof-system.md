@@ -25,3 +25,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://zokrates.github.io (suggested: race) — A URL, not an answer.
 - zkPoD (suggested: heisenbug) — Data-exchange protocol, not a proof system.
 - ZK Bench (suggested: heisenbug) — A benchmarking tool, not a proof system.
+
+## 2026-12-18
+
+- Miden (suggested: race) — STARK zkVM, not a formal logic proof calculus under the binding scope
+- Modulo Zero (suggested: heisenbug) — Zero-knowledge project from a ZK list, not a logic proof calculus
+- PLONK (suggested: leak) — Cryptographic SNARK, not a formal logic calculus; the binding scope excludes it
+- RISC Zero (suggested: race) — STARK-based zkVM, not a formal logic proof calculus under the scope

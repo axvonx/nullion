@@ -1,0 +1,26 @@
+{
+ "Group FFT": [
+  {
+   "first_why": "Group FFT is a real-ish term for FFTs over finite groups; not clearly a named FFT algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Generic class of transforms over finite groups, not a named DFT algorithm"
+  }
+ ],
+ "Sparse Fourier transform": [
+  {
+   "first_why": "Sparse FFT is sub-linear, not O(n log n) DFT; scope ambiguous, owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Named approximate fast DFT algorithm family; scope includes approximate transforms"
+  }
+ ]
+}

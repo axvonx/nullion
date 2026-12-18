@@ -31,3 +31,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - herbert.tealang.info/problems.php | http://herbert.tealang.info/problems.php (suggested: heisenbug) — A URL path, not a recognizable name.
 - programming.grids.cn/programming/ | http://programming.grids.cn/programming/ (suggested: heisenbug) — A URL path, not a recognizable name.
 - truell20 (suggested: heisenbug) — GitHub username of a list maintainer, not a contest or judge.
+
+## 2026-12-18
+
+- American Computer Science League | ACSL (suggested: race) — US national contest like USACO; national contests are out of scope
+- Ideone (suggested: npe) — Online compiler and paste tool, not a judge or contest
+- TestMyCode (suggested: heisenbug) — Course assessment tool for MOOCs, not a contest or judge
+- The Code Room (suggested: heisenbug) — TV show judged by a panel, not automatic scoring

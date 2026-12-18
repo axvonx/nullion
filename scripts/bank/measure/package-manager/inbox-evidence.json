@@ -131,28 +131,12 @@
    "when": "2026-12-06"
   }
  ],
- "Cygwin Package Manager": [
-  {
-   "source": "https://github.com/nilsding/awesome-package-management",
-   "text": "Cygwin 's package manager",
-   "via": "authority-finds.py (package-manager.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "DPM": [
   {
    "source": "https://github.com/damon-kwok/awesome-package-manager",
    "text": "DPM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "EDOS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/EDOS_%28software_distribution_system%29",
-   "text": "EDOS (software distribution system)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "EasyInstall": [
@@ -203,14 +187,6 @@
    "when": "2026-12-06"
   }
  ],
- "GNOME Software": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GNOME_Software",
-   "text": "GNOME application manager",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Haxelib": [
   {
    "source": "https://github.com/damon-kwok/awesome-package-manager",
@@ -237,20 +213,6 @@
   {
    "source": "https://github.com/damon-kwok/awesome-package-manager",
    "text": "Hunter",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Leiningen": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
-   "text": "Leiningen",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/damon-kwok/awesome-package-manager",
-   "text": "Leiningen",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -360,14 +322,6 @@
    "text": "OPM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "OST": [
-  {
-   "source": "https://packages.ecosyste.ms/registries",
-   "text": "OST",
-   "via": "authority-finds.py (package-manager.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "OpenPKG": [
@@ -504,14 +458,6 @@
    "when": "2026-12-06"
   }
  ],
- "RepoFlow": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
-   "text": "RepoFlow",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Rpmdrake": [
   {
    "source": "https://en.wikipedia.org/wiki/Rpmdrake",
@@ -558,14 +504,6 @@
    "when": "2026-12-06"
   }
  ],
- "Software Updater": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Software_Updater",
-   "text": "Ubuntu package manager",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Sorcery": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
@@ -603,14 +541,6 @@
    "text": "Trizen",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Ubuntu Software Center": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Ubuntu_Software_Center",
-   "text": "Ubuntu software distribution platform",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Ultimatix": [

@@ -150,3 +150,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): GDDR SDRAM -> GDDR.
 - Rejected to design/inbox-rejected/memory-technology.md: 17.
 - Left for you in the Inbox: 28 (28 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:59 UTC (Sonnet; its 16 unsure to Opus, which answered 15; precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): NOMFET, Memtransistor, Dimond ring, EOS memory, Registered memory, Serial Port Memory Technology, Battery-backed RAM.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/memory-technology.md: 11.
+- Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

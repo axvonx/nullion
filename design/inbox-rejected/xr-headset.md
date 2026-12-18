@@ -17,3 +17,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - VPL (suggested: race) — VPL is a company; the product is the VPL EyePhone.
+
+## 2026-12-18
+
+- General Reality (suggested: heisenbug) — Company name alone; its HMD was the CyberEye

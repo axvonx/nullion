@@ -26,6 +26,12 @@
    "text": "afl_random_favored",
    "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "AFL-abiondo",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
   }
  ],
  "AFL++": [
@@ -137,14 +143,6 @@
    "source": "https://github.com/s4n7h0/Awesome-AFL",
    "text": "afl-unicorn",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "AFL-abiondo": [
-  {
-   "source": "https://github.com/s4n7h0/Awesome-AFL",
-   "text": "AFL-abiondo",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -364,14 +362,6 @@
    "source": "https://github.com/cpuu/awesome-fuzzing",
    "text": "Fluffy",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "FoRTE-Research": [
-  {
-   "source": "https://github.com/s4n7h0/Awesome-AFL",
-   "text": "FoRTE-Research",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -709,18 +699,12 @@
    "when": "2026-12-06"
   }
  ],
- "QSYM": [
+ "Pythia": [
   {
-   "source": "https://github.com/cpuu/awesome-fuzzing",
-   "text": "QSYM",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/s4n7h0/Awesome-AFL",
-   "text": "QSym",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "pythia_effect_bb",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "QuickFuzz": [
@@ -957,14 +941,6 @@
   {
    "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
    "text": "libafl_libfuzzer",
-   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "pythia_effect_bb": [
-  {
-   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
-   "text": "pythia_effect_bb",
    "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

@@ -1,0 +1,216 @@
+{
+ "Coda": [
+  {
+   "first_why": "Coda is a collaborative doc tool, but not clearly wiki-described.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Coda is a hosted team docs tool widely used and pitched for team wikis"
+  }
+ ],
+ "Document360": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Document360 is a knowledge base/docs tool, similar to hosted docs tools like GitBook."
+  }
+ ],
+ "Enlace Hacktivista": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Enlace Hacktivista is a wiki-based platform, in Wikipedia's Category:Wikis."
+  }
+ ],
+ "Family History Research Wiki": [
+  {
+   "of": "FamilySearch Research Wiki",
+   "outcome": "aliased to FamilySearch Research Wiki",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Same wiki under its former name; FamilySearch Research Wiki is the current title."
+  }
+ ],
+ "GNOWSYS": [
+  {
+   "first_why": "GNOWSYS is a semantic knowledge network platform, not clearly a wiki.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Semantic web knowledge platform, not a wiki engine or wiki site"
+  }
+ ],
+ "Guru": [
+  {
+   "first_why": "Guru is a company wiki/knowledge base tool, but name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Guru is a company wiki and knowledge base product, like Slite or Nuclino"
+  }
+ ],
+ "Hackpad": [
+  {
+   "first_why": "Hackpad was a collaborative editor, wiki-like but described as a text editor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Hackpad billed itself as a web-based realtime wiki built on EtherPad"
+  }
+ ],
+ "Mangapedia": [
+  {
+   "first_why": "Mangapedia is an encyclopedia; unclear whether it is wiki-based.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Publisher-edited Shogakukan encyclopedia, not user-edited"
+  }
+ ],
+ "PlanetPhysics": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "PlanetPhysics was a wiki-style physics encyclopedia, in Category:Wikis."
+  }
+ ],
+ "Portland Pattern Repository": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Portland Pattern Repository hosts WikiWikiWeb, the first wiki; famous site c2.com."
+  }
+ ],
+ "Scandalpedia": [
+  {
+   "first_why": "Scandalpedia is a political wiki-style site; fame and wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Party-run political attack site, not collaboratively edited"
+  }
+ ],
+ "ScuttlePad": [
+  {
+   "first_why": "ScuttlePad is an obscure wiki-like service; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Children's social networking site, not a wiki"
+  }
+ ],
+ "SlideWiki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "SlideWiki is a wiki-style collaborative slide-deck platform with a wiki name."
+  }
+ ],
+ "Taiwan.md": [
+  {
+   "first_why": "Taiwan.md is an open knowledge base; wiki status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "2026 open knowledge base; wiki model and fame unverifiable"
+  }
+ ],
+ "WikID": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "WikID is a named industrial design wiki in Category:Wikis."
+  }
+ ],
+ "WikiPilipinas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "WikiPilipinas is a named Philippine wiki encyclopedia in Category:Wikis."
+  }
+ ],
+ "WikiShia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "WikiShia is a named wiki encyclopedia in Category:Wikis."
+  }
+ ],
+ "WikiToLearn": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "WikiToLearn is a wiki-based collaborative textbook project by KDE and others."
+  }
+ ],
+ "WikiTribune": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "WikiTribune is a named wiki-style news site in Category:Wikis."
+  }
+ ],
+ "Wikifavelas": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Wikifavelas is a named wiki about Brazilian favelas, notable in its own right."
+  }
+ ],
+ "Yellowikis": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:49 UTC",
+   "why": "Yellowikis was a named wiki on businesses, in Category:Wikis."
+  }
+ ]
+}

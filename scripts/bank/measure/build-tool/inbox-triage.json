@@ -1,0 +1,51 @@
+{
+ "Incredibuild": [
+  {
+   "first_why": "Distributed build acceleration tool, doesn't read dependency description itself; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Yocto Project (Yocto Project is an umbrella project for building embedded Linux distributions, not a single build tool; its build engine is BitBake (the actual build tool), so Yocto is not a named program that drives builds. Listed in Wikipedia's Build automation category, but that shows existence, not scope fit. If kept, tier would be race or heisenbug, not leak.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:07 UTC",
+   "why": "Distributed compile accelerator like distcc; doesn't drive builds from descriptions"
+  }
+ ],
+ "Open Build Service": [
+  {
+   "first_why": "Package build and distribution service, not a local build-file-driven tool; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Yocto Project (Yocto Project is an umbrella project for building embedded Linux distributions, not a single build tool; its build engine is BitBake (the actual build tool), so Yocto is not a named program that drives builds. Listed in Wikipedia's Build automation category, but that shows existence, not scope fit. If kept, tier would be race or heisenbug, not leak.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:07 UTC",
+   "why": "Hosted package-build service, like CI services; out of scope"
+  }
+ ],
+ "OpenWrt Buildroot": [
+  {
+   "first_why": "Buildroot is a make-based embedded Linux build system; OpenWrt Buildroot is a variant name, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Buildroot",
+   "outcome": "aliased to Buildroot",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Yocto Project (Yocto Project is an umbrella project for building embedded Linux distributions, not a single build tool; its build engine is BitBake (the actual build tool), so Yocto is not a named program that drives builds. Listed in Wikipedia's Build automation category, but that shows existence, not scope fit. If kept, tier would be race or heisenbug, not leak.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:07 UTC",
+   "why": "OpenWrt's fork/variant of the make-based Buildroot build system"
+  }
+ ],
+ "Yocto Project": [
+  {
+   "first_why": "Yocto builds embedded Linux distros via BitBake; a build framework, borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Yocto Project is an umbrella project for building embedded Linux distributions, not a single build tool; its build engine is BitBake (the actual build tool), so Yocto is not a named program that drives builds. Listed in Wikipedia's Build automation category, but that shows existence, not scope fit. If kept, tier would be race or heisenbug, not leak.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Yocto Project (Yocto Project is an umbrella project for building embedded Linux distributions, not a single build tool; its build engine is BitBake (the actual build tool), so Yocto is not a named program that drives builds. Listed in Wikipedia's Build automation category, but that shows existence, not scope fit. If kept, tier would be race or heisenbug, not leak.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:07 UTC",
+   "why": "Embedded Linux build system that runs recipe-driven builds via BitBake/Poky"
+  }
+ ]
+}

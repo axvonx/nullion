@@ -11,3 +11,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - VMware ESX Server 3.0 atp (suggested: heisenbug) — Version string of VMware ESX Server, which the scope excludes.
+
+## 2026-12-18
+
+- SubVirt (suggested: heisenbug) — SubVirt is a proof-of-concept VM-based rootkit, not a hypervisor product.
+- vx32 (suggested: heisenbug) — User-level x86 code sandbox, not a virtual machine monitor

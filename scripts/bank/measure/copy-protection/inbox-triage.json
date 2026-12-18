@@ -1,0 +1,83 @@
+{
+ "Content ID": [
+  {
+   "first_why": "YouTube's Content ID is copyright matching, not copy prevention; borderline for DRM scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme.)",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Content ID (YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme.); Semantic Copyright (It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "YouTube's named fingerprint system for enforcing rights; listed under Wikipedia's DRM category."
+  }
+ ],
+ "Copy Control Information": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Content ID (YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme.); Semantic Copyright (It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Generic field/concept of copy control metadata, not a named scheme."
+  }
+ ],
+ "Information Rights Management": [
+  {
+   "first_why": "IRM is a generic category of document DRM; Microsoft IRM product is borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Content ID (YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme.); Semantic Copyright (It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Generic term for a class of document DRM, not one named scheme."
+  }
+ ],
+ "Pirate Pay": [
+  {
+   "first_why": "Anti-piracy torrent disruption service, not a copy-protection scheme; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Content ID (YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme.); Semantic Copyright (It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Disrupts torrent swarms; it does not restrict copying or use to licence holders."
+  }
+ ],
+ "Protected Streaming": [
+  {
+   "first_why": "Protected Streaming is an Adobe RTMP streaming protection scheme; unverified here.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Content ID (YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme.); Semantic Copyright (It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Adobe's named Flash Media Server stream protection (RTMPE, SWF verification)."
+  }
+ ],
+ "Semantic Copyright": [
+  {
+   "first_why": "Semantic Copyright is a DRM tool concept; obscure, unclear if named scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description.)",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Content ID (YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme.); Semantic Copyright (It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "A named DRM tool with its own Wikipedia article; obscure but real."
+  }
+ ],
+ "TraceMark": [
+  {
+   "first_why": "No source; TraceMark could be a watermark system but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Content ID (YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme.); Semantic Copyright (It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "No source, and I cannot verify a DRM or watermark product by this name."
+  }
+ ]
+}

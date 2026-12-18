@@ -342,6 +342,3 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 ## Bit Flip
 - tabnanny
   note: Python's built-in indentation checker that flags ambiguous mixed tabs and spaces.
-
-## Inbox
-- test.regrtest (suggested: heisenbug)

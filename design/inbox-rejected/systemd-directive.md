@@ -15,3 +15,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - systemd-clonesetup-generator (suggested: heisenbug) — Generator binary man page, not a unit directive.
 - systemd.mstack (suggested: heisenbug) — Man page for mstack file format, not a unit directive.
 - systemd.rr (suggested: heisenbug) — systemd.rr is a man page on DNS resource records, not a directive.
+
+## 2026-12-18
+
+- RootDirectoryFileDescriptor (suggested: heisenbug) — Likely transient D-Bus-only property (passes fd), not a unit-file key.

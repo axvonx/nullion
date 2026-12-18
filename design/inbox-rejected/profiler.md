@@ -11,3 +11,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - NetBeans (suggested: race) — An IDE; its profiler is a separate entry (NetBeans Profiler).
 - AppDynamics by Cisco (suggested: race) — APM product mainly request tracing/monitoring; out of scope.
+
+## 2026-12-18
+
+- JConsole (suggested: race) — JMX monitoring console; no named profiling identity, falls under monitoring
+- Roofline (suggested: heisenbug) — Roofline is a performance model, not a profiler

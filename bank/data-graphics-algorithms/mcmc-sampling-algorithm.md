@@ -9,7 +9,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 
 ## Null pointer exception
 - Gibbs sampling | Gibbs sampler | Gibbs (auto)
-- Hamiltonian Monte Carlo | HMC | Hybrid Monte Carlo | Hamiltonian MC | Hamiltonian Monte Carlo (HMC) | HMC family | Multinomial HMC | mhmc / multinomial_hmc | Uncalibrated Hamiltonian Monte Carlo | class UncalibratedHamiltonianMonteCarlo | windowed adaptive HMC (auto)
+- Hamiltonian Monte Carlo | HMC | Hybrid Monte Carlo | Hamiltonian MC | Hamiltonian Monte Carlo (HMC) | HMC family | Multinomial HMC | mhmc / multinomial_hmc | Uncalibrated Hamiltonian Monte Carlo | class UncalibratedHamiltonianMonteCarlo | windowed adaptive HMC | Snaper HMC | sample_snaper_hmc (auto)
 - No-U-Turn Sampler | NUTS | No-U-Turn | No-U-Turn Sampler (NUTS) | pymc.step_methods.hmc.NUTS | windowed adaptive NUTS (auto)
 - random-walk Metropolis | RWM | Random-walk Metropolis-Hastings | rmh | Normal random walk Metropolis | additive_step_random_walk / normal_random_walk (auto)
 
@@ -31,6 +31,8 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Independent Metropolis-Hastings (IMH) | pymc.smc.kernels.IMH (auto)
 - Leimkuhler–Matthews method (auto)
 - Pseudo-marginal Metropolis–Hastings algorithm (auto)
+- Schrödinger–Föllmer sampler | schrodinger_follmer (auto)
+- Metropolis light transport (auto)
 
 ## Heisenbug
 - demon algorithm | Creutz demon (auto)
@@ -38,7 +40,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - periodic orbital MCMC | periodic_orbital (auto)
 - tempered transitions (auto)
 - birth-death MCMC | BDMCMC (auto)
-- multicanonical sampling | multicanonical algorithm (auto)
+- multicanonical sampling | multicanonical algorithm | Multicanonical ensemble (auto)
 - worm algorithm (auto)
 - exchange algorithm (auto)
 - equi-energy sampler (auto)
@@ -108,21 +110,15 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - Transition path sampling | TPS (auto)
 - hit-and-run sampler | Hit and run (auto)
 - Particle Markov chain Monte Carlo | Particle MCMC (auto)
+- Laplace HMC | blackjax.mcmc.laplace_hmc (auto)
+- Marginal Latent Gaussian | blackjax.mcmc.marginal_latent_gaussian (auto)
 
 ## Bit Flip
 - coupling from the past | CFTP
   note: Propp and Wilson's 1996 coupling from the past runs coupled Markov chains backwards in time until they coalesce, giving perfectly exact samples from the stationary distribution, which they demonstrated on the Ising model at its critical temperature.
 
 ## Inbox
-- UncalibratedLangevin (suggested: race)
-- adjusted_mclmc_dynamic (suggested: heisenbug)
-- Schrödinger–Föllmer sampler | schrodinger_follmer (suggested: race)
 - Laplace Dynamic HMC | blackjax.mcmc.laplace_dynamic_hmc (suggested: heisenbug)
-- Laplace HMC | blackjax.mcmc.laplace_hmc (suggested: heisenbug)
-- Marginal Latent Gaussian | blackjax.mcmc.marginal_latent_gaussian (suggested: heisenbug)
 - NUTS (BlackJAX) | pymc.sampling.jax.sample_blackjax_nuts (suggested: heisenbug)
 - NUTS (NumPyro) | pymc.sampling.jax.sample_numpyro_nuts (suggested: race)
 - Differential Evolution Metropolis (DEMetropolis) | pymc.step_methods.DEMetropolis (suggested: race)
-- Snaper HMC | sample_snaper_hmc (suggested: heisenbug)
-- Metropolis light transport (suggested: race)
-- Multicanonical ensemble (suggested: heisenbug)

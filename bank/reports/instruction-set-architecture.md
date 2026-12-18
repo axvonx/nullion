@@ -103,3 +103,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Intel MCS-51 -> 8051.
 - Rejected to design/inbox-rejected/instruction-set-architecture.md: 6.
 - Left for you in the Inbox: 55 (55 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:58 UTC (Sonnet; its 51 unsure to Opus, which answered 50; precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS34010 (A specific chip (a graphics processor), named for one implementation; the scope excludes chips, though its ISA is real, and it is not named as an architecture.); Eclipse (Ambiguous; Data General Eclipse is a real ISA, but the only evidence is a namesake article about the IDE and nothing confirms the ISA sense, so treated as unsupported.); CSIRAC (A specific computer machine, not a named ISA; the Wikipedia article is about the machine.); BESM-1 (A specific early Soviet computer model, not a distinct named ISA; BESM is the family and this is one machine.); Oak DSP Core (No source line; Oak DSP Core is a DSP core (a licensable IP core from DSP Group), not a clearly named ISA, so I can't confirm it as an ISA from memory. Treated as a chip/core, which is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): CDC Cyber 180, CEVA-X, CEVA-XC, CDC Cyber 70/170, VISC architecture, Cell Broadband Engine Architecture, Simplified Instructional Computer.
+- Folded into an existing answer as an alias (19): ARCtangent -> ARC, DSP16A -> DSP16, CDC 7600 -> CDC 6600, CDC Cyber 200 -> CDC STAR-100, GE-645 -> GE-600 series, Honeywell 6180 -> GE-600 series, Honeywell DPS-8 -> GE-600 series, Honeywell DPS-8M -> GE-600 series, HD6309 -> 6809, HD64180 -> Z80, PowerPC AS -> PowerPC, MCS-41 -> MCS-48, Motorola 6801 -> 6800, Book E -> PowerPC, NS32008 -> NS32000, POWER1 -> PowerPC, POWER2 -> PowerPC, Intel 80286 -> x86, Intel iAPX -> Intel iAPX 432.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/instruction-set-architecture.md: 19.
+- Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,12 +1,4 @@
 {
- "630QE": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "630QE",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "AlphaServer 1000A": [
   {
    "source": "https://en.wikipedia.org/wiki/AlphaServer",
@@ -303,46 +295,6 @@
    "text": "DECpc AXP 150",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DECpro": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AlphaServer",
-   "text": "Pro",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "DQ132": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "DQ132",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "DQ153": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "DQ153",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "DQ686": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "DQ686",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "DQ696": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "DQ696",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "DS10": [
@@ -794,6 +746,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MicroVAX II": [
+  {
+   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
+   "text": "630QE",
+   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "MicroVAX III": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
@@ -902,68 +862,12 @@
    "when": "2026-12-06"
   }
  ],
- "Portable 1st generation Plus": [
+ "Professional 350": [
   {
    "source": "https://en.wikipedia.org/wiki/AlphaServer",
-   "text": "Portable 1st generation Plus",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "QD21": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "QD21",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "QT13": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "QT13",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "QT14": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "QT14",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "QTS30": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "QTS30",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "R215F": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "R215F",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SZ12": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "SZ12",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SZ16": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "SZ16",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "text": "Pro",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "VAX 10000 Model 610": [
@@ -1140,41 +1044,31 @@
    "text": "Minicomputer by Digital Equipment Corporation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "VAX 6000 Model 2x0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
    "text": "VAX 6000 Model 2x0",
    "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "VAX 6000 Model 3x0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
    "text": "VAX 6000 Model 3x0",
    "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "VAX 6000 Model 4x0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
    "text": "VAX 6000 Model 4x0",
    "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "VAX 6000 Model 5x0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
    "text": "VAX 6000 Model 5x0",
    "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "VAX 6000 Model 6x0": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
    "text": "VAX 6000 Model 6x0",
@@ -1620,20 +1514,20 @@
    "when": "2026-12-06"
   }
  ],
+ "VAX 8800": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
+   "text": "VAX 8810/8820/8830/8840",
+   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "VAX 8810": [
   {
    "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
    "text": "VAX 8810",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "VAX 8810/8820/8830/8840": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
-   "text": "VAX 8810/8820/8830/8840",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "VAX 8820": [
@@ -2038,17 +1932,13 @@
    "text": "VAXserver 3100",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "VAXserver 3100 KA41-B": [
+  },
   {
    "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
    "text": "VAXserver 3100 KA41-B",
    "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "VAXserver 3100 KA41-E": [
+  },
   {
    "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
    "text": "VAXserver 3100 KA41-E",
@@ -2246,6 +2136,14 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_VAX_computers",
    "text": "VAXserver 9000 Model 340/Model 340VP",
+   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VAXstation": [
+  {
+   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
+   "text": "VS60S",
    "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -2458,14 +2356,6 @@
   {
    "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
    "text": "VAXstation II/GPX",
-   "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "VS60S": [
-  {
-   "source": "https://www.netbsd.org/docs/Hardware/Machines/DEC/vax/full.html",
-   "text": "VS60S",
    "via": "authority-finds.py (dec-computer.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

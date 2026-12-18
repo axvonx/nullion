@@ -156,14 +156,6 @@
    "when": "2026-12-06"
   }
  ],
- "AutoShade": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AutoShade",
-   "text": "AutoShade",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "AutoTURN": [
   {
    "source": "batch-00.txt line 59",
@@ -373,14 +365,6 @@
    "when": "2026-12-06"
   }
  ],
- "CityEngine": [
-  {
-   "source": "https://en.wikipedia.org/wiki/CityEngine",
-   "text": "3D modeling software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Civil 3D": [
   {
    "source": "model memory",
@@ -469,34 +453,11 @@
    "when": "2026-12-06"
   }
  ],
- "ETAP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_EDA_software",
-   "text": "Electrical Transient Analyzer Program",
-   "via": "authority-finds.py (cad-software.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "FASTGEN": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "FREE!ship": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "FastTrack Automation Studio": [
-  {
-   "source": "https://en.wikipedia.org/wiki/FastTrack_Automation_Studio",
-   "text": "FastTrack Automation Studio",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "FeatureCAM": [
@@ -505,14 +466,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Femap": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Femap",
-   "text": "Engineering analysis program",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Flux.ai": [
@@ -554,28 +507,12 @@
    "when": "2026-12-06"
   }
  ],
- "Glodon": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Gmsh": [
   {
    "source": "https://en.wikipedia.org/wiki/Gmsh",
    "text": "Finite-element mesh generator",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Graitec": [
-  {
-   "source": "batch-00.txt line 964",
-   "text": "GRAITEC",
-   "under": "Wikipedia Category:Computer-aided engineering software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Graphisoft MEP Modeler": [
@@ -599,14 +536,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "HydroCAD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/HydroCAD",
-   "text": "HydroCAD",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "IGDS": [
@@ -688,14 +617,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "LASCAD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/LASCAD",
-   "text": "LASCAD",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "LEGO Digital Designer": [
@@ -858,28 +779,6 @@
    "when": "2026-12-06"
   }
  ],
- "Momentum": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_EDA_software",
-   "text": "Momentum",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 299",
-   "text": "Momentum (electromagnetic simulator)",
-   "under": "Wikipedia Category:Computer-aided design software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 680",
-   "text": "Momentum (electromagnetic simulator)",
-   "under": "Wikipedia Category:Electronic design automation software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Motor-CAD": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer-aided_design_software",
@@ -893,14 +792,6 @@
    "under": "Wikipedia Category:Computer-aided design software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "NC-CAM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/NC-CAM",
-   "text": "NC-CAM",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "NI Ultiboard and Multisim": [
@@ -947,14 +838,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "OpenStructures": [
-  {
-   "source": "https://en.wikipedia.org/wiki/OpenStructures",
-   "text": "Open source modular construction model",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Oregano": [
@@ -1091,14 +974,6 @@
    "when": "2026-12-06"
   }
  ],
- "Qucs-S": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_EDA_software",
-   "text": "Qucs-S",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Renga": [
   {
    "source": "unknown",
@@ -1205,21 +1080,6 @@
    "when": "2026-12-07"
   }
  ],
- "SmartDraw": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer-aided_design_software",
-   "text": "SmartDraw",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 425",
-   "text": "SmartDraw",
-   "under": "Wikipedia Category:Computer-aided design software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "SmartPlant 3D": [
   {
    "source": "model memory",
@@ -1234,14 +1094,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Surface Evolver": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Surface_Evolver",
-   "text": "Surface Evolver",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "T-Square": [
@@ -1263,14 +1115,6 @@
    "source": "batch-00.txt line 712",
    "text": "TINA (software)",
    "under": "Wikipedia Category:Electronic design automation software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "TINA-TI": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_EDA_software",
-   "text": "TINA-TI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

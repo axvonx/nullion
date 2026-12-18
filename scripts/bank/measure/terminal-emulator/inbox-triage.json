@@ -1,0 +1,206 @@
+{
+ "AgentBox": [
+  {
+   "first_why": "Unknown name; possibly an AI agent terminal app; cannot confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Unknown name; no source confirms it is a terminal emulator"
+  }
+ ],
+ "AlphaCom": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "AlphaCom is a terminal emulator program per Wikipedia."
+  }
+ ],
+ "CBterm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "CBterm is a terminal emulator for Commodore BBS hosts per Wikipedia."
+  }
+ ],
+ "Conterm": [
+  {
+   "first_why": "Unknown; cannot confirm it is a terminal emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Unknown name; no source confirms it is a terminal emulator"
+  }
+ ],
+ "Kaku": [
+  {
+   "first_why": "Kaku may be a WezTerm-based terminal for AI coding; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Kaku: WezTerm-based terminal emulator aimed at AI coding workflows"
+  }
+ ],
+ "Moro": [
+  {
+   "first_why": "Moro unclear; possibly a web terminal; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Moro is a command-line work-hours time tracker, not an emulator"
+  }
+ ],
+ "Odytty": [
+  {
+   "first_why": "Odytty unknown; cannot confirm it is an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
+  }
+ ],
+ "OnePilot": [
+  {
+   "first_why": "OnePilot is an iOS app for managing servers/agents; not clearly an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Server-management app; unclear whether it is a terminal emulator"
+  }
+ ],
+ "https://apps.kde.org/kwi/": [
+  {
+   "outcome": "left: the precision guard flagged it (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Kwi is a KDE terminal emulator app; name is Kwi."
+  }
+ ],
+ "https://github.com/endaaman/tym/": [
+  {
+   "outcome": "left: the precision guard flagged it (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "tym is a VTE-based Lua-configurable terminal emulator; name is tym."
+  }
+ ],
+ "https://gitlab.com/dphillips/paramano": [
+  {
+   "first_why": "Paramano is a terminal-related project, but its nature is unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Paramano is a system tray battery monitor, not a terminal"
+  }
+ ],
+ "https://gt5.sourceforge.net": [
+  {
+   "outcome": "left: the precision guard flagged it (A URL, not a name. The project is gt5, but the URL string is not an answer.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "GT5 is a GTK terminal emulator listed on Arch wiki."
+  }
+ ],
+ "https://maxmcd.github.io/webtty/": [
+  {
+   "first_why": "WebTTY shares a terminal over WebRTC; not clearly an emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "WebTTY shares terminal sessions over WebRTC; a remote-session tool"
+  }
+ ],
+ "https://vanitty.dev": [
+  {
+   "first_why": "Vanitty is a terminal-related project, but its nature is unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
+  }
+ ],
+ "https://wess.io/sinclair/": [
+  {
+   "first_why": "Sinclair is a terminal-like project by wess; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Unknown project; no source confirms it is a terminal emulator"
+  }
+ ],
+ "https://www.muppetlabs.com/~breadbox/software/chd.html": [
+  {
+   "outcome": "left: the precision guard flagged it (A URL, not a name. The page is about chd, and the link string is not an answer.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "chd is a Linux terminal emulator by Brian Raiter (breadbox)."
+  }
+ ],
+ "https://www.nongnu.org/gap/terminal/": [
+  {
+   "outcome": "left: the precision guard flagged it (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "GAP terminal is a GNUstep terminal emulator listed on Arch wiki."
+  }
+ ],
+ "iSH": [
+  {
+   "first_why": "iSH is an iOS Linux shell app with terminal UI; unclear if emulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "iOS app that provides a terminal emulator (hterm-based) to a local Linux shell"
+  }
+ ],
+ "xavionsfcronq": [
+  {
+   "outcome": "left: the precision guard flagged it (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): https://gt5.sourceforge.net (A URL, not a name. The project is gt5, but the URL string is not an answer.); https://apps.kde.org/kwi/ (This is a URL, not a name. The Arch wiki line gives only a link, and the project name would be a different entry; it is not a usable answer string.); https://www.muppetlabs.com/~breadbox/software/chd.html (A URL, not a name. The page is about chd, and the link string is not an answer.); https://www.nongnu.org/gap/terminal/ (A URL, not a name. The project is GAP terminal (GNOME-based), and the link string is not an answer.); xavionsfcronq (This name derives from a Google Sites URL slug and is not a recognised program name. It cannot be shown to exist as a named terminal emulator.); https://github.com/endaaman/tym/ (A URL rather than a name. The project is tym, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "xavionsfcronq is a terminal emulator listed on Arch wiki."
+  }
+ ]
+}

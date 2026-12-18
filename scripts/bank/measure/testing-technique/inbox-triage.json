@@ -1,0 +1,191 @@
+{
+ "Attack patterns": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.)",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Attack-based testing (Whittaker's attack patterns) is a named exploratory testing technique."
+  }
+ ],
+ "Component-based usability testing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Named usability testing approach in software engineering, with its own article."
+  }
+ ],
+ "Delta debugging": [
+  {
+   "outcome": "left: the precision guard flagged it (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.)",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Delta debugging is a named automated test-case minimization technique."
+  }
+ ],
+ "Fagan inspection": [
+  {
+   "first_why": "Fagan inspection is a review technique, not exercising software; scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Named inspection technique; ISTQB static testing; Wikipedia software testing category."
+  }
+ ],
+ "Lightweight software test automation": [
+  {
+   "first_why": "Describes a test automation approach; named in literature but more a style than technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Named test automation approach described in the testing literature (McCaffrey)."
+  }
+ ],
+ "Loop coverage": [
+  {
+   "first_why": "Loop testing is a real white-box technique; 'Loop coverage' is a less standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Real coverage criterion for loop iterations (zero, one, many), used by coverage tools."
+  }
+ ],
+ "Pluralistic walkthrough": [
+  {
+   "first_why": "Usability inspection method, not exercising software; borderline for scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Usability inspection method for UI design, not a software testing technique."
+  }
+ ],
+ "RITE Method": [
+  {
+   "outcome": "left: the precision guard flagged it (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.)",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "RITE is a named iterative usability testing method."
+  }
+ ],
+ "Self-healing test automation": [
+  {
+   "first_why": "Test maintenance practice rather than defect-finding technique; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Test maintenance practice that repairs tests; it does not find defects."
+  }
+ ],
+ "Service virtualization": [
+  {
+   "first_why": "Test-environment practice emulating dependencies; closer to test doubles than a technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Test environment practice emulating dependencies, akin to test doubles."
+  }
+ ],
+ "Software inspection": [
+  {
+   "first_why": "Peer review, not exercising software; borderline under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.)",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "ISTQB static testing review technique for finding defects."
+  }
+ ],
+ "Spiral testing": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Spiral is a development model, not a testing technique; 'Spiral testing' is dubious."
+  }
+ ],
+ "Static application security testing": [
+  {
+   "first_why": "SAST is a named security testing technique but analyzes without executing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Named security testing technique (SAST) in the testing literature."
+  }
+ ],
+ "Static code analysis": [
+  {
+   "first_why": "Static analysis is a verification technique but doesn't exercise software; scope says exercising.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.)",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "ISTQB names static analysis as a static testing technique."
+  }
+ ],
+ "Tester-driven development": [
+  {
+   "first_why": "Named development process variant; unclear if testing technique or methodology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Joke anti-pattern describing a development process, not a testing technique."
+  }
+ ],
+ "Trace table": [
+  {
+   "first_why": "Manual dry-run technique for tracing program values; more debugging/education than testing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.)",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Desk-check dry-run technique for testing algorithms by hand."
+  }
+ ],
+ "V-model": [
+  {
+   "first_why": "V-model is a development/testing process model; borderline between methodology and testing practice.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): RITE Method (Rapid Iterative Testing and Evaluation is a usability-testing method for UI design. It is a real named method, but it is a usability practice, not software defect testing, so it is out of scope.); Delta debugging (Delta debugging is a method for minimising failing inputs to isolate causes, so it is a debugging technique, not a test design or execution technique. It is borderline, but it is generally classed as debugging.); Attack patterns (Listed in the Wikipedia Software testing category, but it is a catalogue of security attack patterns (CAPEC-style), not a named testing technique.); Trace table (A trace table is a manual dry-run aid for tracing program values, mostly educational. It is a tool for desk-checking, not a testing technique, and the leak tier is too common for it.); Static code analysis (It analyses code without executing it, but the scope says techniques find defects by exercising software. It is a generic analysis category, not a technique that runs tests. Tier 'npe' is also off for a name this generic.); Software inspection (A peer review of artifacts without exercising software. The scope requires exercising software, so it is a review technique, not a testing one.); Fagan inspection (Real and named (Wikipedia Category:Software testing), but it is a static document and code review, not a method of exercising software, which the scope requires. The specialist tier would fit if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:55 UTC",
+   "why": "Development lifecycle process model, not a testing technique."
+  }
+ ]
+}

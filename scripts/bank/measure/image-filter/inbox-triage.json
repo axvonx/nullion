@@ -1,0 +1,268 @@
+{
+ "CIELAB transform": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Colour space conversion, not a named filter; category lists colour-space transforms though, ambiguous."
+  }
+ ],
+ "Census transform": [
+  {
+   "first_why": "Census transform is a real local image transform; used in stereo matching.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named non-parametric local image transform applied per pixel."
+  }
+ ],
+ "Entropy filter": [
+  {
+   "first_why": "Local entropy filter is real, but listed as API name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Local entropy filter (entropyfilt, skimage rank entropy) is a named filter."
+  }
+ ],
+ "Farid horizontal": [
+  {
+   "outcome": "left: the precision guard flagged it (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Farid horizontal derivative kernel is a named edge/derivative filter."
+  }
+ ],
+ "Farid vertical": [
+  {
+   "of": "Farid horizontal",
+   "outcome": "left: alias of 'Farid horizontal', which is no tiered answer",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Vertical orientation of the same Farid kernel pair."
+  }
+ ],
+ "Harris corner detector": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Corner detector, not edge filter; feature detector rather than image filter."
+  }
+ ],
+ "Hessian filter": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Hessian-based ridge/vesselness filter in scikit-image; named filter."
+  }
+ ],
+ "Huang's algorithm": [
+  {
+   "outcome": "left: the precision guard flagged it (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.)",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Huang's algorithm is a real fast median filtering algorithm."
+  }
+ ],
+ "Hysteresis thresholding": [
+  {
+   "outcome": "left: the precision guard flagged it (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.)",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Hysteresis thresholding is a named image-processing operation from Canny."
+  }
+ ],
+ "Interleaved gradient noise": [
+  {
+   "first_why": "Named noise/dither function by Jimenez; real but is it an image filter? Owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.)",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Jimenez's named dither noise pattern; dithering is an in-scope sub-kind."
+  }
+ ],
+ "Line integral convolution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Line integral convolution is a named image filtering technique."
+  }
+ ],
+ "Maximum filter": [
+  {
+   "of": "Dilation",
+   "outcome": "aliased to dilation",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Maximum filter is grayscale dilation."
+  }
+ ],
+ "Mean shift": [
+  {
+   "first_why": "Mean shift filtering is real, but the name is a general clustering technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Mean shift filtering: named edge-preserving smoothing (Comaniciu-Meer)."
+  }
+ ],
+ "Percentile filter": [
+  {
+   "first_why": "Percentile filter is a real rank filter, but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named rank filter generalising median; scipy and skimage percentile filter."
+  }
+ ],
+ "Quadrature filter": [
+  {
+   "first_why": "Quadrature filter is a real filter type, but a generic signal-processing term.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Knutsson quadrature filters are named image-analysis filters for local phase."
+  }
+ ],
+ "Rank filter": [
+  {
+   "of": "Median filter",
+   "outcome": "aliased to median filter",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Rank filter generalizes median; library module name."
+  }
+ ],
+ "Ridge detector": [
+  {
+   "of": "Ridge filter",
+   "outcome": "left: alias of 'Ridge filter', which is no tiered answer",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Same concept as ridge filter."
+  }
+ ],
+ "Ridge filter": [
+  {
+   "first_why": "Ridge kernel in Wikipedia kernel table; generic word, ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.)",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Ridge kernel/ridge filters (Frangi, Sato) are named image-processing filters."
+  }
+ ],
+ "Ridge operator": [
+  {
+   "of": "Ridge filter",
+   "outcome": "left: alias of 'Ridge filter', which is no tiered answer",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Plural variant of ridge filter name."
+  }
+ ],
+ "Shapiro": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Bare surname; not a filter name by itself."
+  }
+ ],
+ "Sobel (horizontal)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Sobel (vertical)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Structure tensor": [
+  {
+   "first_why": "Structure tensor is image-analysis tool, not clearly a filter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Feature-analysis tensor descriptor, not a pixel-transforming filter."
+  }
+ ],
+ "Wiener deconvolution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Wiener deconvolution is a named image restoration filter."
+  }
+ ],
+ "YCbCr transform": [
+  {
+   "first_why": "Colour-space transform is in scope sub-kind, but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named colour-space transform, an in-scope sub-kind."
+  }
+ ],
+ "Zero-crossing": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Zero-crossing is a criterion, not a named filter."
+  }
+ ]
+}

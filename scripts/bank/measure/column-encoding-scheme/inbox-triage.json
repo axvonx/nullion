@@ -1,0 +1,26 @@
+{
+ "Huffman coding": [
+  {
+   "first_why": "Entropy coding, not strictly a column encoding; used inside codecs. Owner should rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 01:24 UTC",
+   "why": "Entropy code used as a column encoding in column-store literature, like Rice coding"
+  }
+ ],
+ "Variant Shredding": [
+  {
+   "first_why": "Parquet's variant shredding stores semi-structured subfields as columns; a layout technique, not clearly an encoding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 01:24 UTC",
+   "why": "Parquet layout splitting semi-structured fields into columns, not a value encoding"
+  }
+ ]
+}

@@ -7,7 +7,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - CrowdStrike outage | 2024 CrowdStrike-related IT outages | CrowdStrike | CrowdStrike 2024 | 2024 CrowdStrike outage | CrowdStrike Falcon outage (auto)
 - 2021 AWS us-east-1 outage | AWS us-east-1 outage | AWS us-east-1 outage 2021 (auto)
 - Dyn DDoS | 2016 Dyn DDoS | DDoS attacks on Dyn | Dyn | Dyn outage | Dyn DNS attack (auto)
-- Fail Whale | Twitter Fail Whale | Twitter outage | Twitter over capacity (auto)
+- Fail Whale | Twitter Fail Whale | Twitter outage | Twitter over capacity | X | X x (auto)
 
 ## Null pointer exception
 - 2017 AWS S3 outage | AWS S3 outage | S3 outage | AWS outage | Amazon S3 outage (auto)
@@ -59,6 +59,7 @@ id: it-outage · domain: everyday-computing · status: approved
 - Kyivstar cyberattack (2023) | 2023 Kyivstar cyberattack | Kyivstar outage (auto)
 - 2024 Internet outage in Africa (auto)
 - Viasat hack (2022) | Viasat hack | KA-SAT attack (auto)
+- February 2010 Australian cyberattacks (auto)
 
 ## Heisenbug
 - 2021 Roblox outage | Roblox outage (auto)
@@ -99,18 +100,12 @@ id: it-outage · domain: everyday-computing · status: approved
   note: On 27 October 1980, hardware bit errors spawned three self-superseding routing messages that looped forever and downed the whole ARPANET for about four hours (RFC 789).
 
 ## Inbox
-- Pinterest (suggested: heisenbug)
 - Wikipedia (suggested: heisenbug)
 - Bank of Queensland (suggested: heisenbug)
 - Collins Aerospace (suggested: race)
 - United Airlines (suggested: leak)
 - Wix (suggested: race)
-- X | X x (suggested: npe)
 - YouTube | YouTube youtube (suggested: npe)
-- Zoho Projects (suggested: race)
-- monday.com (suggested: race)
 - Atlanta ransomware attack (2018) | Atlanta government ransomware attack (suggested: heisenbug)
 - Colonial Pipeline ransomware attack (2021) | Colonial Pipeline ransomware attack (suggested: race)
-- Root DNS server DDoS attacks | Distributed denial-of-service attacks on root nameservers (suggested: race)
-- February 2010 Australian cyberattacks (suggested: race)
 - Jaguar Land Rover cyberattack (2025) | Jaguar Land Rover cyberattack (suggested: race)

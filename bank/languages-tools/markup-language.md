@@ -100,6 +100,9 @@ id: markup-language · domain: languages-tools · status: approved
 - SAML | SAML 1.1 (auto)
 - SCXML (auto)
 - TTML | Timed Text Markup Language (auto)
+- Microsoft Office 2003 XML formats | WordML (auto)
+- QML | Qt Modeling Language (auto)
+- SPML | Service Provisioning Markup Language (auto)
 
 ## Heisenbug
 - ZimWiki (auto)
@@ -115,8 +118,8 @@ id: markup-language · domain: languages-tools · status: approved
 - PIC (auto)
 - TEI | Text Encoding Initiative | EpiDoc | TEI XML (auto)
 - Mallard (auto)
-- LinuxDoc (auto)
-- DTBook (auto)
+- LinuxDoc | Linuxdoc-SGML (auto)
+- DTBook | DAISY DTBook (auto)
 - Graffiti Markup Language (auto)
 - HDML | Handheld Device Markup Language (auto)
 - VML | Vector Markup Language (auto)
@@ -279,7 +282,7 @@ id: markup-language · domain: languages-tools · status: approved
 - PhyloXML (auto)
 - PLS | Pronunciation Lexicon Specification (auto)
 - RDDL | Resource Directory Description Language (auto)
-- Strategy Markup Language (auto)
+- Strategy Markup Language | StratML (auto)
 - TeXML (auto)
 - TrigML (auto)
 - VTML (auto)
@@ -289,25 +292,19 @@ id: markup-language · domain: languages-tools · status: approved
 - XACML | eXtensible Access Control Markup Language (auto)
 - XML Events (auto)
 - XrML | Extensible Rights Markup Language (auto)
+- SKiCal (auto)
+- Universal Document Output (auto)
+- Xupl (auto)
+- MCDL | Modular Chemical Descriptor Language (auto)
+- SHOE | Simple HTML Ontology Extensions (auto)
+- SPL | Structured Product Labeling (auto)
+- WADL | Web Application Description Language (auto)
+- Xml:tm (auto)
 
 ## Bit Flip
 - IBM Generalized Markup Language
   note: GML, created at IBM in 1969 by Charles Goldfarb, Edward Mosher and Raymond Lorie, was the direct ancestor of SGML (and so of HTML and XML), and its name was chosen to match its inventors' initials G, M and L.
 
 ## Inbox
-- EPUB (suggested: npe)
-- Microsoft Office 2003 XML formats (suggested: race)
 - RFT (suggested: heisenbug)
-- SKiCal (suggested: heisenbug)
-- Universal Document Output (suggested: heisenbug)
-- Xupl (suggested: heisenbug)
-- MCDL | Modular Chemical Descriptor Language (suggested: heisenbug)
-- Page Interchange Language (suggested: heisenbug)
-- QML (suggested: race)
-- SPML | Service Provisioning Markup Language (suggested: race)
-- SHOE | Simple HTML Ontology Extensions (suggested: heisenbug)
-- SPL | Structured Product Labeling (suggested: heisenbug)
-- WADL | Web Application Description Language (suggested: heisenbug)
 - WSDL | Web Services Description Language (suggested: race)
-- XSL (suggested: race)
-- Xml:tm (suggested: heisenbug)

@@ -13,3 +13,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Lazy evaluation | lazy (suggested: race) — Lazy evaluation is an evaluation strategy or feature, not a paradigm.
+
+## 2026-12-18
+
+- EUP (suggested: heisenbug) — Ambiguous acronym; end-user programming is a field, not a style
+- ROOP (suggested: heisenbug) — ROOP is a language name, not a paradigm
+- Shared memory (suggested: leak) — Shared memory is a concurrency mechanism/model of communication, not a programming paradigm.

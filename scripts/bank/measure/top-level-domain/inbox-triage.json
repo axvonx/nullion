@@ -1,0 +1,244 @@
+{
+ ".about": [
+  {
+   "first_why": "Listed as retired, but I can't confirm .about was ever delegated.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Cannot confirm .about was ever delegated in the root zone."
+  }
+ ],
+ ".bangla": [
+  {
+   "first_why": "Delegated TLD is the Bengali script বাংলা; the Latin form is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": ".বাংলা",
+   "outcome": "aliased to .বাংলা",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Latin name of the delegated Bengali IDN ccTLD."
+  }
+ ],
+ ".bazaar": [
+  {
+   "first_why": "Applied for in the 2012 round; I can't confirm delegation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Cannot confirm .bazaar was ever delegated."
+  }
+ ],
+ ".blockchain": [
+  {
+   "first_why": "Probably never in the root; alternative-root name, but I can't confirm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Alternative-root name (Unstoppable Domains), never in the DNS root zone."
+  }
+ ],
+ ".calendar": [
+  {
+   "first_why": "Applied for in the 2012 round; I can't confirm it was delegated.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Google applied in 2012; delegation not confirmed."
+  }
+ ],
+ ".fur": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "OpenNIC alternative-root TLD, not in the DNS root zone."
+  }
+ ],
+ ".geo": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 01:47 UTC",
+   "why": ".geo was proposed but never delegated."
+  }
+ ],
+ ".hermès": [
+  {
+   "of": "hermes",
+   "outcome": "left: alias of 'hermes', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Accented spelling of delegated .hermes; sources list hermes."
+  }
+ ],
+ ".ngo and .ong": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Two TLDs combined in one article title; not a single answer."
+  }
+ ],
+ ".podcast": [
+  {
+   "first_why": "Listed on a page of defunct TLDs; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Listed as defunct, but delegation is unconfirmed."
+  }
+ ],
+ ".register": [
+  {
+   "first_why": "Listed on a page of defunct TLDs; delegation unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Listed as defunct, but delegation is unconfirmed."
+  }
+ ],
+ ".shabaka": [
+  {
+   "first_why": "Latin transliteration of Arabic شبكة, which is delegated; not the TLD label itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": ".شبكة",
+   "outcome": "aliased to .شبكة",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Transliterated name of the delegated Arabic gTLD شبكة."
+  }
+ ],
+ ".weibo": [
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 01:47 UTC",
+   "why": ".weibo is a delegated brand gTLD."
+  }
+ ],
+ ".ร้าน": [
+  {
+   "first_why": "xn--42c2d9a is คอม, not ร้าน; name and code mismatch.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/7",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Alias xn--42c2d9a is คอม; delegation of ร้าน is unconfirmed."
+  }
+ ],
+ ".コム": [
+  {
+   "first_why": "xn--1ck2e1b is セール, not コム; name and code mismatch.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "コム (xn--tckwe) was delegated; alias xn--1ck2e1b is セール, so drop it."
+  }
+ ],
+ ".信息": [
+  {
+   "first_why": "xn--45q11c is 八卦, not 信息; name and code mismatch.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "信息 (xn--vuq861b) was delegated; alias xn--45q11c is 八卦, so drop it."
+  }
+ ],
+ "AlSaudiah": [
+  {
+   "first_why": "Transliteration of delegated السعودية, not the TLD label itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": ".السعودية",
+   "outcome": "aliased to .السعودية",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Transliterated name of Saudi Arabia's delegated IDN ccTLD."
+  }
+ ],
+ "Emarat": [
+  {
+   "first_why": "Transliteration of delegated امارات, not the TLD label itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": ".امارات",
+   "outcome": "aliased to .امارات",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 01:47 UTC",
+   "why": "Transliterated name of the UAE's delegated IDN ccTLD."
+  }
+ ],
+ "Microsoft": [
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 01:47 UTC",
+   "why": ".microsoft was a delegated brand gTLD."
+  }
+ ],
+ "Movistar": [
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 01:47 UTC",
+   "why": ".movistar was a delegated brand gTLD."
+  }
+ ],
+ "NEC": [
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 01:47 UTC",
+   "why": ".nec is a delegated brand gTLD."
+  }
+ ],
+ "volvo": [
+  {
+   "outcome": "left: clashes with a tiered name",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 01:47 UTC",
+   "why": ".volvo is a delegated brand gTLD."
+  }
+ ]
+}

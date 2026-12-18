@@ -31,3 +31,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - 7c (suggested: off-by-one) — Fragment of Snapdragon 7c; not a typable full name.
+
+## 2026-12-18
+
+- BCM21xxx (suggested: race) — Wildcard placeholder for a part range, not a typeable chip name
+- HiSilicon Hi1610 and Hi1612 | Kirin Hi1610 and Hi1612 (suggested: race) — Two chips combined in one line; each should be listed separately
+- Qualcomm Snapdragon 7s/7+ Gen 2 (suggested: race) — Two chips combined in one line; each should be listed separately
+- Qualcomm Snapdragon 808 and 810 (suggested: leak) — Two chips combined in one line; each should be listed separately
+- VIA WonderMedia WM8505/8650 (suggested: heisenbug) — Two chips combined in one line; each should be listed separately
+- Snapdragon W5/W5+ Gen 2 | W5/W5+ Gen 2 [ 338 ] [ 339 ] (suggested: race) — Two platforms combined in one line, with citation junk
+- Juice Box (suggested: heisenbug) — Mattel media player, a device that uses a Samsung chip
+- iconX G310 (suggested: heisenbug) — Samsung earbuds product, a device rather than a chip
+- Alpha 21364 (suggested: heisenbug) — Alpha 21364 is a CPU with integrated memory controller; mainly a microprocessor
+- Azure Sphere (suggested: race) — Software and computing platform; the chip is the MT3620

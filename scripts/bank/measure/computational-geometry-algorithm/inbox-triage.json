@@ -1,0 +1,339 @@
+{
+ "Beam tracing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Beam tracing is a named geometric ray-tracing variant using polygonal beams."
+  }
+ ],
+ "Convex layers": [
+  {
+   "first_why": "Convex layers is a structure; onion peeling algorithm is the method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Structure; onion peeling is the method"
+  }
+ ],
+ "Convex volume approximation": [
+  {
+   "first_why": "Problem name rather than a specific named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Problem name, not a specific algorithm"
+  }
+ ],
+ "Digital Morse theory": [
+  {
+   "first_why": "Theory for volume data topology; not clearly an algorithm in scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Theory framework, not a named geometric algorithm"
+  }
+ ],
+ "Discrete skeleton evolution": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named skeletonization algorithm on Wikipedia computer graphics algorithms list."
+  }
+ ],
+ "Dubins path": [
+  {
+   "first_why": "Dubins path is a shortest-path curve; geometric but object-like name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "A curve or path type, not a method"
+  }
+ ],
+ "Dynamic convex hull": [
+  {
+   "first_why": "Names a problem/variant class rather than a specific named algorithm.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Problem or data-structure class, not a single named algorithm"
+  }
+ ],
+ "Grassfire transform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Grassfire transform is a named skeletonization/distance algorithm over shapes."
+  }
+ ],
+ "Half-plane intersection": [
+  {
+   "first_why": "Half-plane intersection is a problem with named algorithms; generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Problem name, not a named algorithm"
+  }
+ ],
+ "Ham sandwich cut": [
+  {
+   "first_why": "Ham sandwich cut is a problem/theorem; named algorithms exist but name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Theorem or problem, not a named algorithm"
+  }
+ ],
+ "Jump flooding algorithm": [
+  {
+   "first_why": "Named distance-transform/Voronoi method, but raster GPU technique; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named method computing Voronoi diagrams and distance transforms from seed points"
+  }
+ ],
+ "Kinetic Euclidean minimum spanning tree": [
+  {
+   "first_why": "Kinetic data structure/problem for EMST; borderline algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Kinetic data structure or problem"
+  }
+ ],
+ "Kinetic Shape Partition": [
+  {
+   "of": "Kinetic space partition",
+   "outcome": "left: alias of 'Kinetic space partition', which is no tiered answer",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Same CGAL Kinetic Shape Partition method; ID string variant."
+  }
+ ],
+ "Kinetic Surface Reconstruction": [
+  {
+   "first_why": "CGAL package ID; kinetic surface reconstruction is a real method but library-listed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named kinetic surface reconstruction method by Bauchet and Lafarge"
+  }
+ ],
+ "Kinetic space partition": [
+  {
+   "first_why": "CGAL package title; kinetic space partition is a method but library-listed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named kinetic polygon partitioning method by Bauchet and Lafarge"
+  }
+ ],
+ "Largest Inscribed k-gon": [
+  {
+   "first_why": "CGAL package/demo title for largest inscribed k-gon; library-derived, not clearly an algorithm name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Problem or shape name from a CGAL demo, not a method"
+  }
+ ],
+ "Local convex hull": [
+  {
+   "first_why": "Local convex hull is a concept/algorithm for hull approximation; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.)",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "LoCoH, a named method building unions of local hulls"
+  }
+ ],
+ "MAE1": [
+  {
+   "first_why": "MAE1 is obscure; Wikipedia list entry, can't verify as geometric algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Unknown name; cannot verify what it refers to"
+  }
+ ],
+ "Nearest neighbour algorithm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Generic heuristic (TSP/ML); not specifically computational geometry; too ambiguous."
+  }
+ ],
+ "Optimal Transportation Curve Reconstruction": [
+  {
+   "first_why": "CGAL package name for a reconstruction method; library listing, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named reconstruction method (de Goes et al.) that builds curves from points"
+  }
+ ],
+ "Oriented Bounding Box": [
+  {
+   "first_why": "CGAL package ID string; oriented bounding box is a method/object, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Geometric object or CGAL package ID, not a method"
+  }
+ ],
+ "Oriented minimum bounding box": [
+  {
+   "first_why": "Object/problem name; rotating calipers method computes it; generic.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Geometric object; rotating calipers is the method"
+  }
+ ],
+ "Point in polygon": [
+  {
+   "first_why": "Problem name; scope accepts crossing-number and winding-number tests as methods.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Problem name; the crossing-number and winding-number tests are the methods"
+  }
+ ],
+ "Polygon Mesh Boolean Operations": [
+  {
+   "first_why": "CGAL package ID; mesh Boolean operations are a real method but generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Generic operation name or package title"
+  }
+ ],
+ "RANSAC": [
+  {
+   "first_why": "RANSAC is a robust fitting method, used in geometry but not strictly computational geometry.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.)",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named method fitting geometric primitives to point sets"
+  }
+ ],
+ "Ray casting": [
+  {
+   "first_why": "Ray casting is generic rendering/point-in-polygon technique; borderline in scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Common name for the crossing-number point-in-polygon test"
+  }
+ ],
+ "Seidel's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Seidel's algorithm (randomized LP/trapezoidal decomposition) is named in scope."
+  }
+ ],
+ "Warnock algorithm": [
+  {
+   "outcome": "left: the precision guard flagged it (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Warnock's area-subdivision hidden surface algorithm; named geometric visibility method."
+  }
+ ],
+ "Well-separated pair decomposition": [
+  {
+   "first_why": "Well-separated pair decomposition is a named construction but arguably a data structure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Decomposition or data structure, not a method"
+  }
+ ],
+ "k-nearest neighbors algorithm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/2; flagged (stayed in the Inbox): RANSAC (Random sample consensus is a general robust model-fitting method from statistics and vision, not a geometric algorithm on points, segments, polygons or meshes, though it is listed under Computational geometry in the Wikipedia list of algorithms. Borderline, but it is a general estimation method.); Local convex hull (Wikipedia article is about a hull object (a local convex hull of a point set), not clearly a named method; the object named alone is out per the scope.); Warnock algorithm (Hidden-surface area subdivision algorithm in graphics; it is a raster/visibility rendering method, not a geometric computation on points, segments or polygons in the sense of the scope. Leaning out.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "General machine learning/search algorithm, not specifically computational geometry."
+  }
+ ]
+}

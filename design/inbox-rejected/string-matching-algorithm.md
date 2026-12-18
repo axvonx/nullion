@@ -14,3 +14,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - BLAST (suggested: race) — BLAST is explicitly out of scope as an alignment tool.
 - maximal exact matching (suggested: heisenbug) — Maximal exact matching is a generic description, not a proper algorithm name.
+
+## 2026-12-18
+
+- Simon algorithm | Simon's algorithm (suggested: heisenbug) — Simon's algorithm is a quantum algorithm, not string matching.
+- Suffix automaton (suggested: race) — Data structure named alone; scope excludes bare index structures
+- Factor oracle (suggested: heisenbug) — Automaton structure named alone; the search method is Backward Oracle Matching

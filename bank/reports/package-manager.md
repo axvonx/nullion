@@ -217,3 +217,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/package-manager.md: 3.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:17 UTC (Sonnet; its 9 unsure to Opus, which answered 8; precision check 6/7; flagged (stayed in the Inbox): Stable (The source lists 'pony-stable', the Pony language's package manager. The bare name 'Stable' is a generic English word, and the listed alias 'pony-stable' is the real name. Rejected as too generic.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): CPM, PlatformIO, XPM, Rpmdrake, Ultimatix, Web Platform Installer.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/package-manager.md: 8.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

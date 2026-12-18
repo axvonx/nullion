@@ -423,3 +423,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - application/vnd.dzr (suggested: heisenbug) — MIME type string, not a format name
 - OpenDocument Graphics Template | vnd.oasis.opendocument.graphics-template (suggested: heisenbug) — Document template type, not an image format
 - OpenDocument Image Template | vnd.oasis.opendocument.image-template (suggested: heisenbug) — Document template type, not an image format
+
+## 2026-12-18
+
+- ANIM (suggested: race) — IFF animation format; animation containers are out of scope
+- CLIP (suggested: race) — ImageMagick clipping-path pseudo-format, not a real image file format
+- FLIC (suggested: race) — Autodesk Animator animation format; animation is out of scope
+- RLE (suggested: leak) — Bare RLE is explicitly listed Out as compression; Utah RLE covers format
+- AVCS | image/avcs (suggested: heisenbug) — AVCS is an IANA type for AVC image sequences/ not a plain name; namesake
+- ART-EX | application/vnd.fujixerox.ART-EX (suggested: heisenbug) — Fuji Xerox ART is a printer page description language
+- ART4 | application/vnd.fujixerox.ART4 (suggested: heisenbug) — Fuji Xerox ART IV printer page description language
+- image/vnd.airzip.accelerator.azv (suggested: heisenbug) — Raw media type string, not a typeable format name
+- image/vnd.blockfact.facti (suggested: heisenbug) — Raw media type string, not a typeable format name
+- image/vnd.cns.inf2 (suggested: heisenbug) — Raw media type string, not a typeable format name
+- image/vnd.fastbidsheet (suggested: heisenbug) — Raw media type string, not a typeable format name
+- jxrA (suggested: leak) — jxrA is a JPEG XR media type fragment, not a format name.
+- jxrS (suggested: leak) — jxrS is a JPEG XR media type fragment, not a format name.

@@ -1,0 +1,739 @@
+{
+ "3GPP EMS black-and-white picture (large)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  }
+ ],
+ "3GPP EMS black-and-white picture (small)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  }
+ ],
+ "3GPP EMS black-and-white picture (variable)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  }
+ ],
+ "3GPP EMS large black-and-white picture (vnd.3gpp.pic-bw-large)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  }
+ ],
+ "3GPP EMS small black-and-white picture (vnd.3gpp.pic-bw-small)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  }
+ ],
+ "3GPP EMS variable black-and-white picture (vnd.3gpp.pic-bw-var)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  }
+ ],
+ "ANIM": [
+  {
+   "first_why": "ANIM is an IFF animation format; animation, not clearly a single picture",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IFF animation format; animation containers are out of scope"
+  }
+ ],
+ "ART-EX": [
+  {
+   "first_why": "Fuji Xerox ART-EX is a vendor image format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Fuji Xerox ART is a printer page description language"
+  }
+ ],
+ "ART4": [
+  {
+   "first_why": "ART4 is a Fuji Xerox format; obscure, namesake",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Fuji Xerox ART IV printer page description language"
+  }
+ ],
+ "AVCS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "AVCS is an IANA type for AVC image sequences/ not a plain name; namesake"
+  }
+ ],
+ "CLIP": [
+  {
+   "first_why": "ImageMagick CLIP is a clipping-path pseudo-format, not a real image format",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "ImageMagick clipping-path pseudo-format, not a real image file format"
+  }
+ ],
+ "DECE graphic": [
+  {
+   "first_why": "DECE graphic is a UltraViolet image type; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "UltraViolet DECE image format, IANA-registered image type"
+  }
+ ],
+ "DICONDE": [
+  {
+   "first_why": "DICONDE is a DICOM-based NDE image format; medical/industrial, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "ASTM DICOM-based standard image format for nondestructive evaluation imagery"
+  }
+ ],
+ "DRG": [
+  {
+   "outcome": "left: the precision guard flagged it (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Digital raster graphic is a USGS scanned map raster format."
+  }
+ ],
+ "Drawoble": [
+  {
+   "first_why": "Drawoble is an IANA vector drawing type; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Unrecognized IANA registration; cannot confirm it is an image format"
+  }
+ ],
+ "EDMICS MMR": [
+  {
+   "first_why": "EDMICS MMR is a Fuji Xerox bilevel image format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Fuji Xerox EDMICS bilevel MMR raster image format"
+  }
+ ],
+ "EDMICS RLC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "EDMICS RLC is a Fuji Xerox raster image format (run-length coded)."
+  }
+ ],
+ "Exif": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Exif is a real image file format, commonly named"
+  }
+ ],
+ "FLIC": [
+  {
+   "first_why": "FLIC is an animation format (Autodesk Animator), not single picture",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Autodesk Animator animation format; animation is out of scope"
+  }
+ ],
+ "Fuji Xerox ART-EX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Fuji Xerox ART-EX is a real image format registered with IANA."
+  }
+ ],
+ "Fuji Xerox ART4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Fuji Xerox ART4 is a real image format registered with IANA."
+  }
+ ],
+ "G3 fax": [
+  {
+   "first_why": "G3 fax is a fax image encoding; borderline format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Group 3 fax raster image format, registered as image/g3fax"
+  }
+ ],
+ "G3FC": [
+  {
+   "first_why": "G3FC is a G3 Pix fax image format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Unclear what G3 Pix g3fc container stores"
+  }
+ ],
+ "HEIC sequence": [
+  {
+   "first_why": "HEIC image sequence is multi-image container, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HEIC",
+   "outcome": "aliased to HEIC",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Image-sequence variant of HEIC"
+  }
+ ],
+ "HEIF sequence": [
+  {
+   "first_why": "HEIF image sequence is multi-image container, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HEIF",
+   "outcome": "aliased to HEIC",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Image-sequence variant of HEIF"
+  }
+ ],
+ "HTJ2K": [
+  {
+   "first_why": "HTJ2K is a JPEG 2000 variant; media type hsj2 is obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JPEG 2000",
+   "outcome": "aliased to JPEG 2000",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "High-Throughput JPEG 2000, Part 15 of the JPEG 2000 family"
+  }
+ ],
+ "ICER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "ICER is a wavelet image compression file format used by NASA Mars rovers."
+  }
+ ],
+ "ICS": [
+  {
+   "first_why": "ICS stores cytometry microscope images, but it is a scientific format with a separate header file.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Wikipedia lists it under graphics file formats"
+  }
+ ],
+ "ImageScal (3LightsSoftware)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  }
+ ],
+ "ImmerVision IVP": [
+  {
+   "first_why": "ImmerVision IVP is a panoramic image format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "ImmerVision panoramic picture image format"
+  }
+ ],
+ "ImmerVision IVU": [
+  {
+   "first_why": "ImmerVision IVU is a panoramic image format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "IVU purpose unclear; may be viewer data, not image"
+  }
+ ],
+ "JPHC": [
+  {
+   "first_why": "JPHC is JPEG 2000 HTJ2K image media type; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JPEG 2000",
+   "outcome": "aliased to JPEG 2000",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Media type for HTJ2K codestream, a JPEG 2000 variant"
+  }
+ ],
+ "JXSC": [
+  {
+   "first_why": "JXSC is a JPEG XS coded image type; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JPEG XS",
+   "outcome": "aliased to JPEG XS",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "JPEG XS codestream media type"
+  }
+ ],
+ "JXSI": [
+  {
+   "first_why": "JXSI is a JPEG XS media type; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JPEG XS",
+   "outcome": "aliased to JPEG XS",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "JPEG XS media type variant"
+  }
+ ],
+ "JXSS": [
+  {
+   "first_why": "JXSS is a JPEG XS media type; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JPEG XS",
+   "outcome": "aliased to JPEG XS",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "JPEG XS media type variant"
+  }
+ ],
+ "KDE Karbon": [
+  {
+   "of": "Karbon",
+   "outcome": "left: alias of 'Karbon', which is no tiered answer",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Same KDE Karbon vector format as Karbon"
+  }
+ ],
+ "KDE Kontour": [
+  {
+   "first_why": "KDE Kontour is a vector drawing format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "KOffice Kontour vector drawing format, Karbon's predecessor"
+  }
+ ],
+ "Karbon": [
+  {
+   "first_why": "Karbon is KDE vector drawing format; real but obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Native vector drawing format of KDE's Karbon editor"
+  }
+ ],
+ "MRC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "MRC is a real image format for electron microscopy volumes and images."
+  }
+ ],
+ "Micrografx IGX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Micrografx IGX is a real vector graphics format."
+  }
+ ],
+ "NetFPX": [
+  {
+   "first_why": "NetFPX is FlashPix-related image format; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "FlashPix",
+   "outcome": "aliased to FlashPix",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Network FlashPix (Internet Imaging Protocol) variant of FlashPix"
+  }
+ ],
+ "ODG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "ODG is OpenDocument vector graphics format"
+  }
+ ],
+ "OpenDocument Graphics": [
+  {
+   "of": "ODG",
+   "outcome": "left: alias of 'ODG', which is no tiered answer",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Full name of ODG"
+  }
+ ],
+ "OpenDocument Graphics (ODG)": [
+  {
+   "of": "ODG",
+   "outcome": "left: alias of 'ODG', which is no tiered answer",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Media type name for ODG"
+  }
+ ],
+ "OpenDocument Image": [
+  {
+   "first_why": "OpenDocument Image is a document-family format that holds a single image; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "ODF image format (.odi) storing a single picture"
+  }
+ ],
+ "OpenDocument Image (ODI)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "ODI is OpenDocument Image format"
+  }
+ ],
+ "RLE": [
+  {
+   "first_why": "RLE is Utah RLE image format or compression; ambiguous name",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Bare RLE is explicitly listed Out as compression; Utah RLE covers format"
+  }
+ ],
+ "RS-274X (Gerber)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  }
+ ],
+ "Sealed PNG": [
+  {
+   "first_why": "Sealed PNG is a PNG variant with a seal wrapper; not clearly a separate format.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PNG",
+   "outcome": "aliased to PNG",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "SealedMedia DRM wrapper around PNG, a variant"
+  }
+ ],
+ "Softseal GIF": [
+  {
+   "first_why": "Softseal GIF is a sealed wrapper around GIF; unclear if a separate format.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GIF",
+   "outcome": "aliased to GIF",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "SealedMedia DRM wrapper around GIF, a variant"
+  }
+ ],
+ "Softseal JPEG": [
+  {
+   "first_why": "Softseal JPEG is a sealed wrapper around JPEG; unclear if a separate format.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JPEG",
+   "outcome": "aliased to JPEG",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "SealedMedia DRM wrapper around JPEG, a variant"
+  }
+ ],
+ "TIFF/EP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "TIFF/EP is a real TIFF-based image format standard"
+  }
+ ],
+ "TIFF/IT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "TIFF/IT is a real image format standard for prepress"
+  }
+ ],
+ "WDP (Windows Media Photo)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:42 UTC",
+   "why": ""
+  }
+ ],
+ "XAR": [
+  {
+   "first_why": "Xar vector format by Xara; listing uses Xar but source is archiver",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Xara's native vector format (.xar); lookup article is namesake archiver"
+  }
+ ],
+ "image/jxrA": [
+  {
+   "first_why": "JPEG XR media type variant; obscure string",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JPEG XR",
+   "outcome": "aliased to JPEG XR",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "JPEG XR media type variant"
+  }
+ ],
+ "image/jxrS": [
+  {
+   "first_why": "JPEG XR media type variant; obscure string",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "JPEG XR",
+   "outcome": "aliased to JPEG XR",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "JPEG XR media type variant"
+  }
+ ],
+ "image/vnd.airzip.accelerator.azv": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Raw media type string, not a typeable format name"
+  }
+ ],
+ "image/vnd.blockfact.facti": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Raw media type string, not a typeable format name"
+  }
+ ],
+ "image/vnd.cns.inf2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Raw media type string, not a typeable format name"
+  }
+ ],
+ "image/vnd.fastbidsheet": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Raw media type string, not a typeable format name"
+  }
+ ],
+ "image/vnd.globalgraphics.pgb": [
+  {
+   "first_why": "Global Graphics PGB is a page-buffer image format, but the line is a MIME string.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Global Graphics PGB page-buffer raster image format; IANA image type"
+  }
+ ],
+ "image/vnd.imgformats.ssimf": [
+  {
+   "first_why": "SSIMF is an imgformats image format, but the line is a MIME type string.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "SSIMF image format registered by imgformats as an image type"
+  }
+ ],
+ "jxrA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "jxrA is a JPEG XR media type fragment, not a format name."
+  }
+ ],
+ "jxrS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "jxrS is a JPEG XR media type fragment, not a format name."
+  }
+ ],
+ "vnd.3lightssoftware.imagescal": [
+  {
+   "first_why": "3 Lights imagescal is a vendor image type, but the line is a MIME string.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "3 Lights Software vendor image type registered with IANA"
+  }
+ ],
+ "vnd.drawoble.drawing+zip": [
+  {
+   "first_why": "Drawoble drawing is a zipped vector drawing format, but the line is a MIME string.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.)",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Drawoble zipped vector drawing format, IANA-registered"
+  }
+ ],
+ "vnd.imgformats.ssimf": [
+  {
+   "of": "image/vnd.imgformats.ssimf",
+   "outcome": "left: alias of 'image/vnd.imgformats.ssimf', which is no tiered answer",
+   "run": "precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Same SSIMF type as line 2 without the image/ prefix."
+  }
+ ]
+}

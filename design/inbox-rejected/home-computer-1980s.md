@@ -23,3 +23,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Amstrad NC100 (suggested: race) — 1993 notebook, not 1980s.
 - EDUC-8 (suggested: heisenbug) — 1970s Australian hobby computer.
 - Hitachi Flora Prius (suggested: heisenbug) — 1990s Hitachi PC, not 1980s.
+
+## 2026-12-18
+
+- epocalc (suggested: heisenbug) — epocalc is a calculator/software, not a 1980s home computer.
+- Commodore LCD (suggested: race) — Prototype only, never released for sale
+- SAPI-1 (suggested: heisenbug) — Czechoslovak industrial and professional system, not a home computer
+- Sharp QT-8B (suggested: heisenbug) — 1970 Sharp calculator, not a 1980s home computer
+- Shin-ei Companion FY-2 (suggested: heisenbug) — Guitar effects unit, not a computer
+- TIM-600 (suggested: heisenbug) — Yugoslav 1987 professional IBM PC compatible for institutions, not marketed for home use.
+- Tekpix (suggested: heisenbug) — Brazilian MP3 player/digital camera brand, not a home computer.
+- Thorn EMI Liberator (suggested: race) — 1985 business laptop word processor, not a home computer.

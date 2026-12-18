@@ -1,0 +1,222 @@
+{
+ "911 Tapping Protocol": [
+  {
+   "first_why": "911 tapping protocol is an accessibility method for hard-of-hearing callers, not a computer technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Emergency phone-call procedure, not a computing assistive technology."
+  }
+ ],
+ "AlterEgo": [
+  {
+   "first_why": "AlterEgo is a silent speech interface; the assistive purpose is partial.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "MIT silent-speech wearable, categorised as augmentative and alternative communication."
+  }
+ ],
+ "Augmentative and alternative communication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "AAC is a real assistive technology category, named by players."
+  }
+ ],
+ "Auracast": [
+  {
+   "first_why": "Bluetooth broadcast audio used for hearing assistance; general tech, borderline scope.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Bluetooth broadcast audio standard, a protocol rather than a computer assistive aid."
+  }
+ ],
+ "Cognitive orthotics": [
+  {
+   "first_why": "Concept of cognitive aids; not clearly a named product or feature.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Recognised class of computer-based cognitive aids, like the generic 'screen reader'."
+  }
+ ],
+ "Dragon Dictation": [
+  {
+   "first_why": "Dragon Dictation is a general dictation app, not specifically assistive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Nuance dictation app; a speech input product in the Dragon family."
+  }
+ ],
+ "Forbrain": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Forbrain is an auditory feedback headset for speech/attention, not computer accessibility."
+  }
+ ],
+ "Soundhawk": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Soundhawk is a general hearing-enhancement wearable, not specifically assistive."
+  }
+ ],
+ "Speakable Items": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Speakable Items is the macOS voice command accessibility feature."
+  }
+ ],
+ "Spoken": [
+  {
+   "first_why": "Spoken is an AAC app, but the bare name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Spoken is a named AAC app for people with speech impairments."
+  }
+ ],
+ "Talking clock": [
+  {
+   "first_why": "Talking clock is an assistive aid for the blind, but not computer-related.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Standalone talking clock is not for using a computer."
+  }
+ ],
+ "Tapete": [
+  {
+   "first_why": "Tapete is a talking-book cassette format for the blind, a format rather than a computer aid.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Talking-book cassette media format; formats are out of scope."
+  }
+ ],
+ "Tazti": [
+  {
+   "first_why": "Tazti is voice command software, but it is primarily for games and general use.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Speech recognition voice-control software, categorised as computer accessibility."
+  }
+ ],
+ "Text-to-speech": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Text-to-speech is a widely named assistive technology."
+  }
+ ],
+ "Total Conversation": [
+  {
+   "first_why": "Total Conversation is an accessibility standard, which the scope excludes, though also a service.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "ITU-T telecommunications standard; standards are out of scope."
+  }
+ ],
+ "UserWay": [
+  {
+   "first_why": "UserWay is an accessibility overlay widget; borderline like accessiBe.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Named accessibility overlay widget, the same kind of product as accessiBe."
+  }
+ ],
+ "Xbox Adaptive Controller": [
+  {
+   "first_why": "Xbox Adaptive Controller is assistive hardware, but resembles a game controller, which the scope excludes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Controller built specifically as assistive hardware, unlike general game controllers."
+  }
+ ],
+ "accessiBe": [
+  {
+   "first_why": "accessiBe is an AI overlay product; arguably assistive, but controversial and may be testing/remediation tool.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Named accessibility overlay product offering user-facing assistive adjustments; listed under assistive technology."
+  }
+ ],
+ "macOS Accessibility": [
+  {
+   "of": "macOS Accessibility",
+   "outcome": "left: alias of 'macOS Accessibility', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Older name Mac OS X Accessibility, trailing semicolon is a scrape artifact."
+  }
+ ],
+ "switches": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:36 UTC",
+   "why": "Generic term 'switches', not a named product; too vague."
+  }
+ ]
+}

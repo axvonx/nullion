@@ -1,12 +1,4 @@
 {
- "911 Tapping Protocol": [
-  {
-   "source": "https://en.wikipedia.org/wiki/911_Tapping_Protocol",
-   "text": "Means by which those hard of hearing can utilize 9-1-1",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "95Reader": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
@@ -92,21 +84,6 @@
   {
    "source": "batch-00.txt line 209",
    "text": "Augmentative and alternative communication",
-   "under": "Wikipedia Category:Assistive technology (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Auracast": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
-   "text": "Auracast",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 210",
-   "text": "Auracast",
    "under": "Wikipedia Category:Assistive technology (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
@@ -283,21 +260,6 @@
    "text": "Electronic musical instrument",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Forbrain": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
-   "text": "Forbrain",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 382",
-   "text": "Forbrain",
-   "under": "Wikipedia Category:Assistive technology (article titles)",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
   }
  ],
  "Hearing aid": [
@@ -560,14 +522,6 @@
    "when": "2026-12-06"
   }
  ],
- "Soundhawk": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Soundhawk",
-   "text": "Soundhawk",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Speakable Items": [
   {
    "source": "https://en.wikipedia.org/wiki/Speakable_items",
@@ -638,34 +592,11 @@
    "when": "2026-12-06"
   }
  ],
- "Talking clock": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
-   "text": "Talking clock",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 850",
-   "text": "Talking clock",
-   "under": "Wikipedia Category:Assistive technology (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Talks & Zooms": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
    "text": "Talks & Zooms [ 16 ]",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Tapete": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Tapete",
-   "text": "Audio cassette format for audiobooks for the blind",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -734,14 +665,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_screen_readers",
    "text": "Thunder ScreenReader",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Total Conversation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Total_conversation",
-   "text": "Telecommunications accessibility standard",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -941,14 +864,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Computer_accessibility",
    "text": "on-screen keyboard",
-   "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "switches": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_accessibility",
-   "text": "switches",
    "via": "authority-finds.py (assistive-technology.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

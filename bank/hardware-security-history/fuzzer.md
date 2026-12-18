@@ -4,7 +4,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - libFuzzer | llvm fuzzer | LLVM libFuzzer (auto)
-- AFL | afl-fuzz | American Fuzzy Lop | AFL-QEMU | afl_random_favored (auto)
+- AFL | afl-fuzz | American Fuzzy Lop | AFL-QEMU | afl_random_favored | AFL-abiondo (auto)
 
 ## Null pointer exception
 - AFL++ | aflplusplus | AFLplusplus Frida mode | aflplusplus_frida | AFLplusplus QEMU mode | aflplusplus_qemu | aflplusplus_um_parallel | aflplusplus_um_prioritize | aflplusplus_um_prioritize_75 | aflplusplus_um_random | aflplusplus_um_random_75 | aflpp_random_default | aflpp_random_no_favs | aflpp_random_wrs | aflpp_random_wrs_rf | aflpp_random_wrs_rf_rp | aflpp_random_wrs_rp (auto)
@@ -12,7 +12,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - wfuzz | wfuzz fuzzer (auto)
 - Peach | Peach Fuzzer | peach-fuzz (auto)
 - honggfuzz | hongfuzz (auto)
-- ffuf (auto)
+- ffuf | Fuzz Faster U Fool (auto)
 - Sulley (auto)
 - Trinity (auto)
 - WinAFL (auto)
@@ -20,6 +20,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - SPIKE (auto)
 - go-fuzz (auto)
 - Radamsa | radamsa fuzzer (auto)
+- WebGL Fuzzer (auto)
 
 ## Memory leak
 - Jackalope (auto)
@@ -56,6 +57,7 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - Kelinci | AFL-based Fuzzing for Java with Kelinci (auto)
 - autofz (auto)
 - Echidna (auto)
+- Shellphish Fuzzer (auto)
 
 ## Heisenbug
 - EcoFuzz (auto)
@@ -67,8 +69,8 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - PAStis (auto)
 - Weizz (auto)
 - WingFuzz (auto)
-- Pythia (auto)
-- bed (auto)
+- Pythia | pythia_effect_bb (auto)
+- bed | Bruteforce Exploit Detector (auto)
 - Defensics | Codenomicon Defensics (auto)
 - Grammarinator (auto)
 - Kitty (auto)
@@ -201,33 +203,27 @@ id: fuzzer · domain: hardware-security-history · status: approved
 - tftp-fuzz (auto)
 - uniofuzz (auto)
 - WSFuzzer (auto)
+- CATS (auto)
+- AHA-Fuzz (auto)
+- BFuzz (auto)
+- DR.FUZZ (auto)
+- FExM (auto)
+- FuzzNG (auto)
+- FuzzOrigin (auto)
+- Fuzzle (auto)
+- RGFuzz (auto)
+- Rehepapp (auto)
+- FOE | Fuzzing with FOE (auto)
+- afl-compiler-fuzzer (auto)
 
 ## Bit Flip
 - Csmith
   note: Csmith's random C programs found over 325 previously unknown bugs in GCC, LLVM and other compilers, yet it found no wrong-code bugs in the formally verified middle-end of CompCert (PLDI 2011, 'Finding and Understanding Bugs in C Compilers').
 
 ## Inbox
-- CATS (suggested: heisenbug)
 - BFF (Basic Fuzzing Framework) | BFF from CERT (suggested: heisenbug)
-- QSYM (suggested: race)
-- WebGL Fuzzer (suggested: npe)
-- AFL-abiondo (suggested: heisenbug)
-- AHA-Fuzz (suggested: heisenbug)
-- BFuzz (suggested: heisenbug)
-- DR.FUZZ (suggested: heisenbug)
-- FExM (suggested: heisenbug)
-- FoRTE-Research (suggested: heisenbug)
-- FuzzNG (suggested: heisenbug)
-- FuzzOrigin (suggested: heisenbug)
-- Fuzzle (suggested: heisenbug)
-- RGFuzz (suggested: heisenbug)
-- Rehepapp (suggested: heisenbug)
-- FOE | Fuzzing with FOE (suggested: heisenbug)
-- Shellphish Fuzzer (suggested: race)
 - WineAFL++ | WineAFLplusplusDEMO (suggested: heisenbug)
-- afl-compiler-fuzzer (suggested: heisenbug)
 - Eclipser (with AFL++) | eclipser_aflplusplus (suggested: heisenbug)
 - Fuzzolic (AFL++, fuzzy) (suggested: heisenbug)
 - Fuzzolic (AFL++, Z3) (suggested: heisenbug)
 - libafl_libfuzzer (suggested: heisenbug)
-- pythia_effect_bb (suggested: heisenbug)

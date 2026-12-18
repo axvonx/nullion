@@ -123,42 +123,12 @@
    "when": "2026-12-06"
   }
  ],
- "Common Intermediate Language": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_application_virtualization_software",
-   "text": "Common Intermediate Language",
-   "via": "authority-finds.py (process-vm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/P-code",
-   "text": "Common Intermediate Language",
-   "via": "authority-finds.py (process-vm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Common Language Infrastructure": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Common_Language_Infrastructure",
-   "text": "Open specification for runtime environments",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "CoreCLR": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines",
    "text": "NET Core",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "DoJa": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DoJa",
-   "text": "Java device platform",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Duktape": [
@@ -239,43 +209,12 @@
    "when": "2026-12-06"
   }
  ],
- "IronPython": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_application_virtualization_software",
-   "text": "IronPython",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 241",
-   "text": "IronPython",
-   "under": "Wikipedia Category:Python (programming language) implementations (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "IronRuby": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_application_virtualization_software",
-   "text": "IronRuby",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Java Card VM": [
   {
    "source": "model memory",
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Java Optimized Processor": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Java_Optimized_Processor",
-   "text": "Processor which can execute Java bytecode",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Jython": [
@@ -347,14 +286,6 @@
    "when": "2026-12-06"
   }
  ],
- "O-code": [
-  {
-   "source": "https://en.wikipedia.org/wiki/P-code",
-   "text": "O-code of the BCPL programming language",
-   "via": "authority-finds.py (process-vm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "O-code machine": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_application_virtualization_software",
@@ -409,14 +340,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "RiscLua": [
-  {
-   "source": "https://en.wikipedia.org/wiki/RiscLua",
-   "text": "Implementation of Lua to RISC OS",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "SQLite": [

@@ -220,3 +220,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): ARM2aS -> ARM2.
 - Rejected to design/inbox-rejected/arm-core.md: 4.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:51 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 1/2; flagged (stayed in the Inbox): X-Gene 2 (Listed on Comparison of ARM processors, but X-Gene 2 is an Applied Micro SoC/chip (Potenza core generation), not a named core design; chips are out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Mongoose.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/arm-core.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

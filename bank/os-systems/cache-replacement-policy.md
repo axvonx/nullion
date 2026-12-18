@@ -19,6 +19,9 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - Belady's MIN | Belady's | Bélády's algorithm (auto)
 - LIFO | Last In First Out (auto)
 
+## Memory leak
+- Working Set (auto)
+
 ## Race condition
 - LFU with dynamic aging (auto)
 
@@ -49,7 +52,7 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - MPPPB | Multiperspective Placement, Promotion, and Bypass (auto)
 - Pseudo-LIFO (auto)
 - GD-Wheel (auto)
-- GD* (auto)
+- GD* | GreedyDual-Star (auto)
 - LRU-MIN (auto)
 - AdaptSize (auto)
 - SLRU | Segmented LRU | segmented least recently used (auto)
@@ -72,7 +75,7 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - W-TinyLFU | Window TinyLFU (auto)
 - LIRS | Low Inter-reference Recency Set (auto)
 - ARC | Adaptive Replacement Cache | adaptive replacement (auto)
-- LeCaR (auto)
+- LeCaR | Learning Cache Replacement (auto)
 - Clock2Q+ (auto)
 - FIFO-Merge (auto)
 - GLCache (auto)
@@ -83,7 +86,3 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 ## Bit Flip
 - 2Q | Two-Queue | 2-queue
   note: PostgreSQL 8.0.2 replaced its ARC buffer replacement with 2Q because IBM held a patent on ARC, and 8.1 then moved to clock sweep.
-
-## Inbox
-- SizeProbabilistic (suggested: heisenbug)
-- Working Set (suggested: leak)

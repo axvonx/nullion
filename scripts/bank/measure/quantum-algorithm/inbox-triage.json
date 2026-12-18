@@ -1,0 +1,197 @@
+{
+ "Abelian Hidden Subgroup": [
+  {
+   "of": "Abelian hidden subgroup problem",
+   "outcome": "left: alias of 'Abelian hidden subgroup problem', which is no tiered answer",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Same entry as the problem name; capitalization variant."
+  }
+ ],
+ "Abelian hidden subgroup problem": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Quantum algorithm zoo entry; Shor/Simon generalization solving it, named in literature."
+  }
+ ],
+ "Adiabatic Algorithms": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Adiabatic quantum computation algorithms are a named family in the literature."
+  }
+ ],
+ "Algorithmic cooling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Algorithmic cooling is a named quantum/NMR technique listed on Wikipedia's quantum algorithm page."
+  }
+ ],
+ "Class Group": [
+  {
+   "first_why": "Class group computation algorithm; bare name is a fragment of the problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Names a problem (class group computation), not the algorithm."
+  }
+ ],
+ "Counterfactual quantum computation": [
+  {
+   "first_why": "Counterfactual computation is a method, not clearly a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "An interaction-free computation phenomenon or protocol, not an algorithm."
+  }
+ ],
+ "Feynman's algorithm": [
+  {
+   "outcome": "left: the precision guard flagged it (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.)",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Feynman's algorithm is a classical simulation of quantum circuits, in Wikipedia's quantum algorithms category."
+  }
+ ],
+ "Gaussian Boson Sampling": [
+  {
+   "of": "Gaussian Boson Sampling",
+   "outcome": "left: alias of 'Gaussian Boson Sampling', which is no tiered answer",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "GBS prefix is just the abbreviation of the same name."
+  }
+ ],
+ "Hidden Nonlinear Structures": [
+  {
+   "first_why": "Zoo entry on hidden nonlinear structures; a problem family, not a clearly named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "A problem family heading, not a named algorithm."
+  }
+ ],
+ "Lattice Problems by Filtering": [
+  {
+   "first_why": "Zoo entry on lattice problems; unclear if a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Descriptive zoo heading for a problem area, not an algorithm name."
+  }
+ ],
+ "Principal ideal problem": [
+  {
+   "first_why": "Quantum algorithm for the principal ideal problem exists; the name is a problem, not an algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Number-theory problem solved by Hallgren's algorithm; not an algorithm name."
+  }
+ ],
+ "Quantum Adiabatic Algorithm": [
+  {
+   "of": "Quantum Adiabatic Algorithm",
+   "outcome": "left: alias of 'Quantum Adiabatic Algorithm', which is no tiered answer",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "QA is an abbreviation of the same name."
+  }
+ ],
+ "Quantum annealing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Quantum annealing is a named quantum optimization method, in Wikipedia's Quantum algorithms category."
+  }
+ ],
+ "Qubitization / Quantum Signal Processing": [
+  {
+   "first_why": "Two names joined by slash; qubitization and QSP are separate named methods.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Qubitization and quantum signal processing are both named Low–Chuang simulation methods."
+  }
+ ],
+ "Random Circuit Sampling": [
+  {
+   "first_why": "Sampling task/supremacy benchmark more than an algorithm; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "A sampling task and supremacy benchmark, not a named algorithm."
+  }
+ ],
+ "exponential sum": [
+  {
+   "first_why": "Zoo-listed quantum algorithm for exponential sums; the bare phrase is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Mathematical object or problem; generic, not an algorithm name."
+  }
+ ],
+ "graph collision": [
+  {
+   "first_why": "Quantum algorithm for graph collision exists; name is a descriptive problem phrase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Names the problem, not a named algorithm."
+  }
+ ],
+ "graph sparsification": [
+  {
+   "first_why": "Quantum graph sparsification is descriptive; unclear whether it is a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Feynman's algorithm (Wikipedia article Feynman's algorithm is in Category:Quantum algorithms, but it is a classical algorithm for simulating quantum circuits (sum over paths), which the scope excludes as classical.); Qubitization / Quantum Signal Processing (Combined entry of two distinct named techniques (qubitization, QSP) from the zoo; a slash-joined pair is not a single name. Each belongs as a separate entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Names a problem or task, not a named quantum algorithm."
+  }
+ ]
+}

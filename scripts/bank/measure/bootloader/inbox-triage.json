@@ -1,0 +1,38 @@
+{
+ "LinuxBoot": [
+  {
+   "first_why": "LinuxBoot is a firmware-resident Linux kernel/runtime replacing UEFI drivers; arguably firmware, not a loader.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (LinuxBoot is a firmware runtime that uses a Linux kernel as the boot payload in place of UEFI DXE; it is firmware, not a loader. It is listed in the Wikipedia comparison, but the scope puts firmware out. Tier would be heisenbug-level if kept.)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): LinuxBoot (LinuxBoot is a firmware runtime that uses a Linux kernel as the boot payload in place of UEFI DXE; it is firmware, not a loader. It is listed in the Wikipedia comparison, but the scope puts firmware out. Tier would be heisenbug-level if kept.); Ventoy (Ventoy is a tool that creates multi-boot USB drives holding ISO images. That makes it an installer or live-image tool, which the scope excludes. It bundles GRUB2 and similar loaders but is not a loader itself. Tier 'Memory leak' would be plausible for a niche entry, but it does not apply here.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Linux-in-flash loader that kexecs the target OS, like Petitboot; listed among bootloaders"
+  }
+ ],
+ "Open Network Install Environment (ONIE)": [
+  {
+   "first_why": "ONIE is a network install environment with boot loader; resembles installer, which scope excludes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): LinuxBoot (LinuxBoot is a firmware runtime that uses a Linux kernel as the boot payload in place of UEFI DXE; it is firmware, not a loader. It is listed in the Wikipedia comparison, but the scope puts firmware out. Tier would be heisenbug-level if kept.); Ventoy (Ventoy is a tool that creates multi-boot USB drives holding ISO images. That makes it an installer or live-image tool, which the scope excludes. It bundles GRUB2 and similar loaders but is not a loader itself. Tier 'Memory leak' would be plausible for a niche entry, but it does not apply here.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "ONIE is an install environment for switch operating systems; scope excludes installers"
+  }
+ ],
+ "Ventoy": [
+  {
+   "first_why": "Ventoy is a tool creating multi-boot USB drives with its own boot menu; borderline installer/loader.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Ventoy is a tool that creates multi-boot USB drives holding ISO images. That makes it an installer or live-image tool, which the scope excludes. It bundles GRUB2 and similar loaders but is not a loader itself. Tier 'Memory leak' would be plausible for a niche entry, but it does not apply here.)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): LinuxBoot (LinuxBoot is a firmware runtime that uses a Linux kernel as the boot payload in place of UEFI DXE; it is firmware, not a loader. It is listed in the Wikipedia comparison, but the scope puts firmware out. Tier would be heisenbug-level if kept.); Ventoy (Ventoy is a tool that creates multi-boot USB drives holding ISO images. That makes it an installer or live-image tool, which the scope excludes. It bundles GRUB2 and similar loaders but is not a loader itself. Tier 'Memory leak' would be plausible for a niche entry, but it does not apply here.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Ventoy's boot menu loads and boots ISO images; listed among bootloaders"
+  }
+ ]
+}

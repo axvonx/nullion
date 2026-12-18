@@ -1,0 +1,326 @@
+{
+ "Apache Flume": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Flume is a log data collection/ingestion tool, not a stream processing engine."
+  }
+ ],
+ "Apache NiFi": [
+  {
+   "first_why": "Dataflow routing tool for data in motion; listed on Wikipedia stream processing page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Apache dataflow system for routing and transforming data in motion"
+  }
+ ],
+ "Apache Pekko": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Apache Pekko is the Akka fork and includes Pekko Streams."
+  }
+ ],
+ "Beava": [
+  {
+   "first_why": "Obscure project; cannot verify what it is.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Cannot verify what beava is"
+  }
+ ],
+ "Brooklin": [
+  {
+   "first_why": "LinkedIn Brooklin streams data between systems; ingestion more than processing.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "LinkedIn data movement and mirroring service; transport, not processing"
+  }
+ ],
+ "Bruin": [
+  {
+   "first_why": "Ambiguous name; unclear project.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Unclear which Bruin is meant; may be a batch pipeline tool"
+  }
+ ],
+ "COMA": [
+  {
+   "first_why": "Listed on Wikipedia stream processing page; COMA is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Cannot identify the COMA stream system"
+  }
+ ],
+ "Coast": [
+  {
+   "first_why": "Obscure name; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Coast, a functional streaming framework for Kafka"
+  }
+ ],
+ "CocoIndex": [
+  {
+   "first_why": "CocoIndex is a data transformation framework for AI; streaming status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Incremental, continuously updating data transformation framework"
+  }
+ ],
+ "Databus": [
+  {
+   "first_why": "LinkedIn Databus is change data capture; not clearly stream processing.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "LinkedIn change data capture transport, not a stream processor"
+  }
+ ],
+ "Embiot": [
+  {
+   "first_why": "Embiot is an IoT edge stream processing engine by Telchemy; plausible.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Telchemy's edge stream analytics engine"
+  }
+ ],
+ "Flotilla": [
+  {
+   "first_why": "Ambiguous; Flotilla may be a streaming project, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Cannot identify which Flotilla project is meant"
+  }
+ ],
+ "Gazette": [
+  {
+   "first_why": "Gazette is a streaming log/processing framework; obscure, scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Gazette streaming broker with a stateful consumer processing framework"
+  }
+ ],
+ "Jubatus": [
+  {
+   "first_why": "Jubatus is an online distributed machine learning framework for streams.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Distributed online machine learning framework over data streams"
+  }
+ ],
+ "MOA (Massive Online Analysis)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:35 UTC",
+   "why": ""
+  }
+ ],
+ "RudderStack": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "RudderStack is a customer data pipeline product, not a stream processing system."
+  }
+ ],
+ "Scramjet Cloud Platform": [
+  {
+   "first_why": "Scramjet Cloud Platform processes data streams; a product page-like name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Scramjet's platform for running stream processing sequences"
+  }
+ ],
+ "Straw": [
+  {
+   "first_why": "Straw is a Storm-based research prototype, but unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Straw real-time streaming search platform"
+  }
+ ],
+ "StreamSets Data Collector": [
+  {
+   "first_why": "StreamSets Data Collector is a data pipeline tool with streaming; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Streaming data pipeline engine with in-flight transforms"
+  }
+ ],
+ "Streamline": [
+  {
+   "first_why": "Ambiguous name; unclear which streaming project it refers to.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Hortonworks Streamline streaming analytics platform"
+  }
+ ],
+ "Suro": [
+  {
+   "first_why": "Netflix Suro is a data pipeline collector; ingestion rather than processing.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Netflix event collector and dispatcher; ingestion, not processing"
+  }
+ ],
+ "Tributary": [
+  {
+   "first_why": "Ambiguous name; unclear which streaming project it denotes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Python library for streaming reactive dataflow graphs"
+  }
+ ],
+ "Turbine": [
+  {
+   "first_why": "Ambiguous name; possibly Turbine stream processing, unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Facebook's Turbine stream processing management platform"
+  }
+ ],
+ "faucet-stream": [
+  {
+   "first_why": "Obscure library; cannot verify as stream processing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Cannot verify faucet-stream"
+  }
+ ],
+ "hailstorm": [
+  {
+   "first_why": "Obscure; cannot verify it is a stream processing system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Haskell distributed stream processing system modeled on Storm"
+  }
+ ],
+ "javactrl-kafka": [
+  {
+   "first_why": "Kafka continuation library, likely not a stream processor; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Kafka continuation library; stream processing role unclear"
+  }
+ ],
+ "mq-bridge": [
+  {
+   "first_why": "Message bridge, likely a broker connector rather than a processor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Cannot verify whether it processes streams or only bridges brokers"
+  }
+ ],
+ "yasdb": [
+  {
+   "first_why": "Obscure; cannot verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Cannot verify yasdb"
+  }
+ ]
+}

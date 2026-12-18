@@ -19,3 +19,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Camus (suggested: race) — Camus is a Kafka-to-HDFS batch ingestion tool.
 - In-Stream Big Data Processing (suggested: race) — Generic descriptive heading, not a named system.
 - MongoDB (suggested: race) — MongoDB is a general database, not designed for stream processing.
+
+## 2026-12-18
+
+- Apache Flume (suggested: race) — Flume is a log data collection/ingestion tool, not a stream processing engine.
+- Brooklin (suggested: race) — LinkedIn data movement and mirroring service; transport, not processing
+- Databus (suggested: race) — LinkedIn change data capture transport, not a stream processor
+- RudderStack (suggested: race) — RudderStack is a customer data pipeline product, not a stream processing system.
+- Suro (suggested: heisenbug) — Netflix event collector and dispatcher; ingestion, not processing

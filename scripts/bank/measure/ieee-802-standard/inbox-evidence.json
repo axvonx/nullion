@@ -1,128 +1,8 @@
 {
- "1000BASE-T1": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "1000BASE-T1",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "1000BASE-X": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "1000BASE-X",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "100BASE-FX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "100BASE-FX",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "100BASE-T1": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "100BASE-T1",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "100BASE-T2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "100BASE-T2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "100BASE-T4": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "100BASE-T4",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "100BASE-TX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "100BASE-TX",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "100G/40G Ethernet": [
+ "100 Gigabit Ethernet": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
    "text": "100G/40G Ethernet",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "10BASE-F": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "10BASE-F",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "10BASE-FB": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "10BASE-FB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "10BASE-FL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "10BASE-FL",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "10BASE-T": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "10BASE-T",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "10BASE-T1L": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "10BASE-T1L",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "10BASE-T1S": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "10BASE-T1S",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "10GBASE-CX4": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "10GBASE-CX4",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "10GBASE-LRM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "10GBASE-LRM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -219,34 +99,6 @@
    "when": "2026-12-06"
   }
  ],
- "802.11au": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802",
-   "text": "au",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "au",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "802.11av": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
-   "text": "av",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "av",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "802.11az": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
@@ -273,6 +125,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
    "text": "802.11ba",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
+   "text": "Wake Up Radio</span>\"}]]}'>WUR [ G ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -361,48 +219,12 @@
    "text": "802.11bn",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "802.11bt": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802",
-   "text": "bt",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
   },
   {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "bt",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "802.11bu": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802",
-   "text": "bu",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "bu",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "802.11by": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802",
-   "text": "by",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "by",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
+   "text": "Ultra High Reliability</span>\"}]]}'>UHR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "802.11g": [
@@ -711,6 +533,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
    "text": "802.1D-2004",
+   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
+   "text": "MAC Bridges",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1197,6 +1025,12 @@
    "text": "802.3ak",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "10GBASE-CX4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "802.3ap": [
@@ -1211,6 +1045,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
    "text": "802.3aq",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "10GBASE-LRM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1301,6 +1141,12 @@
    "text": "802.3bp",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "1000BASE-T1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "802.3bq": [
@@ -1347,6 +1193,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
    "text": "802.3bw",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "100BASE-T1",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1396,6 +1248,20 @@
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
    "text": "802.3ce",
    "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "802.3cg": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "10BASE-T1L",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "10BASE-T1S",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
  ],
@@ -1469,6 +1335,12 @@
    "text": "802.3e",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/StarLAN",
+   "text": "Standard for Ethernet over twisted pair wiring",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
   }
  ],
  "802.3h": [
@@ -1485,12 +1357,36 @@
    "text": "802.3i",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "10BASE-T",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "802.3j": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
    "text": "802.3j",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "10BASE-F",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "10BASE-FB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "10BASE-FL",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1573,12 +1469,24 @@
    "text": "802.3y",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "100BASE-T2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "802.3z": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
    "text": "802.3z",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "1000BASE-X",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1617,14 +1525,6 @@
    "when": "2026-12-07"
   }
  ],
- "EPON": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
-   "text": "EPON",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Edge Virtual Bridging": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
@@ -1647,6 +1547,34 @@
    "text": "First mile",
    "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "Ethernet in the first mile": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "EPON",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fast Ethernet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "100BASE-FX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "100BASE-T4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_802.3",
+   "text": "100BASE-TX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "IEEE 802": [
@@ -1753,20 +1681,6 @@
    "when": "2026-12-06"
   }
  ],
- "IEEE 802.11ab": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802",
-   "text": "ab",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "ab",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "IEEE 802.11ac": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
@@ -1860,20 +1774,6 @@
    "under": "Wikipedia Category:IEEE standards (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IEEE 802.11ag": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802",
-   "text": "ag",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "ag",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "IEEE 802.11ah": [
@@ -3452,14 +3352,6 @@
    "when": "2026-12-06"
   }
  ],
- "MAC Bridges": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
-   "text": "MAC Bridges",
-   "via": "authority-finds.py (ieee-802-standard.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Multiple Registration Protocol": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
@@ -3530,14 +3422,6 @@
    "when": "2026-12-06"
   }
  ],
- "StarLAN": [
-  {
-   "source": "https://en.wikipedia.org/wiki/StarLAN",
-   "text": "Standard for Ethernet over twisted pair wiring",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Token Ring": [
   {
    "source": "https://en.wikipedia.org/wiki/ISO/IEC_8802-5",
@@ -3546,26 +3430,10 @@
    "when": "2026-12-07"
   }
  ],
- "Ultra High Reliability (UHR)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
-   "text": "Ultra High Reliability</span>\"}]]}'>UHR",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Virtual Bridged Local Area Networks (802.1Q)": [
   {
    "source": "https://en.wikipedia.org/wiki/IEEE_802.1",
    "text": "Virtual Bridged Local Area Networks",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Wake-up Radio (WUR)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IEEE_802.11",
-   "text": "Wake Up Radio</span>\"}]]}'>WUR [ G ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

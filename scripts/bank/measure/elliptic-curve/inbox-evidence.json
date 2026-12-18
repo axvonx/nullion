@@ -7,36 +7,6 @@
    "when": "2026-12-06"
   }
  ],
- "BLS": [
-  {
-   "source": "https://neuromancer.sk/std/",
-   "text": "BLS",
-   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "BN": [
-  {
-   "source": "https://neuromancer.sk/std/",
-   "text": "BN",
-   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Brainpool": [
-  {
-   "source": "https://neuromancer.sk/std/",
-   "text": "Brainpool",
-   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://dissect.crocs.fi.muni.cz/",
-   "text": "Brainpool",
-   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Curve25519": [
   {
    "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
@@ -123,14 +93,6 @@
    "when": "2026-12-07"
   }
  ],
- "KSS": [
-  {
-   "source": "https://neuromancer.sk/std/",
-   "text": "KSS",
-   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "M-511": [
   {
    "source": "https://safecurves.cr.yp.to/",
@@ -139,34 +101,12 @@
    "when": "2026-12-06"
   }
  ],
- "MNT": [
-  {
-   "source": "https://neuromancer.sk/std/",
-   "text": "MNT",
-   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "NIST P-224": [
   {
    "source": "https://safecurves.cr.yp.to/",
    "text": "NIST P-224",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "NUMS": [
-  {
-   "source": "https://neuromancer.sk/std/",
-   "text": "NUMS",
-   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://dissect.crocs.fi.muni.cz/",
-   "text": "NUMS",
-   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "SM2": [

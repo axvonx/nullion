@@ -21,15 +21,15 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - dead code elimination | DCE | unreachable code elimination | unreachable code (auto)
 - speculative execution (auto)
 - tail call optimization | tail call elimination | tail recursion elimination | TCO (auto)
-- constant folding (auto)
-- register allocation (auto)
+- constant folding | Constant folding and propagation (auto)
+- register allocation | regalloc (auto)
 - link-time optimization | LTO | whole-program optimization (auto)
 - loop vectorization | auto-vectorization | LoopVectorize | vectorization | SIMD vectorization | automatic vectorization | Vectorize (auto)
 - aggressive dead code elimination | ADCE (auto)
 - constant hoisting (auto)
 - full unrolling | full loop unrolling (auto)
 - partial unrolling | partial loop unrolling (auto)
-- automatic parallelization (auto)
+- automatic parallelization | auto-parallelization (auto)
 - code motion (auto)
 - bypass slow division (auto)
 - peephole optimization (auto)
@@ -46,6 +46,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - superoptimization | superoptimisation (auto)
 - partial evaluation (auto)
 - Loop fission and fusion (auto)
+- Inline caching | inline cache (auto)
 
 ## Heisenbug
 - argument promotion (auto)
@@ -110,7 +111,7 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - scalarization | Scalarizer (auto)
 - critical edge splitting | BreakCriticalEdges (auto)
 - superword-level parallelism | SLP vectorization | SLP | SLPVectorizer (auto)
-- rematerialization (auto)
+- rematerialization | remat (auto)
 - trace scheduling (auto)
 - code layout | Block layout (auto)
 - compile-time function execution (auto)
@@ -127,12 +128,8 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - MemCpyOpt (auto)
 - Enabling transformation (auto)
 - Loop perforation (auto)
+- Defunctionalization (auto)
 
 ## Bit Flip
 - DFA jump threading
   note: Uses a finite automaton over control-flow paths to thread redundant conditional branches.
-
-## Inbox
-- Constant folding and propagation (suggested: off-by-one)
-- Defunctionalization (suggested: heisenbug)
-- Inline caching (suggested: race)

@@ -218,6 +218,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/computer-port.md: 1.
 - Left for you in the Inbox: 33 (33 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:39 UTC (Sonnet; its 21 unsure to Opus, which answered 21; precision check 4/10, second sample 5/5; flagged (stayed in the Inbox): Digital Control Bus (Described as a proprietary MIDI-like electronic port, but it is a control bus/protocol (Oberheim DCB) rather than a connector named by its form factor; the DIN-5 connector is the actual plug.); Twinax (Twinaxial cabling is a cable type; the connector is the twinax connector, but the bare name denotes cable, which the scope excludes when named only by cable type.); X2 transceiver (A 10G modular optical transceiver module, not a port or connector; same reasoning as GBIC.); IDC (Insulation-displacement contact is a termination method, not a named port or connector; the D-sub page mention is about IDC-terminated ribbon connectors. Also under 3 characters is not an issue but it is a generic technique.); GBIC (A hot-swappable transceiver module standard, not a port or connector itself; it plugs into a slot but is a module type, so out of scope.); Small Form-factor Pluggable (SFP) (A transceiver module standard and cage, not a connector named as a port; also it is an alias-style duplicate of SFP/GBIC family modules, so excluded as module.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): CoaXPress, DiiVA, Gigabit Video Interface, TRRS connector, Feature connector, HSSI, OpenLDI, Unified Display Interface, Video-in video-out.
+- Folded into an existing answer as an alias (2): RP-SMA -> SMA connector, Telephone jack and plug -> RJ-11.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/computer-port.md: 10.
+- Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.

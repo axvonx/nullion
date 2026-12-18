@@ -369,3 +369,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Twin Famicom -> Nintendo Entertainment System.
 - Rejected to design/inbox-rejected/video-game-console.md: 2.
 - Left for you in the Inbox: 102 (102 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:49 UTC (Sonnet; its 89 unsure to Opus, which answered 86; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (81): CT510, Mega Drive/Genesis Mini, Most Exciting Home Video Game, Nvidia Shield, Nvidia Shield TV, OnLive Game System, P/ECE, Pandora, Pong & Tank, Pong Doubles, TV Master Mk 8, TV Master Mark II, TV Master Mk IV, TV Scoreboard 60-3052, TV Scoreboard 60-3055, TV Scoreboard 60-3056, TV Scoreboard 60-3057, TV Scoreboard 60-3060, TV Scoreboard 60-3061, TV Scoreboard 60-9001, Tele-Match Cassette, Tele-Match Cassette 1, Tele-Match Cassette 2, Tele-Match Cassette 3, Tele-Match Cassette 4, Tele-Match Cassette B, Tele-Match Cassette C, Teleplay, 106C Colour Video Sport, 406-6 Color TV Sports Video Game, 41N, 4A Video Game, 4A-8, 6IN, 7N TV game, BN/CL-1010, BTVG-JM888, C-2600 Colour, C-4010, C-4016, C4002, C4003, CTX-2000 programmable video computer, CX-303, CX-336 Game Cassette System, CX.302, CX.340, Colour Cartridge, Colour Programmable SD070, Colour Video Sport, Colourscore II, Computerized Ping Pong kit, Convoy 7600, D-5614, FS-404, Gamatic 7600, Game Brain, GamePop, Giochi TV ART.0400/0412, Hide-Away TV Game, Hockey Pong, OC 7000 Bataille de Tanks, Select-A-Game Machine, Tank II, Video Action, Video Ball Game Kit, Video World Of Sports, 4200n, HK 1350, JV 1002, OC 5000, OC 6000, SD 90, TELE-SET GTV 881, TVG 200, TVG 209, Teleball-Cassetten-System, W TV 4, video sports, Elektor TV Games Computer, XGameStation series.
+- Folded into an existing answer as an alias (3): Super Famicom Naizou TV SF1 -> Super Nintendo Entertainment System, Xbox One X -> Xbox One, Atari 2600+ -> Atari 2600.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/video-game-console.md: 11.
+- Left for you in the Inbox: 7 (6 unsure, 0 proposed aliases, 0 titles to name, 1 clash with a tiered name, 0 the matcher can't key: none).

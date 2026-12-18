@@ -17,12 +17,13 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Citrix XenServer | XenServer | Citrix Hypervisor (auto)
 - KVM | Kernel-based Virtual Machine | Kernel Virtual Machine | Linux KVM (auto)
 - Xen | Xen Project | Xen hypervisor (auto)
-- VMware ESXi | ESX | ESXi | VMware ESX | vSphere ESXi | VMware vSphere Hypervisor | VMware ESX Server 2.5.3 | VMware ESX Server 3.0 | VMware ESX Server 4.0 | VMware ESXi 5.5 | VMware ESXi Server 5.5 (auto)
+- VMware ESXi | ESX | ESXi | VMware ESX | vSphere ESXi | VMware vSphere Hypervisor | VMware ESX Server 2.5.3 | VMware ESX Server 3.0 | VMware ESX Server 4.0 | VMware ESXi 5.5 | VMware ESXi Server 5.5 | VMware Infrastructure | VMware vSphere (auto)
 - Hyper-V | Microsoft Hyper-V | Hyper-V Server 2008 R2 | Microsoft Hyper-V Server 2008 R2 | Microsoft Hyper-V Server 2012 R2 | Microsoft Hyper-V Server 2012 | Microsoft Hyper-V Server 2012 [ 52 ] | Microsoft Hyper-V Server 2016 | Microsoft Hyper-V Server 2016 [ 54 ] (auto)
 - QEMU | Quick Emulator (auto)
 - VMware ESX Server (auto)
 - Parallels Workstation (auto)
 - VMware Server (auto)
+- Proxmox Virtual Environment | PVE (auto)
 
 ## Memory leak
 - Windows Virtual PC | Virtual PC | Microsoft Virtual PC | Connectix Virtual PC | Virtual PC 2007 (auto)
@@ -35,6 +36,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - PR/SM | Processor Resource/Systems Manager (auto)
 - Proxmox VE | Proxmox (auto)
 - User Mode Linux | UML (auto)
+- Red Hat Virtualization | RHV (auto)
 
 ## Race condition
 - Firecracker | AWS Firecracker | Firecracker VMM (auto)
@@ -52,9 +54,12 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Virtual PC 7 for Mac (auto)
 - Virtual Server 2005 R2 (auto)
 - VirtualLogix VLX (auto)
-- XenClient (auto)
+- XenClient | Citrix XenClient (auto)
 - IBM CP-40 (auto)
 - SmartOS (auto)
+- Sun xVM (auto)
+- EmbeddedXEN (auto)
+- UTM (auto)
 
 ## Heisenbug
 - CP-67 (auto)
@@ -86,7 +91,7 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - PowerVM | IBM PowerVM | Advanced Power Virtualization (auto)
 - Bareflank (auto)
 - VM/370 | VM/CMS (auto)
-- PikeOS (auto)
+- PikeOS | SYSGO PikeOS (auto)
 - crosvm | ChromeOS Virtual Machine Monitor (auto)
 - Virtual Iron (auto)
 - xhyve (auto)
@@ -101,24 +106,15 @@ id: hypervisor · domain: hardware-security-history · status: approved
 - Wind River Hypervisor (auto)
 - IBM M44/44X (auto)
 - VxWorks MILS Platform | Wind River VxWorks MILS Platform (auto)
+- vkernel (auto)
+- SIMMON (auto)
+- SVISTA (auto)
 
 ## Bit Flip
 - Denali
   note: Whitaker, Shaw and Gribble's OSDI 2002 paper is credited as the first use of 'paravirtualization' in the literature, a year before Xen made it famous.
 
 ## Inbox
-- SubVirt (suggested: heisenbug)
-- VMware Infrastructure (suggested: leak)
-- VMware vSphere (suggested: npe)
-- vx32 (suggested: heisenbug)
-- vkernel (suggested: heisenbug)
-- SIMMON (suggested: heisenbug)
-- SVISTA (suggested: heisenbug)
-- Red Hat Virtualization (suggested: leak)
 - SVISTA 2004 (suggested: heisenbug)
-- Sun xVM (suggested: race)
-- EmbeddedXEN (suggested: race)
 - Merge (suggested: race)
-- Proxmox Virtual Environment (suggested: npe)
-- UTM (suggested: race)
 - Win4Lin (suggested: race)

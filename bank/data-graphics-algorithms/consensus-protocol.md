@@ -23,7 +23,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 
 ## Race condition
 - MinBFT (auto)
-- RBFT (auto)
+- RBFT | Redundant Byzantine Fault Tolerance (auto)
 - BFT-SMaRt | Bessani et al (auto)
 - King-Saia | King and Saia (auto)
 - ByzCoin | Kogias et al (auto)
@@ -37,7 +37,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Vertical Paxos (auto)
 - Phase Queen (auto)
 - Ouroboros Crypsinous (auto)
-- XFT (auto)
+- XFT | Cross Fault Tolerance (auto)
 - Aardvark (auto)
 - AlephBFT (auto)
 - Tenderbake (auto)
@@ -102,12 +102,8 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - HQ Replication | Kotla and Dahlin (auto)
 - Quantum Byzantine agreement (auto)
 - GBCAST (auto)
+- SecureRing | Kihlstrom et al (auto)
 
 ## Bit Flip
 - Synod | Synod protocol | Lamport Synod
   note: The Synod protocol is the single-decree core of Lamport's 'The Part-Time Parliament', which presented consensus as the rediscovered law-making of a fictional ancient Greek island's parliament; the paper was submitted around 1990 and only published in 1998.
-
-## Inbox
-- SecureRing | Kihlstrom et al (suggested: heisenbug)
-- OmniLedger | Kokoris-Kogias et al (suggested: race)
-- TTP | Kopetz and Grunsteidl (suggested: heisenbug)

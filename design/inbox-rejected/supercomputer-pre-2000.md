@@ -27,3 +27,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Bull Gamma 60 (suggested: heisenbug) — 1960 business mainframe, not a supercomputer.
 - FPS AP-120B (suggested: heisenbug) — Array processor attached to hosts, not a supercomputer.
 - Galeb (suggested: heisenbug) — Yugoslav home computer.
+
+## 2026-12-18
+
+- AN/FSQ-7 (suggested: leak) — Air-defense SAGE computer, not called a supercomputer.
+- SGI Challenge | Challenge (suggested: race) — SGI Challenge was a server line; the scope rules out servers.
+- Cray CS6400 (suggested: race) — CS6400 was a SPARC enterprise server, the forerunner of Sun's E10000.
+- Cray S-MP (suggested: heisenbug) — S-MP was a SPARC SMP server, not a supercomputer.
+- ENIAC (suggested: npe) — ENIAC is an early general computer, not a supercomputer.
+- ERA 1103 (suggested: race) — ERA 1103 was a scientific mainframe, not called a supercomputer.
+- 1600SW (suggested: heisenbug) — 1600SW is a fragment; not a recognized machine name.
+- Colossus (suggested: leak) — Colossus was a codebreaking computer, ambiguous disambiguation page, not a supercomputer.
+- AN/FSQ-32 (suggested: heisenbug) — AN/FSQ-32 was a SAGE-derived command system, not a supercomputer.

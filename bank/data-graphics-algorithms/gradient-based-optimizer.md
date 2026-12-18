@@ -93,6 +93,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Schedule-Free SGD | optax.contrib.schedule_free_sgd (auto)
 - Quickprop (auto)
 - Stochastic gradient Langevin dynamics | SGLD (auto)
+- Kron (auto)
 
 ## Bit Flip
 - Shampoo
@@ -100,8 +101,5 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 
 ## Inbox
 - Noisy SGD | optax.noisy_sgd (suggested: heisenbug)
-- Dark (suggested: heisenbug)
-- Kron (suggested: heisenbug)
 - Optimistic Adam v2 | optax.optimistic_adam_v2 (suggested: race)
-- Polyak step size | optax.scale_by_polyak (suggested: race)
 - Random coordinate descent (suggested: race)

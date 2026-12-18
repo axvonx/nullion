@@ -234,3 +234,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Apache Log4j 2 -> log4j.
 - Rejected to design/inbox-rejected/logging-library.md: 12.
 - Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 02:15 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Perf4J, tint.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/logging-library.md: 10.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

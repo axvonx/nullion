@@ -1,0 +1,14 @@
+{
+ "cdrom": [
+  {
+   "first_why": "Listed in per-CPU kthreads doc, but unclear it names a thread rather than a workqueue or device.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "CD-ROM driver or workqueue user, not a named kernel thread."
+  }
+ ]
+}

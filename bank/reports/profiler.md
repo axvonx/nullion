@@ -216,3 +216,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/profiler.md: 0.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:48 UTC (Sonnet; its 7 unsure to Opus, which answered 6; precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): BitDive, Performance Analyzer, PyLiveUpdate, Test & Performance Tools Platform.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/profiler.md: 2.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

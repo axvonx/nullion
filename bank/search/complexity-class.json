@@ -29,6 +29,7 @@
  "coMIP": "coMIP complement multiprover interactive proofs",
  "PQP": "PQP postselected quantum polynomial time",
  "EXPH": "EXPH exponential hierarchy complexity class",
+ "NP-intermediate": "NP-intermediate complexity class Ladner theorem",
  "RL": "RL complexity class randomized logspace",
  "AH": "AH complexity class Complexity Zoo",
  "BPP": "BPP complexity class bounded-error probabilistic polynomial time",
@@ -110,7 +111,8 @@
  "coUSBP": "coUSBP complexity class branching programs",
  "coUWAPP": "coUWAPP complexity class probabilistic",
  "⊕SAC^1": "⊕SAC^1 complexity class",
- "Function Polynomial time": "FP function polynomial time complexity class",
+ "FO": "FO first-order logic descriptive complexity class",
+ "MaxNP": "MaxNP optimization complexity class",
  "QCMA": "QCMA complexity class quantum classical Merlin-Arthur",
  "QMA(2)": "QMA(2) complexity class two unentangled quantum Merlin-Arthur provers",
  "SBP": "SBP complexity class small bounded probabilistic",
@@ -399,5 +401,10 @@
  "para-NL[f(k) log n]": "parameterized NL f(k) log n complexity class",
  "coNP/one": "coNP/one complexity class advice",
  "BNQP": "BNQP bounded-error nondeterministic quasipolynomial time complexity class",
+ "Function Polynomial time": "FP function polynomial time complexity class",
+ "BH_2": "BH2 Boolean hierarchy complexity class",
+ "BP·PP": "BP·PP complexity class probabilistic",
+ "coCSL": "coCSL complexity class complement of context-sensitive languages",
+ "APP": "APP approximate polynomial time complexity class",
  "BQP_CTC": "BQP_CTC quantum closed timelike curves complexity class"
 }

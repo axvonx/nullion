@@ -1,0 +1,290 @@
+{
+ "Ada Programming Support Environment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "APSE is a historical named programming environment for Ada."
+  }
+ ],
+ "Adobe Dreamweaver": [
+  {
+   "first_why": "Web editor/WYSIWYG tool; Wikipedia lists it as IDE, borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Web development IDE with code editing, site management and preview; listed among IDEs."
+  }
+ ],
+ "AppleScript Editor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Script editor bundling editing, running and debugging AppleScript on macOS; named IDE-like."
+  }
+ ],
+ "CodePen": [
+  {
+   "first_why": "Browser-based code playground; arguably a cloud IDE, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Browser-based coding environment; Wikipedia categorizes it as an online IDE."
+  }
+ ],
+ "Eclipse JDT": [
+  {
+   "outcome": "left: the precision guard flagged it (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Eclipse Java development tools, a Java IDE in Eclipse; listed in IDE comparison."
+  }
+ ],
+ "GAMA Platform": [
+  {
+   "first_why": "Agent-based modelling platform with IDE; primarily a simulation platform.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Eclipse-based modelling IDE for the GAML language; a pedagogic IDE."
+  }
+ ],
+ "Google Cloud Shell": [
+  {
+   "first_why": "Cloud shell with Cloud Shell Editor; borderline browser IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Browser workspace with Cloud Shell Editor; categorized as an online IDE."
+  }
+ ],
+ "IBM Rational Software Modeler": [
+  {
+   "first_why": "UML modeling tool built on Eclipse; Wikipedia IDE category, not strictly an IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "UML modelling tool, not a programming IDE with build and debug."
+  }
+ ],
+ "Impromptu": [
+  {
+   "first_why": "Live coding environment; experts may call it an IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Live-coding Scheme programming environment with an integrated editor."
+  }
+ ],
+ "Interactive C": [
+  {
+   "first_why": "C dialect with IDE for robots; mostly a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "C dialect and compiler for robot boards, not a named IDE."
+  }
+ ],
+ "Oracle Enterprise Pack for Eclipse": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Named Eclipse-based Oracle IDE distribution."
+  }
+ ],
+ "PSeInt": [
+  {
+   "first_why": "Educational pseudocode IDE; plausible but borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Educational pseudocode IDE with editor, step execution and flowcharts."
+  }
+ ],
+ "PythonAnywhere": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Named online IDE and hosting; browser-based workspace."
+  }
+ ],
+ "Revolution": [
+  {
+   "first_why": "Name ambiguous; LiveCode's former name, an IDE-like platform.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Runtime Revolution, LiveCode's former name, was an IDE plus language."
+  }
+ ],
+ "RoboMind": [
+  {
+   "first_why": "Educational robot programming environment; borderline IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Educational robot programming environment with editor and execution."
+  }
+ ],
+ "Rodin Platform": [
+  {
+   "first_why": "Eclipse-based Event-B modelling tool; formal-methods IDE, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Event-B formal modelling and proof tool, not a programming IDE."
+  }
+ ],
+ "SOFA": [
+  {
+   "first_why": "Simulation framework in IDE category; ambiguous name, not clearly an IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "SOFA is a simulation framework, not an IDE."
+  }
+ ],
+ "ScratchJr": [
+  {
+   "first_why": "Children's visual programming app; not conventional IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Visual programming environment for children; categorized as a pedagogic IDE."
+  }
+ ],
+ "Smile": [
+  {
+   "first_why": "Mac scripting environment; ambiguous name, borderline IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Mac AppleScript programming environment with integrated script editor."
+  }
+ ],
+ "Stagecast Creator": [
+  {
+   "first_why": "Kids' visual programming tool; not clearly an IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Visual programming environment for children, like Scratch."
+  }
+ ],
+ "TeXShop": [
+  {
+   "first_why": "LaTeX editor environment for Mac; closer to editor, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "TeX editor for documents, not a programming IDE."
+  }
+ ],
+ "Turtlestitch": [
+  {
+   "first_why": "Web-based pedagogic block IDE for embroidery; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Snap!-based browser programming environment; a pedagogic IDE."
+  }
+ ],
+ "URBI": [
+  {
+   "first_why": "Robotics software platform with urbiscript; borderline IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Robotics middleware platform and scripting language, not an IDE."
+  }
+ ],
+ "Visual Objects": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Named Windows IDE and language by GrafX/Computer Associates."
+  }
+ ],
+ "Xilinx ISE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Xilinx ISE is an FPGA design IDE; vendor toolchain shell."
+  }
+ ],
+ "Zembly": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Eclipse JDT (Java Development Tools is a plugin/component of Eclipse, not a separate IDE; out per plugins/components rule.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Sun's browser-based development environment for mashups; cloud IDE."
+  }
+ ]
+}

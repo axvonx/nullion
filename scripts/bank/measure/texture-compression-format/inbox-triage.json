@@ -1,0 +1,87 @@
+{
+ "Block linear": [
+  {
+   "first_why": "Tiled layout name (NVIDIA block-linear); scope allows layouts only if named as a format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): VQ texture (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "NVIDIA memory tiling layout, not a compression format"
+  }
+ ],
+ "Crunch (DXT1)": [
+  {
+   "of": "Crunch",
+   "outcome": "aliased to Crunch",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): VQ texture (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Unity's Crunch variant on DXT1; Crunch counted by name, not variant."
+  }
+ ],
+ "Crunch (DXT5)": [
+  {
+   "of": "Crunch",
+   "outcome": "aliased to Crunch",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): VQ texture (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Unity's Crunch variant on DXT5; Crunch counted by name, not variant."
+  }
+ ],
+ "Crunch (ETC1)": [
+  {
+   "of": "Crunch",
+   "outcome": "aliased to Crunch",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): VQ texture (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Unity's Crunch variant on ETC; Crunch counted by name, not variant."
+  }
+ ],
+ "Crunch (ETC2A)": [
+  {
+   "of": "Crunch",
+   "outcome": "aliased to Crunch",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): VQ texture (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Unity's Crunch variant on ETC2; Crunch counted by name, not variant."
+  }
+ ],
+ "ETC2 RGB8A1 (punch-through alpha)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): VQ texture (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:35 UTC",
+   "why": ""
+  }
+ ],
+ "UASTC PAT": [
+  {
+   "first_why": "Khronos Data Format UASTC PAT is a pattern/mode field, not clearly a separate format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): VQ texture (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "Field or fragment within UASTC spec, not a separate format"
+  }
+ ],
+ "VQ texture": [
+  {
+   "first_why": "Vector quantization texture compression is real (Dreamcast VQ), but generic term, not clearly a named format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): VQ texture (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:35 UTC",
+   "why": "PowerVR2/Dreamcast vector-quantized texture format, named in vendor docs"
+  }
+ ]
+}

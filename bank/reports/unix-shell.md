@@ -386,3 +386,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): v6shell -> Thompson shell.
 - Rejected to design/inbox-rejected/unix-shell.md: 9.
 - Left for you in the Inbox: 22 (18 unsure, 4 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 03:04 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): klish, ibsh, execline, NYoSh, Zrc, cash, daudin, Mash, Dancer's Shell, Janet Shell, Shok, Shell++, shed, Neugram.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/unix-shell.md: 4.
+- Left for you in the Inbox: 4 (0 unsure, 0 proposed aliases, 4 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

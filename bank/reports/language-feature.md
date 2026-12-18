@@ -146,3 +146,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/language-feature.md: 5.
 - Left for you in the Inbox: 45 (44 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:15 UTC (Sonnet; its 25 unsure to Opus, which answered 25; precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.))
+
+- Accepted into their suggested tiers as (auto), no source names them (24): Fiber, Fixed-point combinator, Operators, Repeat loop, Type compatibility, Path expression, Tagged pointer, Two-dimensional pattern matching, Aspect, Concepts, Direct mode, Field specification, HAVING, Java Platform Module System, JOIN, Nullary constructor, PEEK and POKE, PL/I preprocessor, Predication, SQL/PSM, Set operations, Signals and slots, Thunk, User-defined function.
+- Folded into an existing answer as an alias (1): Data types -> Data type.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/language-feature.md: 16.
+- Left for you in the Inbox: 4 (3 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

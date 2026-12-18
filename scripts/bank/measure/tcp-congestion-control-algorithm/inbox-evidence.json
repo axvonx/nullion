@@ -78,14 +78,6 @@
    "when": "2026-12-06"
   }
  ],
- "Limited Transmit": [
-  {
-   "source": "https://www.rfc-editor.org/rfc/rfc5681",
-   "text": "RFC3042",
-   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "MaxNet": [
   {
    "source": "unknown",
@@ -137,13 +129,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/TCP_congestion_control",
    "text": "TCP-FIT [ 49 ]",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "TFRC": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

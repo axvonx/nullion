@@ -1,0 +1,299 @@
+{
+ "Ace": [
+  {
+   "first_why": "ACE (editor) is a real Wikipedia editor, but the Ace library is out of scope; identity unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.)",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "ACE (editor), a collaborative plain-text editor, has a Wikipedia article."
+  }
+ ],
+ "Atari Assembler Editor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Atari Assembler Editor is a cartridge with a line text editor; historical editor."
+  }
+ ],
+ "CANDE": [
+  {
+   "first_why": "CANDE is Burroughs MCP command language environment with editor; mainly a shell.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Burroughs Command AND Edit; categorized as a text editor."
+  }
+ ],
+ "E (PC DOS)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:56 UTC",
+   "why": ""
+  }
+ ],
+ "EDT (Univac)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:56 UTC",
+   "why": ""
+  }
+ ],
+ "Enter TeX": [
+  {
+   "outcome": "left: the precision guard flagged it (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Enter TeX is a GNOME LaTeX source editor, a text editor."
+  }
+ ],
+ "Gummi": [
+  {
+   "outcome": "left: the precision guard flagged it (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.)",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Gummi is a LaTeX source editor with live preview."
+  }
+ ],
+ "Hypertext Editing System": [
+  {
+   "first_why": "Hypertext Editing System is a historical hypertext editor, not plain text.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Hypertext and document system, not a plain-text editor."
+  }
+ ],
+ "JotterPad": [
+  {
+   "first_why": "JotterPad is a writing app for authors; plain text vs word processor unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.)",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Plain-text and Markdown writing app, categorized under text editors."
+  }
+ ],
+ "Kile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Kile is a KDE TeX/LaTeX source editor."
+  }
+ ],
+ "Macromedia HomeSite": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "HomeSite is a text-based HTML code editor, not WYSIWYG."
+  }
+ ],
+ "Microsoft Script Editor": [
+  {
+   "first_why": "Microsoft Script Editor is an Office debugger/script editor; borderline IDE.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Office script IDE and debugger derived from Visual InterDev."
+  }
+ ],
+ "PimNote": [
+  {
+   "first_why": "PimNote is a note app likely; unclear if plain text editor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Only a SourceForge listing; cannot tell if editor or note app."
+  }
+ ],
+ "RPED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "RPED is a real Mallard BASIC-era text editor listed in Wikipedia's text editors category."
+  }
+ ],
+ "S5-DOS/MT": [
+  {
+   "first_why": "S5-DOS/MT is an operating system; list entry may refer to its editor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "S5-DOS/MT is FlexOS, an operating system, not an editor."
+  }
+ ],
+ "SPMOL-II": [
+  {
+   "first_why": "SPMOL-II is listed as an editor but obscure; can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Unknown name; that list also holds non-editors like S5-DOS/MT."
+  }
+ ],
+ "Skywriter": [
+  {
+   "first_why": "Skywriter (Ace/Bespin) is a web editor component; likely out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Web editor framework and component (Bespin), not a standalone editor."
+  }
+ ],
+ "Sysedit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Sysedit is a Windows text editor for system config files."
+  }
+ ],
+ "TeXShop": [
+  {
+   "first_why": "TeXShop is LaTeX development environment; editor vs IDE borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.)",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "TeX source editor; categorized as a macOS text editor."
+  }
+ ],
+ "TeXnicCenter": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "TeXnicCenter is described as an IDE for LaTeX; out of scope."
+  }
+ ],
+ "TeXstudio": [
+  {
+   "first_why": "TeXstudio is described as editor/IDE for LaTeX; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "LaTeX source editor; plain-text editing is its main job."
+  }
+ ],
+ "TeXworks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "TeXworks is a TeX source editor."
+  }
+ ],
+ "Texmaker": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Texmaker is a cross-platform LaTeX source editor."
+  }
+ ],
+ "Write!": [
+  {
+   "first_why": "Write! is ambiguous; evidence points to KWrite and PC-Write namesakes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Wikipedia article describes a cross-platform text editor."
+  }
+ ],
+ "croft A VSCode-style TUI text editor": [
+  {
+   "first_why": "Name probably 'croft'; real TUI editor but listing text is a description.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Name plus description; the name croft should enter separately."
+  }
+ ],
+ "emeraldian": [
+  {
+   "first_why": "emeraldian is listed on Terminal Trove, but I cannot verify what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.)",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Listed in Terminal Trove's curated text-editors category."
+  }
+ ],
+ "iA Writer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "iA Writer is a plain-text Markdown editor, listed in Wikipedia's text editors category."
+  }
+ ],
+ "ttt-editor": [
+  {
+   "first_why": "ttt-editor is on Terminal Trove; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:56 UTC",
+   "why": "Listed in Terminal Trove's curated text-editors category."
+  }
+ ]
+}

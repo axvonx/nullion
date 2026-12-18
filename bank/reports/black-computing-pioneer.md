@@ -231,3 +231,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/black-computing-pioneer.md: 0.
 - Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:51 UTC (Sonnet; its 11 unsure to Opus, which answered 10; precision check 8/10, second sample 2/2; flagged (stayed in the Inbox): Felecia Davis (Felecia Davis is an architect known for computational textiles and design. She is borderline, but her notability is mainly architecture, not computing, so she is out of scope.); Ulrica Wilson (Ulrica Wilson is a mathematician (algebra, ICERM), listed on the STEM list. Her notability is pure mathematics, not computing, so she is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Leilani Battle, Janet Emerson Bashen, Renetta Garrison Tull, Sylvia Trimble Bozeman, Talitha Washington, Wendy Okolo, Geraldine Claudette Darden, Ihudiya Finda Williams, Omayra Ortega, Virginia Newell.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/black-computing-pioneer.md: 2.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

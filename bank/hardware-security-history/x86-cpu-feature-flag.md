@@ -76,6 +76,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - Intel Trust Domain Extensions | 22. Intel Trust Domain Extensions (auto)
 - bus_lock_detect | 27. Bus lock detection and handling (auto)
 - CLFLUSH | Cache Line Flush (auto)
+- shadow stack (auto)
 
 ## Heisenbug
 - AMX | Advanced Matrix Extensions | Intel AMX (auto)
@@ -142,8 +143,5 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
   note: Intel's Memory Protection Extensions shipped in Skylake for hardware bounds checking, then GCC dropped support in GCC 9, Linux removed it in kernel 5.6, and Intel left it out of later CPUs.
 
 ## Inbox
-- AMD64 Technology Indirect Branch Control Extension (suggested: heisenbug)
-- shadow stack (suggested: race)
 - PTI | 23. Page Table Isolation (suggested: leak)
-- IFS | 31. In-Field Scan (suggested: heisenbug)
 - PTS (suggested: heisenbug)

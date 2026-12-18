@@ -1,6 +1,7 @@
 {
  "trapezoidal rule": "trapezoidal rule numerical integration",
  "Rectangle rule": "rectangle rule numerical integration",
+ "Riemann sum": "Riemann sum numerical integration",
  "tanh–sinh quadrature": "tanh-sinh quadrature double exponential numerical integration",
  "Gauss–Legendre quadrature": "Gauss-Legendre quadrature numerical integration",
  "Simpson's rule": "Simpson's rule numerical integration",
@@ -14,6 +15,8 @@
  "Gregory's formula": "Gregory's formula numerical integration quadrature",
  "Lebedev quadrature": "Lebedev quadrature sphere numerical integration",
  "Patterson quadrature": "Patterson quadrature numerical integration",
+ "Bayesian quadrature": "Bayesian quadrature numerical integration",
+ "Sparse grids": "Smolyak sparse grids numerical integration",
  "sinh–sinh quadrature": "sinh-sinh quadrature double exponential numerical integration",
  "Ooura Fourier integral quadrature": "Ooura Fourier integral quadrature oscillatory integrals",
  "Filon quadrature": "Filon quadrature oscillatory integrals",
@@ -71,5 +74,6 @@
  "exp–sinh quadrature": "exp-sinh quadrature double exponential numerical integration",
  "Chebyshev–Radau quadrature": "Chebyshev-Radau quadrature numerical integration",
  "Woolhouse's Formulas": "Woolhouse formulas numerical integration quadrature",
+ "Recursive Monotone Stable Quadrature": "Recursive Monotone Stable quadrature numerical integration",
  "Bode's rule": "Bode's rule numerical integration Newton-Cotes"
 }

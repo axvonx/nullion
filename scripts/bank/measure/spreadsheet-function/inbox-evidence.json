@@ -4117,6 +4117,14 @@
    "when": "2026-12-06"
   }
  ],
+ "NETWORKDAYS": [
+  {
+   "source": "https://wiki.documentfoundation.org/Documentation/Calc_Functions/List_of_Functions",
+   "text": "NETWORKDAYS_EXCEL2003",
+   "via": "authority-finds.py (spreadsheet-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "NETWORKDAYS.INTL": [
   {
    "source": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
@@ -4133,14 +4141,6 @@
   {
    "source": "https://wiki.documentfoundation.org/Documentation/Calc_Functions/List_of_Functions",
    "text": "NETWORKDAYS.INTL",
-   "via": "authority-finds.py (spreadsheet-function.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "NETWORKDAYS_EXCEL2003": [
-  {
-   "source": "https://wiki.documentfoundation.org/Documentation/Calc_Functions/List_of_Functions",
-   "text": "NETWORKDAYS_EXCEL2003",
    "via": "authority-finds.py (spreadsheet-function.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -6095,20 +6095,20 @@
    "when": "2026-12-06"
   }
  ],
+ "WEEKNUM": [
+  {
+   "source": "https://wiki.documentfoundation.org/Documentation/Calc_Functions/List_of_Functions",
+   "text": "WEEKNUM_EXCEL2003",
+   "via": "authority-finds.py (spreadsheet-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "WEEKNUM_ADD": [
   {
    "source": "https://wiki.openoffice.org/wiki/Template:Calc_functions_alpha",
    "text": "WEEKNUM_ADD",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "WEEKNUM_EXCEL2003": [
-  {
-   "source": "https://wiki.documentfoundation.org/Documentation/Calc_Functions/List_of_Functions",
-   "text": "WEEKNUM_EXCEL2003",
-   "via": "authority-finds.py (spreadsheet-function.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "WEIBULL": [

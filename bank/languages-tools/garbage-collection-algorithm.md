@@ -24,10 +24,12 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - ZGC | Z Garbage Collector (auto)
   note: Java's sub-millisecond colored-pointer collector — everyone's modern GC flex.
 - Mark-compact algorithm (auto)
+- Automatic Reference Counting (auto)
 
 ## Memory leak
 - Boehm GC | Boehm-Demers-Weiser | Boehm (auto)
 - Concurrent Mark Sweep (CMS) collector | Concurrent mark sweep collector (auto)
+- Tracing garbage collection | Tracing GC (auto)
 
 ## Race condition
 - Shenandoah | Shenandoah GC (auto)
@@ -71,7 +73,3 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 ## Bit Flip
 - train algorithm | Mature Object Space
   note: Hudson and Moss's mature-object-space collector that evacuates cyclic garbage car by car.
-
-## Inbox
-- Tracing garbage collection (suggested: leak)
-- Automatic Reference Counting (suggested: npe)

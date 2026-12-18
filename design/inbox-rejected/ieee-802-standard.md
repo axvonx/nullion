@@ -21,3 +21,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - da (suggested: heisenbug) — Bare two-letter fragment, not a typeable standard name.
 - dd (suggested: heisenbug) — Bare two-letter fragment, not a typeable standard name.
+
+## 2026-12-18
+
+- 802.11av | av (suggested: heisenbug) — No 802.11av amendment exists; scraped 'av' fragment
+- IEEE 802.11ab | ab (suggested: heisenbug) — No 802.11ab exists; the source means 802.1AB
+- IEEE 802.11ag | ag (suggested: heisenbug) — No 802.11ag exists; the source means 802.1ag
+- 802.11au | au (suggested: heisenbug) — No 802.11au exists; the source means 802.1Qau
+- 802.11bt | bt (suggested: heisenbug) — Fragment 'bt' is 802.3bt (PoE); 802.11bt is a wrong expansion
+- 802.11bu | bu (suggested: heisenbug) — Fragment 'bu' is 802.1Qbu/802.3bu; 802.11bu is a wrong expansion
+- 802.11by | by (suggested: heisenbug) — Fragment 'by' is 802.3by (25G Ethernet); 802.11by is a wrong expansion

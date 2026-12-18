@@ -34,3 +34,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Oracle Solaris Studio (suggested: race) — IDE/tool suite, not a debugger under its own name.
 - V8 (suggested: heisenbug) — JavaScript engine, not a debugger.
 - Valgrind | Valgrind § Memcheck (suggested: race) — Valgrind is a memory checker, explicitly out of scope.
+
+## 2026-12-18
+
+- ARM Development Studio 5 (suggested: leak) — Eclipse-based IDE toolchain suite; IDEs as a whole are out.
+- Nexus (suggested: heisenbug) — Nexus is an embedded debug interface standard, not a program.

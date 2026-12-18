@@ -248,3 +248,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/debugger.md: 0.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:10 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 4/7; flagged (stayed in the Inbox): Bochs (An x86 emulator. Its built-in debugger is a feature, and the source line calls it 'Portable emulator and PC debugger', but the product is primarily an emulator, not a debugger by name.); Cheat Engine (A memory scanner and game-hacking tool. The source calls it 'memory scanner and debugger', but it is not primarily known as a debugger and is not in the debugger category.); Script Debugger (The Wikipedia article 'Script Debugger' is a Macintosh AppleScript source-code editor, a namesake. The debugger in the category is Microsoft Script Debugger, a different name, so this entry does not match.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Simics, IKARUS, Java Platform Debugger Architecture, OLIVER.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/debugger.md: 2.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

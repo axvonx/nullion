@@ -87,9 +87,7 @@
    "text": "APbus",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "APbus 32-bit/25": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "APbus 32-bit/25",
@@ -551,14 +549,6 @@
    "when": "2026-12-07"
   }
  ],
- "Commodore C2N": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "C2N Commodore Datasette 1530 cassette tape interface",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Commodore Serial Bus": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -591,6 +581,26 @@
   {
    "source": "https://en.wikipedia.org/wiki/Compact_Camera_Port_2",
    "text": "Compact Camera Port 2",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CompactPCI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.4",
+   "text": "PICMG 2.4",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.5",
+   "text": "Computer telephony specification",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/PICMG_2.9",
+   "text": "PICMG 2.9",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -667,38 +677,6 @@
    "when": "2026-12-07"
   }
  ],
- "DDR": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "DDR",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "DDR2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "DDR2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "DDR3": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "DDR3",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "DDR4": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "DDR4",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "DSSI": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -723,6 +701,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
    "text": "Single link DVI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
+   "text": "Dual link DVI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -845,14 +829,6 @@
    "when": "2026-12-06"
   }
  ],
- "Dock connector": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Dock_connector",
-   "text": "Bus and power connector in laptops and mobile devices",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "DockPort": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
@@ -865,14 +841,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
    "text": "Dual independent bus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Dual-link DVI": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates",
-   "text": "Dual link DVI",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1263,14 +1231,6 @@
    "text": "GSC/HSC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "General Motors Local Area Network": [
-  {
-   "source": "https://en.wikipedia.org/wiki/General_Motors_Local_Area_Network",
-   "text": "General Motors Local Area Network",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "General-Purpose Serial Interface": [
@@ -1799,22 +1759,6 @@
    "when": "2026-12-07"
   }
  ],
- "Joint Level Interface Protocol": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Joint_Level_Interface_Protocol",
-   "text": "Video equipment control data standard",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "KNX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_buses",
-   "text": "KNX",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "LAN eXtensions for Instrumentation": [
   {
    "source": "https://en.wikipedia.org/wiki/LAN_eXtensions_for_Instrumentation",
@@ -2019,14 +1963,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/MicroTCA",
    "text": "Computing standard",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Microsoft Pen Protocol": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microsoft_pen_protocol",
-   "text": "Active stylus protocol developed by Microsoft",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -2407,30 +2343,6 @@
    "when": "2026-12-07"
   }
  ],
- "PICMG 2.4": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PICMG_2.4",
-   "text": "PICMG 2.4",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "PICMG 2.5": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PICMG_2.5",
-   "text": "Computer telephony specification",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "PICMG 2.9": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PICMG_2.9",
-   "text": "PICMG 2.9",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "PMC (PCI Mezzanine Card)": [
   {
    "source": "https://en.wikipedia.org/wiki/PCI_Mezzanine_Card",
@@ -2561,14 +2473,6 @@
    "text": "PDS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Qualcomm MSM Interface": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Qualcomm_MSM_Interface",
-   "text": "Proprietary interface by Qualcomm",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "RDRAM": [
@@ -3117,14 +3021,6 @@
    "when": "2026-12-06"
   }
  ],
- "Simple Sensor Interface (SSI)": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Simple_Sensor_Interface_protocol",
-   "text": "Simple Sensor Interface protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Single Wire Protocol": [
   {
    "source": "https://en.wikipedia.org/wiki/Single_Wire_Protocol",
@@ -3181,14 +3077,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Synchronous_Serial_Interface",
    "text": "Serial interface",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Synchronous Serial Port": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Synchronous_Serial_Port",
-   "text": "Serial port",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -3563,14 +3451,6 @@
    "text": "VXS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Vehicle Area Network": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Vehicle_Area_Network",
-   "text": "Vehicle Area Network",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "VirtualLink": [

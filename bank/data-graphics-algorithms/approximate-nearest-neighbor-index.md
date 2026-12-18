@@ -18,7 +18,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - NGT | Neighborhood Graph and Tree (auto)
 - HNSW | Hierarchical Navigable Small World | hierarchical navigable small world graph | hnsw index | Lucene kNN | HNSWFlat (auto)
 - LSH | locality-sensitive hashing | IndexLSH | IndexLSH and its relationship with cell-probe methods | Binary LSH | Binary LSH codes (auto)
-- MinHash (auto)
+- MinHash | minwise hashing (auto)
 
 ## Memory leak
 - SPTAG | Space Partition Tree And Graph (auto)
@@ -26,7 +26,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - Voyager (auto)
 - cuVS | RAPIDS cuVS (auto)
 - JVector (auto)
-- Best-Bin-First (auto)
+- Best-Bin-First | BBF (auto)
 - FAISS IVF (auto)
 - PyNNDescent (auto)
 - Vald (auto)
@@ -57,6 +57,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - RPForest | random projection forest (auto)
 - Scalar Quantizer (auto)
 - pgvectorscale (auto)
+- Knowhere (auto)
 
 ## Heisenbug
 - spectral hashing (auto)
@@ -77,7 +78,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - BLISS (auto)
 - IVF | inverted file | Inverted File Index (auto)
 - NSG | Navigating Spreading-out Graph (auto)
-- IVF-PQ | FAISS IVFPQfs | IVFADC+R (auto)
+- IVF-PQ | FAISS IVFPQfs | IVFADC+R | IVFPQR | Inverted file with PQ refinement (auto)
 - vp-tree | vantage point tree (auto)
 - KD-tree forest (auto)
 - OPQ (auto)
@@ -90,7 +91,7 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - E2LSH (auto)
 - multi-probe LSH (auto)
 - anisotropic quantization | anisotropic vector quantization | AVQ (auto)
-- random projection trees (auto)
+- random projection trees | RP trees (auto)
 - HNSW+PQ (auto)
 - composite quantization (auto)
 - LSH Forest (auto)
@@ -114,20 +115,11 @@ id: approximate-nearest-neighbor-index · domain: data-graphics-algorithms · st
 - Multiscale Quantization | Multiscale quantization for fast similarity search (auto)
 - PilotANN (auto)
 - Projective Clustering Product Quantization (auto)
+- VQLite (auto)
 
 ## Bit Flip
 - balanced box-decomposition tree | BBD tree
   note: The BBD-tree comes from Arya, Mount, Netanyahu, Silverman and Wu's 'An optimal algorithm for approximate nearest neighbor searching in fixed dimensions' (SODA 1994, JACM 1998), a founding paper of (1+ε)-approximate NN; Mount and Arya's accompanying library is literally named 'ANN'.
 
 ## Inbox
-- IVFPQR | Inverted file with PQ refinement (suggested: leak)
-- PDX (suggested: heisenbug)
 - RAFT (suggested: race)
-- VQLite (suggested: heisenbug)
-- Faiss + Intel SVS | CPU Faiss + Intel SVS (suggested: heisenbug)
-- Cluster with Auctions for Vector Search (suggested: race)
-- Faiss with NVIDIA cuVS | GPU Faiss + NVIDIA cuVS (suggested: leak)
-- Knowhere (suggested: race)
-- Practical near neighbor search via group testing (suggested: heisenbug)
-- Residual Quantization with Implicit Neural Codebooks (suggested: heisenbug)
-- Scalable Nearest Neighbor Search with Compact Codes (suggested: race)

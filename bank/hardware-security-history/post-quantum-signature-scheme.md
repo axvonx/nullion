@@ -13,7 +13,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - Lamport (auto)
 
 ## Race condition
-- LESS (auto)
+- LESS | Linear Equivalence Signature Scheme (auto)
 - pqNTRUSign (auto)
 - AIMer | AIMer [ 101 ] (auto)
 - Enhanced pqsigRM (auto)
@@ -25,7 +25,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 ## Heisenbug
 - CROSS | Codes and Restricted Objects Signature Scheme (auto)
 - FAEST (auto)
-- MQOM (auto)
+- MQOM | MQ on my mind (auto)
 - QR-UOV (auto)
 - SDitH | SD-in-the-Head (auto)
 - SNOVA (auto)
@@ -51,15 +51,15 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - Picnic (auto)
 - XMSS | eXtended Merkle Signature Scheme (auto)
 - Winternitz one-time signature | W-OTS | W-OTS+ | Winternitz OTS (auto)
-- GeMSS (auto)
+- GeMSS | Great Multivariate Short Signature (auto)
 - LUOV (auto)
 - qTESLA (auto)
 - XMSS-MT (auto)
 - HSS | Hierarchical Signature System (auto)
-- MQDSS (auto)
+- MQDSS | Multivariate Quadratic Digital Signature Scheme (auto)
 - BLISS | Bimodal Lattice Signature Scheme | BLISS signature scheme (auto)
 - HAWK (auto)
-- MEDS (auto)
+- MEDS | Matrix Equivalence Digital Signature (auto)
 - Wave (auto)
 - LMS | Leighton-Micali Signature (auto)
 - Merkle signature scheme | MSS (auto)
@@ -79,13 +79,13 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - PROV | PROV [ 94 ] (auto)
 - VOX | VOX [ 99 ] (auto)
 - eMLE-Sig 2.0 (auto)
+- HFE (auto)
+- PORS (auto)
 
 ## Bit Flip
 - SQIsign
   note: Short Quaternion and Isogeny Signature — tiny signatures built from supersingular elliptic curves.
 
 ## Inbox
-- HFE (suggested: heisenbug)
 - PRISM (suggested: heisenbug)
 - LMS (Leighton-Micali Signature) | cisco/hash-sigs (suggested: race)
-- PORS (suggested: heisenbug)

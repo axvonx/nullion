@@ -104,9 +104,3 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 ## Bit Flip
 - Logic for Computable Functions | LCF
   note: Robin Milner's LCF prover (Edinburgh, 1970s) introduced the ML programming language as its 'meta language' and the LCF approach of theorems as an abstract type, which HOL and Isabelle inherited.
-
-## Inbox
-- Miden (suggested: race)
-- Modulo Zero (suggested: heisenbug)
-- PLONK (suggested: leak)
-- RISC Zero (suggested: race)

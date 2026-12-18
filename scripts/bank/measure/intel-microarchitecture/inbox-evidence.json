@@ -35,9 +35,7 @@
    "text": "Arrow Lake",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Arrow Lake-U": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
    "text": "Arrow Lake-U",
@@ -173,14 +171,6 @@
    "when": "2026-12-07"
   }
  ],
- "Core 2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
-   "text": "Core 2",
-   "via": "authority-finds.py (intel-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Cougar Cove": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
@@ -264,14 +254,6 @@
    "under": "Wikipedia Category:Intel (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Enhanced Pentium M": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
-   "text": "Enhanced Pentium M",
-   "via": "authority-finds.py (intel-microarchitecture.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Gainestown": [
@@ -417,7 +399,7 @@
    "when": "2026-12-06"
   }
  ],
- "P54C": [
+ "P5": [
   {
    "source": "model memory",
    "under": "calibration probe (claude-sonnet-5-5)",
@@ -439,9 +421,7 @@
    "text": "Panther Cove",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Panther Cove X": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
    "text": "Panther Cove X",
@@ -462,14 +442,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
    "text": "Quark",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RapidCAD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
-   "text": "RapidCAD",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -597,6 +569,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Yonah": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
+   "text": "Enhanced Pentium M",
+   "via": "authority-finds.py (intel-microarchitecture.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "Yorkfield": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
@@ -607,14 +587,6 @@
   {
    "source": "https://www.thomas-krenn.com/en/wiki/Intel_CPU_Overview",
    "text": "Yorkfield",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "i386": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
-   "text": "i386",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

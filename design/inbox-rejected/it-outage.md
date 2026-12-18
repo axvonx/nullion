@@ -20,3 +20,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - USS Yorktown | Smart ship USS Yorktown (suggested: race) — Ship software failure, a software-failure prompt rather than a service outage.
+
+## 2026-12-18
+
+- Pinterest (suggested: heisenbug) — No famous Pinterest outage; its notable downtime was the 2012 AWS outage
+- Zoho Projects (suggested: race) — Minor SaaS outage in a stats list, not famous
+- monday.com (suggested: race) — Minor SaaS outage in a stats list, not famous
+- Root DNS server DDoS attacks | Distributed denial-of-service attacks on root nameservers (suggested: race) — Several attacks across years, not one incident; little actual outage

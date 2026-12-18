@@ -20,3 +20,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - XSLT (suggested: race) — XSLT is a transformation language, not a named template engine per scope.
+
+## 2026-12-18
+
+- Manifold | manifold-systems (suggested: race) — Manifold is a Java compiler-plugin framework; its template engine is ManTL

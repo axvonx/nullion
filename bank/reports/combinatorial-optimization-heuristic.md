@@ -211,3 +211,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/combinatorial-optimization-heuristic.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:24 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 3/6; flagged (stayed in the Inbox): Dujiangyan Irrigation System (Listed on Table of metaheuristics, but the Wikipedia article is about the ancient Chinese irrigation project. A metaheuristic named after it (Dujiangyan irrigation system optimization) is obscure, and the evidence shows only a namesake article and no standard named method. It is unclear that it is a real, established named heuristic, so reject.); Iterated conditional modes (Iterated conditional modes is a greedy local optimization for MAP estimation in Markov random fields (image processing/statistics), not a named combinatorial optimization heuristic in the OR sense. It is a neighbouring-domain method, so reject.); Espresso heuristic (Espresso is a heuristic logic minimizer for two-level Boolean functions (a real heuristic), but it is also a program for digital logic minimization, which is a neighbouring domain, not a general combinatorial optimization metaheuristic. The Out rule excludes the software that implements a method, and the evidence line describes it as a computer program.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Best-fit bin packing, Secretary bird optimization algorithm, Stochastic tunneling.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/combinatorial-optimization-heuristic.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

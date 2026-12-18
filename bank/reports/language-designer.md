@@ -394,3 +394,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/language-designer.md: 20.
 - Left for you in the Inbox: 51 (50 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:15 UTC (Sonnet; its 46 unsure to Opus, which answered 27; precision check 9/10; flagged (stayed in the Inbox): Bob Bemer (Known for ASCII, escape sequence, COMTRAN contributions; COMTRAN was IBM's language and Bemer is credited as its designer, but he is mainly known for ASCII; listed on timeline page for COMTRAN. Borderline; accepted as COMTRAN designer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Butler Lampson, Charles E. Leiserson, Katherine Yelick, Benjamin C. Pierce, Bill Joy, Brian Cantwell Smith, Brian Fox, Daniel Jackson, Edgar F. Codd, Greg Morrisett, Ilya Sergey, Jeff Rulifson, Margaret Burnett, Michael Kölling, Richard W. Conway, Robby Findler, Robert Harper, Shriram Krishnamurthi, Warren Teitelman, Ben Rudiak-Gould, Richard Merrill, Ais523, Frédéric van der Plancke.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/language-designer.md: 7.
+- Left for you in the Inbox: 21 (20 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

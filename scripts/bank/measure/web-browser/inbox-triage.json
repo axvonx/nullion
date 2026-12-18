@@ -1,0 +1,66 @@
+{
+ "Activate": [
+  {
+   "first_why": "Wikipedia category lists Activate (app); unclear if it is a web browser.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): MSN TV (Listed on browser lists, but MSN TV is a web-access device/service (WebTV), not a browser product name. Out of scope as a hardware/service. Tier would be fine if kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:48 UTC",
+   "why": "Activate (app) is listed in Wikipedia Category:Web browsers."
+  }
+ ],
+ "LibreLynx Lite": [
+  {
+   "first_why": "Reconstructed F-Droid package name; unclear whether a real browser product exists.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): MSN TV (Listed on browser lists, but MSN TV is a web-access device/service (WebTV), not a browser product name. Out of scope as a hardware/service. Tier would be fine if kept.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:48 UTC",
+   "why": "Reconstructed F-Droid name; cannot confirm a browser product by this name."
+  }
+ ],
+ "MSN TV": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on browser lists, but MSN TV is a web-access device/service (WebTV), not a browser product name. Out of scope as a hardware/service. Tier would be fine if kept.)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): MSN TV (Listed on browser lists, but MSN TV is a web-access device/service (WebTV), not a browser product name. Out of scope as a hardware/service. Tier would be fine if kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:48 UTC",
+   "why": "MSN TV is listed as a web browser/appliance on Wikipedia browser lists; real product."
+  }
+ ],
+ "PlayStation Broadband Navigator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): MSN TV (Listed on browser lists, but MSN TV is a web-access device/service (WebTV), not a browser product name. Out of scope as a hardware/service. Tier would be fine if kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:48 UTC",
+   "why": "PlayStation Broadband Navigator is a real web browser for PS2."
+  }
+ ],
+ "Tuber": [
+  {
+   "first_why": "Tuber app described as a web browser mobile app; obscure, needs owner check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): MSN TV (Listed on browser lists, but MSN TV is a web-access device/service (WebTV), not a browser product name. Out of scope as a hardware/service. Tier would be fine if kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:48 UTC",
+   "why": "Tuber: 2020 Chinese mobile browser app from Qihoo 360, briefly allowed Google access."
+  }
+ ],
+ "WebTV": [
+  {
+   "of": "MSN TV",
+   "outcome": "left: alias of 'MSN TV', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): MSN TV (Listed on browser lists, but MSN TV is a web-access device/service (WebTV), not a browser product name. Out of scope as a hardware/service. Tier would be fine if kept.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:48 UTC",
+   "why": "WebTV is the original name of MSN TV; the URL is not a browser name."
+  }
+ ]
+}

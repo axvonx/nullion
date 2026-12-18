@@ -38,3 +38,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - FEE method (suggested: heisenbug) — FEE method evaluates E-functions fast, not a multiplication algorithm.
+
+## 2026-12-18
+
+- Number-theoretic transform (suggested: leak) — A transform used inside multiplication, not itself a multiplication algorithm.

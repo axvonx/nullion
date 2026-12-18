@@ -86,3 +86,15 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Global Storage Architecture (suggested: heisenbug) — IBM distributed file system; out of scope.
 - Multi Protocol File System (suggested: heisenbug) — EMC network file system; out of scope.
 - Tagsistant (suggested: heisenbug) — FUSE-based semantic layer, a stacking layer that is out of scope.
+
+## 2026-12-18
+
+- MVFS (suggested: heisenbug) — ClearCase MVFS serves views from networked VOB servers; network-backed, out of scope
+- inpp1 (suggested: heisenbug) — Misparsed config token, not a filesystem; namesake is a gene
+- inpp2 (suggested: heisenbug) — Misparsed config token, not a filesystem
+- lncntp (suggested: heisenbug) — Misparsed config token, not a filesystem
+- maxino (suggested: heisenbug) — Misparsed token (max inode variable), not a filesystem
+- Captive NTFS (suggested: race) — Captive NTFS is a driver wrapper running Windows NTFS driver, not own filesystem
+- FatFs (suggested: race) — FatFs is a FAT driver library, an implementation of FAT, not separate filesystem
+- Semantic File System (suggested: heisenbug) — Concept/category of filesystems, not one named implementation
+- VDA-FS (suggested: heisenbug) — VDA-FS is a CAD surface data file format

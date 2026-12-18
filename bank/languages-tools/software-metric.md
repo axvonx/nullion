@@ -62,7 +62,7 @@ id: software-metric · domain: languages-tools · status: approved
 - Comment density | Comment density [ 3 ] (auto)
 - Cycle time (auto)
 - Defect removal rate (auto)
-- HIS Source Code Metrics (auto)
+- HIS Source Code Metrics | HIS metrics (auto)
 - Comment lines (auto)
 - Duplicated Lines | Duplications (auto)
 - Duplicated Lines and Blocks (auto)
@@ -116,13 +116,11 @@ id: software-metric · domain: languages-tools · status: approved
 - Corrective Commit Probability | Corrective Commit Probability [ 7 ] (auto)
 - Instruction path length (auto)
 - Chidamber and Kemerer metrics | CK metrics (auto)
+- WEAVE score (auto)
 
 ## Bit Flip
 - Halstead effort
   note: Halstead turned effort into predicted programming time by dividing it by 18, the 'Stroud number', which he took from psychologist John Stroud's estimate of how many elementary mental discriminations a person makes per second.
 
 ## Inbox
-- WEAVE score (suggested: heisenbug)
-- Complexity (suggested: npe)
-- Maintainability (suggested: npe)
 - Proportional set size (suggested: heisenbug)

@@ -23,14 +23,6 @@
    "when": "2026-12-06"
   }
  ],
- "AIDA/Web": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AIDA/Web",
-   "text": "Operating System",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "AUSAM": [
   {
    "source": "https://www.tuhs.org/UnixTree",
@@ -44,14 +36,6 @@
    "source": "https://en.wikipedia.org/wiki/Aleph_kernel",
    "text": "Discontinued operating system kernel",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "BBN V6 with TCP/IP": [
-  {
-   "source": "https://www.tuhs.org/UnixTree",
-   "text": "BBN V6 with TCP/IP",
-   "via": "authority-finds.py (operating-system.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -89,29 +73,6 @@
    "text": "Operating system",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Convergent Linux Platform": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Convergent_Linux_Platform",
-   "text": "Convergent Linux Platform",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Corvus Concept": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
-   "text": "Corvus Concept",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 179",
-   "text": "Corvus Concept",
-   "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Cosmos (Olivetti)": [
@@ -153,21 +114,6 @@
    "when": "2026-12-06"
   }
  ],
- "ES/EVM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
-   "text": "ES EVM",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 246",
-   "text": "ES EVM",
-   "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "EXEC (UNIVAC)": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -181,14 +127,6 @@
    "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Epoch": [
-  {
-   "source": "https://github.com/dspinellis/unix-history-repo",
-   "text": "Epoch",
-   "via": "authority-finds.py (operating-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Exokernel": [
@@ -256,14 +194,6 @@
    "text": "AIX/ESA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IBM LAN Server": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IBM_LAN_Server",
-   "text": "Operating system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "IBM PC DOS": [
@@ -357,21 +287,6 @@
    "text": "Version of the Linux kernel without proprietary code",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "MAI Basic Four": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
-   "text": "MAI Basic Four",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 482",
-   "text": "MAI Basic Four",
-   "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "MERLIN": [
@@ -503,14 +418,6 @@
    "when": "2026-12-06"
   }
  ],
- "OIS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
-   "text": "OIS",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "OS/4 for 9000 series": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -525,14 +432,6 @@
    "text": "OSE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PDP-11 3+2": [
-  {
-   "source": "https://www.tuhs.org/UnixTree",
-   "text": "PDP-11 3+2",
-   "via": "authority-finds.py (operating-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "PDP-7 Unix": [
@@ -688,21 +587,6 @@
    "when": "2026-12-06"
   }
  ],
- "Serbian GNU/Linux": [
-  {
-   "source": "https://www.wikidata.org/wiki/Q134727472",
-   "via": "split from BRLix: a separate Wikidata item, not an alias (GitHub #10)",
-   "when": "2026-12-17"
-  }
- ],
- "Smartmovie": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Smartmovie",
-   "text": "Operating System",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Solaris": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
@@ -713,21 +597,6 @@
   {
    "source": "batch-01.txt line 618",
    "text": "OS/Net",
-   "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "System/88": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
-   "text": "System/88",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 793",
-   "text": "System/88",
    "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
@@ -746,14 +615,6 @@
    "source": "https://en.wikipedia.org/wiki/TSS_%28operating_system%29",
    "text": "1960s timesharing system for IBM mainframes",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "UNIX Program Generic Issue 3": [
-  {
-   "source": "https://www.tuhs.org/UnixTree",
-   "text": "UNIX Program Generic Issue 3",
-   "via": "authority-finds.py (operating-system.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -859,29 +720,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Windows_Server",
    "text": "Group of server operating systems by Microsoft",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Xerox Star": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_operating_systems",
-   "text": "Xerox Star",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 970",
-   "text": "Xerox Star",
-   "under": "refs/wikipedia-lists/List_of_operating_systems.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "YouOS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/YouOS",
-   "text": "Computer software",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }

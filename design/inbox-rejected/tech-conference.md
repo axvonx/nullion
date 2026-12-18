@@ -13,3 +13,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Unite (suggested: heisenbug) — Ambiguous disambiguation title; Unity's Unite is separate and this line is not specific.
+
+## 2026-12-18
+
+- IEEE International Frequency Control Symposium (suggested: heisenbug) — Frequency control and oscillators are electronics, not computing.
+- ITHC (suggested: heisenbug) — IT Health Check is a security accreditation, not an event.

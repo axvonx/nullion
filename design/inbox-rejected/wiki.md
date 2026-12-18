@@ -21,3 +21,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Wikibase (suggested: race) — MediaWiki extension suite, not a wiki itself; extensions are out.
 - Wikitorial (suggested: heisenbug) — Experiment/concept (LA Times editorial), not a wiki engine or site.
 - Wolof Wikipedia (suggested: heisenbug) — Language edition of Wikipedia, not a separately named wiki; duplicate of Wikipedia.
+
+## 2026-12-18
+
+- GNOWSYS (suggested: heisenbug) — Semantic web knowledge platform, not a wiki engine or wiki site
+- Mangapedia (suggested: race) — Publisher-edited Shogakukan encyclopedia, not user-edited
+- Scandalpedia (suggested: heisenbug) — Party-run political attack site, not collaboratively edited
+- ScuttlePad (suggested: heisenbug) — Children's social networking site, not a wiki

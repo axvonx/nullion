@@ -10,7 +10,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - JavaScriptCore | JSCore | JSC | WebKit JavaScriptCore | Safari JSC (auto)
 
 ## Memory leak
-- QuickJS | QuickJS engine (auto)
+- QuickJS | QuickJS engine | QuickJS-WASI (auto)
 - JScript | JScript .NET | Windows Script Host | Microsoft JScript (auto)
 - JerryScript (auto)
 - QtScript (auto)
@@ -50,7 +50,7 @@ id: javascript-engine · domain: languages-tools · status: approved
 - JS-Interpreter (auto)
 - Hermes (auto)
 - KJS (auto)
-- Carakan (auto)
+- Carakan | Opera Carakan (auto)
 - Futhark (auto)
 - XS | Moddable XS (auto)
 - Otto (auto)
@@ -67,16 +67,14 @@ id: javascript-engine · domain: languages-tools · status: approved
 - iv | https://github.com/constellation/iv (auto)
 - Higgs | https://github.com/higgsjs/Higgs (auto)
 - Flathead | https://github.com/ndreynolds/flathead (auto)
+- Jinter (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine
   note: German for rhinoceros, Oracle's successor to Mozilla's Rhino shipped in JDK 8, was deprecated in JDK 11 and was removed in JDK 15.
 
 ## Inbox
-- Jinter (suggested: heisenbug)
-- QuickJS-WASI (suggested: race)
 - Sable (suggested: heisenbug)
-- QJSEngine | https://doc.qt.io/qt-6/qjsengine.html (suggested: race)
 - perry | https://github.com/PerryTS/perry (suggested: heisenbug)
 - mtjs | https://github.com/akakist/mtjs (suggested: heisenbug)
 - PerryTS | https://perryts.com/ (suggested: heisenbug)

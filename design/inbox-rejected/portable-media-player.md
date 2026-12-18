@@ -25,3 +25,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RioKarmaPort (suggested: race) — RioKarmaPort is a Rockbox port label for the Rio Karma model
 - S1mp3.org (suggested: heisenbug) — S1mp3.org is a website/project, not a player line
 - Towada Audio (suggested: heisenbug) — Towada Audio is a manufacturer, not a product line
+
+## 2026-12-18
+
+- Play-Yan (suggested: heisenbug) — Game Boy cartridge accessory; accessories and console add-ons are out.
+- Pocket Disc (suggested: heisenbug) — Pocket Disc was a flexi-disc record format, not a player.

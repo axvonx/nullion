@@ -1,0 +1,215 @@
+{
+ "BLAKE2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "BLAKE2 is cryptographic, explicitly out of scope."
+  }
+ ],
+ "Chaskey": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Chaskey is a MAC, keyed, out of scope."
+  }
+ ],
+ "Edon-R": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Edon-R is a cryptographic hash (SHA-3 candidate), out of scope."
+  }
+ ],
+ "MD5": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "MD5 is a cryptographic hash, out of scope."
+  }
+ ],
+ "RIPEMD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "RIPEMD is a cryptographic hash family, out of scope."
+  }
+ ],
+ "SHA-1": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "SHA-1 is a cryptographic hash, out of scope."
+  }
+ ],
+ "SHA-256": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "SHA-256 is cryptographic (SHA-2), out of scope."
+  }
+ ],
+ "SHA-3": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "SHA-3 is cryptographic, out of scope."
+  }
+ ],
+ "T1HA0 (32-bit big-endian)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "T1HA0 (32-bit little-endian)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "T1HA0 (AES AVX1)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "T1HA0 (AES AVX2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "T1HA0 (AES no AVX)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "T1HA1 (64-bit big-endian)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "T1HA1 (64-bit little-endian)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "T1HA2 (atonce 128-bit)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "T1HA2 (stream 128-bit)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "T1HA2 (stream)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/2",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "VHASH-32": [
+  {
+   "first_why": "VHASH is a universal-hash MAC component; listed in SMHasher, but keyed, so borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Keyed universal hash inside the VMAC MAC; keyed MAC components are out."
+  }
+ ],
+ "VHASH-64": [
+  {
+   "first_why": "VHASH-64 variant of keyed VMAC hash; borderline under keyed-MAC exclusion.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "64-bit variant of the keyed VMAC universal hash; keyed MACs are out."
+  }
+ ],
+ "VMAC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "VMAC is a MAC, out of scope."
+  }
+ ],
+ "mirhashstrict32low": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "mir-hash variant in SMHasher, a non-cryptographic hash; though obscure, it is real."
+  }
+ ],
+ "pair multiply-shift": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Pair multiply-shift is a named universal hash family, non-cryptographic, listed in SMHasher."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "Mobile Module Connector": [
+  {
+   "first_why": "Intel MMC is a module connector; unclear whether it counts as a CPU socket.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Board-to-board module connector, like the cartridge slots the scope excludes."
+  }
+ ],
+ "Slot B": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Edge-connector slot, like Slot 1, Slot A and Slot 2, which the scope excludes."
+  }
+ ],
+ "mP6": [
+  {
+   "first_why": "Listed on the Wikipedia socket page, but I can't confirm it's a named socket.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Rise mP6 is a CPU model that used Socket 7."
+  }
+ ]
+}

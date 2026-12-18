@@ -40,3 +40,27 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Larry Tesler (suggested: race) — Larry Tesler not known to have identified as LGBTQ+.
+
+## 2026-12-18
+
+- Tom Boellstorff (suggested: race) — Anthropologist of virtual worlds; not notable in computing itself.
+- Christa Muth (suggested: heisenbug) — Swiss business and systems theorist; not computing.
+- Claude Schwob (suggested: heisenbug) — Nuclear chemist; not notable in computing.
+- Dania Gutiérrez (suggested: heisenbug) — Mexican bioengineer; not notable in computing.
+- Elke Mackenzie (suggested: heisenbug) — Botanist; not computing.
+- Adrienne J. Smith (suggested: heisenbug) — Psychologist; not computing.
+- André K. Isaacs (suggested: heisenbug) — Jamaican chemist; not computing.
+- Annemarie Grewel (suggested: heisenbug) — Dutch educator, writer and politician; not computing.
+- Arlene Halko (suggested: heisenbug) — Physicist; not notable in computing.
+- Clara Willdenow (suggested: heisenbug) — Gynaecologist; not computing.
+- Estelle Asmodelle (suggested: heisenbug) — Astronomer, dancer and actress; not computing.
+- J. C. C. McKinsey (suggested: race) — Logician and game theorist; not notable in computing.
+- Marina Logares (suggested: heisenbug) — Mathematician and taekwondo athlete; not computing.
+- Michael Francis Fay (suggested: heisenbug) — Botanist and geneticist; not computing.
+- Nua Fuentes (suggested: heisenbug) — Ecuadorian writer and activist; not computing.
+- Olive Webb (suggested: heisenbug) — Psychologist; not computing.
+- Robert M. Anderson (suggested: heisenbug) — Mathematical economist; not notable in computing.
+- Robyn Leigh Tanguay (suggested: heisenbug) — Biochemist and toxicologist; not computing.
+- Robyn McCutcheon (suggested: heisenbug) — Astronomer and diplomat; not notable in computing.
+- Rochelle Diamond (suggested: heisenbug) — Biologist; not computing.
+- Andrew Hodges (suggested: race) — Mathematician and Turing biographer; not himself notable in computing.

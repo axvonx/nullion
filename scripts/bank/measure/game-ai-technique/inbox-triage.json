@@ -1,0 +1,373 @@
+{
+ "3D Flight Navigation Using Sparse Voxel Octrees": [
+  {
+   "first_why": "Chapter title; underlying technique is sparse voxel octree navigation.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Chapter title, not a name a player would type."
+  }
+ ],
+ "Action selection": [
+  {
+   "first_why": "Generic concept of picking actions; may not be a named technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Generic AI problem, not a named technique."
+  }
+ ],
+ "Artificial neural network": [
+  {
+   "first_why": "General ML model; scope lists neuroevolution, not neural networks alone.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "General ML model; not a game-AI technique on its own."
+  }
+ ],
+ "Artificial stupidity": [
+  {
+   "first_why": "Design concept of deliberate AI errors, not clearly a technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Design concept of deliberate errors, not a technique."
+  }
+ ],
+ "Automated planning": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Broad field or family, not a single named technique."
+  }
+ ],
+ "Constraint satisfaction": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "General CS method, not named as a game-AI technique."
+  }
+ ],
+ "Cover system": [
+  {
+   "first_why": "Game mechanic with NPC cover AI; unclear if it counts as a technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Gameplay mechanic, not an agent decision technique."
+  }
+ ],
+ "Crytek's Target Tracks Perception System": [
+  {
+   "first_why": "Chapter title naming a specific engine's perception system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Named CryEngine perception system feature (Target Tracks)."
+  }
+ ],
+ "Deep learning": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Broad ML family, not a specific game-AI technique."
+  }
+ ],
+ "Dialogue tree": [
+  {
+   "first_why": "Dialogue structure, not NPC decision-making; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Dialogue structure, not an NPC decision or planning technique."
+  }
+ ],
+ "Evolutionary algorithm": [
+  {
+   "first_why": "Family of methods; neuroevolution is the listed specific form.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Family of general optimisation methods."
+  }
+ ],
+ "Flow fields / continuum crowds": [
+  {
+   "first_why": "Combines flow fields with continuum crowds, a related but distinct technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "flow field",
+   "outcome": "left: alias of 'flow field', which is no tiered answer",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Flow field variant combined with continuum crowds."
+  }
+ ],
+ "Formations": [
+  {
+   "first_why": "Generic term; unit formation movement is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Generic word; not a named technique alone."
+  }
+ ],
+ "General video game playing": [
+  {
+   "first_why": "Research field and competition rather than a technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Research field and competition, not a technique."
+  }
+ ],
+ "Interest Search": [
+  {
+   "first_why": "Gameaipro chapter title; unclear whether it names a technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Rollason's named minimax-variant search technique (Game AI Pro)."
+  }
+ ],
+ "Kynapse": [
+  {
+   "first_why": "AI middleware product; scope allows only named features, not products.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Named AI pathfinding middleware, comparable to Recast/Detour in scope."
+  }
+ ],
+ "Modular Tactical Influence Maps": [
+  {
+   "of": "influence map",
+   "outcome": "left: alias of 'influence map', which is no tiered answer",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Chapter on modular influence maps; a variant of influence maps."
+  }
+ ],
+ "Neural Replicator Dynamics": [
+  {
+   "first_why": "Game-theoretic learning algorithm; unclear game-AI naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Named game-theoretic multiagent learning algorithm (DeepMind, OpenSpiel)."
+  }
+ ],
+ "Neuro-symbolic AI": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Broad family of approaches, not one named technique."
+  }
+ ],
+ "PID controller": [
+  {
+   "outcome": "left: the precision guard flagged it (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.)",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "PID controller is named in game-AI literature for vehicle control."
+  }
+ ],
+ "POMDP (partially observable Markov decision process)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:28 UTC",
+   "why": ""
+  }
+ ],
+ "Path caching and sharing": [
+  {
+   "first_why": "Pathfinding optimisation; generic, not clearly a named technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Description of an optimisation, not a named technique."
+  }
+ ],
+ "Petri Nets and AI Arbitration": [
+  {
+   "first_why": "Chapter title; Petri nets for AI arbitration is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Chapter title; Petri nets are a general formalism."
+  }
+ ],
+ "Physics-based character control": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Animation and physics control, not NPC decision-making."
+  }
+ ],
+ "Player-experience modeling": [
+  {
+   "first_why": "Player modelling research area; borderline technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Named game-AI player-modelling technique from the Yannakakis and Togelius literature."
+  }
+ ],
+ "Possibility Maps for Opportunistic AI and Believable Worlds": [
+  {
+   "first_why": "Named chapter concept; unclear whether a standalone technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Full chapter title, not a typeable technique name."
+  }
+ ],
+ "Smart Zones": [
+  {
+   "first_why": "Smart zones is a named idea but obscure; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Named ambient NPC behaviour technique from Game AI Pro."
+  }
+ ],
+ "Soar": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "Soar is a named cognitive architecture used for game agents."
+  }
+ ],
+ "Stochastic Grammars": [
+  {
+   "first_why": "General grammar method; game-AI use is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "General formal-grammar method, not a game-AI technique."
+  }
+ ],
+ "World models": [
+  {
+   "first_why": "General learning concept; not clearly a named game-AI technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "General ML concept, not a named game-AI technique."
+  }
+ ],
+ "expert system": [
+  {
+   "first_why": "General AI paradigm; only Rete-style rule systems are named in scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "General AI paradigm; scope names Rete-style rule systems, not expert systems broadly."
+  }
+ ],
+ "genetic programming": [
+  {
+   "first_why": "General evolutionary method; not clearly named as a game-AI technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "General evolutionary method; neuroevolution is the listed game-AI form."
+  }
+ ],
+ "inverse reinforcement learning": [
+  {
+   "first_why": "General ML method; unclear whether game-AI sources name it as a game technique.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/8; flagged (stayed in the Inbox): PID controller (A general control-theory method; the source lists a chapter on using it for racing vehicle control, but it is not named as its own game AI technique, and the alias is a chapter title, not a name.); Kynapse (Kynapse is a commercial game AI middleware product (Kynogon/Autodesk), not a technique; the scope excludes tools as products, and only named features count.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:28 UTC",
+   "why": "General ML method, not named as a game-AI technique."
+  }
+ ]
+}

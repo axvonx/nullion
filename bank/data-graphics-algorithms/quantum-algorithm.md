@@ -11,12 +11,13 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - quantum Fourier transform | QFT (auto)
 - Hamiltonian simulation (auto)
+- Quantum annealing (auto)
 
 ## Memory leak
 - Boson Sampling (auto)
 - Hadamard test (auto)
 - Hidden subgroup problem | Hidden subgroup (auto)
-- Quantum walk (auto)
+- Quantum walk | quantum random walk (auto)
 - Solovay–Kitaev algorithm | Solovay–Kitaev (auto)
 - Quantum Convolutional Neural Network | quantum convolutional | QCNN (auto)
 - Adiabatic quantum optimization (auto)
@@ -36,6 +37,9 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Linear Combination of Unitaries (LCU) | LCU Linear Combination of Unitaries (auto)
 - Quantum Imaginary-Time Evolution | QITE Q. Imaginary-Time Evolution (auto)
 - Quantum Semi-Definite Programming | QSDP Q. Semi-Definite Programming (auto)
+- Algorithmic cooling (auto)
+- Abelian hidden subgroup problem (auto)
+- Adiabatic Algorithms (auto)
 
 ## Heisenbug
 - Ambainis element distinctness algorithm (auto)
@@ -106,21 +110,8 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
   note: Dorit Aharonov, Zeph Landau and Vaughan Jones himself (2006) approximate the Jones polynomial at roots of unity, a knot problem that at suitable roots is BQP-complete.
 
 ## Inbox
-- Algorithmic cooling (suggested: race)
 - Qubitization / Quantum Signal Processing (suggested: heisenbug)
-- Random Circuit Sampling (suggested: leak)
 - Abelian Hidden Subgroup (suggested: race)
-- Abelian hidden subgroup problem (suggested: race)
-- Adiabatic Algorithms (suggested: race)
-- Class Group (suggested: race)
 - Gaussian Boson Sampling | GBS Gaussian Boson Sampling (suggested: race)
-- Hidden Nonlinear Structures (suggested: heisenbug)
-- Lattice Problems by Filtering (suggested: heisenbug)
 - Quantum Adiabatic Algorithm | QA Q. Adiabatic (suggested: leak)
-- exponential sum (suggested: heisenbug)
-- graph collision (suggested: race)
-- graph sparsification (suggested: heisenbug)
-- Principal ideal problem | principal ideal (suggested: race)
-- Counterfactual quantum computation (suggested: race)
 - Feynman's algorithm (suggested: race)
-- Quantum annealing (suggested: npe)

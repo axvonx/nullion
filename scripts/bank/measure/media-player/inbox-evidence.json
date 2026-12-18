@@ -43,14 +43,6 @@
    "when": "2026-12-06"
   }
  ],
- "AntennaPod": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AntennaPod",
-   "text": "Podcast app for Android",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "ArcSoft TotalMedia Theatre": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
@@ -129,34 +121,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
    "text": "DVBViewer",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "DVD Player": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software",
-   "text": "DVD Player",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_audio_player_software",
-   "text": "DVD Player",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 941",
-   "text": "DVD Player (Windows)",
-   "under": "Wikipedia Category:Media players (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 1309",
-   "text": "DVD Player (Windows)",
-   "under": "Wikipedia Category:Windows media players (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -259,14 +223,6 @@
    "under": "Wikipedia Category:Windows media players (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Juice Box": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Media_players",
-   "text": "Juice Box",
-   "via": "authority-finds.py (media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "MX Player": [
@@ -378,14 +334,6 @@
    "when": "2026-12-06"
   }
  ],
- "Music": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Music_%28Xperia%29",
-   "text": "Audio player software by Sony",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Music MiniPlayer": [
   {
    "source": "https://en.wikipedia.org/wiki/Music_MiniPlayer",
@@ -436,22 +384,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/ProgDVB",
    "text": "ProgDVB",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "QLab": [
-  {
-   "source": "https://en.wikipedia.org/wiki/QLab",
-   "text": "Multimedia software for live performances",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "QuickTime Alternative": [
-  {
-   "source": "https://en.wikipedia.org/wiki/QuickTime_Alternative",
-   "text": "QuickTime Alternative",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -510,14 +442,6 @@
    "text": "TotalMedia Theatre",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Video Disk Recorder": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Video_Disk_Recorder",
-   "text": "Open-source application for Linux",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Wax": [
@@ -656,14 +580,6 @@
    "under": "Wikipedia Category:Linux media players (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "xwax": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Xwax",
-   "text": "Open source vinyl emulation software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ]
 }

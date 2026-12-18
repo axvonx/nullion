@@ -82,7 +82,3 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 ## Bit Flip
 - eql
   note: Linux's 1995 serial IP EQualizer bonded several dial-up SLIP/PPP modem lines into one load-balanced link, if the ISP's terminal server, such as a Livingston PortMaster, played along.
-
-## Inbox
-- ip6gre / ip6gretap | IP6GRE/IP6GRETAP Type Support (suggested: race)
-- macvlan / macvtap | MACVLAN and MACVTAP Support (suggested: leak)

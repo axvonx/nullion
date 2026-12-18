@@ -1,0 +1,284 @@
+{
+ "Atlast": [
+  {
+   "first_why": "Atlast is Forth-like interpreter; likely not a compiler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Autodesk's threaded Forth-like system; it compiles definitions to threaded code."
+  }
+ ],
+ "BASIC-PLUS": [
+  {
+   "first_why": "BASIC-PLUS is mostly interpreted language; listed, borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Compiled BASIC to intermediate code before running; on Wikipedia's list of compilers."
+  }
+ ],
+ "Cranelift": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Cranelift is a compiler backend library, infrastructure."
+  }
+ ],
+ "Digital Mars": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Digital Mars is a real compiler suite (D, C, C++); named project."
+  }
+ ],
+ "Elements": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "RemObjects Elements is a real multi-language compiler toolchain."
+  }
+ ],
+ "GNU Guile": [
+  {
+   "first_why": "Guile is Scheme implementation with bytecode compiler; listed but mostly interpreter/VM.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Guile compiles Scheme to bytecode; on the compiler lists."
+  }
+ ],
+ "GNU Smalltalk": [
+  {
+   "first_why": "GNU Smalltalk is VM implementation with bytecode compiler; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Compiles Smalltalk to bytecode, with a JIT; on the compiler lists."
+  }
+ ],
+ "Gambas": [
+  {
+   "first_why": "Gambas is BASIC IDE/interpreter; listed but borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Its gbc compiler turns Gambas BASIC into bytecode; on the compiler lists."
+  }
+ ],
+ "Gauche": [
+  {
+   "first_why": "Gauche is Scheme interpreter/VM with bytecode compiler; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Gauche compiles Scheme to VM instructions; on the compiler list."
+  }
+ ],
+ "Gforth": [
+  {
+   "first_why": "Gforth is Forth system with native-ish compiler; borderline interpreter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "GNU Forth system that compiles to threaded code; on Wikipedia's list of compilers."
+  }
+ ],
+ "Harmony Compiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Harmony Compiler is a historical music compiler by Peter Samson."
+  }
+ ],
+ "Icarus Verilog": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Icarus Verilog compiles Verilog to simulation/netlist targets."
+  }
+ ],
+ "Impulse C": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Impulse C is a C-to-hardware (FPGA) compiler."
+  }
+ ],
+ "LuaJIT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "LuaJIT is a JIT runtime; JIT tiers out of scope."
+  }
+ ],
+ "Oracle C compiler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Oracle Solaris Studio C compiler, real native compiler (formerly Sun Studio)."
+  }
+ ],
+ "Oracle Fortran": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Oracle Fortran compiler (Solaris Studio f95), real native compiler."
+  }
+ ],
+ "PACT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "PACT is a historical series of IBM compilers."
+  }
+ ],
+ "Psyco": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Psyco is a JIT specializing extension for Python, a JIT tier not a compiler."
+  }
+ ],
+ "ROSE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "ROSE is a source-to-source compiler framework from LLNL."
+  }
+ ],
+ "Ragel": [
+  {
+   "first_why": "Ragel compiles state machines to code; akin to parser generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "State-machine and lexer generator, which the scope rules out with parser generators."
+  }
+ ],
+ "Regulus Grammar Compiler": [
+  {
+   "first_why": "Regulus Grammar Compiler compiles grammars; like compiler-compiler, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Compiles speech grammars, not programming-language source code."
+  }
+ ],
+ "Retro Forth": [
+  {
+   "first_why": "Forth system; compiles words to threaded code, but compiler status debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Retro Forth compiles words to Nga VM bytecode; it is a real Forth compiler system."
+  }
+ ],
+ "Scheme 48": [
+  {
+   "first_why": "Scheme 48 is Scheme VM with bytecode compiler; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Compiles Scheme to VM bytecode; on the compiler lists."
+  }
+ ],
+ "Triton": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Triton is a language and compiler for GPU kernels."
+  }
+ ],
+ "esbuild": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "esbuild is a bundler/minifier, not primarily a compiler."
+  }
+ ],
+ "noForth": [
+  {
+   "first_why": "noForth is a Forth system for microcontrollers; compiler status debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Forth for MSP430 microcontrollers that compiles words to native threaded code."
+  }
+ ],
+ "pForth": [
+  {
+   "first_why": "Portable Forth; Forth implementation, compiler status debatable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Retro Forth (Retro is a Forth system, mostly an interpreter/VM. No source line names it, and I am unsure it counts as a compiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Forth implementation that compiles words to threaded code; on Wikipedia's list of compilers."
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "Chipkill": [
+  {
+   "first_why": "IBM memory ECC technology (symbol-based correction); product or scheme name, scope unclear.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Named symbol-based memory ECC scheme; experts say 'chipkill ECC' generically."
+  }
+ ],
+ "Memory ProteXion": [
+  {
+   "first_why": "IBM memory protection feature; vendor product name, not clearly a code.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "IBM product feature name (redundant bit steering), not a code."
+  }
+ ],
+ "Modulo-N code": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Modulo-N code is a distributed source compression scheme, not error detection."
+  }
+ ],
+ "RAIM": [
+  {
+   "first_why": "RAID-like memory redundancy architecture; a scheme, but not clearly a named code.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Memory subsystem redundancy architecture, like a RAID product scheme, not a code."
+  }
+ ],
+ "SFV (Simple File Verification)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:54 UTC",
+   "why": ""
+  }
+ ],
+ "Snake-in-the-box code": [
+  {
+   "first_why": "Snake-in-the-box codes detect single errors, but it is chiefly a graph problem.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Snake-in-the-box codes (Kautz) are named single-error-detecting codes."
+  }
+ ],
+ "Summation check": [
+  {
+   "first_why": "Generic checksum-by-summation description; may be a generic term rather than a named scheme.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Generic description of summing for a checksum, no distinct named scheme."
+  }
+ ],
+ "Triple modular redundancy": [
+  {
+   "first_why": "Fault-tolerance redundancy akin to a repetition code; hardware technique, borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Chipkill (Chipkill is IBM's name for an ECC memory technique/implementation (a SDDC scheme built on symbol-based codes), not a named code itself; it's a product/technology name for a memory protection feature. Listed on Wikipedia category, but it is a system feature rather than a code. Tier 'Memory leak' (systems/domain people) would fit if kept.); Snake-in-the-box code (Snake-in-the-box is a graph theory/coding concept (longest induced path in a hypercube), related to Gray-code-like error-detecting codes in its article, but it is a combinatorial problem and not a named error-detecting scheme used as such; the article resolves to Gray code, which is out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:54 UTC",
+   "why": "Hardware fault-tolerance technique with voting, not a data error code."
+  }
+ ]
+}

@@ -711,3 +711,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/tech-conference.md: 1.
 - Left for you in the Inbox: 25 (22 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:47 UTC (Sonnet; its 10 unsure to Opus, which answered 9; precision check 9/10; flagged (stayed in the Inbox): X (Bare 'X' is the short form of the Xbox show 'X (Xbox show)'; too short (under 3 characters) and generic as an answer. The entry would need the descriptive name such as 'XO' or 'Xbox Showcase' form.))
+
+- Accepted into their suggested tiers as (auto), no source names them (17): IT Leader Forum, Open Angel Forum, Arse Elektronika, BETT, CNBloggerCon, CyberArts International, Eurographics, European Dialogue on Internet Governance, GikII, Global Standards Symposium, International Broadcasting Convention, Macworld Australia, Pirate Security Conference, RightsCon, Russian Internet Forum, SiliCon, Trinoc*coN.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/tech-conference.md: 2.
+- Left for you in the Inbox: 6 (3 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

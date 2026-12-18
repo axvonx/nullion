@@ -1,0 +1,178 @@
+{
+ "MacBook (12-inch)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:51 UTC",
+   "why": ""
+  }
+ ],
+ "MacBook (13-inch)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:51 UTC",
+   "why": ""
+  }
+ ],
+ "MacBook Pro (15-inch, Aluminum)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:51 UTC",
+   "why": ""
+  }
+ ],
+ "MacBook Pro (15-inch, Unibody)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:51 UTC",
+   "why": ""
+  }
+ ],
+ "MacBook Pro (17-inch, Aluminum)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:51 UTC",
+   "why": ""
+  }
+ ],
+ "Macintosh Centris/Quadra 610": [
+  {
+   "first_why": "Combined Centris/Quadra 610 name; one machine sold under two series names, alias target unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Macintosh Quadra 610",
+   "outcome": "aliased to Macintosh Quadra 610",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Centris 610 was renamed Quadra 610; combined listing name for one machine"
+  }
+ ],
+ "Macintosh Centris/Quadra 650": [
+  {
+   "first_why": "Combined Centris/Quadra 650 name; one machine under two series names, alias target unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Macintosh Quadra 650",
+   "outcome": "aliased to Macintosh Quadra 650",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Centris 650 was renamed Quadra 650; combined listing name for one machine"
+  }
+ ],
+ "Macintosh NC": [
+  {
+   "outcome": "left: the precision guard flagged it (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Macintosh NC was a real Apple model (Mac NC, 1990s Network Computer prototype? shipped as Mac NC 1997 Japan)"
+  }
+ ],
+ "Power Mac G4 Graphite": [
+  {
+   "of": "Power Mac G4",
+   "outcome": "aliased to Power Macintosh G4",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Graphite is a nickname for early Power Mac G4 revision"
+  }
+ ],
+ "Power Mac G4 Quicksilver": [
+  {
+   "of": "Power Mac G4",
+   "outcome": "aliased to Power Macintosh G4",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Quicksilver is a nickname for a Power Mac G4 revision"
+  }
+ ],
+ "PowerBook 1400c/cs": [
+  {
+   "first_why": "Combined name for PowerBook 1400c and 1400cs; variants of PowerBook 1400",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "PowerBook 1400",
+   "outcome": "aliased to PowerBook 1400",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Combined name for the 1400c and 1400cs variants of PowerBook 1400"
+  }
+ ],
+ "PowerBook 550": [
+  {
+   "outcome": "left: the precision guard flagged it (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "PowerBook 550c-era; PowerBook 500 series model, real named model"
+  }
+ ],
+ "Xserve G4 Cluster Node": [
+  {
+   "first_why": "Real Xserve configuration; variant of Xserve or separate model, owner to rule",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Xserve G4",
+   "outcome": "aliased to Xserve G4",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Real Apple cluster-node variant of Xserve G4, not a separate model line"
+  }
+ ],
+ "Xserve G5 Cluster Node": [
+  {
+   "first_why": "Real Xserve configuration; variant of Xserve or separate model, owner to rule",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Xserve G5",
+   "outcome": "aliased to Xserve G5",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Real Apple cluster-node variant of Xserve G5, not a separate model line"
+  }
+ ],
+ "iBook G3 Snow 14-inch": [
+  {
+   "of": "iBook G3",
+   "outcome": "aliased to iBook G3",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Snow 14-inch is a variant of iBook G3"
+  }
+ ],
+ "iMac (Aluminum)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:51 UTC",
+   "why": ""
+  }
+ ],
+ "iMac G3 (Slot Loading)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/2; flagged (stayed in the Inbox): Macintosh NC (Mac NC was a Mac-based Network Computer prototype, not a shipped Macintosh model; the scope allows only models Apple sold. It is listed on List of Mac models, but as an unreleased prototype. Out as a machine that never shipped.); PowerBook 550 (PowerBook 550 is not a real Apple model. The PowerBook 500 series had the 520, 520c, 540 and 540c. A '550' appears in no Apple documentation I know, so I cannot confirm it exists, despite the evidence line that claims the list entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:51 UTC",
+   "why": ""
+  }
+ ]
+}

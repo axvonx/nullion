@@ -1,0 +1,522 @@
+{
+ "14-segment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "14-segment display is a named character display technology."
+  }
+ ],
+ "16-segment": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "16-segment display is a named character display technology."
+  }
+ ],
+ "7JP4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "7JP4 is a specific CRT type; real named tube."
+  }
+ ],
+ "9-segment": [
+  {
+   "first_why": "9-segment display is real but obscure; may be variant of segment displays.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Named segmented character display type, distinct from seven-segment"
+  }
+ ],
+ "Active shutter 3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Active shutter 3D is a named display technology."
+  }
+ ],
+ "Alternate Lighting of Surfaces": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "ALiS is a real plasma display driving technology."
+  }
+ ],
+ "Aperture grille": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Aperture grille is a named CRT mask technology."
+  }
+ ],
+ "Bistable LCD": [
+  {
+   "first_why": "Bistable LCD is a real type (cholesteric/ZBD), but may duplicate Ch-LCD.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Real class of LCDs (cholesteric, ZBD, ferroelectric); broader than Ch-LCD alone"
+  }
+ ],
+ "Calligraphic projection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Calligraphic projection is a vector CRT display method."
+  }
+ ],
+ "Cathodoluminescence": [
+  {
+   "first_why": "Physical phenomenon underlying CRT, not itself a display technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Physical phenomenon underlying CRTs, not a display technology"
+  }
+ ],
+ "Computer-generated holography": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Holographic display technique listed on Wikipedia display technology pages."
+  }
+ ],
+ "Diamond Vision": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Diamond Vision is Mitsubishi's named LED video wall technology."
+  }
+ ],
+ "Digital planar holography": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Digital planar holography is a named display technology."
+  }
+ ],
+ "Displair": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Displair is a named interactive water-mist display technology."
+  }
+ ],
+ "Electroluminescence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Electroluminescence underlies ELD panels; listed as display technology."
+  }
+ ],
+ "Electronic paper (e-paper)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:40 UTC",
+   "why": ""
+  }
+ ],
+ "FD Trinitron": [
+  {
+   "of": "CRT",
+   "outcome": "aliased to cathode ray tube",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "FD Trinitron is a CRT variant."
+  }
+ ],
+ "Field-induced polymer electroluminescent": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "FIPEL is a named electroluminescent technology."
+  }
+ ],
+ "Field-sequential color": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Field-sequential color is a named display colour technique used in DLP/LCoS."
+  }
+ ],
+ "HR3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "HR3D is a named 3D display technology."
+  }
+ ],
+ "Hologram": [
+  {
+   "first_why": "Hologram is a medium/image; holographic display plausible but borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Holographic display is an image-making display technology; Wikipedia's display technology template lists it"
+  }
+ ],
+ "IZ3D": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "IZ3D is a named 3D display technology."
+  }
+ ],
+ "Iconorama": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Iconorama is a named rear-projection display technology."
+  }
+ ],
+ "InTru3D": [
+  {
+   "first_why": "InTru3D is Intel's branded stereoscopic 3D system; product-brand borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Intel brand for 3D animated film production, not a display technology"
+  }
+ ],
+ "Infitec": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Infitec is a named 3D colour-filter projection technology."
+  }
+ ],
+ "LCD rear-projection": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "LCD rear-projection is a named projection display technology."
+  }
+ ],
+ "LED film": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "LED film is a named transparent LED display technology."
+  }
+ ],
+ "LED wallpaper": [
+  {
+   "first_why": "LED wallpaper is real concept but possibly a product, not technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Decorative lighting wallpaper product, not an image-making display"
+  }
+ ],
+ "Light valve": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Light valve is a real projection display technology (e.g. Eidophor, GLV)."
+  }
+ ],
+ "Liquid Fidelity": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Liquid Fidelity is a named microdisplay technology."
+  }
+ ],
+ "Low-temperature polycrystalline silicon": [
+  {
+   "first_why": "LTPS is a TFT backplane transistor type; borderline in scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "LTPS TFT backplane panel technology, commonly named in display specs"
+  }
+ ],
+ "Mechanical television": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Mechanical television is a historical display technology."
+  }
+ ],
+ "Multi-primary color display": [
+  {
+   "first_why": "Multi-primary display is a colour gamut approach; borderline against colour features exclusion.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Named panel technology with extra subpixel primaries (e.g. Quattron)"
+  }
+ ],
+ "NXTPAPER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "NXTPAPER is TCL's paper-like display technology, a named family like E Ink."
+  }
+ ],
+ "Nipkow disk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Mechanical scanning disk used in mechanical television; a real historical display/scanning technology."
+  }
+ ],
+ "Parallax barrier": [
+  {
+   "first_why": "3D autostereoscopic display technique; arguably a display technology, scope silent on 3D",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Autostereoscopic display technology, e.g. Nintendo 3DS screen"
+  }
+ ],
+ "PenTile": [
+  {
+   "first_why": "PenTile is a subpixel layout, not a display technology per se.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Named subpixel panel technology commonly cited for OLED screens"
+  }
+ ],
+ "Perovskite light-emitting diode": [
+  {
+   "first_why": "Emissive LED tech, but postulated and lighting-oriented; PeLED displays exist",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Emissive LED technology researched for display panels"
+  }
+ ],
+ "Polarized 3D system": [
+  {
+   "first_why": "3D viewing method using polarized light; not clearly a display panel technology",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "3D projection and display technology using polarized images"
+  }
+ ],
+ "Quattron": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Sharp Quattron is a named LCD display technology (RGBY subpixels)"
+  }
+ ],
+ "RealD 3D": [
+  {
+   "first_why": "3D projection system; projection sub-kind but a 3D glasses system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Named stereoscopic projection technology, projection sub-kind"
+  }
+ ],
+ "Scophony": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Scophony was a real mechanical-scanning television display system"
+  }
+ ],
+ "SmartSlab": [
+  {
+   "first_why": "SmartSlab LED display technology, obscure; unclear whether product or technology",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Named LED display panel technology family"
+  }
+ ],
+ "Spatial light modulator": [
+  {
+   "first_why": "SLM is a component underlying LCoS/DLP, not clearly a display technology itself.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Image-forming element of projectors (LCoS, DLP); in Category:Display technology"
+  }
+ ],
+ "Stereoscopic": [
+  {
+   "first_why": "Stereoscopic is a 3D technique, not a panel technology; borderline.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Stereoscopic 3D display technology; Wikipedia's display technology template lists it"
+  }
+ ],
+ "Super Fine TFT": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Super Fine TFT is a real Sharp/NEC LCD technology in display category"
+  }
+ ],
+ "Tactile electronic display": [
+  {
+   "outcome": "left: the precision guard flagged it (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Tactile electronic displays are a real display technology category."
+  }
+ ],
+ "Telechrome": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Telechrome was a real color CRT display system, in vacuum tube displays category"
+  }
+ ],
+ "Time-multiplexed optical shutter": [
+  {
+   "first_why": "Shutter-glasses method for 3D; borderline whether a display technology.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "TMOS, a named Uni-Pixel display technology, not shutter glasses"
+  }
+ ],
+ "Triniscope": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Triniscope was a real three-tube color CRT display, in vacuum tube category"
+  }
+ ],
+ "Vane display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Vane display is a real electromechanical display type."
+  }
+ ],
+ "Vector display": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Vector display is a real CRT-based display technology"
+  }
+ ]
+}

@@ -7,14 +7,6 @@
    "when": "2026-12-06"
   }
  ],
- "AMPLE": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Amaranth": [
   {
    "source": "https://hdl.github.io/awesome/items",
@@ -29,14 +21,6 @@
    "text": "AnvilHDL",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "BSDL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Boundary_scan_description_language",
-   "text": "Boundary scan description language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Bluespec": [
@@ -142,14 +126,6 @@
    "when": "2026-12-06"
   }
  ],
- "Hierarchical Asynchronous Circuit Kompiler Toolkit": [
-  {
-   "source": "https://hdl.github.io/awesome/items",
-   "text": "Hierarchical Asynchronous Circuit Kompiler Toolkit",
-   "via": "authority-finds.py (hardware-description-language.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Impulse C": [
   {
    "source": "https://en.wikipedia.org/wiki/Hardware_description_language",
@@ -210,14 +186,6 @@
    "text": "PipelineC",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PyCoRAM": [
-  {
-   "source": "https://github.com/fukatani/awesome-hdl",
-   "text": "PyCoRAM",
-   "via": "authority-finds.py (hardware-description-language.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "PyHDI": [
@@ -370,14 +338,6 @@
    "text": "autopiper",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "http://darkroom-lang.org": [
-  {
-   "source": "https://github.com/emanueledelsozzo/awesome-fpga-programming",
-   "text": "http://darkroom-lang.org",
-   "via": "authority-finds.py (hardware-description-language.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

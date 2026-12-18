@@ -1,0 +1,215 @@
+{
+ "ART (Automated Reasoning Tool)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "Caïssa": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Caïssa is a chess program (1970s-era), game player."
+  }
+ ],
+ "Chess Informant Expert": [
+  {
+   "first_why": "Chess Informant Expert is a database product; engine status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Chess Informant database product, not an AI engine."
+  }
+ ],
+ "Chessdroid": [
+  {
+   "first_why": "Chessdroid is an Android chess app; date likely 2010+, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Android chess app; release date relative to 2012 unknown."
+  }
+ ],
+ "Coupled pattern learner": [
+  {
+   "first_why": "Coupled pattern learner is a named algorithm tied to NELL; system status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Algorithm component inside NELL, not a standalone named system."
+  }
+ ],
+ "Cyber Chess": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Cyber Chess is a 1980s chess program."
+  }
+ ],
+ "Grandmaster Chess": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Grandmaster Chess is a 1980s chess program for home computers."
+  }
+ ],
+ "Knowledge-Based Software Assistant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Knowledge-Based Software Assistant was a DARPA/Rome Lab 1980s AI program."
+  }
+ ],
+ "MAD-SLIP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "MAD-SLIP is Weizenbaum's 1960s language in which ELIZA was written; named system."
+  }
+ ],
+ "MASON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "MASON is a Common Lisp-based theorem proving/rewriting system, pre-2012."
+  }
+ ],
+ "OBJ": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "OBJ is an algebraic specification language with theorem proving, 1970s-80s."
+  }
+ ],
+ "POP-2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "POP-2 is an AI programming language from Edinburgh (1960s), used for AI research."
+  }
+ ],
+ "PROPHET": [
+  {
+   "first_why": "PROPHET system is a NIH chemical/biological data system; AI status doubtful.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "1970s NIH/BBN PROPHET system; Wikipedia categorizes it under expert systems."
+  }
+ ],
+ "Ringo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Ringo was a 1994 MIT music recommender using social filtering."
+  }
+ ],
+ "Rules extraction system family": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Rules extraction system family is a category of methods, not one named system."
+  }
+ ],
+ "Silver Star Chess": [
+  {
+   "first_why": "Silver Star Chess is a 1980s chess program; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "2008 Wii chess game with computer opponent; pre-2012 chess player."
+  }
+ ],
+ "Strategy fortress": [
+  {
+   "first_why": "Strategy Fortress listing unclear; may be a game rather than an AI.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Unknown listing; cannot tell if it is a chess-playing program."
+  }
+ ],
+ "TBS MMOTBS": [
+  {
+   "first_why": "TBS MMOTBS is a turn-based strategy game, not clearly an AI program.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Genre abbreviation fragment, not a named AI program."
+  }
+ ],
+ "The Eureka": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "The Eureka (1845) was a Latin verse-generating machine; named, but pre-computer."
+  }
+ ],
+ "Theorem Proving System": [
+  {
+   "first_why": "Generic title redirecting to Peter Andrews' TPS; name is a descriptive phrase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Peter Andrews' TPS theorem prover, from the 1980s, under its actual name."
+  }
+ ],
+ "YAGO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "YAGO knowledge base, Max Planck, 2007; named knowledge system."
+  }
+ ]
+}

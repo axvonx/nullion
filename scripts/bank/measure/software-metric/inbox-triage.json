@@ -1,0 +1,41 @@
+{
+ "Complexity": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Proportional set size (PSS is an OS memory-accounting measure of a process (Linux smaps), not a software engineering metric of an artefact or process in the literature; it is a per-process measured value, outside the scope spec's metric sub-kinds.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:52 UTC",
+   "why": "Complexity is a family; ruling 2026-12-09 puts it out until redirect exists."
+  }
+ ],
+ "Maintainability": [
+  {
+   "first_why": "SonarQube rating name; generic word, unclear whether it names a specific measure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Proportional set size (PSS is an OS memory-accounting measure of a process (Linux smaps), not a software engineering metric of an artefact or process in the literature; it is a per-process measured value, outside the scope spec's metric sub-kinds.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:52 UTC",
+   "why": "Quality attribute or category, not a named measure; Maintainability Index/rating are the metrics."
+  }
+ ],
+ "Proportional set size": [
+  {
+   "outcome": "left: the precision guard flagged it (PSS is an OS memory-accounting measure of a process (Linux smaps), not a software engineering metric of an artefact or process in the literature; it is a per-process measured value, outside the scope spec's metric sub-kinds.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Proportional set size (PSS is an OS memory-accounting measure of a process (Linux smaps), not a software engineering metric of an artefact or process in the literature; it is a per-process measured value, outside the scope spec's metric sub-kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:52 UTC",
+   "why": "Proportional set size (PSS) is a named memory measure of process memory use."
+  }
+ ],
+ "WEAVE score": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Proportional set size (PSS is an OS memory-accounting measure of a process (Linux smaps), not a software engineering metric of an artefact or process in the literature; it is a per-process measured value, outside the scope spec's metric sub-kinds.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:52 UTC",
+   "why": "WEAVE score is a listed software metric on Wikipedia's Software metric page."
+  }
+ ]
+}

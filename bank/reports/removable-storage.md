@@ -255,3 +255,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): LS-120/LS-240 -> SuperDisk, White Book -> Video CD.
 - Rejected to design/inbox-rejected/removable-storage.md: 12.
 - Left for you in the Inbox: 16 (15 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:45 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 4/9; flagged (stayed in the Inbox): Holographic Versatile Card (A card-shaped holographic storage proposal (Optware), not a disc; a removable optical medium though. Was never really a disc format; but it is an optical removable medium. Borderline; leaning out as a card, not disc/cartridge disk.); Astron Card (Wikipedia describes it as a storage medium for software, but it is a card format (memory-card-like/Astron card for Sega-related?), not a disc or cartridge disk; uncertain and likely chip/card media, so out.); IVDR (Information Versatile Disk for Removable usage: a portable HDD cartridge standard. Removable cartridge disk per scope, so it fits.); XDCAM (A product series/recording system for professional video that uses Professional Disc (optical) among other media; names a product family, not a medium format. Professional Disc would be the member.); Music Screeners (Wikipedia title appears to be a redirect/misattributed listing; the description (magneto-optical audio medium 1992-2013) is MiniDisc, so this is an alias of MiniDisc, not a distinct name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Famicom Disk System disk, RL01/RL02, Shaped compact disc, Thor-CD.
+- Folded into an existing answer as an alias (1): LS-R -> SuperDisk.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/removable-storage.md: 5.
+- Left for you in the Inbox: 6 (5 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -35,6 +35,7 @@
  "superoptimization": "superoptimization compiler optimization",
  "partial evaluation": "partial evaluation program specialization",
  "Loop fission and fusion": "loop fission and loop fusion compiler optimization",
+ "Inline caching": "inline caching dynamic dispatch optimization",
  "argument promotion": "argument promotion LLVM compiler optimization",
  "bit-tracking dead code elimination": "bit-tracking dead code elimination LLVM",
  "call-site splitting": "call-site splitting compiler optimization LLVM",
@@ -114,5 +115,6 @@
  "MemCpyOpt": "LLVM MemCpyOpt memcpy optimization pass",
  "Enabling transformation": "enabling transformations compiler optimization",
  "Loop perforation": "loop perforation approximate computing compiler",
+ "Defunctionalization": "defunctionalization higher-order functions compiler transformation",
  "DFA jump threading": "DFA jump threading LLVM compiler"
 }

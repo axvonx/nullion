@@ -206,3 +206,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - October Compressed Odia ExtraLight 18.0d1e3 (suggested: heisenbug) — Single weight plus version string, not a family name.
 - Nudi (suggested: heisenbug) — Kannada software; not a named typeface
 - Uniwidth typeface (suggested: heisenbug) — Generic concept of uniform-width faces, not a named typeface
+
+## 2026-12-18
+
+- Humanist 521 | and clones like Humanist 521 (suggested: heisenbug) — Sentence fragment; Humanist 521 is a Gill Sans clone name, fragment line.

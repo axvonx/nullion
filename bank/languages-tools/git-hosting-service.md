@@ -50,6 +50,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - Visual Studio Team Services | VSTS | Visual Studio Online (auto)
 - java.net (auto)
 - Salsa | salsa.debian.org (auto)
+- Codehaus (auto)
 
 ## Race condition
 - Kallithea (auto)
@@ -73,6 +74,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - git.postgresql.org | http://git.postgresql.org/ (auto)
 - repositoryhosting.com (auto)
 - Hugging Face | huggingface.co (auto)
+- Disroot (auto)
 
 ## Heisenbug
 - Apache Allura | Allura (auto)
@@ -100,9 +102,5 @@ id: git-hosting-service · domain: languages-tools · status: approved
   note: Former SourceForge developer Tim Perdue forked SourceForge's code in 2002 after VA Software stopped releasing it as open source.
 
 ## Inbox
-- Upsource (suggested: heisenbug)
-- Codehaus (suggested: leak)
 - Mozdev.org (suggested: heisenbug)
 - SEUL (suggested: heisenbug)
-- Disroot (suggested: race)
-- gitweb.freedesktop.org (suggested: heisenbug)

@@ -38,6 +38,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - function_graph | funcgraph | ftrace function graph tracer | Dynamic ftrace with the function graph tracer | function graph tracer
 - USDT | User Statically Defined Tracing (auto)
 - magic-trace (auto)
+- ACPICA Trace Facility (auto)
 
 ## Race condition
 - Tracee (auto)
@@ -61,6 +62,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - heaptrack (auto)
 - Bytehound (auto)
 - Palanteer (auto)
+- ftrace histogram triggers | 2. Histogram Trigger Command (auto)
 
 ## Heisenbug
 - biolatpcts (auto)
@@ -217,7 +219,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - Intel Trace Hub | intel_th (auto)
 - blk (auto)
 - Trace Compass (auto)
-- Intel PT (auto)
+- Intel PT | IPT (auto)
 - CoreSight | CoreSight perf | ARM CoreSight (auto)
 - rtla (auto)
 - kretprobes (auto)
@@ -243,6 +245,15 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - Scalasca (auto)
 - Score-P (auto)
 - VizTracer (auto)
+- RV wwnr monitor | Monitor wwnr (auto)
+- stm_ftrace (auto)
+- Trace Buffer Extension (TRBE) | TRBE (auto)
+- Trace Performance Monitoring and Diagnostics Monitor (TPDM) | TPDM (auto)
+- Runtime Verification (auto)
+- Dispatch Trace Log | DTL (Dispatch Trace Log) (auto)
+- CoreSight System Configuration Manager (auto)
+- System Trace Module (STM) | System Trace Module stm_source (auto)
+- relayfs | relayfs or something (auto)
 
 ## Bit Flip
 - mmiotrace
@@ -250,33 +261,16 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 
 ## Inbox
 - RV wip monitor | Monitor wip (suggested: heisenbug)
-- RV wwnr monitor | Monitor wwnr (suggested: heisenbug)
-- Generic Ring Buffer | The Generic Ring Buffer (suggested: race)
 - trace_printk | Using trace_printk (suggested: race)
 - stm_console (suggested: heisenbug)
-- stm_ftrace (suggested: heisenbug)
 - CoreSight TPDA (suggested: heisenbug)
-- Trace Buffer Extension (TRBE) (suggested: heisenbug)
 - Systrace (suggested: race)
-- Trace Performance Monitoring and Diagnostics Monitor (TPDM) (suggested: heisenbug)
 - S390 Debug Feature (suggested: heisenbug)
-- Runtime Verification (suggested: heisenbug)
-- Dispatch Trace Log | DTL (Dispatch Trace Log) (suggested: heisenbug)
 - rv-mon (suggested: race)
 - Hardware Trace Macro | HTM (Hardware Trace Macro) (suggested: heisenbug)
-- ACPICA Trace Facility (suggested: leak)
 - ETMv4 (suggested: race)
-- ftrace histogram triggers | 2. Histogram Trigger Command (suggested: race)
 - CoreSight Embedded Cross Trigger (suggested: heisenbug)
-- CoreSight System Configuration Manager (suggested: heisenbug)
-- Coresight CPU Debug Module (suggested: heisenbug)
 - DTraceToolkit (suggested: leak)
-- Flame Graphs (suggested: npe)
-- FlameScope (suggested: race)
-- HiSilicon PCIe Tune and Trace device (suggested: heisenbug)
-- System Trace Module (STM) | System Trace Module stm_source (suggested: heisenbug)
 - BCC (BPF Compiler Collection) | The bcc frontend for eBPF (suggested: leak)
 - Trace performance monitoring and diagnostics monitor (suggested: heisenbug)
-- perf_event_open | You call the perf_event_open system call (suggested: heisenbug)
-- relayfs | relayfs or something (suggested: heisenbug)
 - SystemTap lwtools (suggested: heisenbug)

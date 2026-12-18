@@ -3,7 +3,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 > a named attack that infers secret data from CPU microarchitectural behaviour such as timing, caches or power, as described in papers or disclosures.
 
 ## Off-by-one
-- Spectre | Spectre (CVE-2017-5753, variant 1) | CVE-2017-5753 | Spectre variant 1 (auto)
+- Spectre | Spectre (CVE-2017-5753, variant 1) | CVE-2017-5753 | Spectre variant 1 | Spectre-PHT-CA-OP (auto)
 - Meltdown | Rogue Data Cache Load | Meltdown (CVE-2017-5754) | CVE-2017-5754 | Meltdown v3 (auto)
 - Spectre-PHT (auto)
 
@@ -20,6 +20,8 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Speculative Store Bypass (CVE-2018-3639) | CVE-2018-3639 (auto)
 - TSX Asynchronous Abort (TAA) | CVE-2019-11135 (auto)
 - Kocher timing attack | Kocher (auto)
+- Speculative buffer overflows | Kiriansky and Waldspurger (auto)
+- MDS attacks (auto)
 
 ## Race condition
 - Speculative Return Stack Overflow | SRSO | Inception (auto)
@@ -27,6 +29,7 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
 - Spectre-LAM | Spectre based on Linear Address Masking (auto)
 - Software Grand Exposure | Brasser et al (auto)
 - MDSUM (CVE-2019-11091) | CVE-2019-11091 (auto)
+- Dedup Est Machina | Bosman et al (auto)
 
 ## Heisenbug
 - VMSCAPE (auto)
@@ -98,15 +101,8 @@ id: cpu-side-channel-attack · domain: hardware-security-history · status: appr
   note: NetSpectre (Schwarz et al., 2018) was a fully remote Spectre attack over the network, with no attacker code on the victim, leaking about 15 bits per hour through a cache channel and about 60 bits per hour through an AVX-timing channel.
 
 ## Inbox
-- Meltdown-PK and Meltdown-BND (suggested: leak)
-- Spectre-BTB-SA-IP and Spectre-BTB-SA-OP (suggested: heisenbug)
 - LoongLeak (suggested: heisenbug)
-- Dedup Est Machina | Bosman et al (suggested: race)
 - Spectre (CVE-2017-5715, variant 2) | CVE-2017-5715 (suggested: leak)
-- Speculative buffer overflows | Kiriansky and Waldspurger (suggested: leak)
-- MDS attacks (suggested: leak)
 - Osvik-Shamir-Tromer attack | Osvik et al (suggested: leak)
 - RSA-PAD (suggested: heisenbug)
 - Spectre variant 2 (suggested: leak)
-- Spectre-PHT-CA-OP (suggested: heisenbug)
-- Timer-Free L3 Cache (suggested: race)

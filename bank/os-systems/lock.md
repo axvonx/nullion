@@ -72,6 +72,8 @@ id: lock · domain: os-systems · status: approved
 - Funnel (auto)
 - Index locking (auto)
 - Ricart–Agrawala algorithm (auto)
+- Code locking (auto)
+- Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (auto)
 
 ## Heisenbug
 - qrwlock | queued rwlock | queued read-write lock
@@ -124,7 +126,7 @@ id: lock · domain: os-systems · status: approved
 - SHARE ROW EXCLUSIVE lock | ShareRowExclusiveLock
 - SHARE UPDATE EXCLUSIVE lock | ShareUpdateExclusiveLock
 - fair lock | FIFO lock (auto)
-- Eisenberg & McGuire algorithm (auto)
+- Eisenberg & McGuire algorithm | Eisenberg and McGuire algorithm (auto)
 - locks with ordered sharing (auto)
 - Maekawa's algorithm (auto)
 - Naimi–Trehel algorithm (auto)
@@ -143,10 +145,5 @@ id: lock · domain: os-systems · status: approved
   note: Dave Dice's 2017 lock, named after Thomas Malthus: when too many threads wait, it deliberately puts the surplus to sleep, and the smaller crowd that keeps competing gets more work done.
 
 ## Inbox
-- Code locking (suggested: race)
 - Data Locking (suggested: race)
-- Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (suggested: race)
 - mtx_pool (suggested: leak)
-- Automatic mutual exclusion (suggested: race)
-- Distributed lock manager (suggested: leak)
-- Double-ended synchronization (suggested: heisenbug)

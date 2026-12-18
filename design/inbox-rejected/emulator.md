@@ -26,3 +26,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Nox App Player | Nox App Player [ 9 ] (suggested: race) — Android player that virtualises Android, not hardware emulation.
 - Box86 (suggested: heisenbug) — User-space x86 translator, excluded like Box64 and FEX.
 - https://hcs64.com/efp.html (suggested: race) — A URL, not a name a player could type.
+
+## 2026-12-18
+
+- ec64 (suggested: heisenbug) — Hobby C64 emulator with no article or distro package
+- Genymotion | Genymotion [ 7 ] (suggested: leak) — VirtualBox-based x86 Android virtualiser, a hypervisor runner per scope
+- Microsoft Virtual PC (suggested: leak) — Virtual PC is a virtualiser running guests natively on x86 hosts.
+- PSPCAP32 (suggested: heisenbug) — One-off PSP homebrew CPC emulator with no article or packaging
+- Pico XT (suggested: heisenbug) — Hobby XT emulator with no article or distro package
+- TI-Nspire Emulator (suggested: heisenbug) — Generic descriptive title, not a nameable emulator project
+- Windows Virtual PC (suggested: race) — Windows Virtual PC is a hypervisor running guests natively.
+- vic20emu (suggested: heisenbug) — Hobby VIC-20 emulator with no article or packaging
+- GO64 (suggested: heisenbug) — GO64 is a C64 mode on the Commodore 128, not an emulator project.
+- Minimig (suggested: heisenbug) — Minimig is an FPGA hardware re-implementation, not software emulator.
+- MuMuPlayer (suggested: heisenbug) — Android app player virtualising x86 Android, not hardware emulation

@@ -87,13 +87,6 @@
    "when": "2026-12-06"
   }
  ],
- "American Computer Science League": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Anarchy Golf": [
   {
    "source": "model memory",
@@ -600,14 +593,6 @@
    "when": "2026-12-06"
   }
  ],
- "Ideone": [
-  {
-   "source": "https://ar5iv.arxiv.org/html/1710.05913",
-   "text": "Ideone",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Imagine Cup": [
   {
    "source": "https://en.wikipedia.org/wiki/Imagine_Cup",
@@ -916,14 +901,12 @@
    "text": "Teddy Online Judge",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "TestMyCode": [
+  },
   {
    "source": "https://ar5iv.arxiv.org/html/1710.05913",
-   "text": "TestMyCode",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
+   "text": "https://www.teddyonlinejudge.net/",
+   "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "The AI Games": [
@@ -931,21 +914,6 @@
    "source": "https://ar5iv.arxiv.org/html/1710.05913",
    "text": "The AI Games",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "The Code Room": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Programming_contests",
-   "text": "The Code Room",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 123",
-   "text": "The Code Room",
-   "under": "Wikipedia Category:Programming contests (article titles)",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -1113,14 +1081,6 @@
   {
    "source": "https://ar5iv.arxiv.org/html/1710.05913",
    "text": "https://ac.2333.moe/",
-   "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "https://www.teddyonlinejudge.net/": [
-  {
-   "source": "https://ar5iv.arxiv.org/html/1710.05913",
-   "text": "https://www.teddyonlinejudge.net/",
    "via": "authority-finds.py (programming-contest.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

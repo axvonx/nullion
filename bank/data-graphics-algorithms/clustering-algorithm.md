@@ -19,7 +19,8 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - OPTICS | Ordering Points To Identify the Clustering Structure | OPTICS algorithm (auto)
 - mean shift (auto)
   note: The go-to non-parametric mode-seeker everyone names right after k-means and DBSCAN.
-- Consensus clustering (auto)
+- Consensus clustering | Ensemble clustering (auto)
+- Expectation–maximization algorithm (auto)
 
 ## Race condition
 - self-organizing map | SOM | Kohonen map | Kohonen network | self-organising map (auto)
@@ -29,6 +30,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - Web-scale k-means clustering (auto)
 - Hybrid Kohonen self-organizing map (auto)
 - Leiden algorithm | Leiden (auto)
+- Information bottleneck method (auto)
 
 ## Heisenbug
 - Elkan's k-means | Elkan k-means (auto)
@@ -90,7 +92,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - Normalized cut | Normalized cuts and image segmentation | Shi-Malik | Ncut (auto)
 - Genie (auto)
 - KHOPCA | KHOPCA clustering algorithm (auto)
-- Suffix tree clustering (auto)
+- Suffix tree clustering | STC (auto)
 - UCLUST (auto)
 - Louvain method | Louvain (auto)
 
@@ -99,10 +101,4 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
   note: Balanced Iterative Reducing and Clustering using Hierarchies — builds a CF-tree in a single pass.
 
 ## Inbox
-- Sequence clustering (suggested: race)
 - Dendrite method | A Dendrite Method for Cluster Analysis (suggested: heisenbug)
-- Expectation–maximization algorithm (suggested: leak)
-- Information bottleneck method (suggested: race)
-- Conceptual clustering (suggested: race)
-- Fuzzy clustering (suggested: npe)
-- Model-based clustering (suggested: race)

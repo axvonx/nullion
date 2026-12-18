@@ -1,66 +1,10 @@
 {
- "1000BASE-SX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "1000BASE-SX",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "1000BASE-T": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "1000BASE-T",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "100BASE-FX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "100BASE-FX",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "100BASE-TX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "100BASE-TX",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "100BaseVG": [
   {
    "source": "https://en.wikipedia.org/wiki/100BaseVG",
    "text": "Ethernet variant",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "10BASE-T": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "10BASE-T",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "10BASE2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "10BASE2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "10BASE5": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "10BASE5",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "10BROAD36": [
@@ -163,14 +107,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Advanced_Data_Communication_Control_Procedures",
    "text": "Computer networking protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "ADSL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ADSL",
-   "text": "DSL service where downstream bandwidth exceeds upstream bandwidth",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -391,22 +327,6 @@
    "when": "2026-12-07"
   }
  ],
- "Anycast-RP using PIM": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 4610",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AppleShare": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AppleShare",
-   "text": "Former Apple product",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "AppleTalk Remote Access": [
   {
    "source": "https://en.wikipedia.org/wiki/AppleTalk_Remote_Access",
@@ -443,14 +363,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/AuthIP",
    "text": "AuthIP",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Autocrypt": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Autocrypt",
-   "text": "Autocrypt",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -605,14 +517,6 @@
    "when": "2026-12-07"
   }
  ],
- "Broadcast and Multicast Service": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Broadcast_and_Multicast_Service",
-   "text": "Interface in CDMA mobile networks",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Byteflight": [
   {
    "source": "https://en.wikipedia.org/wiki/Byteflight",
@@ -713,14 +617,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/CCSO_Nameserver",
    "text": "Computer network protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "CDMA2000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/CDMA2000",
-   "text": "Family of 3G mobile technology standards",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -893,14 +789,6 @@
    "when": "2026-12-07"
   }
  ],
- "Circuit Switched Data": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Circuit_Switched_Data",
-   "text": "Data transmission standard for mobile phones",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Cisco Compatible EXtensions": [
   {
    "source": "https://en.wikipedia.org/wiki/Cisco_Compatible_EXtensions",
@@ -1053,7 +941,7 @@
    "when": "2026-12-07"
   }
  ],
- "DHCPv6 Leasequery": [
+ "DHCPv6": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 5007",
@@ -1093,11 +981,11 @@
    "when": "2026-12-07"
   }
  ],
- "DLNA": [
+ "DNS": [
   {
-   "source": "https://en.wikipedia.org/wiki/DLNA",
-   "text": "Set of wireless technology protocols",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "source": "https://www.rfc-editor.org/rfc-index.html",
+   "text": "RFC 2671",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -1373,14 +1261,6 @@
    "when": "2026-12-07"
   }
  ],
- "EDNS0": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 2671",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "EEBUS": [
   {
    "source": "https://en.wikipedia.org/wiki/EEBUS",
@@ -1395,30 +1275,6 @@
    "text": "Network protocol for file transfer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "EIA RS-232": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "EIA RS-232",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "EIA-422": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "EIA-422",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "EIA-423": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "EIA-423",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "EPoC": [
@@ -1485,14 +1341,6 @@
    "when": "2026-12-07"
   }
  ],
- "End System Multicast": [
-  {
-   "source": "https://en.wikipedia.org/wiki/End_System_Multicast",
-   "text": "Live video streaming system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Enhanced Messaging Service": [
   {
    "source": "https://en.wikipedia.org/wiki/Enhanced_Messaging_Service",
@@ -1517,12 +1365,48 @@
    "when": "2026-12-07"
   }
  ],
- "EtherChannel": [
+ "Ethernet": [
   {
-   "source": "https://en.wikipedia.org/wiki/EtherChannel",
-   "text": "Computer networking link aggregation technology",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
+   "text": "1000BASE-SX",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
+   "text": "1000BASE-T",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
+   "text": "100BASE-FX",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
+   "text": "100BASE-TX",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
+   "text": "10BASE-T",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
+   "text": "10BASE2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
+   "text": "10BASE5",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Ethernet Ring Protection Switching": [
@@ -1989,14 +1873,6 @@
    "when": "2026-12-07"
   }
  ],
- "HSTS": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 6797",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "HTCP": [
   {
    "source": "https://en.wikipedia.org/wiki/Hypertext_Caching_Protocol",
@@ -2118,6 +1994,14 @@
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 5245",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ICMPv6": [
+  {
+   "source": "https://www.rfc-editor.org/rfc-index.html",
+   "text": "RFC 4620",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -2252,14 +2136,6 @@
    "when": "2026-12-07"
   }
  ],
- "INETPHONE": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1789",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "INTERBUS": [
   {
    "source": "https://en.wikipedia.org/wiki/INTERBUS",
@@ -2361,14 +2237,6 @@
    "source": "https://en.wikipedia.org/wiki/IPv4_Residual_Deployment",
    "text": "IPv6 transition mechanism for IPv4 hosts using 4in6 tunnels",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "IPv6 Node Information Queries": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 4620",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -2569,14 +2437,6 @@
    "text": "IrDA",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "JIDM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Joint_Inter-Domain_Management",
-   "text": "Joint Inter-Domain Management",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "JMAP": [
@@ -3736,7 +3596,7 @@
    "when": "2026-12-07"
   }
  ],
- "OAuth 1.0": [
+ "OAuth": [
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 5849",
@@ -3805,14 +3665,6 @@
    "source": "https://en.wikipedia.org/wiki/OMA_Instant_Messaging_and_Presence_Service",
    "text": "Instant messaging protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "ONC RPC binding protocols": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 1833",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -3983,14 +3835,6 @@
    "when": "2026-12-07"
   }
  ],
- "OpenPGP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/OpenPGP",
-   "text": "Encryption standard",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "OpenTherm": [
   {
    "source": "https://en.wikipedia.org/wiki/OpenTherm",
@@ -4115,6 +3959,12 @@
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 2117",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.rfc-editor.org/rfc-index.html",
+   "text": "RFC 4610",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -4260,6 +4110,14 @@
    "source": "https://en.wikipedia.org/wiki/PoC_radio",
    "text": "Push to talk over cellular radio",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Portmap": [
+  {
+   "source": "https://www.rfc-editor.org/rfc-index.html",
+   "text": "RFC 1833",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -4457,22 +4315,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
    "text": "RS-232",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RS-449": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "RS-449",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "RS-485": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
-   "text": "RS-485",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -4833,6 +4675,12 @@
    "text": "RFC 913",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "model memory",
+   "under": "the filter kept it from memory",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "SIGTRAN": [
@@ -4913,7 +4761,7 @@
    "when": "2026-12-07"
   }
  ],
- "SMTPS": [
+ "SMTP": [
   {
    "source": "https://en.wikipedia.org/wiki/SMTPS",
    "text": "Method for securing email with transport layer security",
@@ -5037,14 +4885,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_network_protocols_(OSI_model)",
    "text": "Simple Service Discovery Protocol",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "SSH File Transfer": [
-  {
-   "source": "model memory",
-   "under": "the filter kept it from memory",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -5432,22 +5272,6 @@
    "when": "2026-12-07"
   }
  ],
- "Syslog over TLS": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 5425",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Syslog over UDP": [
-  {
-   "source": "https://www.rfc-editor.org/rfc-index.html",
-   "text": "RFC 5426",
-   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "T.120": [
   {
    "source": "https://en.wikipedia.org/wiki/T.120",
@@ -5740,14 +5564,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Unstructured_Supplementary_Service_Data",
    "text": "Communications protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "UnAPI": [
-  {
-   "source": "https://en.wikipedia.org/wiki/UnAPI",
-   "text": "UnAPI",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -6183,13 +5999,6 @@
    "when": "2026-12-06"
   }
  ],
- "X.25 PAD": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "X.28": [
   {
    "source": "https://en.wikipedia.org/wiki/X.28",
@@ -6212,9 +6021,7 @@
    "text": "Home automation communication protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "X10 Wireless Technology": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/X10_Wireless_Technology",
    "text": "X10 Wireless Technology",
@@ -6378,6 +6185,20 @@
   {
    "source": "https://www.rfc-editor.org/rfc-index.html",
    "text": "RFC 3176",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "syslog": [
+  {
+   "source": "https://www.rfc-editor.org/rfc-index.html",
+   "text": "RFC 5425",
+   "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.rfc-editor.org/rfc-index.html",
+   "text": "RFC 5426",
    "via": "authority-finds.py (network-protocol.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

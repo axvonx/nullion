@@ -1,0 +1,47 @@
+{
+ "Bufferbloat": [
+  {
+   "first_why": "Bufferbloat is a network latency phenomenon from buffering design; arguably a defect, not clearly a bug type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Network latency phenomenon from buffer design; a lag symptom, not a defect kind"
+  }
+ ],
+ "Freeze": [
+  {
+   "first_why": "Freeze is a symptom (hang), not a defect kind; listed on bug page though.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Freeze is a symptom (hang), excluded like crash and lag"
+  }
+ ],
+ "Green lightning": [
+  {
+   "first_why": "Green lightning is a specific historical bug-turned-feature on one system; borderline instance versus kind.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "One specific historical display bug in one program; an instance, not a kind"
+  }
+ ],
+ "Uncontrolled format string": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:06 UTC",
+   "why": "Uncontrolled format string is a named class of programming defect, recognized in CWE-134."
+  }
+ ]
+}

@@ -44,3 +44,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - RPCGEN (suggested: leak) — rpcgen generates RPC stubs, so it is an interface generator, not a compiler.
+
+## 2026-12-18
+
+- Psyco (suggested: heisenbug) — Psyco is a JIT specializing extension for Python, a JIT tier not a compiler.
+- Cranelift (suggested: race) — Cranelift is a compiler backend library, infrastructure.
+- esbuild (suggested: race) — esbuild is a bundler/minifier, not primarily a compiler.
+- LuaJIT (suggested: leak) — LuaJIT is a JIT runtime; JIT tiers out of scope.
+- Ragel (suggested: leak) — State-machine and lexer generator, which the scope rules out with parser generators.
+- Regulus Grammar Compiler (suggested: heisenbug) — Compiles speech grammars, not programming-language source code.

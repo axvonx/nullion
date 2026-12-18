@@ -194,3 +194,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (4): Dynamic Adjusted MCLMC -> MCLMC, Uncalibrated Hamiltonian Monte Carlo -> Hamiltonian Monte Carlo, windowed adaptive HMC -> Hamiltonian Monte Carlo, windowed adaptive NUTS -> No-U-Turn Sampler.
 - Rejected to design/inbox-rejected/mcmc-sampling-algorithm.md: 7.
 - Left for you in the Inbox: 12 (9 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:31 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Schrödinger–Föllmer sampler, Laplace HMC, Marginal Latent Gaussian, Metropolis light transport.
+- Folded into an existing answer as an alias (2): Snaper HMC -> Hamiltonian Monte Carlo, Multicanonical ensemble -> multicanonical sampling.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/mcmc-sampling-algorithm.md: 2.
+- Left for you in the Inbox: 4 (1 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -43,6 +43,7 @@
  "Aging": "aging scheduling starvation prevention algorithm",
  "Generic Cell Rate Algorithm": "Generic Cell Rate Algorithm GCRA ATM",
  "Low-latency queuing": "low latency queuing LLQ Cisco QoS",
+ "z/OS Workload Manager": "IBM z/OS Workload Manager mainframe scheduling",
  "Proportional-fair scheduling": "proportional fair scheduling wireless base station",
  "Generalized processor sharing": "generalized processor sharing fair queuing",
  "Adaptive partition scheduler": "QNX adaptive partition scheduler",
@@ -141,5 +142,7 @@
  "DRM scheduler": "Linux DRM GPU scheduler Direct Rendering Manager",
  "Hilbert curve scheduling": "Hilbert curve scheduling algorithm",
  "Time-driven priority": "time-driven priority scheduling algorithm",
+ "Top-nodes algorithm": "top-nodes algorithm parallel tree search scheduling",
+ "Transposition-driven scheduling": "transposition driven scheduling parallel game tree search",
  "Anticipatory scheduler": "Anticipatory I/O scheduler Linux block layer"
 }

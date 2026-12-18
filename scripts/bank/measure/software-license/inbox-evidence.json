@@ -7,54 +7,6 @@
    "when": "2026-12-07"
   }
  ],
- "#dsl": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#dsl",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "#ecfonts": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#ecfonts",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "#iMatix": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#iMatix",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "#imlib": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#imlib",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "#newOpenLDAP": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#newOpenLDAP",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "#oldOpenLDAP": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#oldOpenLDAP",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "#xinetd": [
   {
    "source": "https://www.gnu.org/licenses/license-list.html",
@@ -84,6 +36,11 @@
    "under": "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "AROS Public License": [
@@ -98,13 +55,6 @@
   {
    "source": "https://spdx.org/licenses/",
    "text": "Adobe Systems Incorporated Source Code License Agreement",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Affero General Public License v1.0 or later": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -209,6 +159,26 @@
    "text": "BSD with attribution",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://wikipedia.com/wiki/List_of_software_licenses",
+   "text": "BSD License",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 766",
+   "text": "BSD License",
+   "under": "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 767",
+   "text": "BSD license",
+   "under": "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "BSD 3-Clause License": [
@@ -245,28 +215,6 @@
   {
    "source": "https://spdx.org/licenses/",
    "text": "BSD 4.3 TAHOE License",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "BSD License": [
-  {
-   "source": "https://wikipedia.com/wiki/List_of_software_licenses",
-   "text": "BSD License",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 766",
-   "text": "BSD License",
-   "under": "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt (registry lines)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 767",
-   "text": "BSD license",
-   "under": "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1033,6 +981,32 @@
    "when": "2026-12-06"
   }
  ],
+ "GFDL": [
+  {
+   "source": "https://spdx.org/licenses/",
+   "text": "GNU Free Documentation License v1.1 or later",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://spdx.org/licenses/",
+   "text": "GNU Free Documentation License v1.2 only",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://spdx.org/licenses/",
+   "text": "GNU Free Documentation License v1.2 or later",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://spdx.org/licenses/",
+   "text": "GNU Free Documentation License v1.3 or later",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "GL2PS License": [
   {
    "source": "https://spdx.org/licenses/",
@@ -1097,34 +1071,10 @@
    "when": "2026-12-06"
   }
  ],
- "GNU Free Documentation License v1.1 or later": [
-  {
-   "source": "https://spdx.org/licenses/",
-   "text": "GNU Free Documentation License v1.1 or later",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "GNU Free Documentation License v1.2": [
   {
    "source": "https://spdx.org/licenses/",
    "text": "GNU Free Documentation License v1.2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "GNU Free Documentation License v1.2 only": [
-  {
-   "source": "https://spdx.org/licenses/",
-   "text": "GNU Free Documentation License v1.2 only",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "GNU Free Documentation License v1.2 or later": [
-  {
-   "source": "https://spdx.org/licenses/",
-   "text": "GNU Free Documentation License v1.2 or later",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1145,26 +1095,10 @@
    "when": "2026-12-06"
   }
  ],
- "GNU Free Documentation License v1.3 or later": [
-  {
-   "source": "https://spdx.org/licenses/",
-   "text": "GNU Free Documentation License v1.3 or later",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "GNU General Public License v1.0 only": [
   {
    "source": "https://spdx.org/licenses/",
    "text": "GNU General Public License v1.0 only",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "GNU General Public License v1.0 or later": [
-  {
-   "source": "https://spdx.org/licenses/",
-   "text": "GNU General Public License v1.0 or later",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1229,6 +1163,12 @@
    "text": "GNU GPL",
    "via": "authority-finds.py (software-license.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://spdx.org/licenses/",
+   "text": "GNU General Public License v1.0 or later",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "German Free Software License": [
@@ -1275,14 +1215,6 @@
    "text": "Graphics Gems License",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Greenware": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Greenware_%28computing%29",
-   "text": "Software license",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Gutmann License": [
@@ -1584,20 +1516,18 @@
    "when": "2026-12-06"
   }
  ],
- "Jahia": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#Jahia",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Jahia Community Source License": [
   {
    "source": "https://www.gnu.org/licenses/license-list.html",
    "text": "Jahia Community Source License",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.gnu.org/licenses/license-list.html",
+   "text": "#Jahia",
+   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Jam License": [
@@ -2215,14 +2145,6 @@
    "when": "2026-12-06"
   }
  ],
- "Mozilla Open Software Patent License": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Mozilla_Open_Software_Patent_License",
-   "text": "Open source software license",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Mozilla Public License 1.0": [
   {
    "source": "https://spdx.org/licenses/",
@@ -2535,11 +2457,11 @@
    "when": "2026-12-06"
   }
  ],
- "OHL": [
+ "OGL-UK": [
   {
-   "source": "https://wikipedia.com/wiki/List_of_software_licenses",
-   "text": "OHL",
-   "via": "unsure-recheck",
+   "source": "https://spdx.org/licenses/",
+   "text": "Open Government Licence",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
  ],
@@ -2609,14 +2531,6 @@
   {
    "source": "https://spdx.org/licenses/",
    "text": "Open Data Commons Public Domain Dedication & License 1.0",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Open Government Licence": [
-  {
-   "source": "https://spdx.org/licenses/",
-   "text": "Open Government Licence",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2989,14 +2903,6 @@
    "when": "2026-12-06"
   }
  ],
- "PPL3a": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#PPL3a",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "ParaType Free Font Licensing Agreement v1.3": [
   {
    "source": "https://spdx.org/licenses/",
@@ -3073,6 +2979,12 @@
    "text": "Old Plan 9 license",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.gnu.org/licenses/license-list.html",
+   "text": "#PPL3a",
+   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Plexus Classworlds License": [
@@ -3128,6 +3040,12 @@
    "under": "refs/wikipedia-lists/Comparison_of_free_and_open-source_software_licenses.links.txt (registry lines)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.gnu.org/licenses/license-list.html",
+   "text": "#PythonOld",
+   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Python License 2.0": [
@@ -3164,14 +3082,6 @@
    "text": "Python Software Foundation License 2.0",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PythonOld": [
-  {
-   "source": "https://www.gnu.org/licenses/license-list.html",
-   "text": "#PythonOld",
-   "via": "authority-finds.py (software-license.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Q Public License 1.0": [
@@ -3741,7 +3651,7 @@
    "when": "2026-12-06"
   }
  ],
- "Unicode License Agreement": [
+ "Unicode License": [
   {
    "source": "https://spdx.org/licenses/",
    "text": "Unicode License Agreement",
@@ -3995,7 +3905,7 @@
    "when": "2026-12-06"
   }
  ],
- "Yahoo": [
+ "Yahoo! Public License": [
   {
    "source": "https://www.gnu.org/licenses/license-list.html",
    "text": "#Yahoo",

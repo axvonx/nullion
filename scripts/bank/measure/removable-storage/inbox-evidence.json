@@ -171,14 +171,6 @@
    "when": "2026-12-06"
   }
  ],
- "Gray Audograph": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Gray_Audograph",
-   "text": "Disc-shaped analog sound storage medium",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "HD DVD-R": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:High_definition_media",
@@ -267,14 +259,6 @@
    "when": "2026-12-06"
   }
  ],
- "LS-R": [
-  {
-   "source": "https://en.wikipedia.org/wiki/LS-R",
-   "text": "Computer storage media",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "LV-ROM": [
   {
    "source": "https://en.wikipedia.org/wiki/LV-ROM",
@@ -289,14 +273,6 @@
    "text": "Hi-Vision LD",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Laserfilm": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Laserfilm",
-   "text": "Laserfilm",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "MD Data 2": [
@@ -323,14 +299,6 @@
    "when": "2026-12-06"
   }
  ],
- "MSD Super Disk": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MSD_Super_Disk",
-   "text": "MSD Super Disk",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Mixed-mode CD": [
   {
    "source": "https://en.wikipedia.org/wiki/Mixed-mode_CD",
@@ -343,14 +311,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Music_Screeners",
    "text": "Magneto-optical storage medium, mainly for audio (1992–2013)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "NCR CRAM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/NCR_CRAM",
-   "text": "Data storage device",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -403,14 +363,6 @@
    "when": "2026-12-07"
   }
  ],
- "RK05": [
-  {
-   "source": "https://en.wikipedia.org/wiki/RK05",
-   "text": "Disk drive for Digital Equipment Corporation minicomputers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "RL01/RL02": [
   {
    "source": "https://en.wikipedia.org/wiki/RL01/RL02",
@@ -440,6 +392,12 @@
    "source": "https://en.wikipedia.org/wiki/Floppy_disk_variants",
    "text": "LS-120/LS-240",
    "via": "authority-finds.py (removable-storage.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/LS-R",
+   "text": "Computer storage media",
+   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

@@ -9,6 +9,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Ariane 5 Flight 501 | Ariane 5 | Ariane 501 | Flight 501 | Ariane V | Ariane 5 explosion (auto)
 - Mars Climate Orbiter | MCO | Mars Climate Orbiter loss | Climate Orbiter (auto)
 - 2024 CrowdStrike incident | CrowdStrike (auto)
+- A2LL (auto)
 
 ## Works on my machine
 - Mars Pathfinder priority inversion | Mars Pathfinder
@@ -43,7 +44,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Therac-25 | Therac (auto)
 - Knight Capital (auto)
 - GPS week number rollover | GPS rollover | GPS week rollover | WNRO (auto)
-- Post Office Horizon scandal (auto)
+- Post Office Horizon scandal | Horizon scandal (auto)
 - Dhahran Patriot failure | Dharan barracks (auto)
 - Knight Capital Group (auto)
 - MissingNo. (auto)
@@ -77,14 +78,14 @@ id: software-failure · domain: everyday-computing · status: approved
 - Northeast blackout of 2003 | Northeast blackout (auto)
 - Debian OpenSSL weak key bug | CVE-2008-0166 (auto)
 - F-22 Raptors date line failure | F-22 Raptors (auto)
-- Schiaparelli Mars lander (auto)
+- Schiaparelli Mars lander | Schiaparelli EDM (auto)
 - Vancouver Stock Exchange index rounding error | Vancouver Stock Exchange (auto)
 - Robodebt | Robodebt scandal (auto)
 - CryoSat-1 (auto)
 - Cover Oregon | Cover Oregon website (auto)
 - Digital Media Initiative (auto)
 - Expeditionary Combat Support System | ECSS (auto)
-- NHS Connecting for Health (auto)
+- NHS Connecting for Health | NPfIT | National Programme for IT (auto)
 - Queensland Health Payroll System (auto)
 - Oko early-warning false alarm | Soviet early-warning system’s faulty reports (auto)
 - The DAO | DAO hack (auto)
@@ -97,6 +98,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - British Post Office scandal (auto)
 - Death of Elaine Herzberg | Uber self-driving crash (auto)
 - npm left-pad incident | left-pad (auto)
+- Windows Genuine Advantage | WGA (auto)
 
 ## Heisenbug
 - Hertzbleed (auto)
@@ -121,27 +123,14 @@ id: software-failure · domain: everyday-computing · status: approved
 - TAURUS (auto)
 - The Surrey Integrated Reporting Enterprise Network (auto)
 - 2024 Commercial Bank of Ethiopia glitch incident (auto)
-- Chrysler Comprehensive Compensation System (auto)
+- Chrysler Comprehensive Compensation System | CCC (auto)
 - 2012 Microsoft Azure leap day outage | 2012 Azure leap day outage (auto)
 - 2012 RBS Group IT failure | 2012 RBS Group outage (auto)
 - AS 7007 incident | AS 7007 BGP leak (auto)
 - 1980 ARPANET collapse | ARPANET routing collapse (auto)
+- Hitomi (auto)
+- Copy Fail (auto)
 
 ## Bit Flip
 - Excel gene name bug
   note: Excel's automatic conversion of gene symbols such as SEPT2 and MARCH1 into dates corrupted gene lists in roughly a fifth of sampled genomics papers (2016 study), so in 2020 the HGNC renamed 27 human genes, for example SEPT1 to SEPTIN1 and MARCH1 to MARCHF1.
-
-## Inbox
-- Sony BMG copy protection rootkit scandal (suggested: leak)
-- A2LL (suggested: off-by-one)
-- Electronic Reporting to Government (suggested: heisenbug)
-- Hitomi (suggested: heisenbug)
-- Individual Master File (suggested: heisenbug)
-- Polsag (suggested: heisenbug)
-- RISP (suggested: heisenbug)
-- Shuttle simulator bug. Story (suggested: race)
-- Sendmail security bug | The Sendmail security bug. Story (suggested: race)
-- Universal Credit (suggested: race)
-- Windows Genuine Advantage (suggested: race)
-- Copy Fail (suggested: heisenbug)
-- Guru Meditation (suggested: race)

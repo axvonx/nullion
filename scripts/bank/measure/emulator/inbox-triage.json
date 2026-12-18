@@ -1,0 +1,212 @@
+{
+ "BASin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "BASin is a ZX Spectrum emulator, listed on Wikipedia."
+  }
+ ],
+ "Ceibo emulator": [
+  {
+   "outcome": "left: the precision guard flagged it (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.)",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Ceibo emulator has its own Wikipedia article; in-circuit microcontroller emulator, hardware-related."
+  }
+ ],
+ "Charon-SSP/SS20": [
+  {
+   "first_why": "Commercial Charon SPARC emulator; scope fit and naming uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Stromasys commercial SPARCstation hardware emulator, a notable real product"
+  }
+ ],
+ "Delta": [
+  {
+   "first_why": "Delta is an iOS Nintendo emulator; page may be a namesake, unclear article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Riley Testut's iOS Nintendo console emulator, a widely covered real project"
+  }
+ ],
+ "GO64": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "GO64 is a C64 mode on the Commodore 128, not an emulator project."
+  }
+ ],
+ "Genymotion": [
+  {
+   "first_why": "Android emulator, essentially virtualisation on x86 hosts; scope doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "VirtualBox-based x86 Android virtualiser, a hypervisor runner per scope"
+  }
+ ],
+ "MacWorks XL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "MacWorks XL has a Wikipedia article; Mac emulation on Apple Lisa."
+  }
+ ],
+ "Microsoft Virtual PC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Virtual PC is a virtualiser running guests natively on x86 hosts."
+  }
+ ],
+ "Minimig": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Minimig is an FPGA hardware re-implementation, not software emulator."
+  }
+ ],
+ "MuMuPlayer": [
+  {
+   "first_why": "Android emulator in the Wikipedia emulator category; host-virtualising, scope doubtful.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Android app player virtualising x86 Android, not hardware emulation"
+  }
+ ],
+ "PSPCAP32": [
+  {
+   "first_why": "Obscure Amstrad CPC emulator; unclear article or packaging.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "One-off PSP homebrew CPC emulator with no article or packaging"
+  }
+ ],
+ "Pico XT": [
+  {
+   "first_why": "Obscure XT emulator; unclear Wikipedia article or packaging.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Hobby XT emulator with no article or distro package"
+  }
+ ],
+ "SimNow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "AMD SimNow is a full-system x86 platform emulator listed on Wikipedia."
+  }
+ ],
+ "Simics": [
+  {
+   "first_why": "Simics is a full-system simulator; may be a research ISA simulator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Full-system hardware emulator with Wikipedia article, like QEMU in scope"
+  }
+ ],
+ "Spectre GCR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Spectre GCR is a Wikipedia-listed Atari ST Macintosh emulator."
+  }
+ ],
+ "TI-Nspire Emulator": [
+  {
+   "first_why": "Generic title; unclear which emulator, article unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Generic descriptive title, not a nameable emulator project"
+  }
+ ],
+ "Windows Virtual PC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Windows Virtual PC is a hypervisor running guests natively."
+  }
+ ],
+ "ZX Spin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "ZX Spin is a ZX Spectrum emulator, listed on Wikipedia."
+  }
+ ],
+ "ec64": [
+  {
+   "first_why": "Obscure C64 emulator; unclear Wikipedia article or distribution packaging.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Hobby C64 emulator with no article or distro package"
+  }
+ ],
+ "vic20emu": [
+  {
+   "first_why": "Obscure VIC-20 emulator; unclear article or packaging.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/9; flagged (stayed in the Inbox): Ceibo emulator (The Wikipedia article is about Ceibo's in-circuit emulators for microcontrollers (development tools), not a computer or console hardware emulator in this scope; the name is also a generic description, not a project name.); Simics (Simics is a full-system simulator for research and development; the scope excludes architectural and ISA simulators for research (gem5, SimpleScalar) and the evidence describes it as a simulator, not an emulator of a specific machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:40 UTC",
+   "why": "Hobby VIC-20 emulator with no article or packaging"
+  }
+ ]
+}

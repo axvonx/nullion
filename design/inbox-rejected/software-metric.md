@@ -15,3 +15,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - EL (suggested: heisenbug) — Two-letter fragment; likely an abbreviation for a SonarQube column, not a metric name.
 - Size (suggested: npe) — Generic heading 'Size'; specific size metrics already cover it.
 - propagating cascades (suggested: race) — Fragment from a docs page, not a recognised metric name.
+
+## 2026-12-18
+
+- Complexity (suggested: npe) — Complexity is a family; ruling 2026-12-09 puts it out until redirect exists.
+- Maintainability (suggested: npe) — Quality attribute or category, not a named measure; Maintainability Index/rating are the metrics.

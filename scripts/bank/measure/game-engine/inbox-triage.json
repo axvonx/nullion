@@ -1,0 +1,224 @@
+{
+ "CHASM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "CHASM is a game, not an engine."
+  }
+ ],
+ "Druid": [
+  {
+   "first_why": "Druid listed on awesome list; unverified, namesake ambiguity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Druid is a UI component library, not a game engine."
+  }
+ ],
+ "Echo": [
+  {
+   "first_why": "Echo listed on awesome list; unverified, generic name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Echo is an open-source C++ 3D game engine with an editor."
+  }
+ ],
+ "Hydra Engine": [
+  {
+   "first_why": "Hydra Engine has a Wikipedia article; likely a game engine, but I'm not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Lucid Hydra Engine is multi-GPU graphics hardware, not a game engine."
+  }
+ ],
+ "Inferno": [
+  {
+   "first_why": "Inferno listed on awesome list; many namesakes, unverified as engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Inferno game engine project on an engine-dev list; Wikipedia hit is a namesake."
+  }
+ ],
+ "JNGL": [
+  {
+   "first_why": "JNGL is a C++ 2D game library; framework versus engine unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "JNGL is 'Just a Neat Game Library': a library, which is out."
+  }
+ ],
+ "Limitless Engine": [
+  {
+   "first_why": "Limitless Engine listed on awesome list; plausibly an engine but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Limitless Engine is an open-source C++ OpenGL game engine."
+  }
+ ],
+ "Lumino": [
+  {
+   "first_why": "Lumino listed on awesome list; unverified, possibly a UI toolkit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Lumino is lriki's C++ game engine; the Wikipedia article is a Swiss town."
+  }
+ ],
+ "Lumos": [
+  {
+   "first_why": "Listed as game engine dev project, but obscure and unverified; namesake ambiguity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Lumos is an open-source C++ game engine on GitHub."
+  }
+ ],
+ "MOLEK-SYNTEZ": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "MOLEK-SYNTEZ is a game, not an engine."
+  }
+ ],
+ "Mesekai": [
+  {
+   "first_why": "Mesekai listed with a question mark; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Mesekai is a webcam motion-capture avatar app, not a game engine."
+  }
+ ],
+ "Mini Pixel": [
+  {
+   "first_why": "Mini Pixel listed on awesome list; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Small game engine listed on a curated engine-dev list."
+  }
+ ],
+ "NME": [
+  {
+   "first_why": "NME was a Haxe framework/engine; likely framework, owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "NME is a Haxe media framework, OpenFL's predecessor; frameworks are out."
+  }
+ ],
+ "Rebel Fork Framework": [
+  {
+   "first_why": "Rebel Fork Framework: named framework, may be outside scope; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed on two lists but named a framework; scope excludes libraries and frameworks.)",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Urho3D fork that bills itself as a 2D/3D game engine."
+  }
+ ],
+ "Trinity": [
+  {
+   "first_why": "Trinity listed on awesome list; unverified, namesake ambiguity.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Generic name; this list also includes libraries, so I can't confirm an engine."
+  }
+ ],
+ "Vectarine": [
+  {
+   "first_why": "Listed on two awesome lists, but I cannot verify it.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Listed as a game engine on two curated engine lists."
+  }
+ ],
+ "Zero Engine": [
+  {
+   "first_why": "Zero Engine: possibly a real engine, but unverified; no source listing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "DigiPen's Zero Engine, a real in-house game engine later open-sourced."
+  }
+ ],
+ "cubacadabra": [
+  {
+   "first_why": "cubacadabra listed on awesome list; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Listed on a curated game-engine list; obscure but plausibly real."
+  }
+ ],
+ "jle": [
+  {
+   "first_why": "jle (Jorge's Little Engine?) listed on two lists; unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "run": "precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Rebel Fork Framework (Listed on two lists but named a framework; scope excludes libraries and frameworks.); jle (Listed on two lists, but at 3 letters it is an abbreviation of 'Jet Light Engine'-style name; bare lowercase abbreviation is too generic and not a recognised public name.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "jle is an open-source C++ game engine on two engine lists."
+  }
+ ]
+}

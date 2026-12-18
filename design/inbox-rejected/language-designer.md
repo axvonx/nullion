@@ -88,3 +88,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - User:None1 (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
 - User:PIIton345 (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
 - User:Palaiologos (suggested: heisenbug) — Wiki user-page title, not a typable designer name.
+
+## 2026-12-18
+
+- David H. D. Warren | David Warren (suggested: race) — Prolog implementer (DEC-10, WAM); design credited to Colmerauer and Roussel
+- Lois Haibt (suggested: race) — Fortran compiler team member; not credited as designer
+- Mary Kenneth Keller (suggested: race) — BASIC credited to Kemeny and Kurtz; her role is unsubstantiated
+- Robert Dewar (suggested: race) — Implementer (SPITBOL, GNAT); not credited with language design
+- Nico Habermann (suggested: heisenbug) — OS and software-engineering researcher, Pascal critic; designed no language.
+- Nobuo Yoneda (suggested: heisenbug) — ALGOL working group member only; not a credited designer.
+- Ric Weiland (suggested: heisenbug) — Implemented Microsoft BASIC; implementer, not a designer.

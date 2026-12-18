@@ -98,11 +98,3 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 ## Bit Flip
 - FourQ
   note: FourQ (Costello and Longa, Microsoft Research, 2015) uses a four-dimensional scalar decomposition over a Mersenne-prime field and was the fastest known curve at the 128-bit security level when it was published.
-
-## Inbox
-- BLS (suggested: leak)
-- BN (suggested: leak)
-- Brainpool (suggested: leak)
-- KSS (suggested: heisenbug)
-- MNT (suggested: leak)
-- NUMS (suggested: race)

@@ -61,6 +61,7 @@ id: text-editor · domain: languages-tools · status: approved
 - MarkEdit (auto)
 - Kakoune | kak (auto)
   note: A modal editor that selects first and acts second, Vim's grammar inverted.
+- Macromedia HomeSite (auto)
 
 ## Race condition
 - NEdit | Nirvana Editor (auto)
@@ -87,6 +88,13 @@ id: text-editor · domain: languages-tools · status: approved
 - MicroEMACS | uemacs (auto)
 - Leo (auto)
 - VSCodium (auto)
+- Atari Assembler Editor (auto)
+- iA Writer (auto)
+- Kile (auto)
+- Sysedit (auto)
+- TeXstudio (auto)
+- TeXworks (auto)
+- Texmaker (auto)
 
 ## Heisenbug
 - Diakonos (auto)
@@ -103,7 +111,7 @@ id: text-editor · domain: languages-tools · status: approved
 - gPHPedit (auto)
 - Alphatk (auto)
 - Hemlock | Hemlock (text editor) (auto)
-- Language-Sensitive Editor (auto)
+- Language-Sensitive Editor | LSE (auto)
 - Meadow (auto)
 - Multi-Edit (auto)
 - Multics Emacs (auto)
@@ -223,6 +231,10 @@ id: text-editor · domain: languages-tools · status: approved
 - SciTECO (auto)
   note: A modern revival of TECO, the editor language Emacs began as macros for, built on Scintilla.
 - Roscoe (auto)
+- RPED (auto)
+- ttt-editor (auto)
+- CANDE (auto)
+- Write! (auto)
 
 ## Bit Flip
 - QED | QED (text editor)
@@ -234,26 +246,8 @@ id: text-editor · domain: languages-tools · status: approved
 - Ace (suggested: race)
 - JotterPad (suggested: race)
 - PimNote (suggested: heisenbug)
-- RPED (suggested: heisenbug)
-- S5-DOS/MT (suggested: heisenbug)
 - SPMOL-II (suggested: heisenbug)
-- croft A VSCode-style TUI text editor (suggested: race)
 - emeraldian (suggested: heisenbug)
-- ttt-editor (suggested: heisenbug)
-- Atari Assembler Editor (suggested: race)
-- CANDE (suggested: heisenbug)
 - Enter TeX (suggested: heisenbug)
 - Gummi (suggested: race)
-- Hypertext Editing System (suggested: heisenbug)
-- iA Writer (suggested: race)
-- Kile (suggested: race)
-- Macromedia HomeSite (suggested: leak)
-- Microsoft Script Editor (suggested: heisenbug)
-- Skywriter | Mozilla Skywriter (suggested: heisenbug)
-- Sysedit (suggested: race)
 - TeXShop (suggested: race)
-- TeXnicCenter (suggested: race)
-- TeXstudio (suggested: race)
-- TeXworks (suggested: race)
-- Texmaker (suggested: race)
-- Write! (suggested: heisenbug)

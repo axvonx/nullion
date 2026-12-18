@@ -66,3 +66,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (10): Spectre (CVE-2017-5753, variant 1) -> Spectre, Meltdown (CVE-2017-5754) -> Meltdown, Fallout (CVE-2018-12126) -> Fallout, RIDL (CVE-2018-12127) -> RIDL, ZombieLoad (CVE-2018-12130) -> ZombieLoad, L1 Terminal Fault (CVE-2018-3620) -> L1 Terminal Fault, L1 Terminal Fault VMM (CVE-2018-3646) -> L1 Terminal Fault, PortSmash (CVE-2018-5407) -> PortSmash, CVE-2018-9056 -> BranchScope, Spectre variant 1 -> Spectre.
 - Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 141.
 - Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:52 UTC (Sonnet; its 7 unsure to Opus, which answered 5; precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Dedup Est Machina, Speculative buffer overflows, MDS attacks.
+- Folded into an existing answer as an alias (1): Spectre-PHT-CA-OP -> Spectre.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 3.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

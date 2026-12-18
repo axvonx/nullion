@@ -14,3 +14,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - COSMIC (suggested: leak) — COSMIC is a desktop environment as a whole; its compositor is cosmic-comp.
 - Skippy-XD (suggested: heisenbug) — Skippy-XD is a window switcher/expose tool, not a window manager.
+
+## 2026-12-18
+
+- Mir (suggested: npe) — Display server and compositor library; display servers are out of scope
+- Noctalia | https://noctalia.dev/umbriel (suggested: heisenbug) — Noctalia is a desktop shell shown via URL, not a window manager.

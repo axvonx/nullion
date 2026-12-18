@@ -82,3 +82,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): Files-11 ODS-1 -> Files-11, Files-11 ODS-2 -> Files-11, Files-11 ODS-5 -> Files-11.
 - Rejected to design/inbox-rejected/filesystem.md: 5.
 - Left for you in the Inbox: 25 (24 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:58 UTC (Sonnet; its 17 unsure to Opus, which answered 15; precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): specfs, JXFS, QDOS, ScoutFS, VaultFS, CrossDOS, Linear Tape File System.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/filesystem.md: 9.
+- Left for you in the Inbox: 9 (8 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

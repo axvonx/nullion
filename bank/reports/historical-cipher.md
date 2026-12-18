@@ -117,3 +117,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Lorenz SZ42 -> Lorenz cipher.
 - Rejected to design/inbox-rejected/historical-cipher.md: 5.
 - Left for you in the Inbox: 119 (117 unsure, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:58 UTC (Sonnet; its 116 unsure to Opus, which answered 47; precision check 3/4; flagged (stayed in the Inbox): Tableau de Concordance (Wikipedia article describes a French cipher-related concordance table/codebook, a key/codebook-like tool rather than a named cipher system; scope excludes codebooks and settings.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): SIGSALY, Telekrypton, Noreen.
+- Folded into an existing answer as an alias (3): CSP-488 -> M-94, Enigma Uhr -> Enigma, One-Time Tape -> One-time pad.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/historical-cipher.md: 39.
+- Left for you in the Inbox: 74 (72 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

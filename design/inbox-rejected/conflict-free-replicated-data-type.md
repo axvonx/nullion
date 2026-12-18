@@ -72,3 +72,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - m-ld (suggested: heisenbug) — Library/protocol, not a data type.
 - Ordered set (suggested: leak) — Generic name, not a named CRDT.
 - sql_crdt (suggested: race) — Library, not a data type.
+
+## 2026-12-18
+
+- Replicated Object Notation (suggested: race) — RON is a data format and protocol, a product-like technique, not a CRDT type.
+- Rich-CRDTs (suggested: race) — Framework that adds invariants to CRDTs; a technique, not a type.

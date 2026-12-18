@@ -1,0 +1,121 @@
+{
+ "Backtracking parser": [
+  {
+   "first_why": "Backtracking parser is a strategy family; no single named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Generic strategy family, not one named algorithm, like shift-reduce"
+  }
+ ],
+ "Data-oriented parsing": [
+  {
+   "first_why": "Data-oriented parsing is a named NLP parsing framework; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Named NLP parsing method (Bod/Scha), builds parse trees from stored fragments"
+  }
+ ],
+ "Generalized LR parsing": [
+  {
+   "of": "GLR",
+   "outcome": "aliased to GLR parser",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Generalized LR parsing is GLR, spelled out."
+  }
+ ],
+ "Graph-structured stack": [
+  {
+   "first_why": "A data structure used by GLR, not itself a parsing algorithm; owner decides.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Data structure used inside GLR parsers, not a parsing algorithm itself"
+  }
+ ],
+ "PEG (parsing expression grammar)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "SGLR": [
+  {
+   "of": "GLR",
+   "outcome": "aliased to GLR parser",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "SGLR is scannerless GLR; the SDF/SGLR label also names a tool."
+  }
+ ],
+ "Scannerless Boolean Parser": [
+  {
+   "first_why": "Real Wikipedia article on a parsing approach; unclear if distinct algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Parser generator tool (Java, BSD), out of scope like yacc or ANTLR"
+  }
+ ],
+ "Scannerless GLR": [
+  {
+   "of": "GLR",
+   "outcome": "aliased to GLR parser",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Scannerless GLR is a variant of GLR (SGLR) without a separate lexer."
+  }
+ ],
+ "Scannerless generalized LR parsing": [
+  {
+   "of": "GLR",
+   "outcome": "aliased to GLR parser",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Scannerless GLR parsing spelled out; variant of GLR."
+  }
+ ],
+ "Tomita parser": [
+  {
+   "of": "GLR",
+   "outcome": "aliased to GLR parser",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Tomita's algorithm is GLR; the name is of the person, not a distinct algorithm."
+  }
+ ],
+ "YAEP": [
+  {
+   "first_why": "YAEP is an Earley parser library; tool name, not a distinct algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Data-oriented parsing (Data-oriented parsing (DOP) is a statistical natural-language parsing framework (Rens Bod) that learns tree fragments from a treebank, not a named algorithm for parsing token streams under the programming-language parsing scope. It is a model/framework for NLP, so it is out of scope for this category. Tier Heisenbug would be fine if it counted.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Earley parser library, a tool rather than a distinct algorithm"
+  }
+ ]
+}

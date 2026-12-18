@@ -111,7 +111,3 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 ## Bit Flip
 - Content Scramble System | CSS cipher
   note: DVD's CSS cipher was cracked by DeCSS in 1999, leading to the prosecution and acquittal of Norwegian teenager Jon Lech Johansen and to the 'illegal prime' whose digits encode the DeCSS program.
-
-## Inbox
-- self-shrinking generator | self-shrinking (suggested: race)
-- SAVILLE (suggested: heisenbug)

@@ -351,14 +351,6 @@
    "when": "2026-12-06"
   }
  ],
- "Artade": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Artade",
-   "text": "Database",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Asami": [
   {
    "source": "unknown",
@@ -572,22 +564,6 @@
    "when": "2026-12-06"
   }
  ],
- "Bitcask": [
-  {
-   "source": "batch-00.txt line 359",
-   "text": "Bitcask",
-   "under": "Wikipedia Category:Database management systems (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 883",
-   "text": "Bitcask",
-   "under": "Wikipedia Category:NoSQL (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Blazegraph": [
   {
    "source": "unknown",
@@ -645,14 +621,6 @@
    "when": "2026-12-06"
   }
  ],
- "Brix": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Brix_%28database%29",
-   "text": "Brix (database)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Brytlyt": [
   {
    "source": "unknown",
@@ -703,14 +671,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "CAMPUS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/CAMPUS_%28database%29",
-   "text": "CAMPUS (database)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "CDS/ISIS": [
@@ -1094,14 +1054,6 @@
    "when": "2026-12-06"
   }
  ],
- "DIMA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DIMA_%28database%29",
-   "text": "DIMA (database)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "DM/BASIS Plus": [
   {
    "source": "unknown",
@@ -1207,14 +1159,6 @@
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "DeepDB": [
-  {
-   "source": "https://dbdb.io/browse",
-   "text": "DeepDB",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -2407,14 +2351,6 @@
    "when": "2026-12-06"
   }
  ],
- "Islander": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Islander_%28database%29",
-   "text": "Islander (database)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "JaguarDB": [
   {
    "source": "unknown",
@@ -2652,14 +2588,6 @@
    "when": "2026-12-06"
   }
  ],
- "Leiden Open Variation Database": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Leiden_Open_Variation_Database",
-   "text": "Open source database",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "LightCloud": [
   {
    "source": "https://dbdb.io/browse",
@@ -2840,14 +2768,6 @@
    "when": "2026-12-06"
   }
  ],
- "Magma": [
-  {
-   "source": "https://dbdb.io/browse",
-   "text": "Magma",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "MammothDB": [
   {
    "source": "https://dbdb.io/browse",
@@ -2860,13 +2780,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "Manhattan",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Manticore Search": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2898,13 +2811,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "Mariposa",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Marqo": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -3102,6 +3008,14 @@
    "when": "2026-12-06"
   }
  ],
+ "MySQL Cluster": [
+  {
+   "source": "https://dbdb.io/browse",
+   "text": "NDB Cluster",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "MyScale": [
   {
    "source": "unknown",
@@ -3113,14 +3027,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "MyScaleDB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "NDB Cluster": [
-  {
-   "source": "https://dbdb.io/browse",
-   "text": "NDB Cluster",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -4087,14 +3993,6 @@
    "when": "2026-12-06"
   }
  ],
- "SPIKE": [
-  {
-   "source": "https://en.wikipedia.org/wiki/SPIKE_%28database%29",
-   "text": "Computational biology database",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "SPIRES": [
   {
    "source": "https://en.wikipedia.org/wiki/Stanford_Physics_Information_Retrieval_System",
@@ -4271,14 +4169,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "Shore",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Shore-MT": [
-  {
-   "source": "https://dbdb.io/browse",
-   "text": "Shore-MT",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -4823,14 +4713,6 @@
    "when": "2026-12-06"
   }
  ],
- "ToplingDB": [
-  {
-   "source": "https://dbdb.io/browse",
-   "text": "ToplingDB",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ToroDB": [
   {
    "source": "https://dbdb.io/browse",
@@ -4961,13 +4843,6 @@
   {
    "source": "https://dbdb.io/browse",
    "text": "UnQLite",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "UniData / UniVerse": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -5149,13 +5024,6 @@
    "source": "https://dbdb.io/browse",
    "text": "VertexDB",
    "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Vespa": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
  ],

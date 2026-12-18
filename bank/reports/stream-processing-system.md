@@ -179,3 +179,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/stream-processing-system.md: 0.
 - Left for you in the Inbox: 28 (27 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:35 UTC (Sonnet; its 24 unsure to Opus, which answered 16; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): Apache NiFi, Apache Pekko, Gazette, Jubatus, Scramjet Cloud Platform, Streamline, Tributary, Turbine, CocoIndex, Embiot, StreamSets Data Collector, Coast, hailstorm, Straw.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/stream-processing-system.md: 5.
+- Left for you in the Inbox: 9 (8 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

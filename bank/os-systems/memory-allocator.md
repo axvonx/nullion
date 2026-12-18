@@ -38,8 +38,9 @@ id: memory-allocator · domain: os-systems · status: approved
 - snmalloc (auto)
 - rpmalloc (auto)
 - TLSF | two-level segregated fit (auto)
-- Electric Fence (auto)
+- Electric Fence | efence (auto)
 - Region-based memory management (auto)
+- PostgreSQL memory contexts (auto)
 
 ## Heisenbug
 - zsmalloc (auto)
@@ -63,18 +64,15 @@ id: memory-allocator · domain: os-systems · status: approved
 - Hoard | Hoard memory allocator (auto)
 - omalloc | OpenBSD malloc (auto)
 - Low Fragmentation Heap | LFH (auto)
-- Segment Heap (auto)
+- Segment Heap | Windows Segment Heap (auto)
 - SLOB allocator | SLOB (auto)
 - segregated free list allocator | segregated fit (auto)
 - pymalloc (auto)
 - DieHarder (auto)
 - Scudo | Scudo Hardened Allocator (auto)
   note: Google's hardened user-mode allocator built to mitigate heap exploitation in Android and Fuchsia.
-- Memory Pool System (auto)
+- Memory Pool System | MPS (auto)
 
 ## Bit Flip
 - Mesh | Mesh allocator
   note: Mesh (Powers, Tench, Berger, Ma; PLDI 2019) compacts the heap of unmodified C/C++ programs without moving any pointers: it remaps physical pages whose live objects do not overlap onto a single page, and the paper reports Firefox memory cut by about 16% and Redis by about 39%.
-
-## Inbox
-- PostgreSQL memory contexts (suggested: race)

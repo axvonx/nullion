@@ -1,0 +1,150 @@
+{
+ "ASP.NET AJAX": [
+  {
+   "first_why": "Extension set for ASP.NET, arguably a framework but may count as part of ASP.NET.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Microsoft's named Ajax framework for building ASP.NET web applications."
+  }
+ ],
+ "CGI.pm": [
+  {
+   "first_why": "Perl CGI module for web apps; library more than framework, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "A Perl CGI module or library, not a web framework."
+  }
+ ],
+ "Crypton": [
+  {
+   "first_why": "Crypton framework is obscure; unclear whether it is a real web framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Real SpiderOak JavaScript framework for zero-knowledge web applications."
+  }
+ ],
+ "Eclipse Mojarra": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Mojarra is the Jakarta Faces reference implementation, a Java web framework listed in comparison."
+  }
+ ],
+ "Fuse Services Framework": [
+  {
+   "first_why": "Web services/SOA platform based on CXF; HTTP services framework borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "CXF-based framework for building web and HTTP services."
+  }
+ ],
+ "Microsoft Silverlight": [
+  {
+   "first_why": "Browser plugin RIA framework, client-side; not clearly a web application framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Wikipedia categorizes it under rich web application frameworks."
+  }
+ ],
+ "Neos Flow": [
+  {
+   "of": "Flow",
+   "outcome": "left: alias of 'Flow', which is no tiered answer",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Neos Flow is the PHP framework, also known as Flow."
+  }
+ ],
+ "Nodal": [
+  {
+   "first_why": "Nodal is a Node.js web server framework, but identity of the Wikipedia article is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Real Node.js framework for building API servers."
+  }
+ ],
+ "OpenSilver": [
+  {
+   "first_why": "Silverlight reimplementation for .NET/WebAssembly web apps; client-side framework, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Open-source framework for building web apps in C#/XAML via WebAssembly."
+  }
+ ],
+ "Oracle Application Express": [
+  {
+   "first_why": "Low-code web development platform; framework status borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Low-code web application framework; Wikipedia lists it under web frameworks."
+  }
+ ],
+ "Ozone Widget Framework": [
+  {
+   "first_why": "Web-based widget framework for dashboards; borderline web application framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Named open-source framework for web-based widget applications."
+  }
+ ],
+ "WCF Data Services": [
+  {
+   "first_why": "OData service framework for .NET; builds HTTP services, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": ".NET framework for building OData REST HTTP services."
+  }
+ ],
+ "Windows Communication Foundation": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): OpenSilver (Open-source reimplementation of Silverlight for C#/XAML; a client-side app framework, borderline, but not a web framework per se. Reject for consistency with Silverlight.); Microsoft Silverlight (Rich internet application plugin framework for client-side apps, not a framework for building web apps or HTTP services on the server side.); ASP.NET AJAX (Set of ASP.NET extensions (client-side AJAX library), not a standalone web framework; an extension of ASP.NET.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "WCF is a .NET framework for building web services and HTTP services."
+  }
+ ]
+}

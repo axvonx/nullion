@@ -54,6 +54,7 @@ id: css-framework · domain: languages-tools · status: approved
 - Tufte CSS (auto)
 - W3C Core Styles (auto)
 - shadcn-classless (auto)
+- Open Props (auto)
 
 ## Heisenbug
 - Bootcards (auto)
@@ -96,7 +97,7 @@ id: css-framework · domain: languages-tools · status: approved
 - YUI CSS | Yahoo UI CSS | YUI Library | YUI Grids CSS | YUI CSS grids (auto)
 - Vanilla Framework (auto)
 - Siimple (auto)
-- Golden Grid System (auto)
+- Golden Grid System | Golden Grid (auto)
 - Spectre.css | Spectre (auto)
 - Bamboo CSS (auto)
 - BareCSS (auto)
@@ -127,5 +128,4 @@ id: css-framework · domain: languages-tools · status: approved
 
 ## Inbox
 - Material Components for the Web (suggested: race)
-- Open Props (suggested: race)
 - FONG (suggested: heisenbug)

@@ -51,6 +51,9 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 - TreasureMap (auto)
 - LEVITICUS (auto)
 - GLOWING SYMPHONY (auto)
+- AQUACADE (auto)
+- CROSSHAIR (auto)
+- JUMPSEAT (auto)
 
 ## Heisenbug
 - CRISSCROSS/PROTON | CRISSCROSS | PROTON (auto)
@@ -195,6 +198,10 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 - PREDATORS FACE (auto)
 - SPINNERET (auto)
 - MOONLIGHTPATH (auto)
+- ODDJOB (auto)
+- EWOKFRENZY (auto)
+- TICKETWINDOW (auto)
+- XCONCORD (auto)
 
 ## Bit Flip
 - Royal Concierge
@@ -203,25 +210,11 @@ id: sigint-codename · domain: hardware-security-history · status: approved
 ## Inbox
 - HUSH PUPPY (suggested: heisenbug)
 - CHIMNEYPOT (suggested: race)
-- ODDJOB (suggested: heisenbug)
-- EWOKFRENZY (suggested: heisenbug)
 - Olympic Games | Operation Olympic Games (suggested: race)
 - SIGINT Enabling Project (suggested: heisenbug)
-- AQUACADE (suggested: race)
-- CROSSHAIR (suggested: race)
-- DORIAN (suggested: leak)
-- JUMPSEAT (suggested: race)
-- QUILL (suggested: race)
 - SPINALTAP (suggested: heisenbug)
 - PATTERNTRACER (suggested: heisenbug)
-- POPPY (suggested: heisenbug)
-- TICKETWINDOW (suggested: heisenbug)
 - TORUS (suggested: heisenbug)
-- TRUMPET (suggested: heisenbug)
-- XCONCORD (suggested: heisenbug)
 - CATSMI Project (suggested: race)
-- EgotisticalGoat and EgotisticalGiraffe (suggested: leak)
 - Gold Phone (suggested: race)
-- Hammerchant / Hammerstein (suggested: race)
-- Operation Ivy Bells (suggested: race)
 - Unified Targeting Tool (suggested: heisenbug)

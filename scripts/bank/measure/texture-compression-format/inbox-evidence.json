@@ -179,39 +179,25 @@
    "when": "2026-12-07"
   }
  ],
- "Block linear": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Crunch (DXT1)": [
+ "Crunch": [
   {
    "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
    "text": "RGB Crunched DXT1",
    "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Crunch (DXT5)": [
+  },
   {
    "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
    "text": "RGBA Crunched DXT5",
    "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Crunch (ETC1)": [
+  },
   {
    "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
    "text": "RGB Crunched ETC",
    "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Crunch (ETC2A)": [
+  },
   {
    "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
    "text": "RGBA Crunched ETC2",
@@ -331,14 +317,6 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "UASTC PAT": [
-  {
-   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
-   "text": "UASTC PAT",
-   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "VQ texture": [

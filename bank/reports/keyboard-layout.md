@@ -176,6 +176,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/keyboard-layout.md: 10.
 - Left for you in the Inbox: 96 (93 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:43 UTC (Sonnet; its 55 unsure to Opus, which answered 55; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (89): Greek, Ukrainian, Adyghe, Afrikaans, Armenian, Assamese, Belgian, Belgian French, British English, Bulgarian, Catalan, Central Kurdish, Cherokee Nation, Czech, Danish, Dutch, Estonian, Ethiopic, Faroese, Finnish, Galician, Greek Latin, Greenlandic, Gujarati, Hawaiian, Hungarian, Igbo, Irish, Italian, Japanese (JIS), Kannada, Kazakh, Kyrgyz Cyrillic, Lisu, Lithuanian, Luxembourgish, Macedonian, Malayalam, Maltese, Māori, Marathi, Meitei, Mongolian, Myanmar, Nepali, New Tai Lue, New Zealand, Nordic, Northern Sámi, Scottish Gaelic, Serbian, Sinhala, Slovak, Slovenian, Spanish, Swedish, Syriac, Tajik, Tamil, Tatar, Telugu, Tibetan, Tifinagh, Turkish, Turkmen, Uyghur, Uzbek Cyrillic, Vietnamese, Welsh, Wolof, Yoruba, Esperanto, Thai, Buginese, Guarani, Hausa, Lule Sámi, Sakha, Setswana, Skolt Sámi, Sora, Southern Sámi, Arabic Intellark, Central Atlas Tamazight, Nico Touch, Printing Telegraph, Sesotho sa Leboa, Tai Le, ETAOI keyboard.
+- Folded into an existing answer as an alias (1): EurKEY Colemak-DH -> Colemak-DH.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 2.
+- Left for you in the Inbox: 4 (1 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## keyboard-layout
 _Name a keyboard layout_
 

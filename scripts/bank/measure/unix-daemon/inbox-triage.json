@@ -1,0 +1,14 @@
+{
+ "DeviceKit": [
+  {
+   "first_why": "Linux project (predecessor of udisks/upower) with daemons; unclear if the project name counts as a daemon.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (DeviceKit was a Linux device-management framework (predecessor of udisks/upower) that provided daemons such as devkit-disks-daemon, but the project name itself is a framework/library, not a named daemon program. The Wikipedia article covers the framework, so it is not a daemon by its program name. Heisenbug tier would fit if it were accepted.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): DeviceKit (DeviceKit was a Linux device-management framework (predecessor of udisks/upower) that provided daemons such as devkit-disks-daemon, but the project name itself is a framework/library, not a named daemon program. The Wikipedia article covers the framework, so it is not a daemon by its program name. Heisenbug tier would fit if it were accepted.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Freedesktop HAL replacement; project name for its device daemons (devkit-daemon), commonly said so"
+  }
+ ]
+}

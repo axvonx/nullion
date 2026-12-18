@@ -1,0 +1,46 @@
+{
+ "CONVERT_ADD": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Documented LibreOffice Calc function (Excel-unit CONVERT), typable in cell formulas."
+  }
+ ],
+ "CONVERT_OOO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Documented LibreOffice Calc function (OOo-unit CONVERT), typable in cell formulas."
+  }
+ ],
+ "NETWORKDAYS_EXCEL2003": [
+  {
+   "first_why": "Calc compatibility variant of NETWORKDAYS; unclear if separate answer or alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "NETWORKDAYS",
+   "outcome": "aliased to NETWORKDAYS",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Calc's built-in Excel 2003 compatibility version of NETWORKDAYS"
+  }
+ ],
+ "WEEKNUM_EXCEL2003": [
+  {
+   "first_why": "Calc compatibility variant of WEEKNUM; unclear if separate answer or alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "WEEKNUM",
+   "outcome": "aliased to WEEKNUM",
+   "run": "precision check 2/2",
+   "verdict": "alias",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Calc's built-in Excel 2003 compatibility version of WEEKNUM"
+  }
+ ]
+}

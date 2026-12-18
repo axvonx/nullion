@@ -1891,3 +1891,78 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - TpAllocAlpcCompletionEx (suggested: heisenbug) — Undocumented ntdll thread pool internal.
 - TpAllocCleanupGroup (suggested: heisenbug) — Undocumented ntdll thread pool internal.
 - TpAllocIoCompletion (suggested: heisenbug) — Undocumented ntdll thread pool internal.
+
+## 2026-12-18
+
+- AppContainerRegisterSid (suggested: heisenbug) — Undocumented internal kernel32 export
+- AppContainerUnregisterSid (suggested: heisenbug) — Undocumented internal kernel32 export
+- AppXFreeMemory (suggested: heisenbug) — Undocumented internal AppX export
+- AppXGetDevelopmentMode (suggested: heisenbug) — Undocumented internal AppX export
+- AppXGetOSMaxVersionTested (suggested: heisenbug) — Undocumented internal AppX export
+- AppXGetOSMinVersion (suggested: heisenbug) — Undocumented internal AppX export
+- AppXGetPackageCapabilities (suggested: heisenbug) — Undocumented internal AppX export
+- AppXGetPackageSid (suggested: race) — Undocumented internal AppX export
+- AppXGetPackageState (suggested: heisenbug) — Undocumented internal AppX export
+- AppXLookupDisplayName (suggested: heisenbug) — Undocumented internal AppX export
+- AppXLookupMoniker (suggested: heisenbug) — Undocumented internal AppX export
+- AppXSetPackageState (suggested: heisenbug) — Undocumented internal AppX export
+- CheckAllowDecryptedRemoteDestinationPolicy (suggested: heisenbug) — Undocumented internal kernel32 export
+- CloseProfileUserMapping (suggested: heisenbug) — Undocumented internal kernel32 export used by profile service
+- ConvertToGlobalHandle (suggested: heisenbug) — Undocumented legacy Win9x-era kernel32 export
+- DisposeLZ32Handle (suggested: heisenbug) — Wine-listed internal LZ helper, not documented Windows API
+- LdrResolveDelayLoadedAPI (suggested: race) — Undocumented ntdll loader export; documented form is ResolveDelayLoadedAPI
+- NtCreateFile (suggested: off-by-one) — Scope explicitly names NtCreateFile as out
+- NtQueryQuotaInformationFile (suggested: race) — Undocumented native ntdll export
+- NtQuerySection (suggested: race) — Undocumented native ntdll export
+- NtSetBootEntryOrder (suggested: heisenbug) — Undocumented native ntdll export
+- RtlAddAccessAllowedObjectAce (suggested: leak) — Undocumented Rtl ntdll export
+- RtlAddAccessDeniedAce (suggested: leak) — Undocumented Rtl ntdll export
+- RtlAddAccessDeniedAceEx (suggested: leak) — Undocumented Rtl ntdll export
+- RtlAddAccessDeniedObjectAce (suggested: leak) — Undocumented Rtl ntdll export
+- RtlAddAuditAccessAce (suggested: leak) — Undocumented Rtl ntdll export
+- RtlAddVectoredContinueHandler (suggested: race) — Undocumented ntdll twin; documented name is AddVectoredContinueHandler
+- RtlAddVectoredExceptionHandler (suggested: race) — Undocumented ntdll twin; documented name is AddVectoredExceptionHandler
+- RtlCheckTokenMembership (suggested: race) — Undocumented ntdll export; documented name is CheckTokenMembership
+- RtlDecodePointer (suggested: race) — Undocumented ntdll twin of the documented DecodePointer
+- RtlDelete (suggested: heisenbug) — Undocumented ntdll export; not a documented Windows API.
+- RtlDosPathNameToNtPathName_U (suggested: leak) — Undocumented ntdll export, not documented Windows API
+- RtlDosPathNameToNtPathName_U_WithStatus (suggested: race) — Undocumented ntdll export, not documented Windows API
+- RtlEnterCriticalSection (suggested: leak) — Undocumented ntdll export; documented API is EnterCriticalSection
+- RtlGetAppContainerNamedObjectPath (suggested: heisenbug) — Undocumented ntdll internal export.
+- RtlGetCurrentPeb (suggested: race) — Undocumented ntdll export
+- RtlGetFullPathName_U (suggested: race) — Undocumented ntdll export
+- RtlImageDirectoryEntryToData (suggested: leak) — Undocumented ntdll export; documented one is dbghelp's
+- RtlImageNtHeader (suggested: leak) — Undocumented ntdll export; ImageNtHeader is the documented dbghelp function
+- RtlImpersonateSelf (suggested: npe) — Undocumented ntdll export; ImpersonateSelf is the documented API
+- RtlIsTextUnicode (suggested: leak) — Undocumented ntdll export behind documented IsTextUnicode
+- RtlQueryEnvironmentVariable_U (suggested: heisenbug) — Undocumented ntdll export
+- RtlRaiseStatus (suggested: race) — Undocumented ntdll export; ExRaiseStatus is the documented routine
+- RtlReleaseRelativeName (suggested: heisenbug) — Undocumented internal ntdll path-name helper
+- RtlSetAttributesSecurityDescriptor (suggested: heisenbug) — Undocumented ntdll export
+- RtlSetSecurityObject (suggested: race) — Undocumented ntdll export
+- RtlStringFromGUIDEx (suggested: heisenbug) — Undocumented ntdll export
+- RtlTryEnterCriticalSection (suggested: leak) — Undocumented Rtl twin of TryEnterCriticalSection
+- RtlWakeAllConditionVariable (suggested: race) — Undocumented Rtl twin of WakeAllConditionVariable
+- RtlWakeConditionVariable (suggested: race) — Undocumented Rtl twin of WakeConditionVariable
+- ZwAccessCheck (suggested: leak) — Not documented in WDK; undocumented native export
+- ZwAdjustPrivilegesToken (suggested: leak) — Not documented in WDK; undocumented native export
+- ZwAllocateUserPhysicalPages (suggested: heisenbug) — Not documented in WDK; undocumented native export
+- ZwAssignProcessToJobObject (suggested: race) — Not documented in WDK; undocumented native export
+- ZwDelayExecution (suggested: leak) — Undocumented native export; WDK documents KeDelayExecutionThread instead
+- ZwFindAtom (suggested: race) — Undocumented native atom export, not in WDK docs
+- ZwQueryBootEntryOrder (suggested: heisenbug) — Undocumented native boot-entry export
+- ZwQueryBootOptions (suggested: heisenbug) — Undocumented native boot-options export
+- ZwQueryDriverEntryOrder (suggested: heisenbug) — Undocumented native driver-entry export
+- ZwQueryInformationAtom (suggested: heisenbug) — Undocumented native atom export
+- ZwReplaceKey (suggested: heisenbug) — Undocumented ntdll export; not in the WDK or Win32 docs.
+- ZwRestoreKey (suggested: leak) — Undocumented ntdll export; not in the WDK or Win32 docs.
+- ZwResumeThread (suggested: leak) — Undocumented ntdll export; not in the WDK or Win32 docs.
+- ZwSaveKey (suggested: leak) — Undocumented ntdll export; not in the WDK or Win32 docs.
+- ZwSetContextThread (suggested: leak) — Undocumented ntdll export; not in the WDK or Win32 docs.
+- ZwSetDefaultUILanguage (suggested: leak) — Undocumented ntdll export; not in the WDK or Win32 docs.
+- ZwSetInformationJobObject (suggested: leak) — Undocumented ntdll export; not in the WDK or Win32 docs.
+- ZwSetInformationObject (suggested: leak) — Undocumented ntdll export; not in the WDK or Win32 docs.
+- ZwUnloadKey (suggested: leak) — Undocumented ntdll export; not in the WDK or Win32 docs.
+- RtlCopySecurityDescriptor (suggested: heisenbug) — Undocumented Rtl export; RtlCopySid is documented, this is not.
+- MapLS (suggested: heisenbug) — Undocumented Win9x thunk export, known only from Wine listings.
+- MapSL (suggested: heisenbug) — Undocumented Win9x thunk export, known only from Wine listings.

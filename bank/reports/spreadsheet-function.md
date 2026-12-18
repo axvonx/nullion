@@ -241,6 +241,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/spreadsheet-function.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-18 01:46 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): CONVERT_ADD, CONVERT_OOO.
+- Folded into an existing answer as an alias (2): NETWORKDAYS_EXCEL2003 -> NETWORKDAYS, WEEKNUM_EXCEL2003 -> WEEKNUM.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/spreadsheet-function.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## spreadsheet-function
 _Name a spreadsheet function_
 

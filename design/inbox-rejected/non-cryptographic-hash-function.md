@@ -73,3 +73,17 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Lane (suggested: heisenbug) — Lane is a cryptographic hash function, out of scope.
+
+## 2026-12-18
+
+- VHASH-32 (suggested: race) — Keyed universal hash inside the VMAC MAC; keyed MAC components are out.
+- VHASH-64 (suggested: race) — 64-bit variant of the keyed VMAC universal hash; keyed MACs are out.
+- SHA-1 (suggested: npe) — SHA-1 is a cryptographic hash, out of scope.
+- SHA-256 (suggested: npe) — SHA-256 is cryptographic (SHA-2), out of scope.
+- MD5 (suggested: npe) — MD5 is a cryptographic hash, out of scope.
+- SHA-3 (suggested: leak) — SHA-3 is cryptographic, out of scope.
+- RIPEMD | rmd128 | rmd160 | rmd256 | RIPEMD-128 | RIPEMD-160 | RIPEMD-256 (suggested: race) — RIPEMD is a cryptographic hash family, out of scope.
+- BLAKE2 | blake2b | blake2s (suggested: race) — BLAKE2 is cryptographic, explicitly out of scope.
+- Edon-R (suggested: heisenbug) — Edon-R is a cryptographic hash (SHA-3 candidate), out of scope.
+- Chaskey (suggested: heisenbug) — Chaskey is a MAC, keyed, out of scope.
+- VMAC (suggested: heisenbug) — VMAC is a MAC, out of scope.

@@ -6,6 +6,7 @@
   "DSTM": "https://en.wikipedia.org/wiki/Software_transactional_memory",
   "Hekaton": "https://learn.microsoft.com/en-us/sql/relational-databases/in-memory-oltp/overview-and-usage-scenarios",
   "Hybrid NOrec": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "Index locking": "https://en.wikipedia.org/wiki/Index_locking",
   "LogTM": "https://en.wikipedia.org/wiki/Transactional_memory",
   "McRT-STM": "https://en.wikipedia.org/wiki/Software_transactional_memory",
   "NOrec": "https://en.wikipedia.org/wiki/Software_transactional_memory",
@@ -15,6 +16,7 @@
   "TL2": "https://en.wikipedia.org/wiki/Software_transactional_memory",
   "TLRW": "https://en.wikipedia.org/wiki/Software_transactional_memory",
   "TinySTM": "https://en.wikipedia.org/wiki/Software_transactional_memory",
+  "basic timestamp ordering": "https://en.wikipedia.org/wiki/Timestamp-based_concurrency_control",
   "commitment ordering": "https://en.wikipedia.org/wiki/Commitment_ordering",
   "locks with ordered sharing": "https://en.wikipedia.org/wiki/Locks_with_ordered_sharing",
   "multiple granularity locking": "https://en.wikipedia.org/wiki/Multiple_granularity_locking",
@@ -27,7 +29,6 @@
   "transactional mutex lock": "https://en.wikipedia.org/wiki/Software_transactional_memory",
   "two-phase locking": "https://en.wikipedia.org/wiki/Two-phase_locking",
   "wait-die": "https://en.wikipedia.org/wiki/Deadlock_prevention_algorithms",
-  "basic timestamp ordering": "https://en.wikipedia.org/wiki/Timestamp-based_concurrency_control",
   "wound-wait": "https://en.wikipedia.org/wiki/Deadlock_prevention_algorithms"
  }
 }

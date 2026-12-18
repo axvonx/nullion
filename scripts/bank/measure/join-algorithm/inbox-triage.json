@@ -1,0 +1,38 @@
+{
+ "Colocated join": [
+  {
+   "first_why": "Colocated join is a real distributed join strategy, but generic placement-based; no source, owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Parallel hash join (Generic description of running a hash join in parallel (a known parallel DBMS technique) rather than a distinct named algorithm; no source line. Not a separate named kind beyond the hash family. Tier 'race' is also too deep for something this generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named distributed join strategy in Citus, Greenplum and CockroachDB docs"
+  }
+ ],
+ "Parallel hash join": [
+  {
+   "first_why": "Parallel hash join is a real method but may count as generic hash family; owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic description of running a hash join in parallel (a known parallel DBMS technique) rather than a distinct named algorithm; no source line. Not a separate named kind beyond the hash family. Tier 'race' is also too deep for something this generic.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Parallel hash join (Generic description of running a hash join in parallel (a known parallel DBMS technique) rather than a distinct named algorithm; no source line. Not a separate named kind beyond the hash family. Tier 'race' is also too deep for something this generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named variant with a shared hash table, documented in PostgreSQL 11+ and papers"
+  }
+ ],
+ "Worst-case optimal join": [
+  {
+   "first_why": "Names a class of algorithms, not one named algorithm; Wikipedia page exists, scope lists specific ones.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Parallel hash join (Generic description of running a hash join in parallel (a known parallel DBMS technique) rather than a distinct named algorithm; no source line. Not a separate named kind beyond the hash family. Tier 'race' is also too deep for something this generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Names a class of algorithms, like the Hash family, not one algorithm"
+  }
+ ]
+}

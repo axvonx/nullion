@@ -1141,3 +1141,31 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - AMD Athlon | Athlon (suggested: npe) — Athlon is a brand/product line, which the scope excludes
 - AMD Athlon 64 | Athlon 64 (suggested: npe) — Athlon 64 is a brand/product line, which the scope excludes
 - Intel 8061 (suggested: heisenbug) — Intel 8061 is a microcontroller for engine control.
+
+## 2026-12-18
+
+- AMD K10 series APUs | K10 series APUs (suggested: leak) — Generic series heading for Llano-era APUs, not one named design.
+- Pentium 4 Extreme Edition | Pentium 4 EE (suggested: leak) — Pentium 4 EE is a SKU of a brand ruled out.
+- TMS 1000 (suggested: leak) — TMS1000 is a microcontroller with on-chip ROM/RAM.
+- NEC V850 | V850 (suggested: heisenbug) — V850 is a 32-bit microcontroller family.
+- Intel AZ210 (suggested: heisenbug) — Smartphone, not a processor
+- Unicore (suggested: heisenbug) — Instruction set architecture name
+- Intel Atom CE | Atom CE (suggested: race) — Product line brand, not one design
+- Intel Bonnell / Saltwell | Bonnell Saltwell (suggested: heisenbug) — Two microarchitectures combined into one string; not a single answer.
+- Sandy Bridge-EP-8 (suggested: heisenbug) — Die configuration of Sandy Bridge-EP, not a separate design.
+- Sandy Bridge-HE-4 (suggested: heisenbug) — Die configuration variant of Sandy Bridge, like Coffee Lake-R; not a separate answer.
+- Texas Instruments TMS1000 (suggested: race) — TMS1000 is a 4-bit microcontroller family with on-chip ROM/RAM.
+- Texas Instruments TMS1100 (suggested: heisenbug) — TMS1100 is a microcontroller, like TMS1000.
+- Texas Instruments TMS7000 (suggested: race) — TMS7000 is an 8-bit microcontroller family.
+- Texas Instruments TMS7020 (suggested: heisenbug) — TMS7020 is a TMS7000-family microcontroller.
+- Tigerton-DC (suggested: heisenbug) — Die variant of Tigerton, a stepping- or SKU-level name.
+- Wolfdale-CL (suggested: race) — Die variant of Wolfdale; not a separate design.
+- Wolfdale-DP (suggested: race) — Die variant of Wolfdale; not a separate design.
+- Yorkfield-6M (suggested: race) — Die variant of Yorkfield; a SKU-level name.
+- 3002 (suggested: heisenbug) — 2-bit bit-slice element, not a single-chip CPU
+- Baikal | Baikal CPU (suggested: race) — Brand and family name spanning several chips; Baikal-T1 already in
+- IBM RAD6000 (suggested: race) — RAD6000 is a radiation-hardened computer, not a single chip.
+- Motorola MC10800 (suggested: heisenbug) — ECL bit-slice family, not a single-chip CPU
+- PowerPC 5000 (suggested: heisenbug) — Mostly automotive flash microcontrollers
+- SpursEngine (suggested: heisenbug) — SpursEngine is a Cell-derived stream coprocessor, not a general CPU.
+- Xeon Phi (suggested: leak) — Intel product line or brand, like Pentium; generations are separate answers

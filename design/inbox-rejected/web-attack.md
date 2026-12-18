@@ -20,3 +20,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Denial of Service (suggested: off-by-one) — Generic attack, not web-specific; scope excludes generic attacks. Though OWASP lists it, DoS is general.
 - Web shell (suggested: leak) — A web shell is a malicious tool/payload planted after compromise, not an attack kind.
+
+## 2026-12-18
+
+- Downgrade attack (suggested: leak) — Generic protocol attack (TLS, SSH, Bluetooth); not web-specific, like man-in-the-middle
+- Form grabbing (suggested: race) — Form grabbing is a malware technique for stealing form data, not a web attack class.
+- Pharming (suggested: leak) — DNS or hosts-file redirection to fake sites; phishing-adjacent, not an attack on web apps

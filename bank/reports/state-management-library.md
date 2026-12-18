@@ -210,3 +210,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/state-management-library.md: 3.
 - Left for you in the Inbox: 19 (19 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 02:53 UTC (Sonnet; its 13 unsure to Opus, which answered 10; precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Redux ORM, Vuex-Alt, angular-model, reim, hez, alfa, elfi, Jumpsuit, react-simplified, vuex-redux.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/state-management-library.md: 5.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

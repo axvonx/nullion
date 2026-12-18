@@ -1,0 +1,217 @@
+{
+ "AMD Horus": [
+  {
+   "first_why": "AMD Horus is a real GPU design for Xbox 360 era or later; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Opteron HyperTransport interconnect chip, not a GPU"
+  }
+ ],
+ "ATI Rage Pro": [
+  {
+   "outcome": "left: the precision guard flagged it (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "ATI Rage Pro is a named Rage-generation design; legacy vendor design"
+  }
+ ],
+ "Imageon": [
+  {
+   "first_why": "ATI/AMD handheld GPU line later Qualcomm Adreno; product family, not clearly architecture",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "ATI handheld GPU family, the predecessor line of Adreno"
+  }
+ ],
+ "Intel GMA Gen3": [
+  {
+   "first_why": "Intel GMA Gen3 is a named Intel Gen generation; plausible architecture",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Intel graphics Gen3 generation, a named Gen architecture"
+  }
+ ],
+ "Intel GMA Gen4": [
+  {
+   "first_why": "Intel GMA Gen4 is a named Intel Gen generation; plausible architecture",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Intel graphics Gen4 generation, a named Gen architecture"
+  }
+ ],
+ "Intel i740": [
+  {
+   "outcome": "left: the precision guard flagged it (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Intel i740 is a legacy Intel graphics design, named generation"
+  }
+ ],
+ "Intel i752": [
+  {
+   "first_why": "i752 is a real Intel graphics chip; chip versus architecture unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Single Intel graphics chip or product, not an architecture"
+  }
+ ],
+ "Intel740": [
+  {
+   "of": "Intel i740",
+   "outcome": "left: alias of 'Intel i740', which is no tiered answer",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Intel740 is the same chip as i740"
+  }
+ ],
+ "NV2": [
+  {
+   "first_why": "NV2 was a cancelled NVIDIA chip; real codename but not clearly an architecture",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "NVIDIA's NV1-successor design generation, cancelled but named"
+  }
+ ],
+ "NV2A": [
+  {
+   "first_why": "Xbox GPU; console design with named chip, could count as legacy console design",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Original Xbox GPU design, a console GPU in scope"
+  }
+ ],
+ "Navi 1x": [
+  {
+   "first_why": "Navi 1x is a family grouping; scope allows Navi as family name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RDNA",
+   "outcome": "aliased to RDNA",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Navi 1x family is the RDNA 1 generation"
+  }
+ ],
+ "Navi 2x": [
+  {
+   "first_why": "Navi 2x is a family grouping; scope allows Navi as family name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RDNA 2",
+   "outcome": "aliased to RDNA 2",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Navi 2x family is the RDNA 2 generation"
+  }
+ ],
+ "Navi 3X": [
+  {
+   "first_why": "Navi 3x is a family grouping; scope allows Navi as family name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RDNA 3",
+   "outcome": "aliased to RDNA 3",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Navi 3x family is the RDNA 3 generation"
+  }
+ ],
+ "Navi 4X": [
+  {
+   "first_why": "Navi 4x is a family grouping; scope allows Navi as family name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RDNA 4",
+   "outcome": "aliased to RDNA 4",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Navi 4x family is the RDNA 4 generation"
+  }
+ ],
+ "PICA200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "PICA200 is the Nintendo 3DS GPU design, a named console GPU"
+  }
+ ],
+ "Polaris (Arctic Islands)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:55 UTC",
+   "why": ""
+  }
+ ],
+ "Reality Coprocessor": [
+  {
+   "first_why": "N64 GPU/coprocessor named design; arguably a legacy console GPU, not clearly an architecture name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "N64's named GPU design, a legacy console GPU like Xenos or RSX"
+  }
+ ],
+ "Riva TNT2": [
+  {
+   "first_why": "Riva TNT2 is a product line; NVIDIA architecture is arguably Riva TNT family",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "NV5-generation NVIDIA design family, a legacy vendor generation name"
+  }
+ ],
+ "Vera Rubin": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Vera Rubin is a person; the architecture is Rubin"
+  }
+ ]
+}

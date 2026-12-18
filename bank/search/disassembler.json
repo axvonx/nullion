@@ -18,6 +18,8 @@
  "Hopper": "Hopper disassembler reverse engineering",
  "udis86": "udis86 x86 disassembler library",
  "Binary Ninja": "Binary Ninja reverse engineering disassembler",
+ "otool": "otool macOS Mach-O disassembler",
+ "OllyDbg": "OllyDbg x86 debugger",
  "RetDec": "RetDec retargetable decompiler Avast",
  "ildasm": "ildasm .NET IL disassembler",
  "Androguard": "Androguard Android analysis Python disassembler",
@@ -40,7 +42,8 @@
  "SharpDisasm": "SharpDisasm .NET x86 disassembler",
  "objconv": "objconv Agner Fog disassembler",
  "obj2asm": "obj2asm OMF object file disassembler",
- "otool": "otool macOS Mach-O disassembler",
+ "PE Explorer": "PE Explorer PE file disassembler",
+ "Relyze": "Relyze disassembler reverse engineering software",
  "Boomerang": "Boomerang decompiler",
  "Snowman": "Snowman decompiler",
  "r2ghidra": "r2ghidra radare2 Ghidra decompiler plugin",
@@ -77,5 +80,6 @@
  "REC Studio": "REC Studio decompiler executable",
  "BeaEngine": "BeaEngine x86 disassembler library",
  "rev.ng": "rev.ng binary decompiler",
+ "Cerbero Profiler": "Cerbero Profiler binary disassembler",
  "WDasm": "WDasm Windows disassembler"
 }

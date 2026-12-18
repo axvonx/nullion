@@ -1,0 +1,390 @@
+{
+ "Amorphous computing": [
+  {
+   "first_why": "Amorphous computing is a computing paradigm/model; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Research field or paradigm, not a specific formal model"
+  }
+ ],
+ "CARDIAC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "CARDIAC is a named cardboard model computer teaching abstraction; listed in Models of computation category."
+  }
+ ],
+ "Context-sensitive grammar": [
+  {
+   "first_why": "Context-sensitive grammar is a grammar class, borderline; same as Type-1.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named rewriting-system class in the Chomsky hierarchy"
+  }
+ ],
+ "DNA computing": [
+  {
+   "first_why": "DNA computing is a paradigm listed under Models of computation; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Unconventional computing field and hardware, not a specific formal model"
+  }
+ ],
+ "Factor oracle": [
+  {
+   "first_why": "Factor oracle is an automaton-like data structure for string matching; more algorithmic.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Substring-index data structure built as an automaton, not a computation model"
+  }
+ ],
+ "Formal grammar": [
+  {
+   "first_why": "Formal grammar is a generative formalism, not strictly a machine; borderline.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.)",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named rewriting-system formalism, listed under automata and models of computation"
+  }
+ ],
+ "Growing context-sensitive grammar": [
+  {
+   "first_why": "Growing context-sensitive grammar is a grammar class; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A restricted grammar class, not a model of computation; it is a language-theory formalism.)",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named grammar class, a rewriting formalism"
+  }
+ ],
+ "Gödel machine": [
+  {
+   "first_why": "Gödel machine is a theoretical self-improving model; not clearly computation model.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Hypothetical self-improving AI program, not a model of computation"
+  }
+ ],
+ "Indexed grammar": [
+  {
+   "first_why": "Indexed grammar is a formal grammar class; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.)",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named grammar formalism (Aho), a rewriting system"
+  }
+ ],
+ "Interactive computation": [
+  {
+   "first_why": "Interactive computation is a model concept (persistent Turing machines); borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "General concept or paradigm, not a named formal model"
+  }
+ ],
+ "LOTOS": [
+  {
+   "first_why": "LOTOS is a process-algebra-based specification language; language vs calculus borderline.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Process-algebra specification formalism, listed under process calculi"
+  }
+ ],
+ "Learning automaton": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Learning automaton is a machine learning algorithm, not a computation model."
+  }
+ ],
+ "Levenshtein automaton": [
+  {
+   "first_why": "Levenshtein automaton is a finite automaton for string matching; more algorithmic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Specific automaton built for string matching; an algorithm, not a model"
+  }
+ ],
+ "Life-like cellular automaton": [
+  {
+   "first_why": "Life-like cellular automaton is a family of cellular automata; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named family of cellular automata"
+  }
+ ],
+ "Linear graph grammar": [
+  {
+   "first_why": "Linear graph grammar is a graph rewriting formalism; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.)",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named graph-rewriting formalism"
+  }
+ ],
+ "Matrix grammar": [
+  {
+   "first_why": "Matrix grammar is a regulated rewriting formalism; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.)",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named regulated-rewriting grammar formalism"
+  }
+ ],
+ "McCarthy formalism": [
+  {
+   "first_why": "McCarthy formalism is a recursion-theoretic formalism for computable functions; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named formalism defining computable functions"
+  }
+ ],
+ "Non-local quantum computation": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Non-local quantum computation is a task/method, not a named computation model."
+  }
+ ],
+ "Polynomial-time Turing machine": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Complexity-bounded Turing machine descriptor, not a distinct named model; complexity class related."
+  }
+ ],
+ "Primitive recursive functional": [
+  {
+   "first_why": "Primitive recursive functional is a type-theoretic notion; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Class of functionals in proof theory, not a computation model"
+  }
+ ],
+ "Production system": [
+  {
+   "first_why": "Production system is a rule-based computation formalism; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Post-style rule-based computation formalism"
+  }
+ ],
+ "Q-systems": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Q-systems is a named rewriting-system formalism from Colmerauer."
+  }
+ ],
+ "Quantum walk": [
+  {
+   "first_why": "Quantum walk is a quantum computation model (universal), borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.)",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Universal model of quantum computation"
+  }
+ ],
+ "Reo": [
+  {
+   "first_why": "Reo is a coordination model/language based on channel connectors; borderline.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Channel-based coordination model, listed under models of computation"
+  }
+ ],
+ "Single pushout graph rewriting": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Single pushout graph rewriting is a named rewriting-system approach."
+  }
+ ],
+ "Straight-line program": [
+  {
+   "first_why": "Straight-line program is a computation representation; borderline with circuits.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named model of computation in algebraic complexity theory"
+  }
+ ],
+ "Tagged deterministic finite automaton": [
+  {
+   "first_why": "Tagged DFA is an automaton variant for regex submatching; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named automaton variant, listed under automata"
+  }
+ ],
+ "Top-down parsing language": [
+  {
+   "first_why": "Top-down parsing language is a formal grammar-like parsing formalism; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Analytic grammar formalism for parsing, not a model of computation."
+  }
+ ],
+ "Tree-adjoining grammar": [
+  {
+   "first_why": "Tree-adjoining grammar is a formal grammar formalism; grammar borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.)",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named formal grammar formalism with a precise definition"
+  }
+ ],
+ "Tuple relational calculus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Tuple relational calculus is a database query calculus, not a computation model."
+  }
+ ],
+ "Type-0 grammar": [
+  {
+   "first_why": "Type-0 grammar is a Chomsky hierarchy class; grammar borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.)",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Unrestricted grammar, a rewriting system equivalent to Turing machines"
+  }
+ ],
+ "Type-1 grammar": [
+  {
+   "first_why": "Type-1 grammar is a Chomsky hierarchy class; grammar borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Context-sensitive grammar",
+   "outcome": "left: alias of 'Context-sensitive grammar', which is no tiered answer",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Type-1 is the Chomsky name for context-sensitive grammar"
+  }
+ ],
+ "UML state machine": [
+  {
+   "first_why": "UML state machine is a notation variant of statecharts; borderline model.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named state-machine formalism, listed under models of computation and automata"
+  }
+ ],
+ "Wang tile": [
+  {
+   "first_why": "Wang tiles are a tiling model, Turing-universal; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 5/10; below 90%: every accepted line reviewed (1 more, 0 more flagged); flagged (stayed in the Inbox): Type-0 grammar (Chomsky hierarchy class of grammars (equivalent to Turing machines), not a distinct computational model. It is a language class, and the evidence is only a disambiguation page.); Quantum walk (A quantum analogue of random walks. It is used as a universal computation model in the literature, but it is chiefly a process or algorithmic primitive, and the evidence only describes it as a variation of random walks.); Linear graph grammar (A graph grammar type that generates graph languages, a rewriting formalism for graphs rather than a named computational model. Weak evidence and a thin link to the category.); Indexed grammar (A formal grammar type that generates a language class, not a model of computation. The source line is only a category label ('Language theory'). The matching automaton is the nested stack automaton.); Formal grammar (A formal grammar is a generative rule system in formal language theory, listed in the automata category, but it is not itself a model of computation; tier 'Null pointer exception' is also too common. Though Wikipedia lists it, grammars are neighbouring-domain concepts.); Matrix grammar (A regulated-rewriting grammar type from formal language theory, not a computational model in the sense of the scope.); Tree-adjoining grammar (A linguistic grammar formalism, not a model of computation; the automata page lists it only as a grammar. Tier would be deeper anyway.); Growing context-sensitive grammar (A restricted grammar class, not a model of computation; it is a language-theory formalism.); Context-sensitive grammar (A grammar class (Chomsky hierarchy), not a computational model; its equivalent machine is the linear bounded automaton. Memory leak tier is also too common.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Wang tiling is a named Turing-universal formal model in computation theory."
+  }
+ ]
+}

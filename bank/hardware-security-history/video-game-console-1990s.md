@@ -63,14 +63,6 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
   note: Casio's 1995 Japan-only console was marketed to girls and had a built-in thermal printer that printed screenshots as stickers.
 
 ## Inbox
-- Terebikko (suggested: heisenbug)
 - PocketStation (suggested: race)
-- Zemmix (suggested: heisenbug)
-- Children's Discovery System (suggested: heisenbug)
-- Mattel Children's Discovery System (suggested: heisenbug)
-- Palmtex Portable Videogame System (suggested: heisenbug)
 - Dendy (suggested: race)
-- PC-50x family (suggested: heisenbug)
 - Pegasus (suggested: race)
-- TeraDrive (suggested: race)
-- Turnir (suggested: heisenbug)

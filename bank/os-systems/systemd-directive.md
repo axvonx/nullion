@@ -525,4 +525,3 @@ id: systemd-directive · domain: os-systems · status: approved
 
 ## Inbox
 - OOMRules (suggested: heisenbug)
-- RootDirectoryFileDescriptor (suggested: heisenbug)

@@ -35,6 +35,7 @@ id: parser-generator · domain: languages-tools · status: approved
 - Treetop (auto)
 - textX (auto)
 - Parsimonious | https://github.com/erikrose/parsimonious (auto)
+- Parboiled (auto)
 
 ## Race condition
 - Coco/R (auto)
@@ -47,7 +48,7 @@ id: parser-generator · domain: languages-tools · status: approved
 - JS/CC (auto)
 - LISA (auto)
 - LLLPG | Loyc LL(k) Parser Generator (auto)
-- LPG (auto)
+- LPG | LALR Parser Generator (auto)
 - Lezer | Lezer [ 24 ] [ 25 ] [ 26 ] (auto)
 - NPEG (auto)
 - Nemerle.Peg (auto)
@@ -72,6 +73,8 @@ id: parser-generator · domain: languages-tools · status: approved
 - Toy Parser Generator | TPG (auto)
 - Parsley | https://parsley.readthedocs.io/en/latest/ (auto)
 - Arpeggio (auto)
+- LPeg (auto)
+- PyPy rlib (auto)
 
 ## Heisenbug
 - JetPAG (auto)
@@ -143,29 +146,21 @@ id: parser-generator · domain: languages-tools · status: approved
 - vembyr (auto)
 - cpp-peglib | peglib (auto)
 - Essence | Essence [ 14 ] (auto)
+- CSLY (auto)
+- PyLeri (auto)
+- Lambda PEG (auto)
+- Parser Objects (auto)
+- chilon (auto)
+- grammar::peg (auto)
+- peg.rkt (auto)
+- xtc (auto)
 
 ## Bit Flip
 - S/SL | S/SL programming language
   note: The University of Toronto's table-driven Syntax/Semantic Language, used to build the Concurrent Euclid, PT Pascal and Turing compilers.
 
 ## Inbox
-- LPeg (suggested: race)
-- Parboiled (suggested: leak)
 - Boost.Spirit 2 | Spirit2 (suggested: heisenbug)
-- CSLY (suggested: heisenbug)
-- PyLeri (suggested: heisenbug)
-- PyPEG (suggested: race)
-- neogeny (suggested: heisenbug)
-- Lambda PEG (suggested: heisenbug)
-- Orlando Hill (suggested: heisenbug)
-- Parser Objects (suggested: heisenbug)
-- PyPy rlib (suggested: race)
-- Tunnel Parsing (suggested: heisenbug)
-- chilon (suggested: heisenbug)
-- grammar::peg (suggested: heisenbug)
 - PLY (Python Lex-Yacc) | http://www.dabeaz.com/ply/ (suggested: leak)
 - lrparsing | https://pypi.org/project/lrparsing/ (suggested: race)
-- peg.rkt (suggested: heisenbug)
-- xtc (suggested: heisenbug)
 - Camlp4 (suggested: race)
-- Regulus Grammar Compiler (suggested: heisenbug)

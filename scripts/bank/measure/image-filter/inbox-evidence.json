@@ -7,14 +7,6 @@
    "when": "2026-12-07"
   }
  ],
- "CIELAB transform": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "COSFIRE": [
   {
    "source": "https://en.wikipedia.org/wiki/COSFIRE",
@@ -111,14 +103,6 @@
    "when": "2026-12-06"
   }
  ],
- "Harris corner detector": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Edge_detection",
-   "text": "Harris operator",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Hessian filter": [
   {
    "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
@@ -200,14 +184,6 @@
   {
    "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
    "text": "majority",
-   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Maximum filter": [
-  {
-   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
-   "text": "skimage.filters.rank.maximum",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -300,14 +276,6 @@
    "when": "2026-12-07"
   }
  ],
- "Rank filter": [
-  {
-   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
-   "text": "rank",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Ridge detector": [
   {
    "source": "https://en.wikipedia.org/wiki/Edge_detection",
@@ -378,14 +346,6 @@
    "when": "2026-12-06"
   }
  ],
- "Shapiro": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Kernel_(image_processing)",
-   "text": "Shapiro",
-   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Sobel (horizontal)": [
   {
    "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
@@ -410,14 +370,6 @@
    "when": "2026-12-07"
   }
  ],
- "Structure tensor": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Edge_detection",
-   "text": "Structure tensor Generalized structure tensor",
-   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Wiener deconvolution": [
   {
    "source": "https://en.wikipedia.org/wiki/Wiener_deconvolution",
@@ -434,10 +386,10 @@
    "when": "2026-12-06"
   }
  ],
- "Zero-crossing": [
+ "dilation": [
   {
-   "source": "https://en.wikipedia.org/wiki/Edge_detection",
-   "text": "zero-crossing",
+   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
+   "text": "skimage.filters.rank.maximum",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -486,6 +438,14 @@
    "text": "cv::pyrMeanShiftFiltering",
    "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
    "when": "2026-12-07"
+  }
+ ],
+ "median filter": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "rank",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "morphological gradient": [

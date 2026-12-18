@@ -7,14 +7,6 @@
    "when": "2026-12-07"
   }
  ],
- "2^n + 1": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000051",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "A000918 (2^n - 2)": [
   {
    "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
@@ -42,14 +34,6 @@
   {
    "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
    "text": "A000012",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Arithmetico-geometric sequence": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
-   "text": "Arithmetico-geometric",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -89,14 +73,6 @@
   {
    "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
    "text": "A000123",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Binomial(n,4)": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000332",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -164,14 +140,6 @@
    "when": "2026-12-06"
   }
  ],
- "Characteristic function of 0": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000007",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Chen prime": [
   {
    "source": "https://en.wikipedia.org/wiki/Chen_prime",
@@ -185,22 +153,6 @@
    "source": "https://en.wikipedia.org/wiki/Cousin_prime",
    "text": "Prime numbers which differ by 4",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Cunningham chain": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cunningham_chain",
-   "text": "Type of sequence of prime numbers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Directed graphs": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000273",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -303,14 +255,6 @@
    "when": "2026-12-07"
   }
  ],
- "Fibonacci numbers minus one": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000071",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Fibonacci word": [
   {
    "source": "https://en.wikipedia.org/wiki/Fibonacci_word",
@@ -350,21 +294,6 @@
   {
    "source": "batch-00.txt line 232",
    "text": "Fourth power",
-   "under": "Wikipedia Category:Integer sequences (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Fractal sequence": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Integer_sequences",
-   "text": "Fractal sequence",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 233",
-   "text": "Fractal sequence",
    "under": "Wikipedia Category:Integer sequences (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
@@ -439,14 +368,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Initial digit of 2^n": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000030",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Integer complexity": [
@@ -836,20 +757,6 @@
    "when": "2026-12-07"
   }
  ],
- "Products of consecutive primes": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names",
-   "text": "A002386",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A002386",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Proth primes": [
   {
    "source": "unknown",
@@ -910,36 +817,12 @@
    "when": "2026-12-06"
   }
  ],
- "Regions formed by diagonals of a convex n-gon": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000127",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Riordan numbers": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Integer_sequences",
    "text": "Riordan number",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Rooted non-separable planar maps with n edges": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000139",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Rooted planar bridgeless cubic maps": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000309",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Rough numbers": [
@@ -1020,14 +903,6 @@
    "when": "2026-12-07"
   }
  ],
- "Sign sequence": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Sign_sequence",
-   "text": "Sequence of numbers consisting of 1 and -1",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Sixth powers": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Integer_sequences",
@@ -1041,14 +916,6 @@
    "under": "Wikipedia Category:Integer sequences (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Smallest prime >= n": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000015",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Sophie Germain primes": [
@@ -1101,14 +968,6 @@
    "when": "2026-12-06"
   }
  ],
- "Square-difference-free set": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Square-difference-free_set",
-   "text": "Numbers whose differences are not squares",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Stern primes": [
   {
    "source": "https://en.wikipedia.org/wiki/Stern_prime",
@@ -1143,30 +1002,6 @@
   {
    "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
    "text": "A000593",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Sum of partition numbers": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000070",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Sum-of-four-squares representation count": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000118",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Sums of squares": [
-  {
-   "source": "https://oeis.org/wiki/Category:Integer_sequences",
-   "text": "Sums of squares",
    "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1317,21 +1152,6 @@
    "when": "2026-12-07"
   }
  ],
- "k-regular sequence": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Integer_sequences",
-   "text": "K-regular sequence",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 291",
-   "text": "K-regular sequence",
-   "under": "Wikipedia Category:Integer sequences (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "lower Wythoff sequence": [
   {
    "source": "https://oeis.org/wiki/Template:Sequence/list/names",
@@ -1346,19 +1166,19 @@
    "when": "2026-12-07"
   }
  ],
- "n^n": [
-  {
-   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
-   "text": "A000312",
-   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "natural numbers": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "pentatope numbers": [
+  {
+   "source": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
+   "text": "A000332",
+   "via": "authority-finds.py (integer-sequence.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "posets (unlabeled)": [

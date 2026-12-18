@@ -44,3 +44,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - leap year (suggested: npe) — Leap year is a calendar concept, not a bug.
+
+## 2026-12-18
+
+- Boeing 787 (suggested: race) — Aircraft name, not a bug; the 248-day overflow bug is separate.
+- HP 3000 (suggested: heisenbug) — Computer product name, not a named date bug.
+- Lotus 1-2-3 (suggested: race) — Spreadsheet product; its 1900 leap-year bug needs a bug name.
+- leap years (suggested: npe) — Generic concept of leap years, not a named bug.
+- Year 2007 problem (suggested: race) — Concerns 2007 daylight-saving rule changes, which are out of scope.

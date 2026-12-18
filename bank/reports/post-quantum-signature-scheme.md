@@ -73,3 +73,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
 - Left for you in the Inbox: 4 (3 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:00 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 2/3; flagged (stayed in the Inbox): PRISM (No source; kept from model memory. I know no post-quantum signature scheme named PRISM (the Wikipedia PRISM is a surveillance program or model checker), so I can't confirm it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): HFE, PORS.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
+- Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

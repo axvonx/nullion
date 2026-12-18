@@ -186,3 +186,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/image-filter.md: 1.
 - Left for you in the Inbox: 26 (24 unsure, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:30 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 7/10, second sample 2/4; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Hysteresis thresholding (A thresholding step used in Canny, not an image filter per se; listed in scikit-image but it is a technique stage, not a named filter.); Huang's algorithm (Wikipedia's Huang's algorithm is a distributed termination detection algorithm, a namesake, not the Huang median filter.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling in real-time rendering, not an image filter itself; no source evidence.); Ridge filter (Listed on Kernel (image processing) as a ridge/edge-detection kernel, but that is a generic kernel description. Ridge detection is a generic task, not a distinct named algorithm. Also the evidence is only a namesake Wikipedia article.); Farid horizontal (farid_h is a scikit-image function name (skimage.filters.farid_h) for the horizontal component of the Farid-Simoncelli edge filter; an API call/binding. The named kind is the Farid filter, not this function.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): YCbCr transform, Hessian filter, Percentile filter, Entropy filter, Census transform, Line integral convolution, Mean shift, Quadrature filter, Wiener deconvolution.
+- Folded into an existing answer as an alias (2): Rank filter -> median filter, Maximum filter -> dilation.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/image-filter.md: 5.
+- Left for you in the Inbox: 10 (8 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

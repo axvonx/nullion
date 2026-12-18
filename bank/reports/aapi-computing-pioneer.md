@@ -207,6 +207,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/aapi-computing-pioneer.md: 3.
 - Left for you in the Inbox: 35 (35 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:52 UTC (Sonnet; its 35 unsure to Opus, which answered 32; precision check 5/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Subbarao Kambhampati (Real AI researcher (Arizona State, AAAI president), but there is no source line and I'm unsure Wikipedia classifies him as Asian American.); Ravi Sandhu (Real computer security researcher (RBAC, UTSA), but there is no source line and I'm unsure of the Asian American classification; unsure so rejected.); Divya Narendra (American businessman and co-founder of ConnectU, known for the Facebook lawsuit; notability is business and legal, not documented computing work, and the evidence shows no Asian American classification.); Prabhat Mishra (Prabhat Mishra is an Indian-American computer science professor (University of Florida), but I'm not sure he is classified as Asian American on Wikipedia; unsure, so rejected.); Guy Kawasaki (Japanese American, but notable as an Apple evangelist and marketer, venture capitalist and author rather than for documented computing work of his own; borderline, rejected.); Syed Jafar (The article is probably the wireless/information-theory EE professor, whose computing notability and AAPI classification on Wikipedia are doubtful. I am unsure, so false.); Baiju Bhatt (Listed as Asian American, but he is known as a co-founder of Robinhood, a brokerage fintech company. His notability is financial rather than computing, so it is out of scope.); Crystal Lee (The name is on a Taiwanese Americans list, but I cannot confirm that this Crystal Lee is a computing pioneer. I am unsure, so false.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Dennis Hong, Ashutosh Saxena, Amar Gupta, Rakesh Agrawal, Ramesh Govindan, Apoorva Mehta, Jianlin Cheng, Sebastian Seung, Thomas Zacharia, Yuanyuan Zhou.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/aapi-computing-pioneer.md: 14.
+- Left for you in the Inbox: 11 (11 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## aapi-computing-pioneer
 _Name an Asian American or Pacific Islander computing pioneer_
 

@@ -1,0 +1,47 @@
+{
+ "CLA/cla-completed-template": [
+  {
+   "first_why": "Likely an RR type CLA with a template reference; the line isn't a typeable name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Registry reference fragment (CLA plus template filename), not a typeable type name."
+  }
+ ],
+ "DELEG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "DELEG is listed in the IANA DNS parameters registry as a registered RR type."
+  }
+ ],
+ "EXTERR": [
+  {
+   "first_why": "'exterr' is probably a registry anchor for extended error codes, not an RR type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Registry anchor for Extended DNS Error codes, not an RR type."
+  }
+ ],
+ "NXNAME": [
+  {
+   "first_why": "Registered type 128 but a meta-type barred from zone data; scope excludes such pseudo-types.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:57 UTC",
+   "why": "Meta-type 128 with no zone data; scope excludes such pseudo-types."
+  }
+ ]
+}

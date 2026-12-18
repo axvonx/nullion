@@ -14,6 +14,7 @@
  "strong snapshot isolation": "strong snapshot isolation transactions",
  "strict timestamp ordering": "strict timestamp ordering concurrency control",
  "TLRW": "TLRW read write locks software transactional memory",
+ "Index locking": "index locking database concurrency control",
  "TicToc": "TicToc timestamp-based concurrency control database",
  "locks with ordered sharing": "locks with ordered sharing concurrency control",
  "ERMIA": "ERMIA snapshot isolation database concurrency control",

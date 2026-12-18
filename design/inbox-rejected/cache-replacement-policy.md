@@ -13,3 +13,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Bélády's algorithm | Bélády's (suggested: race) — Belady's MIN/OPT is an offline oracle, ruled out by scope.
 - Clairvoyant (suggested: race) — Clairvoyant is Belady's offline oracle, out of scope.
 - Clairvoyant algorithm | the clairvoyant algorithm (suggested: race) — Clairvoyant algorithm is Belady's offline oracle, out of scope.
+
+## 2026-12-18
+
+- SizeProbabilistic (suggested: heisenbug) — libCacheSim admission filter (size-based probabilistic admit), not a named eviction policy

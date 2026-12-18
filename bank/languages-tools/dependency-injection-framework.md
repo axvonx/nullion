@@ -3,7 +3,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 > Any named library or framework that wires object dependencies by injection for a programming language, current or historical.
 
 ## Off-by-one
-- Spring Framework | Spring | Spring DI (auto)
+- Spring Framework | Spring | Spring DI | Spring Boot (auto)
 
 ## Works on my machine
 
@@ -48,6 +48,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Managed Extensibility Framework (MEF) | Managed Extensibility Framework Overview -- MSDN (auto)
 - League Container | https://github.com/thephpleague/container (auto)
 - Kodein | Kodein DI (auto)
+- Hyperf (auto)
 
 ## Race condition
 - Boost.DI (auto)
@@ -59,6 +60,9 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - ObjectBuilder (auto)
 - S2Container.NET (auto)
 - Nette DI | nette (auto)
+- Bootique | https://github.com/bootique/bootique (auto)
+- GraphQL Modules | https://github.com/graphql-hive/graphql-modules (auto)
+- Ts.ED | https://github.com/tsedio/tsed (auto)
 
 ## Heisenbug
 - Uber dig | dig (auto)
@@ -161,7 +165,7 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - NestJS injector (auto)
 - HK2 (auto)
 - Uber fx (auto)
-- Governator (auto)
+- Governator | Netflix Governator (auto)
 - VS MEF | Managed Extensibility Framework (auto)
 - Quarkus ArC (auto)
 - dependency-injector (auto)
@@ -179,6 +183,9 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Airframe (auto)
 - Dirk | https://github.com/hjohn/Dirk (auto)
 - feather | https://github.com/zsoltherpai/feather (auto)
+- LoopBack (auto)
+- ActiveJ | https://github.com/activej/activej (auto)
+- DroidParts | https://github.com/droidparts/droidparts (auto)
 
 ## Bit Flip
 - Apache Avalon | Avalon
@@ -187,21 +194,6 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 ## Inbox
 - Deepkit (suggested: heisenbug)
 - FoalTS | foal (suggested: heisenbug)
-- GetX (suggested: heisenbug)
-- Hyperf (suggested: leak)
-- Laravel (suggested: leak)
-- LoopBack (suggested: heisenbug)
-- Provider (suggested: leak)
-- Spring Boot (suggested: npe)
 - PicoContainer.NET (suggested: heisenbug)
-- ActiveJ | https://github.com/activej/activej (suggested: heisenbug)
-- Bootique | https://github.com/bootique/bootique (suggested: race)
-- https://github.com/cellbang/cell (suggested: heisenbug)
 - Deepkit Framework | https://github.com/deepkit/deepkit-framework (suggested: race)
-- DroidParts | https://github.com/droidparts/droidparts (suggested: heisenbug)
-- Effect | https://github.com/effect-ts/effect (suggested: race)
 - Frint | https://github.com/frintjs/frint (suggested: heisenbug)
-- https://github.com/go-masonry/mortar (suggested: heisenbug)
-- GraphQL Modules | https://github.com/graphql-hive/graphql-modules (suggested: race)
-- Iris | https://github.com/kataras/iris (suggested: race)
-- Ts.ED | https://github.com/tsedio/tsed (suggested: race)

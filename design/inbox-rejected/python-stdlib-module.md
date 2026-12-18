@@ -9,3 +9,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-01
 
 - usercustomize (suggested: heisenbug) — User-created hook module imported by site; not shipped with CPython.
+
+## 2026-12-18
+
+- test.regrtest (suggested: heisenbug) — Internal submodule of test without its own docs entry; scope requires one.

@@ -1,0 +1,502 @@
+{
+ "IBTS": [
+  {
+   "first_why": "Early 386 instruction, not in current SDM; scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Removed early-386 instruction, absent from Intel's SDM; out of scope."
+  }
+ ],
+ "PREFETCHI Instruction prefetch": [
+  {
+   "first_why": "Real Intel feature, but mnemonics are PREFETCHIT0/T1; line is a fragment.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Feature name plus description; mnemonics are PREFETCHIT0/PREFETCHIT1."
+  }
+ ],
+ "REP MONTMUL2": [
+  {
+   "first_why": "Zhaoxin/VIA PadLock-style instruction, not in Intel SDM; scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Zhaoxin-specific instruction, not listed in Intel's SDM; out of scope."
+  }
+ ],
+ "REP XRNG2": [
+  {
+   "first_why": "VIA/Zhaoxin random-number instruction, not in Intel SDM; scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "VIA/Zhaoxin-specific instruction, not listed in Intel's SDM; out of scope."
+  }
+ ],
+ "SVTS": [
+  {
+   "first_why": "Real Cyrix instruction, but not in Intel SDM; scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Cyrix-only instruction, not listed in Intel's SDM; out of scope."
+  }
+ ],
+ "UMOV": [
+  {
+   "first_why": "Undocumented 386 instruction, not in Intel SDM; scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Undocumented ICE instruction, not listed in Intel's SDM; out of scope."
+  }
+ ],
+ "VPCMPEQUB": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUB predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUB",
+   "outcome": "aliased to VPCMPB",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Assembler pseudo-op for VPCMPUB with an equal predicate"
+  }
+ ],
+ "VPCMPEQUD": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUD predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUD",
+   "outcome": "aliased to VPCMPD",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Assembler pseudo-op for VPCMPUD with an equal predicate"
+  }
+ ],
+ "VPCMPEQUQ": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUQ predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUQ",
+   "outcome": "aliased to VPCMPQ",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Assembler pseudo-op for VPCMPUQ with an equal predicate"
+  }
+ ],
+ "VPCMPEQUW": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUW predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUW",
+   "outcome": "aliased to VPCMPW",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Assembler pseudo-op for VPCMPUW with an equal predicate"
+  }
+ ],
+ "VPCMPGEB": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPB predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPB",
+   "outcome": "aliased to VPCMPB",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPB with a GE (NLT) predicate"
+  }
+ ],
+ "VPCMPGED": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPD predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPD",
+   "outcome": "aliased to VPCMPD",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPD with a GE (NLT) predicate"
+  }
+ ],
+ "VPCMPGEQ": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPQ predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPQ",
+   "outcome": "aliased to VPCMPQ",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPQ with a GE (NLT) predicate"
+  }
+ ],
+ "VPCMPGEUB": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUB predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUB",
+   "outcome": "aliased to VPCMPB",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPUB with a GE predicate"
+  }
+ ],
+ "VPCMPGEUD": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUD predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUD",
+   "outcome": "aliased to VPCMPD",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPUD with a GE predicate"
+  }
+ ],
+ "VPCMPGEUQ": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUQ predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUQ",
+   "outcome": "aliased to VPCMPQ",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPUQ with a GE predicate"
+  }
+ ],
+ "VPCMPGEUW": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUW predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUW",
+   "outcome": "aliased to VPCMPW",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPUW with a GE predicate"
+  }
+ ],
+ "VPCMPGEW": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPW predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPW",
+   "outcome": "aliased to VPCMPW",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPW with a GE predicate"
+  }
+ ],
+ "VPCMPGTUB": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUB predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUB",
+   "outcome": "aliased to VPCMPB",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPUB with a GT (NLE) predicate"
+  }
+ ],
+ "VPCMPGTUD": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUD predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUD",
+   "outcome": "aliased to VPCMPD",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPUD with a GT (NLE) predicate"
+  }
+ ],
+ "VPCMPGTUQ": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUQ predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUQ",
+   "outcome": "aliased to VPCMPQ",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPUQ with a GT (NLE) predicate"
+  }
+ ],
+ "VPCMPGTUW": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUW predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUW",
+   "outcome": "aliased to VPCMPW",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "NASM pseudo-op for VPCMPUW with a GT (NLE) predicate"
+  }
+ ],
+ "VPCMPLEB": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPB predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPB",
+   "outcome": "aliased to VPCMPB",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPB with an LE predicate"
+  }
+ ],
+ "VPCMPLED": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPD predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPD",
+   "outcome": "aliased to VPCMPD",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPD with an LE predicate"
+  }
+ ],
+ "VPCMPLEQ": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPQ predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPQ",
+   "outcome": "aliased to VPCMPQ",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPQ with an LE predicate"
+  }
+ ],
+ "VPCMPLEUB": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUB predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUB",
+   "outcome": "aliased to VPCMPB",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPUB with an LE predicate"
+  }
+ ],
+ "VPCMPLEUD": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUD predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUD",
+   "outcome": "aliased to VPCMPD",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPUD with an LE predicate"
+  }
+ ],
+ "VPCMPLEUQ": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUQ predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUQ",
+   "outcome": "aliased to VPCMPQ",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPUQ with an LE predicate"
+  }
+ ],
+ "VPCMPLEUW": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUW predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUW",
+   "outcome": "aliased to VPCMPW",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPUW with an LE predicate"
+  }
+ ],
+ "VPCMPLEW": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPW predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPW",
+   "outcome": "aliased to VPCMPW",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPW with an LE predicate"
+  }
+ ],
+ "VPCMPLTB": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPB predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPB",
+   "outcome": "aliased to VPCMPB",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPB with an LT predicate"
+  }
+ ],
+ "VPCMPLTD": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPD predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPD",
+   "outcome": "aliased to VPCMPD",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPD with the less-than predicate."
+  }
+ ],
+ "VPCMPLTQ": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPQ predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPQ",
+   "outcome": "aliased to VPCMPQ",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPQ with the less-than predicate."
+  }
+ ],
+ "VPCMPLTUB": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUB predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUB",
+   "outcome": "aliased to VPCMPB",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPUB with the less-than predicate."
+  }
+ ],
+ "VPCMPLTUD": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUD predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUD",
+   "outcome": "aliased to VPCMPD",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPUD with the less-than predicate."
+  }
+ ],
+ "VPCMPLTUQ": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUQ predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUQ",
+   "outcome": "aliased to VPCMPQ",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPUQ with the less-than predicate."
+  }
+ ],
+ "VPCMPLTUW": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPUW predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPUW",
+   "outcome": "aliased to VPCMPW",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPUW with the less-than predicate."
+  }
+ ],
+ "VPCMPLTW": [
+  {
+   "first_why": "NASM pseudo-mnemonic for VPCMPW predicate; not an SDM mnemonic.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VPCMPW",
+   "outcome": "aliased to VPCMPW",
+   "run": "nothing accepted",
+   "verdict": "alias",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "SDM-listed pseudo-op for VPCMPW with the less-than predicate."
+  }
+ ],
+ "XBTS": [
+  {
+   "first_why": "Early 386 instruction, not in current SDM; scope question.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "Removed early-386 instruction, absent from Intel's SDM; out of scope."
+  }
+ ]
+}

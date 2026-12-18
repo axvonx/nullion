@@ -129,3 +129,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/text-editor.md: 3.
 - Left for you in the Inbox: 28 (26 unsure, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:56 UTC (Sonnet; its 15 unsure to Opus, which answered 13; precision check 7/10, second sample 5/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Gummi (A LaTeX editor, which is a specialised document-preparation tool; for a LaTeX-focused editor the scope treats it as closer to a LaTeX IDE than a plain text editor, so it is out.); TeXShop (Described as a LaTeX development environment with typesetting/preview; out as an IDE-like tool rather than a plain text editor.); Ace (ACE (editor) is listed in Wikipedia text editor categories, but 'Ace' is the name of the well-known editor component/library (Ace, Cloud9), which the scope excludes; the bare name is ambiguous and likely to be read as the library.); JotterPad (Writing app for authors (Markdown/screenwriting, Android); more a word processor/writing app than a plain text editor. Listed in Wikipedia Category:Text editors, so existence is fine, but it's out of scope as a writing/note-style app.); emeraldian (Listed on Terminal Trove text editors, but I can't confirm it's a real, named editor from memory and there is no Wikipedia article. Unsure it exists, so reject.); Enter TeX (A LaTeX editor for GNOME (Wikipedia article, ports dir enter-tex). It is a TeX-specific editor/frontend. Borderline, but a specialised LaTeX tool rather than a general plain-text editor; reject per scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (12): RPED, ttt-editor, Atari Assembler Editor, CANDE, iA Writer, Kile, Macromedia HomeSite, Sysedit, TeXstudio, TeXworks, Texmaker, Write!.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/text-editor.md: 6.
+- Left for you in the Inbox: 10 (8 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

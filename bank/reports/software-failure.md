@@ -151,6 +151,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/software-failure.md: 0.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:46 UTC (Sonnet; its 11 unsure to Opus, which answered 11; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): A2LL, Hitomi, Windows Genuine Advantage, Copy Fail.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/software-failure.md: 9.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## software-failure
 _Name a software failure_
 

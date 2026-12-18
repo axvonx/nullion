@@ -1,0 +1,185 @@
+{
+ "All the Internet": [
+  {
+   "first_why": "Listed on awesome list but obscure; cannot confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "allthe.internet, an independent web search engine on curated engine lists."
+  }
+ ],
+ "AppleSearch": [
+  {
+   "first_why": "AppleSearch was a server-side search for AppleShare content, not clearly public web.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Desktop/server file search for AppleShare, out of scope."
+  }
+ ],
+ "Deepfish": [
+  {
+   "first_why": "Deepfish was a mobile browser experiment, not clearly a search engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Mobile web browser experiment, not a search engine."
+  }
+ ],
+ "Galaxy": [
+  {
+   "first_why": "Galaxy was an early directory/search (EINet Galaxy), but evidence is a namesake; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "EINet Galaxy, 1994 searchable web directory and early web search engine."
+  }
+ ],
+ "GoTo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "GoTo.com was a real pay-per-click web search engine, later Overture."
+  }
+ ],
+ "Google Squared": [
+  {
+   "first_why": "Google Squared was a structured-data search tool; borderline vertical search.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Google web search product that returned structured tables from web data."
+  }
+ ],
+ "Gooya": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Gooya is a Persian-language web search engine/portal."
+  }
+ ],
+ "MonsterCrawler": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "MonsterCrawler was a real metasearch/web search engine, listed on awesome-search-engines."
+  }
+ ],
+ "Plumbe.one": [
+  {
+   "first_why": "Obscure listed engine; can't confirm it is a real web search engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Unknown name; the listing alone doesn't show what it searches."
+  }
+ ],
+ "Priyo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Priyo is a Bangladeshi web portal/search engine listed on Wikipedia's list."
+  }
+ ],
+ "RankDex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "RankDex was Robin Li's early search engine, a real web search engine."
+  }
+ ],
+ "Scout": [
+  {
+   "first_why": "Scout travel search; ambiguous name, vertical travel metasearch possibly.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Travel fare booking search, not a web index."
+  }
+ ],
+ "Secret Search Engine Labs": [
+  {
+   "first_why": "Obscure listing; unclear whether a real search engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Independent hobby web search engine indexing less-visited sites."
+  }
+ ],
+ "Taganode Local Search Engine": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Taganode Local Search Engine is a real named search engine software/service."
+  }
+ ],
+ "Whole Travel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Whole Travel is a travel search engine, a vertical search service."
+  }
+ ],
+ "Yahoo! Directory": [
+  {
+   "first_why": "Web directory rather than search engine; Yahoo Directory also had search, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Searchable early web index; on the search-engine timeline."
+  }
+ ],
+ "eTBLAST": [
+  {
+   "first_why": "eTBLAST searches text similarity in literature databases; vertical search, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Vertical literature search engine over MEDLINE, like PubMed."
+  }
+ ]
+}

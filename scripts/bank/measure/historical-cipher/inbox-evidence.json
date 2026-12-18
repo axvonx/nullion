@@ -39,14 +39,6 @@
    "when": "2026-12-06"
   }
  ],
- "BATCO": [
-  {
-   "source": "https://en.wikipedia.org/wiki/BATCO",
-   "text": "British paper cryptographic system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "BC-38": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -96,14 +88,6 @@
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "BID/2510/16",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Beale ciphers": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Beale_ciphers",
-   "text": "Set of three ciphertexts",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -229,14 +213,6 @@
    "when": "2026-12-07"
   }
  ],
- "CSP-488": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "CSP-488",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "CVAS III": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -269,14 +245,6 @@
    "when": "2026-12-06"
   }
  ],
- "Caesar wheel": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Caesar wheel",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Carpentier": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -290,30 +258,6 @@
    "source": "https://en.wikipedia.org/wiki/Cipher_runes",
    "text": "Cryptographical replacement of the letters of the runic alphabet",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Citadel I": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Citadel I",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Citadel II": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Citadel II",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Code International Lugagne": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Code International Lugagne",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -353,14 +297,6 @@
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "Confederate Cipher Disc",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Coquelet 13": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "The Coquelet 13 code",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -405,14 +341,6 @@
    "when": "2026-12-07"
   }
  ],
- "D'Agapeyeff cipher": [
-  {
-   "source": "https://en.wikipedia.org/wiki/D%27Agapeyeff_cipher",
-   "text": "Unbroken cipher",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "DWBST 55": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -445,44 +373,18 @@
    "when": "2026-12-07"
   }
  ],
- "Elcrobit 3-2": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Elcrobit 3-2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Elcrobit 96": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Elcrobit 96",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Elcrodat 4-1": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Elcrodat 4-1",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Elcrodat 6-2": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Elcrodat 6-2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Enigma": [
   {
    "source": "https://ciphermachinesandcryptology.com/en/timeline.htm",
    "text": "Schreibende Enigma",
    "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://cryptomuseum.com/crypto/list.htm",
+   "text": "Enigma Uhr",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Enigma A": [
@@ -585,52 +487,12 @@
    "when": "2026-12-06"
   }
  ],
- "Enigma Uhr": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Enigma Uhr",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "FISH": [
-  {
-   "source": "model memory",
-   "under": "calibration probe (claude-sonnet-5-5)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Floradora": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Floradora",
-   "text": "WW2 German doubly enciphered diplomatic code",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Fox-Crypto": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Fox-Crypto",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Front-Chiffriergerät": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "Front-Chiffriergerät",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Gretacoder": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Gretacoder",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "HC-9": [
@@ -703,22 +565,6 @@
    "text": "KL-47",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "KL-51": [
-  {
-   "source": "https://en.wikipedia.org/wiki/KL-51",
-   "text": "Keyboard encryption system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "KL-51 RACE": [
-  {
-   "source": "https://ciphermachinesandcryptology.com/en/timeline.htm",
-   "text": "KL-51 RACE",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "KRIPTO System Beyer": [
@@ -863,6 +709,14 @@
    "when": "2026-12-07"
   }
  ],
+ "M-94": [
+  {
+   "source": "https://cryptomuseum.com/crypto/list.htm",
+   "text": "CSP-488",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "Miniflex": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -903,20 +757,12 @@
    "when": "2026-12-07"
   }
  ],
- "One-Time Tape": [
+ "One-time pad": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "One-Time Tape",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "PARKHILL": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "PARKHILL",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "PDLX-6141": [
@@ -993,14 +839,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Rockex",
    "text": "Cipher machine",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Russian copulation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Russian_copulation",
-   "text": "Cryptographic method",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1181,14 +1019,6 @@
    "when": "2026-12-07"
   }
  ],
- "Silver disk cipher": [
-  {
-   "source": "https://people.duke.edu/~ng46/collections/cryptology.htm",
-   "text": "17th Century Silver disk by Nicolas Bion",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Similex": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -1197,56 +1027,10 @@
    "when": "2026-12-06"
   }
  ],
- "Skanti DS-6001": [
-  {
-   "source": "https://www.cryptomuseum.com/crypto",
-   "text": "Skanti DS-6001",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Skanti DS-6001",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Spendex 10": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
    "text": "Spendex 10",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Spendex 30": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Spendex 30",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Spendex 40": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Spendex 40",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Spendex 50": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Spendex 50",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Spendex 9600": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Spendex 9600",
    "via": "unsure-recheck",
    "when": "2026-12-06"
   }
@@ -1383,94 +1167,6 @@
    "when": "2026-12-07"
   }
  ],
- "TSD-3600": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TSD-3600",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-1221": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-1221",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-1530": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-1530",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-3010": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-3010",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-3550": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-3550",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-4043": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-4043",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-7595": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-7595",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-7700": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-7700",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-7790": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-7790",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-9667": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-9667",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "TST-9669": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "TST-9669",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "TVC-9000": [
   {
    "source": "https://cryptomuseum.com/crypto/list.htm",
@@ -1559,14 +1255,6 @@
    "when": "2026-12-07"
   }
  ],
- "Transvertex": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Transvertex",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Type B Cipher Machine": [
   {
    "source": "https://en.wikipedia.org/wiki/Type_B_Cipher_Machine",
@@ -1604,14 +1292,6 @@
    "source": "https://en.wikipedia.org/wiki/Wadsworth%27s_cipher",
    "text": "19-20th century cipher used by the US",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Wahllückenwalze": [
-  {
-   "source": "https://cryptomuseum.com/crypto/list.htm",
-   "text": "Wahllückenwalze",
-   "via": "authority-finds.py (historical-cipher.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],

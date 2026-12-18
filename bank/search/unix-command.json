@@ -23,6 +23,7 @@
  "curl": "curl command line tool transfer data",
  "ssh": "ssh Secure Shell Unix command",
  "sudo": "sudo superuser do Unix command",
+ "cc": "cc Unix C compiler driver",
  "yes": "yes Unix command repeat output",
  "base64": "base64 Unix command encoding",
  "basename": "basename Unix command strip directory path",
@@ -275,7 +276,7 @@
  "pstree": "pstree process tree command",
  "ssh-keygen": "ssh-keygen SSH key generation",
  "sysctl": "sysctl kernel parameters command",
- "cc": "cc Unix C compiler driver",
+ "aplay": "aplay ALSA sound playback utility",
  "blkpr": "blkpr Linux persistent reservations command",
  "blkzone": "blkzone Linux zoned block device command",
  "copyfilerange": "copy_file_range Linux system call",
@@ -542,5 +543,6 @@
  "xinit": "xinit X Window System startup command",
  "xrdb": "xrdb X resource database utility",
  "xwd": "xwd X window dump command",
+ "makedepend": "makedepend Makefile dependency generator X11",
  "pom": "pom Unix command"
 }

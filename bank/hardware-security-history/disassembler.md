@@ -28,6 +28,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 - udis86 (auto)
 - Binary Ninja | Binja (auto)
 - otool (auto)
+- OllyDbg | Olly (auto)
 
 ## Memory leak
 - RetDec | Retargetable Decompiler (auto)
@@ -54,6 +55,8 @@ id: disassembler · domain: hardware-security-history · status: approved
 - SharpDisasm | http://sharpdisasm.codeplex.com/ (auto)
 - objconv | http://www.agner.org/optimize/#objconv (auto)
 - obj2asm | http://www.digitalmars.com/ctg/obj2asm.html (auto)
+- PE Explorer | http://www.heaventools.com/PE_Explorer_disassembler.htm (auto)
+- Relyze | https://www.relyze.com/overview.html (auto)
 
 ## Heisenbug
 - Boomerang (auto)
@@ -74,7 +77,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 - dissy (auto)
 - uncompyle6 (auto)
 - baksmali (auto)
-- ndisasm (auto)
+- ndisasm | Netwide Disassembler (auto)
 - Fernflower (auto)
 - dexdump (auto)
 - pycdas (auto)
@@ -92,19 +95,15 @@ id: disassembler · domain: hardware-security-history · status: approved
 - REC Studio | http://www.backerstreet.com/rec/rec.htm (auto)
 - BeaEngine | https://github.com/BeaEngine/beaengine (auto)
 - rev.ng | rev.ng-c (auto)
+- Cerbero Profiler (auto)
 
 ## Bit Flip
 - WDasm | Windows Disassembler
   note: W32Dasm (WDasm) by URSoftware was the standard disassembler of 1990s Windows software cracking and the tool used throughout the era's cracking tutorials for finding and patching serial checks.
 
 ## Inbox
-- OllyDbg (suggested: npe)
 - angr (suggested: leak)
-- Cerbero Profiler (suggested: heisenbug)
 - UQBT | University of Queensland Binary Translator (suggested: race)
-- PE Explorer | http://www.heaventools.com/PE_Explorer_disassembler.htm (suggested: race)
 - Online Disassembler | http://www.onlinedisassembler.com (suggested: race)
 - LDasm | http://www.tucows.com/preview/59983/LDasm (suggested: heisenbug)
 - EDB (Evan's Debugger) | https://github.com/eteran/edb-debugger (suggested: heisenbug)
-- Relyze | https://www.relyze.com/overview.html (suggested: race)
-- bin2ml (suggested: heisenbug)

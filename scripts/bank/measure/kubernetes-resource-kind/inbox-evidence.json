@@ -1,12 +1,4 @@
 {
- "Eviction": [
-  {
-   "source": "https://kubernetes.io/docs/reference/kubernetes-api/definitions/_print/",
-   "text": "Eviction",
-   "via": "authority-finds.py (kubernetes-resource-kind.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "EvictionRequest": [
   {
    "source": "https://kubernetes.io/docs/reference/kubernetes-api/group-versions/",
@@ -65,22 +57,6 @@
   {
    "source": "https://v1-35.docs.kubernetes.io/docs/api/",
    "text": "TokenReview",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "VolumeSnapshot": [
-  {
-   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
-   "text": "Volume Snapshots",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "VolumeSnapshotClass": [
-  {
-   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
-   "text": "Volume Snapshot Classes",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

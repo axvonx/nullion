@@ -218,3 +218,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/documentation-generator.md: 1.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:12 UTC (Sonnet; its 6 unsure to Opus, which answered 3; precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): NSwag, drf-yasg, dartdoc_modern, SourceKitten, xyd.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/documentation-generator.md: 3.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

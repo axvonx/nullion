@@ -26,3 +26,16 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PWB shell (suggested: race) — Shell, an interpreter, excluded by scope.
 - Thompson shell (suggested: race) — Shell, an interpreter, excluded by scope.
 - true and false (suggested: npe) — Two commands in one phrase; true and false are separate answers.
+
+## 2026-12-18
+
+- type (suggested: npe) — Builtin; only generic exec wrappers like macOS /usr/bin/cd, same class as excluded cd
+- umask (suggested: leak) — Shell builtin; standalone copies are only generic wrappers, like the excluded cd
+- bg (suggested: leak) — Job-control builtin; only generic wrapper scripts exist, same class as cd
+- fg (suggested: leak) — Job-control builtin; only generic wrapper scripts exist, same class as cd
+- wait (suggested: leak) — Shell builtin; standalone copies are generic wrappers only, like cd
+- fc (suggested: race) — History builtin; standalone copies are generic wrappers only, like cd
+- getopts (suggested: race) — Shell builtin; standalone copies are generic wrappers only, like cd
+- jobs (suggested: npe) — Job-control builtin; only generic wrapper scripts exist, same class as cd
+- ulimit (suggested: leak) — Shell builtin; standalone copies are generic wrappers only, like cd
+- unalias | Delete Aliases (suggested: leak) — Companion of the excluded alias builtin; same class, no real standalone program

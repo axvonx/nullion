@@ -158,7 +158,7 @@ id: unix-command · domain: os-systems · status: approved
 - from (auto)
 - yacc | yet another compiler compiler (auto)
 - crontab (auto)
-- make (auto)
+- make | gmake (auto)
 - uncompress (auto)
 - zcat (auto)
 - free (auto)
@@ -289,6 +289,7 @@ id: unix-command · domain: os-systems · status: approved
 - pstree (auto)
 - ssh-keygen (auto)
 - sysctl (auto)
+- aplay (auto)
 
 ## Heisenbug
 - blkpr (auto)
@@ -557,22 +558,11 @@ id: unix-command · domain: os-systems · status: approved
 - xinit (auto)
 - xrdb (auto)
 - xwd (auto)
+- makedepend (auto)
 
 ## Bit Flip
 - pom
   note: Phase of the Moon — a classic BSD games utility that prints the current lunar phase.
 
 ## Inbox
-- type (suggested: npe)
-- umask (suggested: leak)
-- bg (suggested: leak)
-- fg (suggested: leak)
-- wait (suggested: leak)
-- fc (suggested: race)
-- getopts (suggested: race)
-- jobs (suggested: npe)
-- ulimit (suggested: leak)
-- unalias | Delete Aliases (suggested: leak)
-- aplay (suggested: race)
-- makedepend (suggested: heisenbug)
 - Speak (suggested: heisenbug)

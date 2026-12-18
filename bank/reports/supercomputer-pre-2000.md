@@ -225,3 +225,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): CDC 6000 series -> CDC 6600, IBM RS/6000 SP -> IBM SP2.
 - Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 4.
 - Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:02 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 2/5; flagged (stayed in the Inbox): CDC Cyber (Cyber was a range of mainframes for general and business work; the scope excludes general-purpose mainframes. Only the CDC 6600/7600 and STAR-100 are in scope as separate entries.); Origin 2000 (SGI Origin 2000 (1996) is a scalable ccNUMA server line, not usually called a supercomputer in the sense of fastest-available machine; ASCI Blue Mountain was built from it but that is a separate installation. Listed on the Cray page only as a Cray-related product.); STARAN (STARAN (Goodyear, 1972) is an associative array processor, not usually called a supercomputer; the evidence line only names it without that classification.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Cray XMS, IBM 7950 Harvest.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 9.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

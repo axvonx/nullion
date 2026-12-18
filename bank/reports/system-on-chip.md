@@ -613,13 +613,98 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/system-on-chip.md: 1.
 - Left for you in the Inbox: 40 (38 unsure, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 02:02 UTC (Sonnet; its 21 unsure to Opus, which answered 18; precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): TMS320F28xx (TI C2000 DSP/MCU family; evidence only from the alias on a Qualcomm list, and the 'xx' wildcard name is a placeholder rather than a named chip.); Durango (Xbox One's codename/board; no source, ambiguous namesake. Not a distinct SoC name; unsure it counts.); ST33K (STMicroelectronics ST33K is a secure element/smartcard MCU, not a Qualcomm SoC. It appears on the Qualcomm list only as a companion part, and there is no evidence it is a full SoC.); Lockhart (No source; Lockhart is the Xbox Series S codename (a device) or a namesake, not a SoC name. Unsure it names a chip.); SA9000P • AI Accelerator (Source line is a table label with a bullet fragment. The SA9000P is an AI accelerator add-on to Snapdragon Ride, not a standalone SoC, and the name is a malformed fragment.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): APQ8074AA, APQ8074AB, MT6761V, Dimensity 9600 Pro, Kirin 9010S, SM8425, X1-26-101, X2E-90-100, Xiaomi Xring O3, APQ8030AB, Apple M6, Emotion Engine, MCST-R500S, MSX-Engine, QUICC.
+- Folded into an existing answer as an alias (2): Lahaina -> Snapdragon 888, SM6650 [ 134 ] -> Qualcomm Snapdragon 6 Gen 4.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/system-on-chip.md: 10.
+- Left for you in the Inbox: 13 (11 unsure, 0 proposed aliases, 2 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.
 
+## system-on-chip
+_Name a system on a chip_
+
+Works on my machine:
+- [ ] Snapdragon 845
+- [ ] Rockchip RK3399
+- [ ] Allwinner A64
+- [ ] Snapdragon 835
+- [ ] Amlogic S905
+- [ ] Tegra
+- [ ] Apple T2
+- [ ] Versal
+- [ ] Tegra X1
+- [ ] Zynq UltraScale+ MPSoC
+- [ ] RP2040
+- [ ] Apple M1
+- [ ] OMAP
+- [ ] AWS Graviton
+- [ ] Allwinner H3
+- [ ] Exynos 7420
+- [ ] Allwinner A10
+- [ ] MediaTek Filogic
+- [ ] Orin
+- [ ] Xavier
+- [ ] other: 
+
+Bit Flip:
+- [ ] Rockchip RK3308
+- [ ] Allwinner A133
+- [ ] Snapdragon 8cx
+- [ ] Qualcomm IPQ8074
+- [ ] Snapdragon 808
+- [ ] Tegra K1 64-bit
+- [ ] NXP S32V234
+- [ ] MediaTek Helio X10
+- [ ] Tegra Parker
+- [ ] Exynos Auto V9
+- [ ] NXP LS1028A
+- [ ] Sony Handheld Engine
+- [ ] Vortex86
+- [ ] SigmaTel STMP3700
+- [ ] Motorola X8 Mobile Computing System
+- [ ] MediaTek MT3620
+- [ ] Allwinner F1C200s
+- [ ] MediaTek Pentonic
+- [ ] Hummingbird
+- [ ] MT3620
+- [ ] Allwinner F1C100s
+- [ ] Tegra APX
+- [ ] Lantiq XWAY
+- [ ] AMD Crowned Eagle
+- [ ] Great Horned Owl
+- [ ] Brown Falcon
+- [ ] Pistachio
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 6 |
+| harvest | done | 19 |
+| filter | done | 86 |
+| compare | done | 0 |
+| escalate | done | 90 |
+| merge | done | 27 |
+| aliases | done | 64 |
+| recall | done | 17 |
+| links | done | 0 |
+| precision | done | 24 |
+| search | done | 0 |
+| report | running |  |
+
 ## Pipeline report
 
-Generated 2026-12-03 23:40 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-18 02:05 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py system-on-chip` exited 1: system-on-chip: FAILED: haiku failed after 2 attempts: ValueError: alias keys not entry names exactly as listed: ['Infineon PSoC 4000S', 'Ricoh 2A03', 'Sharp LR35902', 'Motorola**
 
 Needs a human look:
 - Bit Flip / Works on my machine are PRELIMINARY (Sony Handheld Engine; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
@@ -631,25 +716,26 @@ Needs a human look:
 | filter kept | PASS | pass A kept 481, pass B kept 388 of 5499 harvested lines |
 | obvious coverage | PASS | 28/28 obvious answers accepted; skipped: Snapdragon (its names match 2 different answers); Exynos (its names match 2 different answers); Apple A-series (its names match 3 different answers); MediaTek Dimensity (its names match 2 different answers) |
 | head recall | PASS | head 39/39 well-known probe answers playable (100%, bar 80% for claude-sonnet-5-5); all depths 137/143 (96%); 6 Inbox-only, 0 added to the Inbox; misses: Durango, Liverpool, Lockhart, BOOM, Chipyard, Cheshire (design/recall/system-on-chip-probe.md) |
-| link coverage | WARN | 27/540 answers have an article (0 found now) (5%); score.py looks up the rest itself |
+| link coverage | WARN | 28/1108 answers have an article (0 found now) (3%); score.py looks up the rest itself |
 | precision | PASS | 20/20 sampled answers are members (100%), 17/20 with acceptable tier |
-| answer count | PASS | 540 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| answer count | PASS | 1157 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | microprocessor: 130/1157 (11%) already score there, e.g. apple m1, intel atom, apple m1 max, apple m1 ultra, apple m2 |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip (Works on my machine: none or more): choose from the shortlists below |
+| source kinds the card promises | PASS | every promised kind has a source, or the card promises none |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 6 | 6 |
+| Off-by-one | 2 | 2 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 35 | 35 |
-| Memory leak | 79 | 79 |
-| Race condition | 207 | 207 |
-| Heisenbug | 212 | 212 |
+| Null pointer exception | 106 | 106 |
+| Memory leak | 112 | 112 |
+| Race condition | 250 | 250 |
+| Heisenbug | 686 | 685 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 19.
+Inbox (never accepted in play): 13.
 
 Source gaps (report only, adopting a source is the owner's call): 6 listed answers the bank lacks; 24 proposed sources exist (design/source-audit/system-on-chip.md).
 
@@ -737,9 +823,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 90 |
 | merge | done | 27 |
-| aliases | done | 64 |
+| aliases | failed | 148 |
 | recall | done | 17 |
-| links | done | 0 |
+| links | pending |  |
 | precision | done | 24 |
-| search | done | 0 |
-| report | running |  |
+| search | pending |  |
+| report | done | 0 |

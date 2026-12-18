@@ -12,7 +12,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - consistent hashing (auto)
 - Dynamo | Amazon Dynamo | Dynamo paper (auto)
 - BitTorrent Mainline DHT | Mainline DHT | BitTorrent DHT (auto)
-- IPFS Kademlia DHT | IPFS DHT (auto)
+- IPFS Kademlia DHT | IPFS DHT | IPFS (auto)
 - Riak (auto)
 - S/Kademlia (auto)
 
@@ -24,11 +24,12 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 ## Race condition
 - OpenDHT (auto)
 - Hyperswarm (auto)
-- rendezvous hashing (auto)
+- rendezvous hashing | highest random weight hashing | HRW hashing (auto)
 - ScyllaDB (auto)
 - BATON | BATON Overlay (auto)
 - TomP2P (auto)
 - Prefix hash tree (auto)
+- Elliptics (auto)
 
 ## Heisenbug
 - Symphony (auto)
@@ -80,22 +81,13 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Kelips (auto)
 - OpenStack Swift ring (auto)
 - Simple Sloppy Semantic Database (auto)
-- Vuze DHT (auto)
+- Vuze DHT | Azureus DHT (auto)
 
 ## Bit Flip
 - Overnet
   note: Overnet was an early large-scale Kademlia network from eDonkey maker MetaMachine. MetaMachine shut it down after agreeing in 2006 to pay the RIAA $30 million, and in 2007 the Storm worm botnet used the Overnet protocol for peer-to-peer command and control.
 
 ## Inbox
-- BitTorrent (suggested: npe)
 - Freenet (suggested: npe)
 - GNUnet (suggested: race)
-- I2P (suggested: race)
-- IPFS (suggested: npe)
-- Tox (suggested: race)
-- YaCy (suggested: race)
 - Chimera (suggested: race)
-- Tuotu (suggested: heisenbug)
-- etree (suggested: heisenbug)
-- Cjdns (suggested: race)
-- Elliptics (suggested: race)

@@ -88,13 +88,8 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
   note: Part of API Priority and Fairness — classifies incoming API requests into priority queues.
 - LocalSubjectAccessReview | Authorization Resources LocalSubjectAccessReview (auto)
 - SelfSubjectRulesReview (auto)
+- EvictionRequest (auto)
 
 ## Bit Flip
 - ComponentStatus | component-status-v1
   note: ComponentStatus (kubectl get cs) has been deprecated since v1.19 because its health checks assumed the scheduler and controller-manager were reachable on localhost insecure ports. Many healthy clusters therefore reported them as Unhealthy.
-
-## Inbox
-- EvictionRequest (suggested: heisenbug)
-- VolumeSnapshotClass | Volume Snapshot Classes (suggested: leak)
-- VolumeSnapshot | Volume Snapshots (suggested: leak)
-- Eviction (suggested: leak)

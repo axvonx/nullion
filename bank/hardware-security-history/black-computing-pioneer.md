@@ -24,6 +24,10 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Lisa Gelobter | Gelobter (auto)
 - Meredith Broussard (auto)
 - Yeshimabeit Milner | Yeshi Milner (auto)
+- Leilani Battle (auto)
+- Renetta Garrison Tull (auto)
+- Sylvia Trimble Bozeman | Sylvia D. Trimble Bozeman (auto)
+- Talitha Washington (auto)
 
 ## Heisenbug
 - Marian Croak | Marian R. Croak (auto)
@@ -67,24 +71,18 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - John Henry Thompson (auto)
 - Marc Hannah (auto)
 - Valerie Thomas (auto)
+- Janet Emerson Bashen (auto)
+- Wendy Okolo (auto)
+- Geraldine Claudette Darden (auto)
+- Ihudiya Finda Williams (auto)
+- Omayra Ortega (auto)
+- Virginia Newell (auto)
 
 ## Bit Flip
 - Clarence Ellis | Clarence Ellis (computer scientist) | Skip Ellis
   note: Clarence 'Skip' Ellis was the first African American to earn a PhD in computer science (University of Illinois, 1969), and he co-developed operational transformation (GROVE, 1989), the technique behind real-time collaborative editors like Google Docs.
 
 ## Inbox
-- Leilani Battle (suggested: race)
-- Angela Benton (suggested: race)
-- Janet Emerson Bashen (suggested: heisenbug)
-- Renetta Garrison Tull (suggested: race)
-- Sylvia Trimble Bozeman | Sylvia D. Trimble Bozeman (suggested: race)
-- Talitha Washington (suggested: race)
-- Wendy Okolo (suggested: heisenbug)
-- Evelyn Nicol (suggested: heisenbug)
 - Felecia Davis (suggested: heisenbug)
-- Geraldine Claudette Darden (suggested: heisenbug)
-- Ihudiya Finda Williams (suggested: heisenbug)
 - Ola B. Watford (suggested: heisenbug)
-- Omayra Ortega (suggested: heisenbug)
 - Ulrica Wilson (suggested: heisenbug)
-- Virginia Newell (suggested: heisenbug)

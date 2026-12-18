@@ -6,27 +6,12 @@
    "when": "2026-12-06"
   }
  ],
- "BitTorrent": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Chimera": [
   {
    "source": "https://www.wikipedia.org/wiki/Category:Distributed_data_storage",
    "text": "Chimera",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Cjdns": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cjdns",
-   "text": "Free and open-source decentralized IPv6 network",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Elliptics": [
@@ -52,16 +37,7 @@
    "when": "2026-12-06"
   }
  ],
- "I2P": [
-  {
-   "source": "batch-00.txt line 66",
-   "text": "I2P",
-   "under": "Wikipedia Category:Hashing (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "IPFS": [
+ "IPFS Kademlia DHT": [
   {
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
@@ -121,37 +97,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Tox": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Tuotu": [
-  {
-   "source": "https://www.wikipedia.org/wiki/Category:Distributed_data_storage",
-   "text": "Tuotu",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "YaCy": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "etree": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Distributed_hash_table",
-   "text": "etree",
-   "via": "authority-finds.py (distributed-hash-table.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "skip graphs": [

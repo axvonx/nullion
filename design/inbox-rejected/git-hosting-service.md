@@ -16,3 +16,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - I-MATH GitLab Server | 2.4. I-MATH GitLab Server (suggested: heisenbug) — A single institution's GitLab instance, not a distinct service.
 - UZH GitLab Server | 2.5. UZH GitLab Server (suggested: heisenbug) — A single institution's GitLab instance, not a distinct service.
+
+## 2026-12-18
+
+- Upsource (suggested: heisenbug) — JetBrains code review/browsing tool; it did not host repositories itself.
+- gitweb.freedesktop.org (suggested: heisenbug) — Hostname of a gitweb viewer instance, not a named hosting service.

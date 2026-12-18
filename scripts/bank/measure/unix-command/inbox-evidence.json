@@ -71,13 +71,6 @@
    "when": "2026-12-07"
   }
  ],
- "bg": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "bioctl": [
   {
    "source": "https://en.wikipedia.org/wiki/Bioctl",
@@ -182,13 +175,6 @@
    "when": "2026-12-07"
   }
  ],
- "fc": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "fdformat": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
@@ -201,13 +187,6 @@
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "fdisk",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "fg": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -232,13 +211,6 @@
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "fsck.minix",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "getopts": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -311,13 +283,6 @@
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "isosize",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "jobs": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -658,41 +623,12 @@
    "when": "2026-12-07"
   }
  ],
- "type": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "uclampset": [
   {
    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
    "text": "uclampset",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "ulimit": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "umask": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "unalias": [
-  {
-   "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
-   "text": "Delete Aliases",
-   "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "utmpdump": [
@@ -709,13 +645,6 @@
    "text": "Vipw",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "wait": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "watch": [

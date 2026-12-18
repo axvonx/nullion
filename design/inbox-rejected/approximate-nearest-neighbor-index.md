@@ -53,3 +53,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Unsupervised Online Hashing with Multi-Bit Quantization (suggested: heisenbug) — Paper title on online hashing for retrieval; not a named index
 - PatchMatch (suggested: race) — PatchMatch is an image patch correspondence algorithm, not an ANN index
+
+## 2026-12-18
+
+- PDX (suggested: heisenbug) — PDX is a vertical data layout used under indexes, not an index
+- Faiss + Intel SVS | CPU Faiss + Intel SVS (suggested: heisenbug) — Faiss backend integration config, not a distinct index design
+- Cluster with Auctions for Vector Search (suggested: race) — Paper title, not a typeable method name
+- Faiss with NVIDIA cuVS | GPU Faiss + NVIDIA cuVS (suggested: leak) — Faiss GPU backend integration config, not a distinct design
+- Practical near neighbor search via group testing (suggested: heisenbug) — Paper title; the method's name is FLINNG
+- Residual Quantization with Implicit Neural Codebooks (suggested: heisenbug) — Paper title; the method's name is QINCo
+- Scalable Nearest Neighbor Search with Compact Codes (suggested: race) — Paper title, not a named index; a sentence-like title.

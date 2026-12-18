@@ -35,3 +35,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Radau (suggested: leak) — SciPy Radau is an ODE solver; Gauss–Radau is the quadrature.
 - Quasi-Monte Carlo method (suggested: race) — General QMC method, not a specific rule; page title only.
 - Tai's model (suggested: heisenbug) — Tai's model is a rediscovered trapezoidal rule for glucose curves, not a rule name.
+
+## 2026-12-18
+
+- Adaptive quadrature (suggested: npe) — General strategy, not a specific rule with fixed nodes and weights.

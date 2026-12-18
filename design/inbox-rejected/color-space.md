@@ -52,3 +52,19 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MUSE (suggested: heisenbug) — MUSE is a Hi-Vision broadcast system, not a color space.
 - Hexagonal Efficient Coordinate System (suggested: heisenbug) — Hexagonal image sampling coordinate system, not a color space.
 - ICC profile (suggested: npe) — A file format for describing profiles, not a color space.
+
+## 2026-12-18
+
+- Coding-independent code points (CICP) | Coding-independent code points (suggested: race) — Signaling standard for color parameters, not itself a color space
+- Multiplexed Analogue Components (MAC) | Multiplexed Analogue Components (suggested: heisenbug) — Analogue TV transmission format, not a color space
+- H.273 22 Unspecified | colour.models.RGB_COLOURSPACE_H273_22_UNSPECIFIED (suggested: heisenbug) — Unspecified code point placeholder, not a named color space
+- BT.1886 | colour.models.eotf_BT1886 (suggested: race) — Display EOTF transfer function, not a color space
+- HLG (BT.2100) | colour.models.eotf_BT2100_HLG (suggested: leak) — HLG is a transfer function, not a color space
+- PQ (BT.2100) | colour.models.eotf_BT2100_PQ (suggested: race) — PQ is a transfer function, not a color space
+- DICOM GSDF | colour.models.eotf_DICOMGSDF (suggested: heisenbug) — DICOM GSDF is a display grayscale function, not a color space.
+- H.273 / SMPTE ST 428-1 | colour.models.eotf_H273_ST428_1 (suggested: heisenbug) — A transfer function (EOTF), not a color space.
+- SMPTE ST 428-1 | colour.models.eotf_inverse_H273_ST428_1 (suggested: heisenbug) — A transfer function, not a color space.
+- colour.models.log_decoding_LLog (suggested: heisenbug) — Function name string, not a color space name.
+- Pivoted Log | colour.models.log_decoding_PivotedLog (suggested: heisenbug) — Log curve decoding function, not a color space.
+- Blackmagic Film Generation 5 OETF | colour.models.oetf_BlackmagicFilmGeneration5 (suggested: heisenbug) — A transfer function (OETF), not a color space itself.
+- Component video (suggested: leak) — Analog video signal format; its color encoding is YPbPr.

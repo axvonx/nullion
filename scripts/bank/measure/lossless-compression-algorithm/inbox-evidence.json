@@ -7,6 +7,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Brotli": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "mbrotli 0.5.2 -0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "CSC": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -35,6 +43,12 @@
   {
    "source": "https://www.iana.org/assignments/http-parameters/http-parameters.xhtml",
    "text": "RFC 1950",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "slz 1.4.0",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -155,6 +169,12 @@
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "lzlib 1.16",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "fast-lzma2 1.0.1",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -367,14 +387,6 @@
    "when": "2026-12-07"
   }
  ],
- "SLZ": [
-  {
-   "source": "https://github.com/inikep/lzbench",
-   "text": "slz 1.4.0",
-   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "SLZ gzip": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -463,14 +475,6 @@
    "when": "2026-12-07"
   }
  ],
- "fast-lzma2": [
-  {
-   "source": "https://github.com/inikep/lzbench",
-   "text": "fast-lzma2 1.0.1",
-   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "gpucompact 1.1": [
   {
    "source": "https://github.com/inikep/lzbench",
@@ -483,14 +487,6 @@
   {
    "source": "https://github.com/inikep/lzbench",
    "text": "lzmat 1.01 v1.0",
-   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "mbrotli": [
-  {
-   "source": "https://github.com/inikep/lzbench",
-   "text": "mbrotli 0.5.2 -0",
    "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

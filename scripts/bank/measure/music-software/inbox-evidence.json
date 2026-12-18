@@ -383,14 +383,6 @@
    "when": "2026-12-07"
   }
  ],
- "Endel": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Endel_%28app%29",
-   "text": "Generative music app",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Endlesss": [
   {
    "source": "model memory",
@@ -413,14 +405,6 @@
    "under": "memory.json (claude-sonnet-5-5)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "FarPlay": [
-  {
-   "source": "https://en.wikipedia.org/wiki/FarPlay",
-   "text": "Ultra-low-latency audio software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Final Scratch": [
@@ -586,14 +570,6 @@
    "when": "2026-12-07"
   }
  ],
- "Jamulus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_music_software",
-   "text": "Jamulus",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Jokosher": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_music_software",
@@ -663,14 +639,6 @@
    "under": "Wikipedia Category:Software synthesizers (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "LoLa": [
-  {
-   "source": "https://en.wikipedia.org/wiki/LoLa_%28software%29",
-   "text": "Music performance software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Logic Express": [
@@ -822,14 +790,6 @@
    "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Music Center for PC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Music_Center_for_PC",
-   "text": "Windows software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Music Mouse": [
@@ -1250,14 +1210,6 @@
    "when": "2026-12-06"
   }
  ],
- "The Orchestra": [
-  {
-   "source": "https://en.wikipedia.org/wiki/The_Orchestra_%28app%29",
-   "text": "The Orchestra (app)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "TiMidity++": [
   {
    "source": "batch-00.txt line 323",
@@ -1306,14 +1258,6 @@
    "when": "2026-12-06"
   }
  ],
- "Virtual Piano": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Virtual_piano",
-   "text": "Virtual piano",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Vital": [
   {
    "source": "model memory",
@@ -1331,47 +1275,37 @@
    "when": "2026-12-06"
   }
  ],
- "Vocaloid 2": [
+ "Vocaloid": [
   {
    "source": "https://en.wikipedia.org/wiki/Vocaloid_2",
    "text": "2007 singing voice synthesizer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Vocaloid 3": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Vocaloid_3",
    "text": "2011 singing voice synthesizer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Vocaloid 4": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Vocaloid_4",
    "text": "2014 singing voice synthesizer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Vocaloid 5": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Vocaloid_5",
    "text": "2018 singing voice synthesizer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Vocaloid 6": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Vocaloid_6",
    "text": "2022 singing voice synthesizer",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Vocaloid Editor for Cubase": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Vocaloid_Editor_for_Cubase",
    "text": "Version of Vocaloid editor",

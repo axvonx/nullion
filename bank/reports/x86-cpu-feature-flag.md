@@ -200,3 +200,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/x86-cpu-feature-flag.md: 2.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 02:05 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 1/3; flagged (stayed in the Inbox): PTI (Page Table Isolation is a kernel mitigation for Meltdown, not a CPUID feature bit. The cpuinfo doc line is a section heading. Linux does print a synthetic 'pti' flag, but it reports a kernel software state, not a hardware capability.); PTS (In cpufeatures.h, PTS is the Intel digital thermal sensor package-level flag (X86_FEATURE_PTS, cpuinfo 'pts'), which is a real CPUID bit (CPUID.06H:EAX[6], package thermal status). That makes it a real flag, but the evidence shows only the bare line 'PTS' with no confirmation, and the disambiguation page suggests a namesake. Unsure, so rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): shadow stack.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/x86-cpu-feature-flag.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

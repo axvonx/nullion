@@ -286,3 +286,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Generalized eigendecomposition -> eigendecomposition, LU reduction -> LU decomposition.
 - Rejected to design/inbox-rejected/matrix-factorization.md: 1.
 - Left for you in the Inbox: 20 (3 unsure, 17 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:31 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 2/3; flagged (stayed in the Inbox): Archetypal analysis (A statistical/ML data-representation method (convex-combination factorization) but not a standard named matrix factorization; evidence lists only a generic Wikipedia article, no matrix-decomposition category. Out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Jordan–Chevalley decomposition, Tomasi–Kanade factorization.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/matrix-factorization.md: 0.
+- Left for you in the Inbox: 18 (1 unsure, 0 proposed aliases, 17 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

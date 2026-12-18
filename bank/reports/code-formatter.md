@@ -359,3 +359,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/code-formatter.md: 8.
 - Left for you in the Inbox: 48 (48 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:09 UTC (Sonnet; its 39 unsure to Opus, which answered 39; precision check 8/10, second sample 7/8; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): XML Indent ('XML Indent' reads as a generic description rather than a clearly named tool, even though it appears on the awesome-code-formatters list. It is probably the generic name of a plugin or feature, so I reject it.); rumdl (rumdl is primarily a Markdown linter, though it has a fmt mode and appears in formatter lists. The scope excludes linters with autofix, so I judge it not a formatter.); dcm:format (This is a subcommand invocation of DCM (Dart Code Metrics), not a standalone tool name. Excluded as a subcommand.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): pug-beautify, Atom Beautify, buf, format-all, gci, goimports-reviser, isort, Mago, reorder-python-imports, toml-sort, usort, xmllint, md-padding, shed, Pretty Diff.
+- Folded into an existing answer as an alias (1): Gdtoolkit -> gdformat.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/code-formatter.md: 29.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -189,3 +189,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (15): Direct Media Interface 2.0 -> Direct Media Interface, Direct Media Interface 3.0 -> Direct Media Interface, EIA-422 -> RS-422, Enterprise Southbridge Interface -> Direct Media Interface, External PCI Express 2.0 -> External PCI Express, Fibre Channel 16GFC -> Fibre Channel, Fibre Channel 1GFC -> Fibre Channel, Fibre Channel 2GFC -> Fibre Channel, Fibre Channel 32GFC -> Fibre Channel, Fibre Channel 4GFC -> Fibre Channel, Fibre Channel 8GFC -> Fibre Channel, IEEE 696 -> S-100 bus, IrDA Control -> IrDA, IrDA FIR -> IrDA, CAN FD -> CAN bus.
 - Rejected to design/inbox-rejected/bus-standard.md: 4.
 - Left for you in the Inbox: 60 (51 unsure, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:52 UTC (Sonnet; its 23 unsure to Opus, which answered 23; precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (20): AC'97, ATA over Ethernet, RSGMII, iSCSI, Fibre Channel over Ethernet, Channel I/O, xHCI, Foundation Fieldbus H1, General-Purpose Serial Interface, IFSP, JESD204B, PICMG 1.1, PICMG 1.2, PICMG 2.11, PICMG 2.12, PICMG 2.14, PICMG 2.15, PICMG 2.2, PICMG 2.3, Single Wire Protocol.
+- Folded into an existing answer as an alias (5): APbus 32-bit/25 -> APbus, Dual-link DVI -> DVI, PICMG 2.4 -> CompactPCI, PICMG 2.5 -> CompactPCI, PICMG 2.9 -> CompactPCI.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/bus-standard.md: 14.
+- Left for you in the Inbox: 21 (12 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

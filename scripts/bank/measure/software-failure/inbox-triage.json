@@ -1,0 +1,152 @@
+{
+ "A2LL": [
+  {
+   "first_why": "A2LL is a Windows bug in 1990s Atari/Sega? Unclear; owner should check",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "German Hartz IV benefits software with documented bugs, on Wikipedia's software bugs list"
+  }
+ ],
+ "Copy Fail": [
+  {
+   "first_why": "2026 Linux vulnerability named Copy Fail; named vulnerability, but can't verify its story",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Named 2026 Linux kernel vulnerability with its own Wikipedia article"
+  }
+ ],
+ "Electronic Reporting to Government": [
+  {
+   "first_why": "Failed Australian custom project; documented but obscure, project failure rather than bug",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Failed procurement project, not a named software failure incident"
+  }
+ ],
+ "Guru Meditation": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Amiga error notice display; error code, not a specific failure"
+  }
+ ],
+ "Hitomi": [
+  {
+   "first_why": "Hitomi is a Japanese-language Windows-related bug? Unclear; ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Japanese X-ray satellite lost in 2016 to attitude-control software error"
+  }
+ ],
+ "Individual Master File": [
+  {
+   "first_why": "IRS legacy system modernization failure; project failure, borderline scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "IRS legacy database itself, not a named failure"
+  }
+ ],
+ "Polsag": [
+  {
+   "first_why": "Polish/Australian Polsag payroll project failure; obscure, project failure not bug",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Failed or overbudget custom project, not a bug incident"
+  }
+ ],
+ "RISP": [
+  {
+   "first_why": "RISP failed project; obscure, ambiguous name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Failed or overbudget custom project, not a bug incident"
+  }
+ ],
+ "Sendmail security bug": [
+  {
+   "first_why": "Sendmail security bug story; unclear which incident, vulnerability not named",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Generic description; not a named failure"
+  }
+ ],
+ "Shuttle simulator bug. Story": [
+  {
+   "first_why": "Shuttle simulator bug story; documented but unnamed, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Description of an unnamed bug, not a nameable answer"
+  }
+ ],
+ "Sony BMG copy protection rootkit scandal": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Security scandal over DRM rootkit; deliberate software, not a bug failure"
+  }
+ ],
+ "Universal Credit": [
+  {
+   "first_why": "UK welfare IT project troubles; project failure, not a named bug",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "Welfare benefit and project, not a named software failure"
+  }
+ ],
+ "Windows Genuine Advantage": [
+  {
+   "first_why": "WGA false-positive piracy flagging 2006 incident; borderline named failure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:46 UTC",
+   "why": "2007 WGA server bug falsely flagged genuine Windows; listed among infamous bugs"
+  }
+ ]
+}

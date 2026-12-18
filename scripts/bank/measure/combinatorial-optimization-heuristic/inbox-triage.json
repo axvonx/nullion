@@ -1,0 +1,65 @@
+{
+ "Best-fit bin packing": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/6; flagged (stayed in the Inbox): Dujiangyan Irrigation System (Listed on Table of metaheuristics, but the Wikipedia article is about the ancient Chinese irrigation project. A metaheuristic named after it (Dujiangyan irrigation system optimization) is obscure, and the evidence shows only a namesake article and no standard named method. It is unclear that it is a real, established named heuristic, so reject.); Iterated conditional modes (Iterated conditional modes is a greedy local optimization for MAP estimation in Markov random fields (image processing/statistics), not a named combinatorial optimization heuristic in the OR sense. It is a neighbouring-domain method, so reject.); Espresso heuristic (Espresso is a heuristic logic minimizer for two-level Boolean functions (a real heuristic), but it is also a program for digital logic minimization, which is a neighbouring domain, not a general combinatorial optimization metaheuristic. The Out rule excludes the software that implements a method, and the evidence line describes it as a computer program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:24 UTC",
+   "why": "Best-fit is a named bin packing heuristic, an online construction heuristic."
+  }
+ ],
+ "Dujiangyan Irrigation System": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on Table of metaheuristics, but the Wikipedia article is about the ancient Chinese irrigation project. A metaheuristic named after it (Dujiangyan irrigation system optimization) is obscure, and the evidence shows only a namesake article and no standard named method. It is unclear that it is a real, established named heuristic, so reject.)",
+   "run": "precision check 3/6; flagged (stayed in the Inbox): Dujiangyan Irrigation System (Listed on Table of metaheuristics, but the Wikipedia article is about the ancient Chinese irrigation project. A metaheuristic named after it (Dujiangyan irrigation system optimization) is obscure, and the evidence shows only a namesake article and no standard named method. It is unclear that it is a real, established named heuristic, so reject.); Iterated conditional modes (Iterated conditional modes is a greedy local optimization for MAP estimation in Markov random fields (image processing/statistics), not a named combinatorial optimization heuristic in the OR sense. It is a neighbouring-domain method, so reject.); Espresso heuristic (Espresso is a heuristic logic minimizer for two-level Boolean functions (a real heuristic), but it is also a program for digital logic minimization, which is a neighbouring domain, not a general combinatorial optimization metaheuristic. The Out rule excludes the software that implements a method, and the evidence line describes it as a computer program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:24 UTC",
+   "why": "Dujiangyan Irrigation System Optimization is a listed nature-inspired metaheuristic in the Wikipedia table."
+  }
+ ],
+ "Espresso heuristic": [
+  {
+   "first_why": "Heuristic logic minimizer, but it is also a program; fit to the scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Espresso is a heuristic logic minimizer for two-level Boolean functions (a real heuristic), but it is also a program for digital logic minimization, which is a neighbouring domain, not a general combinatorial optimization metaheuristic. The Out rule excludes the software that implements a method, and the evidence line describes it as a computer program.)",
+   "run": "precision check 3/6; flagged (stayed in the Inbox): Dujiangyan Irrigation System (Listed on Table of metaheuristics, but the Wikipedia article is about the ancient Chinese irrigation project. A metaheuristic named after it (Dujiangyan irrigation system optimization) is obscure, and the evidence shows only a namesake article and no standard named method. It is unclear that it is a real, established named heuristic, so reject.); Iterated conditional modes (Iterated conditional modes is a greedy local optimization for MAP estimation in Markov random fields (image processing/statistics), not a named combinatorial optimization heuristic in the OR sense. It is a neighbouring-domain method, so reject.); Espresso heuristic (Espresso is a heuristic logic minimizer for two-level Boolean functions (a real heuristic), but it is also a program for digital logic minimization, which is a neighbouring domain, not a general combinatorial optimization metaheuristic. The Out rule excludes the software that implements a method, and the evidence line describes it as a computer program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:24 UTC",
+   "why": "Espresso is a named heuristic for NP-hard two-level logic minimization; the method is in scope."
+  }
+ ],
+ "Iterated conditional modes": [
+  {
+   "first_why": "Greedy local optimization for MRF labeling; discrete, but not clearly combinatorial optimization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Iterated conditional modes is a greedy local optimization for MAP estimation in Markov random fields (image processing/statistics), not a named combinatorial optimization heuristic in the OR sense. It is a neighbouring-domain method, so reject.)",
+   "run": "precision check 3/6; flagged (stayed in the Inbox): Dujiangyan Irrigation System (Listed on Table of metaheuristics, but the Wikipedia article is about the ancient Chinese irrigation project. A metaheuristic named after it (Dujiangyan irrigation system optimization) is obscure, and the evidence shows only a namesake article and no standard named method. It is unclear that it is a real, established named heuristic, so reject.); Iterated conditional modes (Iterated conditional modes is a greedy local optimization for MAP estimation in Markov random fields (image processing/statistics), not a named combinatorial optimization heuristic in the OR sense. It is a neighbouring-domain method, so reject.); Espresso heuristic (Espresso is a heuristic logic minimizer for two-level Boolean functions (a real heuristic), but it is also a program for digital logic minimization, which is a neighbouring domain, not a general combinatorial optimization metaheuristic. The Out rule excludes the software that implements a method, and the evidence line describes it as a computer program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:24 UTC",
+   "why": "Named greedy local search for discrete MRF labeling, an NP-hard combinatorial problem."
+  }
+ ],
+ "Secretary bird optimization algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/6; flagged (stayed in the Inbox): Dujiangyan Irrigation System (Listed on Table of metaheuristics, but the Wikipedia article is about the ancient Chinese irrigation project. A metaheuristic named after it (Dujiangyan irrigation system optimization) is obscure, and the evidence shows only a namesake article and no standard named method. It is unclear that it is a real, established named heuristic, so reject.); Iterated conditional modes (Iterated conditional modes is a greedy local optimization for MAP estimation in Markov random fields (image processing/statistics), not a named combinatorial optimization heuristic in the OR sense. It is a neighbouring-domain method, so reject.); Espresso heuristic (Espresso is a heuristic logic minimizer for two-level Boolean functions (a real heuristic), but it is also a program for digital logic minimization, which is a neighbouring domain, not a general combinatorial optimization metaheuristic. The Out rule excludes the software that implements a method, and the evidence line describes it as a computer program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:24 UTC",
+   "why": "Secretary bird optimization is a named metaheuristic, though a recent one."
+  }
+ ],
+ "Stochastic tunneling": [
+  {
+   "first_why": "Stochastic global optimization method, mainly continuous; its fit to combinatorial optimization is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/6; flagged (stayed in the Inbox): Dujiangyan Irrigation System (Listed on Table of metaheuristics, but the Wikipedia article is about the ancient Chinese irrigation project. A metaheuristic named after it (Dujiangyan irrigation system optimization) is obscure, and the evidence shows only a namesake article and no standard named method. It is unclear that it is a real, established named heuristic, so reject.); Iterated conditional modes (Iterated conditional modes is a greedy local optimization for MAP estimation in Markov random fields (image processing/statistics), not a named combinatorial optimization heuristic in the OR sense. It is a neighbouring-domain method, so reject.); Espresso heuristic (Espresso is a heuristic logic minimizer for two-level Boolean functions (a real heuristic), but it is also a program for digital logic minimization, which is a neighbouring domain, not a general combinatorial optimization metaheuristic. The Out rule excludes the software that implements a method, and the evidence line describes it as a computer program.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:24 UTC",
+   "why": "Named Monte Carlo metaheuristic, annealing-like, applied to spin glasses and discrete problems."
+  }
+ ]
+}

@@ -21,6 +21,7 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Race condition
 - Partition-wise join (auto)
+- Colocated join | Colocate join (auto)
 
 ## Heisenbug
 - piecewise merge join (auto)
@@ -69,5 +70,3 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Parallel hash join (suggested: race)
-- Colocated join | Colocate join (suggested: race)
-- Worst-case optimal join | Worst-case Optimal Join Algorithms (suggested: race)

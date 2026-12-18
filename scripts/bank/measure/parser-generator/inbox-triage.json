@@ -1,0 +1,229 @@
+{
+ "Boost.Spirit 2": [
+  {
+   "of": "Spirit",
+   "outcome": "left: alias of 'Spirit', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Boost.Spirit 2 is a version of Spirit; Spirit's grammar tools are in scope."
+  }
+ ],
+ "CSLY": [
+  {
+   "first_why": "CSLY is a C# lexer/parser generator, but it is obscure and builds from attributes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "C# lex/yacc; builds a parser from BNF rules given in attributes"
+  }
+ ],
+ "Camlp4": [
+  {
+   "first_why": "Camlp4 is an OCaml preprocessor with extensible grammars; borderline as a parser generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Extensible-grammar system that builds OCaml parsers from grammar rules"
+  }
+ ],
+ "LPeg": [
+  {
+   "first_why": "LPeg is a PEG library with grammar-like patterns; Wikipedia lists it, but it builds parsers at runtime.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Lua PEG tool; its re module builds parsers from PEG grammars; listed by Wikipedia"
+  }
+ ],
+ "Lambda PEG": [
+  {
+   "first_why": "Lambda PEG is a Wikipedia-listed PEG tool, but I can't confirm details.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "PEG parser generator listed in Wikipedia's comparison of parser generators"
+  }
+ ],
+ "Orlando Hill": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Orlando Hill is a person's or place name, not a parser generator."
+  }
+ ],
+ "PLY (Python Lex-Yacc)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:48 UTC",
+   "why": ""
+  }
+ ],
+ "Parboiled": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Parboiled is a Java PEG parser generation library, in Wikipedia's Parser generators category."
+  }
+ ],
+ "Parser Objects": [
+  {
+   "first_why": "Parser Objects is listed on Wikipedia's comparison; likely a C++ library, unconfirmed.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Listed in Wikipedia's comparison of parser generators"
+  }
+ ],
+ "PyLeri": [
+  {
+   "first_why": "Pyleri is a Python parser generator-like library; grammar defined in Python code.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Python grammar tool that exports generated parsers in other languages"
+  }
+ ],
+ "PyPEG": [
+  {
+   "first_why": "pyPEG is a Python PEG parser framework; may be a runtime library rather than a generator.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Runtime Python library with grammars as Python objects, not a generator"
+  }
+ ],
+ "PyPy rlib": [
+  {
+   "first_why": "PyPy rlib parsing includes a parser generator, but it's a library component.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "rlib.parsing generates packrat parsers from EBNF-like grammars"
+  }
+ ],
+ "Regulus Grammar Compiler": [
+  {
+   "first_why": "Regulus Grammar Compiler compiles unification grammars into speech recognizers, not a typical parser generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Compiles grammars into speech-recognition language models, not parsers"
+  }
+ ],
+ "Tunnel Parsing": [
+  {
+   "first_why": "Tunnel Parsing is listed in the comparison, but it is more a technique than a named tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Parsing technique; the tool is Tunnel Grammar Studio"
+  }
+ ],
+ "chilon": [
+  {
+   "first_why": "chilon is a C++ PEG-related project; unclear whether it generates parsers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "C++ PEG parser tool listed on Ford's packrat page"
+  }
+ ],
+ "grammar::peg": [
+  {
+   "first_why": "grammar::peg is a Tcllib module for PEG; mostly a runtime library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Tcllib PEG grammar tool, part of the parser-tools family"
+  }
+ ],
+ "lrparsing": [
+  {
+   "of": "lrparsing",
+   "outcome": "left: alias of 'lrparsing', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Entry is the PyPI URL for lrparsing; the name is the answer, though it is a library."
+  }
+ ],
+ "neogeny": [
+  {
+   "first_why": "Neogeny (Tatsu successor) appears on GitHub topic; unclear identity and scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "GitHub organisation hosting TatSu, not a tool itself"
+  }
+ ],
+ "peg.rkt": [
+  {
+   "first_why": "peg.rkt is a Racket PEG implementation; unclear if it generates parsers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Racket PEG tool; macros generate parsers from PEG grammars"
+  }
+ ],
+ "xtc": [
+  {
+   "first_why": "xtc (eXTensible C, Rats! parser generator) is real but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Camlp4 (Camlp4 is a preprocessor and pretty-printing system for OCaml. It includes extensible grammar (stream parser) facilities, but the evidence line only says 'Programming software system', which does not show it is a parser generator. Not a clear member under the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Project housing the Rats! packrat parser generator"
+  }
+ ]
+}

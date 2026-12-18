@@ -9,3 +9,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Bitbucket (suggested: leak) — Code host; its CI is Bitbucket Pipelines
 - GitLab (suggested: off-by-one) — Code host platform; its CI feature is GitLab CI/CD
 - Netlify CI (suggested: leak) — Netlify build pipeline is deployment hosting, not a standalone CI
+
+## 2026-12-18
+
+- SourceHut (suggested: race) — Forge platform; its CI counts only as builds.sr.ht.
+- CloudBees (suggested: race) — CloudBees is a company; its products (CloudBees CI) are the CI answers, not the vendor.
+- FinalBuilder (suggested: race) — FinalBuilder is a build automation tool, not a CI server; scope excludes build tools.

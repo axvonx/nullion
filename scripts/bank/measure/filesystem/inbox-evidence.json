@@ -72,14 +72,6 @@
    "when": "2026-12-06"
   }
  ],
- "Captive NTFS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Captive_NTFS",
-   "text": "Captive NTFS",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "CrossDOS": [
   {
    "source": "https://en.wikipedia.org/wiki/CrossDOS",
@@ -159,14 +151,6 @@
    "under": "refs/wikipedia-lists/Comparison_of_file_systems.links.txt (registry lines)",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "FatFs": [
-  {
-   "source": "https://en.wikipedia.org/wiki/FatFs",
-   "text": "Software library for microcontrollers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Files-11": [
@@ -287,13 +271,6 @@
   {
    "source": "https://handwiki.org/wiki/List_of_file_systems",
    "text": "LittleFS",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "MVFS": [
-  {
-   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -592,14 +569,6 @@
    "when": "2026-12-06"
   }
  ],
- "Semantic File System": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Semantic_file_system",
-   "text": "File system prioritizing associative access",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "SpadFS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -645,14 +614,6 @@
    "when": "2026-12-06"
   }
  ],
- "VDA-FS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/VDA-FS",
-   "text": "VDA-FS",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "VaultFS": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
@@ -683,38 +644,6 @@
    "text": "WBFS",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "inpp1": [
-  {
-   "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
-   "text": "inpp1",
-   "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "inpp2": [
-  {
-   "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
-   "text": "inpp2",
-   "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "lncntp": [
-  {
-   "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
-   "text": "lncntp",
-   "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "maxino": [
-  {
-   "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
-   "text": "maxino",
-   "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "specfs": [

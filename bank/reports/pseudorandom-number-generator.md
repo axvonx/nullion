@@ -216,3 +216,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/pseudorandom-number-generator.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:33 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Maximally periodic reciprocals, rand48, uni32.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/pseudorandom-number-generator.md: 2.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

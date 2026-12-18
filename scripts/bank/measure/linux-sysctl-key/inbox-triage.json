@@ -1,0 +1,154 @@
+{
+ "entropy_avail": [
+  {
+   "first_why": "Real as kernel.random.entropy_avail, but bare name is a fragment; owner decides on prefix.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kernel.random.entropy_avail",
+   "outcome": "left: alias of 'kernel.random.entropy_avail', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "Docs list this leaf name for the kernel.random.entropy_avail key; it is unambiguous."
+  }
+ ],
+ "max_rcu_stall_to_panic": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "kernel.max_rcu_stall_to_panic, documented sysctl."
+  }
+ ],
+ "mem_profiling": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "vm.mem_profiling, documented in vm.html."
+  }
+ ],
+ "movable_gigantic_pages": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "vm.movable_gigantic_pages, documented in vm.html."
+  }
+ ],
+ "nmi_wd_lpm_factor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "kernel.nmi_wd_lpm_factor, powerpc sysctl documented in kernel.html."
+  }
+ ],
+ "nr_trim_pages": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "vm.nr_trim_pages, nommu sysctl documented in vm.html."
+  }
+ ],
+ "poolsize": [
+  {
+   "first_why": "Real as kernel.random.poolsize, but bare name is a fragment; owner decides on prefix.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kernel.random.poolsize",
+   "outcome": "left: alias of 'kernel.random.poolsize', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "Docs list this leaf name for the kernel.random.poolsize key; it is unambiguous."
+  }
+ ],
+ "protected_hardlinks": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "fs.protected_hardlinks, documented in fs.html."
+  }
+ ],
+ "protected_regular": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "fs.protected_regular, documented in fs.html."
+  }
+ ],
+ "reboot-cmd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "kernel.reboot-cmd, documented in kernel.html."
+  }
+ ],
+ "sched_energy_aware": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "kernel.sched_energy_aware, documented sysctl."
+  }
+ ],
+ "sched_schedstats": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "kernel.sched_schedstats, documented sysctl."
+  }
+ ],
+ "sched_util_clamp_min": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "kernel.sched_util_clamp_min, documented sysctl."
+  }
+ ],
+ "sched_util_clamp_min_rt_default": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "kernel.sched_util_clamp_min_rt_default, documented sysctl."
+  }
+ ],
+ "shm_rmid_forced": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "kernel.shm_rmid_forced, documented sysctl."
+  }
+ ],
+ "unaligned-trap": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "kernel.unaligned-trap, arch-specific sysctl documented in kernel.html."
+  }
+ ]
+}

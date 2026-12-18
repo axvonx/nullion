@@ -173,14 +173,6 @@
    "when": "2026-12-06"
   }
  ],
- "Mir": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_X_window_managers",
-   "text": "Mir",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Miracle-WM": [
   {
    "source": "https://wiki.archlinux.org/title/Wayland",
@@ -201,22 +193,6 @@
    "text": "niri",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Noctalia": [
-  {
-   "source": "https://wiki.archlinux.org/title/Wayland",
-   "text": "https://noctalia.dev/umbriel",
-   "via": "authority-finds.py (window-manager.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "OLWM/OLVWM": [
-  {
-   "source": "https://xteddy.org/xwinman/others.html",
-   "text": "OLWM/OLVWM",
-   "via": "authority-finds.py (window-manager.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Oroborus": [
@@ -616,6 +592,14 @@
    "text": "matwm2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "olwm": [
+  {
+   "source": "https://xteddy.org/xwinman/others.html",
+   "text": "OLWM/OLVWM",
+   "via": "authority-finds.py (window-manager.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "piewm": [

@@ -1,0 +1,38 @@
+{
+ "FONG": [
+  {
+   "first_why": "FONG appears in an awesome list but I can't confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Material Components for the Web (MDC Web is Google's JavaScript/Sass component library for Material Design, closer to a JS component set than a stylesheet framework; no source evidence. Tier race is also doubtful.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Unknown name; source list also covers JS UI libraries"
+  }
+ ],
+ "Material Components for the Web": [
+  {
+   "first_why": "Google's Material Design web components library (MDC Web); a JS/Sass component set, not clearly a CSS framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (MDC Web is Google's JavaScript/Sass component library for Material Design, closer to a JS component set than a stylesheet framework; no source evidence. Tier race is also doubtful.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Material Components for the Web (MDC Web is Google's JavaScript/Sass component library for Material Design, closer to a JS component set than a stylesheet framework; no source evidence. Tier race is also doubtful.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "MDC Web: framework-agnostic Sass/CSS component kit, not a React/Vue/Angular library"
+  }
+ ],
+ "Open Props": [
+  {
+   "first_why": "Open Props is a CSS custom-properties library; listed in awesome lists but not a classic framework.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Material Components for the Web (MDC Web is Google's JavaScript/Sass component library for Material Design, closer to a JS component set than a stylesheet framework; no source evidence. Tier race is also doubtful.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:10 UTC",
+   "why": "Named published CSS library of design-token variables; widely listed as a CSS framework"
+  }
+ ]
+}

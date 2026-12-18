@@ -498,6 +498,8 @@ id: operating-system · domain: os-systems · status: approved
 - Mongoose OS (auto)
 - RTLinux (auto)
 - Unraid (auto)
+- ITRON | ITRON project (auto)
+- TSS (auto)
 
 ## Heisenbug
 - THE multiprogramming system | the os
@@ -1282,7 +1284,7 @@ id: operating-system · domain: os-systems · status: approved
 - NCOS (auto)
 - Roj Linux (auto)
 - Nitix (auto)
-- Novell S-Net (auto)
+- Novell S-Net | S-Net (auto)
 - OLPC XS (auto)
 - ORVYL and WYLBUR (auto)
 - OS4000 (auto)
@@ -1979,7 +1981,7 @@ id: operating-system · domain: os-systems · status: approved
 - Porteus (auto)
 - PicoBSD (auto)
 - z/VM (auto)
-- gnuLinEx (auto)
+- gnuLinEx | LinEx (auto)
 - Guadalinex (auto)
 - JavaOS (auto)
 - OS/390 (auto)
@@ -2026,7 +2028,7 @@ id: operating-system · domain: os-systems · status: approved
 - LinuxMCE (auto)
 - MSX-DOS (auto)
 - Vinux (auto)
-- Windows Mobile 6.0 (auto)
+- Windows Mobile 6.0 | WM6 (auto)
 - HandyLinux (auto)
 - SolydXK (auto)
 - ArchLabs (auto)
@@ -2244,6 +2246,8 @@ id: operating-system · domain: os-systems · status: approved
 - PDP-8 4K Disk Monitor System (auto)
 - Pintos (auto)
 - VP/MS (auto)
+- MERLIN | MERLIN for the Corvus Concept (auto)
+- MOSIX (auto)
 
 ## Bit Flip
 - Atlas Supervisor
@@ -2251,29 +2255,9 @@ id: operating-system · domain: os-systems · status: approved
 
 ## Inbox
 - IBM System/3 DMS (suggested: heisenbug)
-- MERLIN | MERLIN for the Corvus Concept (suggested: heisenbug)
 - Cosmos (Olivetti) (suggested: heisenbug)
 - BeOS (BeIA) (suggested: race)
-- Corvus Concept (suggested: leak)
-- ES/EVM (suggested: heisenbug)
 - EDX (Event Driven Executive) | IBM Series/1 EDX (suggested: heisenbug)
-- MAI Basic Four (suggested: heisenbug)
-- Xerox Star (suggested: race)
 - μC/OS-III (suggested: heisenbug)
-- OIS (suggested: heisenbug)
-- System/88 (suggested: heisenbug)
-- BBN V6 with TCP/IP (suggested: heisenbug)
-- Epoch (suggested: heisenbug)
-- PDP-11 3+2 (suggested: heisenbug)
-- UNIX Program Generic Issue 3 (suggested: heisenbug)
-- AIDA/Web (suggested: heisenbug)
-- Convergent Linux Platform (suggested: race)
-- IBM LAN Server (suggested: race)
 - IBM Remote Access Computing (suggested: heisenbug)
-- ITRON | ITRON project (suggested: race)
 - Kerrighed (suggested: heisenbug)
-- MOSIX (suggested: heisenbug)
-- Smartmovie (suggested: heisenbug)
-- TSS (suggested: race)
-- YouOS (suggested: heisenbug)
-- Serbian GNU/Linux

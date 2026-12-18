@@ -115,6 +115,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - vfork (auto)
 - getrusage (auto)
 - msgrcv (auto)
+- wait3 (auto)
 
 ## Race condition
 - socketpair (auto)
@@ -538,6 +539,3 @@ id: linux-system-call · domain: os-systems · status: approved
 ## Bit Flip
 - tuxcall
   note: tuxcall's x86-64 syscall slot was reserved for TUX, Ingo Molnar's in-kernel web server that Red Hat shipped but that was never merged into mainline Linux, so the number points at nothing.
-
-## Inbox
-- wait3 (suggested: leak)

@@ -1,0 +1,177 @@
+{
+ "Atlanta ransomware attack (2018)": [
+  {
+   "first_why": "Ransomware knocked city services down; remembered for attack, borderline under malware-out rule",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.)",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Ransomware took city services down; listed among 2010s internet outages"
+  }
+ ],
+ "Bank of Queensland": [
+  {
+   "first_why": "Bank of Queensland incident unclear (outage vs bug); needs checking",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).)",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "2010 Bank of Queensland EFTPOS date bug took card terminals down"
+  }
+ ],
+ "Collins Aerospace": [
+  {
+   "first_why": "2025 Collins Aerospace MUSE ransomware disrupted airports; remembered as attack, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.)",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "2025 MUSE check-in outage disrupted European airports; outage remembered"
+  }
+ ],
+ "Colonial Pipeline ransomware attack (2021)": [
+  {
+   "first_why": "Ransomware shut pipeline; remembered for attack and fuel shortage, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.)",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Ransomware shut the pipeline down; the shutdown is what people remember"
+  }
+ ],
+ "February 2010 Australian cyberattacks": [
+  {
+   "first_why": "Anonymous DoS took down government sites; in outages category but obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Anonymous DoS took Australian government sites down; an internet outage"
+  }
+ ],
+ "Jaguar Land Rover cyberattack (2025)": [
+  {
+   "first_why": "Cyberattack halted production; remembered as attack, not clear service outage",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.)",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Cyberattack shut down JLR's systems and production for weeks"
+  }
+ ],
+ "Pinterest": [
+  {
+   "first_why": "Bare company; Pinterest outage not clearly a famous named incident, needs year",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "No famous Pinterest outage; its notable downtime was the 2012 AWS outage"
+  }
+ ],
+ "Root DNS server DDoS attacks": [
+  {
+   "first_why": "Root server DDoS (2007, 2015) real attacks but few outages; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Several attacks across years, not one incident; little actual outage"
+  }
+ ],
+ "United Airlines": [
+  {
+   "first_why": "United had several outages (2015, 2019, 2025); bare name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "United Airlines system outages (2015 ground stop) are famous; bare name fits"
+  }
+ ],
+ "Wikipedia": [
+  {
+   "first_why": "Wikipedia outages exist but no single famous incident named; bare company",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.)",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Wikipedia's 2019 DDoS outage is its famous incident; bare name fits"
+  }
+ ],
+ "Wix": [
+  {
+   "first_why": "Wix outage unclear which incident; bare company name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Bare company name; cannot identify a specific famous Wix outage"
+  }
+ ],
+ "X": [
+  {
+   "first_why": "X/Twitter outages several; bare name ambiguous, Twitter outage already likely exists",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Twitter outage",
+   "outcome": "aliased to Fail Whale",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "X is Twitter's later name; bare name gives no separate incident"
+  }
+ ],
+ "YouTube": [
+  {
+   "first_why": "YouTube 2018 outage famous but bare name; possibly alias of a YouTube outage",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.)",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "YouTube's 2018 global outage is famous; bare name fits"
+  }
+ ],
+ "Zoho Projects": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Minor SaaS outage in a stats list, not famous"
+  }
+ ],
+ "monday.com": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/9; flagged (stayed in the Inbox): Bank of Queensland (Bare company name with no incident identified; the evidence is just a bank name on a bugs list, and the scope needs a named incident (who plus year).); Collins Aerospace (Bare vendor name. The 2025 MUSE check-in ransomware outage is real, but this answer names no incident, and it is a cyberattack remembered for airport disruption; it needs the year and incident name.); Colonial Pipeline ransomware attack (2021) (Ransomware attack remembered for the fuel disruption and ransom, not a computer service going down; out as malware, an attack on an operational system.); Atlanta ransomware attack (2018) (Ransomware attack remembered for the intrusion and extortion. The scope excludes malware outbreaks remembered for the attack rather than an outage, although services did go down; it is borderline and leans out.); Jaguar Land Rover cyberattack (2025) (Cyberattack remembered for the production shutdown and the breach, a malware or ransomware incident rather than an IT service outage; leans out of scope.); YouTube (Bare platform name with no incident. The 2018 YouTube outage and the 2008 Pakistan BGP hijack are the real ones, so a year is needed; the CCP Games line is unrelated.); Wikipedia (Not an outage; the site name appears only as a stray fragment in source lists. Not a named incident.); United Airlines (Bare company name; United had several incidents (2015 and 2019 groundings, 2023). Does not identify one incident, and the scope requires the year when a company had several.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:42 UTC",
+   "why": "Minor SaaS outage in a stats list, not famous"
+  }
+ ]
+}

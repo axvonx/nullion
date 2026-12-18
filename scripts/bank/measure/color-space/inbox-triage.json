@@ -1,0 +1,561 @@
+{
+ "ARIB STD-B67": [
+  {
+   "of": "Hybrid log-gamma",
+   "outcome": "aliased to Hybrid log-gamma",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "ARIB STD-B67 is the standard defining HLG."
+  }
+ ],
+ "ATD95": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "ATD95 is a real color vision model/color space."
+  }
+ ],
+ "BT.1886": [
+  {
+   "first_why": "BT.1886 is an EOTF, not a color space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Display EOTF transfer function, not a color space"
+  }
+ ],
+ "BT.2100 HLG": [
+  {
+   "of": "Hybrid log-gamma",
+   "outcome": "aliased to Hybrid log-gamma",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "BT.2100 HLG is the HLG transfer function of Rec. 2100."
+  }
+ ],
+ "BT.2100 PQ": [
+  {
+   "of": "Perceptual quantizer",
+   "outcome": "aliased to SMPTE ST 2084",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "BT.2100 PQ is the PQ transfer function."
+  }
+ ],
+ "BT.470 525": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "ITU-R BT.470 525-line system RGB colourspace is real."
+  }
+ ],
+ "BT.470 625": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "ITU-R BT.470 625-line system RGB colourspace is real."
+  }
+ ],
+ "Blackmagic Film Generation 5 OETF": [
+  {
+   "first_why": "Blackmagic Film Gen 5 is a color space; entry names only its OETF.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "A transfer function (OETF), not a color space itself."
+  }
+ ],
+ "Coding-independent code points (CICP)": [
+  {
+   "first_why": "CICP is a signaling scheme for color parameters, not itself a color space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Signaling standard for color parameters, not itself a color space"
+  }
+ ],
+ "Component video": [
+  {
+   "first_why": "Component video is a signal format, not clearly a color space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Analog video signal format; its color encoding is YPbPr."
+  }
+ ],
+ "DICOM GSDF": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "DICOM GSDF is a display grayscale function, not a color space."
+  }
+ ],
+ "DaVinci Intermediate OETF": [
+  {
+   "of": "DaVinci Intermediate",
+   "outcome": "left: alias of 'DaVinci Intermediate', which is no tiered answer",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "OETF of DaVinci Intermediate color space/encoding."
+  }
+ ],
+ "G18 Rec.709 Scene": [
+  {
+   "first_why": "Library-specific gamma 1.8 Rec.709 scene variant; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 709",
+   "outcome": "aliased to Rec. 709",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Gamma 1.8 encoding variant of Rec. 709 primaries"
+  }
+ ],
+ "G22 ACES AP1 Scene": [
+  {
+   "first_why": "Library-specific gamma 2.2 ACES AP1 variant; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ACEScg",
+   "outcome": "aliased to ACES",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Gamma 2.2 encoding of AP1 primaries, ACEScg variant"
+  }
+ ],
+ "G22 Adobe RGB Scene": [
+  {
+   "first_why": "Library-specific gamma 2.2 Adobe RGB variant; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Adobe RGB",
+   "outcome": "aliased to Adobe RGB (1998)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Gamma 2.2 encoding variant of Adobe RGB"
+  }
+ ],
+ "G22 Rec.709 Scene": [
+  {
+   "first_why": "Library-specific gamma 2.2 Rec.709 variant; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 709",
+   "outcome": "aliased to Rec. 709",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Gamma 2.2 encoding variant of Rec. 709"
+  }
+ ],
+ "H.273 / SMPTE ST 428-1": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "A transfer function (EOTF), not a color space."
+  }
+ ],
+ "H.273 22 Unspecified": [
+  {
+   "first_why": "H.273 value 22 unspecified; not a real named color space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Unspecified code point placeholder, not a named color space"
+  }
+ ],
+ "HLG (BT.2100)": [
+  {
+   "first_why": "HLG is a transfer function; part of BT.2100 encoding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "HLG is a transfer function, not a color space"
+  }
+ ],
+ "Hellwig 2022": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Hellwig 2022 is a color appearance model with its own space."
+  }
+ ],
+ "Hunt": [
+  {
+   "first_why": "Hunt color appearance model; a model rather than a named space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Hunt color appearance model maps values to perceived color"
+  }
+ ],
+ "Hunter Lab 1966 (K_ab)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:25 UTC",
+   "why": ""
+  }
+ ],
+ "IPT Ragoo 2021": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "IPT Ragoo 2021 is a real IPT-derived color space."
+  }
+ ],
+ "ITU-R BT.2100 HLG": [
+  {
+   "first_why": "Inverse EOTF of HLG; variant of BT.2100 encoding.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 2100",
+   "outcome": "aliased to Rec. 2100",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "HLG variant of the BT.2100 color space"
+  }
+ ],
+ "ITU-R BT.2100 PQ": [
+  {
+   "first_why": "Inverse EOTF of PQ; variant of BT.2100 encoding.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 2100",
+   "outcome": "aliased to Rec. 2100",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "PQ variant of the BT.2100 color space"
+  }
+ ],
+ "Iab": [
+  {
+   "outcome": "left: the precision guard flagged it (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Iab is a real color space (Fairchild/Chen HDR-oriented)."
+  }
+ ],
+ "Kim 2009": [
+  {
+   "first_why": "Kim 2009 is a color appearance model, not clearly a space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Kim et al. 2009 color appearance model, perceptual mapping"
+  }
+ ],
+ "LLAB": [
+  {
+   "first_why": "LLAB is a color appearance model; borderline as color space.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "LLAB color appearance model, named perceptual encoding"
+  }
+ ],
+ "Linear Adobe RGB Scene": [
+  {
+   "first_why": "Linear Adobe RGB variant; library-specific naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Adobe RGB",
+   "outcome": "aliased to Adobe RGB (1998)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Linear-transfer variant of Adobe RGB"
+  }
+ ],
+ "Linear CIE XYZ D65 Scene": [
+  {
+   "first_why": "Linear CIE XYZ D65 scene encoding; library-specific naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CIE XYZ",
+   "outcome": "aliased to CIE XYZ",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Linear CIE XYZ with D65 white, variant of CIE XYZ"
+  }
+ ],
+ "Linear P3-D65 Scene": [
+  {
+   "first_why": "Linear P3-D65 variant; library-specific naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DCI-P3",
+   "outcome": "aliased to DCI-P3",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Linear P3-D65 variant of P3 color space"
+  }
+ ],
+ "Linear Rec.2020 Scene": [
+  {
+   "first_why": "Linear Rec.2020 variant of Rec. 2020; library-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 2020",
+   "outcome": "aliased to Rec. 2020",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Linear-transfer variant of Rec. 2020"
+  }
+ ],
+ "Linear Rec.709 Scene": [
+  {
+   "first_why": "Linear Rec.709 variant of Rec. 709; library-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Rec. 709",
+   "outcome": "aliased to Rec. 709",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Linear-transfer variant of Rec. 709"
+  }
+ ],
+ "Multiplexed Analogue Components (MAC)": [
+  {
+   "first_why": "MAC is an analogue TV transmission format; color encoding borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Analogue TV transmission format, not a color space"
+  }
+ ],
+ "Nayatani95": [
+  {
+   "first_why": "Nayatani95 is a color appearance model; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Nayatani 95 color appearance model"
+  }
+ ],
+ "PAL-M": [
+  {
+   "outcome": "left: the precision guard flagged it (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "PAL-M is a Brazilian PAL color encoding variant, a real color encoding."
+  }
+ ],
+ "PQ (BT.2100)": [
+  {
+   "first_why": "PQ is a transfer function; part of BT.2100 encoding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "PQ is a transfer function, not a color space"
+  }
+ ],
+ "PQ (Perceptual Quantizer)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:25 UTC",
+   "why": ""
+  }
+ ],
+ "Pivoted Log": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Log curve decoding function, not a color space."
+  }
+ ],
+ "Precise Color Communication (PCC)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "PCC is a real color system by Japan Color Research Institute."
+  }
+ ],
+ "Protune": [
+  {
+   "outcome": "left: the precision guard flagged it (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Protune is GoPro's log color encoding/profile; real named color encoding."
+  }
+ ],
+ "RLAB": [
+  {
+   "first_why": "RLAB is a color appearance model; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "RLAB color appearance model, named perceptual space"
+  }
+ ],
+ "SMPTE ST 428-1": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "A transfer function, not a color space."
+  }
+ ],
+ "UCS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "CIE 1960 UCS is a real color space."
+  }
+ ],
+ "YCbCr (Rec. 601)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:25 UTC",
+   "why": ""
+  }
+ ],
+ "ZCAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "ZCAM is a real color appearance model and space (Jzazbz-based)."
+  }
+ ],
+ "colour.models.log_decoding_LLog": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Function name string, not a color space name."
+  }
+ ],
+ "colour.models.log_encoding_ERIMMRGB": [
+  {
+   "of": "ERIMM RGB",
+   "outcome": "aliased to ERIMM RGB",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "Log encoding function of ERIMM RGB; a function name, not separate space."
+  }
+ ],
+ "sRGB AP1 scene": [
+  {
+   "first_why": "sRGB-encoded AP1 variant; library-specific naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ACEScg",
+   "outcome": "aliased to ACES",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "sRGB-curve encoding of AP1 primaries"
+  }
+ ],
+ "sRGB P3 D65 scene": [
+  {
+   "first_why": "sRGB-encoded P3 D65 variant; library-specific naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Display P3",
+   "outcome": "aliased to Display P3",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "sRGB-curve P3 D65 is essentially Display P3"
+  }
+ ],
+ "sRGB Rec.709 scene": [
+  {
+   "first_why": "sRGB-encoded Rec.709 variant; library-specific naming.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "sRGB",
+   "outcome": "aliased to sRGB",
+   "run": "precision check 8/10, second sample 3/6; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): PAL-M (PAL-M is a Brazilian analog TV system, not a color space; tier 'Race condition' is also off. No source line names it.); Protune (Protune is GoPro's capture mode; the listed item is a log decoding function (log_decoding_Protune), not a color space itself, though it's a log encoding curve; ambiguous, treated as function/curve so rejected.); Kim 2009 (colour.XYZ_to_Kim2009 is a function for the Kim et al. 2009 color appearance model, not a color space. Functions never count.); Iab (colour.models.XYZ_to_Iab is a function for a generic Iab opponent-type model, not a distinct named color space. The name is too generic, and the evidence is a function and a disambiguation page.); Hunt (colour.XYZ_to_Hunt is a function for the Hunt color appearance model, not a color space. Functions never count, and the Wikipedia article 'Hunting' is a namesake.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:25 UTC",
+   "why": "sRGB curve on Rec. 709 primaries is sRGB"
+  }
+ ]
+}

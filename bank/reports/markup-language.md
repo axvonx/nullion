@@ -392,3 +392,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/markup-language.md: 1.
 - Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:15 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): WSDL (WSDL is an XML-based interface description language, which is a description language for service interfaces rather than document markup; but the scope counts XML vocabularies holding structured data as markup languages, so it is borderline. Ruling: accept per XML vocabulary rule.); RFT (Likely Rich Text Format (RTF) or a namesake; 'RFT' is a disambiguation page and not a clearly named markup language. Unsure it exists as such, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Microsoft Office 2003 XML formats, SKiCal, Universal Document Output, Xupl, MCDL, QML, SPML, SHOE, SPL, WADL, Xml:tm.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/markup-language.md: 3.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

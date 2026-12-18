@@ -39,6 +39,7 @@ id: file-sharing · domain: everyday-computing · status: approved
 - Xunlei (auto)
 - MP3 Rocket (auto)
 - Zapya (auto)
+- Magic Wormhole (auto)
 
 ## Race condition
 - Perfect Dark | Perfect Dark (P2P) (auto)
@@ -73,6 +74,9 @@ id: file-sharing · domain: everyday-computing · status: approved
 - GigaTribe (auto)
 - OneSwarm (auto)
 - XMule (auto)
+- Mainline DHT (auto)
+- Micro Transport Protocol (auto)
+- PirateBox (auto)
 
 ## Heisenbug
 - GnucDNA (auto)
@@ -145,36 +149,20 @@ id: file-sharing · domain: everyday-computing · status: approved
 - OurTunes (auto)
 - Spotnet (auto)
 - Zona (auto)
+- Peer Distributed Transfer Protocol | PDTP (auto)
+- Spots (auto)
+- The Circle (auto)
 
 ## Bit Flip
 - Turtle F2F
   note: A friend-to-friend anonymous file-sharing network designed at Vrije Universiteit Amsterdam by Bogdan Popescu, Bruno Crispo and Andrew S. Tanenbaum of MINIX fame.
 
 ## Inbox
-- Mainline DHT (suggested: race)
-- libp2p (suggested: heisenbug)
 - DarkMX HTTPS over Tor Protocol (suggested: race)
-- Micro Transport Protocol (suggested: race)
 - iphex (suggested: heisenbug)
-- opentracker (suggested: race)
 - AirDrop (suggested: npe)
-- Alluvium (suggested: race)
 - Bump (suggested: race)
-- Didiom (suggested: heisenbug)
-- File Service Protocol (suggested: heisenbug)
-- JXTA (suggested: race)
-- MVGroup (suggested: heisenbug)
-- Magic Wormhole (suggested: leak)
 - Nearby Share (suggested: race)
-- Ono (suggested: heisenbug)
 - PPStream | PPS.tv (suggested: race)
-- Peer Distributed Transfer Protocol (suggested: heisenbug)
-- Peer Name Resolution Protocol (suggested: heisenbug)
-- PirateBox (suggested: race)
-- PROPPER | Proactive network provider participation for P2P (suggested: heisenbug)
 - Qtrax (suggested: race)
 - Quick Share (suggested: leak)
-- Spots (suggested: heisenbug)
-- The Circle (suggested: heisenbug)
-- VeryCD (suggested: race)
-- YouTorrent (suggested: heisenbug)

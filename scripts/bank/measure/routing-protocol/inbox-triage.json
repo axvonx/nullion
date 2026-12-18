@@ -1,0 +1,83 @@
+{
+ "DART (Dynamic Address RouTing)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:01 UTC",
+   "why": ""
+  }
+ ],
+ "DSDV (Destination-Sequenced Distance-Vector)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:01 UTC",
+   "why": ""
+  }
+ ],
+ "GSR (Global State Routing)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:01 UTC",
+   "why": ""
+  }
+ ],
+ "HARP (Hybrid Ad-hoc Routing Protocol)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:01 UTC",
+   "why": ""
+  }
+ ],
+ "LISP": [
+  {
+   "first_why": "LISP is a real routing-related protocol (RFC 9300) but a control-plane mapping/overlay, not clearly a routing protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "LISP control plane distributes EID-to-locator reachability that ITRs use to forward traffic"
+  }
+ ],
+ "MORE": [
+  {
+   "first_why": "MORE is a network-coding opportunistic routing protocol for mesh networks, but evidence is only a disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "MORE: MIT's opportunistic routing protocol for wireless mesh networks"
+  }
+ ],
+ "MeshCore": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "MeshCore is an open-source mesh networking protocol with routing, within the mesh scope."
+  }
+ ],
+ "Server Routing Protocol": [
+  {
+   "first_why": "Server Routing Protocol is Wikipedia-listed, but unclear if it exchanges routing information between nodes.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): MORE (MORE protocol on Wikipedia is MAC-independent Opportunistic Routing & Encoding, which is a network-coding-based opportunistic routing scheme for wireless mesh networks. Yet the listed name 'MORE' is ambiguous and the evidence page is a disambiguation. It is closer to a forwarding/coding scheme than a protocol exchanging routing info to build forwarding tables.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "Application-layer protocol, not exchanging network routing information between routers"
+  }
+ ]
+}

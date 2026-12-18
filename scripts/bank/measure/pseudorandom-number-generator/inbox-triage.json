@@ -1,0 +1,66 @@
+{
+ "Maximally periodic reciprocals": [
+  {
+   "first_why": "Listed on Wikipedia PRNG list (Shanks/Knuth-style reciprocals method) but obscure; owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Matthews' 1992 reciprocal-based PRNG, named on Wikipedia's generator list"
+  }
+ ],
+ "Maximum-length sequence": [
+  {
+   "first_why": "MLS is a sequence produced by LFSRs; arguably a generator output, not named generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/3",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "A class of LFSR output sequences, not a named generator design"
+  }
+ ],
+ "Park–Miller generator": [
+  {
+   "of": "Park-Miller minimal standard (MINSTD)",
+   "outcome": "left: alias of 'Park-Miller minimal standard (MINSTD)', which is no tiered answer",
+   "run": "precision check 3/3",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Same generator as Park-Miller minimal standard; spelling variant."
+  }
+ ],
+ "Pseudorandom binary sequence": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 3/3",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Describes a kind of bit stream, not a named generator."
+  }
+ ],
+ "rand48": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "rand48 is the drand48 LCG family generator, bound in GSL."
+  }
+ ],
+ "uni32": [
+  {
+   "first_why": "GSL uni32 is Marsaglia-Zaman generator; real but name uncertain as standalone answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/3",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Named GSL generator, 32-bit generalization of SLATEC RUNIF/UNI"
+  }
+ ]
+}

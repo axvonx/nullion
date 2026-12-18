@@ -34,3 +34,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - L-Zone (suggested: heisenbug) — A 1992 video game, not a console.
+
+## 2026-12-18
+
+- Terebikko (suggested: heisenbug) — Bandai Terebikko introduced 1988, before the 1990s.
+- Zemmix (suggested: heisenbug) — MSX-based machine first released 1985; outside decade and computer-derived.
+- Children's Discovery System (suggested: heisenbug) — Mattel handheld introduced 1981, before the 1990s.
+- Mattel Children's Discovery System (suggested: heisenbug) — Same 1981 Mattel product; before the 1990s.
+- Palmtex Portable Videogame System (suggested: heisenbug) — Palmtex handheld introduced 1984, before the 1990s.
+- PC-50x family (suggested: heisenbug) — Pong console family from 1977; outside the decade.
+- TeraDrive (suggested: race) — IBM PC-compatible home computer with built-in Mega Drive, not standalone console.
+- Turnir (suggested: heisenbug) — Soviet Pong console from 1978; outside the decade.

@@ -79,12 +79,12 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Backbone.Marionette | Marionette.js | Marionette (auto)
 - Blaze (auto)
 - Elm (auto)
-- OpenUI5 (auto)
+- OpenUI5 | UI5 (auto)
 - Qwik (auto)
 - Vaadin (auto)
 - Webix (auto)
 - jQWidgets (auto)
-- jQuery Mobile (auto)
+- jQuery Mobile | jQM (auto)
 - ng-admin (auto)
 - Meteor | Meteor.js (auto)
 - Google Web Toolkit | GWT (auto)
@@ -112,6 +112,8 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Quasar | Quasar Framework (auto)
 - JsRender/JsViews (auto)
 - Ionic | Ionic Framework (auto)
+- Wakanda (auto)
+- Eclipse Scout (auto)
 
 ## Heisenbug
 - Angular Gridster (auto)
@@ -124,7 +126,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Polymer (auto)
 - ChocolateChip-JS | ChocolateChip (auto)
 - Analog | Analog.js (auto)
-- Apache Royale (auto)
+- Apache Royale | FlexJS (auto)
 - Enyo | Enyo.js (auto)
 - Glow (auto)
 - JavaScriptMVC (auto)
@@ -141,17 +143,14 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Spry Framework (auto)
 - Wink Toolkit (auto)
 - Materialize | Materialize CSS (auto)
+- Expanz (auto)
+- Lightbox (auto)
+- Ozone Widget Framework | OWF (auto)
 
 ## Bit Flip
 - Hyperapp
   note: Hyperapp shipped a complete view layer with a virtual DOM and state management in about 1 kB of minified, gzipped JavaScript.
 
 ## Inbox
-- Wakanda (suggested: race)
-- Eclipse Scout (suggested: race)
-- JackBe enterprise Ajax framework (suggested: heisenbug)
-- Expanz (suggested: heisenbug)
 - Blockly (suggested: heisenbug)
-- Lightbox (suggested: heisenbug)
-- Ozone Widget Framework (suggested: heisenbug)
 - Raphaël (suggested: heisenbug)

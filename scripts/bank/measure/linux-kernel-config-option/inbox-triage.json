@@ -1,0 +1,2628 @@
+{
+ "CONFIG_4KSTACKS": [
+  {
+   "first_why": "Removed x86 stack-size option; borderline feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "4K stacks",
+   "outcome": "left: alias of '4K stacks', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for removed x86 4K kernel stacks feature"
+  }
+ ],
+ "CONFIG_64BIT": [
+  {
+   "first_why": "Architecture bitness selection; not clearly a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "64-bit kernel",
+   "outcome": "left: alias of '64-bit kernel', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the '64-bit kernel' prompt"
+  }
+ ],
+ "CONFIG_6LOWPAN": [
+  {
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of 6LoWPAN."
+  }
+ ],
+ "CONFIG_6LOWPAN_IPHC": [
+  {
+   "first_why": "6LoWPAN header compression sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "6LoWPAN header compression sub-option"
+  }
+ ],
+ "CONFIG_6LOWPAN_NHC": [
+  {
+   "first_why": "6LoWPAN NHC sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "6LoWPAN next-header compression sub-option"
+  }
+ ],
+ "CONFIG_6LOWPAN_NHC_DEST": [
+  {
+   "first_why": "6LoWPAN NHC sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "6LoWPAN NHC sub-option"
+  }
+ ],
+ "CONFIG_6LOWPAN_NHC_FRAGMENT": [
+  {
+   "first_why": "6LoWPAN NHC sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "6LoWPAN NHC sub-option"
+  }
+ ],
+ "CONFIG_6LOWPAN_NHC_HOP": [
+  {
+   "first_why": "6LoWPAN NHC sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "6LoWPAN NHC sub-option"
+  }
+ ],
+ "CONFIG_6LOWPAN_NHC_IPV6": [
+  {
+   "first_why": "6LoWPAN NHC sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "6LoWPAN NHC sub-option"
+  }
+ ],
+ "CONFIG_6LOWPAN_NHC_MOBILITY": [
+  {
+   "first_why": "6LoWPAN NHC sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "6LoWPAN NHC sub-option"
+  }
+ ],
+ "CONFIG_6LOWPAN_NHC_ROUTING": [
+  {
+   "first_why": "6LoWPAN NHC sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "6LoWPAN NHC sub-option"
+  }
+ ],
+ "CONFIG_6LOWPAN_NHC_UDP": [
+  {
+   "first_why": "6LoWPAN NHC sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "6LoWPAN",
+   "outcome": "aliased to 6LoWPAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "6LoWPAN NHC sub-option"
+  }
+ ],
+ "CONFIG_6PACK": [
+  {
+   "first_why": "AX.25 6pack driver; family status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Single AX.25 serial driver, not a driver family"
+  }
+ ],
+ "CONFIG_842_COMPRESS": [
+  {
+   "first_why": "842 compression library option; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "842 compression",
+   "outcome": "left: alias of '842 compression', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for 842 compression library"
+  }
+ ],
+ "CONFIG_842_DECOMPRESS": [
+  {
+   "first_why": "842 decompression library option; scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "842 compression",
+   "outcome": "left: alias of '842 compression', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Decompression half of 842 compression library"
+  }
+ ],
+ "CONFIG_9P_FS": [
+  {
+   "of": "9P",
+   "outcome": "aliased to 9P",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the 9P filesystem."
+  }
+ ],
+ "CONFIG_9P_FSCACHE": [
+  {
+   "first_why": "9P caching sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "9P",
+   "outcome": "aliased to 9P",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "9P filesystem caching sub-option"
+  }
+ ],
+ "CONFIG_9P_FS_POSIX_ACL": [
+  {
+   "first_why": "9P POSIX ACL sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "9P",
+   "outcome": "aliased to 9P",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "9P POSIX ACL sub-option"
+  }
+ ],
+ "CONFIG_9P_FS_SECURITY": [
+  {
+   "first_why": "9P security labels sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "9P",
+   "outcome": "aliased to 9P",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "9P security labels sub-option"
+  }
+ ],
+ "CONFIG_EARLY_PRINTK": [
+  {
+   "of": "early printk",
+   "outcome": "left: alias of 'early printk', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of early printk."
+  }
+ ],
+ "CONFIG_EARLY_PRINTK_8250": [
+  {
+   "first_why": "Early printk sub-option for 8250 serial.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "early printk",
+   "outcome": "left: alias of 'early printk', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Early printk via 8250 serial sub-option"
+  }
+ ],
+ "CONFIG_EARLY_PRINTK_DBGP": [
+  {
+   "first_why": "Early printk sub-option for USB debug port.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "early printk",
+   "outcome": "left: alias of 'early printk', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Early printk via EHCI debug port sub-option"
+  }
+ ],
+ "CONFIG_EARLY_PRINTK_EFI": [
+  {
+   "first_why": "Early printk sub-option for EFI.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "early printk",
+   "outcome": "left: alias of 'early printk', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EFI framebuffer variant of the early printk feature."
+  }
+ ],
+ "CONFIG_EARLY_PRINTK_USB": [
+  {
+   "first_why": "Early printk sub-option for USB.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "early printk",
+   "outcome": "left: alias of 'early printk', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "USB debug-port variant of early printk."
+  }
+ ],
+ "CONFIG_EARLY_PRINTK_USB_XDBC": [
+  {
+   "first_why": "Early printk sub-option for xDBC.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "early printk",
+   "outcome": "left: alias of 'early printk', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "xHCI debug capability variant of early printk."
+  }
+ ],
+ "CONFIG_ECONET": [
+  {
+   "of": "Econet",
+   "outcome": "left: alias of 'Econet', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the Econet protocol."
+  }
+ ],
+ "CONFIG_ECRYPT_FS": [
+  {
+   "of": "eCryptfs",
+   "outcome": "aliased to eCryptfs",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the eCryptfs filesystem."
+  }
+ ],
+ "CONFIG_EDAC": [
+  {
+   "of": "EDAC",
+   "outcome": "left: alias of 'EDAC', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of EDAC."
+  }
+ ],
+ "CONFIG_EDAC_ATOMIC_SCRUB": [
+  {
+   "first_why": "CONFIG_ symbol form; scope names feature. Scrub knob, not clear feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Hidden arch helper symbol, not a named feature."
+  }
+ ],
+ "CONFIG_EDAC_DEBUG": [
+  {
+   "first_why": "CONFIG_ symbol form; debug knob of EDAC, feature name unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Debug knob of EDAC; bare CONFIG_ symbol."
+  }
+ ],
+ "CONFIG_EDAC_DEBUG_VERBOSE": [
+  {
+   "first_why": "CONFIG_ symbol form; verbose debug sub-option, not a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Verbose debug sub-option, not a feature."
+  }
+ ],
+ "CONFIG_EDAC_DECODE_MCE": [
+  {
+   "first_why": "CONFIG_ symbol form; MCE decoding helper for EDAC.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "MCE decoding helper sub-option under EDAC."
+  }
+ ],
+ "CONFIG_EDAC_DUMMY": [
+  {
+   "first_why": "CONFIG_ symbol form; dummy EDAC driver, marginal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Dummy test driver sub-option, not a feature."
+  }
+ ],
+ "CONFIG_EDAC_ECS": [
+  {
+   "first_why": "CONFIG_ symbol form; error check scrub feature, obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Error Check Scrub",
+   "outcome": "left: alias of 'Error Check Scrub', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the EDAC ECS memory RAS feature."
+  }
+ ],
+ "CONFIG_EDAC_GHES": [
+  {
+   "first_why": "CONFIG_ symbol form; EDAC GHES driver, device-family borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "GHES",
+   "outcome": "left: alias of 'GHES', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the ACPI APEI/GHES error reporting driver."
+  }
+ ],
+ "CONFIG_EDAC_INTEL_BFF_RESET": [
+  {
+   "first_why": "CONFIG_ symbol form; Intel-specific reset workaround, not clear feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Vendor-specific hardware workaround, not a feature."
+  }
+ ],
+ "CONFIG_EDAC_LEGACY_SYSFS": [
+  {
+   "first_why": "CONFIG_ symbol form; legacy sysfs interface option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Legacy interface sub-option of EDAC."
+  }
+ ],
+ "CONFIG_EDAC_MCE": [
+  {
+   "first_why": "CONFIG_ symbol form; MCE glue for EDAC, sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Hidden glue symbol, not a named feature."
+  }
+ ],
+ "CONFIG_EDAC_MCE_INJ": [
+  {
+   "first_why": "CONFIG_ symbol form; MCE injection debug feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "MCE injection debug sub-option."
+  }
+ ],
+ "CONFIG_EDAC_MEM_REPAIR": [
+  {
+   "first_why": "CONFIG_ symbol form; memory repair feature, obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EDAC memory repair",
+   "outcome": "left: alias of 'EDAC memory repair', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the EDAC memory repair control feature."
+  }
+ ],
+ "CONFIG_EDAC_MM_EDAC": [
+  {
+   "first_why": "CONFIG_ symbol form; EDAC core memory option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EDAC",
+   "outcome": "left: alias of 'EDAC', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Old symbol for the core EDAC subsystem."
+  }
+ ],
+ "CONFIG_EDAC_SCRUB": [
+  {
+   "first_why": "CONFIG_ symbol form; scrub control feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EDAC scrub control",
+   "outcome": "left: alias of 'EDAC scrub control', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the EDAC scrub control feature."
+  }
+ ],
+ "CONFIG_EDD": [
+  {
+   "first_why": "CONFIG_ symbol form; BIOS Enhanced Disk Drive services, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "BIOS Enhanced Disk Drive services",
+   "outcome": "left: alias of 'BIOS Enhanced Disk Drive services', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for EDD support."
+  }
+ ],
+ "CONFIG_EEH": [
+  {
+   "first_why": "CONFIG_ symbol form; PowerPC EEH error handling, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EEH",
+   "outcome": "left: alias of 'EEH', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for PowerPC Enhanced Error Handling."
+  }
+ ],
+ "CONFIG_EFI": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI support, real feature; alias target unknown.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI",
+   "outcome": "left: alias of 'EFI', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for EFI runtime support."
+  }
+ ],
+ "CONFIG_EFIVAR_FS": [
+  {
+   "first_why": "CONFIG_ symbol form; efivarfs filesystem, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "efivarfs",
+   "outcome": "aliased to efivarfs",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the efivarfs filesystem."
+  }
+ ],
+ "CONFIG_EFI_CAPSULE_LOADER": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI capsule loader, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI capsule loader",
+   "outcome": "left: alias of 'EFI capsule loader', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the EFI capsule loader."
+  }
+ ],
+ "CONFIG_EFI_EARLYCON": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI early console, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI earlycon",
+   "outcome": "left: alias of 'EFI earlycon', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the EFI early console."
+  }
+ ],
+ "CONFIG_EFI_GENERIC_STUB": [
+  {
+   "first_why": "CONFIG_ symbol form; generic EFI stub, sub-option of EFI stub.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI stub",
+   "outcome": "left: alias of 'EFI stub', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Generic implementation symbol of the EFI stub."
+  }
+ ],
+ "CONFIG_EFI_MIXED": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI mixed mode, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI mixed mode",
+   "outcome": "left: alias of 'EFI mixed mode', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for EFI mixed mode."
+  }
+ ],
+ "CONFIG_EFI_PARTITION": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI GUID partition support, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI GUID partition support",
+   "outcome": "left: alias of 'EFI GUID partition support', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of a real partition-table feature."
+  }
+ ],
+ "CONFIG_EFI_SECRET": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI secret area driver, obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI secret area",
+   "outcome": "left: alias of 'EFI secret area', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the EFI secret area securityfs support feature."
+  }
+ ],
+ "CONFIG_EFI_SOFT_RESERVE": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI soft reservation support, obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI specific purpose memory reservation",
+   "outcome": "left: alias of 'EFI specific purpose memory reservation', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of a real EFI soft-reserve memory feature."
+  }
+ ],
+ "CONFIG_EFI_STUB": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI boot stub, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI boot stub",
+   "outcome": "left: alias of 'EFI boot stub', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the EFI stub feature."
+  }
+ ],
+ "CONFIG_EFI_TEST": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI runtime test driver.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI runtime service tests",
+   "outcome": "left: alias of 'EFI runtime service tests', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the EFI runtime test support option."
+  }
+ ],
+ "CONFIG_EFI_VARS": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI variables via sysfs, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI variables (efivars)",
+   "outcome": "left: alias of 'EFI variables (efivars)', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the efivars sysfs feature."
+  }
+ ],
+ "CONFIG_EFI_VARS_PSTORE": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI variables pstore backend.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "efivars pstore backend",
+   "outcome": "left: alias of 'efivars pstore backend', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the efivars pstore backend feature."
+  }
+ ],
+ "CONFIG_EFI_ZBOOT": [
+  {
+   "first_why": "CONFIG_ symbol form; EFI compressed boot, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFI zboot",
+   "outcome": "left: alias of 'EFI zboot', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the generic EFI decompressor feature."
+  }
+ ],
+ "CONFIG_EFS_FS": [
+  {
+   "first_why": "CONFIG_ symbol form; EFS filesystem, real filesystem family.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EFS",
+   "outcome": "left: alias of 'EFS', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the EFS filesystem driver."
+  }
+ ],
+ "CONFIG_EISA": [
+  {
+   "first_why": "CONFIG_ symbol form; EISA bus support, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EISA",
+   "outcome": "left: alias of 'EISA', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of EISA bus support."
+  }
+ ],
+ "CONFIG_ELAN_CPUFREQ": [
+  {
+   "first_why": "CONFIG_ symbol form; Elan cpufreq driver, device-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual CPU-specific cpufreq driver, not a feature or family."
+  }
+ ],
+ "CONFIG_ELFCORE": [
+  {
+   "first_why": "CONFIG_ symbol form; ELF core dump support, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ELF core dumps",
+   "outcome": "left: alias of 'ELF core dumps', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of ELF core dump support."
+  }
+ ],
+ "CONFIG_EMBEDDED": [
+  {
+   "first_why": "CONFIG_ symbol form; embedded system options menu toggle.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "embedded system",
+   "outcome": "left: alias of 'embedded system', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the embedded system option."
+  }
+ ],
+ "CONFIG_ENABLE_DEFAULT_TRACERS": [
+  {
+   "first_why": "CONFIG_ symbol form; default tracers toggle, marginal.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "default tracers",
+   "outcome": "left: alias of 'default tracers', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the default tracers option."
+  }
+ ],
+ "CONFIG_ENCLOSURE_SERVICES": [
+  {
+   "first_why": "CONFIG_ symbol form; enclosure services, real subsystem.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "enclosure services",
+   "outcome": "left: alias of 'enclosure services', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the enclosure services subsystem."
+  }
+ ],
+ "CONFIG_ENCRYPTED_KEYS": [
+  {
+   "first_why": "CONFIG_ symbol form; encrypted keys, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "encrypted keys",
+   "outcome": "left: alias of 'encrypted keys', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the encrypted keys feature."
+  }
+ ],
+ "CONFIG_ENERGY_MODEL": [
+  {
+   "first_why": "CONFIG_ symbol form; Energy Model framework, real feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Energy Model",
+   "outcome": "left: alias of 'Energy Model', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the Energy Model framework."
+  }
+ ],
+ "CONFIG_EPAPR_BOOT": [
+  {
+   "first_why": "CONFIG_ symbol form; ePAPR boot support, obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ePAPR boot",
+   "outcome": "left: alias of 'ePAPR boot', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of ePAPR boot support."
+  }
+ ],
+ "CONFIG_EPAPR_PARAVIRT": [
+  {
+   "first_why": "ePAPR paravirt guest support; real but symbol form and obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ePAPR paravirtualization",
+   "outcome": "left: alias of 'ePAPR paravirtualization', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of ePAPR paravirt guest support."
+  }
+ ],
+ "CONFIG_EPOLL": [
+  {
+   "first_why": "epoll is a real feature, but given in CONFIG_ symbol form",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "epoll",
+   "outcome": "aliased to epoll",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of epoll support."
+  }
+ ],
+ "CONFIG_EPROBE_EVENTS": [
+  {
+   "first_why": "Eprobe events tracing feature; given as symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "eprobes",
+   "outcome": "left: alias of 'eprobes', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the eprobe events tracing feature."
+  }
+ ],
+ "CONFIG_EQUALIZER": [
+  {
+   "first_why": "EQL serial load balancer driver; symbol form, borderline family",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EQL",
+   "outcome": "left: alias of 'EQL', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the EQL serial load-balancing pseudo-driver."
+  }
+ ],
+ "CONFIG_EROFS_FAULT_INJECTION": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Sub-option of EROFS, not a feature"
+  }
+ ],
+ "CONFIG_EROFS_FS": [
+  {
+   "first_why": "EROFS filesystem is valid, but given as CONFIG_ symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EROFS",
+   "outcome": "aliased to EROFS",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the EROFS filesystem."
+  }
+ ],
+ "CONFIG_EROFS_FS_BACKED_BY_FILE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_ONDEMAND": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_PAGE_CACHE_SHARE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_PCPU_KTHREAD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_POSIX_ACL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_SECURITY": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_XATTR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_ZIP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_ZIP_DEFLATE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_ZIP_LZMA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_EROFS_FS_ZIP_ZSTD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "EROFS sub-option"
+  }
+ ],
+ "CONFIG_ERRATA_ANDES": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATA_MIPS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATA_SIFIVE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATA_STARFIVE_JH7100": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATA_THEAD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATA_THEAD_CMO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATA_THEAD_GHOSTWRITE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATA_THEAD_MAE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATA_THEAD_PBMT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATA_THEAD_PMU": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU errata workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRATUM_NEED_TO_RELOAD_MMUCTR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CPU erratum workaround, not a feature"
+  }
+ ],
+ "CONFIG_ERRSEQ_KUNIT_TEST": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual KUnit test option, not a feature"
+  }
+ ],
+ "CONFIG_ES7000_CLUSTERED_APIC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Platform-specific APIC option, not a feature family"
+  }
+ ],
+ "CONFIG_ETHERNET": [
+  {
+   "first_why": "Ethernet driver menu/family; given as symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Menu grouping of ethernet vendor drivers, a heading."
+  }
+ ],
+ "CONFIG_ETHERTAP": [
+  {
+   "first_why": "Removed Ethertap driver; borderline device, symbol form",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Ethertap",
+   "outcome": "left: alias of 'Ethertap', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the removed Ethertap virtual network feature."
+  }
+ ],
+ "CONFIG_ETHTOOL_NETLINK": [
+  {
+   "first_why": "Ethtool netlink interface; real feature but symbol form",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ethtool netlink",
+   "outcome": "left: alias of 'ethtool netlink', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for the ethtool netlink interface feature"
+  }
+ ],
+ "CONFIG_ETM4X_IMPDEF_FEATURE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Implementation-defined CPU tracing sub-option"
+  }
+ ],
+ "CONFIG_ETRAX_ETHERNET": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Architecture-specific device driver option"
+  }
+ ],
+ "CONFIG_ETRAX_ETHERNET_GBIT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Architecture-specific device driver option"
+  }
+ ],
+ "CONFIG_ETRAX_ETHERNET_LPSLAVE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Architecture-specific device driver option"
+  }
+ ],
+ "CONFIG_ETRAX_FAST_TIMER": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Architecture-specific hardware timer option"
+  }
+ ],
+ "CONFIG_ETRAX_GPIO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Architecture-specific device driver option"
+  }
+ ],
+ "CONFIG_ETRAX_I2C": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Architecture-specific device driver option"
+  }
+ ],
+ "CONFIG_ETRAX_I2C_EEPROM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific device driver, not a feature; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_IDE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific IDE driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_IOP_FW_LOAD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX firmware loader, board-specific; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_KGDB": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX-specific KGDB hook, not a feature; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_L2CACHE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX-specific L2 cache option; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_MMC_IOP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific MMC driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_NANDFLASH": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific NAND driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_PARPORT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific parport driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_RS485": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific RS485 option; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_RTC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific RTC driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_SERIAL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific serial driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_SERIAL_FAST_TIMER": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX serial sub-option; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_SPI_GPIO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific SPI GPIO option; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_SPI_MMC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific SPI MMC option; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_STREAMCOPROC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific coprocessor driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_SYNCHRONOUS_SERIAL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific serial driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_USB_HOST": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific USB host driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_VIRTUAL_GPIO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific virtual GPIO; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_ETRAX_WATCHDOG": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ETRAX board-specific watchdog driver; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_EVA": [
+  {
+   "first_why": "MIPS Enhanced Virtual Addressing is a feature, but given as symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Enhanced Virtual Addressing",
+   "outcome": "left: alias of 'Enhanced Virtual Addressing', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for MIPS EVA feature"
+  }
+ ],
+ "CONFIG_EVENTFD": [
+  {
+   "first_why": "eventfd is a real feature, but line is the CONFIG_ symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "eventfd",
+   "outcome": "left: alias of 'eventfd', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for eventfd support"
+  }
+ ],
+ "CONFIG_EVM": [
+  {
+   "first_why": "EVM (Extended Verification Module) is real security feature; given as symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "EVM",
+   "outcome": "left: alias of 'EVM', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for Extended Verification Module"
+  }
+ ],
+ "CONFIG_EXFAT_FS": [
+  {
+   "first_why": "exFAT filesystem is valid, but line is the CONFIG_ symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "exFAT",
+   "outcome": "aliased to exFAT",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for exFAT filesystem"
+  }
+ ],
+ "CONFIG_EXOFS_FS": [
+  {
+   "first_why": "exofs is a real filesystem family; given as symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "exofs",
+   "outcome": "left: alias of 'exofs', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for exofs filesystem, long-removed"
+  }
+ ],
+ "CONFIG_EXPOLINE": [
+  {
+   "first_why": "s390 expoline retpoline mitigation is a feature; given as symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "expoline",
+   "outcome": "left: alias of 'expoline', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for s390 expoline Spectre mitigation"
+  }
+ ],
+ "CONFIG_EXPORTFS": [
+  {
+   "first_why": "Exportfs is a real feature; line is the CONFIG_ symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "exportfs",
+   "outcome": "left: alias of 'exportfs', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for exportfs filesystem export support"
+  }
+ ],
+ "CONFIG_EXPORTFS_BLOCK_OPS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Internal helper sub-option of exportfs, not a named feature"
+  }
+ ],
+ "CONFIG_EXT2_FS_POSIX_ACL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ext2 sub-option and CONFIG_ symbol form, not its own feature"
+  }
+ ],
+ "CONFIG_EXT2_FS_SECURITY": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ext2 sub-option and CONFIG_ symbol form, not its own feature"
+  }
+ ],
+ "CONFIG_EXT2_FS_XATTR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ext2 sub-option and CONFIG_ symbol form, not its own feature"
+  }
+ ],
+ "CONFIG_EXT2_FS_XIP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ext2 XIP sub-option, long removed; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_EXT3_FS_POSIX_ACL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ext3 sub-option and CONFIG_ symbol form, not its own feature"
+  }
+ ],
+ "CONFIG_EXT3_FS_SECURITY": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ext3 sub-option and CONFIG_ symbol form, not its own feature"
+  }
+ ],
+ "CONFIG_EXT3_FS_XATTR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ext3 sub-option and CONFIG_ symbol form, not its own feature"
+  }
+ ],
+ "CONFIG_EXT4DEV_FS_POSIX_ACL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Old ext4dev sub-option; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_EXT4DEV_FS_SECURITY": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Old ext4dev sub-option; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_EXT4DEV_FS_XATTR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Old ext4dev sub-option; CONFIG_ symbol form"
+  }
+ ],
+ "CONFIG_EXT4_ENCRYPTION": [
+  {
+   "first_why": "ext4 encryption is a real feature, but line is the symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ext4 encryption",
+   "outcome": "left: alias of 'ext4 encryption', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for ext4 encryption feature"
+  }
+ ],
+ "CONFIG_EXT4_FS_ENCRYPTION": [
+  {
+   "first_why": "ext4 encryption is a real feature, but line is the symbol",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ext4 encryption",
+   "outcome": "left: alias of 'ext4 encryption', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Renamed symbol for ext4 encryption"
+  }
+ ],
+ "CONFIG_EXT4_FS_POSIX_ACL": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ext4 sub-option and CONFIG_ symbol form, not its own feature"
+  }
+ ],
+ "CONFIG_EXT4_FS_SECURITY": [
+  {
+   "of": "ext4",
+   "outcome": "aliased to ext4",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Sub-option of ext4, not counted separately."
+  }
+ ],
+ "CONFIG_EXT4_FS_XATTR": [
+  {
+   "of": "ext4",
+   "outcome": "aliased to ext4",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Sub-option of ext4 (extended attributes), not separate."
+  }
+ ],
+ "CONFIG_EXT4_USE_FOR_EXT2": [
+  {
+   "of": "ext4",
+   "outcome": "aliased to ext4",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Option to use ext4 driver for ext2; variant of ext4."
+  }
+ ],
+ "CONFIG_EXT4_USE_FOR_EXT23": [
+  {
+   "of": "ext4",
+   "outcome": "aliased to ext4",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Option to use ext4 driver for ext2/3; variant of ext4."
+  }
+ ],
+ "CONFIG_EXTCON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "External connector class subsystem (extcon)."
+  }
+ ],
+ "CONFIG_EXTENDED_MODVERSIONS": [
+  {
+   "first_why": "Module versioning extension; feature versus build detail unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "extended modversions",
+   "outcome": "left: alias of 'extended modversions', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for extended module versioning support"
+  }
+ ],
+ "CONFIG_EXTRA_FIRMWARE": [
+  {
+   "first_why": "Build-time firmware embedding; may be a build option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Build-time firmware file list, a build option, not a feature"
+  }
+ ],
+ "CONFIG_EXT_GROUP_SCHED": [
+  {
+   "first_why": "Sched_ext group scheduling; sub-option of sched_ext.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "sched_ext group scheduling",
+   "outcome": "left: alias of 'sched_ext group scheduling', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for sched_ext cgroup scheduling support"
+  }
+ ],
+ "CONFIG_EXT_SUB_SCHED": [
+  {
+   "first_why": "Sched_ext sub-scheduler option; sub-option of sched_ext.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "sched_ext sub-schedulers",
+   "outcome": "left: alias of 'sched_ext sub-schedulers', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for sched_ext sub-scheduler support"
+  }
+ ],
+ "CONFIG_EXYNOS_IOMMU": [
+  {
+   "first_why": "Single SoC IOMMU driver; family status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual SoC IOMMU driver"
+  }
+ ],
+ "CONFIG_EXYNOS_MIPI_DSI": [
+  {
+   "first_why": "Single SoC MIPI DSI helper; likely individual driver.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual SoC display driver"
+  }
+ ],
+ "CONFIG_EXYNOS_THERMAL": [
+  {
+   "first_why": "SoC thermal driver; family status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual SoC thermal driver"
+  }
+ ],
+ "CONFIG_KALLSYMS": [
+  {
+   "of": "kallsyms",
+   "outcome": "left: alias of 'kallsyms', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of the kallsyms feature."
+  }
+ ],
+ "CONFIG_KALLSYMS_ALL": [
+  {
+   "first_why": "Kallsyms variant; may alias kallsyms.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kallsyms",
+   "outcome": "left: alias of 'kallsyms', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Variant of kallsyms including all symbols"
+  }
+ ],
+ "CONFIG_KALLSYMS_SELFTEST": [
+  {
+   "first_why": "Selftest for kallsyms; feature status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Test option for kallsyms, not a feature"
+  }
+ ],
+ "CONFIG_KCMP": [
+  {
+   "first_why": "kcmp syscall option; feature status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kcmp",
+   "outcome": "left: alias of 'kcmp', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the kcmp syscall feature"
+  }
+ ],
+ "CONFIG_KCSAN": [
+  {
+   "of": "KCSAN",
+   "outcome": "aliased to KCSAN",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of KCSAN."
+  }
+ ],
+ "CONFIG_KDB_KEYBOARD": [
+  {
+   "first_why": "KDB keyboard support; sub-option of kernel debugger.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KDB",
+   "outcome": "left: alias of 'KDB', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Keyboard sub-option of the KDB debugger"
+  }
+ ],
+ "CONFIG_KERNEL_4M_PAGES": [
+  {
+   "first_why": "x86 page size build option; not clearly a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Page-size build option, not a feature"
+  }
+ ],
+ "CONFIG_KERNEL_BZIP2": [
+  {
+   "first_why": "Compression mode choice; build option, not clearly feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel image compression choice is a build option"
+  }
+ ],
+ "CONFIG_KERNEL_DEBUGGER": [
+  {
+   "first_why": "Old kernel debugger option; real but scope unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kernel debugger",
+   "outcome": "left: alias of 'kernel debugger', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for the old kernel debugger option"
+  }
+ ],
+ "CONFIG_KERNEL_ELF": [
+  {
+   "first_why": "Kernel image format option; build option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel image format is a build option"
+  }
+ ],
+ "CONFIG_KERNEL_GZIP": [
+  {
+   "first_why": "Compression mode choice; build option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel image compression choice is a build option"
+  }
+ ],
+ "CONFIG_KERNEL_LZ4": [
+  {
+   "first_why": "Compression mode choice; build option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel image compression choice; a build option, not a feature"
+  }
+ ],
+ "CONFIG_KERNEL_LZMA": [
+  {
+   "first_why": "Compression mode choice; build option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel image compression choice; a build option, not a feature"
+  }
+ ],
+ "CONFIG_KERNEL_LZO": [
+  {
+   "first_why": "Compression mode choice; build option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel image compression choice; a build option, not a feature"
+  }
+ ],
+ "CONFIG_KERNEL_MODE_NEON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ARM kernel-mode NEON support; named feature."
+  }
+ ],
+ "CONFIG_KERNEL_NOBP": [
+  {
+   "first_why": "s390 branch prediction hardening; feature status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "s390 default for branch prediction mode, mirrors the nobp boot parameter"
+  }
+ ],
+ "CONFIG_KERNEL_UNCOMPRESSED": [
+  {
+   "first_why": "Compression mode choice; build option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel image compression choice; a build option, not a feature"
+  }
+ ],
+ "CONFIG_KERNEL_XZ": [
+  {
+   "first_why": "Compression mode choice; build option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel image compression choice; a build option, not a feature"
+  }
+ ],
+ "CONFIG_KERNEL_ZSTD": [
+  {
+   "first_why": "Compression mode choice; build option.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kernel image compression choice; a build option, not a feature"
+  }
+ ],
+ "CONFIG_KEXEC_BZIMAGE_VERIFY_SIG": [
+  {
+   "first_why": "Signature verification sub-option of kexec.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kexec signature verification",
+   "outcome": "left: alias of 'kexec signature verification', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "x86 bzImage variant of kexec signature verification, symbol form"
+  }
+ ],
+ "CONFIG_KEXEC_HANDOVER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kexec Handover (KHO), a named kexec feature."
+  }
+ ],
+ "CONFIG_KEXEC_IMAGE_VERIFY_SIG": [
+  {
+   "first_why": "Signature verification sub-option of kexec.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kexec signature verification",
+   "outcome": "left: alias of 'kexec signature verification', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "arm64 Image variant of kexec signature verification, symbol form"
+  }
+ ],
+ "CONFIG_KEXEC_JUMP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Kexec jump, a named kexec feature."
+  }
+ ],
+ "CONFIG_KEXEC_SIG": [
+  {
+   "first_why": "Kexec signature verification; sub-option of kexec.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kexec signature verification",
+   "outcome": "left: alias of 'kexec signature verification', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for kexec signature verification"
+  }
+ ],
+ "CONFIG_KEXEC_VERIFY_SIG": [
+  {
+   "first_why": "Older kexec signature verification; sub-option of kexec.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kexec signature verification",
+   "outcome": "left: alias of 'kexec signature verification', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Older symbol name for kexec signature verification"
+  }
+ ],
+ "CONFIG_KEYBOARD_ATKBD": [
+  {
+   "first_why": "Single keyboard driver; family status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual AT keyboard driver, not a driver family"
+  }
+ ],
+ "CONFIG_KEYBOARD_GPIO": [
+  {
+   "first_why": "GPIO keyboard driver; individual driver.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual GPIO buttons driver"
+  }
+ ],
+ "CONFIG_KEYBOARD_MATRIX": [
+  {
+   "first_why": "GPIO matrix keyboard driver; individual driver.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual GPIO matrix keypad driver"
+  }
+ ],
+ "CONFIG_KEYS": [
+  {
+   "of": "keys",
+   "outcome": "left: alias of 'keys', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of kernel key retention support."
+  }
+ ],
+ "CONFIG_KEYSTONE_NAVIGATOR_DMA": [
+  {
+   "first_why": "TI Keystone DMA driver; family status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual TI SoC DMA driver"
+  }
+ ],
+ "CONFIG_KEYSTONE_NAVIGATOR_QMSS": [
+  {
+   "first_why": "TI Keystone queue manager driver; family status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Individual TI SoC queue manager driver"
+  }
+ ],
+ "CONFIG_KEY_DH_OPERATIONS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Diffie-Hellman operations for keyrings; named kernel feature."
+  }
+ ],
+ "CONFIG_KEY_NOTIFICATIONS": [
+  {
+   "first_why": "Real feature (key change notifications), but it is a symbol and a niche option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "key change notifications",
+   "outcome": "left: alias of 'key change notifications', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for keyrings key change notifications"
+  }
+ ],
+ "CONFIG_KGDB_KDB": [
+  {
+   "first_why": "KDB frontend of KGDB; sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KDB",
+   "outcome": "left: alias of 'KDB', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for the KDB kernel debugger frontend"
+  }
+ ],
+ "CONFIG_KGDB_SERIAL_CONSOLE": [
+  {
+   "of": "KGDB",
+   "outcome": "aliased to KGDB",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KGDB serial console sub-option."
+  }
+ ],
+ "CONFIG_KIRKWOOD_CLK": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Board-specific clock driver."
+  }
+ ],
+ "CONFIG_KIRKWOOD_LEGACY": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Board support option for a specific platform."
+  }
+ ],
+ "CONFIG_KLP_BUILD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Livepatch build option, not a feature."
+  }
+ ],
+ "CONFIG_KMEMCHECK": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "kmemcheck, a long-removed memory debugging feature."
+  }
+ ],
+ "CONFIG_KMEMTRACE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/7",
+   "verdict": "accept",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "kmemtrace, a removed kernel memory tracer."
+  }
+ ],
+ "CONFIG_KMSAN": [
+  {
+   "of": "KMSAN",
+   "outcome": "left: alias of 'KMSAN', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of KMSAN."
+  }
+ ],
+ "CONFIG_KOBJECT_UEVENT": [
+  {
+   "first_why": "Real infrastructure (uevents), but it is a symbol and not a named feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "uevents",
+   "outcome": "left: alias of 'uevents', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for kobject uevent support"
+  }
+ ],
+ "CONFIG_KPC2000_CORE": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Driver for a single device."
+  }
+ ],
+ "CONFIG_KPROBE_EVENTS": [
+  {
+   "first_why": "Kprobe-based dynamic trace events; possibly a kprobes variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kprobe-based event tracing",
+   "outcome": "left: alias of 'kprobe-based event tracing', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for kprobe-based dynamic event tracing"
+  }
+ ],
+ "CONFIG_KRETPROBES": [
+  {
+   "of": "kprobes",
+   "outcome": "aliased to kprobes",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Return probes are a kprobes variant."
+  }
+ ],
+ "CONFIG_KSTACK_ERASE": [
+  {
+   "first_why": "Real feature (stack erasing, formerly STACKLEAK); the name is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "STACKLEAK",
+   "outcome": "left: alias of 'STACKLEAK', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Renamed symbol for kernel stack erasing (formerly GCC_PLUGIN_STACKLEAK)"
+  }
+ ],
+ "CONFIG_KSYM_TRACER": [
+  {
+   "first_why": "Removed tracer; the feature name is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "ksym tracer",
+   "outcome": "left: alias of 'ksym tracer', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for removed kernel symbol access tracer"
+  }
+ ],
+ "CONFIG_KUNIT": [
+  {
+   "of": "KUnit",
+   "outcome": "left: alias of 'KUnit', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of KUnit."
+  }
+ ],
+ "CONFIG_KUNPENG_HCCS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Vendor-specific hardware driver."
+  }
+ ],
+ "CONFIG_KUSER_HELPERS": [
+  {
+   "first_why": "ARM kuser helpers; a real option but obscure and not clearly a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kuser helpers",
+   "outcome": "left: alias of 'kuser helpers', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for ARM kuser helpers in vector page"
+  }
+ ],
+ "CONFIG_KVM": [
+  {
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol form of KVM."
+  }
+ ],
+ "CONFIG_KVM_AMD": [
+  {
+   "first_why": "KVM sub-option for AMD; feature vs. sub-option unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "AMD SVM variant of KVM support"
+  }
+ ],
+ "CONFIG_KVM_AMD_SEV": [
+  {
+   "first_why": "AMD SEV support in KVM; a real feature but maybe a KVM sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "AMD SEV",
+   "outcome": "left: alias of 'AMD SEV', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for AMD Secure Encrypted Virtualization support in KVM"
+  }
+ ],
+ "CONFIG_KVM_ARM_HOST": [
+  {
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "ARM host support for KVM."
+  }
+ ],
+ "CONFIG_KVM_ARM_PMU": [
+  {
+   "first_why": "KVM ARM PMU sub-feature; may count as its own.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM PMU emulation",
+   "outcome": "left: alias of 'KVM PMU emulation', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for KVM arm64 PMU virtualization"
+  }
+ ],
+ "CONFIG_KVM_BOOK3S_32": [
+  {
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM architecture variant for PowerPC."
+  }
+ ],
+ "CONFIG_KVM_BOOK3S_64": [
+  {
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM architecture variant for PowerPC."
+  }
+ ],
+ "CONFIG_KVM_BOOK3S_64_HV": [
+  {
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM PowerPC HV mode variant."
+  }
+ ],
+ "CONFIG_KVM_BOOK3S_64_PR": [
+  {
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM PowerPC PR mode variant."
+  }
+ ],
+ "CONFIG_KVM_BOOK3S_PR": [
+  {
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM PowerPC PR mode variant."
+  }
+ ],
+ "CONFIG_KVM_CLOCK": [
+  {
+   "first_why": "KVM paravirtual clock; real feature, but may be a KVM sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "kvmclock",
+   "outcome": "left: alias of 'kvmclock', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "CONFIG_ symbol for KVM paravirtual clock"
+  }
+ ],
+ "CONFIG_KVM_GUEST": [
+  {
+   "first_why": "KVM guest support; real feature, but may be a KVM sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM guest support",
+   "outcome": "left: alias of 'KVM guest support', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for the Kconfig feature 'KVM Guest support'; scores as the feature name."
+  }
+ ],
+ "CONFIG_KVM_GUEST_MEMFD": [
+  {
+   "first_why": "guest_memfd is a named feature, but may be a KVM sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "guest_memfd",
+   "outcome": "left: alias of 'guest_memfd', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for the named KVM guest_memfd feature."
+  }
+ ],
+ "CONFIG_KVM_HYPERV": [
+  {
+   "first_why": "Hyper-V emulation in KVM; may be a KVM sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM Hyper-V emulation",
+   "outcome": "left: alias of 'KVM Hyper-V emulation', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for the Kconfig feature 'Support for Microsoft Hyper-V emulation'."
+  }
+ ],
+ "CONFIG_KVM_INTEL": [
+  {
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Intel hardware support for KVM."
+  }
+ ],
+ "CONFIG_KVM_INTEL_TDX": [
+  {
+   "first_why": "Intel TDX host support in KVM; real feature, but may be a KVM sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM Intel TDX support",
+   "outcome": "left: alias of 'KVM Intel TDX support', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for the KVM feature giving Intel TDX host support."
+  }
+ ],
+ "CONFIG_KVM_MMU_AUDIT": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM MMU debug audit option."
+  }
+ ],
+ "CONFIG_KVM_PROVE_MMU": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/7",
+   "verdict": "reject",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM MMU debug validation option."
+  }
+ ],
+ "CONFIG_KVM_S390_UCONTROL": [
+  {
+   "first_why": "s390 user-controlled KVM VMs; obscure KVM sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM user-controlled virtual machines",
+   "outcome": "left: alias of 'KVM user-controlled virtual machines', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for the s390 feature 'Userspace controlled virtual machines'."
+  }
+ ],
+ "CONFIG_KVM_SMM": [
+  {
+   "first_why": "KVM sub-option for SMM emulation.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM SMM-emulation sub-option, a CONFIG_ spelling"
+  }
+ ],
+ "CONFIG_KVM_SW_PROTECTED_VM": [
+  {
+   "first_why": "Software-protected VMs in KVM; may be a KVM sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM software-protected VMs",
+   "outcome": "left: alias of 'KVM software-protected VMs', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for the Kconfig feature 'KVM software-protected VMs'."
+  }
+ ],
+ "CONFIG_KVM_TRACE": [
+  {
+   "first_why": "KVM tracepoints; a debugging option and possibly a KVM sub-option.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM trace support",
+   "outcome": "left: alias of 'KVM trace support', which is no tiered answer",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "Symbol for the long-removed 'KVM trace support' feature; removed features are in."
+  }
+ ],
+ "CONFIG_KVM_VFIO": [
+  {
+   "first_why": "KVM sub-option for VFIO.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM-VFIO device sub-option, a CONFIG_ spelling"
+  }
+ ],
+ "CONFIG_KVM_XEN": [
+  {
+   "first_why": "KVM sub-option for Xen emulation.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "KVM",
+   "outcome": "aliased to KVM",
+   "run": "precision check 7/7",
+   "verdict": "alias",
+   "when": "2026-12-18 03:02 UTC",
+   "why": "KVM Xen HVM emulation sub-option"
+  }
+ ]
+}

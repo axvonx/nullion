@@ -1,0 +1,65 @@
+{
+ "Causal+ consistency": [
+  {
+   "first_why": "Distributed-systems model (COPS); variant of causal memory, but replicated-store scope is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Delta consistency (Delta consistency is a Wikipedia consistency model, but it is a replicated-service/distributed-storage guarantee (updates propagate within a bounded time delta), not an ordering model for shared-memory reads and writes. The scope spec puts replicated-database and service consistency levels like eventual consistency out of scope. The tier 'Race condition' also doesn't fit the tier names (race = specialists), so it's not a usable placement.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "COPS geo-replicated key-value store consistency level; replicated-database levels are out of scope"
+  }
+ ],
+ "Delta consistency": [
+  {
+   "first_why": "Time-bounded replica consistency; not clearly a memory ordering model.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Delta consistency is a Wikipedia consistency model, but it is a replicated-service/distributed-storage guarantee (updates propagate within a bounded time delta), not an ordering model for shared-memory reads and writes. The scope spec puts replicated-database and service consistency levels like eventual consistency out of scope. The tier 'Race condition' also doesn't fit the tier names (race = specialists), so it's not a usable placement.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Delta consistency (Delta consistency is a Wikipedia consistency model, but it is a replicated-service/distributed-storage guarantee (updates propagate within a bounded time delta), not an ordering model for shared-memory reads and writes. The scope spec puts replicated-database and service consistency levels like eventual consistency out of scope. The tier 'Race condition' also doesn't fit the tier names (race = specialists), so it's not a usable placement.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "Named temporal consistency model from Beehive software DSM (Singla et al. 1997)"
+  }
+ ],
+ "Fork consistency": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Delta consistency (Delta consistency is a Wikipedia consistency model, but it is a replicated-service/distributed-storage guarantee (updates propagate within a bounded time delta), not an ordering model for shared-memory reads and writes. The scope spec puts replicated-database and service consistency levels like eventual consistency out of scope. The tier 'Race condition' also doesn't fit the tier names (race = specialists), so it's not a usable placement.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "Untrusted-server service consistency, not shared-memory ordering; out as service consistency level."
+  }
+ ],
+ "Safe semantics": [
+  {
+   "first_why": "Lamport's safe register semantics; shared-memory related but a register-level notion, not clearly a model.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Delta consistency (Delta consistency is a Wikipedia consistency model, but it is a replicated-service/distributed-storage guarantee (updates propagate within a bounded time delta), not an ordering model for shared-memory reads and writes. The scope spec puts replicated-database and service consistency levels like eventual consistency out of scope. The tier 'Race condition' also doesn't fit the tier names (race = specialists), so it's not a usable placement.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "Lamport single-register semantics, not ordering across locations; like coherence"
+  }
+ ],
+ "Strong consistency": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Delta consistency (Delta consistency is a Wikipedia consistency model, but it is a replicated-service/distributed-storage guarantee (updates propagate within a bounded time delta), not an ordering model for shared-memory reads and writes. The scope spec puts replicated-database and service consistency levels like eventual consistency out of scope. The tier 'Race condition' also doesn't fit the tier names (race = specialists), so it's not a usable placement.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "Generic term for strict replica consistency, not a specific named memory model."
+  }
+ ],
+ "Vector-field consistency": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): Delta consistency (Delta consistency is a Wikipedia consistency model, but it is a replicated-service/distributed-storage guarantee (updates propagate within a bounded time delta), not an ordering model for shared-memory reads and writes. The scope spec puts replicated-database and service consistency levels like eventual consistency out of scope. The tier 'Race condition' also doesn't fit the tier names (race = specialists), so it's not a usable placement.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:01 UTC",
+   "why": "Replica consistency for multiplayer games, not a shared-memory ordering model."
+  }
+ ]
+}

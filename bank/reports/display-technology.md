@@ -212,6 +212,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/display-technology.md: 1.
 - Left for you in the Inbox: 52 (51 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:40 UTC (Sonnet; its 17 unsure to Opus, which answered 17; precision check 9/10; flagged (stayed in the Inbox): Tactile electronic display (Refreshable braille/tactile output, not a technology that makes a visual image; generic descriptive phrase and plural alias from a list.))
+
+- Accepted into their suggested tiers as (auto), no source names them (46): Bistable LCD, Nipkow disk, Computer-generated holography, Hologram, LCD rear-projection, Light valve, Spatial light modulator, Stereoscopic, Time-multiplexed optical shutter, Vane display, 14-segment, 16-segment, 9-segment, Electroluminescence, PenTile, 7JP4, Active shutter 3D, Alternate Lighting of Surfaces, Aperture grille, Calligraphic projection, Diamond Vision, Digital planar holography, Displair, Field-induced polymer electroluminescent, Field-sequential color, HR3D, IZ3D, Iconorama, Infitec, LED film, Liquid Fidelity, Low-temperature polycrystalline silicon, Mechanical television, Multi-primary color display, NXTPAPER, Parallax barrier, Perovskite light-emitting diode, Polarized 3D system, Quattron, RealD 3D, Scophony, SmartSlab, Super Fine TFT, Telechrome, Triniscope, Vector display.
+- Folded into an existing answer as an alias (1): FD Trinitron -> cathode ray tube.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/display-technology.md: 3.
+- Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 16/20 also have an acceptable tier. Not members: none.

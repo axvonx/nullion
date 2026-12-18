@@ -1,0 +1,104 @@
+{
+ "BitDive": [
+  {
+   "first_why": "BitDive is Java observability/tracing tool; unclear if profiler or APM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "BitDive is a Java method-level profiling and tracing tool"
+  }
+ ],
+ "Cpuusage": [
+  {
+   "first_why": "Cpuusage obscure; unclear what it measures or whether it profiles.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.)",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "cpuusage is a named CPU usage profiler listed in awesome-profiling"
+  }
+ ],
+ "JConsole": [
+  {
+   "first_why": "JConsole monitors JVM memory/threads; more monitoring than profiling, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "JMX monitoring console; no named profiling identity, falls under monitoring"
+  }
+ ],
+ "JS-Profiler": [
+  {
+   "first_why": "JS-Profiler is a generic-sounding name; unclear which tool is meant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "May be a builtin-benchmark collection rather than a profiler"
+  }
+ ],
+ "Performance Analyzer": [
+  {
+   "first_why": "Generic name; several products called Performance Analyzer, unclear which.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Sun/Oracle Studio Performance Analyzer; Wikipedia Category:Profilers"
+  }
+ ],
+ "PyLiveUpdate": [
+  {
+   "first_why": "PyLiveUpdate obscure; likely live-code tool, profiling role unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Runtime code manipulation framework presented for Python profiling"
+  }
+ ],
+ "Roofline": [
+  {
+   "first_why": "Roofline is a performance model; tools exist but it's a model, not a profiler.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Roofline is a performance model, not a profiler"
+  }
+ ],
+ "Test & Performance Tools Platform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "Eclipse TPTP included profiling tools; real named historical project."
+  }
+ ],
+ "echo-pprof": [
+  {
+   "outcome": "left: the precision guard flagged it (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "run": "precision check 4/6; flagged (stayed in the Inbox): Cpuusage (Listed on awesome-profiling, but it is a generic-sounding small utility/variant spelling of CPU usage, not clearly a named profiler; unsure it exists as a distinct profiler.); echo-pprof (An Echo web framework middleware binding pprof; a plain binding of pprof, not a separate profiler.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:48 UTC",
+   "why": "echo-pprof wraps Go pprof for Echo framework; named profiling library."
+  }
+ ]
+}

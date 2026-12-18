@@ -218,3 +218,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): GNU Build System -> Autotools.
 - Rejected to design/inbox-rejected/build-tool.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:07 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 0/1; flagged (stayed in the Inbox): Yocto Project (Yocto Project is an umbrella project for building embedded Linux distributions, not a single build tool; its build engine is BitBake (the actual build tool), so Yocto is not a named program that drives builds. Listed in Wikipedia's Build automation category, but that shows existence, not scope fit. If kept, tier would be race or heisenbug, not leak.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): OpenWrt Buildroot -> Buildroot.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/build-tool.md: 2.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

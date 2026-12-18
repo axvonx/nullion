@@ -296,3 +296,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): GeoTIFF -> TIFF.
 - Rejected to design/inbox-rejected/image-file-format.md: 9.
 - Left for you in the Inbox: 68 (59 unsure, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:42 UTC (Sonnet; its 36 unsure to Opus, which answered 33; precision check 6/10, second sample 9/10; flagged (stayed in the Inbox): vnd.drawoble.drawing+zip (Not in the image/ tree as such; a zip-based drawing document container with no clear named image format, and the answer is a bare media-type fragment.); ImmerVision IVP (IANA lists it as application/vnd.immervision-ivp, an application type for panoramic lens data, not an image media type; not clearly an image file format.); DICONDE (DICONDE is a DICOM-based NDE data standard (images plus metadata), not a single image file format; GraphicsMagick lists it as a readable format but it is not a named raster/vector image format.); DRG (Digital raster graphic is a USGS scanned topographic map product/concept, not a distinct file format (usually GeoTIFF); the DRG page is a disambiguation.); OpenDocument Image (vnd.oasis.opendocument.image is the media type for ODF Image documents (.odi), which is a document format from the OpenDocument suite and not a standalone single-picture format. The scope excludes document formats.))
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Exif, ODG, TIFF/EP, TIFF/IT, XAR, G3 fax, Karbon, KDE Kontour, OpenDocument Image (ODI), DECE graphic, EDMICS MMR, EDMICS RLC, image/vnd.globalgraphics.pgb, image/vnd.imgformats.ssimf, vnd.3lightssoftware.imagescal, Fuji Xerox ART-EX, Fuji Xerox ART4, Micrografx IGX, ICER, ICS, MRC.
+- Folded into an existing answer as an alias (13): HEIC sequence -> HEIC, HEIF sequence -> HEIC, HTJ2K -> JPEG 2000, JPHC -> JPEG 2000, JXSC -> JPEG XS, JXSI -> JPEG XS, JXSS -> JPEG XS, NetFPX -> FlashPix, image/jxrA -> JPEG XR, image/jxrS -> JPEG XR, Sealed PNG -> PNG, Softseal GIF -> GIF, Softseal JPEG -> JPEG.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/image-file-format.md: 13.
+- Left for you in the Inbox: 21 (12 unsure, 0 proposed aliases, 9 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

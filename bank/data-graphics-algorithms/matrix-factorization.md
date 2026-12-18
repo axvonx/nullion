@@ -39,9 +39,9 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Birkhoff factorization (auto)
 - Arnoldi decomposition | Arnoldi factorization (auto)
 - Bunch–Parlett factorization (auto)
-- Aasen factorization (auto)
+- Aasen factorization | Aasen decomposition (auto)
 - Parlett–Reid factorization (auto)
-- UTV decomposition (auto)
+- UTV decomposition | UTV factorization (auto)
 - Weyr canonical form | Weyr form (auto)
 - Lanczos bidiagonalization (auto)
 - Bayesian probabilistic matrix factorization | BPMF (auto)
@@ -61,7 +61,7 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - rank-revealing QR | RRQR | RRQR factorization | rank-revealing QR decomposition | pivoted QR decomposition | LinearAlgebra.QRPivoted | QR with column pivoting | QRPivoted (auto)
 - generalized singular value decomposition | GSVD | Quotient singular value decomposition | Generalized SVD | LinearAlgebra.GeneralizedSVD | Generalized singular value decomposition (GGSVD3) | xGGSVD3 (auto)
 - CUR decomposition | CUR matrix approximation | CUR factorization (auto)
-- interpolative decomposition (auto)
+- interpolative decomposition | interpolative matrix decomposition (auto)
 - rank factorization (auto)
 - dynamic mode decomposition | DMD (auto)
 - tridiagonal reduction | tridiagonalization (auto)
@@ -74,19 +74,20 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - LQ decomposition (auto)
 - incomplete LU factorization (ILU) | Incomplete LU factorization (auto)
 - Hessenberg-triangular reduction (auto)
-- QZ decomposition (auto)
+- QZ decomposition | QZ factorization (auto)
 - LDU decomposition | LDU (auto)
 - Hermite decomposition (auto)
 - UL decomposition | ul (auto)
 - RZ factorization | LinearAlgebra.LAPACK.tzrzf! (auto)
 - Schmidt decomposition | Schmidt (auto)
+- Jordan–Chevalley decomposition (auto)
+- Tomasi–Kanade factorization (auto)
 
 ## Bit Flip
 - CS decomposition | cosine-sine decomposition | CS factorization
   note: Quantum compilers use it to break arbitrary multi-qubit unitaries into gates (Möttönen et al., 2004); its roots go back to Camille Jordan's 1875 work on angles between subspaces.
 
 ## Inbox
-- Jordan–Chevalley decomposition (suggested: heisenbug)
 - SVD of bidiagonal matrix (bdsdc) | LinearAlgebra.LAPACK.bdsdc! (suggested: heisenbug)
 - SVD of bidiagonal matrix (bdsqr) | LinearAlgebra.LAPACK.bdsqr! (suggested: heisenbug)
 - banded LU (gbtrf) | LinearAlgebra.LAPACK.gbtrf! (suggested: heisenbug)
@@ -105,4 +106,3 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - singular value decomposition (gesdd) | LinearAlgebra.LAPACK.gesdd! (suggested: race)
 - LU decomposition (tridiagonal) | LinearAlgebra.LAPACK.gttrf! (suggested: heisenbug)
 - Archetypal analysis (suggested: race)
-- Tomasi–Kanade factorization (suggested: heisenbug)

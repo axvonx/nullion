@@ -1,0 +1,59 @@
+{
+ "Continuous Sequence": [
+  {
+   "first_why": "No source; not a recognised CRDT name, possibly a description of Logoot-like designs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source; I don't recognize 'Continuous Sequence' as a published CRDT name (could be confused with Logoot/LSEQ-style continuous-space identifiers). Not sure it exists.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Continuous Sequence (No source; I don't recognize 'Continuous Sequence' as a published CRDT name (could be confused with Logoot/LSEQ-style continuous-space identifiers). Not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named sequence spec in Shapiro et al.'s comprehensive CRDT study."
+  }
+ ],
+ "Op-based counter": [
+  {
+   "first_why": "Generic op-based counter spec; may be an alias of PN-Counter, owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Continuous Sequence (No source; I don't recognize 'Continuous Sequence' as a published CRDT name (could be confused with Logoot/LSEQ-style continuous-space identifiers). Not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Op-based counter is a named spec in Shapiro et al., distinct from PN-Counter."
+  }
+ ],
+ "Replayable Event Graph": [
+  {
+   "first_why": "Listed as an implementation, not clearly a distinct CRDT type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Continuous Sequence (No source; I don't recognize 'Continuous Sequence' as a published CRDT name (could be confused with Logoot/LSEQ-style continuous-space identifiers). Not sure it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Gentle and Kleppmann's event-graph sequence design (Eg-walker), listed on crdt.tech."
+  }
+ ],
+ "Replicated Object Notation": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Continuous Sequence (No source; I don't recognize 'Continuous Sequence' as a published CRDT name (could be confused with Logoot/LSEQ-style continuous-space identifiers). Not sure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "RON is a data format and protocol, a product-like technique, not a CRDT type."
+  }
+ ],
+ "Rich-CRDTs": [
+  {
+   "first_why": "Listed as an implementation or framework; unclear whether it is a named type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Continuous Sequence (No source; I don't recognize 'Continuous Sequence' as a published CRDT name (could be confused with Logoot/LSEQ-style continuous-space identifiers). Not sure it exists.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Framework that adds invariants to CRDTs; a technique, not a type."
+  }
+ ]
+}

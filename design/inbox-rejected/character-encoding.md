@@ -112,3 +112,141 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Casio calculator character sets (suggested: heisenbug) — Collective article on several calculator character sets, not one encoding.
 - Chen–Ho encoding (suggested: heisenbug) — Encodes decimal digits only, not text characters.
 - DIN 91379 (suggested: heisenbug) — Unicode character subset standard, not an encoding.
+
+## 2026-12-18
+
+- Portable character set | POSIX portable character set (suggested: heisenbug) — POSIX names a set of characters but assigns no codes
+- Digital encoding of APL symbols (suggested: heisenbug) — Descriptive article title, not the name of one encoding
+- Six-bit character code (suggested: heisenbug) — Generic class of 6-bit codes, not one named encoding
+- raw_unicode_escape (suggested: race) — Python-specific codec name, not a character encoding standard
+- 1031 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1031
+- 1032 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1032
+- 1033 (suggested: race) — Bare number fragment, not a name; the answer would be CP1033
+- 1034 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1034
+- 1036 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1036
+- 1037 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1037
+- 1038 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1038
+- 1039 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1039
+- 1040 (suggested: heisenbug) — Bare number fragment; the answer is 'Code page 1040'
+- 1041 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1041
+- 1042 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1042
+- 1043 (suggested: heisenbug) — Bare number fragment; the answer is 'Code page 1043'
+- 1044 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1044
+- 1050 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1050
+- 1051 (suggested: heisenbug) — Bare number fragment; the answer is HP Roman-8 / IBM-1051
+- 1052 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1052
+- 1053 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1053
+- 1054 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1054
+- 1055 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1055
+- 1056 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1056
+- 1057 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1057
+- 1058 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1058
+- 1108 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1108
+- 1109 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1109
+- 1110 (suggested: heisenbug) — Bare number fragment, not a name; the answer would be CP1110
+- 1111 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1111
+- 1113 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1113
+- 1114 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1114
+- 1116 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1116
+- 1117 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1117
+- 1118 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1118
+- 1119 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1119
+- 1124 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1124
+- 1126 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1126
+- 1129 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1129
+- 1130 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1130
+- 1132 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1132
+- 1133 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1133
+- 1136 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1136
+- 1139 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1139
+- 1150 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1150
+- 1151 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1151
+- 1152 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1152
+- 1153 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1153
+- 1154 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1154
+- 1155 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1155
+- 1156 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1156
+- 1157 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1157
+- 1158 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM 1158
+- 1159 (suggested: heisenbug) — Bare number is a fragment; the encoding's name is IBM/CP 1159
+- 1160 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1160/IBM-1160
+- 1161 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1161/IBM-1161
+- 1162 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1162/IBM-1162
+- 1163 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1163/IBM-1163
+- 1164 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1164/IBM-1164
+- 1165 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1165/IBM-1165
+- 1166 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1166/IBM-1166
+- 1167 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1167/IBM-1167
+- 1168 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1168/IBM-1168
+- 1169 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1169/IBM-1169
+- 1174 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1174/IBM-1174
+- 1175 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1175/IBM-1175
+- 1202 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1202/IBM-1202
+- 1203 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1203/IBM-1203
+- 1209 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1209/IBM-1209
+- 121 (suggested: heisenbug) — Bare number with no identifiable encoding name; fragment
+- 122 (suggested: heisenbug) — Bare number with no identifiable encoding name; fragment
+- 123 (suggested: heisenbug) — Bare number with no identifiable encoding name; fragment
+- 126 (suggested: heisenbug) — Bare number with no identifiable encoding name; fragment
+- 1261 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1261/IBM-1261
+- 127 (suggested: heisenbug) — Bare number with no identifiable encoding name; fragment
+- 1270 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1270/IBM-1270
+- 1275 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1275/IBM-1275
+- 1276 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1276/IBM-1276
+- 1277 (suggested: heisenbug) — Bare number is a fragment; the answer is CP1277/IBM-1277
+- replacement | 14.1 replacement (suggested: heisenbug) — WHATWG decode-to-U+FFFD safeguard, not a character encoding; generic word
+- 435 (suggested: heisenbug) — Bare number fragment; the encoding's name would be CP435 or code page 435.
+- 489 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 5039 (suggested: heisenbug) — Bare number fragment; the name would be CP5039 or IBM-5039.
+- 5426-2 (suggested: heisenbug) — Fragment of ISO 5426-2; bare number without the ISO prefix.
+- 5427 (suggested: heisenbug) — Fragment of ISO 5427; bare number without the ISO prefix.
+- 5428 (suggested: heisenbug) — Fragment of ISO 5428; bare number without the ISO prefix.
+- 711 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 714 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 715 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 721 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 768 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 771 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 772 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 773 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 774 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 790 (suggested: heisenbug) — Bare number fragment; the name would be CP790 or Mazovia.
+- 803 (suggested: heisenbug) — Bare number fragment; the name would be CP803 or IBM-803.
+- 806 (suggested: heisenbug) — Bare number fragment; the name would be CP806 or IBM-806.
+- 829 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 830 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 831 (suggested: heisenbug) — Bare number fragment; not a typeable encoding name without a CP prefix.
+- 833 (suggested: heisenbug) — Bare number fragment; the name would be CP833 or IBM-833.
+- 834 (suggested: heisenbug) — Bare number fragment; the name would be CP834 or IBM-834.
+- 835 (suggested: heisenbug) — Bare number fragment; the name would be CP835 or IBM-835.
+- 836 (suggested: heisenbug) — Bare number fragment; the name would be CP836 or IBM-836.
+- 837 (suggested: heisenbug) — Bare number is a fragment; the name would be CP837 / code page 837
+- 839 (suggested: heisenbug) — Bare number is a fragment; the name would be CP839 / code page 839
+- 849 (suggested: heisenbug) — Bare number is a fragment; the name would be CP849
+- 859 (suggested: heisenbug) — Bare number is a fragment; the name would be CP859
+- 867 (suggested: heisenbug) — Bare number is a fragment; the name would be CP867 / ibm-867
+- 876 (suggested: heisenbug) — Bare number is a fragment; the name would be CP876
+- 877 (suggested: heisenbug) — Bare number is a fragment; the name would be CP877
+- 881 (suggested: heisenbug) — Bare number is a fragment; the name would be CP881
+- 882 (suggested: heisenbug) — Bare number is a fragment; the name would be CP882
+- 883 (suggested: heisenbug) — Bare number is a fragment; the name would be CP883
+- 884 (suggested: heisenbug) — Bare number is a fragment; the name would be CP884
+- 885 (suggested: heisenbug) — Bare number is a fragment; the name would be CP885
+- 886 (suggested: heisenbug) — Bare number is a fragment; the name would be CP886
+- 887 (suggested: heisenbug) — Bare number is a fragment; the name would be CP887
+- 888 (suggested: heisenbug) — Bare number is a fragment; the name would be CP888
+- 889 (suggested: heisenbug) — Bare number is a fragment; the name would be CP889
+- 890 (suggested: heisenbug) — Bare number is a fragment; the name would be CP890
+- 891 (suggested: heisenbug) — Bare number is a fragment; the name would be CP891
+- 892 (suggested: heisenbug) — Bare number is a fragment; the name would be CP892
+- 895 (suggested: heisenbug) — Bare number is a fragment; the name would be CP895
+- 896 (suggested: heisenbug) — Bare number is a fragment; the name would be CP896
+- 897 (suggested: heisenbug) — Bare number is a fragment; the name would be CP897
+- 898 (suggested: heisenbug) — Bare number is a fragment; the name would be CP898
+- 899 (suggested: heisenbug) — Bare number is a fragment; the name would be CP899
+- 926 (suggested: heisenbug) — Bare number is a fragment; the name would be CP926
+- Manuel de Codage (suggested: heisenbug) — Hieroglyph transliteration markup scheme, not a character-to-byte encoding
+- Sharp pocket computer character sets (suggested: heisenbug) — Umbrella article on a family of sets, not a single named encoding.
+- TI calculator character sets (suggested: race) — Umbrella article covering many calculator sets, not one named encoding.
+- Telegraph code (suggested: leak) — Generic class of telegraph codes, not a specific named encoding.
+- Western Latin character sets (suggested: race) — Generic grouping of extended ASCII sets, not one named encoding.

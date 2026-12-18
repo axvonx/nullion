@@ -170,3 +170,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (6): brainpoolP256r1tls13 -> brainpoolP256r1, brainpoolP384r1tls13 -> brainpoolP384r1, x25519 -> Curve25519, x448 -> Curve448, curveSM2 -> SM2, Ed448-Goldilocks -> Curve448.
 - Rejected to design/inbox-rejected/elliptic-curve.md: 97.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:53 UTC (Sonnet; its 0 unsure to Opus, which answered 0; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/elliptic-curve.md: 6.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

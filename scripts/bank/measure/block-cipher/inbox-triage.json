@@ -1,0 +1,35 @@
+{
+ "Khufu and Khafre": [
+  {
+   "first_why": "Combined title covers two ciphers, Khufu and Khafre; the game may want them split.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): SDES (The Wikipedia page 'SDES' is a disambiguation-style namesake, mainly SDP Security Descriptions for SRTP key exchange, which is not a cipher. The educational block cipher is 'Simplified DES' (S-DES), so SDES would only be an abbreviation of that entry, i.e. an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Combined title naming two ciphers; Khufu and Khafre are separate answers."
+  }
+ ],
+ "PC1 cipher": [
+  {
+   "first_why": "Wikipedia lists it as a block cipher, but PC1 is commonly described as a stream cipher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): SDES (The Wikipedia page 'SDES' is a disambiguation-style namesake, mainly SDP Security Descriptions for SRTP key exchange, which is not a cipher. The educational block cipher is 'Simplified DES' (S-DES), so SDES would only be an abbreviation of that entry, i.e. an alias.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Pukall's PC1 encrypts byte by byte with a keystream, so it is a stream cipher."
+  }
+ ],
+ "SDES": [
+  {
+   "outcome": "left: the precision guard flagged it (The Wikipedia page 'SDES' is a disambiguation-style namesake, mainly SDP Security Descriptions for SRTP key exchange, which is not a cipher. The educational block cipher is 'Simplified DES' (S-DES), so SDES would only be an abbreviation of that entry, i.e. an alias.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): SDES (The Wikipedia page 'SDES' is a disambiguation-style namesake, mainly SDP Security Descriptions for SRTP key exchange, which is not a cipher. The educational block cipher is 'Simplified DES' (S-DES), so SDES would only be an abbreviation of that entry, i.e. an alias.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Simplified DES is a published educational block cipher, a distinct design from DES."
+  }
+ ]
+}

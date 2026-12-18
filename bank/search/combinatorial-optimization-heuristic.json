@@ -19,6 +19,7 @@
  "Differential Evolution": "Differential Evolution metaheuristic optimization",
  "Harmony Search": "Harmony Search metaheuristic optimization",
  "Evolution strategies": "evolution strategies evolutionary algorithm",
+ "Evolutionary Algorithm": "evolutionary algorithm metaheuristic optimization",
  "Ant Lion Optimizer": "Ant Lion Optimizer metaheuristic optimization",
  "Bat Algorithm": "Bat Algorithm metaheuristic optimization",
  "Black Hole Algorithm": "Black Hole Algorithm metaheuristic optimization",
@@ -37,6 +38,7 @@
  "Moth-Flame Optimization": "Moth-Flame Optimization metaheuristic",
  "Sine Cosine Algorithm": "Sine Cosine Algorithm metaheuristic optimization",
  "Adaptive simulated annealing": "adaptive simulated annealing optimization algorithm",
+ "Best-fit bin packing": "best-fit bin packing heuristic algorithm",
  "quantum annealing": "quantum annealing optimization heuristic",
  "Animal Migration Optimization": "Animal Migration Optimization metaheuristic",
  "Artificial Fish Swarm Algorithm": "Artificial Fish Swarm Algorithm swarm intelligence",
@@ -78,7 +80,6 @@
  "Greedy number partitioning": "greedy number partitioning algorithm",
  "Min-conflicts algorithm": "min-conflicts algorithm constraint satisfaction",
  "Shifting bottleneck heuristic": "shifting bottleneck heuristic job shop scheduling",
- "Evolutionary Algorithm": "evolutionary algorithm metaheuristic optimization",
  "Kernighan–Lin algorithm": "Kernighan-Lin algorithm graph partitioning heuristic",
  "guided local search": "guided local search metaheuristic",
  "cross-entropy method": "cross-entropy method optimization",
@@ -189,5 +190,7 @@
  "Mean field annealing": "mean field annealing combinatorial optimization",
  "Recursive largest first algorithm": "recursive largest first graph coloring algorithm",
  "Very large-scale neighborhood search": "very large-scale neighborhood search combinatorial optimization",
+ "Secretary bird optimization algorithm": "Secretary bird optimization algorithm SBOA metaheuristic",
+ "Stochastic tunneling": "stochastic tunneling global optimization method",
  "min-conflicts heuristic": "min-conflicts heuristic constraint satisfaction"
 }

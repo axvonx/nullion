@@ -25,3 +25,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Windows XP Tablet PC Edition (suggested: race) — Desktop Windows XP edition, a desktop OS variant for tablet PCs, not phones.
+
+## 2026-12-18
+
+- Zaurus OS | Zaurus (suggested: leak) — Zaurus is Sharp's PDA hardware line; its OSes were Embedix, Qtopia, OpenZaurus

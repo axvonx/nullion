@@ -33,3 +33,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RFC 8777 (suggested: race) — RFC reference, not a record type.
 - ZONEVERSION | ZONEVERSION TYPE (suggested: race) — ZONEVERSION is an EDNS option, which is out of scope.
 - tel (suggested: race) — Likely a URI scheme or service label, not an RR type.
+
+## 2026-12-18
+
+- NXNAME (suggested: heisenbug) — Meta-type 128 with no zone data; scope excludes such pseudo-types.
+- CLA/cla-completed-template (suggested: heisenbug) — Registry reference fragment (CLA plus template filename), not a typeable type name.
+- EXTERR (suggested: heisenbug) — Registry anchor for Extended DNS Error codes, not an RR type.

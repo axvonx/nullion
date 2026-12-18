@@ -15,3 +15,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - JXTA (suggested: leak) — JXTA is a P2P protocol framework; its SRDI is not a named DHT.
 - LBRY (suggested: race) — LBRY is a blockchain content protocol; its DHT is just Kademlia.
 - Osiris (suggested: heisenbug) — Osiris is a different kind of thing, not a DHT; the Wikipedia title is a deity.
+
+## 2026-12-18
+
+- BitTorrent (suggested: npe) — A protocol/client, not a DHT itself; Mainline DHT is the answer.
+- I2P (suggested: race) — Anonymity network; uses Kademlia netDb but not named as a DHT.
+- Tox (suggested: race) — Messaging protocol; uses a DHT but is not itself one.
+- YaCy (suggested: race) — P2P search engine using a DHT, not a DHT design.
+- Tuotu (suggested: heisenbug) — File-sharing client, not a named DHT design or system
+- etree (suggested: heisenbug) — Listed as a Wikipedia DHT page link, but it is a music archive, not a DHT.
+- Cjdns (suggested: race) — Mesh IPv6 network that uses a DHT internally, not named as one

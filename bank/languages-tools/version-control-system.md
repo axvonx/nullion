@@ -29,7 +29,7 @@ id: version-control-system · domain: languages-tools · status: approved
 - DVC | Data version control (auto)
 
 ## Race condition
-- Surround SCM (auto)
+- Surround SCM | Seapine Surround (auto)
 - Jujutsu | jj (auto)
 - Perforce | Helix Core | Perforce Helix | Perforce Helix Core | Perforce P4 (auto)
 - Fossil | Fossil (software) | Fossil SCM (auto)
@@ -45,9 +45,9 @@ id: version-control-system · domain: languages-tools · status: approved
 - Vault (auto)
 
 ## Heisenbug
-- GNU arch (auto)
+- GNU arch | tla (auto)
 - The Librarian | The Librarian (version control system) (auto)
-- Panvalet (auto)
+- Panvalet | ASG-Panvalet (auto)
 - QVCS (auto)
 - IC Manage (auto)
 - Microsoft Delta (auto)
@@ -80,17 +80,15 @@ id: version-control-system · domain: languages-tools · status: approved
 - OpenCVS (auto)
 - Distributed Concurrent Versions System | DCVS (auto)
 - Autodesk Vault (auto)
-- CA Software Change Manager (auto)
+- CA Software Change Manager | CA SCM (auto)
 - CMVC (auto)
 - DSEE (auto)
 - Diversion (auto)
 - QVCS Enterprise (auto)
 - SourceAnywhere (auto)
 - Cogito (auto)
+- OSTree (auto)
 
 ## Bit Flip
 - Vesta | Vesta (software configuration management)
   note: DEC SRC's Vesta fused version control with fully repeatable, cached builds, and was used to develop Alpha microprocessors at Compaq and Intel.
-
-## Inbox
-- OSTree (suggested: heisenbug)

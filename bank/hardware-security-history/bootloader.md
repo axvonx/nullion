@@ -88,4 +88,3 @@ id: bootloader · domain: hardware-security-history · status: approved
 ## Inbox
 - LinuxBoot (suggested: heisenbug)
 - Ventoy (suggested: leak)
-- Open Network Install Environment (ONIE) | Open Network Install Environment (suggested: race)

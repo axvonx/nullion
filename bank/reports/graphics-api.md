@@ -184,3 +184,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Core OpenGL -> OpenGL, DirectX 10 -> Direct3D.
 - Rejected to design/inbox-rejected/graphics-api.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:29 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 1/2; flagged (stayed in the Inbox): Direct Graphics Access (Direct Graphics Access is a Wikipedia article about a Windows-era/Atari-style direct framebuffer access technique, not a named API for issuing GPU commands; the evidence is only a page title match. Not a clear graphics API, so it's out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): VTK.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/graphics-api.md: 3.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

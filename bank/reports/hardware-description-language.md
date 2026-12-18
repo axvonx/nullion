@@ -200,3 +200,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/hardware-description-language.md: 1.
 - Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:55 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Esterel, Quokka, autopiper, XLS, Calyx, DFiant, Spatial, PHDL.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/hardware-description-language.md: 5.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

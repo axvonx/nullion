@@ -1,0 +1,44 @@
+{
+ "AmHealthy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): SWFT (The evidence is only a quoted word 'SWFT' on the ACPI 6.5 page, with no table definition behind it. I know of no ACPI table with this signature, and I'm unsure it exists. It is likely a stray string, so I'm rejecting it.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "AmHealthy is not a table; likely a field or flag name in the spec."
+  }
+ ],
+ "S3PT": [
+  {
+   "first_why": "S3PT is the Boot Performance S3 Pointer table, defined in the ACPI spec section 5.2.24 as a table with pointer; check name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): SWFT (The evidence is only a quoted word 'SWFT' on the ACPI 6.5 page, with no table definition behind it. I know of no ACPI table with this signature, and I'm unsure it exists. It is likely a stray string, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "S3 Performance Table, signature S3PT, referenced from FPDT"
+  }
+ ],
+ "SWFT": [
+  {
+   "first_why": "SWFT is not a known ACPI table signature; may be a fragment or quoted term.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The evidence is only a quoted word 'SWFT' on the ACPI 6.5 page, with no table definition behind it. I know of no ACPI table with this signature, and I'm unsure it exists. It is likely a stray string, so I'm rejecting it.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): SWFT (The evidence is only a quoted word 'SWFT' on the ACPI 6.5 page, with no table definition behind it. I know of no ACPI table with this signature, and I'm unsure it exists. It is likely a stray string, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "SoundWire File Table; signature reserved in ACPI 6.5 description header table"
+  }
+ ],
+ "Storage Volume Key Location Table": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): SWFT (The evidence is only a quoted word 'SWFT' on the ACPI 6.5 page, with no table definition behind it. I know of no ACPI table with this signature, and I'm unsure it exists. It is likely a stray string, so I'm rejecting it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:50 UTC",
+   "why": "ACPI 6.5 section 5.2.35 defines SVKL, Storage Volume Key Location Table; real ACPI table."
+  }
+ ]
+}

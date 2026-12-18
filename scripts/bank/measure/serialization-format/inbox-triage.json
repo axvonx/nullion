@@ -1,0 +1,4536 @@
+{
+ "A2L": [
+  {
+   "first_why": "ASAM ECU description file format; domain file format, not clearly a serialization format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ASAM ECU description file; domain file format, not a general serialization format"
+  }
+ ],
+ "AIXM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "AIXM is an XML aeronautical data exchange format."
+  }
+ ],
+ "ALTO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ALTO is an XML format; in Wikipedia serialization category."
+  }
+ ],
+ "ANSI C12.19": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ANSI C12.19 defines meter data table encoding for transport."
+  }
+ ],
+ "ANSI X12 834": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ANSI X12 834 is an EDI enrollment data format."
+  }
+ ],
+ "ARINC 424": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ARINC 424 is a navigation data file format."
+  }
+ ],
+ "ASAM ATF": [
+  {
+   "first_why": "Domain-specific measurement data format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific measurement data transport format"
+  }
+ ],
+ "ASAM ATFX": [
+  {
+   "first_why": "Domain-specific XML measurement data format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific XML measurement data format"
+  }
+ ],
+ "ASAM CDFX": [
+  {
+   "first_why": "Duplicate of CDFX entry; domain-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Calibration data XML schema; duplicate of CDFX"
+  }
+ ],
+ "ASAM MDF 4": [
+  {
+   "first_why": "Binary measurement data format; domain-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain measurement file format, not a general serialization format"
+  }
+ ],
+ "ASC CDL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ASC CDL is a XML-based color decision data exchange format."
+  }
+ ],
+ "ASTERIX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ASTERIX is a binary air traffic data exchange format."
+  }
+ ],
+ "ATFX": [
+  {
+   "first_why": "ASAM XML measurement data exchange format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific ASAM XML vocabulary for measurement data"
+  }
+ ],
+ "Activity Streams": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Activity Streams is a JSON-based data format."
+  }
+ ],
+ "ActivityStreams 2.0 (JSON)": [
+  {
+   "first_why": "JSON-based social data format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JSON vocabulary for social activities, not its own encoding"
+  }
+ ],
+ "Advanced Authoring Format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "AAF is a structured file format for media interchange."
+  }
+ ],
+ "AecXML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "aecXML is an XML schema-based data exchange format."
+  }
+ ],
+ "Amazon KF8 (MOBI 8)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "AnIML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "AnIML is an XML analytical data format."
+  }
+ ],
+ "Andrew Inset": [
+  {
+   "first_why": "Andrew toolkit inset data format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Andrew toolkit compound document format, not data serialization"
+  }
+ ],
+ "Apache Thrift (JSON protocol)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Argument Interchange Format": [
+  {
+   "first_why": "AIF is an ontology/data interchange format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Argument ontology or vocabulary, not an encoding"
+  }
+ ],
+ "Atom": [
+  {
+   "first_why": "Atom Syndication Format is an XML vocabulary; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Syndication XML vocabulary, not a serialization format; lookup is chemistry namesake"
+  }
+ ],
+ "Atom Syndication Format": [
+  {
+   "first_why": "XML syndication format; borderline document format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Web syndication document format, not a serialization format"
+  }
+ ],
+ "AutomationML": [
+  {
+   "first_why": "XML-based engineering data exchange format; borderline domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific XML vocabulary for engineering data, not its own encoding"
+  }
+ ],
+ "AutomationML AML (XML)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "AutomationML is an XML-based data exchange format."
+  }
+ ],
+ "BAG": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "BAG is a named bathymetric data file format."
+  }
+ ],
+ "BAM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "BAM is a named binary alignment data format."
+  }
+ ],
+ "BAML": [
+  {
+   "first_why": "Binary form of XAML; plausible binary serialization, but a narrow UI-markup format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary serialization of XAML object trees"
+  }
+ ],
+ "BCF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "BCF is a named XML-based BIM exchange format."
+  }
+ ],
+ "BED": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "BED is a named text format for genomic features."
+  }
+ ],
+ "BMS": [
+  {
+   "first_why": "BMS is a rhythm-game chart file format; borderline serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Rhythm-game chart file format, not data serialization"
+  }
+ ],
+ "BXF": [
+  {
+   "first_why": "XML schema for broadcast data exchange; domain-specific, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Industry XML schema, not its own encoding"
+  }
+ ],
+ "Base64": [
+  {
+   "first_why": "Base64 is a binary-to-text encoding, not structured data serialization; listed in Wikipedia category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary-to-text encoding, not structured data serialization"
+  }
+ ],
+ "BeerXML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "BeerXML is a named XML data exchange format."
+  }
+ ],
+ "BinHex": [
+  {
+   "first_why": "BinHex is binary-to-text encoding; encoding rather than structured data serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary-to-text encoding and archive format, not structured data"
+  }
+ ],
+ "Binary HTTP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary HTTP (RFC 9292) is a named binary message encoding."
+  }
+ ],
+ "Binary HTTP (bhttp)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Binary XML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Generic binary encodings of XML; listed in Wikipedia's data serialization formats category."
+  }
+ ],
+ "BioPAX": [
+  {
+   "first_why": "OWL-based pathway data language; domain exchange format, borderline scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "OWL pathway ontology, a vocabulary rather than an encoding"
+  }
+ ],
+ "BioPAX (RDF/XML)": [
+  {
+   "first_why": "BioPAX is an RDF/OWL pathway data exchange format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain pathway vocabulary expressed in RDF/XML, not its own encoding"
+  }
+ ],
+ "Blink IDB value wrapper": [
+  {
+   "first_why": "Blink IDB value wrapper is a Chrome-internal wrapper format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Chrome-internal IndexedDB wrapper, not a named format"
+  }
+ ],
+ "CAEX": [
+  {
+   "first_why": "XML-based plant engineering data format; domain-specific, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Industry XML schema for plant engineering"
+  }
+ ],
+ "CBOR Web Token (CWT)": [
+  {
+   "first_why": "CBOR-based token format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Token type built on CBOR, not a serialization format itself"
+  }
+ ],
+ "CCP4": [
+  {
+   "first_why": "Crystallography electron density map file; domain file format, not clearly serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Crystallography map file format, domain-specific"
+  }
+ ],
+ "CDFX": [
+  {
+   "first_why": "Calibration data exchange XML format; domain-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Calibration data exchange schema built on XML"
+  }
+ ],
+ "CDISC ODM": [
+  {
+   "first_why": "CDISC ODM is an XML clinical data exchange standard; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML vocabulary for clinical data, application-specific"
+  }
+ ],
+ "CDX": [
+  {
+   "first_why": "Binary chemical drawing format; domain-specific file format, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Chemical drawing file format, domain-specific"
+  }
+ ],
+ "CDXML": [
+  {
+   "first_why": "Chemistry XML drawing format; domain-specific, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Chemistry drawing XML vocabulary"
+  }
+ ],
+ "CDXML (ChemDraw XML)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "CGNS": [
+  {
+   "first_why": "CFD data standard built on HDF5/ADF; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "CFD data standard built on HDF5, domain file format"
+  }
+ ],
+ "CIF": [
+  {
+   "first_why": "Text-based crystallographic data format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Text format encoding crystallographic data for exchange"
+  }
+ ],
+ "CLIMAT": [
+  {
+   "first_why": "Meteorological report code; text encoding of data, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Meteorological report code, not data serialization"
+  }
+ ],
+ "CLUE XML": [
+  {
+   "first_why": "XML data model for telepresence; domain vocabulary.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML data model for telepresence, domain vocabulary"
+  }
+ ],
+ "CLUE info XML": [
+  {
+   "first_why": "XML info vocabulary for CLUE; domain vocabulary.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML info vocabulary for CLUE, domain vocabulary"
+  }
+ ],
+ "COLLADA": [
+  {
+   "first_why": "COLLADA is an XML-based 3D asset interchange format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML-based 3D asset vocabulary, domain-specific file format"
+  }
+ ],
+ "COMTRADE": [
+  {
+   "first_why": "Power system transient data file format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "IEEE standard file format for power system transient data"
+  }
+ ],
+ "COSE": [
+  {
+   "first_why": "CBOR signing/encryption message structure; borderline format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Signing and encryption message structure; security formats are out"
+  }
+ ],
+ "COSE Key": [
+  {
+   "first_why": "CBOR-encoded key structure; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Key structure defined in CBOR, a data structure not a format"
+  }
+ ],
+ "COSE Key Set": [
+  {
+   "first_why": "CBOR-encoded key set structure; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Key set structure in CBOR, a data structure not a format"
+  }
+ ],
+ "CRAM": [
+  {
+   "first_why": "Compressed sequence alignment file format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Genomics alignment file format, domain-specific"
+  }
+ ],
+ "CSTA (XML)": [
+  {
+   "first_why": "XML telephony protocol vocabulary; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Telephony protocol XML vocabulary, not a serialization format"
+  }
+ ],
+ "CellML": [
+  {
+   "first_why": "XML markup language for biological models; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain XML markup for biological models"
+  }
+ ],
+ "Channel Definition Format (CDF)": [
+  {
+   "first_why": "Old XML channel push format; domain-specific, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML push-channel vocabulary, not its own encoding"
+  }
+ ],
+ "ChemDraw XML (CDXML)": [
+  {
+   "first_why": "CDXML is an XML chemical drawing format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Chemical drawing document format built on XML"
+  }
+ ],
+ "CityGML": [
+  {
+   "first_why": "GML application schema for 3D city models; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML-based GML format for encoding and exchanging 3D city models"
+  }
+ ],
+ "CityJSON": [
+  {
+   "first_why": "JSON encoding for 3D city models; domain schema over JSON.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain schema over JSON for city models"
+  }
+ ],
+ "CityJSON Text Sequences": [
+  {
+   "first_why": "JSON text sequence of CityJSON features; domain variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific JSON sequence of CityJSON features, a vocabulary"
+  }
+ ],
+ "CloudEvents JSON": [
+  {
+   "first_why": "JSON event format; domain-specific encoding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Event vocabulary encoded in JSON, not a format of its own"
+  }
+ ],
+ "CloudEvents batch JSON": [
+  {
+   "first_why": "Batch variant of CloudEvents JSON; may be alias.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Batch variant of CloudEvents JSON vocabulary, not a format"
+  }
+ ],
+ "CoAP group JSON": [
+  {
+   "first_why": "JSON for CoAP group configuration; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JSON configuration vocabulary for CoAP groups"
+  }
+ ],
+ "CoRE Link Format": [
+  {
+   "first_why": "CoRE Link Format is a real serialization of links; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Web-link description format for CoAP, application-specific"
+  }
+ ],
+ "Common Alerting Protocol (CAP)": [
+  {
+   "first_why": "XML alert message format; domain-specific, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML data interchange format for emergency alert messages"
+  }
+ ],
+ "Common Data Format (CDF)": [
+  {
+   "first_why": "NASA self-describing scientific data format with library; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "NASA self-describing format for storing scientific multidimensional data"
+  }
+ ],
+ "Compound File Binary Format": [
+  {
+   "first_why": "Container/document file format rather than a serialization format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named binary structured-storage format for storing hierarchical streams"
+  }
+ ],
+ "CycloneDX JSON": [
+  {
+   "first_why": "Domain-specific SBOM format in JSON; not a general serialization format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SBOM vocabulary expressed in JSON, not a serialization format"
+  }
+ ],
+ "CycloneDX XML": [
+  {
+   "first_why": "Domain-specific SBOM format in XML; scope breadth unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SBOM vocabulary expressed in XML, not a serialization format"
+  }
+ ],
+ "DATEX II": [
+  {
+   "first_why": "XML traffic information exchange standard; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML exchange format for traffic information"
+  }
+ ],
+ "DGML": [
+  {
+   "first_why": "XML directed graph markup language; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format encoding directed graphs"
+  }
+ ],
+ "DICOM": [
+  {
+   "first_why": "Medical imaging standard with file format and encoding; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Medical imaging standard and file format, not a general serialization format"
+  }
+ ],
+ "DICOM JSON": [
+  {
+   "first_why": "JSON representation of DICOM; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JSON representation of DICOM; domain schema over JSON"
+  }
+ ],
+ "DICOM XML": [
+  {
+   "first_why": "XML representation of DICOM; variant status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML representation of DICOM; domain schema over XML"
+  }
+ ],
+ "DOCX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "DOCX is a named XML-based document file format."
+  }
+ ],
+ "DSML": [
+  {
+   "first_why": "XML representation of directory services data; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format representing directory services data"
+  }
+ ],
+ "DSTV": [
+  {
+   "first_why": "Steel fabrication data format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "DSTV NC text format for steel fabrication data exchange"
+  }
+ ],
+ "DXF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "DXF is a named CAD data interchange file format."
+  }
+ ],
+ "Darwin Core Archive": [
+  {
+   "first_why": "Biodiversity data packaging format; zip-based, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named packaging format for exchanging biodiversity data"
+  }
+ ],
+ "Data Package JSON": [
+  {
+   "first_why": "JSON metadata descriptor for datasets; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Dataset metadata descriptor in JSON; an application of JSON"
+  }
+ ],
+ "Databank format": [
+  {
+   "first_why": "Economic time series text format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Text file format for economic time series data"
+  }
+ ],
+ "Debian binary package (.deb)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Digital Forensics XML": [
+  {
+   "first_why": "XML schema for forensic metadata; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format encoding digital forensic metadata"
+  }
+ ],
+ "Dual Independent Map Encoding": [
+  {
+   "first_why": "Geographic data encoding scheme; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named encoding format for storing geographic data"
+  }
+ ],
+ "E57": [
+  {
+   "first_why": "ASTM 3D imaging data format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ASTM 3D imaging file format, domain-specific"
+  }
+ ],
+ "EDHOC (CBOR sequence)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "EDHOC CID (CBOR sequence)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "EDIF": [
+  {
+   "first_why": "Electronic design netlist interchange format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Text interchange format for electronic design netlists"
+  }
+ ],
+ "EMMA": [
+  {
+   "first_why": "XML annotation markup for multimodal input; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain XML annotation vocabulary"
+  }
+ ],
+ "EPrints XML": [
+  {
+   "first_why": "Application XML export schema; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Application-specific XML export schema"
+  }
+ ],
+ "EULUMDAT": [
+  {
+   "first_why": "Photometric data file format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "File format encoding photometric luminaire data"
+  }
+ ],
+ "Ecological Metadata Language": [
+  {
+   "first_why": "Metadata standard in XML; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format encoding ecological metadata"
+  }
+ ],
+ "Election Markup Language": [
+  {
+   "first_why": "XML standard for election data; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format for exchanging election data"
+  }
+ ],
+ "Encoded Archival Context": [
+  {
+   "first_why": "XML standard for archival context records; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format encoding archival authority records"
+  }
+ ],
+ "Encoded Archival Description": [
+  {
+   "first_why": "XML standard for archival finding aids; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format encoding archival finding aids"
+  }
+ ],
+ "Enhanced TV Binary Interchange Format": [
+  {
+   "first_why": "Binary interchange format for interactive TV content; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "EBIF: binary interchange format for interactive TV content"
+  }
+ ],
+ "European Data Format": [
+  {
+   "first_why": "Medical time series file format (EEG); domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "File format for storing medical time series data"
+  }
+ ],
+ "Extensible Configuration Checklist Description Format": [
+  {
+   "first_why": "XML format for security checklists; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XCCDF: XML format encoding security checklists"
+  }
+ ],
+ "Extensible Data Format": [
+  {
+   "first_why": "Scientific document format; unclear whether a serialization format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XDF: NASA XML-based scientific data format"
+  }
+ ],
+ "FASTA": [
+  {
+   "first_why": "Text bioinformatics sequence format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named text format for encoding sequence records for storage and exchange"
+  }
+ ],
+ "FASTQ": [
+  {
+   "first_why": "Text bioinformatics sequence and quality format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named text format encoding sequences with quality scores"
+  }
+ ],
+ "FDF": [
+  {
+   "first_why": "Forms Data Format for PDF form data; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "PDF form data file format; domain-specific"
+  }
+ ],
+ "FDT": [
+  {
+   "first_why": "XML file delivery table in FLUTE; protocol schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "FLUTE protocol XML schema, not a serialization format"
+  }
+ ],
+ "FHIR JSON": [
+  {
+   "first_why": "JSON encoding of FHIR resources; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "FHIR resources over JSON; domain schema"
+  }
+ ],
+ "FHIR XML": [
+  {
+   "first_why": "XML encoding of FHIR resources; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "FHIR resources over XML; domain schema"
+  }
+ ],
+ "FIBEX": [
+  {
+   "first_why": "XML automotive network description format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ASAM XML exchange format for automotive network data"
+  }
+ ],
+ "FITS": [
+  {
+   "first_why": "Astronomy data file format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Astronomy image and data file format, not a general serialization format"
+  }
+ ],
+ "FictionBook": [
+  {
+   "first_why": "XML-based e-book format; domain document format, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "E-book document format, not a structured-data serialization format"
+  }
+ ],
+ "Flow Cytometry Standard": [
+  {
+   "first_why": "Domain-specific data file standard; borderline scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "FCS: named data file format for cytometry measurements"
+  }
+ ],
+ "FpML": [
+  {
+   "first_why": "XML-based domain markup language; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named XML format for exchanging financial derivative data"
+  }
+ ],
+ "Frictionless Data Resource JSON": [
+  {
+   "first_why": "JSON metadata descriptor; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Dataset metadata descriptor in JSON; an application of JSON"
+  }
+ ],
+ "FundsXML": [
+  {
+   "first_why": "XML data standard for funds; borderline domain schema",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named XML data exchange format for fund data"
+  }
+ ],
+ "GDSII": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary stream format for exchanging IC layout data"
+  }
+ ],
+ "GEDCOM (zipped)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "GENDEX": [
+  {
+   "first_why": "Genealogy index file format; obscure domain format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named genealogical data file format"
+  }
+ ],
+ "GESMES/TS": [
+  {
+   "first_why": "EDI-style statistical message standard; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named EDIFACT message format for statistical time series exchange"
+  }
+ ],
+ "GFF3": [
+  {
+   "first_why": "Genomic feature text format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific genomics file format, not a general serialization format"
+  }
+ ],
+ "GGUF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary format for storing ML model tensors and metadata"
+  }
+ ],
+ "GLB": [
+  {
+   "first_why": "Binary container of glTF; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary container for glTF 3D assets, domain file format"
+  }
+ ],
+ "GML": [
+  {
+   "first_why": "Geography Markup Language, XML vocabulary; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Geography XML vocabulary; domain schema"
+  }
+ ],
+ "GPS Exchange Format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML-based GPS data interchange format"
+  }
+ ],
+ "GRIB": [
+  {
+   "first_why": "WMO binary meteorological data format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Meteorological data file format, domain-specific"
+  }
+ ],
+ "GTFS": [
+  {
+   "first_why": "CSV-based transit data specification; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named transit data interchange format"
+  }
+ ],
+ "GTFS Realtime": [
+  {
+   "first_why": "Protobuf-based feed spec; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named protobuf-encoded real-time transit feed format"
+  }
+ ],
+ "GXL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML-based graph exchange format"
+  }
+ ],
+ "Gene Transfer Format": [
+  {
+   "first_why": "Genomic feature file format; domain-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "GTF: named text format for genomic feature records"
+  }
+ ],
+ "General Data Format for Biomedical Signals": [
+  {
+   "first_why": "Biomedical signal file format; domain-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "GDF: named biomedical signal data file format"
+  }
+ ],
+ "General Exchange Format": [
+  {
+   "first_why": "Vague title; unclear what it is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SMPTE media container for video exchange, not data serialization"
+  }
+ ],
+ "General Feature Format": [
+  {
+   "first_why": "Genomic feature file format; domain-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "GFF: named text format for genomic feature records"
+  }
+ ],
+ "Generic Sensor Format": [
+  {
+   "first_why": "Obscure sensor format; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "GSF: named binary format for sonar sensor data"
+  }
+ ],
+ "Godot binary resource": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Godot binary resource is a named binary serialization format."
+  }
+ ],
+ "Godot binary resource (.res)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Godot text resource (.tres)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Graph Modelling Language": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ASCII text format for serializing graphs"
+  }
+ ],
+ "GraphML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML-based graph serialization format"
+  }
+ ],
+ "Green Building XML": [
+  {
+   "first_why": "XML schema for building data; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "gbXML: named XML format for transferring building data"
+  }
+ ],
+ "HAL": [
+  {
+   "first_why": "Hypermedia XML/JSON convention; borderline format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Hypermedia convention layered on JSON/XML, a vocabulary not a format"
+  }
+ ],
+ "HAL+XML": [
+  {
+   "first_why": "Hypermedia representation convention in XML; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Hypermedia linking convention over XML, not an encoding"
+  }
+ ],
+ "HAR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JSON-based HTTP archive format"
+  }
+ ],
+ "HL7 v2": [
+  {
+   "first_why": "HL7 v2 is a real pipe-delimited messaging encoding; messaging standard, borderline serialization format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Healthcare messaging standard, not a general serialization format"
+  }
+ ],
+ "HL7 v2 XML": [
+  {
+   "first_why": "XML encoding of HL7 v2 messages; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "HL7 v2 messages over XML; domain schema"
+  }
+ ],
+ "Harwell-Boeing File Format": [
+  {
+   "first_why": "Sparse matrix text file format; domain-specific",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named text file format for sparse matrices"
+  }
+ ],
+ "Hierarchical Data Format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "HDF is a named data storage file format family"
+  }
+ ],
+ "IEEE 1849": [
+  {
+   "first_why": "XES event log XML standard; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XES standard: named XML format for event log interchange"
+  }
+ ],
+ "IGC": [
+  {
+   "first_why": "Flight log file format; ambiguous title",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named flight-log data file format"
+  }
+ ],
+ "IGES": [
+  {
+   "first_why": "CAD data exchange file format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "CAD data exchange file format, domain-specific"
+  }
+ ],
+ "IPFIX": [
+  {
+   "first_why": "Flow export protocol with binary encoding; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Network flow export protocol, not a serialization format"
+  }
+ ],
+ "IPNS Record": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Protobuf-encoded record type, not a standalone serialization format"
+  }
+ ],
+ "IPTC G2 CatalogItem (NewsML-G2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "IPTC G2 ConceptItem (NewsML-G2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "IPTC G2 KnowledgeItem (NewsML-G2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "IPTC G2 NewsItem (NewsML-G2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "IPTC G2 NewsMessage (NewsML-G2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "IPTC G2 PackageItem (NewsML-G2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "IPTC G2 PlanningItem (NewsML-G2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "IPTC Information Interchange Model": [
+  {
+   "first_why": "Metadata format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "IIM: named binary metadata record format"
+  }
+ ],
+ "ISO 11783-10 Task Data": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Zip-packaged agricultural task data; domain file type"
+  }
+ ],
+ "ISO 2709": [
+  {
+   "first_why": "Bibliographic record interchange format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named bibliographic record interchange format"
+  }
+ ],
+ "IXML": [
+  {
+   "first_why": "Audio metadata XML chunk spec; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named XML metadata format embedded in audio files"
+  }
+ ],
+ "Incident Object Description Exchange Format": [
+  {
+   "first_why": "XML incident exchange format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "IODEF: named XML format for exchanging incident data"
+  }
+ ],
+ "Industry Foundation Classes": [
+  {
+   "first_why": "Building model data schema/exchange format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Building information data model, not a general serialization format"
+  }
+ ],
+ "Ink Serialized Format": [
+  {
+   "first_why": "Ink data file format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Application file format for stylus ink, not general serialization"
+  }
+ ],
+ "InkML": [
+  {
+   "first_why": "XML ink data markup; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain XML vocabulary for digital ink"
+  }
+ ],
+ "Intel HEX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Text encoding of binary data for storage and transport"
+  }
+ ],
+ "Interchange File Format (IFF)": [
+  {
+   "first_why": "Container format, not clearly a serialization format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Generic chunked container encoding for structured data interchange"
+  }
+ ],
+ "Intrusion Detection Message Exchange Format (IDMEF)": [
+  {
+   "first_why": "XML-based security message format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML vocabulary for intrusion alerts, not its own encoding"
+  }
+ ],
+ "Intuit Interchange Format (IIF)": [
+  {
+   "first_why": "Tab-delimited accounting import format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "QuickBooks-specific import file format, application format"
+  }
+ ],
+ "JF2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JF2 is a JSON serialization format for microformats2 data."
+  }
+ ],
+ "JSCalendar": [
+  {
+   "first_why": "JSCalendar is a JSON representation of calendar data; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Calendar data model expressed in JSON, application vocabulary"
+  }
+ ],
+ "JSContact": [
+  {
+   "first_why": "JSContact is a JSON representation of contact data; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Contact data model expressed in JSON, application vocabulary"
+  }
+ ],
+ "JSON Patch": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JSON Patch is in Wikipedia's data serialization formats category."
+  }
+ ],
+ "JSON Resource Descriptor": [
+  {
+   "first_why": "JRD is a JSON document format for resource descriptors; borderline data format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Application document vocabulary on JSON, not its own encoding"
+  }
+ ],
+ "JSON Web Key": [
+  {
+   "first_why": "JSON representation of crypto keys; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Crypto key representation in JSON; application of JSON"
+  }
+ ],
+ "JSON Web Key (JWK)": [
+  {
+   "first_why": "JWK is a JSON key representation; borderline serialization format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Key representation vocabulary on JSON, not a serialization format"
+  }
+ ],
+ "JSON Web Key Set (JWK Set)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "JSON Web Signature": [
+  {
+   "first_why": "Listed in Wikipedia serialization category; signature standard with serialization",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Signature container standard; security format, like the out-of-scope encryption formats"
+  }
+ ],
+ "JUMBF": [
+  {
+   "first_why": "Box-based container format for metadata; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Generic box-based binary container encoding for structured metadata"
+  }
+ ],
+ "JWK Set": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JWK Set is a named JSON format for key sets."
+  }
+ ],
+ "JWT": [
+  {
+   "first_why": "Token format using JSON; not clearly a serialization format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Security token format layered on JSON, not a general serialization format"
+  }
+ ],
+ "Job Definition Format (JDF)": [
+  {
+   "first_why": "XML print workflow job format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML vocabulary for print jobs, not a serialization format"
+  }
+ ],
+ "KDE KChart (.chart)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "KDE Karbon (.karbon)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "KMEHR": [
+  {
+   "first_why": "XML health record exchange standard; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Belgian health record XML standard, a schema not encoding"
+  }
+ ],
+ "KML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "KML is a well-known XML geographic data format."
+  }
+ ],
+ "KMZ": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Zipped KML container; compression wrapper"
+  }
+ ],
+ "Keyhole Markup Language (KML)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML-based geographic data format"
+  }
+ ],
+ "LAS": [
+  {
+   "first_why": "Binary lidar point-cloud file format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific lidar point-cloud file format, not serialization format"
+  }
+ ],
+ "LAS JSON": [
+  {
+   "first_why": "Domain well-log data in JSON; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Well-log data vocabulary in JSON; domain application of JSON"
+  }
+ ],
+ "LAS XML": [
+  {
+   "first_why": "Domain well-log data in XML; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Well-log data vocabulary in XML; domain application of XML"
+  }
+ ],
+ "LAZ": [
+  {
+   "first_why": "Compressed LAS; compression-oriented domain format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Compressed lidar file format; domain file and compression format"
+  }
+ ],
+ "LIDO": [
+  {
+   "first_why": "XML schema for museum objects; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML schema for museum objects; schemas are out"
+  }
+ ],
+ "LandXML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML-based exchange format for civil engineering and survey data."
+  }
+ ],
+ "Legal Electronic Data Exchange Standard (LEDES)": [
+  {
+   "first_why": "LEDES is a family of billing data formats; borderline data exchange standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Legal billing data standard, domain record format"
+  }
+ ],
+ "Linkset": [
+  {
+   "first_why": "Linkset is a real format for sets of links; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Link-set document vocabulary, application-specific"
+  }
+ ],
+ "Linkset (JSON)": [
+  {
+   "of": "Linkset",
+   "outcome": "left: alias of 'Linkset', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JSON serialization of Linkset; same named format."
+  }
+ ],
+ "Log ASCII Standard (LAS)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "LAS is a named text format for well log data."
+  }
+ ],
+ "Lottie": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Lottie is a JSON-based animation format in Wikipedia's serialization category."
+  }
+ ],
+ "M3U": [
+  {
+   "first_why": "Playlist format; structured data in text, but borderline as serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Playlist file format, not a data serialization format"
+  }
+ ],
+ "MAB": [
+  {
+   "first_why": "Bibliographic exchange format; borderline record format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Library cataloguing record format, domain-specific"
+  }
+ ],
+ "MARCXML": [
+  {
+   "first_why": "XML encoding of MARC records; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain vocabulary for MARC records on XML, not a serialization format"
+  }
+ ],
+ "MCAP": [
+  {
+   "first_why": "Container format for timestamped message logs; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Log container for already-serialized messages, not a serialization format"
+  }
+ ],
+ "MDL Molfile": [
+  {
+   "first_why": "Chemical structure file format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Chemical structure file format, domain-specific not serialization"
+  }
+ ],
+ "METAR": [
+  {
+   "first_why": "Text coded weather report format; encoding, not general serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Aviation weather report code, not data serialization"
+  }
+ ],
+ "METS": [
+  {
+   "first_why": "XML metadata schema for digital objects; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Metadata schema expressed in XML; domain vocabulary, not a format"
+  }
+ ],
+ "MFER": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "MFER is a medical waveform encoding standard (ISO 22077)."
+  }
+ ],
+ "MHEG-5": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Multimedia presentation standard, not a data serialization format"
+  }
+ ],
+ "MIF": [
+  {
+   "first_why": "Adobe FrameMaker interchange format; document format, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "FrameMaker document interchange file format, domain-specific"
+  }
+ ],
+ "MODS": [
+  {
+   "first_why": "XML bibliographic metadata schema; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Bibliographic metadata schema in XML; domain vocabulary"
+  }
+ ],
+ "MPP": [
+  {
+   "first_why": "Proprietary binary project file format; borderline as serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Microsoft Project application file format"
+  }
+ ],
+ "MPX (Microsoft Project Exchange File Format)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "MT940": [
+  {
+   "first_why": "SWIFT message format for bank statements; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SWIFT bank statement message type, domain message format"
+  }
+ ],
+ "MTOM": [
+  {
+   "first_why": "SOAP binary attachment optimization; listed in comparison page, but is a mechanism.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "W3C binary-optimized XML wire encoding; listed among data-serialization formats"
+  }
+ ],
+ "MacBinary": [
+  {
+   "first_why": "Container encoding Mac files for transfer; not structured-data serialization strictly.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Mac file archive/transfer container, not structured-data serialization"
+  }
+ ],
+ "Management Information Format (MIF)": [
+  {
+   "first_why": "Component description file format; borderline, and MIF name clash.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Component description file format for management, application-specific"
+  }
+ ],
+ "MapInfo Interchange Format (MIF)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named text interchange format for GIS data."
+  }
+ ],
+ "Matrix Market exchange format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named text formats for exchanging matrices."
+  }
+ ],
+ "Meta Content Framework": [
+  {
+   "first_why": "Early XML-like metadata framework; more a language than a format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Knowledge representation metadata language, not a serialization format"
+  }
+ ],
+ "Metalink": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format describing downloadable files; named data format."
+  }
+ ],
+ "Metalink 4": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Metalink 4 is a named XML format for download metadata."
+  }
+ ],
+ "Metro 2": [
+  {
+   "first_why": "Credit reporting fixed-width data format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Credit reporting record layout, domain-specific file format"
+  }
+ ],
+ "MoML": [
+  {
+   "first_why": "MoML is an XML modeling markup language; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML modeling vocabulary for Ptolemy, application-specific"
+  }
+ ],
+ "Mork": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Mozilla's Mork is a named text database serialization format."
+  }
+ ],
+ "N3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Notation3 (N3) is an RDF serialization format."
+  }
+ ],
+ "NEXUS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "NEXUS is a named text data format for phylogenetics."
+  }
+ ],
+ "NLSML": [
+  {
+   "first_why": "XML result markup for speech recognition; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Speech-recognition result markup vocabulary on XML"
+  }
+ ],
+ "NMR-STAR": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "NMR-STAR is a named text data format based on STAR."
+  }
+ ],
+ "NNEF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named exchange format for neural network data."
+  }
+ ],
+ "National Transfer Format": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "NTF is a named UK geographic data transfer format."
+  }
+ ],
+ "NeTEx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML-based standard format for public transport data exchange."
+  }
+ ],
+ "NeXML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format for exchanging phylogenetic data."
+  }
+ ],
+ "Newick": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Newick is a named text notation for serializing trees."
+  }
+ ],
+ "OBJ": [
+  {
+   "first_why": "Wavefront OBJ is a 3D geometry file format, not general serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "3D geometry file format, domain-specific"
+  }
+ ],
+ "ODB++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named CAD-to-CAM data exchange format."
+  }
+ ],
+ "ODX": [
+  {
+   "first_why": "XML diagnostic data exchange format; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific XML vocabulary for vehicle diagnostics"
+  }
+ ],
+ "OFX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "OFX is a named financial data exchange format."
+  }
+ ],
+ "OMA LwM2M TLV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "LwM2M TLV is a named binary TLV encoding."
+  }
+ ],
+ "ONIX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ONIX is a named XML metadata exchange format."
+  }
+ ],
+ "ONNX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ONNX is a named protobuf-based model interchange format."
+  }
+ ],
+ "OPC Relationships Part (Office Open XML)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "OPC UA NodeSet": [
+  {
+   "first_why": "OPC UA NodeSet is an XML schema-based information model format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML information-model vocabulary, application-specific"
+  }
+ ],
+ "OPDS": [
+  {
+   "first_why": "Atom-based catalog syndication format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Atom-based catalog syndication vocabulary, not its own encoding"
+  }
+ ],
+ "OPML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "OPML is a named XML format."
+  }
+ ],
+ "Object Description Language": [
+  {
+   "first_why": "Unclear what it is; may be a language rather than format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Microsoft interface description language without its own encoding"
+  }
+ ],
+ "OpenDocument": [
+  {
+   "first_why": "XML-based document format in a zip; document format more than serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Office document file format, not data serialization"
+  }
+ ],
+ "OpenGEX": [
+  {
+   "first_why": "OpenGEX is a text-based 3D scene exchange format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "3D scene exchange file format, domain-specific"
+  }
+ ],
+ "OpenLR": [
+  {
+   "first_why": "Standard for encoding location references; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain location-referencing standard, not general serialization"
+  }
+ ],
+ "OpenOffice.org XML": [
+  {
+   "first_why": "XML document file format; document format, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Office document file format, not data serialization"
+  }
+ ],
+ "OpenPGP": [
+  {
+   "first_why": "OpenPGP message/key packet format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Encryption and signing message format; cryptographic formats are out"
+  }
+ ],
+ "OpenPrintTag": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific filament tag data; not a general serialization format"
+  }
+ ],
+ "OpenStreetMap XML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "OpenStreetMap XML is a named data exchange format."
+  }
+ ],
+ "OpenStreetMap XML data (OSM XML)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "PAGE XML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "PAGE XML is a named XML format for page layout ground truth."
+  }
+ ],
+ "PDB": [
+  {
+   "first_why": "Palm database container format; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Palm OS application database container, ambiguous name"
+  }
+ ],
+ "PDN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named text notation format for recording draughts games."
+  }
+ ],
+ "PEM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "PEM is a textual encoding format for certificates and keys."
+  }
+ ],
+ "PFA": [
+  {
+   "first_why": "JSON-based model format; ambiguous name, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JSON-based analytics model language, not a serialization format"
+  }
+ ],
+ "PGN (Portable Game Notation)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "PIDF": [
+  {
+   "first_why": "XML presence information data format; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Presence-information vocabulary on XML, not a serialization format"
+  }
+ ],
+ "PKCS #10": [
+  {
+   "first_why": "ASN.1-based certificate request syntax; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Cryptographic certificate request structure defined in ASN.1; domain schema"
+  }
+ ],
+ "PKCS #12": [
+  {
+   "first_why": "Personal information exchange archive format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Cryptographic key and certificate archive format; out of scope"
+  }
+ ],
+ "PKCS #7": [
+  {
+   "first_why": "ASN.1-based cryptographic message syntax; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Cryptographic message syntax; encryption and signature format, out"
+  }
+ ],
+ "PKCS #8": [
+  {
+   "first_why": "ASN.1-based private key information syntax; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Private-key structure defined in ASN.1; cryptographic domain schema"
+  }
+ ],
+ "PKCS #8 (encrypted)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "PKIX CRL (X.509 DER)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "PKIX certificate (X.509 DER)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "PLS": [
+  {
+   "first_why": "XML pronunciation lexicon markup; domain schema.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Pronunciation lexicon vocabulary on XML"
+  }
+ ],
+ "PMML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "PMML is a named XML interchange format for models."
+  }
+ ],
+ "PMTiles": [
+  {
+   "first_why": "Single-file map tile archive format; storage container, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Map tile archive container, not a serialization format"
+  }
+ ],
+ "PQDIF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "PQDIF is a named binary interchange format for power quality data."
+  }
+ ],
+ "PROV-N": [
+  {
+   "first_why": "PROV-N is a W3C provenance notation; borderline serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Notation for the PROV model, domain-specific vocabulary"
+  }
+ ],
+ "PROV-XML": [
+  {
+   "first_why": "PROV-XML is a W3C XML serialization of provenance; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML vocabulary for provenance data, application-specific"
+  }
+ ],
+ "Parasolid XT (binary)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Parasolid XT (text)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Parasolid transmit format (binary X_B)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Parasolid transmit format (text X_T)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Pickle (protocol 4)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Protein Data Bank": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "PDB is a named text file format for molecular structures."
+  }
+ ],
+ "Protocol Buffers (JSON mapping)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Protocol Buffers (proto2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Protocol Buffers (proto3)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Pyon": [
+  {
+   "first_why": "Pyon is a JSON-based Python object notation; obscure, verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 10/10",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Possibly a Python object notation format; no source confirms it"
+  }
+ ],
+ "QBO": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Quicken financial file type, per-application format"
+  }
+ ],
+ "QFX": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Quicken financial file type, per-application format"
+  }
+ ],
+ "QTI": [
+  {
+   "first_why": "QTI is an XML-based assessment content spec; domain-specific, borderline in scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML-based format for exchanging assessment content and results"
+  }
+ ],
+ "QWK": [
+  {
+   "first_why": "QWK is an offline mail packet format; real but domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named packet format for transporting offline mail data"
+  }
+ ],
+ "RCFile": [
+  {
+   "first_why": "RCFile is a columnar storage file format for Hive; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named columnar file format for storing structured Hive data"
+  }
+ ],
+ "RIS": [
+  {
+   "first_why": "RIS is a tagged reference exchange format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Tagged text format for exchanging citation records"
+  }
+ ],
+ "RNDF": [
+  {
+   "first_why": "RNDF is a DARPA road network definition text file format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "DARPA text format encoding road network data"
+  }
+ ],
+ "RSS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "RSS is a feed family, an XML application rather than a general serialization format."
+  }
+ ],
+ "Really Simple Discovery": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Service discovery convention built on XML; not a general serialization format."
+  }
+ ],
+ "RelPipe": [
+  {
+   "first_why": "Relational data streaming format; obscure, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named general binary format for serializing relational data streams"
+  }
+ ],
+ "Rule Interchange Format": [
+  {
+   "first_why": "RIF is a rule interchange standard with XML syntax; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "W3C interchange format with XML serialization for rules"
+  }
+ ],
+ "SAF-T": [
+  {
+   "first_why": "SAF-T is an XML audit data interchange standard; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML standard for exchanging tax audit data"
+  }
+ ],
+ "SAM": [
+  {
+   "first_why": "SAM is a genomics alignment text format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Text format encoding sequence alignment records"
+  }
+ ],
+ "SARIF": [
+  {
+   "first_why": "JSON-based domain log format; domain vocabulary, not general serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Static-analysis results vocabulary on JSON, not a serialization format"
+  }
+ ],
+ "SARIF (JSON)": [
+  {
+   "first_why": "SARIF is a JSON format for static analysis results; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Static-analysis results vocabulary on JSON, application-specific"
+  }
+ ],
+ "SBML": [
+  {
+   "first_why": "XML-based domain exchange language; vocabulary on XML, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Systems biology model vocabulary on XML"
+  }
+ ],
+ "SCIP": [
+  {
+   "first_why": "SCIP is a protobuf-based code intelligence index format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Code-index schema on Protocol Buffers, application-specific"
+  }
+ ],
+ "SD-JWT": [
+  {
+   "first_why": "Token format built on JWT; borderline serialization.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Selective-disclosure token format built on JWT"
+  }
+ ],
+ "SDP": [
+  {
+   "first_why": "Text format for session descriptions; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Session description protocol syntax for media sessions, not serialization"
+  }
+ ],
+ "SEG-Y": [
+  {
+   "first_why": "SEG-Y is a seismic data binary format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary file format for storing seismic data"
+  }
+ ],
+ "SFD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "FontForge font file format, not a serialization format"
+  }
+ ],
+ "SFZ": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Instrument definition file for synthesizers; not general structured-data serialization."
+  }
+ ],
+ "SIE": [
+  {
+   "first_why": "SIE is an accounting data text file format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Text format for exchanging accounting data"
+  }
+ ],
+ "SMPTE 336M": [
+  {
+   "first_why": "Standard defining KLV encoding, a real binary data encoding; media-type title.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Defines KLV, a general key-length-value binary data encoding"
+  }
+ ],
+ "SOAP 1.1": [
+  {
+   "first_why": "XML messaging protocol; listed in comparison page",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SOAP",
+   "outcome": "left: alias of 'SOAP', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Version of SOAP, listed on the serialization-format comparison page"
+  }
+ ],
+ "SOAP 1.2": [
+  {
+   "first_why": "XML messaging protocol version; listed in comparison page",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "SOAP",
+   "outcome": "left: alias of 'SOAP', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Version of SOAP, listed on the serialization-format comparison page"
+  }
+ ],
+ "SPDX 3.0 JSON-LD": [
+  {
+   "first_why": "JSON-LD serialization of SPDX 3.0; domain format and variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SBOM vocabulary serialized as JSON-LD; domain schema"
+  }
+ ],
+ "SPDX JSON": [
+  {
+   "first_why": "JSON serialization of SPDX; domain format and variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SBOM vocabulary serialized as JSON; domain schema"
+  }
+ ],
+ "SPKAC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Certificate signing request data format; narrow, not a serialization format."
+  }
+ ],
+ "STEP Part 21 (zipped)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "STIX": [
+  {
+   "first_why": "JSON-based threat intelligence format; domain-specific, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Threat-intelligence vocabulary on JSON, not a serialization format"
+  }
+ ],
+ "SWID CBOR": [
+  {
+   "first_why": "CBOR serialization of SWID tags; variant of SWID.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Software ID tag vocabulary encoded in CBOR; domain schema"
+  }
+ ],
+ "SWID XML": [
+  {
+   "first_why": "XML serialization of SWID tags; variant of SWID.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML vocabulary for software ID tags, not a serialization format itself"
+  }
+ ],
+ "Sample and Data Relationship Format": [
+  {
+   "first_why": "SDRF is a tab-delimited biology metadata format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Tab-delimited format encoding sample metadata relationships"
+  }
+ ],
+ "SenML (Sensor Measurement Lists)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "SenML+CBOR": [
+  {
+   "of": "SenML",
+   "outcome": "aliased to SenML",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "CBOR serialization of SenML."
+  }
+ ],
+ "SenML+JSON": [
+  {
+   "of": "SenML",
+   "outcome": "aliased to SenML",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JSON serialization of SenML."
+  }
+ ],
+ "SenML+XML": [
+  {
+   "of": "SenML",
+   "outcome": "aliased to SenML",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML serialization of SenML."
+  }
+ ],
+ "SenML-ETCH+CBOR": [
+  {
+   "first_why": "SenML ETCH is a SenML API extension; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SenML FETCH/PATCH variant, application media type"
+  }
+ ],
+ "SenML-ETCH+JSON": [
+  {
+   "first_why": "SenML ETCH JSON variant; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "SenML FETCH/PATCH variant, application media type"
+  }
+ ],
+ "SenML-EXI": [
+  {
+   "of": "SenML",
+   "outcome": "aliased to SenML",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "EXI serialization of SenML."
+  }
+ ],
+ "SensML": [
+  {
+   "first_why": "Sensor data representation in JSON/CBOR/XML; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Sensor-measurement vocabulary carried over JSON, CBOR or XML"
+  }
+ ],
+ "SensML (EXI)": [
+  {
+   "of": "SensML+CBOR",
+   "outcome": "left: alias of 'SensML+CBOR', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "EXI serialization of SensML."
+  }
+ ],
+ "SensML (JSON)": [
+  {
+   "of": "SensML+CBOR",
+   "outcome": "left: alias of 'SensML+CBOR', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "JSON serialization of SensML."
+  }
+ ],
+ "SensML (XML)": [
+  {
+   "of": "SensML+CBOR",
+   "outcome": "left: alias of 'SensML+CBOR', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML serialization of SensML."
+  }
+ ],
+ "SensML+CBOR": [
+  {
+   "first_why": "SensML is a SenML-like sensor streaming format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Sensor streaming vocabulary on CBOR, application-specific"
+  }
+ ],
+ "Shapefile": [
+  {
+   "first_why": "Geospatial vector file format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "GIS vector file format, domain-specific not serialization"
+  }
+ ],
+ "Sitemaps": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Sitemaps is a URL listing protocol using XML; not a general format."
+  }
+ ],
+ "Smart Game Format": [
+  {
+   "first_why": "SGF is a text format for game records; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Text format encoding board game records"
+  }
+ ],
+ "Spatial Archive and Interchange Format": [
+  {
+   "first_why": "SAIF is a historical geospatial interchange format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named geospatial data archive and interchange format"
+  }
+ ],
+ "Standard Flowgram Format": [
+  {
+   "first_why": "SFF is a binary sequencing flowgram format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary format storing sequencing flowgram data"
+  }
+ ],
+ "Standard Interchange Format": [
+  {
+   "first_why": "SIF is a Standard Interchange Format; ambiguous, domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named format for interchanging geospatial terrain data"
+  }
+ ],
+ "Standard Test Data Format": [
+  {
+   "first_why": "STDF is a binary semiconductor test data format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Binary format storing semiconductor test data"
+  }
+ ],
+ "StationXML": [
+  {
+   "first_why": "Domain XML schema for seismic metadata; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Seismic metadata XML schema; domain vocabulary, not a serialization format"
+  }
+ ],
+ "Stockholm format": [
+  {
+   "first_why": "Stockholm is a bioinformatics alignment text format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Text format encoding biological sequence alignments"
+  }
+ ],
+ "Substation Configuration Language": [
+  {
+   "first_why": "SCL is an XML configuration format for substations; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "IEC 61850 XML format encoding substation configuration"
+  }
+ ],
+ "SyncML": [
+  {
+   "first_why": "XML-based sync protocol and data format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Data synchronization protocol, not a serialization format"
+  }
+ ],
+ "Synthetic Biology Open Language": [
+  {
+   "first_why": "SBOL is a biological design exchange standard; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Standard with RDF serialization for exchanging biological designs"
+  }
+ ],
+ "TNEF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "TNEF is a named binary encapsulation format for structured properties."
+  }
+ ],
+ "TTML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "TTML is a named XML timed-text format."
+  }
+ ],
+ "TZif": [
+  {
+   "first_why": "Binary timezone data file format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific timezone database file format, not general serialization"
+  }
+ ],
+ "TermBase eXchange": [
+  {
+   "first_why": "TBX is an XML terminology exchange standard; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ISO XML format for exchanging terminology data"
+  }
+ ],
+ "TimeStampedData": [
+  {
+   "first_why": "RFC 5544 timestamped data envelope, CMS-based; borderline format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "CMS content type built on ASN.1, not a standalone format"
+  }
+ ],
+ "Training Center XML": [
+  {
+   "first_why": "TCX is an XML fitness data exchange format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Garmin XML format for exchanging fitness data"
+  }
+ ],
+ "Translation Memory eXchange": [
+  {
+   "first_why": "TMX is an XML translation memory exchange format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format for exchanging translation memory data"
+  }
+ ],
+ "Trivial Graph Format": [
+  {
+   "first_why": "TGF is a simple text graph format; plausible but domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Simple text format encoding graphs"
+  }
+ ],
+ "Trusted Data Format": [
+  {
+   "first_why": "TDF is an XML-based encrypted data object format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML format encoding protected data objects with metadata"
+  }
+ ],
+ "Trusted Service List (DER)": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain document type encoded in DER; not a format itself"
+  }
+ ],
+ "Trusted Service List (XML)": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain document type, XML instance; not a serialization format itself"
+  }
+ ],
+ "Two-Line Element Set": [
+  {
+   "first_why": "TLE is a fixed-width text orbital data format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Fixed-width text format encoding orbital elements"
+  }
+ ],
+ "UNIDOC": [
+  {
+   "first_why": "UNIDOC is an XML business transaction standard; obscure, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML vocabulary for business transactions, not a general serialization format"
+  }
+ ],
+ "USDA": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "USDA here is a 3D scene ASCII file variant, not a serialization format name."
+  }
+ ],
+ "USP Msg (TR-369)": [
+  {
+   "first_why": "USP message protobuf encoding; protocol message rather than standalone format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Protocol message type encoded in protobuf, not a format"
+  }
+ ],
+ "USP Msg JSON (TR-369)": [
+  {
+   "first_why": "USP message JSON encoding; protocol message rather than standalone format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Protocol message in JSON; an application of JSON"
+  }
+ ],
+ "Unified Font Object (UFO)": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "UFO is a font source format; not general serialization."
+  }
+ ],
+ "Universal Business Language (UBL)": [
+  {
+   "first_why": "UBL is an XML business document library; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML business-document vocabulary, not a serialization format itself"
+  }
+ ],
+ "Universal File Format": [
+  {
+   "first_why": "Universal File Format is a CAE data format; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific CAE file format, not a data serialization format"
+  }
+ ],
+ "Universal Subtitle Format (USF)": [
+  {
+   "first_why": "USF is an XML subtitle format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Subtitle file format, domain-specific, not serialization format"
+  }
+ ],
+ "Value Change Dump (VCD)": [
+  {
+   "first_why": "VCD is an EDA simulation dump text format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "EDA simulation dump file format, domain-specific"
+  }
+ ],
+ "Variable Message Format (VMF)": [
+  {
+   "first_why": "VMF is a military binary message format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Military message standard, domain-specific, not general serialization format"
+  }
+ ],
+ "Variant Call Format (VCF)": [
+  {
+   "first_why": "VCF is a genomics text format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Genomics file format, domain-specific, not serialization format"
+  }
+ ],
+ "Video Ad Serving Template (VAST)": [
+  {
+   "first_why": "VAST is an XML ad metadata format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML ad-metadata vocabulary, not a serialization format"
+  }
+ ],
+ "WAP Service Indication": [
+  {
+   "first_why": "WAP Service Indication is a WBXML/XML message format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "WAP push message vocabulary, application-specific"
+  }
+ ],
+ "WAP Service Loading": [
+  {
+   "first_why": "WAP Service Loading is a WBXML/XML message format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "WAP push message type built on XML, not a serialization format"
+  }
+ ],
+ "WMLC": [
+  {
+   "first_why": "Compiled binary WML encoding; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Compiled WML document; markup content type, not a general format"
+  }
+ ],
+ "WXXM": [
+  {
+   "first_why": "WXXM is an XML weather data exchange schema; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Weather XML data model; lookup is a radio station namesake"
+  }
+ ],
+ "Web Services Inspection Language (WS-Inspection)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "Well-known text (WKT)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "WKT is a text format encoding geometry; commonly cited alongside WKB as serialization"
+  }
+ ],
+ "Well-known text (WKT) for coordinate reference systems": [
+  {
+   "first_why": "WKT CRS is a text markup for CRS; borderline structured data encoding, not clearly serialization",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Domain-specific CRS text notation, not general serialization format"
+  }
+ ],
+ "X.509": [
+  {
+   "first_why": "ASN.1 certificate standard; borderline serialization format.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Certificate standard using ASN.1/DER, not a serialization format"
+  }
+ ],
+ "X.509 CRL": [
+  {
+   "first_why": "ASN.1 certificate revocation list format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Revocation list structure in ASN.1; cryptographic domain schema"
+  }
+ ],
+ "XBRL": [
+  {
+   "first_why": "XML-based business reporting standard; more a taxonomy/standard than a serialization format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML reporting vocabulary/taxonomy standard, not a serialization format"
+  }
+ ],
+ "XDMF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XDMF is a data format for HPC, XML plus HDF5 data storage"
+  }
+ ],
+ "XDXF": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XDXF is an XML-based dictionary file format for storing data"
+  }
+ ],
+ "XGMML": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XGMML is an XML-based graph file format for storage and exchange"
+  }
+ ],
+ "XLIFF": [
+  {
+   "first_why": "XML localization interchange format; vocabulary on XML.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML vocabulary for localization, an application of XML"
+  }
+ ],
+ "XLSB": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XLSB is a named binary spreadsheet file format."
+  }
+ ],
+ "XLSX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XLSX is a named XML-based spreadsheet file format."
+  }
+ ],
+ "XMF (Extensible Music Format)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "XMI (XML Metadata Interchange)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "XML Data Container": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML Data Container is a named XML-based container format."
+  }
+ ],
+ "XML Metadata Interchange (XMI)": [
+  {
+   "first_why": "XMI is an XML interchange standard for UML models; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML vocabulary for UML model interchange, domain-specific"
+  }
+ ],
+ "XML-binary Optimized Packaging (XOP)": [
+  {
+   "first_why": "XOP is a packaging/serialization method for binary in XML; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "W3C generic encoding for serializing XML Infosets with binary parts"
+  }
+ ],
+ "XML/EDIFACT": [
+  {
+   "first_why": "XML/EDIFACT is EDI messages in XML; format but borderline vs standard",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML vocabulary for EDIFACT messages, domain-specific"
+  }
+ ],
+ "XMLTV": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XMLTV is an XML-based file format for TV listings"
+  }
+ ],
+ "XMP": [
+  {
+   "first_why": "XML/RDF metadata embedding standard; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "ISO standard encoding metadata as RDF/XML packets"
+  }
+ ],
+ "XOP": [
+  {
+   "first_why": "XML-binary Optimized Packaging; real encoding mechanism, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "W3C XML-binary Optimized Packaging: an encoding for XML infosets with binary"
+  }
+ ],
+ "XOXO": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XOXO is an XML microformat for outlines, a real data format"
+  }
+ ],
+ "XPDL": [
+  {
+   "first_why": "XPDL is an XML-based workflow process definition format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Workflow process definition language, not serialization format"
+  }
+ ],
+ "XRDS": [
+  {
+   "first_why": "XRDS is an XML resource descriptor format; borderline, mostly discovery",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML resource discovery document vocabulary, domain-specific"
+  }
+ ],
+ "YANG data in CBOR": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Encoding of YANG data using existing CBOR; not a separate format"
+  }
+ ],
+ "YANG data in JSON": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Encoding of YANG data using existing JSON; not a separate format"
+  }
+ ],
+ "YANG data in XML": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Encoding of YANG data using existing XML; not a separate format"
+  }
+ ],
+ "YIN": [
+  {
+   "first_why": "XML syntax of YANG; schema-related, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "XML syntax of YANG schema language; schema language is out"
+  }
+ ],
+ "application/LXF": [
+  {
+   "first_why": "Obscure media type, unclear format",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Bare media type name; no format identified behind it"
+  }
+ ],
+ "application/ODA": [
+  {
+   "first_why": "Office Document Architecture; document format, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Office document architecture; document format, and a media type name"
+  }
+ ],
+ "application/x-www-form-urlencoded": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Form URL encoding is a named encoding for key-value data."
+  }
+ ],
+ "glTF JSON": [
+  {
+   "first_why": "JSON-based 3D scene format; domain-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "3D asset format built on JSON, an application vocabulary"
+  }
+ ],
+ "hOCR": [
+  {
+   "first_why": "HTML-based OCR output format; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named HTML-based format encoding OCR layout data"
+  }
+ ],
+ "mbox": [
+  {
+   "first_why": "Mailbox file storage format; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Email mailbox storage file format, not structured-data serialization"
+  }
+ ],
+ "mmCIF (Macromolecular Crystallographic Information File)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:39 UTC",
+   "why": ""
+  }
+ ],
+ "multipart/appledouble": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "MIME multipart type for AppleDouble; a media type, not a named format."
+  }
+ ],
+ "multipart/form-data": [
+  {
+   "first_why": "MIME encoding for form data; also a media type, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Named wire encoding for transporting structured form fields"
+  }
+ ],
+ "text/directory": [
+  {
+   "first_why": "Directory info MIME format (vCard basis); borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "MIME type name for the directory profile, not a player-facing format name"
+  }
+ ],
+ "vnd.publishare-delta-tree": [
+  {
+   "first_why": "Obscure media type name, not a clear format name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:39 UTC",
+   "why": "Obscure media type token, no identifiable format"
+  }
+ ]
+}

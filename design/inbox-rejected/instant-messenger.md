@@ -61,3 +61,26 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Talkatone (suggested: heisenbug) — Talkatone is a VoIP calling and texting app, not primarily an IM.
 - Userplane (suggested: race) — Userplane was a web chat widget/service provider, not a messenger itself.
 - XiRCON (suggested: heisenbug) — XiRCON is an IRC client; IRC is not listed as in scope here.
+
+## 2026-12-18
+
+- BitchX (suggested: race) — IRC client, not a messenger by itself; IRC clients are not in scope list
+- EFnet (suggested: leak) — IRC network, not a messenger service or client
+- Freenode (suggested: leak) — IRC network, not a messenger service or client
+- GameSurge (suggested: heisenbug) — IRC network, not a messenger service or client
+- IRCnet (suggested: race) — IRC network, not a messenger service or client
+- Libera Chat (suggested: race) — IRC network, not a messenger service or client
+- RusNet (suggested: heisenbug) — IRC network, not a messenger service or client
+- rcirc (suggested: race) — Emacs IRC client, not a messenger by scope
+- Stravaganza (suggested: heisenbug) — XMPP server software; servers are out of scope
+- AmIRC (suggested: race) — IRC client for Amiga, not in scope
+- Bersirc (suggested: heisenbug) — IRC client, not in scope
+- Dtella (suggested: heisenbug) — Campus Direct Connect file-sharing network, not a messenger
+- LeafChat (suggested: heisenbug) — IRC client, not in scope
+- Nokia Mail and Nokia Chat (suggested: heisenbug) — Combined article title for two products; not a typable answer
+- Omegle (suggested: race) — Random stranger chat website, not a messenger in the IM sense.
+- Romeo (suggested: heisenbug) — Social network and dating community; main purpose not messaging.
+- Smuxi (suggested: heisenbug) — IRC client; IRC is not listed as in scope here, though borderline.
+- Unmute (suggested: heisenbug) — Voice-message app, not text messaging
+- Zipit Wireless Messenger (suggested: heisenbug) — A hardware device, not a messenger service, client or protocol.
+- Zumbl (suggested: heisenbug) — Random stranger video chat site, not an instant messenger

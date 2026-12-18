@@ -57,3 +57,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - SPPF-Style Parsing from Earley Recognisers (suggested: race) — Paper title, not an algorithm name; describes SPPF construction for Earley.
+
+## 2026-12-18
+
+- Graph-structured stack (suggested: race) — Data structure used inside GLR parsers, not a parsing algorithm itself
+- Scannerless Boolean Parser (suggested: heisenbug) — Parser generator tool (Java, BSD), out of scope like yacc or ANTLR
+- Backtracking parser | backtracking (suggested: npe) — Generic strategy family, not one named algorithm, like shift-reduce
+- YAEP (suggested: heisenbug) — Earley parser library, a tool rather than a distinct algorithm

@@ -1,0 +1,238 @@
+{
+ "ActiveJ": [
+  {
+   "first_why": "Java platform with DI module; mainly a broader platform",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Java platform that ships its own DI library, ActiveJ Inject"
+  }
+ ],
+ "Bootique": [
+  {
+   "first_why": "Java app framework built on Guice; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Java app platform built on its own DI container, bootique-di"
+  }
+ ],
+ "Deepkit": [
+  {
+   "first_why": "TypeScript framework with its own injector; general framework, owner decides",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.)",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "TypeScript framework built around its own named injector, @deepkit/injector"
+  }
+ ],
+ "Deepkit Framework": [
+  {
+   "first_why": "Same project as Deepkit; pending ruling on line 0",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Deepkit",
+   "outcome": "left: alias of 'Deepkit', which is no tiered answer",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Same project as Deepkit"
+  }
+ ],
+ "DroidParts": [
+  {
+   "first_why": "Android framework with DI among features; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Android library whose core feature is dependency injection"
+  }
+ ],
+ "Effect": [
+  {
+   "first_why": "TypeScript library with Layer-based DI; not primarily a DI framework",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Effect-system library; its DI is one secondary feature"
+  }
+ ],
+ "FoalTS": [
+  {
+   "first_why": "Node web framework with built-in DI; scope borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Node web framework with a built-in service manager; NestJS precedent unclear here"
+  }
+ ],
+ "Frint": [
+  {
+   "first_why": "Modular JS framework with DI; obscure, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Modular JavaScript framework built on its own DI container"
+  }
+ ],
+ "GetX": [
+  {
+   "first_why": "Flutter state manager with DI features; not primarily DI",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Flutter state manager; its dependency handling is a service-locator feature"
+  }
+ ],
+ "GraphQL Modules": [
+  {
+   "first_why": "GraphQL toolkit with DI; borderline scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "GraphQL toolkit that ships its own dependency injector"
+  }
+ ],
+ "Hyperf": [
+  {
+   "first_why": "PHP coroutine framework with DI container; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "PHP framework centred on its hyperf/di container, like NestJS"
+  }
+ ],
+ "Iris": [
+  {
+   "first_why": "Go web framework with built-in DI; scope excludes web-framework DI",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Go web framework; its DI is a built-in handler feature"
+  }
+ ],
+ "Laravel": [
+  {
+   "first_why": "Web framework with service container; scope excludes built-in web DI",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Web framework; its service container is a built-in feature"
+  }
+ ],
+ "LoopBack": [
+  {
+   "first_why": "API framework with IoC context container; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "LoopBack 4 is built around its own IoC context container"
+  }
+ ],
+ "PicoContainer.NET": [
+  {
+   "outcome": "left: the precision guard flagged it (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.)",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Real .NET port of PicoContainer, listed among .NET DI containers"
+  }
+ ],
+ "Provider": [
+  {
+   "first_why": "Generic term; Flutter Provider package is DI-like, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Generic term; Flutter Provider is mainly a state-management wrapper"
+  }
+ ],
+ "Spring Boot": [
+  {
+   "of": "Spring Framework",
+   "outcome": "aliased to Spring Framework",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Spring Boot is built on Spring Framework's container"
+  }
+ ],
+ "Ts.ED": [
+  {
+   "first_why": "TypeScript framework with its own DI container; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "TypeScript framework built around its own @tsed/di container"
+  }
+ ],
+ "https://github.com/cellbang/cell": [
+  {
+   "first_why": "Only a URL, name not clear; cannot verify as DI",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "URL only; no answer name a player could type"
+  }
+ ],
+ "https://github.com/go-masonry/mortar": [
+  {
+   "first_why": "Go framework built on Uber fx; URL-only, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, listed on Hanselman's list of .NET IoC containers. It is a variant of the kept PicoContainer entry, not a new one.); Deepkit (Deepkit is a general TypeScript framework; the source line does not name it as a DI framework, and its DI is built in without a separate name.); Frint (Frint is a modular JavaScript framework. The source line does not describe it as DI, and it is not primarily known as a DI container.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "URL only; a Go framework built on Uber fx"
+  }
+ ]
+}

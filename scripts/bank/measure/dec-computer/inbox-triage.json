@@ -1,0 +1,396 @@
+{
+ "630QE": [
+  {
+   "first_why": "630QE is a MicroVAX/VAXstation 4000-class model code; ambiguous as a name",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "MicroVAX II",
+   "outcome": "aliased to MicroVAX II",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "KA630 enclosure model code for the MicroVAX II, not a separate machine"
+  }
+ ],
+ "DEC 2100": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "DEC 2100 is an AlphaServer 2100 system sold by DEC"
+  }
+ ],
+ "DEC 7000 AXP; DEC 10000 AXP": [
+  {
+   "first_why": "Combined title for two Alpha server families; split decision needed",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "DEC-branded Alpha servers; Wikipedia article in DEC computers"
+  }
+ ],
+ "DECpro": [
+  {
+   "of": "Professional 350",
+   "outcome": "aliased to Professional 350",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "DECpro/Pro refers to the DEC Professional series of PCs"
+  }
+ ],
+ "DQ132": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "DQ132 is a DECserver/QBUS module code, not a computer"
+  }
+ ],
+ "DQ153": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "DQ153 is a Q-bus option board code, not a computer"
+  }
+ ],
+ "DQ686": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "DQ686 is a Q-bus controller board, not a computer"
+  }
+ ],
+ "DQ696": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "DQ696 is a Q-bus controller board, not a computer"
+  }
+ ],
+ "Digital Server 3300/3305": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Digital Server 3300 series were DEC-branded Alpha-based servers"
+  }
+ ],
+ "Digital Server 5300/5305": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Digital Server 5300 series were DEC-branded Alpha-based servers"
+  }
+ ],
+ "Digital Server 7300/7305/7310": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Digital Server 7300 series were DEC-branded Alpha-based servers"
+  }
+ ],
+ "GAMMA-11": [
+  {
+   "first_why": "GAMMA-11 was a PDP-11-based add-on system, DEC branding unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "DEC's PDP-11-based nuclear medicine imaging system, sold under the DEC name"
+  }
+ ],
+ "Itsy Pocket Computer": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Itsy was a DEC research pocket computer"
+  }
+ ],
+ "LINC": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "LINC was a DEC-built/sold lab computer (LINC-8 derived), real DEC machine"
+  }
+ ],
+ "Portable 1st generation Plus": [
+  {
+   "first_why": "Portable 1st generation Plus: unclear DEC product, possible AlphaServer page noise",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Page noise from the AlphaServer table, not a DEC machine name"
+  }
+ ],
+ "QD21": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "QD21 is a Q-bus board code, not a computer"
+  }
+ ],
+ "QT13": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "QT13 is a Q-bus module code, not a computer"
+  }
+ ],
+ "QT14": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "QT14 is a Q-bus module code, not a computer"
+  }
+ ],
+ "QTS30": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "QTS30 is a module code, not a computer"
+  }
+ ],
+ "R215F": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "R215F is a disk drive, not a computer"
+  }
+ ],
+ "SZ12": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "SZ12 is a serial line board, not a computer"
+  }
+ ],
+ "SZ16": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "SZ16 is a serial line board, not a computer"
+  }
+ ],
+ "VAX 6000 Model 2x0": [
+  {
+   "of": "VAX 6000",
+   "outcome": "aliased to VAX 6000",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 2x0 is a variant series of the VAX 6000 family"
+  }
+ ],
+ "VAX 6000 Model 3x0": [
+  {
+   "of": "VAX 6000",
+   "outcome": "aliased to VAX 6000",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 3x0 is a variant series of the VAX 6000 family"
+  }
+ ],
+ "VAX 6000 Model 4x0": [
+  {
+   "of": "VAX 6000",
+   "outcome": "aliased to VAX 6000",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 4x0 is a variant series of the VAX 6000 family"
+  }
+ ],
+ "VAX 6000 Model 5x0": [
+  {
+   "of": "VAX 6000",
+   "outcome": "aliased to VAX 6000",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 5x0 is a variant series of the VAX 6000 family"
+  }
+ ],
+ "VAX 6000 Model 6x0": [
+  {
+   "of": "VAX 6000",
+   "outcome": "aliased to VAX 6000",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 6x0 is a variant series of the VAX 6000 family"
+  }
+ ],
+ "VAX 7000 Model 700": [
+  {
+   "of": "VAX 7000",
+   "outcome": "left: alias of 'VAX 7000', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 700 is a variant of the VAX 7000 family"
+  }
+ ],
+ "VAX 7000 and VAX 10000": [
+  {
+   "first_why": "Combined title for two families; may need splitting into VAX 7000 and VAX 10000",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Real DEC VAX server families; Wikipedia article sits in DEC minicomputers"
+  }
+ ],
+ "VAX 8500 and VAX 8550": [
+  {
+   "first_why": "Combined title for VAX 8500 and 8550; split or alias to be decided",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Real DEC VAX 8000-series models, combined article title"
+  }
+ ],
+ "VAX 8810/8820/8830/8840": [
+  {
+   "first_why": "Combined slash list of VAX 8800 series models; likely alias of VAX 8800",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VAX 8800",
+   "outcome": "aliased to VAX 8800",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Slash list of VAX 8800-family models"
+  }
+ ],
+ "VAXserver 3100 KA41-B": [
+  {
+   "of": "VAXserver 3100",
+   "outcome": "aliased to VAXserver 3100",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "KA41-B is a CPU variant of the VAXserver 3100"
+  }
+ ],
+ "VAXserver 3100 KA41-E": [
+  {
+   "of": "VAXserver 3100",
+   "outcome": "aliased to VAXserver 3100",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "KA41-E is a CPU variant of the VAXserver 3100"
+  }
+ ],
+ "VAXserver 9000 Model 310/310VP": [
+  {
+   "of": "VAXserver 9000",
+   "outcome": "left: alias of 'VAXserver 9000', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 310 is a variant of the VAXserver 9000 family"
+  }
+ ],
+ "VAXserver 9000 Model 320/320VP": [
+  {
+   "of": "VAXserver 9000",
+   "outcome": "left: alias of 'VAXserver 9000', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 320 is a variant of the VAXserver 9000 family"
+  }
+ ],
+ "VAXserver 9000 Model 330/330VP": [
+  {
+   "of": "VAXserver 9000",
+   "outcome": "left: alias of 'VAXserver 9000', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 330 is a variant of the VAXserver 9000 family"
+  }
+ ],
+ "VAXserver 9000 Model 340/340VP": [
+  {
+   "of": "VAXserver 9000",
+   "outcome": "left: alias of 'VAXserver 9000', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Model 340 is a variant of the VAXserver 9000 family"
+  }
+ ],
+ "VAXstation 3200/3500": [
+  {
+   "first_why": "Combined title of VAXstation 3200 and 3500; split decision needed",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Real DEC VAXstation models, combined listing"
+  }
+ ],
+ "VS60S": [
+  {
+   "first_why": "VS60S is a DEC VAXstation-related code; unclear whether a named machine",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "VAXstation",
+   "outcome": "aliased to VAXstation",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "NetBSD code for KA60-based VAXstation 3520/3540, a VAXstation variant"
+  }
+ ]
+}

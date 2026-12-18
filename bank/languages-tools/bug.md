@@ -76,9 +76,9 @@ id: bug · domain: languages-tools · status: approved
 - Remote file inclusion | remote file include | RFI (auto)
 - Command injection | OS command injection | shell injection (auto)
 - NoSQL injection | NoSQLi (auto)
-- Log forging (auto)
+- Log forging | log injection (auto)
 - Confused deputy (auto)
-- GPS week number rollover (auto)
+- GPS week number rollover | GPS week rollover (auto)
 - Out-of-bounds read | OOB read (auto)
 - Prototype pollution (auto)
 - ReDoS | catastrophic backtracking | inefficient regular expression complexity (auto)
@@ -87,14 +87,15 @@ id: bug · domain: languages-tools · status: approved
 - Dependency confusion (auto)
 - Algorithm downgrade (auto)
 - Type confusion | object type confusion (auto)
-- silent data corruption (auto)
+- silent data corruption | SDC (auto)
 - thundering herd (auto)
 - Bridging fault (auto)
-- Byzantine fault (auto)
+- Byzantine fault | Byzantine failure (auto)
 - Halloween Problem (auto)
 - Paper cut bug (auto)
 - Poison message (auto)
 - Z-fighting (auto)
+- Uncontrolled format string (auto)
 
 ## Heisenbug
 - Mandelbug
@@ -150,9 +151,3 @@ id: bug · domain: languages-tools · status: approved
 ## Bit Flip
 - moth | the moth
   note: 1947: the Harvard Mark II logbook, "first actual case of bug being found".
-
-## Inbox
-- Freeze (suggested: npe)
-- Bufferbloat (suggested: race)
-- Green lightning (suggested: heisenbug)
-- Uncontrolled format string (suggested: race)

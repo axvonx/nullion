@@ -16,6 +16,9 @@
  "Kaze": "Kaze hardware construction language FPGA",
  "DFHDL": "DFHDL Dataflow Hardware Description Language Scala",
  "HWT": "HWT Python hardware description language",
+ "Esterel": "Esterel synchronous language hardware",
+ "XLS": "Google XLS Accelerated HW Synthesis",
+ "Spatial": "Spatial DSL reconfigurable hardware accelerators",
  "AHPL": "AHPL A Hardware Programming Language",
  "VerilogCSP": "VerilogCSP hardware description language",
  "Ruby HDL": "Ruby HDL hardware description language",
@@ -84,5 +87,10 @@
  "DHDL": "DHDL Stanford hardware description language",
  "DFiant HDL": "DFiant HDL hardware description language",
  "SCALD": "SCALD Structured Computer-Aided Logic Design hardware description language",
+ "Quokka": "Quokka hardware description language",
+ "autopiper": "autopiper pipeline hardware generator",
+ "Calyx": "Calyx compiler infrastructure hardware",
+ "DFiant": "DFiant hardware description language Scala",
+ "PHDL": "PHDL hardware description language",
  "Lola": "Lola hardware description language"
 }

@@ -208,3 +208,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/programming-contest.md: 0.
 - Left for you in the Inbox: 23 (18 unsure, 5 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:49 UTC (Sonnet; its 11 unsure to Opus, which answered 11; precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): GeeksforGeeks, Sphere Engine, DrivenData, Python Challenge, moodle-local_onlinejudge, NOJ, CrowdANALYTIX.
+- Folded into an existing answer as an alias (1): https://www.teddyonlinejudge.net/ -> Teddy Online Judge.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/programming-contest.md: 4.
+- Left for you in the Inbox: 11 (6 unsure, 0 proposed aliases, 5 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

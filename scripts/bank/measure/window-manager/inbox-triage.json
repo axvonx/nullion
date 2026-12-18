@@ -1,0 +1,150 @@
+{
+ "GNOME Kiosk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "GNOME Kiosk is a Wayland compositor/window manager built on Mutter."
+  }
+ ],
+ "GNOME Shell": [
+  {
+   "first_why": "GNOME Shell is the shell; its window manager is Mutter. Owner should rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.)",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "GNOME's Mutter-based compositor that manages windows; listed among X window managers"
+  }
+ ],
+ "Mir": [
+  {
+   "first_why": "Mir is a display server/compositor library; shells built on it manage windows. Borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Display server and compositor library; display servers are out of scope"
+  }
+ ],
+ "Noctalia": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Noctalia is a desktop shell shown via URL, not a window manager."
+  }
+ ],
+ "OLWM/OLVWM": [
+  {
+   "first_why": "Combined entry; OLWM and OLVWM are separate OpenLook managers, probably should be split.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "olwm",
+   "outcome": "aliased to olwm",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "alias",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Combined entry for olwm and its virtual-desktop variant olvwm"
+  }
+ ],
+ "PlayWM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "PlayWM is a listed X window manager; strip citation-needed tag."
+  }
+ ],
+ "UDE": [
+  {
+   "first_why": "UDE is Ultimate Desktop Environment, a desktop with its own WM; entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.)",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "UDE ships its own window manager; Arch lists it among window managers"
+  }
+ ],
+ "ZWM:": [
+  {
+   "first_why": "ZWM is listed on xwinman others page, but name has trailing colon; likely real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.)",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "ZWM is a real listed X window manager; the trailing colon is incidental"
+  }
+ ],
+ "https://github.com/codic12/worm": [
+  {
+   "first_why": "worm is a real X11 WM by codic12, but entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.)",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "worm, a real X11 window manager; store it under the name worm"
+  }
+ ],
+ "https://github.com/igalmarino/pila": [
+  {
+   "first_why": "Pila is a Wayland compositor, but entry is a URL; name needs confirming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.)",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "pila, a Wayland compositor listed on Arch Wayland page; store it as pila"
+  }
+ ],
+ "https://github.com/jcs/progman": [
+  {
+   "first_why": "progman is a real X11 WM by jcs, but entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "progman, a real X11 window manager by jcs; store it as progman"
+  }
+ ],
+ "https://github.com/mangowm/mango": [
+  {
+   "first_why": "Mango (mangowc) is a Wayland compositor; entry is a URL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.)",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "mango (mangowc), a Wayland tiling compositor; store it as mango"
+  }
+ ],
+ "steamcompmgr": [
+  {
+   "first_why": "steamcompmgr is Valve's gamescope-related compositor that manages windows; borderline versus pure compositors.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "SteamOS compositing window manager that manages window focus and stacking"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "AF_SECURITY": [
+  {
+   "first_why": "Real Linux AF_ constant, but a pseudo-family for security callbacks, sentinel-like; owner should rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Historical Linux family for firewall upcalls (2.1.30–2.1.99), listed in address_families(7)."
+  }
+ ]
+}

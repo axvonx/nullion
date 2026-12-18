@@ -82,3 +82,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Linux-libre -> Linux, Windows Server -> Windows.
 - Rejected to design/inbox-rejected/operating-system.md: 6.
 - Left for you in the Inbox: 26 (23 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 03:07 UTC (Sonnet; its 16 unsure to Opus, which answered 15; precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): MERLIN, ITRON, MOSIX, TSS.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/operating-system.md: 16.
+- Left for you in the Inbox: 7 (4 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

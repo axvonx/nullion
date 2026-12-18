@@ -22,3 +22,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Normalized Google distance (suggested: heisenbug) — Semantic similarity over search-result counts, not a string similarity measure.
 - PAM matrix | Point accepted mutation (suggested: leak) — Substitution matrix for protein alignment, a scoring parameter, not a measure.
 - String metric (suggested: npe) — Family name: string metric is a class, not a member.
+
+## 2026-12-18
+
+- String kernel (suggested: race) — Family of kernels (spectrum, subsequence), not one named measure

@@ -1,0 +1,84 @@
+{
+ "Avoid premature optimization": [
+  {
+   "of": "Premature optimization",
+   "outcome": "left: alias of 'Premature optimization', which is no tiered answer",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Tolerant Reader (Listed on principles pages, but Tolerant Reader is a Fowler integration pattern, and effectively an application of Postel's law; a pattern is out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Variant phrasing of the premature optimization maxim; but unnamed maxim per scope, uncertain"
+  }
+ ],
+ "Crash-only software": [
+  {
+   "first_why": "Crash-only software is a design approach; principle vs. concept unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Tolerant Reader (Listed on principles pages, but Tolerant Reader is a Fowler integration pattern, and effectively an application of Postel's law; a pattern is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Candea and Fox's named design principle: recover only by crash and restart"
+  }
+ ],
+ "DRY (Don't Repeat Yourself)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Tolerant Reader (Listed on principles pages, but Tolerant Reader is a Fowler integration pattern, and effectively an application of Postel's law; a pattern is out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:12 UTC",
+   "why": ""
+  }
+ ],
+ "Local-first software": [
+  {
+   "first_why": "Local-first is a set of principles/philosophy, not clearly a design principle name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Tolerant Reader (Listed on principles pages, but Tolerant Reader is a Fowler integration pattern, and effectively an application of Postel's law; a pattern is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Kleppmann et al.'s named design ideals; listed as a software development philosophy"
+  }
+ ],
+ "Offensive programming": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Tolerant Reader (Listed on principles pages, but Tolerant Reader is a Fowler integration pattern, and effectively an application of Postel's law; a pattern is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Offensive programming is a named defensive-design principle in Wikipedia's Programming principles category"
+  }
+ ],
+ "Open implementation": [
+  {
+   "first_why": "Open implementation is a design approach by Kiczales; principle status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Tolerant Reader (Listed on principles pages, but Tolerant Reader is a Fowler integration pattern, and effectively an application of Postel's law; a pattern is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Kiczales's named design principle that exposes implementation strategy, beyond the black box"
+  }
+ ],
+ "The Zen of Python": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Tolerant Reader (Listed on principles pages, but Tolerant Reader is a Fowler integration pattern, and effectively an application of Postel's law; a pattern is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Zen of Python is a named set of design principles (PEP 20)"
+  }
+ ],
+ "Tolerant Reader": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on principles pages, but Tolerant Reader is a Fowler integration pattern, and effectively an application of Postel's law; a pattern is out of scope.)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): Tolerant Reader (Listed on principles pages, but Tolerant Reader is a Fowler integration pattern, and effectively an application of Postel's law; a pattern is out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Tolerant Reader is a named integration principle, listed in programming-principles sources"
+  }
+ ]
+}

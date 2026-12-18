@@ -55,34 +55,10 @@
    "when": "2026-12-06"
   }
  ],
- "Convex layers": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Convex_layers",
-   "text": "Convex layers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Convex volume approximation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Convex_volume_approximation",
-   "text": "Convex volume approximation",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Delaunay refinement": [
   {
    "source": "https://en.wikipedia.org/wiki/Delaunay_refinement",
    "text": "Algorithms for mesh generation",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Digital Morse theory": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Digital_Morse_theory",
-   "text": "Digital adaptation of continuum Morse theory for scalar volume data",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -93,42 +69,6 @@
    "text": "Discrete skeleton evolution",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Dubins path": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Dubins_path",
-   "text": "Shortest path with bounded turning radius",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Dynamic convex hull": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Convex_hull_algorithms",
-   "text": "Dynamic convex hull",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Computational_geometry",
-   "text": "dynamic convex hull",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 275",
-   "text": "Dynamic convex hull",
-   "under": "Wikipedia Category:Convex hull algorithms (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 295",
-   "text": "Dynamic convex hull",
-   "under": "Wikipedia Category:Convex hulls (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Graham–Yao algorithm": [
@@ -160,22 +100,6 @@
    "source": "https://en.wikipedia.org/wiki/Greiner%E2%80%93Hormann_clipping_algorithm",
    "text": "Algorithm in computer graphics",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Half-plane intersection": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Convex_hull_algorithms",
-   "text": "half-planes",
-   "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Ham sandwich cut": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_combinatorial_computational_geometry_topics",
-   "text": "Ham sandwich problem",
-   "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -215,14 +139,6 @@
    "text": "Kabsch algorithm",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Kinetic Euclidean minimum spanning tree": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Kinetic_Euclidean_minimum_spanning_tree",
-   "text": "Kinetic Euclidean minimum spanning tree",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Kinetic Shape Partition": [
@@ -289,14 +205,6 @@
    "when": "2026-12-07"
   }
  ],
- "Largest Inscribed k-gon": [
-  {
-   "source": "https://doc.cgal.org/latest/Manual/packages.html",
-   "text": "2D Inscribed k-gon as part of Polygon demo",
-   "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Local convex hull": [
   {
    "source": "https://en.wikipedia.org/wiki/Local_convex_hull",
@@ -336,13 +244,6 @@
    "when": "2026-12-06"
   }
  ],
- "Nearest neighbour algorithm": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Newell's algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
@@ -378,63 +279,6 @@
   {
    "source": "https://doc.cgal.org/latest/Manual/packages.html",
    "text": "2D Optimal Transportation Curve Reconstruction",
-   "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Oriented Bounding Box": [
-  {
-   "source": "https://doc.cgal.org/latest/Manual/packages.html",
-   "text": "cgal:obb-26b",
-   "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Oriented minimum bounding box": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
-   "text": "oriented minimum bounding box",
-   "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Computational_geometry",
-   "text": "oriented minimum bounding box",
-   "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Point in polygon": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
-   "text": "Point in polygon",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Geometric_algorithms",
-   "text": "Point in polygon",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Computational_geometry",
-   "text": "Point in polygon",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 199",
-   "text": "Point in polygon",
-   "under": "Wikipedia Category:Computational geometry (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Polygon Mesh Boolean Operations": [
-  {
-   "source": "https://doc.cgal.org/latest/Manual/packages.html",
-   "text": "cgal:pmp-boolop-26b",
    "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -517,22 +361,6 @@
    "under": "Wikipedia Category:Computer graphics algorithms (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Well-separated pair decomposition": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Well-separated_pair_decomposition",
-   "text": "Well-separated pair decomposition",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "k-nearest neighbors algorithm": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms#Computational_geometry",
-   "text": "k -nearest neighbors algorithm",
-   "via": "authority-finds.py (computational-geometry-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "marching cubes": [

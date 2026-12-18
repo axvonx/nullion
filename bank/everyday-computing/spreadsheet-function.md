@@ -85,8 +85,8 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - SLOPE (auto)
 - COLUMN (auto)
 - CHOOSE (auto)
-- WEEKNUM (auto)
-- NETWORKDAYS (auto)
+- WEEKNUM | WEEKNUM_EXCEL2003 (auto)
+- NETWORKDAYS | NETWORKDAYS_EXCEL2003 (auto)
 - DAYS (auto)
 - STDEV.S (auto)
 - REGEXEXTRACT (auto)
@@ -392,7 +392,7 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - WORKDAY.INTL (auto)
 - ISFORMULA (auto)
 - RANDARRAY (auto)
-- ERF (auto)
+- ERF | error function (auto)
 - MMULT (auto)
 - ROWS (auto)
 - IMPORTRANGE (auto)
@@ -517,13 +517,9 @@ id: spreadsheet-function · domain: everyday-computing · status: approved
 - FORECAST.ETS.STAT.ADD (auto)
 - FORECAST.ETS.STAT.MULT (auto)
 - OPT_PROB_INMONEY (auto)
+- CONVERT_ADD (auto)
+- CONVERT_OOO (auto)
 
 ## Bit Flip
 - DOLLARFR
   note: Turns decimal prices into the fractional quotes US stocks used until 2001 decimalization, then writes the fraction as a decimal: 1.02 means 1 and 2/16.
-
-## Inbox
-- CONVERT_ADD (suggested: heisenbug)
-- CONVERT_OOO (suggested: heisenbug)
-- NETWORKDAYS_EXCEL2003 (suggested: heisenbug)
-- WEEKNUM_EXCEL2003 (suggested: heisenbug)

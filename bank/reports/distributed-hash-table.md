@@ -190,3 +190,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Skip Graph -> skip graphs.
 - Rejected to design/inbox-rejected/distributed-hash-table.md: 4.
 - Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:27 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 1/3; flagged (stayed in the Inbox): GNUnet (GNUnet is a P2P framework/network, not itself a DHT. Its R5N DHT is the named design, but 'GNUnet' alone is a project, and no source line backs it. Tier 'race' would also be too shallow.); Chimera (Chimera is a disambiguation page. The Category:Distributed_data_storage listing doesn't show a DHT. The Chimera I know from P2P research is a Tapestry-derived C library, but that is not established here, so I can't confirm it as a DHT.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Elliptics.
+- Folded into an existing answer as an alias (1): IPFS -> IPFS Kademlia DHT.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/distributed-hash-table.md: 7.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

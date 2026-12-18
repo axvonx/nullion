@@ -1055,3 +1055,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/rust-crate.md: 1.
 - Left for you in the Inbox: 40 (40 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:50 UTC (Sonnet; its 40 unsure to Opus, which answered 25; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (25): a0, a3, a4, a6, a7, a8, a9, a_, aa, ab, ac, ad, ae, af, ag, ah, ai, aj, ak, al, am, an, ao, ap, aq.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/rust-crate.md: 0.
+- Left for you in the Inbox: 15 (15 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

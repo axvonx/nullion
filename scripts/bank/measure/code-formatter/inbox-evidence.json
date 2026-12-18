@@ -1,12 +1,4 @@
 {
- "Atlas fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "atlas:fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Atom Beautify": [
   {
    "source": "https://github.com/rishirdua/awesome-code-formatters",
@@ -66,34 +58,10 @@
    "when": "2026-12-06"
   }
  ],
- "CodeQL query format": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "codeql:query:format",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Duster": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "duster",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Floskell": [
   {
    "source": "https://github.com/hougesen/mdsf",
    "text": "floskell",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Gdtoolkit": [
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "gdtoolkit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -134,27 +102,6 @@
    "text": "Jindent",
    "via": "authority-finds.py (code-formatter.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Joker": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "joker",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "joker",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 108",
-   "text": "joker",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "JuliaFormatter.jl": [
@@ -210,14 +157,6 @@
    "when": "2026-12-06"
   }
  ],
- "PSScriptAnalyzer": [
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "PSScriptAnalyzer",
-   "via": "authority-finds.py (code-formatter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Poor Man's T-SQL Formatter": [
   {
    "source": "https://github.com/rishirdua/awesome-code-formatters",
@@ -232,33 +171,6 @@
    "text": "Pretty Diff",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "ReScript format": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "rescript:format",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/jwiegley/emacs-format-all-the-code",
-   "text": "rescript format",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "rescript format",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 188",
-   "text": "rescript-format",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Ruff": [
@@ -303,20 +215,6 @@
    "when": "2026-12-06"
   }
  ],
- "Terraform": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "terraform",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "Terraform",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Terragrunt hclfmt": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -346,21 +244,6 @@
    "text": "Tornado Async Transformer",
    "via": "authority-finds.py (code-formatter.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "TypeSpec": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "tsp",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 244",
-   "text": "typespec",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Unibeautify": [
@@ -407,20 +290,6 @@
   {
    "source": "https://github.com/hougesen/mdsf",
    "text": "beancount-black",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "bicep format": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "bicep:format",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "bicep format",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -517,57 +386,12 @@
    "when": "2026-12-06"
   }
  ],
- "caddy fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "caddy:fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/jwiegley/emacs-format-all-the-code",
-   "text": "caddy-fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "conform.nvim": [
   {
    "source": "https://github.com/hougesen/mdsf",
    "text": "Vim / NeoVim conform.nvim",
    "via": "authority-finds.py (code-formatter.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "crystal tool format": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "crystal:format",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "cue fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "cue:fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 44",
-   "text": "cue_fmt",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "d2 fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "d2:fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "dart format": [
@@ -641,26 +465,6 @@
    "when": "2026-12-06"
   }
  ],
- "dhall format": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "dhall:format",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/jwiegley/emacs-format-all-the-code",
-   "text": "dhall format",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "dhall format",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "djade": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -683,41 +487,10 @@
    "when": "2026-12-06"
   }
  ],
- "dune fmt": [
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "dune fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "dune format-dune-file": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "dune:format-dune-file",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "erb-formatter": [
   {
    "source": "https://github.com/hougesen/mdsf",
    "text": "erb-formatter",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "forge fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "forge:fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 71",
-   "text": "forge_fmt",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -730,26 +503,10 @@
    "when": "2026-12-06"
   }
  ],
- "format-all-the-code": [
-  {
-   "source": "https://github.com/jwiegley/emacs-format-all-the-code",
-   "text": "lassik / emacs-format-all-the-code",
-   "via": "authority-finds.py (code-formatter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "formatR": [
   {
    "source": "https://wiki.archlinux.org/title/Formatter",
    "text": "r-formatr",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "futhark fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "futhark:fmt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -765,6 +522,14 @@
    "source": "batch-00.txt line 77",
    "text": "gci",
    "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "gdformat": [
+  {
+   "source": "https://wiki.archlinux.org/title/Formatter",
+   "text": "gdtoolkit",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -883,14 +648,6 @@
    "when": "2026-12-06"
   }
  ],
- "jupyterlab-code-formatter": [
-  {
-   "source": "https://github.com/life4/awesome-python-code-formatters",
-   "text": "jupyterlab-code-formatter",
-   "via": "authority-finds.py (code-formatter.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "kdoc-formatter": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -936,14 +693,6 @@
    "when": "2026-12-06"
   }
  ],
- "muon": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "muon",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "nasmfmt": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -970,21 +719,6 @@
   {
    "source": "https://wiki.archlinux.org/title/Formatter",
    "text": "nginxbeautifier",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "npm-groovy-lint": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "npm-groovy-lint",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 146",
-   "text": "npm-groovy-lint",
-   "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1060,26 +794,6 @@
    "when": "2026-12-06"
   }
  ],
- "raco fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "raco:fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://github.com/jwiegley/emacs-format-all-the-code",
-   "text": "raco fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "raco fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "refmt": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -1103,14 +817,6 @@
    "when": "2026-12-06"
   }
  ],
- "roc fmt": [
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "roc fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "rumdl": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -1122,14 +828,6 @@
    "source": "batch-00.txt line 198",
    "text": "rumdl",
    "under": "stevearc/conform.nvim/lua/conform/formatters (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "rune fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "rune:fmt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1146,14 +844,6 @@
   {
    "source": "https://github.com/jwiegley/emacs-format-all-the-code",
    "text": "sqlformat",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "sqlparse": [
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "sqlparse",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1198,14 +888,6 @@
    "when": "2026-12-06"
   }
  ],
- "uiua fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "uiua:fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "usort": [
   {
    "source": "https://github.com/hougesen/mdsf",
@@ -1227,32 +909,10 @@
    "when": "2026-12-06"
   }
  ],
- "v fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "v:fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://wiki.archlinux.org/title/Formatter",
-   "text": "v fmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "verusfmt": [
   {
    "source": "https://github.com/hougesen/mdsf",
    "text": "verusfmt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "veryl fmt": [
-  {
-   "source": "https://github.com/hougesen/mdsf",
-   "text": "veryl:fmt",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

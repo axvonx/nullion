@@ -1,0 +1,873 @@
+{
+ "Adamic-Adar index": [
+  {
+   "first_why": "Similarity index for link prediction; a measure, not a classic algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Similarity index or measure, not an algorithm."
+  }
+ ],
+ "All-pairs lowest common ancestor": [
+  {
+   "first_why": "All-pairs LCA is a real problem (Aho-Hopcroft-Ullman), but the line is a function name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem or function name, not a named algorithm"
+  }
+ ],
+ "AlternatingPaths": [
+  {
+   "first_why": "Combinatorica function for alternating paths in matching; obscure, unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Combinatorica function name, not a named algorithm."
+  }
+ ],
+ "Articulation point finding (cut vertices)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Auction algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Bertsekas's auction algorithm solves assignment and matching problems on graphs."
+  }
+ ],
+ "Bipartite matching": [
+  {
+   "first_why": "Matching problem name rather than a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem name, not a named algorithm."
+  }
+ ],
+ "Blocking flow": [
+  {
+   "first_why": "Blocking flow is a subroutine of Dinic's algorithm rather than a standalone named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Flow concept or subroutine of Dinic's, not standalone"
+  }
+ ],
+ "Bridge-finding": [
+  {
+   "of": "Hopcroft-Tarjan articulation points and bridges",
+   "outcome": "left: alias of 'Hopcroft-Tarjan articulation points and bridges', which is no tiered answer",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Bridge-finding is the Hopcroft-Tarjan bridges algorithm."
+  }
+ ],
+ "Burt's constraint": [
+  {
+   "first_why": "Burt's constraint is a network measure, not clearly a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Network measure, not a named algorithm"
+  }
+ ],
+ "Capacity Scaling Minimum Cost Flow": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Capacity scaling min-cost flow is a real named algorithm (Edmonds-Karp scaling)."
+  }
+ ],
+ "Chordal graph recognition": [
+  {
+   "first_why": "Chordality recognition is real (Tarjan-Yannakakis), but name is a property test, not a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem or property test name; the named algorithms are Lex-BFS or maximum cardinality search."
+  }
+ ],
+ "Closeness centrality": [
+  {
+   "first_why": "Centrality measure computed from graph via shortest paths; not a named algorithm per se.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Centrality measure, not a named algorithm."
+  }
+ ],
+ "Closeness vitality": [
+  {
+   "first_why": "Closeness vitality is a centrality measure, not clearly a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Centrality measure, not a named algorithm"
+  }
+ ],
+ "Collaborative diffusion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Collaborative diffusion is a named pathfinding algorithm on graphs or grids."
+  }
+ ],
+ "Communicability Betweenness": [
+  {
+   "first_why": "Centrality measure (Estrada), not clearly a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Centrality measure, not a named algorithm."
+  }
+ ],
+ "Context-free language reachability": [
+  {
+   "first_why": "CFL reachability is a graph reachability problem more than a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Algorithmic problem in program analysis, not a named algorithm."
+  }
+ ],
+ "Core number (k-core decomposition)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Current-flow betweenness centrality": [
+  {
+   "first_why": "Centrality measure (Brandes-Fleischer), not clearly a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Centrality measure, not a named algorithm."
+  }
+ ],
+ "Current-flow closeness centrality": [
+  {
+   "first_why": "Centrality measure, not clearly a named algorithm; Brandes-Fleischer based.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Centrality measure, not a named algorithm."
+  }
+ ],
+ "Cycle basis": [
+  {
+   "first_why": "Cycle basis is a concept; algorithm unnamed here (Paton's algorithm exists).",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Algebraic graph concept, not an algorithm."
+  }
+ ],
+ "DAG shortest paths": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Linear-time shortest paths on DAGs via topological order; standard named algorithm."
+  }
+ ],
+ "Dominance frontiers": [
+  {
+   "first_why": "Compiler graph concept on CFGs; algorithm (Cooper-Harvey-Kennedy) unnamed here.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Compiler graph concept; algorithm is Cooper-Harvey-Kennedy or Cytron."
+  }
+ ],
+ "Dynamic connectivity": [
+  {
+   "first_why": "Dynamic connectivity is a problem with several algorithms, not one named algorithm.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem with several algorithms, not one named algorithm."
+  }
+ ],
+ "Euler tour": [
+  {
+   "first_why": "Euler tour technique is a tree-traversal method; Euler tour is also a path concept.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Euler tour is a graph object (Eulerian circuit), not an algorithm"
+  }
+ ],
+ "Flood fill": [
+  {
+   "first_why": "Flood fill is graph traversal on grids; borderline in scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named traversal algorithm finding a connected region of a grid graph"
+  }
+ ],
+ "Galil-Giancarlo": [
+  {
+   "first_why": "Galil-Giancarlo is a real string/matching algorithm name; graph relevance unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "String-matching algorithm, not a graph algorithm"
+  }
+ ],
+ "Graph cut (min cut)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Graph isomorphism (is_isomorphic)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Hamiltonian path in tournaments (NetworkX hamiltonian_path)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Harmonic centrality": [
+  {
+   "first_why": "Centrality measure, not a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Centrality measure, not a named algorithm."
+  }
+ ],
+ "Hoshen–Kopelman algorithm": [
+  {
+   "first_why": "Hoshen-Kopelman labels clusters on a grid; arguably a graph connected-components algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named connected-component labelling algorithm on lattice graphs."
+  }
+ ],
+ "Incremental heuristic search": [
+  {
+   "first_why": "Incremental heuristic search is a family (D*, LPA*), not a single named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Family of algorithms, not one named algorithm"
+  }
+ ],
+ "Kleene's algorithm": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Kleene's algorithm computes regular expressions from automata (graphs), analogous to Floyd-Warshall."
+  }
+ ],
+ "Knight's tour": [
+  {
+   "first_why": "Knight's tour is a problem; solvers include Warnsdorff's rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Chess or graph problem; solvers like Warnsdorff's rule are separate"
+  }
+ ],
+ "Label propagation algorithm": [
+  {
+   "first_why": "Label propagation is a community detection algorithm on graphs, but the source labels it machine learning.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named community detection algorithm on graphs (Raghavan et al.)."
+  }
+ ],
+ "Lowest common ancestor": [
+  {
+   "first_why": "LCA is a problem on trees with several algorithms (Tarjan's offline).",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem with several algorithms, not a named algorithm."
+  }
+ ],
+ "MODIFIND": [
+  {
+   "first_why": "MODIFIND is a DADS entry; graph relevance unclear (union-find variant).",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Zabrodsky's selection algorithm on arrays, not graphs"
+  }
+ ],
+ "MaMF": [
+  {
+   "first_why": "MaMF is not clearly a graph algorithm; it is likely a genomics tool.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "DNA motif-finding search algorithm; input is not a graph."
+  }
+ ],
+ "Marlena": [
+  {
+   "first_why": "Marlena is a DADS entry for a graph/string algorithm; unclear scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Unknown DADS entry; cannot confirm what it is"
+  }
+ ],
+ "Matula–Beck smallest-last coloring": [
+  {
+   "first_why": "Smallest-last ordering greedy colouring (Matula-Beck); colouring is a model, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named smallest-last ordering algorithm for colouring and degeneracy."
+  }
+ ],
+ "Maximal clique enumeration": [
+  {
+   "first_why": "Maximal clique enumeration (Bron-Kerbosch) is real, but the generic name is a problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem name; the named algorithm is Bron–Kerbosch."
+  }
+ ],
+ "Maximal independent set": [
+  {
+   "first_why": "Maximal independent set has named algorithms (Luby's); name is a problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Graph problem or object; algorithms like Luby's are separate"
+  }
+ ],
+ "Minimum bottleneck spanning tree": [
+  {
+   "first_why": "Problem with known algorithms (Camerini); name describes a problem.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem name; Camerini's algorithm is the named solution."
+  }
+ ],
+ "Minimum cycle basis": [
+  {
+   "first_why": "Minimum cycle basis has Horton and de Pina algorithms; name is a problem.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem name; Horton and de Pina are the algorithms."
+  }
+ ],
+ "Minimum edge cover": [
+  {
+   "first_why": "Computes edge cover via matching; a problem, not a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Graph problem without its own named algorithm."
+  }
+ ],
+ "Nearest neighbour algorithm": [
+  {
+   "outcome": "left: the precision guard flagged it (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Nearest neighbour heuristic for TSP on graphs; listed in Wikipedia Graph algorithms category."
+  }
+ ],
+ "NumberOfSpanningTrees": [
+  {
+   "first_why": "Counts spanning trees (Kirchhoff matrix-tree); name is a function, not an algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Combinatorica function name, not an algorithm name"
+  }
+ ],
+ "PANTHER": [
+  {
+   "first_why": "PANTHER is a real similarity method (path sampling) on graphs; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named path-sampling graph similarity algorithm (Zhang et al. 2015)."
+  }
+ ],
+ "Perfect graph recognition": [
+  {
+   "first_why": "Perfect graph recognition is a real algorithm (Chudnovsky et al.), but the name is a NetworkX function label.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Recognition problem or function label, not a named algorithm"
+  }
+ ],
+ "Prüfer coding": [
+  {
+   "of": "Prüfer sequence",
+   "outcome": "left: alias of 'Prüfer sequence', which is no tiered answer",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Prüfer coding is the same encoding as the Prüfer sequence."
+  }
+ ],
+ "Prüfer sequence": [
+  {
+   "first_why": "Encodes a labeled tree as a sequence; a tree-to-sequence encoding, not clearly a graph property algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Tree encoding sequence, not a graph algorithm"
+  }
+ ],
+ "Resource allocation index": [
+  {
+   "first_why": "Link prediction similarity index; a measure, not a classic algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Link-prediction similarity measure, not a named algorithm"
+  }
+ ],
+ "Rich-club coefficient": [
+  {
+   "first_why": "A graph metric rather than a named algorithm; borderline under the scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Network metric, not a named algorithm"
+  }
+ ],
+ "Second-order centrality": [
+  {
+   "first_why": "Centrality measure based on random walk; not clearly a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Centrality measure, not a named algorithm."
+  }
+ ],
+ "Shortest-path spanning tree": [
+  {
+   "first_why": "Combinatorica function; the shortest-path tree is generic, produced by Dijkstra.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Graph object or function, produced by Dijkstra"
+  }
+ ],
+ "Transitive closure": [
+  {
+   "outcome": "left: the precision guard flagged it (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Transitive closure of a graph is a standard graph algorithm problem (Warshall's algorithm)."
+  }
+ ],
+ "Triad census": [
+  {
+   "first_why": "Triad census (Davis-Leinhardt, Batagelj-Mrvar algorithm) is a graph property computation, but the name is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Network statistic, not a named algorithm"
+  }
+ ],
+ "Triadic census": [
+  {
+   "first_why": "Triad census (Batagelj-Mrvar) is a graph property computation; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Network statistic; the algorithm is Batagelj-Mrvar's."
+  }
+ ],
+ "Triangle counting": [
+  {
+   "first_why": "Triangle counting is a graph property computation, but it is a problem, not a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem or property name, not a named algorithm."
+  }
+ ],
+ "Tutte polynomial": [
+  {
+   "first_why": "Tutte polynomial is a graph invariant; computing it is not a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Graph invariant polynomial, not a named algorithm"
+  }
+ ],
+ "Viterbi algorithm": [
+  {
+   "first_why": "Viterbi finds best path in a trellis graph, but is usually an HMM algorithm.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "HMM dynamic-programming decoder, not a graph-input algorithm."
+  }
+ ],
+ "Voronoi cells": [
+  {
+   "first_why": "Graph Voronoi cells are computed from a graph, but this is a NetworkX function name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "NetworkX function or geometric concept, not a named algorithm"
+  }
+ ],
+ "Warnsdorff's rule": [
+  {
+   "first_why": "Heuristic for knight's tour, a Hamiltonian path on the knight graph; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named heuristic finding Hamiltonian knight's tour paths on knight graph."
+  }
+ ],
+ "Weisfeiler-Lehman subgraph hashes": [
+  {
+   "first_why": "A Weisfeiler-Lehman hashing function; graph hashing is borderline versus a graph property.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Weisfeiler-Leman algorithm",
+   "outcome": "left: alias of 'Weisfeiler-Leman algorithm', which is no tiered answer",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Hashing application of the Weisfeiler-Leman colour refinement algorithm."
+  }
+ ],
+ "find_threshold_graph (NetworkX)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "graph edit distance": [
+  {
+   "first_why": "Graph edit distance is a measure/problem with several algorithms.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Distance measure or problem, not a named algorithm."
+  }
+ ],
+ "immediate dominators": [
+  {
+   "first_why": "Dominator computation is a graph algorithm, but this is a function name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Library function or concept name; Lengauer-Tarjan is the algorithm."
+  }
+ ],
+ "k-core": [
+  {
+   "first_why": "k-core decomposition is a real graph algorithm (Batagelj-Zaversnik), but the name is a function label.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Subgraph concept or function label, not a named algorithm"
+  }
+ ],
+ "k-edge-connected components": [
+  {
+   "first_why": "Computing k-edge-connected components is real but a function name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem or library function label, no named algorithm"
+  }
+ ],
+ "k-shell decomposition": [
+  {
+   "first_why": "k-shell decomposition is related to k-core; the name is borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Function label for a k-core concept, not a named algorithm"
+  }
+ ],
+ "k-truss": [
+  {
+   "first_why": "k-truss is a real subgraph concept with algorithms, but the name is a function label.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Subgraph concept or problem; no author-named algorithm under this name."
+  }
+ ],
+ "k-vertex-connected components": [
+  {
+   "first_why": "Computing k-vertex-connected components is real but a function name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Problem or library function label, no named algorithm"
+  }
+ ],
+ "lexicographical topological sort": [
+  {
+   "first_why": "A variant of topological sort, but this is a function name rather than a standard name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "topological sort (Kahn's algorithm)",
+   "outcome": "left: alias of \"topological sort (Kahn's algorithm)\", which is no tiered answer",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Priority-queue Kahn variant giving the lexicographically smallest order."
+  }
+ ],
+ "shortest simple paths": [
+  {
+   "first_why": "Likely Yen's algorithm for k shortest paths; name is a function, not the algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Library function name; Yen's algorithm is the answer."
+  }
+ ],
+ "simple_cycles": [
+  {
+   "first_why": "A function name; the underlying method is Johnson's circuit-finding algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "NetworkX function identifier; the algorithm is Johnson's elementary circuits."
+  }
+ ],
+ "tree_all_pairs_lowest_common_ancestor": [
+  {
+   "first_why": "A function name; the underlying method is Tarjan's offline LCA algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 2/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Transitive closure (A problem/graph property, not a named algorithm; the actual algorithms are Warshall's, etc. Generic description.); Nearest neighbour algorithm (Heuristic for TSP, listed in Wikipedia's graph algorithms category, but the scope excludes TSP problems; it's also a generic name shared with nearest neighbour search. Borderline, but rejected.); Matula–Beck smallest-last coloring (Graph colouring heuristic; scope excludes graph colouring without a named algorithm per se, and the evidence is a networkx strategy symbol. Output is a colouring, not a property, path, tree, flow or matching.); Warnsdorff's rule (Warnsdorff's rule is a heuristic for the knight's tour (a path problem on a board); it is not a graph algorithm in the strict sense and the input is a board, not a graph. Listed in List of algorithms, but the article is Knight's tour. Out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "NetworkX function identifier, not an algorithm name."
+  }
+ ]
+}

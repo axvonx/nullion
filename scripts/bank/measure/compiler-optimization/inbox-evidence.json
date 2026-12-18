@@ -7,13 +7,6 @@
    "when": "2026-12-06"
   }
  ],
- "Constant folding and propagation": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Defunctionalization": [
   {
    "source": "https://en.wikipedia.org/wiki/Defunctionalization",
@@ -88,6 +81,13 @@
   {
    "source": "https://www.llvm.org/docs/Passes.html",
    "text": "memcpyopt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "constant folding": [
+  {
+   "source": "unknown",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

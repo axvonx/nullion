@@ -15,14 +15,6 @@
    "when": "2026-12-07"
   }
  ],
- "Alluvium": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Alluvium_%28peercasting%29",
-   "text": "Alluvium (peercasting)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "AnoNet": [
   {
    "source": "https://en.wikipedia.org/wiki/AnoNet",
@@ -144,14 +136,6 @@
    "when": "2026-12-06"
   }
  ],
- "Didiom": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Didiom",
-   "text": "Peer-to-peer audio place shifting service",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Direct Connect": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
@@ -176,14 +160,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/EXeem",
    "text": "Peer-to-peer file sharing client",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "File Service Protocol": [
-  {
-   "source": "https://en.wikipedia.org/wiki/File_Service_Protocol",
-   "text": "File Service Protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -304,14 +280,6 @@
    "when": "2026-12-07"
   }
  ],
- "JXTA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/JXTA",
-   "text": "Open-source peer-to-peer protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Kazaa Lite": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
@@ -381,14 +349,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_historical_Gnutella_clients",
    "text": "MP3 Rocket",
    "via": "authority-finds.py (file-sharing.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "MVGroup": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MVGroup",
-   "text": "BitTorrent tracker and file sharing community",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -505,14 +465,6 @@
    "when": "2026-12-06"
   }
  ],
- "Ono": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Ono_%28P2P%29",
-   "text": "Ono (P2P)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "OpenFT": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
@@ -549,14 +501,6 @@
    "when": "2026-12-07"
   }
  ],
- "PROPPER": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Proactive_network_provider_participation_for_P2P",
-   "text": "Proactive network provider participation for P2P",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Pando": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_file-sharing_applications",
@@ -569,14 +513,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Peer_Distributed_Transfer_Protocol",
    "text": "File transfer protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Peer Name Resolution Protocol": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Peer_Name_Resolution_Protocol",
-   "text": "Peer-to-peer network protocol",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -756,14 +692,6 @@
    "when": "2026-12-07"
   }
  ],
- "VeryCD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/VeryCD",
-   "text": "Chinese file sharing website",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "WebTorrent": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_P2P_protocols",
@@ -844,14 +772,6 @@
    "when": "2026-12-06"
   }
  ],
- "YouTorrent": [
-  {
-   "source": "https://en.wikipedia.org/wiki/YouTorrent",
-   "text": "YouTorrent",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Zapya": [
   {
    "source": "https://en.wikipedia.org/wiki/Zapya",
@@ -882,14 +802,6 @@
    "text": "iphex",
    "via": "authority-finds.py (file-sharing.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "libp2p": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_P2P_protocols",
-   "text": "Libp2p",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "libtorrent": [
@@ -925,14 +837,6 @@
    "under": "Wikipedia Category:File sharing networks (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "opentracker": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_BitTorrent_clients",
-   "text": "opentracker",
-   "via": "authority-finds.py (file-sharing.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

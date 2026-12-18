@@ -112,14 +112,6 @@
    "when": "2026-12-06"
   }
  ],
- "Iriver E-series": [
-  {
-   "source": "https://www.rockbox.org/wiki/TargetStatus",
-   "text": "IriverEseries",
-   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Jewel Pod": [
   {
    "source": "batch-00.txt line 222",
@@ -221,26 +213,10 @@
    "when": "2026-12-06"
   }
  ],
- "Play-Yan": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Play-Yan",
-   "text": "Game Boy Advance SP media player",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Playaway": [
   {
    "source": "https://en.wikipedia.org/wiki/Playaway",
    "text": "Portable media player for use in libraries",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Pocket Disc": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Pocket_Disc",
-   "text": "Pocket Disc",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -453,6 +429,14 @@
    "source": "https://en.wikipedia.org/wiki/IPod%2BHP",
    "text": "Line of HP-branded iPods",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "iRiver": [
+  {
+   "source": "https://www.rockbox.org/wiki/TargetStatus",
+   "text": "IriverEseries",
+   "via": "authority-finds.py (portable-media-player.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],

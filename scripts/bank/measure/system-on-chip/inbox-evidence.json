@@ -248,14 +248,6 @@
    "when": "2026-12-06"
   }
  ],
- "Alpha 21364": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Alpha_21364",
-   "text": "Microprocessor",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Altera Cyclone V": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -451,22 +443,6 @@
  "Atom SoC": [
   {
    "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Azure Sphere": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Azure_Sphere",
-   "text": "Linux-based microcontroller system",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "BCM21xxx": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "BCM21xxx",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -931,14 +907,6 @@
    "when": "2026-12-06"
   }
  ],
- "HiSilicon Hi1610 and Hi1612": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "Kirin Hi1610 and Hi1612",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "HiSilicon K3V2": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -1091,14 +1059,6 @@
    "when": "2026-12-07"
   }
  ],
- "Juice Box": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Samsung_systems_on_a_chip",
-   "text": "Juice Box",
-   "via": "authority-finds.py (system-on-chip.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Kirin 710": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -1215,14 +1175,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "LPC800",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Lahaina": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "Lahaina",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -4540,6 +4492,12 @@
    "text": "Snapdragon 6 Gen 4",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "SM6650 [ 134 ]",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
   }
  ],
  "Qualcomm Snapdragon 600E": [
@@ -4598,26 +4556,10 @@
    "when": "2026-12-06"
   }
  ],
- "Qualcomm Snapdragon 7s/7+ Gen 2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "Qualcomm Snapdragon 7s/7+ Gen 2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Qualcomm Snapdragon 8 Gen 2": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
    "text": "Qualcomm Snapdragon 8 Gen 2",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Qualcomm Snapdragon 808 and 810": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "Qualcomm Snapdragon 808 and 810",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -5288,14 +5230,6 @@
    "when": "2026-12-06"
   }
  ],
- "SM6650 [ 134 ]": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "SM6650 [ 134 ]",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "SM6850 [ 137 ]": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -5881,6 +5815,12 @@
    "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
+   "text": "Lahaina",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Snapdragon S1": [
@@ -6005,14 +5945,6 @@
    "source": "batch-02.txt line 1086",
    "text": "W5+ Gen 2",
    "under": "Wikipedia page: List of Qualcomm Snapdragon systems on chips (list entries)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Snapdragon W5/W5+ Gen 2": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "W5/W5+ Gen 2 [ 338 ] [ 339 ]",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -6439,14 +6371,6 @@
    "when": "2026-12-06"
   }
  ],
- "VIA WonderMedia WM8505/8650": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
-   "text": "VIA WonderMedia WM8505/8650",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "VIA WonderMedia WM87x0": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips",
@@ -6674,14 +6598,6 @@
    "text": "iMAPx912",
    "via": "unsure-recheck",
    "when": "2026-12-06"
-  }
- ],
- "iconX G310": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Samsung_systems_on_a_chip",
-   "text": "iconX G310",
-   "via": "authority-finds.py (system-on-chip.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

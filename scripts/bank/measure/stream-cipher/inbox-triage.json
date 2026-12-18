@@ -1,0 +1,26 @@
+{
+ "SAVILLE": [
+  {
+   "first_why": "NSA Type 1 algorithm; structure undisclosed, not confirmed as a stream cipher.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Classified Type 1 algorithm; Wikipedia files it under block ciphers, not stream."
+  }
+ ],
+ "self-shrinking generator": [
+  {
+   "first_why": "Self-shrinking generator is a keystream generator technique, not clearly a named cipher; scope excludes generators alone.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Keystream generator construction, classed as a PRNG; scope excludes bare generators."
+  }
+ ]
+}

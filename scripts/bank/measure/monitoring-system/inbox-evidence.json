@@ -303,14 +303,6 @@
    "when": "2026-12-06"
   }
  ],
- "CheckLink": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "CheckLink",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Checkly": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
@@ -390,14 +382,6 @@
    "when": "2026-12-06"
   }
  ],
- "Cymphonix Network Composer": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "Cymphonix Network Composer",
-   "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "DEC PolyCenter": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -430,14 +414,6 @@
    "when": "2026-12-06"
   }
  ],
- "Engineer's Toolkit": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "Engineer's Toolkit",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Entuity": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -459,14 +435,6 @@
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Exoprise",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Express Metrix": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "Express Metrix",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -660,14 +628,6 @@
    "when": "2026-12-07"
   }
  ],
- "HWiNFO": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Hwinfo",
-   "text": "System monitoring software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Hard Disk Sentinel": [
   {
    "source": "https://en.wikipedia.org/wiki/Hard_Disk_Sentinel",
@@ -795,14 +755,6 @@
    "when": "2026-12-06"
   }
  ],
- "IT Search": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "IT Search",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "IncidentHub": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
@@ -847,9 +799,7 @@
    "text": "InterMapper",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "InterMapper Flows": [
+  },
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "Intermapper Flows",
@@ -911,14 +861,6 @@
    "text": "Keynote",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "KubeStellar Console": [
-  {
-   "source": "https://github.com/Enapiuz/awesome-monitoring",
-   "text": "KubeStellar Console",
-   "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "LPAR2RRD": [
@@ -1037,14 +979,6 @@
    "when": "2026-12-07"
   }
  ],
- "Microsoft Network Monitor": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "Microsoft Network Monitor",
-   "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Microsoft System Center Advisor": [
   {
    "source": "https://wikipedia.com/wiki/Category:System_administration",
@@ -1111,14 +1045,6 @@
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "MotaData",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "N-able": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "N-able",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1305,14 +1231,6 @@
    "when": "2026-12-07"
   }
  ],
- "Network UPS Tools": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Network_UPS_Tools",
-   "text": "Power system monitoring software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Nightingale": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
@@ -1447,22 +1365,6 @@
    "text": "Oracle Enterprise Manager Ops Center",
    "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Orion IP SLA Monitor": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "Orion IP SLA Monitor",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Orion VoIP Monitor": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "Orion VOIP Monitor",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Osmius": [
@@ -1727,14 +1629,6 @@
    "when": "2026-12-06"
   }
  ],
- "Seitendiff Watcher": [
-  {
-   "source": "https://github.com/Enapiuz/awesome-monitoring",
-   "text": "Seitendiff Watcher",
-   "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Sematext Cloud": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
@@ -1795,9 +1689,7 @@
    "text": "SevOne",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "SevOne NetFlow": [
+  },
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "SevOne Netflow tool",
@@ -1865,6 +1757,18 @@
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "SolarWinds Orion",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
+   "text": "Orion IP SLA Monitor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
+   "text": "Orion VOIP Monitor",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1983,14 +1887,6 @@
    "when": "2026-12-06"
   }
  ],
- "TelAlert from CalAmp": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "TelAlert from CalAmp",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "The Dude": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -2047,14 +1943,6 @@
    "when": "2026-12-07"
   }
  ],
- "UCD-SNMP": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "UCD SNMP public domain tools",
-   "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Uchiwa": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
@@ -2095,14 +1983,6 @@
    "when": "2026-12-06"
   }
  ],
- "VSS Monitoring 5": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "VSS Monitoring 5",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Verax NMS": [
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
@@ -2139,22 +2019,6 @@
   {
    "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
    "text": "VoIP Monitor",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "WANGuard Flow": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "WANGuard Flow",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "WANGuard Sniff": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "WANGuard Sniff",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -2263,22 +2127,6 @@
    "when": "2026-12-06"
   }
  ],
- "arguspy": [
-  {
-   "source": "https://www.context-awesome.com/list/crazy-canux/awesome-monitoring",
-   "text": "arguspy",
-   "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "bmon": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bmon",
-   "text": "Bandwidth monitoring software",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "dpad": [
   {
    "source": "https://github.com/Enapiuz/awesome-monitoring",
@@ -2381,22 +2229,6 @@
    "text": "sFlow-RT",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "skipole-monitor 1": [
-  {
-   "source": "https://www.slac.stanford.edu/xorg/nmtf/nmtf-tools.html",
-   "text": "skipole-monitor 1",
-   "via": "authority-finds.py (monitoring-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "smartmontools": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Smartmontools",
-   "text": "Set of computer storage utility programs",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "trafd": [

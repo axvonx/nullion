@@ -228,3 +228,58 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Maximum bipartite matching (suggested: leak) — A problem, not a named algorithm.
 - pointer jumping (suggested: race) — Parallel technique on linked structures, not a named graph algorithm.
 - Soundarajan-Hopcroft resource allocation index | ra_index_soundarajan_hopcroft (suggested: heisenbug) — Link-prediction index, a similarity measure rather than a named graph algorithm.
+
+## 2026-12-18
+
+- Chordal graph recognition | Chordal is_chordal (suggested: heisenbug) — Problem or property test name; the named algorithms are Lex-BFS or maximum cardinality search.
+- Closeness centrality | Closeness (suggested: leak) — Centrality measure, not a named algorithm.
+- Minimum edge cover | Covering min_edge_cover (suggested: race) — Graph problem without its own named algorithm.
+- Current-flow closeness centrality | Current Flow Closeness (suggested: heisenbug) — Centrality measure, not a named algorithm.
+- Cycle basis | Cycles cycle_basis (suggested: race) — Algebraic graph concept, not an algorithm.
+- Dynamic connectivity (suggested: race) — Problem with several algorithms, not one named algorithm.
+- Harmonic centrality (suggested: leak) — Centrality measure, not a named algorithm.
+- Minimum bottleneck spanning tree (suggested: race) — Problem name; Camerini's algorithm is the named solution.
+- Second-order centrality (suggested: leak) — Centrality measure, not a named algorithm.
+- Triadic census | Triads triadic_census (suggested: heisenbug) — Network statistic; the algorithm is Batagelj-Mrvar's.
+- Viterbi algorithm (suggested: leak) — HMM dynamic-programming decoder, not a graph-input algorithm.
+- Adamic-Adar index (suggested: race) — Similarity index or measure, not an algorithm.
+- Dominance frontiers (suggested: race) — Compiler graph concept; algorithm is Cooper-Harvey-Kennedy or Cytron.
+- graph edit distance (suggested: leak) — Distance measure or problem, not a named algorithm.
+- immediate dominators (suggested: race) — Library function or concept name; Lengauer-Tarjan is the algorithm.
+- Lowest common ancestor (suggested: leak) — Problem with several algorithms, not a named algorithm.
+- Minimum cycle basis (suggested: race) — Problem name; Horton and de Pina are the algorithms.
+- shortest simple paths (suggested: race) — Library function name; Yen's algorithm is the answer.
+- AlternatingPaths (suggested: race) — Combinatorica function name, not a named algorithm.
+- Bipartite matching (suggested: npe) — Problem name, not a named algorithm.
+- Communicability Betweenness (suggested: race) — Centrality measure, not a named algorithm.
+- Current-flow betweenness centrality | Current Flow Betweenness (suggested: race) — Centrality measure, not a named algorithm.
+- Euler tour (suggested: race) — Euler tour is a graph object (Eulerian circuit), not an algorithm
+- Galil-Giancarlo (suggested: race) — String-matching algorithm, not a graph algorithm
+- Tutte polynomial | Graph Polynomials tutte_polynomial (suggested: heisenbug) — Graph invariant polynomial, not a named algorithm
+- k-edge-connected components | K-edge-components (suggested: race) — Problem or library function label, no named algorithm
+- k-vertex-connected components | K-node-components (suggested: race) — Problem or library function label, no named algorithm
+- Knight's tour (suggested: npe) — Chess or graph problem; solvers like Warnsdorff's rule are separate
+- Resource allocation index | Link Prediction resource_allocation_index (suggested: heisenbug) — Link-prediction similarity measure, not a named algorithm
+- MODIFIND (suggested: heisenbug) — Zabrodsky's selection algorithm on arrays, not graphs
+- Maximal independent set | Maximal independent set maximal_independent_set (suggested: leak) — Graph problem or object; algorithms like Luby's are separate
+- NumberOfSpanningTrees (suggested: race) — Combinatorica function name, not an algorithm name
+- Perfect graph recognition | Perfect Graph is_perfect_graph (suggested: race) — Recognition problem or function label, not a named algorithm
+- Prüfer sequence (suggested: race) — Tree encoding sequence, not a graph algorithm
+- Rich-club coefficient | Rich Club rich_club_coefficient (suggested: race) — Network metric, not a named algorithm
+- Shortest-path spanning tree (suggested: race) — Graph object or function, produced by Dijkstra
+- Burt's constraint | Structural holes constraint (suggested: heisenbug) — Network measure, not a named algorithm
+- Triad census | Triads (suggested: race) — Network statistic, not a named algorithm
+- Closeness vitality | Vitality closeness_vitality (suggested: heisenbug) — Centrality measure, not a named algorithm
+- Voronoi cells | Voronoi cells voronoi_cells (suggested: heisenbug) — NetworkX function or geometric concept, not a named algorithm
+- All-pairs lowest common ancestor (suggested: race) — Problem or function name, not a named algorithm
+- Blocking flow (suggested: race) — Flow concept or subroutine of Dinic's, not standalone
+- Incremental heuristic search (suggested: race) — Family of algorithms, not one named algorithm
+- k-core (suggested: race) — Subgraph concept or function label, not a named algorithm
+- k-shell decomposition | k_shell (suggested: leak) — Function label for a k-core concept, not a named algorithm
+- k-truss (suggested: race) — Subgraph concept or problem; no author-named algorithm under this name.
+- Maximal clique enumeration | maximal cliques (suggested: race) — Problem name; the named algorithm is Bron–Kerbosch.
+- simple_cycles (suggested: leak) — NetworkX function identifier; the algorithm is Johnson's elementary circuits.
+- tree_all_pairs_lowest_common_ancestor (suggested: heisenbug) — NetworkX function identifier, not an algorithm name.
+- Triangle counting | triangles (suggested: leak) — Problem or property name, not a named algorithm.
+- Context-free language reachability (suggested: heisenbug) — Algorithmic problem in program analysis, not a named algorithm.
+- MaMF (suggested: heisenbug) — DNA motif-finding search algorithm; input is not a graph.

@@ -63,43 +63,6 @@
    "when": "2026-12-06"
   }
  ],
- "ANIM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Image_file_format",
-   "text": "ANIM",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
-   "text": "ANIM",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 185",
-   "text": "ANIM",
-   "under": "Wikipedia Category:Computer file formats (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ART-EX": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.fujixerox.ART-EX",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "ART4": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.fujixerox.ART4",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "ARW": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
@@ -124,14 +87,6 @@
   {
    "source": "https://graphicsmagick.sourceforge.io/formats.html",
    "text": "AVCI",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "AVCS": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "avcs",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -219,27 +174,6 @@
   {
    "source": "batch-00.txt line 15",
    "text": "cin",
-   "under": "ImageMagick/ImageMagick/coders (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "CLIP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Image_file_format",
-   "text": "CLIP",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://imagemagick.org/formats/",
-   "text": "CLIP",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 17",
-   "text": "clip",
    "under": "ImageMagick/ImageMagick/coders (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
@@ -554,20 +488,6 @@
    "when": "2026-12-06"
   }
  ],
- "FLIC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Image_file_format",
-   "text": "FLIC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
-   "text": "FLIC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "FUIF": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
@@ -581,6 +501,14 @@
    "source": "https://en.wikipedia.org/wiki/FXG",
    "text": "FXG",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FlashPix": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.netfpx",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -616,15 +544,21 @@
    "when": "2026-12-07"
   }
  ],
- "HEIC sequence": [
+ "GIF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.sealedmedia.softseal.gif",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HEIC": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "heic-sequence",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "HEIF sequence": [
+  },
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "heif-sequence",
@@ -656,14 +590,6 @@
   {
    "source": "https://graphicsmagick.sourceforge.io/formats.html",
    "text": "HPGL",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "HTJ2K": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "hsj2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -765,6 +691,12 @@
    "text": "JFIF",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.sealedmedia.softseal.jpg",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "JPEG 2000": [
@@ -797,6 +729,18 @@
    "text": "jpx",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "hsj2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jphc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "JPEG Stereo": [
@@ -805,6 +749,20 @@
    "text": "JPEG Stereo",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "JPEG XR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/jxrA",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/jxrS",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "JPEG XS": [
@@ -817,6 +775,24 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
    "text": "JPEG XS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jxsc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jxsi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jxss",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -857,42 +833,10 @@
    "when": "2026-12-06"
   }
  ],
- "JPHC": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "jphc",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "JPM": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "jpm",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "JXSC": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "jxsc",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "JXSI": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "jxsi",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "JXSS": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "jxss",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1127,14 +1071,6 @@
    "when": "2026-12-06"
   }
  ],
- "NetFPX": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "application/vnd.netfpx",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "ODG": [
   {
    "source": "https://en.wikipedia.org/wiki/Image_file_format",
@@ -1278,6 +1214,14 @@
    "when": "2026-12-06"
   }
  ],
+ "PNG": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.sealed.png",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "PSB": [
   {
    "source": "https://imagemagick.org/formats/",
@@ -1367,33 +1311,6 @@
    "when": "2026-12-06"
   }
  ],
- "RLE": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
-   "text": "RLE",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://imagemagick.org/formats/",
-   "text": "RLE",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://graphicsmagick.sourceforge.io/formats.html",
-   "text": "RLE",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 110",
-   "text": "rle",
-   "under": "ImageMagick/ImageMagick/coders (file names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "RS-274X (Gerber)": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1418,35 +1335,11 @@
    "when": "2026-12-06"
   }
  ],
- "Sealed PNG": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "image/vnd.sealed.png",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Segmented Hyper Graphics": [
   {
    "source": "https://en.wikipedia.org/wiki/Segmented_Hyper_Graphics",
    "text": "Computer image file format",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Softseal GIF": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "image/vnd.sealedmedia.softseal.gif",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Softseal JPEG": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "image/vnd.sealedmedia.softseal.jpg",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -1683,54 +1576,6 @@
    "when": "2026-12-07"
   }
  ],
- "image/jxrA": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "image/jxrA",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "image/jxrS": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "image/jxrS",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "image/vnd.airzip.accelerator.azv": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "image/vnd.airzip.accelerator.azv",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "image/vnd.blockfact.facti": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "image/vnd.blockfact.facti",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "image/vnd.cns.inf2": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "image/vnd.cns.inf2",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "image/vnd.fastbidsheet": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "image/vnd.fastbidsheet",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "image/vnd.globalgraphics.pgb": [
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
@@ -1743,22 +1588,6 @@
   {
    "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
    "text": "image/vnd.imgformats.ssimf",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "jxrA": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "jxrA",
-   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "jxrS": [
-  {
-   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
-   "text": "jxrS",
    "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

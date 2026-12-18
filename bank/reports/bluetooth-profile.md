@@ -174,3 +174,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/bluetooth-profile.md: 1.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:51 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Networked Lighting Control Profile, Mesh Profile, IrMC Synchronization Profile.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/bluetooth-profile.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

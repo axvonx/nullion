@@ -68,6 +68,8 @@
  "DECtape": "DECtape tape file system Digital Equipment",
  "Novell Storage Services": "Novell Storage Services NSS file system",
  "Professional File System": "Professional File System PFS Amiga",
+ "ScoutFS": "ScoutFS Linux file system",
+ "Linear Tape File System": "Linear Tape File System LTFS tape storage",
  "ntfs3": "ntfs3 Linux NTFS driver",
  "AFFS": "AFFS Amiga Fast File System",
  "configfs": "configfs Linux kernel file system",
@@ -190,5 +192,10 @@
  "SpadFS": "SpadFS file system",
  "IBM SFS": "IBM SFS file system",
  "Microsoft Standalone Disk BASIC-86": "Microsoft Standalone Disk BASIC-86 disk file system",
+ "specfs": "specfs special device file system Unix",
+ "JXFS": "JXFS file system",
+ "QDOS": "QDOS Sinclair QL operating system file system",
+ "VaultFS": "VaultFS file system",
+ "CrossDOS": "CrossDOS file system DOS",
  "spufs": "spufs Cell SPU file system Linux"
 }

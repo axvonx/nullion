@@ -1,28 +1,4 @@
 {
- "1600SW": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cray",
-   "text": "1600SW",
-   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AN/FSQ-32": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AN/FSQ-32",
-   "text": "Command, control, and coordination system in California, United States",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "AN/FSQ-7": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
-   "text": "AN/FSQ-7",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ASCI Blue Mountain": [
   {
    "source": "https://en.wikipedia.org/wiki/ASCI_Blue_Mountain",
@@ -79,14 +55,6 @@
    "when": "2026-12-06"
   }
  ],
- "Colossus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
-   "text": "Colossus",
-   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Connection Machine": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
@@ -125,28 +93,6 @@
    "when": "2026-12-07"
   }
  ],
- "Cray CS6400": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cray",
-   "text": "Cray CS6400",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 62",
-   "text": "Cray CS6400",
-   "under": "Wikipedia Category:Supercomputers (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 371",
-   "text": "Cray CS6400",
-   "under": "Wikipedia Category:Supercomputing (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Cray EL90": [
   {
    "source": "https://en.wikipedia.org/wiki/Cray",
@@ -158,28 +104,6 @@
    "source": "batch-00.txt line 64",
    "text": "Cray EL90",
    "under": "Wikipedia Category:Supercomputers (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Cray S-MP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cray",
-   "text": "Cray S-MP",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 70",
-   "text": "Cray S-MP",
-   "under": "Wikipedia Category:Supercomputers (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 376",
-   "text": "Cray S-MP",
-   "under": "Wikipedia Category:Supercomputing (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -292,22 +216,6 @@
    "text": "Y-MP C916/16512,",
    "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "ENIAC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
-   "text": "ENIAC",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "ERA 1103": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cray",
-   "text": "ERA 1103",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Fujitsu VP2600/10": [
@@ -540,14 +448,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Cray",
    "text": "Origin 2000",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "SGI Challenge": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Cray",
-   "text": "Challenge",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

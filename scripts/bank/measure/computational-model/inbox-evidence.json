@@ -65,14 +65,6 @@
    "when": "2026-12-06"
   }
  ],
- "Amorphous computing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Amorphous_computing",
-   "text": "Amorphous computing",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Aperiodic finite-state automaton": [
   {
    "source": "https://en.wikipedia.org/wiki/Aperiodic_finite-state_automaton",
@@ -238,14 +230,6 @@
    "when": "2026-12-07"
   }
  ],
- "DNA computing": [
-  {
-   "source": "https://en.wikipedia.org/wiki/DNA_computing",
-   "text": "Computing using molecular biology hardware",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Deterministic Büchi automaton": [
   {
    "source": "https://en.wikipedia.org/wiki/Automata_theory",
@@ -331,28 +315,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Model_of_computation",
    "text": "External memory model",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Factor oracle": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Automata_(computation)",
-   "text": "Factor oracle",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 167",
-   "text": "Factor oracle",
-   "under": "Wikipedia Category:Models of computation (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 603",
-   "text": "Factor oracle",
-   "under": "Wikipedia Category:Automata (computation) (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -471,14 +433,6 @@
    "when": "2026-12-07"
   }
  ],
- "Gödel machine": [
-  {
-   "source": "https://en.wikipedia.org/wiki/G%C3%B6del_machine",
-   "text": "Hypothetical self-improving program",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "HBJ model": [
   {
    "source": "https://en.wikipedia.org/wiki/HBJ_model",
@@ -507,14 +461,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Input/output_automaton",
    "text": "Term in distributed computing",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Interactive computation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Interactive_computation",
-   "text": "Interactive computation",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -554,22 +500,6 @@
    "under": "Wikipedia Category:Process calculi (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Learning automaton": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Learning_automaton",
-   "text": "Machine learning algorithm",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Levenshtein automaton": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Levenshtein_automaton",
-   "text": "Mathematical model for string comparison",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Life-like cellular automaton": [
@@ -639,14 +569,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Nobili_cellular_automata",
    "text": "Type of cellular automaton",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Non-local quantum computation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-local_quantum_computation",
-   "text": "Method of quantum computing via entanglement",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -743,14 +665,6 @@
    "when": "2026-12-06"
   }
  ],
- "Polynomial-time Turing machine": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Automata_theory",
-   "text": "PTIME Turing Machine",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Population protocol": [
   {
    "source": "https://en.wikipedia.org/wiki/Population_protocol",
@@ -773,14 +687,6 @@
    "text": "Post machines",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Primitive recursive functional": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Primitive_recursive_functional",
-   "text": "Primitive recursive functional",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Prioritized Petri net": [
@@ -964,14 +870,6 @@
    "when": "2026-12-07"
   }
  ],
- "Top-down parsing language": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Top-down_parsing_language",
-   "text": "Top-down parsing language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Topological quantum computer": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Models_of_computation",
@@ -1007,14 +905,6 @@
    "source": "https://en.wikipedia.org/wiki/Automata_theory",
    "text": "Tree-adjoining",
    "via": "authority-finds.py (computational-model.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Tuple relational calculus": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Tuple_relational_calculus",
-   "text": "Relational model",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],

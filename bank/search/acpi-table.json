@@ -9,6 +9,7 @@
  "BDAT": "ACPI BDAT BIOS Data table",
  "DBGP": "ACPI DBGP Debug Port table",
  "PRMT": "ACPI PRMT Platform Runtime Mechanism table",
+ "S3PT": "ACPI S3 Performance Table",
  "CCEL": "ACPI CCEL Confidential Computing Event Log table",
  "DRTM": "ACPI DRTM Dynamic Root of Trust for Measurement table",
  "MCHI": "ACPI MCHI Management Controller Host Interface table",
@@ -78,5 +79,6 @@
  "Platform Memory Topology Table": "ACPI Platform Memory Topology Table PMTT",
  "CC Event Log Table": "ACPI CC Event Log Table CCEL",
  "SVKL": "ACPI SVKL Storage Volume Key Location Table",
+ "Storage Volume Key Location Table": "ACPI Storage Volume Key Location Table SVKL",
  "WPBT": "ACPI WPBT Windows Platform Binary Table"
 }

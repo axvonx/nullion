@@ -35,3 +35,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - BitPay (suggested: race) — BitPay is a Bitcoin processor; cryptocurrency payments are excluded by scope.
 - Sarafu-Credit (suggested: heisenbug) — Community currency, not a payment system.
+
+## 2026-12-18
+
+- Clearstream (suggested: race) — Securities depository and bank, not a payment scheme as such
+- Ripple (suggested: leak) — Ripple today means the XRP network; crypto is out of scope
+- Mozilla WebPayment API (suggested: race) — A browser API, not a payment system itself.
+- Wave Financial (suggested: race) — Primarily accounting software, which the scope excludes

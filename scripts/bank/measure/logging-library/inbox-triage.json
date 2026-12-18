@@ -1,0 +1,185 @@
+{
+ "Exceptionless": [
+  {
+   "first_why": "Exceptionless is an error/event tracking service with client libraries; closer to error tracker.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Error and event tracking service; error trackers are out"
+  }
+ ],
+ "Logrusly": [
+  {
+   "first_why": "Logrusly is a logrus hook sending logs to Loggly; an add-on.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Logrus hook shipping logs to the Loggly service; a transport add-on"
+  }
+ ],
+ "PSR-3": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "PSR-3 is an interface specification, not a published library."
+  }
+ ],
+ "Perf4J": [
+  {
+   "first_why": "Perf4J is a Java performance timing/logging toolkit, not strictly a logging library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Java performance-logging library, listed among Java logging frameworks"
+  }
+ ],
+ "Pulse": [
+  {
+   "first_why": "Pulse is a Swift network logger and inspector; partly a viewer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "kean/Pulse is a published Swift logging framework with a log store"
+  }
+ ],
+ "Symfony MonologBundle": [
+  {
+   "first_why": "MonologBundle integrates Monolog into Symfony; a bridge, not Monolog itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Symfony integration bundle for Monolog, not a logging library itself"
+  }
+ ],
+ "debug": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Generic word 'debug', a log level or topic, not a library."
+  }
+ ],
+ "p6spy": [
+  {
+   "first_why": "p6spy is a JDBC SQL logging proxy; narrow, not general diagnostic logging.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "JDBC proxy that intercepts SQL; a tracer, not a diagnostic logging library"
+  }
+ ],
+ "slog-datadog": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "slog-datadog is a handler sending logs to Datadog, a sink adapter."
+  }
+ ],
+ "slog-logrus": [
+  {
+   "first_why": "slog-logrus bridges slog and logrus; a named bridge but small adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.)",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Published slog-to-logrus bridge library; bridges are in scope"
+  }
+ ],
+ "slog-loki": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "slog-loki is a handler sending logs to Loki, a sink adapter."
+  }
+ ],
+ "slog-multi": [
+  {
+   "first_why": "slog-multi offers slog handler pipelines and fanout; a handler toolkit.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.)",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Published Go slog handler library for fanout and pipelines"
+  }
+ ],
+ "slog-sentry": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "slog-sentry is a handler sending logs to Sentry, a sink adapter."
+  }
+ ],
+ "slog-slack": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "slog-slack is a handler sending logs to Slack, a sink adapter."
+  }
+ ],
+ "slog-zap": [
+  {
+   "first_why": "slog-zap bridges slog to zap; a named bridge but small adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.)",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Published slog-to-zap bridge library; bridges are in scope"
+  }
+ ],
+ "slog-zerolog": [
+  {
+   "first_why": "slog-zerolog bridges slog to zerolog; a named bridge but small adapter.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.)",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Published slog-to-zerolog bridge library; bridges are in scope"
+  }
+ ],
+ "tint": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 2/7; flagged (stayed in the Inbox): slog-zerolog (A slog handler that sends records to zerolog, a binding between two existing libraries and not a separate logging library.); slog-logrus (A slog-to-logrus adapter or bridge, a plain binding between two libraries rather than a named logging library of its own.); slog-multi (A slog handler-composition helper (fanout, routing), not a logging library in its own right; it is a utility around slog.); slog-zap (A slog handler that sends records to zap, a binding between two existing libraries and not a separate logging library.); Pulse (kean/Pulse is a Swift network/log inspection and viewing tool, not a leveled logging library; the alias is a URL, and the evidence is a topic page rather than a logging library list.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "tint is a Go slog handler library for colored log output."
+  }
+ ]
+}

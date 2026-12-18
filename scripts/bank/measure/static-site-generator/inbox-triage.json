@@ -1,0 +1,23 @@
+{
+ "Apache Doxia": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Umi (Listed in jamstack.org generators, but UmiJS is a React application framework (routing/build), not a static site generator per se; the source line only shows it is a listed framework. Judged as an app framework/bundler-style tool, out of scope. If kept, tier would be deep (race or heisenbug), not 'leak'.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:54 UTC",
+   "why": "Apache Doxia is a markup framework generating HTML sites (used by Maven Site); fits scope."
+  }
+ ],
+ "Umi": [
+  {
+   "first_why": "Listed in jamstack generators, but Umi is a React app framework; static-site status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed in jamstack.org generators, but UmiJS is a React application framework (routing/build), not a static site generator per se; the source line only shows it is a listed framework. Judged as an app framework/bundler-style tool, out of scope. If kept, tier would be deep (race or heisenbug), not 'leak'.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Umi (Listed in jamstack.org generators, but UmiJS is a React application framework (routing/build), not a static site generator per se; the source line only shows it is a listed framework. Judged as an app framework/bundler-style tool, out of scope. If kept, tier would be deep (race or heisenbug), not 'leak'.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:54 UTC",
+   "why": "UmiJS React framework; exportStatic prerenders static HTML; jamstack.org lists it as generator"
+  }
+ ]
+}

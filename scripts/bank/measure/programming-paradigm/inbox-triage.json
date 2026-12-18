@@ -1,0 +1,97 @@
+{
+ "EUP": [
+  {
+   "first_why": "EUP likely Enterprise Unified Process or end-user programming; ambiguous, not clearly a paradigm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Ambiguous acronym; end-user programming is a field, not a style"
+  }
+ ],
+ "Grammar-oriented programming": [
+  {
+   "first_why": "Grammar-oriented programming is a named paradigm, but it's a niche variant of language-oriented programming.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Named paradigm in literature, variant style of language-oriented programming"
+  }
+ ],
+ "Natural language programming": [
+  {
+   "first_why": "Natural language programming is a recognised idea, but its status as a paradigm is questionable.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Named programming style listed among paradigms in literature"
+  }
+ ],
+ "Origami programming": [
+  {
+   "first_why": "FOSD origami is a feature-oriented software development technique; paradigm status unclear, listed in the paradigm category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Origami programming (Gibbons fold/unfold style) is named; FOSD origami categorised paradigm"
+  }
+ ],
+ "Petri net": [
+  {
+   "first_why": "Petri-net-based is an example paradigm, but bare 'Petri net' is a model, not clearly a programming style.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Petri-net-based",
+   "outcome": "left: alias of 'Petri-net-based', which is no tiered answer",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Petri net model of computation; scope example is Petri-net-based"
+  }
+ ],
+ "Quantum computing": [
+  {
+   "first_why": "Quantum programming is in scope; 'Quantum computing' is the hardware/field, not the paradigm name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "quantum",
+   "outcome": "left: alias of 'quantum', which is no tiered answer",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Listed on paradigm page; players mean quantum programming"
+  }
+ ],
+ "ROOP": [
+  {
+   "first_why": "ROOP is a rule-based object-oriented language; the name is not clearly a paradigm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "ROOP is a language name, not a paradigm"
+  }
+ ],
+ "Shared memory": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Shared memory is a concurrency mechanism/model of communication, not a programming paradigm."
+  }
+ ]
+}

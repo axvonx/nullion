@@ -91,3 +91,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Normalized cuts -> spectral clustering.
 - Rejected to design/inbox-rejected/clustering-algorithm.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:23 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 2/3; flagged (stayed in the Inbox): Dendrite method (No source line and no article; I can't confirm it exists as a named clustering algorithm, so it is rejected as unverified.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Expectation–maximization algorithm, Information bottleneck method.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/clustering-algorithm.md: 4.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

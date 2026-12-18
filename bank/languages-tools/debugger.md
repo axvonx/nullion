@@ -20,7 +20,7 @@ id: debugger · domain: languages-tools · status: approved
 - x64dbg (auto)
 - sdb (auto)
 - DEBUG | DEBUG.EXE (auto)
-- CodeView (auto)
+- CodeView | Microsoft CodeView (auto)
 - ADB (auto)
 - crash (auto)
 
@@ -40,13 +40,14 @@ id: debugger · domain: languages-tools · status: approved
 - gdbgui (auto)
 - Lauterbach TRACE32 | TRACE32 (auto)
 - DDT | Dynamic Debugging Technique (auto)
-- Debugging Tools for Windows (auto)
-- Dr. Watson (auto)
+- Debugging Tools for Windows | Windows Debugging Tools (auto)
+- Dr. Watson | drwtsn32 (auto)
+- Java Platform Debugger Architecture | JPDA (auto)
 
 ## Race condition
 - KDbg (auto)
 - drgn (auto)
-- TotalView (auto)
+- TotalView | Etnus TotalView (auto)
 - Opera Dragonfly (auto)
 - EDB | edb-debugger (auto)
 - VOGL (auto)
@@ -56,6 +57,7 @@ id: debugger · domain: languages-tools · status: approved
 - radare2 (auto)
 - Mono Debugger | Mono (auto)
 - Time Travel Debugging (TTD) | time travel debugger (auto)
+- Simics (auto)
 
 ## Heisenbug
 - ugdb (auto)
@@ -103,22 +105,18 @@ id: debugger · domain: languages-tools · status: approved
 - Ozone (auto)
 - GDBtk (auto)
 - dbx | Dbx (debugger) (auto)
-- Venkman (auto)
+- Venkman | Mozilla JavaScript Debugger (auto)
 - Omniscient Debugger (auto)
 - ODT | On-line Debugging Tool (auto)
 - CA/EZTEST | EZTEST (auto)
+- IKARUS (auto)
+- OLIVER (auto)
 
 ## Bit Flip
 - acid
   note: Acid, Phil Winterbottom's debugger for Plan 9 from Bell Labs, is itself a programming language: users debug by writing programs in the Acid language, and the stack traces and breakpoints are library functions written in Acid.
 
 ## Inbox
-- Simics (suggested: race)
-- IKARUS (suggested: heisenbug)
-- ARM Development Studio 5 (suggested: leak)
-- Java Platform Debugger Architecture (suggested: leak)
-- Nexus (suggested: heisenbug)
-- OLIVER (suggested: heisenbug)
 - Bochs (suggested: race)
 - Cheat Engine (suggested: race)
 - Script Debugger (suggested: race)

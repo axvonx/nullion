@@ -15,14 +15,6 @@
    "when": "2026-12-07"
   }
  ],
- "Backtracking parser": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
-   "text": "backtracking",
-   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Bounded-context parser": [
   {
    "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
@@ -63,24 +55,34 @@
    "when": "2026-12-06"
   }
  ],
- "Generalized LR parsing": [
+ "GLR parser": [
   {
    "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
    "text": "Generalised LR parsing algorithms",
    "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Graph-structured stack": [
+  },
   {
-   "source": "https://en.wikipedia.org/wiki/Top-down_parsing",
-   "text": "Graph-structured stack",
+   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
+   "text": "SDF /SGLR",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
+   "text": "Scannerless GLR",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   },
   {
    "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
-   "text": "graph-structured stack",
+   "text": "Scannerless generalized-LR parsing",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "text": "Masaru Tomita",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -173,44 +175,12 @@
    "when": "2026-12-06"
   }
  ],
- "SGLR": [
-  {
-   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
-   "text": "SDF /SGLR",
-   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "SLL": [
   {
    "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
    "text": "sLL",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Scannerless Boolean Parser": [
-  {
-   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
-   "text": "Scannerless Boolean Parser",
-   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Scannerless GLR": [
-  {
-   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
-   "text": "Scannerless GLR",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Scannerless generalized LR parsing": [
-  {
-   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
-   "text": "Scannerless generalized-LR parsing",
-   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Scannerless parsing": [
@@ -239,22 +209,6 @@
    "text": "Precedence Simple",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Tomita parser": [
-  {
-   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
-   "text": "Masaru Tomita",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "YAEP": [
-  {
-   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
-   "text": "yaep",
-   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

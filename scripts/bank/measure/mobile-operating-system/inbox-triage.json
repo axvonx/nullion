@@ -1,0 +1,62 @@
+{
+ "BREW": [
+  {
+   "first_why": "BREW is Qualcomm's app platform/runtime for feature phones; the scope excludes app platforms, so owner should rule.",
+   "found_n": 5,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Brew MP was a full feature-phone OS; Wikipedia lists it as a mobile OS"
+  }
+ ],
+ "Chai OS": [
+  {
+   "first_why": "Chai is a Java/embedded runtime (HP ChaiVM), not clearly a mobile OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "HP Chai was an embedded Java VM; the Debian listing may mean something else"
+  }
+ ],
+ "LiMo": [
+  {
+   "first_why": "LiMo was a Linux mobile foundation/platform, not clearly a single OS; owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "LiMo Platform: Linux-based mobile phone OS from the LiMo Foundation, later merged into Tizen"
+  }
+ ],
+ "Zaurus OS": [
+  {
+   "first_why": "Zaurus is a PDA hardware line; its OS was Linux-based (Embedix, OpenZaurus), not named Zaurus OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 2/2",
+   "verdict": "reject",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Zaurus is Sharp's PDA hardware line; its OSes were Embedix, Qtopia, OpenZaurus"
+  }
+ ],
+ "penguinphone": [
+  {
+   "first_why": "penguinphone is unclear; it may be a device or project rather than an OS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 2/2",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:43 UTC",
+   "why": "Unknown Debian-wiki project; cannot tell if it is an OS or a device"
+  }
+ ]
+}

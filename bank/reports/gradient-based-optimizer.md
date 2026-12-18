@@ -146,3 +146,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/gradient-based-optimizer.md: 2.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:29 UTC (Sonnet; its 5 unsure to Opus, which answered 5; precision check 1/3; flagged (stayed in the Inbox): Random coordinate descent (Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope.); Noisy SGD (No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Kron.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/gradient-based-optimizer.md: 2.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

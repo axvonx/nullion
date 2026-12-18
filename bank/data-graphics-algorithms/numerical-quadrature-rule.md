@@ -5,6 +5,7 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 ## Off-by-one
 - trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid | Composite trapezoidal rule (auto)
 - Rectangle rule | left Riemann sum | right Riemann sum (auto)
+- Riemann sum (auto)
 
 ## Works on my machine
 - tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration
@@ -27,6 +28,8 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - Gregory's formula (auto)
 - Lebedev quadrature | Lebedev (auto)
 - Patterson quadrature (auto)
+- Bayesian quadrature (auto)
+- Sparse grids (auto)
 
 ## Heisenbug
 - sinh–sinh quadrature | sinh-sinh quadrature (auto)
@@ -86,17 +89,13 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - exp–sinh quadrature | exp-sinh quadrature (auto)
 - Chebyshev–Radau quadrature (auto)
 - Woolhouse's Formulas (auto)
+- Recursive Monotone Stable Quadrature (auto)
 
 ## Bit Flip
 - Bode's rule
   note: 'Bode's rule' is a misnomer for Boole's rule, spread by a typographical error in Abramowitz and Stegun's Handbook of Mathematical Functions (p. 886), as MathWorld notes.
 
 ## Inbox
-- Adaptive quadrature (suggested: npe)
-- Bayesian quadrature (suggested: race)
 - Gauss-Jacobi mechanical quadrature (suggested: heisenbug)
-- Riemann sum (suggested: off-by-one)
-- Sparse grids (suggested: race)
-- Recursive Monotone Stable Quadrature (suggested: heisenbug)
 - Chebyshev–Gauss (suggested: race)
 - T-Integration (suggested: heisenbug)

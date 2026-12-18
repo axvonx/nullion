@@ -128,14 +128,6 @@
    "when": "2026-12-06"
   }
  ],
- "BenMAP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/BenMAP",
-   "text": "BenMAP",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Bing Geocode Dataflow API": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
@@ -398,22 +390,6 @@
    "when": "2026-12-07"
   }
  ],
- "GIS Live DVD": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GIS_Live_DVD",
-   "text": "Thematic live DVD for Geographic Information System",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "GMS": [
-  {
-   "source": "https://en.wikipedia.org/wiki/GMS_%28software%29",
-   "text": "GMS (software)",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "GPlates": [
   {
    "source": "https://en.wikipedia.org/wiki/GPlates",
@@ -669,14 +645,6 @@
    "when": "2026-12-07"
   }
  ],
- "Landmap": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Landmap",
-   "text": "Former spatial data download service",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Leica Photogrammetry Suite": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
@@ -777,14 +745,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Microsoft_Research_Maps",
    "text": "Online repository of US aerial imagery",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "MoPilot": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MoPilot",
-   "text": "MoPilot",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1028,14 +988,6 @@
    "text": "RegioGraph",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Relate": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_web_map_services",
-   "text": "relate",
-   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Roadtrippers": [

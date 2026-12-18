@@ -1,0 +1,245 @@
+{
+ "AC 2333": [
+  {
+   "of": "AC 2333",
+   "outcome": "left: alias of 'AC 2333', which is no tiered answer",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Same site as line 12 (ac.2333.moe); name is itself"
+  }
+ ],
+ "American Computer Science League": [
+  {
+   "first_why": "ACSL is a real international contest, but it's mainly US-based; scope ambiguity",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "US national contest like USACO; national contests are out of scope"
+  }
+ ],
+ "CMS (Contest Management System)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "Cobalt": [
+  {
+   "first_why": "Cobalt on SourceForge is a judging system, but name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "SourceForge contest judging system cited in a judge survey"
+  }
+ ],
+ "CrowdANALYTIX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Data science competition platform, scored by ranking"
+  }
+ ],
+ "DrivenData": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Hosts data science competitions like Kaggle, scored automatically"
+  }
+ ],
+ "Edufyme": [
+  {
+   "first_why": "Listed on Haskell wiki online judge page; obscure, unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Listed as an online judge on the Haskell wiki"
+  }
+ ],
+ "Game Off": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "GitHub's annual month-long game jam; Wikipedia programming contests category lists it"
+  }
+ ],
+ "GeeksforGeeks": [
+  {
+   "first_why": "Practice site with some contests; not primarily a judge, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Practice site with auto-judged problems and contests"
+  }
+ ],
+ "IPSC (Internet Problem Solving Contest)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "Ideone": [
+  {
+   "first_why": "Online compiler/debugging tool, not clearly a judge or contest",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Online compiler and paste tool, not a judge or contest"
+  }
+ ],
+ "NOJ": [
+  {
+   "first_why": "NOJ is an online judge by Nanjing-area site; ambiguous identity",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "NJUPT online judge at noj.io, cited in a judge survey"
+  }
+ ],
+ "POJ (Peking University Online Judge)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "Python Challenge": [
+  {
+   "first_why": "Python Challenge is a puzzle site, not auto-scored contest; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Programming puzzle site with checked answers, like Project Euler"
+  }
+ ],
+ "SPOJ (Polish)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "Sphere Engine": [
+  {
+   "first_why": "Hosted code execution/judging API platform; judging system but not a contest site",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Hosted judging system behind SPOJ; judging systems are in scope"
+  }
+ ],
+ "TestMyCode": [
+  {
+   "first_why": "Automated assessment system for programming courses, not a contest judge",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Course assessment tool for MOOCs, not a contest or judge"
+  }
+ ],
+ "The Code Room": [
+  {
+   "first_why": "Microsoft-era programming competition show; listed in Wikipedia category, scoring unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "TV show judged by a panel, not automatic scoring"
+  }
+ ],
+ "TunedIT": [
+  {
+   "first_why": "TunedIT was a data mining challenge platform; URL form, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Auto-scored data mining challenge platform, like Kaggle"
+  }
+ ],
+ "ZOJ (Zhejiang University Online Judge)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:49 UTC",
+   "why": ""
+  }
+ ],
+ "https://ac.2333.moe/": [
+  {
+   "of": "AC 2333",
+   "outcome": "left: alias of 'AC 2333', which is no tiered answer",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "URL of the AC 2333 online judge"
+  }
+ ],
+ "https://www.teddyonlinejudge.net/": [
+  {
+   "of": "Teddy Online Judge",
+   "outcome": "aliased to Teddy Online Judge",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "URL of Teddy Online Judge"
+  }
+ ],
+ "moodle-local_onlinejudge": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 0/1; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Edufyme (Listed on the Haskell wiki Online judge page, but I cannot confirm that it is a judge or contest of worldwide scope; treat as unverified.); Cobalt (The source is a SourceForge project URL, and I cannot verify it as a contest judge; the bare name 'Cobalt' is ambiguous with the Wikipedia element or language article, so it is not a clear judge name.); Game Off (Listed in Wikipedia's Programming contests category, but it is GitHub's game jam, a hackathon-style event judged by panel/community, not automatically scored; out of scope.); TunedIT (TunedIT was a machine-learning research platform with data-mining challenges (it hosted e.g. Knowledge Discovery challenges), not a programming contest or online judge for solving programming problems. The evidence line is only a URL citation in an arXiv paper, which shows it exists but not that it belongs. Not a clear fit for the scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:49 UTC",
+   "why": "Moodle online judge plugin; open-source judging system"
+  }
+ ]
+}

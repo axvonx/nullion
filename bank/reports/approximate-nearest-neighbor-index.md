@@ -194,3 +194,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): IVFADC+R -> IVF-PQ.
 - Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 2.
 - Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:23 UTC (Sonnet; its 8 unsure to Opus, which answered 8; precision check 2/3; flagged (stayed in the Inbox): RAFT (No source line; the only Wikipedia match is a chemistry namesake. RAFT is a consensus protocol (Raft), and I don't know of an ANN index by that name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): VQLite, Knowhere.
+- Folded into an existing answer as an alias (1): IVFPQR -> IVF-PQ.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 7.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

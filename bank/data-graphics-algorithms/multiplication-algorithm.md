@@ -47,7 +47,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Mastrovito multiplier | Mastrovito (auto)
 - Massey–Omura multiplier (auto)
 - Wallace tree | Wallace multiplier (auto)
-- Toom–Cook multiplication | Toom-Cook multiplication | Toom-Cook | Toom-3 (auto)
+- Toom–Cook multiplication | Toom-Cook multiplication | Toom-Cook | Toom-3 | Mixed-level Toom–Cook (auto)
 - Barrett reduction | Barrett (auto)
 - FFT-based multiplication | FFT multiplication (auto)
 - Dadda multiplier | Dadda (auto)
@@ -89,5 +89,3 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 
 ## Inbox
 - Harvey–Hoeven algorithm (suggested: heisenbug)
-- Mixed-level Toom–Cook (suggested: heisenbug)
-- Number-theoretic transform (suggested: leak)

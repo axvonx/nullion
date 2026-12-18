@@ -312,6 +312,12 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 
 ## 2. Smaller decisions
 
+- **Three aliases for confirmed lines (2026-12-17 Inbox drain):** a judge said each Inbox line is another name of a
+  confirmed answer, and scripts never edit a confirmed line, so they wait for you in
+  `design/aliases/inbox-triage-proposals.md`: bounded stack → stack, Dyadic tree → binary tree, FOR TRANSIT → Fortran.
+  Claude's read: the first two are fine; FOR TRANSIT was IBM 650's own Fortran translator (from memory), a separate
+  answer rather than another name. Add the ones you agree with by hand.
+
 - **Five short forms for confirmed lines (2026-12-09):** the short-forms pass (`scripts/bank/short-forms.py`) added
   714 one-word aliases to (auto) lines; it never edits a confirmed line, so these five wait for you. Sonnet said yes
   to each: SE/30 → Macintosh SE/30, Genaille → Genaille–Lucas rulers, tanh–sinh → tanh–sinh quadrature, WELL → The

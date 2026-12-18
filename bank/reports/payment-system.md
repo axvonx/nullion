@@ -709,3 +709,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/payment-system.md: 2.
 - Left for you in the Inbox: 78 (75 unsure, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:45 UTC (Sonnet; its 51 unsure to Opus, which answered 51; precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (68): Barclaycard, Archipel, Fortis, Cashnet, CRED, Gyft, Apple Card, Barik card, BusPlus, CIPURSE, China T-Union, Clipper, DESUCA, E-Toll, E-ZPass, EZ TAG, EasyCard, Escrow.com, FASTag, FasTrak, Gravity Payments, HGS, Hi-pass, Hypur, I-PASS, IC e-card, International Payments Framework, Istanbulkart, Jak Lingko, Kitaca, Leaf, LuLuCa, MOBIB, Macau Pass, Mejiron Nimoca, Moniepoint Inc., MyRapid Card, National Parking Platform, Nationwide Mutual Usage Service, Noda, North, OV-chipkaart, Oink, Oyster, ParkMobile, Pingping, Powa Technologies, Presto, Qchex, RGK Mobile, Rabbit Card, Rain, Rapid Pass, SUBE, Shanghai Public Transport Card, Shenzhen Tong, SmarTrip, SmartRider, SunPass, Telepass, Tipalti, TrueMoney, TxTag, Ualá, VisionPLUS, Viva Wallet, VugaPay, Zentoshin.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/payment-system.md: 4.
+- Left for you in the Inbox: 6 (3 unsure, 0 proposed aliases, 3 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

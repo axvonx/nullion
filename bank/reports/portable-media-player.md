@@ -253,3 +253,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): iPod+HP -> iPod, Samsung Yepp U Series -> Samsung Yepp.
 - Rejected to design/inbox-rejected/portable-media-player.md: 11.
 - Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:44 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 6/7; flagged (stayed in the Inbox): Lasonic (Lasonic is a brand/company (listed in the Wikipedia category), not a named product line; the scope rejects brand names alone with no distinct player line.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): S1 MP3 player, Toshiba Walky, Panasonic Shockwave, Rio Volt, Linux4Nano, Pocket Rockers.
+- Folded into an existing answer as an alias (1): Iriver E-series -> iRiver.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/portable-media-player.md: 2.
+- Left for you in the Inbox: 5 (5 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

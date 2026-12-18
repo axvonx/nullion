@@ -1,0 +1,56 @@
+{
+ "AMD64 Technology Indirect Branch Control Extension": [
+  {
+   "first_why": "Likely CPUID description of AMD IBPB bit, not a typeable flag name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): PTI (Page Table Isolation is a kernel mitigation for Meltdown, not a CPUID feature bit. The cpuinfo doc line is a section heading. Linux does print a synthetic 'pti' flag, but it reports a kernel software state, not a hardware capability.); PTS (In cpufeatures.h, PTS is the Intel digital thermal sensor package-level flag (X86_FEATURE_PTS, cpuinfo 'pts'), which is a real CPUID bit (CPUID.06H:EAX[6], package thermal status). That makes it a real flag, but the evidence shows only the bare line 'PTS' with no confirmation, and the disambiguation page suggests a namesake. Unsure, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "AMD whitepaper title describing IBRS/IBPB/STIBP, not a flag name"
+  }
+ ],
+ "IFS": [
+  {
+   "first_why": "In-Field Scan is real, but unclear it has its own CPUID/cpuinfo flag.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): PTI (Page Table Isolation is a kernel mitigation for Meltdown, not a CPUID feature bit. The cpuinfo doc line is a section heading. Linux does print a synthetic 'pti' flag, but it reports a kernel software state, not a hardware capability.); PTS (In cpufeatures.h, PTS is the Intel digital thermal sensor package-level flag (X86_FEATURE_PTS, cpuinfo 'pts'), which is a real CPUID bit (CPUID.06H:EAX[6], package thermal status). That makes it a real flag, but the evidence shows only the bare line 'PTS' with no confirmation, and the disambiguation page suggests a namesake. Unsure, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "In-Field Scan is enumerated via MSR, no CPUID or cpuinfo flag"
+  }
+ ],
+ "PTI": [
+  {
+   "outcome": "left: the precision guard flagged it (Page Table Isolation is a kernel mitigation for Meltdown, not a CPUID feature bit. The cpuinfo doc line is a section heading. Linux does print a synthetic 'pti' flag, but it reports a kernel software state, not a hardware capability.)",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): PTI (Page Table Isolation is a kernel mitigation for Meltdown, not a CPUID feature bit. The cpuinfo doc line is a section heading. Linux does print a synthetic 'pti' flag, but it reports a kernel software state, not a hardware capability.); PTS (In cpufeatures.h, PTS is the Intel digital thermal sensor package-level flag (X86_FEATURE_PTS, cpuinfo 'pts'), which is a real CPUID bit (CPUID.06H:EAX[6], package thermal status). That makes it a real flag, but the evidence shows only the bare line 'PTS' with no confirmation, and the disambiguation page suggests a namesake. Unsure, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "pti is a real Linux cpuinfo flag, Page Table Isolation."
+  }
+ ],
+ "PTS": [
+  {
+   "outcome": "left: the precision guard flagged it (In cpufeatures.h, PTS is the Intel digital thermal sensor package-level flag (X86_FEATURE_PTS, cpuinfo 'pts'), which is a real CPUID bit (CPUID.06H:EAX[6], package thermal status). That makes it a real flag, but the evidence shows only the bare line 'PTS' with no confirmation, and the disambiguation page suggests a namesake. Unsure, so rejected.)",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): PTI (Page Table Isolation is a kernel mitigation for Meltdown, not a CPUID feature bit. The cpuinfo doc line is a section heading. Linux does print a synthetic 'pti' flag, but it reports a kernel software state, not a hardware capability.); PTS (In cpufeatures.h, PTS is the Intel digital thermal sensor package-level flag (X86_FEATURE_PTS, cpuinfo 'pts'), which is a real CPUID bit (CPUID.06H:EAX[6], package thermal status). That makes it a real flag, but the evidence shows only the bare line 'PTS' with no confirmation, and the disambiguation page suggests a namesake. Unsure, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "X86_FEATURE_PTS, pts cpuinfo flag, Intel package thermal status."
+  }
+ ],
+ "shadow stack": [
+  {
+   "first_why": "Feature concept (CET shadow stack); flags are user_shstk/shstk, name is descriptive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): PTI (Page Table Isolation is a kernel mitigation for Meltdown, not a CPUID feature bit. The cpuinfo doc line is a section heading. Linux does print a synthetic 'pti' flag, but it reports a kernel software state, not a hardware capability.); PTS (In cpufeatures.h, PTS is the Intel digital thermal sensor package-level flag (X86_FEATURE_PTS, cpuinfo 'pts'), which is a real CPUID bit (CPUID.06H:EAX[6], package thermal status). That makes it a real flag, but the evidence shows only the bare line 'PTS' with no confirmation, and the disambiguation page suggests a namesake. Unsure, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:05 UTC",
+   "why": "CET shadow stack has its own CPUID bit (CET_SS), cpuinfo user_shstk"
+  }
+ ]
+}

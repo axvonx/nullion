@@ -1,0 +1,72 @@
+{
+ "Dark": [
+  {
+   "first_why": "optax.contrib has DoWG and similar; 'Dark' is unclear, possibly a fragment or misparse.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Random coordinate descent (Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope.); Noisy SGD (No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Likely the docs theme toggle (Light/Dark), not an optimizer"
+  }
+ ],
+ "Kron": [
+  {
+   "first_why": "Kron (PSGD Kron) is a real preconditioned optimizer in optax.contrib, but the name is ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Random coordinate descent (Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope.); Noisy SGD (No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "PSGD Kron, a named Kronecker-preconditioned gradient optimizer"
+  }
+ ],
+ "Noisy SGD": [
+  {
+   "first_why": "Noisy SGD is a real optax transform; unclear if a named optimizer or just a variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol.)",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Random coordinate descent (Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope.); Noisy SGD (No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Named SGD variant adding gradient noise (Neelakantan et al.); its own name"
+  }
+ ],
+ "Optimistic Adam v2": [
+  {
+   "of": "Optimistic Adam",
+   "outcome": "left: alias of 'Optimistic Adam', which is no tiered answer",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Random coordinate descent (Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope.); Noisy SGD (No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Version variant of optimistic Adam; scope counts variants under the base answer."
+  }
+ ],
+ "Polyak step size": [
+  {
+   "first_why": "Polyak step size is a real gradient method, but optax.scale_by_polyak is a transform, so it is not clear it counts.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Random coordinate descent (Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope.); Noisy SGD (No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Step-size rule, akin to learning-rate schedules, which are out of scope"
+  }
+ ],
+ "Random coordinate descent": [
+  {
+   "first_why": "Random coordinate descent is a first-order method, but it updates single coordinates and is not a typical named optimizer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope.)",
+   "run": "precision check 1/3; flagged (stayed in the Inbox): Random coordinate descent (Wikipedia article exists under Gradient methods, but it is a coordinate descent method that does not use gradient-based parameter updates as a named ML optimizer; it is a general optimization algorithm rather than a named gradient optimizer. Out of scope.); Noisy SGD (No source line; optax.noisy_sgd is a gradient-transformation API symbol (noise-adding wrapper), not a named optimizer from a paper. Likely alias/API symbol.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:29 UTC",
+   "why": "Named gradient method; Wikipedia lists it under Gradient methods"
+  }
+ ]
+}

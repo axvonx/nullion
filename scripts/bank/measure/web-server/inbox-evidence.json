@@ -31,14 +31,6 @@
    "when": "2026-12-07"
   }
  ],
- "Eventlet": [
-  {
-   "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
-   "text": "eventlet",
-   "via": "authority-finds.py (web-server.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "GlassFish": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -246,14 +238,6 @@
    "under": "Wikipedia Category:Web server software (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Netius": [
-  {
-   "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
-   "text": "netius",
-   "via": "authority-finds.py (web-server.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Netscape Application Server": [
@@ -502,21 +486,6 @@
    "when": "2026-12-07"
   }
  ],
- "Wt": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Web_server_software",
-   "text": "Wt",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 1259",
-   "text": "Wt (web toolkit)",
-   "under": "Wikipedia Category:Web server software (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Zope": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
@@ -537,30 +506,6 @@
    "under": "Wikipedia Category:Web server software for Linux (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "eventlet.wsgi": [
-  {
-   "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
-   "text": "eventlet.wsgi",
-   "via": "authority-finds.py (web-server.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "gevent": [
-  {
-   "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
-   "text": "gevent",
-   "via": "authority-finds.py (web-server.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "gevent.pywsgi": [
-  {
-   "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
-   "text": "gevent.pywsgi",
-   "via": "authority-finds.py (web-server.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "nginx": [

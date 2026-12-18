@@ -522,3 +522,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/named-graph.md: 1.
 - Left for you in the Inbox: 22 (22 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:32 UTC (Sonnet; its 17 unsure to Opus, which answered 17; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): balanced tree, Dominating Nonunique Graphs, Dominating Unique Graphs, Fully Reconstructible C1 Graphs, Fully Reconstructible C2 Graphs, Fully Reconstructible C3 Graphs, Non-Cayley graphs, Noneulerian Graphs, Nongeometric Graphs, Nonhamiltonian graphs, Not Determined By Resistance Graphs, Not Determined by Spectrum Graphs, Not Uniquely Embeddable Graphs, Grünbaum–Rigby graph.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/named-graph.md: 7.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

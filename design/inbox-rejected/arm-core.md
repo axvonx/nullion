@@ -18,3 +18,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - ARM9T (suggested: race) — ARM9T is a family label covering ARM920T, ARM922T and others, not one core.
 - SecurCore (suggested: leak) — SecurCore is a family of cores (SC000, SC100, SC300) with no model number.
 - Avalanche and Blizzard (suggested: leak) — Two core names joined in one phrase; Avalanche and Blizzard are separate answers.
+
+## 2026-12-18
+
+- AMULET (suggested: heisenbug) — Series name for AMULET1/2/3 cores; family names without model number are out

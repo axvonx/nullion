@@ -22,10 +22,11 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Maximal Shift algorithm (auto)
 - Tuned Boyer-Moore algorithm (auto)
 - Turbo-BM algorithm (auto)
+- Fischer–Paterson | Fischer (auto)
 
 ## Heisenbug
 - Apostolico-Giancarlo | Apostolico–Giancarlo algorithm | Apostolico-Giancarlo algorithm (auto)
-- FM-index (auto)
+- FM-index | Ferragina-Manzini index (auto)
 - Ukkonen | Ukkonen's algorithm | Ukkonen algorithm (auto)
 - BNDM | Backward Nondeterministic DAWG Matching (auto)
 - Galil-Seiferas algorithm | Galil-Seiferas (auto)
@@ -97,7 +98,3 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 
 ## Inbox
 - Cole-Gottlieb-Lewenstein (suggested: heisenbug)
-- Simon algorithm | Simon's algorithm (suggested: heisenbug)
-- Suffix automaton (suggested: race)
-- Fischer–Paterson | Fischer (suggested: race)
-- Factor oracle (suggested: heisenbug)

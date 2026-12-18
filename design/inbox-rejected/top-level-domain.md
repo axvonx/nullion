@@ -19,3 +19,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - FOX Registry (suggested: race) — Registry operator, not a TLD.
 - Natura & Co (suggested: race) — Company name; the TLD is .natura.
 - New Holland Construction (suggested: race) — Company name; the TLD is .newholland.
+
+## 2026-12-18
+
+- .blockchain (suggested: leak) — Alternative-root name (Unstoppable Domains), never in the DNS root zone.
+- .fur (suggested: heisenbug) — OpenNIC alternative-root TLD, not in the DNS root zone.
+- .geo (suggested: race) — .geo was proposed but never delegated.
+- .ngo and .ong (suggested: race) — Two TLDs combined in one article title; not a single answer.

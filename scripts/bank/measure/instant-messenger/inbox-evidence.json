@@ -23,14 +23,6 @@
    "when": "2026-12-06"
   }
  ],
- "AmIRC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/AmIRC",
-   "text": "IRC client for the Amiga",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Arattai": [
   {
    "source": "https://en.wikipedia.org/wiki/Arattai",
@@ -119,14 +111,6 @@
    "when": "2026-12-06"
   }
  ],
- "Bersirc": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Bersirc",
-   "text": "Former Internet Relay Chat client",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "BiP": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
@@ -143,21 +127,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
    "text": "BiP",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "BitchX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "BitchX",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 194",
-   "text": "BitchX",
-   "under": "Wikipedia Category:IRC clients (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -433,22 +402,6 @@
    "when": "2026-12-07"
   }
  ],
- "Dtella": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Dtella",
-   "text": "Dtella",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "EFnet": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "EFnet",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "ERC": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
@@ -580,28 +533,12 @@
    "when": "2026-12-06"
   }
  ],
- "Freenode": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "Freenode",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "GNU Freetalk": [
   {
    "source": "https://xmpp.org/software",
    "text": "GNU Freetalk",
    "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "GameSurge": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "GameSurge",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Gitter": [
@@ -815,14 +752,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
    "text": "IRCX",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "IRCnet": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "IRCnet",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1118,28 +1047,12 @@
    "when": "2026-12-06"
   }
  ],
- "LeafChat": [
-  {
-   "source": "https://en.wikipedia.org/wiki/LeafChat",
-   "text": "IRC client",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Liaotianbao": [
   {
    "source": "https://en.wikipedia.org/wiki/Liaotianbao",
    "text": "Chinese social media application",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Libera Chat": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "Libera Chat",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Libervia": [
@@ -1379,6 +1292,12 @@
    "under": "Wikipedia Category:IRC clients (article titles)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
+   "text": "comic",
+   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "Microsoft Kaizala": [
@@ -1487,14 +1406,6 @@
    "when": "2026-12-06"
   }
  ],
- "Nokia Mail and Nokia Chat": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Nokia_Mail_and_Nokia_Chat",
-   "text": "Mobile phone services",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "OSCAR TOC": [
   {
    "source": "https://en.wikipedia.org/wiki/Comparison_of_cross-platform_instant_messaging_clients",
@@ -1519,14 +1430,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Odigo_Messenger",
    "text": "Defunct social networking service",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Omegle": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Omegle",
-   "text": "Randomized online chat website (2009–2023)",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1689,28 +1592,12 @@
    "when": "2026-12-06"
   }
  ],
- "Romeo": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Romeo_%28social_network%29",
-   "text": "Social network, instant messaging and dating community",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Rubika": [
   {
    "source": "https://en.wikipedia.org/wiki/Rubika",
    "text": "Iranian social media, instant messenger and video on-demand service",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "RusNet": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "RusNet",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
   }
  ],
  "SIP/SIMPLE": [
@@ -1797,14 +1684,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Skype_protocol",
    "text": "Skype protocol",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Smuxi": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Smuxi",
-   "text": "IRC client",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1906,14 +1785,6 @@
    "text": "Stoat",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Stravaganza": [
-  {
-   "source": "https://xmpp.org/software",
-   "text": "stravaganza",
-   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Stride": [
@@ -2076,14 +1947,6 @@
    "when": "2026-12-07"
   }
  ],
- "Unmute": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Unmute",
-   "text": "Mobile voice messaging application",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "V&V Messenger": [
   {
    "source": "https://xmpp.org/software",
@@ -2233,22 +2096,6 @@
    "when": "2026-12-06"
   }
  ],
- "Zipit Wireless Messenger": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Zipit_Wireless_Messenger",
-   "text": "Clamshell device produced by Aeronix",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Zumbl": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Zumbl",
-   "text": "Online chat service",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "aMSN": [
   {
    "source": "https://en.wikipedia.org/wiki/AMSN",
@@ -2261,14 +2108,6 @@
   {
    "source": "https://xmpp.org/software",
    "text": "another.im",
-   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "comic": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "comic",
    "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -2377,14 +2216,6 @@
    "text": "qutIM",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "rcirc": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms",
-   "text": "rcirc",
-   "via": "authority-finds.py (instant-messenger.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

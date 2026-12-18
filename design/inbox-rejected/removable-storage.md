@@ -38,3 +38,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Scalable Linear Recording (suggested: heisenbug) — Magnetic tape data storage format; tape is out.
 - Triton Quick Disk Drive (suggested: race) — A drive, not the medium; drives are out.
 - V-Cord (suggested: race) — Magnetic tape videocassette format; tape is out.
+
+## 2026-12-18
+
+- Gray Audograph (suggested: heisenbug) — Mechanical groove dictation disc; not optical, magnetic or cartridge disk per scope
+- Laserfilm (suggested: heisenbug) — Laser-read film medium, not a disc or cartridge disk
+- MSD Super Disk (suggested: heisenbug) — Commodore 64 floppy disk drive, not a medium format
+- NCR CRAM (suggested: heisenbug) — Magnetic card deck storage, not a disc; scope limited to discs
+- RK05 (suggested: heisenbug) — RK05 is a disk drive, not the medium; drives are out.

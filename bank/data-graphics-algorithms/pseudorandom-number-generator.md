@@ -23,6 +23,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 
 ## Memory leak
 - Dual EC DRBG | Dual EC | Dual Elliptic Curve Deterministic Random Bit Generator (auto)
+- rand48 | gsl_rng_rand48 (auto)
 
 ## Race condition
 - Xorshift* (auto)
@@ -117,15 +118,12 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Generalized inversive congruential generator | Generalized inversive congruential pseudorandom numbers (auto)
 - Summation generator (auto)
 - Vector inversion generator (auto)
+- Maximally periodic reciprocals (auto)
+- uni32 | gsl_rng_uni32 (auto)
 
 ## Bit Flip
 - R250
   note: Ferrenberg, Landau and Wong (Phys. Rev. Lett. 69, 1992) showed that the widely trusted R250 shift-register generator gave systematically wrong energies in Wolff-algorithm Monte Carlo simulations of the 2D Ising model.
 
 ## Inbox
-- Maximally periodic reciprocals (suggested: heisenbug)
 - Park–Miller generator (suggested: leak)
-- rand48 | gsl_rng_rand48 (suggested: leak)
-- uni32 | gsl_rng_uni32 (suggested: heisenbug)
-- Maximum-length sequence (suggested: race)
-- Pseudorandom binary sequence (suggested: race)

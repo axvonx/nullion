@@ -23,14 +23,6 @@
    "when": "2026-12-07"
   }
  ],
- "AMD64 Technology Indirect Branch Control Extension": [
-  {
-   "source": "https://en.wikipedia.org/wiki/CPUID",
-   "text": "\"AMD64 Technology Indirect Branch Control Extension\"",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "APIC": [
   {
    "source": "https://en.wikipedia.org/wiki/CPUID",
@@ -92,14 +84,6 @@
    "text": "Duty Cycling",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "IFS": [
-  {
-   "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
-   "text": "31. In-Field Scan",
-   "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Instruction Based Sampling (IBS)": [

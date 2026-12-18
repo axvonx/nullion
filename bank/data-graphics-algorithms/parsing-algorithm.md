@@ -54,7 +54,7 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - left corner parser | Left corner | Left corner parsing (auto)
 - canonical LR(1) parsing (auto)
 - simple precedence parsing | Wirth-Weber precedence parsing (auto)
-- GLR parser | GLR | Generalized LR (auto)
+- GLR parser | GLR | Generalized LR | Tomita parser | Masaru Tomita | Scannerless GLR | Generalized LR parsing | Generalised LR parsing algorithms | SGLR | SDF /SGLR | Scannerless generalized LR parsing (auto)
 - chart parser | chart parsing (auto)
 - recursive ascent parser | recursive ascent parsing | Recursive ascent (auto)
 - ALL(*) parsing | ALL(*) parser (auto)
@@ -71,14 +71,5 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
   note: Matt Might and David Darais extended Brzozowski's 1964 regular-expression derivatives to context-free grammars and first posted the work in 2010 under the provocative title "Yacc is dead"; it became the 2011 ICFP functional pearl "Parsing with Derivatives".
 
 ## Inbox
-- Graph-structured stack (suggested: race)
-- Tomita parser | Masaru Tomita (suggested: race)
 - PEG (parsing expression grammar) | PEG (suggested: leak)
-- Scannerless GLR (suggested: race)
-- Generalized LR parsing | Generalised LR parsing algorithms (suggested: race)
-- SGLR | SDF /SGLR (suggested: race)
-- Scannerless Boolean Parser (suggested: heisenbug)
-- Scannerless generalized LR parsing (suggested: race)
-- Backtracking parser | backtracking (suggested: npe)
-- YAEP (suggested: heisenbug)
 - Data-oriented parsing (suggested: heisenbug)

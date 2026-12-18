@@ -1,28 +1,4 @@
 {
- "Adamic-Adar index": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "adamic_adar_index",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "All-pairs lowest common ancestor": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "all_pairs_lowest_common_ancestor",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AlternatingPaths": [
-  {
-   "source": "https://reference.wolfram.com/language/Combinatorica/guide/GraphAlgorithms.html",
-   "text": "AlternatingPaths",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Amnesiac flooding": [
   {
    "source": "https://en.wikipedia.org/wiki/Amnesiac_flooding",
@@ -114,22 +90,6 @@
    "when": "2026-12-06"
   }
  ],
- "Bipartite matching": [
-  {
-   "source": "https://reference.wolfram.com/language/Combinatorica/guide/GraphAlgorithms.html",
-   "text": "BipartiteMatching",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Blocking flow": [
-  {
-   "source": "https://xlinux.nist.gov/dads/ui.html",
-   "text": "blocking flow",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Boykov-Kolmogorov": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
@@ -159,14 +119,6 @@
    "under": "networkx/networkx/networkx/algorithms (file names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Burt's constraint": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Structural holes constraint",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Capacity Scaling Minimum Cost Flow": [
@@ -206,30 +158,6 @@
    "when": "2026-12-06"
   }
  ],
- "Chordal graph recognition": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Chordal is_chordal",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Closeness centrality": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Closeness",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Closeness vitality": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Vitality closeness_vitality",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Collaborative diffusion": [
   {
    "source": "https://en.wikipedia.org/wiki/Collaborative_diffusion",
@@ -253,14 +181,6 @@
    "when": "2026-12-06"
   }
  ],
- "Communicability Betweenness": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Communicability Betweenness",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Connected-component labeling": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
@@ -273,14 +193,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Constrained_Shortest_Path_First",
    "text": "Constrained Shortest Path First",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Context-free language reachability": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Context-free_language_reachability",
-   "text": "Algorithmic problem with applications to program analysis",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -301,30 +213,6 @@
    "when": "2026-12-06"
   }
  ],
- "Current-flow betweenness centrality": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Current Flow Betweenness",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Current-flow closeness centrality": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Current Flow Closeness",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Cycle basis": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Cycles cycle_basis",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "DAG shortest paths": [
   {
    "source": "https://xlinux.nist.gov/dads/ui.html",
@@ -341,29 +229,6 @@
    "when": "2026-12-06"
   }
  ],
- "Dominance frontiers": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "dominance_frontiers",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Dynamic connectivity": [
-  {
-   "source": "https://www.wikipedia.com/wiki/Category:Graph_algorithms",
-   "text": "Dynamic connectivity",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 135",
-   "text": "Dynamic connectivity",
-   "under": "Wikipedia Category:Graph algorithms (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Edmonds' blossom algorithm": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
@@ -376,14 +241,6 @@
    "text": "min_weight_matching",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Euler tour": [
-  {
-   "source": "https://xlinux.nist.gov/dads/ui.html",
-   "text": "Euler tour",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Euler tour technique": [
@@ -440,14 +297,6 @@
    "when": "2026-12-06"
   }
  ],
- "Galil-Giancarlo": [
-  {
-   "source": "https://xlinux.nist.gov/dads/ui.html",
-   "text": "Galil-Giancarlo",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Gallager–Humblet–Spira algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Distributed_minimum_spanning_tree",
@@ -494,14 +343,6 @@
    "text": "Tournament hamiltonian_path",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Harmonic centrality": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Harmonic Centrality",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Hierholzer's algorithm": [
@@ -594,14 +435,6 @@
    "when": "2026-12-07"
   }
  ],
- "Incremental heuristic search": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
-   "text": "incremental heuristic search",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "K shortest path routing": [
   {
    "source": "https://www.wikipedia.com/wiki/Category:Graph_algorithms",
@@ -649,14 +482,6 @@
    "when": "2026-12-07"
   }
  ],
- "Knight's tour": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
-   "text": "Knight's tour",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Label propagation": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
@@ -697,40 +522,10 @@
    "when": "2026-12-07"
   }
  ],
- "Lowest common ancestor": [
-  {
-   "source": "https://xlinux.nist.gov/dads/ui.html",
-   "text": "lowest common ancestor",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Lowest Common Ancestor",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "MENTOR routing algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/MENTOR_routing_algorithm",
    "text": "Algorithm for use in routing of mesh networks",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "MODIFIND": [
-  {
-   "source": "https://xlinux.nist.gov/dads/ui.html",
-   "text": "MODIFIND",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "MaMF": [
-  {
-   "source": "https://en.wikipedia.org/wiki/MaMF",
-   "text": "Algorithm",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -767,22 +562,6 @@
    "when": "2026-12-06"
   }
  ],
- "Maximal clique enumeration": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
-   "text": "maximal cliques",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Maximal independent set": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Maximal independent set maximal_independent_set",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Maximum cardinality search": [
   {
    "source": "https://en.wikipedia.org/wiki/MCS_algorithm",
@@ -797,37 +576,6 @@
    "text": "Distributed algorithm in graph theory",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
-  }
- ],
- "Minimum bottleneck spanning tree": [
-  {
-   "source": "https://www.wikipedia.com/wiki/Category:Graph_algorithms",
-   "text": "Minimum bottleneck spanning tree",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 207",
-   "text": "Minimum bottleneck spanning tree",
-   "under": "Wikipedia Category:Graph algorithms (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Minimum cycle basis": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "minimum_cycle_basis",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Minimum edge cover": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Covering min_edge_cover",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
   }
  ],
  "Moore's algorithm": [
@@ -847,14 +595,6 @@
    "when": "2026-12-06"
   }
  ],
- "NumberOfSpanningTrees": [
-  {
-   "source": "https://reference.wolfram.com/language/Combinatorica/guide/GraphAlgorithms.html",
-   "text": "NumberOfSpanningTrees",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Out-of-kilter algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Out-of-kilter_algorithm",
@@ -871,26 +611,10 @@
    "when": "2026-12-06"
   }
  ],
- "Perfect graph recognition": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Perfect Graph is_perfect_graph",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Prüfer coding": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
    "text": "Prüfer coding",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Prüfer sequence": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
-   "text": "Prüfer sequence",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -910,22 +634,6 @@
    "when": "2026-12-06"
   }
  ],
- "Resource allocation index": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Link Prediction resource_allocation_index",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Rich-club coefficient": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Rich Club rich_club_coefficient",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "SALSA": [
   {
    "source": "https://en.wikipedia.org/wiki/SALSA_algorithm",
@@ -942,26 +650,10 @@
    "when": "2026-12-06"
   }
  ],
- "Second-order centrality": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Second Order Centrality",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Shortest Augmenting Path": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
    "text": "Shortest Augmenting Path",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Shortest-path spanning tree": [
-  {
-   "source": "https://reference.wolfram.com/language/Combinatorica/guide/GraphAlgorithms.html",
-   "text": "ShortestPathSpanningTree",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1021,64 +713,10 @@
    "when": "2026-12-07"
   }
  ],
- "Triad census": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Triads",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Triadic census": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Triads triadic_census",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Triangle counting": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "triangles",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Tutte polynomial": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Graph Polynomials tutte_polynomial",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "VF2++": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
    "text": "VF2++",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Viterbi algorithm": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_algorithms",
-   "text": "Viterbi algorithm",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://xlinux.nist.gov/dads/ui.html",
-   "text": "Viterbi algorithm",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Voronoi cells": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "Voronoi cells voronoi_cells",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -1146,103 +784,10 @@
    "when": "2026-12-07"
   }
  ],
- "graph edit distance": [
-  {
-   "source": "https://www.wikipedia.com/wiki/Category:Graph_algorithms",
-   "text": "Graph edit distance",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "graph_edit_distance",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 160",
-   "text": "Graph edit distance",
-   "under": "Wikipedia Category:Graph algorithms (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "immediate dominators": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "immediate_dominators",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "k-core": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "k_core",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "k-edge-connected components": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "K-edge-components",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "k-shell decomposition": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "k_shell",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "k-truss": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "k_truss",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "k-vertex-connected components": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "K-node-components",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "lexicographical topological sort": [
   {
    "source": "https://networkx.org/documentation/stable/reference/algorithms/",
    "text": "lexicographical_topological_sort",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "shortest simple paths": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "shortest_simple_paths",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "simple_cycles": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "simple_cycles",
-   "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "tree_all_pairs_lowest_common_ancestor": [
-  {
-   "source": "https://networkx.org/documentation/stable/reference/algorithms/",
-   "text": "tree_all_pairs_lowest_common_ancestor",
    "via": "authority-finds.py (graph-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

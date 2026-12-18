@@ -1,0 +1,42 @@
+{
+ "AMULET": [
+  {
+   "first_why": "AMULET is a series of asynchronous ARM-compatible cores; is the series name one core?",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): X-Gene 2 (Listed on Comparison of ARM processors, but X-Gene 2 is an Applied Micro SoC/chip (Potenza core generation), not a named core design; chips are out of scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Series name for AMULET1/2/3 cores; family names without model number are out"
+  }
+ ],
+ "Mongoose": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): X-Gene 2 (Listed on Comparison of ARM processors, but X-Gene 2 is an Applied Micro SoC/chip (Potenza core generation), not a named core design; chips are out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Samsung Mongoose (M1–M5) custom ARM core, named in kernel and papers."
+  }
+ ],
+ "X-Gene 2": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on Comparison of ARM processors, but X-Gene 2 is an Applied Micro SoC/chip (Potenza core generation), not a named core design; chips are out of scope.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): X-Gene 2 (Listed on Comparison of ARM processors, but X-Gene 2 is an Applied Micro SoC/chip (Potenza core generation), not a named core design; chips are out of scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "APM X-Gene 2 is a custom ARMv8 core generation by Applied Micro."
+  }
+ ],
+ "X-Gene 3": [
+  {
+   "of": "X-Gene 3",
+   "outcome": "left: alias of 'X-Gene 3', which is no tiered answer",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): X-Gene 2 (Listed on Comparison of ARM processors, but X-Gene 2 is an Applied Micro SoC/chip (Potenza core generation), not a named core design; chips are out of scope.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:51 UTC",
+   "why": "Same as X-Gene 3; bracketed text is a citation marker."
+  }
+ ]
+}

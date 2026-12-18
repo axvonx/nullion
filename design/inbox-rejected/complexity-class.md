@@ -39,3 +39,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - PLS (suggested: race) — PLS is a search (TFNP) class, excluded by scope.
 - PPA (suggested: race) — PPA is a TFNP search class, excluded by scope.
 - PPADS (suggested: heisenbug) — PPADS is a TFNP search class, excluded by scope.
+
+## 2026-12-18
+
+- SIZE (suggested: race) — Bare family name without a bound; a fragment of SIZE(f(n)).
+- W hierarchy (suggested: race) — A hierarchy of classes W[t], not a single class.
+- Low (suggested: heisenbug) — Property of sets (lowness), not a named class; bare word is a fragment.

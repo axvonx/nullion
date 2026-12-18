@@ -74,22 +74,6 @@
    "when": "2026-12-06"
   }
  ],
- "Class Group": [
-  {
-   "source": "https://quantumalgorithmzoo.org/",
-   "text": "Class Group",
-   "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Counterfactual quantum computation": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Counterfactual_quantum_computation",
-   "text": "Method of inferring the results of a computation without running a quantum computer",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "DQC1": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
@@ -169,14 +153,6 @@
    "when": "2026-12-06"
   }
  ],
- "Hidden Nonlinear Structures": [
-  {
-   "source": "https://quantumalgorithmzoo.org/",
-   "text": "Hidden Nonlinear Structures",
-   "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Hidden linear function problem": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Quantum_algorithms",
@@ -252,26 +228,10 @@
    "when": "2026-12-06"
   }
  ],
- "Lattice Problems by Filtering": [
-  {
-   "source": "https://quantumalgorithmzoo.org/",
-   "text": "Lattice Problems by Filtering",
-   "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Linear Combination of Unitaries (LCU)": [
   {
    "source": "https://arxiv.org/html/2407.05178v1",
    "text": "LCU Linear Combination of Unitaries",
-   "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Principal ideal problem": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
-   "text": "principal ideal",
    "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -369,14 +329,6 @@
    "when": "2026-12-06"
   }
  ],
- "Random Circuit Sampling": [
-  {
-   "source": "https://quantumoutpost.pages.dev/zoo",
-   "text": "Random Circuit Sampling",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Solovay–Kitaev algorithm": [
   {
    "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
@@ -414,30 +366,6 @@
    "text": "Trotterized Hamiltonian Simulation",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "exponential sum": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Quantum_algorithm",
-   "text": "exponential sum",
-   "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "graph collision": [
-  {
-   "source": "https://quantumalgorithmzoo.org/",
-   "text": "graph collision",
-   "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "graph sparsification": [
-  {
-   "source": "https://quantumalgorithmzoo.org/",
-   "text": "graph sparsification",
-   "via": "authority-finds.py (quantum-algorithm.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ]
 }

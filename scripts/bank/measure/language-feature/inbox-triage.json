@@ -1,0 +1,485 @@
+{
+ "Abstract data types": [
+  {
+   "of": "Abstract data type",
+   "outcome": "left: alias of 'Abstract data type', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Plural of Abstract data type."
+  }
+ ],
+ "Alias": [
+  {
+   "outcome": "left: the precision guard flagged it (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Alias is an SQL feature for renaming tables or columns."
+  }
+ ],
+ "Aspect": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Aspect is a named construct in aspect-oriented programming."
+  }
+ ],
+ "C file input/output": [
+  {
+   "first_why": "C file I/O is a library facility, not clearly a language feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Standard library facility description, not a language feature name."
+  }
+ ],
+ "C signal handling": [
+  {
+   "first_why": "C signal handling is a standard library facility, not a language feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Standard library facility description, not a named feature."
+  }
+ ],
+ "Classless": [
+  {
+   "first_why": "Classless (prototype-based) is a property; evidence was a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Bare adjective from comparison table; prototype-based is the feature."
+  }
+ ],
+ "Concepts": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Concepts are a named C++20 language feature."
+  }
+ ],
+ "Data types": [
+  {
+   "of": "Data type",
+   "outcome": "aliased to Data type",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Plural of Data type."
+  }
+ ],
+ "Direct mode": [
+  {
+   "first_why": "Direct mode is an interpreter mode, borderline as a language feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Immediate mode of BASIC-like languages, described in language manuals."
+  }
+ ],
+ "Distributed computing": [
+  {
+   "first_why": "Distributed computing is a paradigm, not clearly a language feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Computing paradigm/field, not a language feature."
+  }
+ ],
+ "Dynamic": [
+  {
+   "first_why": "Single word 'dynamic' is ambiguous; dynamic typing or dispatch.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Bare ambiguous adjective; fragment of dynamic typing or dispatch."
+  }
+ ],
+ "Exception handling syntax": [
+  {
+   "first_why": "Comparison article title, not a single feature name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Comparison article title; exception handling is the feature."
+  }
+ ],
+ "Fiber": [
+  {
+   "first_why": "Fiber is a concurrency construct, but the page may be a namesake; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Fiber is a lightweight cooperative concurrency construct in many languages."
+  }
+ ],
+ "Field specification": [
+  {
+   "first_why": "Field specification is obscure and may not be a language feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Named construct in MIX/assembly languages for partial-word fields."
+  }
+ ],
+ "Fixed-point combinator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Fixed-point combinator is a named construct in functional languages and research papers."
+  }
+ ],
+ "HAVING": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "HAVING is a named SQL clause defined in the SQL standard."
+  }
+ ],
+ "Hierarchical and recursive queries in SQL": [
+  {
+   "first_why": "SQL feature topic, but a descriptive title rather than a name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Descriptive article title; recursive CTE is the feature."
+  }
+ ],
+ "Iteration in programming": [
+  {
+   "first_why": "Iteration is a feature; the article title is a phrase.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Descriptive article title; the feature is iteration."
+  }
+ ],
+ "JOIN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "JOIN is a named SQL clause in the standard."
+  }
+ ],
+ "Java Platform Module System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Java Platform Module System is a named Java language and platform feature."
+  }
+ ],
+ "Linear syntax": [
+  {
+   "first_why": "Linear syntax is obscure; the evidence points to a different article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Comparison section term, not a named language feature."
+  }
+ ],
+ "Managed Extensions for C++": [
+  {
+   "first_why": "Managed Extensions for C++ is a language dialect, possibly a language rather than a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Language dialect/extension set, not a single feature."
+  }
+ ],
+ "Module SQL": [
+  {
+   "first_why": "Module SQL is a binding method defined in the SQL standard; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "SQL binding style/language, not a language feature."
+  }
+ ],
+ "Nullary constructor": [
+  {
+   "first_why": "Nullary constructor is a concept, borderline as a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Named constructor kind in language specifications."
+  }
+ ],
+ "Operators": [
+  {
+   "first_why": "Generic plural category; operators are a feature but the name is vague.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Operators are a core language construct; player-typeable name."
+  }
+ ],
+ "PEEK and POKE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "PEEK and POKE are named BASIC commands."
+  }
+ ],
+ "PL/I preprocessor": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "The PL/I preprocessor is a named feature of PL/I."
+  }
+ ],
+ "Partially implicit": [
+  {
+   "first_why": "Rosetta page title fragment; partially implicit typing is odd as an answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Rosetta task path fragment, not a feature name."
+  }
+ ],
+ "Path expression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Path expression is a language construct for navigating object structures."
+  }
+ ],
+ "Predication": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Predication is a conditional-execution technique, named in architecture and language papers."
+  }
+ ],
+ "Repeat loop": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Repeat loop is a named looping construct (repeat-until)."
+  }
+ ],
+ "SFINAE (Substitution Failure Is Not An Error)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:15 UTC",
+   "why": ""
+  }
+ ],
+ "SQL/PSM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "SQL/PSM is the standard's procedural language extension."
+  }
+ ],
+ "Set operations": [
+  {
+   "first_why": "SQL set operations are real but the title is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "SQL set operations (UNION, INTERSECT, EXCEPT) are language constructs."
+  }
+ ],
+ "Signals and slots": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Signals and slots is a named language construct in Qt."
+  }
+ ],
+ "Tagged pointer": [
+  {
+   "first_why": "Tagged pointer is a technique rather than a language feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Named implementation construct in Programming constructs category; language runtimes use it."
+  }
+ ],
+ "Thunk": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Thunk is a named programming technique/construct for delayed computation, described in manuals and papers."
+  }
+ ],
+ "Turtle graphics": [
+  {
+   "first_why": "Graphics paradigm, implemented in Logo; arguably a library feature rather than a language feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Graphics method/library, not a language feature."
+  }
+ ],
+ "Two-dimensional pattern matching": [
+  {
+   "first_why": "Two-dimensional pattern matching is a feature of few languages (e.g., Wolfram); unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Named pattern-matching capability with its own article."
+  }
+ ],
+ "Type compatibility": [
+  {
+   "first_why": "Type compatibility is a concept; unclear whether it counts as a feature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Type compatibility rules are specified in language manuals."
+  }
+ ],
+ "Type systems": [
+  {
+   "of": "Type system",
+   "outcome": "left: alias of 'Type system', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Plural of Type system."
+  }
+ ],
+ "Update": [
+  {
+   "first_why": "SQL UPDATE statement is a language construct, but the name 'Update' is generic and ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Generic bare word; SQL statement better named UPDATE statement."
+  }
+ ],
+ "User-defined function": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "User-defined functions are a named language capability in SQL and many other languages."
+  }
+ ],
+ "scanf": [
+  {
+   "first_why": "scanf is a C library function, not a language feature proper.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "C library function, not a language feature."
+  }
+ ],
+ "structured": [
+  {
+   "first_why": "Single word 'structured' is ambiguous; structured programming is a paradigm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): Alias (Source line says a feature of SQL (column/table alias); generic word naming an SQL feature, not a clearly distinct language feature, and the article is a disambiguation page. Too generic.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:15 UTC",
+   "why": "Bare adjective; structured programming is a paradigm."
+  }
+ ]
+}

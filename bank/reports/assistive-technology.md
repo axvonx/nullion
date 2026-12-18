@@ -216,6 +216,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/assistive-technology.md: 3.
 - Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:36 UTC (Sonnet; its 13 unsure to Opus, which answered 13; precision check 9/10; flagged (stayed in the Inbox): Spoken (The evidence shows only the disambiguation page and 'Spoken (app)'; the bare name is a common word and not a clear named product, so it is too generic.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): accessiBe, Augmentative and alternative communication, Cognitive orthotics, Text-to-speech, Tazti, UserWay, AlterEgo, Dragon Dictation, Speakable Items, Xbox Adaptive Controller.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/assistive-technology.md: 8.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## assistive-technology
 _Name an assistive or accessibility technology_
 

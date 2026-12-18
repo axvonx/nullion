@@ -209,22 +209,6 @@
    "when": "2026-12-06"
   }
  ],
- "Macintosh Centris/Quadra 610": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
-   "text": "Macintosh Centris/Quadra 610",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Macintosh Centris/Quadra 650": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
-   "text": "Macintosh Centris/Quadra 650",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Macintosh IIcx": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
@@ -371,6 +355,12 @@
    "text": "Macintosh Quadra 610",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "Macintosh Centris/Quadra 610",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "Macintosh Quadra 650": [
@@ -383,6 +373,12 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
    "text": "Macintosh Quadra 650",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "Macintosh Centris/Quadra 650",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1007,22 +1003,6 @@
    "when": "2026-12-06"
   }
  ],
- "Power Mac G4 Graphite": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
-   "text": "Power Mac G4 Graphite",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Power Mac G4 Quicksilver": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
-   "text": "Power Mac G4 Quicksilver",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Power Macintosh 4400": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
@@ -1293,6 +1273,18 @@
    "under": "probe.json",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "Power Mac G4 Graphite",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "text": "Power Mac G4 Quicksilver",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
   }
  ],
  "PowerBook 140": [
@@ -1309,7 +1301,7 @@
    "when": "2026-12-06"
   }
  ],
- "PowerBook 1400c/cs": [
+ "PowerBook 1400": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
    "text": "PowerBook 1400c/cs",
@@ -1751,9 +1743,7 @@
    "text": "Xserve G4",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Xserve G4 Cluster Node": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
    "text": "Xserve G4 Cluster Node",
@@ -1767,9 +1757,7 @@
    "text": "Xserve G5",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Xserve G5 Cluster Node": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
    "text": "Xserve G5 Cluster Node",
@@ -1811,18 +1799,18 @@
    "when": "2026-12-06"
   }
  ],
- "iBook G3 Dual USB": [
+ "iBook G3": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
-   "text": "iBook G3 Dual USB",
+   "text": "iBook G3 \"Snow\" 14\"",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
  ],
- "iBook G3 Snow 14-inch": [
+ "iBook G3 Dual USB": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Mac_models",
-   "text": "iBook G3 \"Snow\" 14\"",
+   "text": "iBook G3 Dual USB",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

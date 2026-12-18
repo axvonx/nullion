@@ -23,3 +23,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Kirobo (suggested: heisenbug) — Robot astronaut; a robot, not primarily a chatbot product.
+
+## 2026-12-18
+
+- AutoGPT (suggested: race) — Autonomous goal-running agent framework, not a conversational assistant
+- Knowledge Navigator (suggested: heisenbug) — Apple concept video, not a real program
+- Alexaphone (suggested: race) — Not a known assistant; likely a wiki-page oddity
+- The Digital Village (suggested: heisenbug) — Website/community, not a chatbot
+- Rhasspy | https://github.com/rhasspy (suggested: race) — Rhasspy is a voice toolkit/framework, out of scope

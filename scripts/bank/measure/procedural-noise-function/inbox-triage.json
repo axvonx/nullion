@@ -1,0 +1,90 @@
+{
+ "1/f noise": [
+  {
+   "of": "Pink noise",
+   "outcome": "left: alias of 'Pink noise', which is no tiered answer",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "1/f noise is another name for pink noise; spectral noise."
+  }
+ ],
+ "Gradient noise (Gonzalez)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "Inigo Quilez derivative noise": [
+  {
+   "first_why": "Quilez's noise with analytic derivatives is real, but may be a variant of gradient noise.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Inigo Quilez gradient noise",
+   "outcome": "aliased to Inigo Quilez gradient noise",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Quilez's noise with analytic derivatives is a variant of his gradient noise"
+  }
+ ],
+ "Matérn random field": [
+  {
+   "first_why": "Matérn fields are real random fields, but not clearly a named procedural noise function.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Gaussian random field",
+   "outcome": "aliased to Gaussian random field",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Gaussian random field with a Matérn covariance, a variant within scope"
+  }
+ ],
+ "PCG hash noise": [
+  {
+   "first_why": "Scope lists PCG-based hash as primitive when used as named noise; ambiguous, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Scope explicitly includes PCG-based hash noise, like Jenkins hash noise"
+  }
+ ],
+ "Simplex noise (Gustavson)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "Smooth Voronoi noise": [
+  {
+   "first_why": "Smooth Voronoi is a Quilez technique, possibly a variant of Voronoi noise; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Voronoi noise",
+   "outcome": "aliased to Worley noise",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Quilez's smoothed-minimum variant of Voronoi/cellular noise"
+  }
+ ],
+ "Wavelet turbulence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): PCG hash noise (PCG is a PRNG/hash family; scope lists 'PCG-based hash' only when used as the named noise, but 'PCG hash noise' is not an established named noise kind, no source or article, and it is a hash/implementation choice rather than a noise algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Wavelet turbulence (Kim et al. 2008) is a named noise-based technique, though it's fluid-simulation upsampling."
+  }
+ ]
+}

@@ -94,3 +94,12 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-09
 
 - IW 7.0 (suggested: race) — IW 7.0 is an engine version; IW engine is the answer.
+
+## 2026-12-18
+
+- Mesekai (suggested: heisenbug) — Mesekai is a webcam motion-capture avatar app, not a game engine.
+- Druid (suggested: heisenbug) — Druid is a UI component library, not a game engine.
+- NME (suggested: heisenbug) — NME is a Haxe media framework, OpenFL's predecessor; frameworks are out.
+- Hydra Engine (suggested: race) — Lucid Hydra Engine is multi-GPU graphics hardware, not a game engine.
+- MOLEK-SYNTEZ (suggested: heisenbug) — MOLEK-SYNTEZ is a game, not an engine.
+- CHASM (suggested: heisenbug) — CHASM is a game, not an engine.

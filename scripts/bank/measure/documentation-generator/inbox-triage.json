@@ -1,0 +1,138 @@
+{
+ "DocOps Collection": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "A collection of docs-ops resources, not a single generator."
+  }
+ ],
+ "Flexible REST API Visualizer": [
+  {
+   "first_why": "Obscure REST API visualizer; descriptive name, unclear if a named generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Unknown tool name; it could be a list description rather than a named generator."
+  }
+ ],
+ "JDiff": [
+  {
+   "first_why": "JDiff produces Javadoc-style diff reports of API changes; not strictly a documentation generator.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Java tool that generates Javadoc-style HTML API change documentation; Wikipedia lists it as a documentation generator."
+  }
+ ],
+ "NSwag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "NSwag generates OpenAPI specs and Swagger UI docs for .NET APIs."
+  }
+ ],
+ "Notabene": [
+  {
+   "first_why": "Notabene is an API documentation tool, but unclear it generates from source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Unverified listed tool; the Wikipedia hit is the Latin phrase."
+  }
+ ],
+ "OST": [
+  {
+   "first_why": "OST is an ambiguous name; possibly a docs tool, unverified.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Ambiguous acronym; no source shows which tool it names."
+  }
+ ],
+ "SourceKitten": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "SourceKitten is a Swift framework used by Jazzy for documentation generation."
+  }
+ ],
+ "The API Handyman": [
+  {
+   "first_why": "Obscure API documentation tool; unverified what it does.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Arnaud Lauret's API design blog, not a documentation generator."
+  }
+ ],
+ "coreapi 1": [
+  {
+   "of": "Core API",
+   "outcome": "left: alias of 'Core API', which is no tiered answer",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "alias",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Versioned list entry for Core API, a schema/documentation tool."
+  }
+ ],
+ "dartdoc_modern": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "dartdoc_modern is a real Dart documentation generator, a dartdoc fork."
+  }
+ ],
+ "drf-yasg": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "drf-yasg generates Swagger/OpenAPI documentation for Django REST Framework APIs."
+  }
+ ],
+ "swagger-oss": [
+  {
+   "first_why": "swagger-oss is a vague umbrella name, not clearly one generator.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Umbrella label for Swagger's open-source tools, not one named generator."
+  }
+ ],
+ "xyd": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/6; flagged (stayed in the Inbox): JDiff (Listed in Wikipedia's Documentation generators category, but JDiff only compares and reports differences between two Javadoc API versions; it does not build reference documentation from source comments. It is a diff tool, not a documentation generator in the scope's sense. Tier is plausible if it were kept.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "xyd is a documentation framework for building docs sites."
+  }
+ ]
+}

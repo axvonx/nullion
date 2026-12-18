@@ -1,0 +1,164 @@
+{
+ "EmbeddedXEN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "EmbeddedXEN is a named Xen-based embedded hypervisor project."
+  }
+ ],
+ "Merge": [
+  {
+   "first_why": "Merge is a Windows-on-Unix virtualization software; unclear whether it is a true VMM.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.)",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "SCO/Locus Merge ran DOS/Windows guests via virtual 8086 mode"
+  }
+ ],
+ "Proxmox Virtual Environment": [
+  {
+   "first_why": "Proxmox VE is a platform managing KVM and LXC, not itself a hypervisor.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "Proxmox VE is commonly named as a bare-metal KVM hypervisor"
+  }
+ ],
+ "Red Hat Virtualization": [
+  {
+   "first_why": "Red Hat Virtualization is a KVM-based platform; product suite rather than hypervisor itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "KVM-based hypervisor product (RHV-H host); people name it as a hypervisor"
+  }
+ ],
+ "SIMMON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "SIMMON was an early IBM-era hypervisor/simulation monitor listed on Wikipedia Hypervisor page."
+  }
+ ],
+ "SVISTA": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "SVISTA is a Serenity Systems/Parallels-era virtual machine product, real VMM."
+  }
+ ],
+ "SVISTA 2004": [
+  {
+   "of": "SVISTA",
+   "outcome": "left: alias of 'SVISTA', which is no tiered answer",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "Version-year variant of SVISTA."
+  }
+ ],
+ "SubVirt": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "SubVirt is a proof-of-concept VM-based rootkit, not a hypervisor product."
+  }
+ ],
+ "Sun xVM": [
+  {
+   "first_why": "Sun xVM was a brand including a Xen-based hypervisor (xVM Server) and VirtualBox.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "Sun's Xen-derived xVM Hypervisor, a distinct named product"
+  }
+ ],
+ "UTM": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "UTM is a macOS/iOS virtual machine app built on QEMU, a hosted VMM."
+  }
+ ],
+ "VMware Infrastructure": [
+  {
+   "first_why": "VMware's suite built around ESXi; product bundle, not the hypervisor itself.",
+   "found_n": 3,
+   "judge": "opus",
+   "of": "VMware ESXi",
+   "outcome": "aliased to VMware ESXi",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "Older name of VMware's ESX/ESXi-based server virtualisation suite"
+  }
+ ],
+ "VMware vSphere": [
+  {
+   "first_why": "vSphere is a suite/platform including ESXi; not clearly the hypervisor itself.",
+   "found_n": 3,
+   "judge": "opus",
+   "of": "VMware ESXi",
+   "outcome": "aliased to VMware ESXi",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "VMware's ESXi platform; free ESXi was sold as vSphere Hypervisor"
+  }
+ ],
+ "Win4Lin": [
+  {
+   "first_why": "Win4Lin ran Windows on Linux via a modified QEMU/virtualization; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "Ran Windows guests on Linux via Merge, later QEMU/KQEMU"
+  }
+ ],
+ "vkernel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "DragonFly BSD vkernel runs kernel as user process; virtual kernel, listed on Hypervisor page."
+  }
+ ],
+ "vx32": [
+  {
+   "first_why": "Vx32 is a user-level sandbox for x86 code; process-level, not clearly a VMM.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): Merge (Merge (software) is a Windows-on-Unix compatibility layer (Locus Merge), not a hypervisor; it is a disambiguation page and the name is a generic English word.); Win4Lin (Win4Lin ran Windows apps on Linux through a modified QEMU/kernel approach; its Wikipedia listing is only as discontinued Linux software, and it is closer to a compatibility product than a named hypervisor.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:56 UTC",
+   "why": "User-level x86 code sandbox, not a virtual machine monitor"
+  }
+ ]
+}

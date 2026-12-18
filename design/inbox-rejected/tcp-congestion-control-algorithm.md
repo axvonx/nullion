@@ -31,3 +31,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RFC 6675 SACK-based loss recovery | https:// www .rfc- editor .org /info /rfc6675 (suggested: race) — Loss recovery mechanism, out of scope.
 - TCP Congestion Control (RFC 5681) | https://doi.org/10.17487/RFC5681 (suggested: npe) — RFC title describing baseline algorithms, not a single named algorithm.
 - tcp_plb.c (suggested: race) — PLB is load balancing, not a window-adjusting algorithm; also a filename.
+
+## 2026-12-18
+
+- TFRC (suggested: leak) — Rate-based control for UDP/DCCP; does not adjust TCP's congestion window.
+- Limited Transmit | RFC3042 (suggested: race) — Loss-recovery send trigger; explicitly leaves cwnd unchanged.

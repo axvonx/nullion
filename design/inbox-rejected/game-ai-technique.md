@@ -79,3 +79,28 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - actor-critic (suggested: race) — General RL algorithm, not named as game-AI technique; like policy gradient.
+
+## 2026-12-18
+
+- expert system (suggested: leak) — General AI paradigm; scope names Rete-style rule systems, not expert systems broadly.
+- inverse reinforcement learning (suggested: race) — General ML method, not named as a game-AI technique.
+- genetic programming (suggested: leak) — General evolutionary method; neuroevolution is the listed game-AI form.
+- Action selection (suggested: race) — Generic AI problem, not a named technique.
+- Artificial neural network (suggested: npe) — General ML model; not a game-AI technique on its own.
+- Automated planning (suggested: leak) — Broad field or family, not a single named technique.
+- Constraint satisfaction (suggested: race) — General CS method, not named as a game-AI technique.
+- Cover system (suggested: leak) — Gameplay mechanic, not an agent decision technique.
+- Deep learning (suggested: npe) — Broad ML family, not a specific game-AI technique.
+- Dialogue tree (suggested: npe) — Dialogue structure, not an NPC decision or planning technique.
+- General video game playing (suggested: leak) — Research field and competition, not a technique.
+- Neuro-symbolic AI (suggested: race) — Broad family of approaches, not one named technique.
+- World models (suggested: race) — General ML concept, not a named game-AI technique.
+- Evolutionary algorithm (suggested: leak) — Family of general optimisation methods.
+- 3D Flight Navigation Using Sparse Voxel Octrees (suggested: race) — Chapter title, not a name a player would type.
+- Formations (suggested: leak) — Generic word; not a named technique alone.
+- Path caching and sharing (suggested: leak) — Description of an optimisation, not a named technique.
+- Petri Nets and AI Arbitration (suggested: race) — Chapter title; Petri nets are a general formalism.
+- Physics-based character control (suggested: race) — Animation and physics control, not NPC decision-making.
+- Possibility Maps for Opportunistic AI and Believable Worlds (suggested: heisenbug) — Full chapter title, not a typeable technique name.
+- Stochastic Grammars (suggested: race) — General formal-grammar method, not a game-AI technique.
+- Artificial stupidity (suggested: leak) — Design concept of deliberate errors, not a technique.

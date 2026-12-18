@@ -7,10 +7,10 @@
    "when": "2026-12-07"
   }
  ],
- "3002": [
+ "6502": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "3002",
+   "text": "6505",
    "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }
@@ -41,6 +41,12 @@
    "text": "80386SX",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
+   "text": "80386EX",
+   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "80486": [
@@ -103,14 +109,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
    "text": "AMD 29050 with on-chip FPU",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AMD Am292xx": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
-   "text": "AMD 292xx embedded processor",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -219,14 +217,6 @@
    "when": "2026-12-07"
   }
  ],
- "AMD K10 series APUs": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
-   "text": "K10 series APUs",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "AMD K10 series CPUs": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
@@ -257,20 +247,18 @@
    "text": "AMD K6-2",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
+   "text": "AMD K6-2-P",
+   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "AMD K6-2+": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
    "text": "AMD K6-2+",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "AMD K6-2P": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
-   "text": "AMD K6-2-P",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -307,12 +295,28 @@
    "when": "2026-12-06"
   }
  ],
+ "AMD Kyoto": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
+   "text": "Kyoto",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
  "AMD Llano": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
    "text": "AMD Llano",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
+  }
+ ],
+ "AMD Lucienne": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
+   "text": "Lucienne Ryzen 5000 APU series",
+   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
+   "when": "2026-12-07"
   }
  ],
  "AMD Opteron Athens": [
@@ -591,6 +595,14 @@
    "when": "2026-12-06"
   }
  ],
+ "Am29000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
+   "text": "AMD 292xx embedded processor",
+   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
  "Am386": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
@@ -771,14 +783,6 @@
    "text": "Avoton",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Baikal": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Baikal_CPU",
-   "text": "Russian microprocessor",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Banias": [
@@ -1595,14 +1599,6 @@
    "when": "2026-12-07"
   }
  ],
- "IBM RAD6000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/IBM_RAD6000",
-   "text": "Radiation-hardened computer",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "IBM RS64": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
@@ -1759,36 +1755,12 @@
    "when": "2026-12-07"
   }
  ],
- "Intel 80386EX": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "80386EX",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Intel 80C186": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
    "text": "80C186",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Intel AZ210": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Intel AZ210",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
- "Intel Atom CE": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Atom CE",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Intel Auburndale": [
@@ -1803,14 +1775,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Bloomfield",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Intel Bonnell / Saltwell": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Bonnell Saltwell",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -2001,22 +1965,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "P6",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Intel Penryn-3M": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Penryn-3M",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Intel Penryn-L": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Penryn-L",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -2218,14 +2166,6 @@
    "when": "2026-12-06"
   }
  ],
- "Kyoto": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
-   "text": "Kyoto",
-   "via": "unsure-recheck",
-   "when": "2026-12-06"
-  }
- ],
  "Lakefield": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
@@ -2264,14 +2204,6 @@
    "text": "Godson/Loongson",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Lucienne": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
-   "text": "Lucienne Ryzen 5000 APU series",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Lynnfield": [
@@ -2459,14 +2391,6 @@
    "source": "https://en.wikipedia.org/wiki/MN103",
    "text": "Microprocessor designed for embedded use",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "MOS Technology 6505": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "6505",
-   "via": "numeric recheck 2026-12-07",
    "when": "2026-12-07"
   }
  ],
@@ -2676,14 +2600,6 @@
    "when": "2026-12-07"
   }
  ],
- "Motorola MC10800": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Motorola_MC10800",
-   "text": "Family of microcontrollers",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Motorola MC14500": [
   {
    "source": "https://en.wikipedia.org/wiki/Motorola_MC14500",
@@ -2760,21 +2676,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
    "text": "V70",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "NEC V850": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "V850",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 186",
-   "text": "v850",
-   "under": "mamedev/mame/src/devices/cpu (dir names)",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -3139,9 +3040,7 @@
    "text": "Panther Lake",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Panther Lake High Power": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Panther Lake High Power",
@@ -3161,9 +3060,19 @@
    "text": "Core Penryn",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Penryn-QC": [
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
+   "text": "Penryn-3M",
+   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
+   "text": "Penryn-L",
+   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Penryn-QC",
@@ -3181,14 +3090,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Pentium 4",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Pentium 4 Extreme Edition": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Pentium 4 EE",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -3339,14 +3240,6 @@
    "when": "2026-12-06"
   }
  ],
- "PowerPC 5000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/PowerPC_5000",
-   "text": "Series of microprocessors",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "PowerPC 603": [
   {
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
@@ -3471,9 +3364,7 @@
    "text": "Prescott",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Prescott-2M": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Prescott-2M built on 0.09 μm",
@@ -3837,22 +3728,6 @@
    "when": "2026-12-06"
   }
  ],
- "Sandy Bridge-EP-8": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Sandy Bridge-EP-8",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Sandy Bridge-HE-4": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Sandy Bridge-HE-4",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Sapphire Rapids": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
@@ -3938,14 +3813,6 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Sossaman",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "SpursEngine": [
-  {
-   "source": "https://en.wikipedia.org/wiki/SpursEngine",
-   "text": "Microprocessor from Toshiba",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
  ],
@@ -4035,21 +3902,6 @@
    "when": "2026-12-06"
   }
  ],
- "TMS 1000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
-   "text": "TMS 1000",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-00.txt line 164",
-   "text": "tms1000",
-   "under": "mamedev/mame/src/devices/cpu (dir names)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "TMS34010": [
   {
    "source": "https://en.wikipedia.org/wiki/TMS34010",
@@ -4064,38 +3916,6 @@
    "text": "Temash",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Texas Instruments TMS1000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "Texas Instruments TMS1000",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Texas Instruments TMS1100": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "Texas Instruments TMS1100",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Texas Instruments TMS7000": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "Texas Instruments TMS7000",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Texas Instruments TMS7020": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_microprocessors",
-   "text": "Texas Instruments TMS7020",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "Texas Instruments TMS9900": [
@@ -4118,14 +3938,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Tigerton",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Tigerton-DC": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Tigerton-DC",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -4271,14 +4083,6 @@
    "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
    "text": "UltraSPARC T2",
    "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Unicore": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
-   "text": "Unicore",
-   "via": "unsure-recheck",
    "when": "2026-12-06"
   }
  ],
@@ -4434,22 +4238,6 @@
    "when": "2026-12-07"
   }
  ],
- "Wolfdale-CL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Wolfdale-CL",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Wolfdale-DP": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Wolfdale-DP",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Woodcrest": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
@@ -4490,26 +4278,10 @@
    "when": "2026-12-07"
   }
  ],
- "Xeon Phi": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Xeon_Phi",
-   "text": "Series of x86 manycore processors from Intel",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Yorkfield": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
    "text": "Yorkfield",
-   "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Yorkfield-6M": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
-   "text": "Yorkfield-6M",
    "via": "authority-finds.py (microprocessor.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

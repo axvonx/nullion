@@ -12,3 +12,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Klima03 (suggested: heisenbug) — Klima03 is an RFC reference citation label, not an attack name
+
+## 2026-12-18
+
+- TEMPEST (suggested: leak) — NSA emanation-security standard codename, not an attack method
+- SigSpoof (suggested: heisenbug) — SigSpoof is a GnuPG signature-spoofing bug, a vulnerability not a cryptanalytic method.

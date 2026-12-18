@@ -64,13 +64,14 @@ id: package-manager · domain: languages-tools · status: approved
 - Paket (auto)
 - Unity Package Manager | upm (auto)
 - Cask (auto)
-- PPM (auto)
+- PPM | Perl Package Manager (auto)
 - Racket Packages (auto)
 - Chromebrew (auto)
+- CPM | CMake Package Manager (auto)
 
 ## Race condition
 - XBPS | X Binary Package System (auto)
-- pkgsrc (auto)
+- pkgsrc | NetBSD Packages Collection (auto)
 - Nimble (auto)
 - Julia Pkg | Pkg (auto)
 - PackageKit (auto)
@@ -85,7 +86,7 @@ id: package-manager · domain: languages-tools · status: approved
 - Hunter (auto)
 - Munki (auto)
 - Ninite (auto)
-- OPM (auto)
+- OPM | OpenResty Package Manager (auto)
 - Pacstall (auto)
 - Pamac (auto)
 - Puppy Package Manager (auto)
@@ -109,6 +110,8 @@ id: package-manager · domain: languages-tools · status: approved
 - psc-package (auto)
 - smackage (auto)
 - Automatix (auto)
+- PlatformIO | PlatformaIO (auto)
+- Rpmdrake (auto)
 
 ## Heisenbug
 - eepm | Easy Package Manager (auto)
@@ -153,7 +156,7 @@ id: package-manager · domain: languages-tools · status: approved
 - apt-cyg (auto)
 - basher (auto)
 - bpkg (auto)
-- jpm (auto)
+- jpm | Janet package manager (auto)
 - rosdep (auto)
 - slapt-get (auto)
 - swaret (auto)
@@ -174,26 +177,15 @@ id: package-manager · domain: languages-tools · status: approved
 - Listaller (auto)
 - M23 software distribution system (auto)
 - Optware (auto)
+- XPM (auto)
+- Ultimatix | Ultamatix (auto)
+- Web Platform Installer (auto)
 
 ## Bit Flip
 - Cabal
   note: Haskell's Cabal gave its name to "cabal hell", the widely retold term for its notoriously unresolvable dependency-version conflicts.
 
 ## Inbox
-- CPM (suggested: leak)
-- Leiningen (suggested: leak)
-- PlatformIO | PlatformaIO (suggested: race)
-- RepoFlow (suggested: heisenbug)
-- XPM (suggested: heisenbug)
 - #inqlude (suggested: heisenbug)
-- Cygwin Package Manager | Cygwin 's package manager (suggested: race)
-- OST (suggested: heisenbug)
 - Stable | pony-stable (suggested: race)
 - progsbase (suggested: heisenbug)
-- EDOS (suggested: heisenbug)
-- GNOME Software (suggested: race)
-- Rpmdrake (suggested: race)
-- Software Updater (suggested: race)
-- Ubuntu Software Center (suggested: race)
-- Ultimatix | Ultamatix (suggested: heisenbug)
-- Web Platform Installer (suggested: heisenbug)

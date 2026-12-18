@@ -26,3 +26,24 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - RDFS (suggested: race) — RDF Schema is a data vocabulary/schema, a data format rather than instructions.
 - SKOS (suggested: race) — SKOS is an RDF vocabulary for data, not a language carrying instructions.
 - PEBL (suggested: heisenbug) — PEBL is software; its language is a minor scripting part, not clearly a DSL.
+
+## 2026-12-18
+
+- ActionScript (suggested: leak) — General-purpose ECMAScript language for writing arbitrary programs, not one domain
+- CLEO (suggested: race) — General business programming language, COBOL-like; not domain-limited
+- GAUSS (suggested: race) — Numerical/statistical matrix language like MATLAB; Out rule
+- GNU Data Language (suggested: race) — IDL-compatible numerical array language; general-purpose like MATLAB
+- Processing | Java Processing (suggested: race) — Java-based general-purpose language; arts focus does not limit domain
+- LPC (suggested: leak) — C-like general-purpose language merely used for MUDs
+- MUMPS (suggested: race) — General-purpose language with built-in database; used for arbitrary programs
+- Pascal Script (suggested: heisenbug) — General embeddable Pascal scripting, no specific domain
+- Speakeasy (suggested: heisenbug) — Numerical computing environment like MATLAB; Out rule
+- Agora (suggested: heisenbug) — General-purpose prototype-based research language
+- Binary Modular Dataflow Machine (suggested: heisenbug) — Parallel runtime system, not a domain language
+- LINC-8 (suggested: heisenbug) — A DEC computer, not a language
+- Ubercode (suggested: heisenbug) — General-purpose RAD language
+- YASS (suggested: heisenbug) — Bioinformatics software tool, not a language
+- Scene description language | dbr :Scene_description_language (suggested: race) — Scene description language is a generic category label, not a named language
+- RDF (suggested: race) — RDF is a data model, not a language for instructions
+- DialogOS (suggested: heisenbug) — A dialog-system IDE/tool, not a named language
+- Object Description Language (suggested: heisenbug) — COM type-library interface schema, like protobuf IDL which scope excludes

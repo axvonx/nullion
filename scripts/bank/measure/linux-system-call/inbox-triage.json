@@ -1,0 +1,14 @@
+{
+ "wait3": [
+  {
+   "first_why": "Has a man2 page, but wait3 is a libc wrapper over wait4, not a table syscall.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "Documented in man-pages section 2 (wait3.2); scope accepts man2 listings."
+  }
+ ]
+}

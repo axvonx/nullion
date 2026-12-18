@@ -70,3 +70,18 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - 2300 (suggested: heisenbug) — Bare number fragment; not a typeable model name.
 - 2400 (suggested: heisenbug) — Bare number fragment; not a typeable model name.
 - MicroVAX 78032 (suggested: race) — 78032 is the MicroVAX processor chip, excluded by scope.
+
+## 2026-12-18
+
+- DQ132 (suggested: heisenbug) — DQ132 is a DECserver/QBUS module code, not a computer
+- DQ153 (suggested: heisenbug) — DQ153 is a Q-bus option board code, not a computer
+- DQ686 (suggested: heisenbug) — DQ686 is a Q-bus controller board, not a computer
+- DQ696 (suggested: heisenbug) — DQ696 is a Q-bus controller board, not a computer
+- Portable 1st generation Plus (suggested: heisenbug) — Page noise from the AlphaServer table, not a DEC machine name
+- QD21 (suggested: heisenbug) — QD21 is a Q-bus board code, not a computer
+- QT13 (suggested: heisenbug) — QT13 is a Q-bus module code, not a computer
+- QT14 (suggested: heisenbug) — QT14 is a Q-bus module code, not a computer
+- QTS30 (suggested: heisenbug) — QTS30 is a module code, not a computer
+- R215F (suggested: heisenbug) — R215F is a disk drive, not a computer
+- SZ12 (suggested: heisenbug) — SZ12 is a serial line board, not a computer
+- SZ16 (suggested: heisenbug) — SZ16 is a serial line board, not a computer

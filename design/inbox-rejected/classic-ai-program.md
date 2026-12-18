@@ -20,3 +20,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Cepheus (suggested: heisenbug) — Cepheus, the poker bot, dates from 2015.
 - Discovery system (suggested: heisenbug) — Discovery system is a generic concept, not a named program.
+
+## 2026-12-18
+
+- Chess Informant Expert (suggested: heisenbug) — Chess Informant database product, not an AI engine.
+- TBS MMOTBS (suggested: heisenbug) — Genre abbreviation fragment, not a named AI program.
+- Coupled pattern learner (suggested: heisenbug) — Algorithm component inside NELL, not a standalone named system.
+- Rules extraction system family (suggested: heisenbug) — Rules extraction system family is a category of methods, not one named system.

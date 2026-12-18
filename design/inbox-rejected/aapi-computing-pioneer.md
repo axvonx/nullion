@@ -40,3 +40,20 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Irene Ng (suggested: heisenbug) — Irene Ng is an actress, not computing.
 - Ivan Shaw (suggested: heisenbug) — Ivan Shaw is a football player, not computing.
 - Kaleo Moylan (suggested: heisenbug) — Kaleo Moylan is an actor, not computing.
+
+## 2026-12-18
+
+- Chih-Tang Sun (suggested: race) — Garbled name; the real person is Chih-Tang Sah
+- Shih-Fu Chang (suggested: heisenbug) — Classified only as Taiwanese; no AAPI classification
+- Coral Wong Pietsch (suggested: heisenbug) — Judge, not notable in computing
+- Corrie Lothrop (suggested: heisenbug) — Gymnast, not computing
+- Flora Chan (suggested: heisenbug) — Actress, not computing
+- Florence Choe (suggested: heisenbug) — Navy officer, not computing
+- Ivan Dorschner (suggested: heisenbug) — Filipino-American actor and comedian, not computing
+- Jade Wu (suggested: heisenbug) — Actress and playwright, not computing
+- Kai Huang (suggested: heisenbug) — Video game peripheral/publisher founder, no own article; not computing notability
+- Kaitlyn Chen (suggested: heisenbug) — Basketball player
+- Kinjiro Matsudaira (suggested: heisenbug) — Mayor and non-computing inventor
+- Kris Dim (suggested: heisenbug) — Bodybuilder
+- Liu Jipiao (suggested: heisenbug) — Chinese architect and painter
+- Kavita Bala (suggested: race) — Classified only as Indian computer scientist; scope excludes nationality-only

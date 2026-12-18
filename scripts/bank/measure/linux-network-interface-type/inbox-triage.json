@@ -1,0 +1,26 @@
+{
+ "ip6gre / ip6gretap": [
+  {
+   "first_why": "Man page heading joining two real types, ip6gre and ip6gretap; needs splitting.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "Man page heading joining two types; add ip6gre and ip6gretap separately."
+  }
+ ],
+ "macvlan / macvtap": [
+  {
+   "first_why": "Heading joining macvlan and macvtap, two distinct types; macvlan is already an answer.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:59 UTC",
+   "why": "Heading joining two types; macvlan exists, add macvtap separately."
+  }
+ ]
+}

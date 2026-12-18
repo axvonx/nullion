@@ -1,0 +1,14 @@
+{
+ "DL Boost": [
+  {
+   "first_why": "Intel marketing umbrella for AVX-512 VNNI/BF16; not clearly its own extension, so owner decides.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (DL Boost is Intel's marketing name for a bundle of AVX-512 features (VNNI, BF16), not its own named SIMD extension; the specific extensions are AVX-512 VNNI / AVX-VNNI, so it is an umbrella brand rather than a distinct instruction set entry.)",
+   "run": "precision check 0/1; flagged (stayed in the Inbox): DL Boost (DL Boost is Intel's marketing name for a bundle of AVX-512 features (VNNI, BF16), not its own named SIMD extension; the specific extensions are AVX-512 VNNI / AVX-VNNI, so it is an umbrella brand rather than a distinct instruction set entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:01 UTC",
+   "why": "Intel's vendor brand for its VNNI/BF16 SIMD instruction extensions; brand names count."
+  }
+ ]
+}

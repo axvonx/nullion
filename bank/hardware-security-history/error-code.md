@@ -133,10 +133,5 @@ id: error-code · domain: hardware-security-history · status: approved
 
 ## Inbox
 - Chipkill (suggested: leak)
-- Memory ProteXion (suggested: heisenbug)
-- RAIM | Redundant array of independent memory (suggested: heisenbug)
 - SFV (Simple File Verification) | SFV (suggested: race)
-- Summation check (suggested: leak)
-- Triple modular redundancy (suggested: npe)
 - Snake-in-the-box code | Snake-in-the-box (suggested: heisenbug)
-- Modulo-N code (suggested: leak)

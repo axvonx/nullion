@@ -1,0 +1,395 @@
+{
+ "JPEG 2000": [
+  {
+   "first_why": "JPEG 2000 is mainly lossy codec with a lossless mode; scope excludes JPEG family parts",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Has a reversible lossless mode; lossless image codecs count, like lossless WebP"
+  }
+ ],
+ "JPEG XL": [
+  {
+   "first_why": "JPEG XL has lossless mode (modular); mixed codec, scope lists lossless image codecs",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Its modular mode is a well-known lossless image codec"
+  }
+ ],
+ "JPEG XR": [
+  {
+   "first_why": "JPEG XR supports lossless mode but is mainly a lossy codec",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Supports lossless image coding; listed on Wikipedia's lossless compression page"
+  }
+ ],
+ "LZFSE/LZVN": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Apple's LZFSE is a named lossless algorithm (LZ plus FSE)"
+  }
+ ],
+ "LZSSE2": [
+  {
+   "first_why": "LZSSE variant of LZSS with SSE; version-string name, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "LZSSE family variant by Conor Stokes, SIMD LZSS-style coder"
+  }
+ ],
+ "LZSSE4": [
+  {
+   "first_why": "LZSSE variant of LZSS with SSE; version-string name, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "LZSSE family variant, distinct coder from LZSSE2 and LZSSE8"
+  }
+ ],
+ "LZSSE4-Fast": [
+  {
+   "first_why": "LZSSE variant of LZSS with SSE; version-string name, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "LZSSE4",
+   "outcome": "left: alias of 'LZSSE4', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Fast-parser mode of LZSSE4"
+  }
+ ],
+ "LZSSE8": [
+  {
+   "first_why": "LZSSE variant of LZSS with SSE; version-string name, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "LZSSE family variant, distinct coder"
+  }
+ ],
+ "MemLZ": [
+  {
+   "first_why": "MemLZ is an LZ-type compressor library; obscure, unclear algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Named LZ-type lossless compressor benchmarked in lzbench"
+  }
+ ],
+ "OpenZL": [
+  {
+   "first_why": "OpenZL is Meta's format-aware compression framework; real but framework vs algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Meta's named format-aware lossless compression framework"
+  }
+ ],
+ "Pack200": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Pack200 is a named Java archive compression scheme using lossless transforms plus gzip"
+  }
+ ],
+ "SDCH": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "SDCH is a dictionary-based lossless compression scheme (Shared Dictionary Compression for HTTP)"
+  }
+ ],
+ "SLZ": [
+  {
+   "first_why": "SLZ is a fast zlib-compatible DEFLATE compressor; implementation vs algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DEFLATE",
+   "outcome": "aliased to DEFLATE",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Stateless DEFLATE encoder implementation, not a distinct algorithm"
+  }
+ ],
+ "SLZ gzip": [
+  {
+   "of": "SLZ",
+   "outcome": "left: alias of 'SLZ', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "SLZ gzip is the SLZ gzip-format output mode"
+  }
+ ],
+ "SQUOZE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "SQUOZE is a lossless text compression scheme for symbol storage"
+  }
+ ],
+ "Set redundancy compression": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Set redundancy compression is a named lossless method"
+  }
+ ],
+ "SheerVideo": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "SheerVideo is a named lossless video codec family"
+  }
+ ],
+ "Tamp": [
+  {
+   "first_why": "Tamp is a small embedded LZ-based compressor; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Named LZSS-based embedded lossless compressor"
+  }
+ ],
+ "Terse": [
+  {
+   "first_why": "Terse is an IBM compression format/program; format vs algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "IBM's named lossless compression algorithm and format"
+  }
+ ],
+ "Tornado": [
+  {
+   "first_why": "Tornado is Bulat Ziganshin's compressor; program vs algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Bulat Ziganshin's LZ compressor; Wikipedia hit is a namesake"
+  }
+ ],
+ "UCL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "UCL is a real LZ-based lossless compression library by Oberhumer"
+  }
+ ],
+ "Zling": [
+  {
+   "first_why": "Zling is an LZ77 plus Huffman compressor; program-named",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Named ROLZ plus Huffman lossless compressor"
+  }
+ ],
+ "bsc": [
+  {
+   "first_why": "bsc is a block-sorting compressor program; algorithm vs program unclear, version string alias",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "libbsc block-sorting compressor, like bzip2 in the block-sorting sub-kind"
+  }
+ ],
+ "bzip3": [
+  {
+   "first_why": "bzip3 is BWT/LZP/CM compressor; program-named, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Named BWT-based block-sorting compressor, successor in spirit to bzip2"
+  }
+ ],
+ "fast-lzma2": [
+  {
+   "of": "LZMA",
+   "outcome": "aliased to LZMA",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Fast LZMA2 is an LZMA2 implementation variant"
+  }
+ ],
+ "gpucompact 1.1": [
+  {
+   "first_why": "obscure GPU compressor; unclear algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Unknown GPU compressor; cannot confirm what it is"
+  }
+ ],
+ "mbrotli": [
+  {
+   "of": "Brotli",
+   "outcome": "aliased to Brotli",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "mbrotli is a Brotli wrapper/implementation"
+  }
+ ],
+ "misa77": [
+  {
+   "first_why": "misa77 is an LZ77 compressor; obscure, versions probably same answer",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Named LZ77-family lossless compressor"
+  }
+ ],
+ "misa77 0.9.0": [
+  {
+   "first_why": "misa77 is an LZ77 compressor; version string of same item as line 14",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "misa77",
+   "outcome": "left: alias of 'misa77', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Version string of misa77"
+  }
+ ],
+ "mzstd 0.2.15": [
+  {
+   "first_why": "mzstd appears to be a Zstandard variant or implementation; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Possibly a Zstandard variant or fork; cannot confirm"
+  }
+ ],
+ "rzip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "rzip uses long-range redundancy matching plus bzip2; named lossless algorithm"
+  }
+ ],
+ "wflz 2015-09-16": [
+  {
+   "first_why": "wflz is a small LZ compressor; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Named small LZ lossless compressor"
+  }
+ ],
+ "yalz77": [
+  {
+   "first_why": "yalz77 is an LZ77 compressor; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Named LZ77 lossless compressor"
+  }
+ ],
+ "yappy 2014-03-22": [
+  {
+   "first_why": "yappy is a fast LZ-type compressor; obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Named fast LZ-type lossless compressor"
+  }
+ ],
+ "zxc": [
+  {
+   "first_why": "zxc is a recent compressor; unclear algorithm",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:31 UTC",
+   "why": "Unknown recent compressor; Wikipedia hit is a namesake"
+  }
+ ]
+}

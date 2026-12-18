@@ -1,0 +1,306 @@
+{
+ "BTDi": [
+  {
+   "first_why": "BTDi is unclear; likely a module or interface term, needs owner check.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Unknown term; no article or description to identify it"
+  }
+ ],
+ "Battery-backed RAM": [
+  {
+   "first_why": "Battery-backed RAM is SRAM with a battery; configuration rather than distinct technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Named non-volatile RAM approach, like NVDIMM"
+  }
+ ],
+ "CRAM": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "CRAM (Computational RAM / Cryptographic RAM) is a named memory technology; ambiguous but listed in Data_storage."
+  }
+ ],
+ "CXL memory": [
+  {
+   "first_why": "CXL is an interconnect; CXL memory is expanders, not a cell technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Memory attached over the CXL interconnect, not a memory technology"
+  }
+ ],
+ "DDR2 SDRAM": [
+  {
+   "of": "DDR2",
+   "outcome": "left: alias of 'DDR2', which is no tiered answer",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "DDR2 SDRAM is the full name of DDR2."
+  }
+ ],
+ "DDR3 SDRAM": [
+  {
+   "of": "DDR3",
+   "outcome": "left: alias of 'DDR3', which is no tiered answer",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "DDR3 SDRAM is the full name of DDR3."
+  }
+ ],
+ "DDR3L-RS": [
+  {
+   "first_why": "DDR3L-RS is a DDR3 low-voltage variant; may be an alias of DDR3.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "DDR3",
+   "outcome": "left: alias of 'DDR3', which is no tiered answer",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Low-voltage reduced-standby variant of DDR3"
+  }
+ ],
+ "Dimond ring": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Dimond ring is a historical core-like memory element, historical main memory."
+  }
+ ],
+ "Direct-view bistable storage tube": [
+  {
+   "first_why": "Storage tube is display tech, though related to Williams-tube style memory.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Display storage tube for CRT terminals, not computer memory"
+  }
+ ],
+ "EOS memory": [
+  {
+   "first_why": "EOS memory was a 1970s memory product; technology versus product unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "IBM ECC-on-SIMM memory module technology"
+  }
+ ],
+ "Electronic quantum holography": [
+  {
+   "first_why": "Electronic quantum holography is an experimental storage concept; scope excludes quantum memory.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Quantum storage concept; the scope excludes quantum memory"
+  }
+ ],
+ "Floating-gate MOS memory": [
+  {
+   "outcome": "left: the precision guard flagged it (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Floating-gate MOS memory is the cell technology behind EPROM and flash."
+  }
+ ],
+ "Floating-gate MOSFET": [
+  {
+   "first_why": "Floating-gate MOSFET is the cell device underlying flash; borderline component, not memory type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Floating-gate cell technology underlying EPROM, EEPROM and flash"
+  }
+ ],
+ "Geer tube": [
+  {
+   "first_why": "Geer tube is a historical CRT-based memory tube; plausible but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Early colour television display tube, not computer memory"
+  }
+ ],
+ "Holographic data storage": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Holographic data storage is a storage medium, out by default."
+  }
+ ],
+ "Linear Flash": [
+  {
+   "first_why": "Linear Flash is a PC Card flash format; product or storage format, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "PC Card memory card format, which belongs to removable storage"
+  }
+ ],
+ "Memtransistor": [
+  {
+   "first_why": "Memtransistor is a research memristive transistor; emerging memory, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Emerging memristive memory device, akin to the memristor"
+  }
+ ],
+ "NOMFET": [
+  {
+   "first_why": "NOMFET is a nanoparticle organic memory transistor; research device, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Research organic memory transistor, listed under computer storage devices"
+  }
+ ],
+ "NoRMA": [
+  {
+   "first_why": "NoRMA is obscure; unclear whether it is a memory technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Memory access architecture model like NUMA, not a technology"
+  }
+ ],
+ "Processor registers": [
+  {
+   "first_why": "Processor registers are on-chip memory but not a named technology; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Named on-chip memory, like CPU cache"
+  }
+ ],
+ "Reflective memory": [
+  {
+   "first_why": "Reflective memory is a networked shared-memory scheme; not a cell technology.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Networked shared-memory scheme, not a storage technology"
+  }
+ ],
+ "Registered memory": [
+  {
+   "first_why": "Registered memory is a DIMM buffering type; module standard-like, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Buffered RDIMM module type, a named module standard"
+  }
+ ],
+ "Replay Protected Memory Block": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "RPMB is a protected partition feature of eMMC, not a memory technology."
+  }
+ ],
+ "Serial Port Memory Technology": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Serial Port Memory Technology is a named DRAM-related memory standard."
+  }
+ ],
+ "Spin-transfer torque RAM": [
+  {
+   "of": "Spin-transfer torque magnetic RAM",
+   "outcome": "left: alias of 'Spin-transfer torque magnetic RAM', which is no tiered answer",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "STT-RAM is the same as spin-transfer torque magnetic RAM; line 20 spells it fully."
+  }
+ ],
+ "Spin-transfer torque magnetic RAM": [
+  {
+   "outcome": "left: the precision guard flagged it (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.)",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "STT-MRAM is a named emerging non-volatile memory."
+  }
+ ],
+ "Thin film": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "Thin film is a general material technique, not a memory technology."
+  }
+ ],
+ "ULLtraDIMM": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/2; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Processor registers (Registers are CPU architectural storage, not a named memory technology; also plural inflection of an architecture concept outside the listed sub-kinds.); Floating-gate MOS memory (Wikipedia list item is a navigation/description fragment (MOS memory floating-gate) and refers to the floating-gate cell underlying flash/EEPROM, not a distinct named technology.); Spin-transfer torque magnetic RAM (Variant of MRAM (STT-MRAM); counted as a form of an existing answer, and the Wikipedia article is about spin-transfer torque, a namesake.); Floating-gate MOSFET (A transistor device type, not a named memory technology itself; it is the cell underlying flash/EEPROM, which are the proper entries.); CRAM (Listed on the Data storage template, but the Wikipedia page is a disambiguation. CRAM (NCR Card Random Access Memory) was a magnetic card mass-storage device, which is a storage product rather than a memory technology. 'Chalcogenide RAM' (CRAM) is an alias of phase-change memory, so it would be an alias either way.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:59 UTC",
+   "why": "ULLtraDIMM is a single product, out per scope."
+  }
+ ]
+}

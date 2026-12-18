@@ -18,6 +18,9 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - counter (auto)
 - RW-Set (auto)
 
+## Memory leak
+- Op-based counter | CRDT.Cm.Counter (auto)
+
 ## Race condition
 - Max-register | CRDT.Cv.Max (auto)
 
@@ -43,6 +46,7 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 - Fugue (auto)
 - PN-Set (auto)
 - Logoot (auto)
+- Replayable Event Graph (auto)
 
 ## Bit Flip
 - Kleppmann's replicated tree
@@ -50,7 +54,3 @@ id: conflict-free-replicated-data-type · domain: data-graphics-algorithms · st
 
 ## Inbox
 - Continuous Sequence (suggested: leak)
-- Op-based counter | CRDT.Cm.Counter (suggested: leak)
-- Replayable Event Graph (suggested: heisenbug)
-- Replicated Object Notation (suggested: race)
-- Rich-CRDTs (suggested: race)

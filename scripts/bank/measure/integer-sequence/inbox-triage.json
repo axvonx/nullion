@@ -1,0 +1,435 @@
+{
+ "2^n + 1": [
+  {
+   "first_why": "Real OEIS sequence, descriptive formula name; borderline as named sequence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Formula description with no common name."
+  }
+ ],
+ "A000918 (2^n - 2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Arithmetico-geometric sequence": [
+  {
+   "first_why": "Real Wikipedia sequence type, but a class with non-integer members possible.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "General sequence type, generally non-integer."
+  }
+ ],
+ "Binomial(n,4)": [
+  {
+   "first_why": "Real OEIS sequence, formula-style name; pentatope numbers is the common name.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Pentatope numbers",
+   "outcome": "aliased to pentatope numbers",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Binomial(n,4) is the pentatope numbers."
+  }
+ ],
+ "Catalan pseudoprime": [
+  {
+   "first_why": "Set of composite numbers; named pseudoprimes are sequences in OEIS, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named pseudoprime sequence, like Carmichael numbers."
+  }
+ ],
+ "Catalan's triangle": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Catalan's triangle is a named integer triangle array, standard in OEIS."
+  }
+ ],
+ "Centered polyhedral number": [
+  {
+   "first_why": "Family of figurate numbers; named type rather than a single sequence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named figurate-number family, allowed as a sequence family."
+  }
+ ],
+ "Characteristic function of 0": [
+  {
+   "first_why": "Real OEIS sequence (1,0,0,...) but descriptive name; owner decides on OEIS-only titles.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Unnamed OEIS entry identified only by description."
+  }
+ ],
+ "Cunningham chain": [
+  {
+   "first_why": "Chains of primes are sequences of primes but more a structure than one sequence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Finite prime chains, a structure, not one integer sequence."
+  }
+ ],
+ "Directed graphs": [
+  {
+   "first_why": "Real OEIS counting sequence, name is terse and descriptive.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Terse OEIS description, not a sequence name."
+  }
+ ],
+ "Divisor function σ": [
+  {
+   "first_why": "Divisor function is an arithmetic function; sigma sequence acceptable but name is function-like.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Divisor-sum sigma is explicitly a scoped sub-kind."
+  }
+ ],
+ "Divisor summatory function": [
+  {
+   "first_why": "Summatory function of divisor counts; function reading but has integer sequence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Arithmetic function as an integer sequence D(n)."
+  }
+ ],
+ "Fibonacci numbers minus one": [
+  {
+   "first_why": "Real OEIS sequence, descriptive name derived from Fibonacci.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Descriptive OEIS title derived from Fibonacci, no common name."
+  }
+ ],
+ "Fibonacci word": [
+  {
+   "first_why": "Fibonacci word is a binary word; integer sequence reading borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Infinite binary word, an OEIS sequence like Thue-Morse."
+  }
+ ],
+ "Fractal sequence": [
+  {
+   "first_why": "Real Wikipedia integer-sequence category article, but a property class of sequences, not a specific sequence.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "A property class of sequences, not one named sequence with a rule."
+  }
+ ],
+ "Initial digit of 2^n": [
+  {
+   "first_why": "Real OEIS sequence, descriptive name; not commonly named.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Unnamed OEIS entry identified only by description."
+  }
+ ],
+ "JPL sequence": [
+  {
+   "first_why": "Binary telecom sequence of 0/1 values; borderline integer sequence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named binary sequence construction from telecom, like de Bruijn or Gold sequences"
+  }
+ ],
+ "Labeled trees (Cayley)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Langford pairing": [
+  {
+   "first_why": "A pairing structure/arrangement, with Langford sequence counts; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Langford sequences: named integer sequences arranged by a spacing rule, standard in literature"
+  }
+ ],
+ "Parity sequence (n mod 2)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Pillai sequence": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Pillai sequence is a named integer sequence listed in the integer sequence category."
+  }
+ ],
+ "Products of consecutive primes": [
+  {
+   "first_why": "Real OEIS sequence, descriptive name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Descriptive phrase; mismatched A-number; no common name."
+  }
+ ],
+ "Regions formed by diagonals of a convex n-gon": [
+  {
+   "first_why": "Real OEIS sequence (Moser's circle problem-like), descriptive name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Unnamed OEIS entry identified only by description."
+  }
+ ],
+ "Rooted non-separable planar maps with n edges": [
+  {
+   "first_why": "Real OEIS counting sequence, descriptive name only.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Unnamed OEIS entry identified only by description."
+  }
+ ],
+ "Rooted planar bridgeless cubic maps": [
+  {
+   "first_why": "Real OEIS counting sequence, descriptive name only.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Unnamed OEIS entry identified only by description."
+  }
+ ],
+ "Sidon sequence": [
+  {
+   "first_why": "Class of sequences, not a single sequence; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Named sequence family in additive number theory, like Beatty sequences"
+  }
+ ],
+ "Sign sequence": [
+  {
+   "first_why": "Sequence of ±1 values; family name, borderline as integer sequence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Generic term for any ±1 sequence; no defining rule"
+  }
+ ],
+ "Smallest prime >= n": [
+  {
+   "first_why": "Real OEIS sequence, descriptive name rather than common name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Unnamed OEIS entry identified only by description."
+  }
+ ],
+ "Square-difference-free set": [
+  {
+   "first_why": "A set of integers with property; no single enumeration rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Studied as sets with a property, not a named enumerated sequence"
+  }
+ ],
+ "Subfactorial numbers (derangements)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "Sum of partition numbers": [
+  {
+   "first_why": "Real OEIS sequence, descriptive name; partial sums of partition numbers.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Unnamed OEIS entry identified only by description."
+  }
+ ],
+ "Sum-of-four-squares representation count": [
+  {
+   "first_why": "Real OEIS sequence, descriptive name; theta-series coefficients of sums of four squares.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Unnamed OEIS entry identified only by description."
+  }
+ ],
+ "Sums of squares": [
+  {
+   "first_why": "Generic description; sums of squares numbers are a sequence but vague.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Vague generic description, not a named sequence."
+  }
+ ],
+ "integer square root sequence": [
+  {
+   "first_why": "Real OEIS sequence floor(sqrt(n)); descriptive name.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Function named as a sequence of values, like popcount sequence."
+  }
+ ],
+ "k-regular sequence": [
+  {
+   "first_why": "A class of automatic-like sequences, not one specific named sequence.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "A class of sequences, like automatic sequences, not one sequence."
+  }
+ ],
+ "n^n": [
+  {
+   "first_why": "Real OEIS sequence n^n; formula-style name, hard to type.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:30 UTC",
+   "why": "Formula with no common sequence name."
+  }
+ ],
+ "posets (unlabeled)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ],
+ "sum of divisors (sigma)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 1/1; flagged (stayed in the Inbox): Catalan pseudoprime (A set of composite numbers (pseudoprimes), not a defined named sequence; though in the Integer sequences category, it is a set of numbers without enumeration rule as a sequence. Borderline, but Carmichael-type pseudoprime sets are accepted in scope, so reconsider.); JPL sequence (A binary sequence used in telecommunications ranging codes, not an integer sequence in the numerical sense; not in the Integer sequences category.); Fibonacci word (A binary word/string of 0s and 1s, not an integer sequence in the sense of the prompt, though in the category; the Fibonacci recurrence is on strings.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:30 UTC",
+   "why": ""
+  }
+ ]
+}

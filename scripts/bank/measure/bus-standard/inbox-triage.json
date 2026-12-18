@@ -1,0 +1,627 @@
+{
+ "AC'97": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "AC'97 is an audio codec interface standard linking codec and controller; peripheral interface."
+  }
+ ],
+ "APbus 32-bit/25": [
+  {
+   "first_why": "Sony NEWS APbus workstation bus; real but obscure, width/speed variant string.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "APbus",
+   "outcome": "aliased to APbus",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Width/speed variant of Sony NEWS APbus"
+  }
+ ],
+ "ATA over Ethernet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "ATA over Ethernet is a real storage network protocol/interface standard."
+  }
+ ],
+ "Bluetooth 1.1": [
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Version of Bluetooth, not counted separately."
+  }
+ ],
+ "Bluetooth 2.0+EDR": [
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Version of Bluetooth, not counted separately."
+  }
+ ],
+ "Bluetooth 3.0": [
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Version of Bluetooth, not counted separately."
+  }
+ ],
+ "Bluetooth 4.0": [
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Version of Bluetooth, not counted separately."
+  }
+ ],
+ "Bluetooth 5.0": [
+  {
+   "of": "Bluetooth",
+   "outcome": "left: alias of 'Bluetooth', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Version of Bluetooth, not counted separately."
+  }
+ ],
+ "Channel I/O": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Channel I/O is a mainframe I/O bus architecture."
+  }
+ ],
+ "Commodore C2N": [
+  {
+   "first_why": "Datasette cassette interface; peripheral interface but name is a long product string.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Datasette tape drive product, not an interface standard name"
+  }
+ ],
+ "DDR": [
+  {
+   "first_why": "DDR is a memory interface; memory bus, but generic name and disambiguation page.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "DDR is a memory type, not a bus or peripheral interface"
+  }
+ ],
+ "DDR2": [
+  {
+   "first_why": "DDR2 memory interface standard; whether memory types count as buses is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Memory type standard, not a bus or peripheral interface"
+  }
+ ],
+ "DDR3": [
+  {
+   "first_why": "DDR3 memory interface standard; whether memory types count as buses is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Memory type standard, not a bus or peripheral interface"
+  }
+ ],
+ "DDR4": [
+  {
+   "first_why": "DDR4 memory interface standard; whether memory types count as buses is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Memory type standard, not a bus or peripheral interface"
+  }
+ ],
+ "Dock connector": [
+  {
+   "first_why": "Dock connector is a connector, not clearly a named bus standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Generic connector type, not a named standard"
+  }
+ ],
+ "Dual-link DVI": [
+  {
+   "of": "DVI",
+   "outcome": "aliased to DVI",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Dual-link is a mode of DVI, a variant."
+  }
+ ],
+ "FCoE": [
+  {
+   "of": "Fibre Channel over Ethernet",
+   "outcome": "left: alias of 'Fibre Channel over Ethernet', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "FCoE is the abbreviation of Fibre Channel over Ethernet."
+  }
+ ],
+ "Fibre Channel over Ethernet": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Fibre Channel over Ethernet is a storage bus/interface standard, in storage buses category."
+  }
+ ],
+ "Foundation Fieldbus H1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Foundation Fieldbus H1 is a real fieldbus standard."
+  }
+ ],
+ "General Motors Local Area Network": [
+  {
+   "first_why": "GMLAN is an automotive network, a vehicle bus rather than computer bus.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Automotive vehicle network, out of computer bus scope"
+  }
+ ],
+ "General-Purpose Serial Interface": [
+  {
+   "first_why": "GPSI is an Ethernet MAC-PHY interface; not clearly a bus/peripheral standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Named Ethernet MAC-PHY serial interface standard"
+  }
+ ],
+ "HP GSC-1X": [
+  {
+   "first_why": "HP GSC is a real bus; speed-variant name 1X, unclear counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP GSC",
+   "outcome": "left: alias of 'HP GSC', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Speed variant of HP GSC bus"
+  }
+ ],
+ "HP GSC-2X": [
+  {
+   "first_why": "HP GSC is a real bus; speed-variant name 2X, unclear counted separately.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "HP GSC",
+   "outcome": "left: alias of 'HP GSC', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Speed variant of HP GSC bus"
+  }
+ ],
+ "IEEE 1394 (FireWire)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "IFSP": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "IFSP is a real printer interface standard."
+  }
+ ],
+ "JESD204B": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "JESD204B is a real serial interface standard for data converters."
+  }
+ ],
+ "Joint Level Interface Protocol": [
+  {
+   "first_why": "JLIP is a video equipment control interface; peripheral interface borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Video equipment control protocol, not a computer bus"
+  }
+ ],
+ "KNX": [
+  {
+   "first_why": "KNX is a building automation bus, listed in Computer buses category; not a computer peripheral bus.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Building automation fieldbus, not a computer bus"
+  }
+ ],
+ "LVDS Display Interface": [
+  {
+   "first_why": "LVDS display interface; real display link, name is generic.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Named National Semiconductor display interface standard (LDI)"
+  }
+ ],
+ "M-Bus (Meter-Bus)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "MDB (Multi-Drop Bus)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "MDDI (Mobile Display Digital Interface)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "MHL (Mobile High-Definition Link)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "MXM (Mobile PCI Express Module)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "Microsoft Pen Protocol": [
+  {
+   "first_why": "Pen protocol is a stylus protocol, not clearly a bus or peripheral interface.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Stylus communication protocol, not a bus or interface standard"
+  }
+ ],
+ "OPS (Open Pluggable Specification)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "PICMG 1.1": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "PICMG 1.1 is a real PCI-ISA backplane bus standard."
+  }
+ ],
+ "PICMG 1.2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "PICMG 1.2 is a real backplane standard (PCI-ISA with PCI-X)."
+  }
+ ],
+ "PICMG 2.11": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "PICMG 2.11 is a real CompactPCI power interface standard."
+  }
+ ],
+ "PICMG 2.12": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "PICMG 2.12 is a real CompactPCI software standard."
+  }
+ ],
+ "PICMG 2.14": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "PICMG 2.14 is a real CompactPCI multicomputing standard."
+  }
+ ],
+ "PICMG 2.15": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "PICMG 2.15 is a real CompactPCI PMC telephony standard."
+  }
+ ],
+ "PICMG 2.2": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "PICMG 2.2 is a CompactPCI spec (pin assignment, VME64x); a named bus standard variant"
+  }
+ ],
+ "PICMG 2.3": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "PICMG 2.3 is a CompactPCI PMC I/O specification for connectors"
+  }
+ ],
+ "PICMG 2.4": [
+  {
+   "first_why": "PICMG 2.4 is CompactPCI voltage I/O spec; separate or subvariant unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CompactPCI",
+   "outcome": "aliased to CompactPCI",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "CompactPCI subspecification for rear I/O"
+  }
+ ],
+ "PICMG 2.5": [
+  {
+   "first_why": "PICMG 2.5 is CompactPCI computer telephony; bus status debatable",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CompactPCI",
+   "outcome": "aliased to CompactPCI",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "CompactPCI subspecification adding H.110 telephony bus"
+  }
+ ],
+ "PICMG 2.9": [
+  {
+   "first_why": "PICMG 2.9 is CompactPCI system management; may not be a bus",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "CompactPCI",
+   "outcome": "aliased to CompactPCI",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "CompactPCI system management subspecification"
+  }
+ ],
+ "PMC (PCI Mezzanine Card)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "Qualcomm MSM Interface": [
+  {
+   "first_why": "Qualcomm MSM Interface is proprietary chipset interface; not clearly a bus standard",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Proprietary modem diagnostic protocol, not a bus"
+  }
+ ],
+ "RSGMII": [
+  {
+   "first_why": "Reduced serial gigabit MII; Ethernet MAC-PHY interface, not clearly a bus/peripheral standard.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Named MAC-PHY interface standard, MII family variant"
+  }
+ ],
+ "RSGMII-PLUS": [
+  {
+   "of": "RSGMII",
+   "outcome": "left: alias of 'RSGMII', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "RSGMII-PLUS is a variant of RSGMII."
+  }
+ ],
+ "Reduced serial gigabit/s MII plus": [
+  {
+   "first_why": "Expanded name of RSGMII plus; relation to RSGMII-PLUS unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RSGMII",
+   "outcome": "left: alias of 'RSGMII', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Expanded name of RSGMII-PLUS, an RSGMII variant"
+  }
+ ],
+ "SD (Secure Digital)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:52 UTC",
+   "why": ""
+  }
+ ],
+ "Simple Sensor Interface (SSI)": [
+  {
+   "first_why": "SSI is a sensor communication protocol over serial; peripheral interface plausibility unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Application-layer sensor protocol, not a bus standard"
+  }
+ ],
+ "Single Wire Protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "SWP is a single-wire interface between SIM and NFC chip, a named interface standard"
+  }
+ ],
+ "Synchronous Serial Interface": [
+  {
+   "of": "Synchronous Serial Interface",
+   "outcome": "left: alias of 'Synchronous Serial Interface', which is no tiered answer",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Wikipedia title is SSI; the same standard in different case"
+  }
+ ],
+ "Synchronous Serial Port": [
+  {
+   "first_why": "Synchronous Serial Port is a generic hardware port term, not a specific standard",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Generic serial controller term, not a specific standard"
+  }
+ ],
+ "Vehicle Area Network": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Vehicle Area Network is a generic network term, not a bus or peripheral standard"
+  }
+ ],
+ "iSCSI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "iSCSI is a storage interface standard over IP, a real peripheral interface protocol."
+  }
+ ],
+ "xHCI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): LVDS Display Interface (A display signalling method (LVDS), not a computer bus or peripheral interface standard in the sense asked; it's essentially a variant of the LVDS signalling entry.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "xHCI is the USB host controller interface specification, a real named standard."
+  }
+ ]
+}

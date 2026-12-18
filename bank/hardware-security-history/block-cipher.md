@@ -130,6 +130,4 @@ id: block-cipher · domain: hardware-security-history · status: approved
   note: Ralph Merkle's 1989 fast software block cipher with key-dependent S-boxes.
 
 ## Inbox
-- Khufu and Khafre (suggested: race)
-- PC1 cipher (suggested: heisenbug)
 - SDES (suggested: race)

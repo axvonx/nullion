@@ -318,3 +318,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (43): BC1 with no alpha -> DXT1, BC1 with alpha -> DXT1, BC4 unsigned -> BC4, BC4 signed -> BC4, BC5 unsigned -> BC5, BC5 signed -> BC5, RGB ETC2 -> ETC2, sRGB RGB ETC2 -> ETC2, RGBA ETC2 -> ETC2, sRGB RGBA ETC2 -> ETC2, Unsigned R11 EAC -> EAC, Unsigned RG11 EAC -> EAC, Signed R11 EAC -> EAC, Signed RG11 EAC -> EAC, RGB ETC2 with punchthrough alpha -> ETC2, EAC R11 -> EAC, ETC2 RGBA8 -> ETC2, Block Compression (BC/S3TC) -> DXT1, ASTC 5x5 SFLOAT -> ASTC, ASTC 5x5 SRGB -> ASTC, ASTC 5x5 UNORM -> ASTC, ASTC 5x5x4 SFLOAT -> ASTC, ASTC 5x5x4 SRGB -> ASTC, ASTC 5x5x4 UNORM -> ASTC, ASTC 5x5x5 SFLOAT -> ASTC, ASTC 5x5x5 SRGB -> ASTC, ASTC 5x5x5 UNORM -> ASTC, ASTC 6x5 SFLOAT -> ASTC, ASTC 6x5 SRGB -> ASTC, ASTC 6x5 UNORM -> ASTC, ASTC 6x5x5 SFLOAT -> ASTC, ASTC 6x5x5 SRGB -> ASTC, ASTC 6x5x5 UNORM -> ASTC, ASTC 6x6 SFLOAT -> ASTC, ASTC 6x6 SRGB -> ASTC, ASTC 6x6 UNORM -> ASTC, ASTC 6x6x5 SFLOAT -> ASTC, ASTC 6x6x5 SRGB -> ASTC, ASTC 6x6x5 UNORM -> ASTC, ASTC 6x6x6 SFLOAT -> ASTC, ASTC 6x6x6 SRGB -> ASTC, ASTC 6x6x6 UNORM -> ASTC, ASTC 8x5 SFLOAT -> ASTC.
 - Rejected to design/inbox-rejected/texture-compression-format.md: 90.
 - Left for you in the Inbox: 8 (7 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:35 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 0/1; flagged (stayed in the Inbox): VQ texture (No source line or article; 'VQ texture' is a generic technique description (vector quantization, used in Dreamcast VQ textures and S3TC predecessors) rather than a clearly named format, and I am unsure it counts as a distinct named format. Evidence is only model memory.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (4): Crunch (DXT1) -> Crunch, Crunch (ETC1) -> Crunch, Crunch (DXT5) -> Crunch, Crunch (ETC2A) -> Crunch.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/texture-compression-format.md: 2.
+- Left for you in the Inbox: 2 (1 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

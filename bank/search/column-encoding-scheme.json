@@ -6,6 +6,7 @@
  "variable-byte encoding": "variable-byte encoding VByte integer compression",
  "Gorilla": "Gorilla time series compression Facebook",
  "Plain": "Plain column encoding Parquet",
+ "Huffman coding": "Huffman coding algorithm",
  "FastLanes": "FastLanes columnar encoding layout SIMD",
  "AZ64": "AZ64 Amazon Redshift column encoding",
  "MOSTLY16": "MOSTLY16 Amazon Redshift column encoding",

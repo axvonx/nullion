@@ -72,18 +72,17 @@ id: string-similarity-measure · domain: data-graphics-algorithms · status: app
 - strcmp95 (auto)
 - spectrum kernel (auto)
 - string subsequence kernel (auto)
-- greedy string tiling (auto)
+- greedy string tiling | GST (auto)
 - simple matching coefficient | SMC (auto)
 - Ratcliff/Obershelp | Gestalt pattern matching (auto)
 - Strike a Match (auto)
 - Trigram similarity (auto)
 - Most frequent k characters (auto)
+- Van der Loo (auto)
 
 ## Bit Flip
 - normalized compression distance | NCD
   note: Cilibrasi and Vitanyi's 2005 'Clustering by Compression' used off-the-shelf compressors with NCD to rebuild a mammal phylogeny from mitochondrial DNA without domain knowledge, and a viral 2023 ACL Findings paper claimed gzip plus NCD with nearest neighbours rivalled BERT at text classification before critics showed its accuracy was inflated by how it scored k-NN ties.
 
 ## Inbox
-- Van der Loo (suggested: heisenbug)
 - Information distance (suggested: race)
-- String kernel (suggested: race)

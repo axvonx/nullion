@@ -1,0 +1,59 @@
+{
+ "Cole-Gottlieb-Lewenstein": [
+  {
+   "first_why": "Cole-Gottlieb-Lewenstein is a dictionary matching with k errors paper; named method unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Cole-Gottlieb-Lewenstein is a 2004 paper on dictionary matching and indexing with errors (k-mismatch/edit distance), a data structure/technique, not a commonly named string matching algorithm. No source line; memory only, and unsure it is a named algorithm.)",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Cole-Gottlieb-Lewenstein (Cole-Gottlieb-Lewenstein is a 2004 paper on dictionary matching and indexing with errors (k-mismatch/edit distance), a data structure/technique, not a commonly named string matching algorithm. No source line; memory only, and unsure it is a named algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:34 UTC",
+   "why": "Real indexed dictionary matching with errors method (k-errata tree), named after its authors"
+  }
+ ],
+ "Factor oracle": [
+  {
+   "first_why": "Factor oracle is a data structure; its matching algorithm exists, but named alone ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Cole-Gottlieb-Lewenstein (Cole-Gottlieb-Lewenstein is a 2004 paper on dictionary matching and indexing with errors (k-mismatch/edit distance), a data structure/technique, not a commonly named string matching algorithm. No source line; memory only, and unsure it is a named algorithm.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:34 UTC",
+   "why": "Automaton structure named alone; the search method is Backward Oracle Matching"
+  }
+ ],
+ "Fischer–Paterson": [
+  {
+   "first_why": "Fischer-Paterson string matching with don't-cares via FFT is real, but listing is just 'Fischer'.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Cole-Gottlieb-Lewenstein (Cole-Gottlieb-Lewenstein is a 2004 paper on dictionary matching and indexing with errors (k-mismatch/edit distance), a data structure/technique, not a commonly named string matching algorithm. No source line; memory only, and unsure it is a named algorithm.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:34 UTC",
+   "why": "Fischer-Paterson 1974 FFT string matching with don't-cares; a named method"
+  }
+ ],
+ "Simon algorithm": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Cole-Gottlieb-Lewenstein (Cole-Gottlieb-Lewenstein is a 2004 paper on dictionary matching and indexing with errors (k-mismatch/edit distance), a data structure/technique, not a commonly named string matching algorithm. No source line; memory only, and unsure it is a named algorithm.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:34 UTC",
+   "why": "Simon's algorithm is a quantum algorithm, not string matching."
+  }
+ ],
+ "Suffix automaton": [
+  {
+   "first_why": "Suffix automaton is a data structure; its search method may count, scope ambiguous.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/2; flagged (stayed in the Inbox): Cole-Gottlieb-Lewenstein (Cole-Gottlieb-Lewenstein is a 2004 paper on dictionary matching and indexing with errors (k-mismatch/edit distance), a data structure/technique, not a commonly named string matching algorithm. No source line; memory only, and unsure it is a named algorithm.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:34 UTC",
+   "why": "Data structure named alone; scope excludes bare index structures"
+  }
+ ]
+}

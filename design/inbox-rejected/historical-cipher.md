@@ -56,3 +56,45 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Enigmarelle (suggested: heisenbug) — Hoax robot, not a cipher
 - Pinwheel (suggested: heisenbug) — Pinwheel is a machine component, not a named cipher system.
 - Syllabical and Steganographical Table (suggested: heisenbug) — A cryptography chart or work, not a cipher system.
+
+## 2026-12-18
+
+- FISH (suggested: heisenbug) — Collective British codename for several German teleprinter ciphers, not one system
+- Caesar wheel (suggested: npe) — Cipher disk toy for the Caesar cipher; tools that merely use a cipher are out
+- Elcrobit 3-2 (suggested: heisenbug) — Electronic crypto equipment from after roughly 1970
+- Elcrobit 96 (suggested: heisenbug) — Electronic crypto equipment from after roughly 1970
+- Elcrodat 4-1 (suggested: heisenbug) — Electronic Elcrodat-series crypto device, outside the pre-1970 scope
+- Elcrodat 6-2 (suggested: heisenbug) — Electronic Bundeswehr crypto device from the 1980s
+- Coquelet 13 | The Coquelet 13 code (suggested: heisenbug) — A code, not a cipher system
+- Citadel I (suggested: heisenbug) — Modern crypto processor, far outside the pre-1970 scope
+- Citadel II (suggested: heisenbug) — Modern crypto processor, far outside the pre-1970 scope
+- Skanti DS-6001 (suggested: heisenbug) — Modern radio data terminal, not a pre-1970 cipher system
+- Spendex 30 (suggested: heisenbug) — Philips Spendex electronic secure-voice line, post-1970 era
+- Spendex 40 (suggested: heisenbug) — Philips Spendex electronic secure-voice line, post-1970 era
+- Spendex 50 (suggested: heisenbug) — Philips Spendex electronic secure-voice line, post-1970 era
+- Spendex 9600 (suggested: heisenbug) — Spendex electronic data/voice encryptor, modern era
+- Silver disk cipher | 17th Century Silver disk by Nicolas Bion (suggested: heisenbug) — Individual collection artifact, a cipher disk, not a named system
+- Code International Lugagne (suggested: heisenbug) — Commercial codebook, not a cipher system
+- Fox-Crypto (suggested: race) — Fox-IT modern encryption product line, not pre-1970 cipher.
+- Gretacoder (suggested: race) — Gretag electronic crypto line, 1970s onward; past cutoff.
+- KL-51 RACE (suggested: heisenbug) — 1980s electronic crypto unit; modern, out of scope.
+- PARKHILL (suggested: heisenbug) — Parkhill is an electronic secure voice system, not cipher writing.
+- TSD-3600 (suggested: heisenbug) — AT&T TSD-3600 telephone security device, 1992 electronic; past cutoff
+- TST-1221 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- TST-1530 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- TST-3010 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- TST-3550 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- TST-4043 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- TST-7595 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- TST-7700 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- TST-7790 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- TST-9667 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- TST-9669 (suggested: heisenbug) — Tele Security Timmann electronic encryptor, post-1970; out of scope
+- Transvertex (suggested: heisenbug) — Swedish cipher machine manufacturer, not a cipher system
+- Wahllückenwalze (suggested: heisenbug) — Enigma rotor component, not a separate cipher system
+- BATCO (suggested: heisenbug) — Post-1970 tactical code system with code vocabularies
+- Beale ciphers (suggested: leak) — Specific ciphertexts (messages), not a cipher system
+- D'Agapeyeff cipher (suggested: race) — Single unbroken ciphertext, not a cipher system
+- Floradora (suggested: heisenbug) — Diplomatic codebook with additive; scope rules codebooks out
+- KL-51 (suggested: heisenbug) — Electronic NSA device from the 1970s, after the scope's era
+- Russian copulation (suggested: heisenbug) — Message-splitting procedure applied before encryption, not a cipher

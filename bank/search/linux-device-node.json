@@ -28,11 +28,11 @@
  "/dev/ram0": "Linux /dev/ram0 RAM disk block device",
  "/dev/xvda": "Linux /dev/xvda Xen virtual block device",
  "/dev/input/mouse0": "Linux /dev/input/mouse0 mouse input device",
- "/dev/uinput": "Linux /dev/uinput user-level input device",
- "/dev/i2o/ctl": "Linux I2O Intelligent I/O control device",
  "/dev/stderr": "stderr standard error stream",
  "/dev/stdin": "stdin standard input stream",
  "/dev/stdout": "stdout standard output stream",
+ "/dev/uinput": "Linux /dev/uinput user-level input device",
+ "/dev/i2o/ctl": "Linux I2O Intelligent I/O control device",
  "/dev/crash": "Linux /dev/crash crash dump memory device",
  "/dev/oldmem": "Linux /dev/oldmem kdump old memory device",
  "/dev/userio": "Linux /dev/userio serio user-space device",
@@ -114,5 +114,6 @@
  "/dev/3dfx": "Linux /dev/3dfx 3dfx Voodoo graphics device",
  "/dev/agpgart": "Linux /dev/agpgart AGP graphics aperture device",
  "/dev/dri/card0": "Linux /dev/dri/card0 Direct Rendering Infrastructure device",
+ "/dev/X0R": "X0R Linux device node",
  "/dev/scanners/cuecat": "Linux /dev/scanners/cuecat CueCat barcode scanner device"
 }

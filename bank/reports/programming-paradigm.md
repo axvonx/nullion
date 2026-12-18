@@ -215,3 +215,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/programming-paradigm.md: 0.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:49 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 2/3; flagged (stayed in the Inbox): Origami programming (Wikipedia's Category:Programming paradigms lists 'FOSD origami', which is a feature-oriented software development technique, not a paradigm. Origami programming in the functional sense (folds/unfolds) is a technique, not a paradigm. Listed under the alias, so the entry is a dubious fit.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Grammar-oriented programming, Natural language programming.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/programming-paradigm.md: 3.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

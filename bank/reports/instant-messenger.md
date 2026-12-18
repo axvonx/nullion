@@ -182,6 +182,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/instant-messenger.md: 13.
 - Left for you in the Inbox: 51 (51 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:42 UTC (Sonnet; its 19 unsure to Opus, which answered 18; precision check 7/10, second sample 8/10; below 90%: every accepted line reviewed (9 more, 0 more flagged); flagged (stayed in the Inbox): Yo (Yo app only sent the word 'Yo' as a ping; not a general text messenger, and 'Yo' is a short common word/too generic (under 3 chars).); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers; not itself a messenger or protocol, and no source evidence.); OSCAR TOC (TOC is AIM's simplified text-based protocol variant of OSCAR; listed on comparison pages, but it is a protocol in scope. Nevertheless it is a variant/alias of the OSCAR protocol entry rather than a separate kind.); Snapchat (Social/multimedia sharing app whose main purpose is not primarily messaging per scope; though listed in comparisons, it is a social network. Tier moot.); KakaoGroup (Wikipedia describes a Korean communication app, but it is a group/community app by Kakao, not the KakaoTalk messenger itself; weak evidence of being an IM, so not accepted.))
+
+- Accepted into their suggested tiers as (auto), no source names them (24): Google Messages, IMPP, Linphone, MSN Chat, Marco Polo, Serval Project, GreenJab, JabberCat, Snow, Boogie Chat, Siemens OpenScape, V&V Messenger, another.im, dm3, EncroChat, Fluxer, Google Spaces, Jabber.org, Liaotianbao, Migme, MySMS, Rubika, Skype protocol, Symphony.
+- Folded into an existing answer as an alias (1): comic -> Microsoft Comic Chat.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/instant-messenger.md: 20.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## instant-messenger
 _Name an instant messenger_
 

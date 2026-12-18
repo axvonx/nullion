@@ -209,14 +209,6 @@
    "when": "2026-12-06"
   }
  ],
- "Upsource": [
-  {
-   "source": "model memory",
-   "under": "probe.json",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Visual Studio Team Services": [
   {
    "source": "https://git.wiki.kernel.org/index.php/GitHosting",
@@ -251,14 +243,6 @@
   {
    "source": "https://git.wiki.kernel.org/index.php/GitHosting",
    "text": "http://git.postgresql.org/",
-   "via": "authority-finds.py (git-hosting-service.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "gitweb.freedesktop.org": [
-  {
-   "source": "https://en.wikibooks.org/wiki/Git/Hosting",
-   "text": "gitweb.freedesktop.org",
    "via": "authority-finds.py (git-hosting-service.md; discover-authorities pages)",
    "when": "2026-12-07"
   }

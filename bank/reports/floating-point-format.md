@@ -188,3 +188,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/floating-point-format.md: 1.
 - Left for you in the Inbox: 18 (3 unsure, 15 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:54 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Minifloat, Largenum.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/floating-point-format.md: 1.
+- Left for you in the Inbox: 15 (0 unsure, 0 proposed aliases, 15 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

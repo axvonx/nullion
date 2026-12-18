@@ -24,3 +24,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Snapshot isolation (suggested: race) — Snapshot isolation is explicitly excluded.
 - Strict serializability | strict serializable (suggested: race) — Transaction and database consistency level, excluded.
 - Writes-Follow-Reads (suggested: race) — Session guarantee for replicated services, excluded by scope.
+
+## 2026-12-18
+
+- Causal+ consistency | Causal+ consistency [ 21 ] [ 22 ] (suggested: race) — COPS geo-replicated key-value store consistency level; replicated-database levels are out of scope
+- Fork consistency (suggested: race) — Untrusted-server service consistency, not shared-memory ordering; out as service consistency level.
+- Strong consistency (suggested: npe) — Generic term for strict replica consistency, not a specific named memory model.
+- Vector-field consistency (suggested: heisenbug) — Replica consistency for multiplayer games, not a shared-memory ordering model.
+- Safe semantics (suggested: heisenbug) — Lamport single-register semantics, not ordering across locations; like coherence

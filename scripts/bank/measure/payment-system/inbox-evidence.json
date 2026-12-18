@@ -453,28 +453,6 @@
    "when": "2026-12-06"
   }
  ],
- "Clearstream": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
-   "text": "Clearstream",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-01.txt line 214",
-   "text": "Clearstream",
-   "under": "Wikipedia Category:Payment systems (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "batch-02.txt line 83",
-   "text": "Clearstream",
-   "under": "Wikipedia Category:Payments (article titles)",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "CliQ": [
   {
    "source": "https://en.wikipedia.org/wiki/Instant_payment",
@@ -1285,14 +1263,6 @@
    "when": "2026-12-07"
   }
  ],
- "Mozilla WebPayment API": [
-  {
-   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
-   "text": "Mozilla WebPayment API",
-   "via": "authority-finds.py (payment-system.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "MyRapid Card": [
   {
    "source": "https://en.wikipedia.org/wiki/MyRapid_Card",
@@ -1798,14 +1768,6 @@
    "when": "2026-12-06"
   }
  ],
- "Ripple": [
-  {
-   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
-   "text": "Ripple",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "SBPay": [
   {
    "source": "batch-01.txt line 849",
@@ -2208,14 +2170,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/VugaPay",
    "text": "VugaPay",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Wave Financial": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Wave_Financial",
-   "text": "Canadian financial services provider",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }

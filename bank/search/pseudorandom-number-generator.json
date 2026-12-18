@@ -12,6 +12,7 @@
  "KISS": "KISS random number generator Marsaglia",
  "RC4": "RC4 stream cipher keystream generator",
  "Dual EC DRBG": "Dual EC DRBG NIST random bit generator",
+ "rand48": "rand48 pseudorandom number generator",
  "Xorshift*": "xorshift* pseudorandom number generator Vigna",
  "Middle Square Weyl Sequence RNG": "Middle Square Weyl Sequence random number generator",
  "Complementary multiply-with-carry": "complementary multiply with carry pseudorandom number generator",
@@ -102,5 +103,7 @@
  "Generalized inversive congruential generator": "generalized inversive congruential generator pseudorandom number generator",
  "Summation generator": "summation generator pseudorandom number generator",
  "Vector inversion generator": "vector inversion generator pseudorandom number generator",
+ "Maximally periodic reciprocals": "maximally periodic reciprocals pseudorandom number generator",
+ "uni32": "uni32 random number generator",
  "R250": "R250 lagged Fibonacci random number generator"
 }

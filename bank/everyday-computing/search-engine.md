@@ -62,6 +62,8 @@ id: search-engine · domain: everyday-computing · status: approved
 - Spokeo (auto)
 - Internet Archive Scholar (auto)
 - SearchGPT (auto)
+- Yahoo! Directory (auto)
+- GoTo (auto)
 
 ## Race condition
 - Searx (auto)
@@ -151,6 +153,11 @@ id: search-engine · domain: everyday-computing · status: approved
 - Truveo (auto)
 - Twenga (auto)
 - Yasni (auto)
+- MonsterCrawler (auto)
+- RankDex (auto)
+- All the Internet (auto)
+- Secret Search Engine Labs (auto)
+- eTBLAST (auto)
 
 ## Heisenbug
 - Najdi.si | Najdi (auto)
@@ -210,7 +217,7 @@ id: search-engine · domain: everyday-computing · status: approved
 - Google Code Search (auto)
 - KidRex (auto)
 - Picsearch (auto)
-- Shenma (auto)
+- Shenma | 神马搜索 (auto)
 - Info.com (auto)
 - Presearch | Presearch (search engine) (auto)
 - Marginalia | Marginalia (search engine) (auto)
@@ -256,7 +263,7 @@ id: search-engine · domain: everyday-computing · status: approved
 - InfinitySearch (auto)
 - Otalo.com | Otalo (auto)
 - Pronto.com (auto)
-- FAST Search & Transfer (auto)
+- FAST Search & Transfer | FAST Search | FAST Search and Transfer (auto)
 - PriceRunner (auto)
 - Yioop (auto)
 - ZabaSearch | Zabasearch.com (auto)
@@ -330,26 +337,16 @@ id: search-engine · domain: everyday-computing · status: approved
 - YourBittorrent (auto)
 - Zanran (auto)
 - Zuula (auto)
+- Galaxy | EINet Galaxy (auto)
+- Priyo (auto)
+- Taganode Local Search Engine (auto)
+- Google Squared (auto)
+- Gooya (auto)
+- Whole Travel (auto)
 
 ## Bit Flip
 - Veronica
   note: Searched Gopher menus from the University of Nevada, Reno in 1992, named after the Archie comics character to keep Archie company; Jughead followed.
 
 ## Inbox
-- Galaxy (suggested: heisenbug)
-- MonsterCrawler (suggested: race)
-- RankDex (suggested: race)
 - Plumbe.one (suggested: heisenbug)
-- Priyo (suggested: heisenbug)
-- All the Internet (suggested: race)
-- Secret Search Engine Labs (suggested: race)
-- Taganode Local Search Engine (suggested: heisenbug)
-- Yahoo! Directory (suggested: leak)
-- AppleSearch (suggested: heisenbug)
-- eTBLAST (suggested: race)
-- GoTo (suggested: leak)
-- Google Squared (suggested: heisenbug)
-- Gooya (suggested: heisenbug)
-- Deepfish | Microsoft Live Labs Deepfish (suggested: heisenbug)
-- Scout (suggested: heisenbug)
-- Whole Travel (suggested: heisenbug)

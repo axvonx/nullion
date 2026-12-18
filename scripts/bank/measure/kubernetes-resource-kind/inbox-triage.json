@@ -1,0 +1,47 @@
+{
+ "Eviction": [
+  {
+   "first_why": "Real policy/v1 kind, but only served as the pods/eviction subresource.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Served only as pods/eviction subresource; kubectl api-resources does not list it"
+  }
+ ],
+ "EvictionRequest": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Listed on the API group-versions and kubectl api-resources pages; a built-in alpha kind."
+  }
+ ],
+ "VolumeSnapshot": [
+  {
+   "first_why": "Kubernetes-project snapshot.storage.k8s.io CRD, not built in; scope excludes CRDs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "snapshot.storage.k8s.io CRD, not built in; scope excludes CRD kinds"
+  }
+ ],
+ "VolumeSnapshotClass": [
+  {
+   "first_why": "Kubernetes-project snapshot.storage.k8s.io CRD, not built in; scope excludes CRDs.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "snapshot.storage.k8s.io CRD, not built in; scope excludes CRD kinds"
+  }
+ ]
+}

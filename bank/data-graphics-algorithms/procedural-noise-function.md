@@ -13,11 +13,14 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - fBm | fractal Brownian motion | fractal noise | fBm noise | fractional Brownian motion (auto)
 - cellular noise | cellular | Cell Noise (auto)
 - gradient noise (auto)
-- Worley noise | worley | Voronoi noise | voronoi | Steven Worley noise | Worley noise (F1) | Worley F1 noise | Worley noise (F2) | Worley F2 noise | Worley noise (F2-F1) | Worley F2-F1 noise | Cellular texture basis | Cellular texture basis (Worley noise) (auto)
+- Worley noise | worley | Voronoi noise | voronoi | Steven Worley noise | Worley noise (F1) | Worley F1 noise | Worley noise (F2) | Worley F2 noise | Worley noise (F2-F1) | Worley F2-F1 noise | Cellular texture basis | Cellular texture basis (Worley noise) | Smooth Voronoi noise (auto)
 - value noise | value | lattice value noise | TYPE_VALUE (auto)
 - simplex noise | simplex | Ken Perlin simplex | webgl-noise | Ashima simplex noise | Simplex noise 4D | TYPE_SIMPLEX (auto)
 - Perlin-Worley noise (auto)
-- Inigo Quilez gradient noise (auto)
+- Inigo Quilez gradient noise | Inigo Quilez derivative noise (auto)
+
+## Race condition
+- Wavelet turbulence (auto)
 
 ## Heisenbug
 - OpenSimplex2S (auto)
@@ -39,7 +42,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - phasor noise (auto)
 - domain warping | domain-warped noise | Iterated domain warping (auto)
 - flow noise (auto)
-- Gaussian random field | GRF (auto)
+- Gaussian random field | GRF | Matérn random field (auto)
 - sparse convolution noise (auto)
 - Lévy noise (auto)
 - Fourier-synthesis noise (auto)
@@ -56,9 +59,5 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 ## Inbox
 - Simplex noise (Gustavson) | Gustavson simplex noise (suggested: race)
 - PCG hash noise (suggested: heisenbug)
-- Inigo Quilez derivative noise (suggested: heisenbug)
-- Matérn random field (suggested: heisenbug)
-- Smooth Voronoi noise (suggested: race)
-- Wavelet turbulence (suggested: race)
 - Gradient noise (Gonzalez) (suggested: leak)
 - 1/f noise (suggested: race)

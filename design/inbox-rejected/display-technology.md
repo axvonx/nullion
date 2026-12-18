@@ -22,3 +22,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Oxide thin-film transistor (suggested: heisenbug) — Transistor backplane technology, not itself an image-making display technology.
+
+## 2026-12-18
+
+- Cathodoluminescence (suggested: race) — Physical phenomenon underlying CRTs, not a display technology
+- InTru3D (suggested: heisenbug) — Intel brand for 3D animated film production, not a display technology
+- LED wallpaper (suggested: race) — Decorative lighting wallpaper product, not an image-making display

@@ -12,3 +12,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Performance Records (suggested: race) — Performance Records are records inside FPDT/S3PT, not a table.
 - SpaLocationCookie (suggested: heisenbug) — A field name inside a table, not a table.
 - gbmc (suggested: heisenbug) — Not a known ACPI table; likely a parsing artifact from a header.
+
+## 2026-12-18
+
+- AmHealthy (suggested: heisenbug) — AmHealthy is not a table; likely a field or flag name in the spec.

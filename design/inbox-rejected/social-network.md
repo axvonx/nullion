@@ -17,3 +17,26 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Game Center (suggested: race) — Apple gaming service, not a social network with profile graph core.
 - OpenAutonomy (suggested: heisenbug) — OpenAutonomy is described as a protocol, which scope excludes.
 - Prequel (suggested: heisenbug) — Prequel is primarily an image editing app, not a social network.
+
+## 2026-12-18
+
+- Lemmy (suggested: race) — Federated link aggregator and forum software; out of scope.
+- Nostr (suggested: race) — Nostr is a protocol, excluded as underlying standard.
+- Pleroma (suggested: heisenbug) — Pleroma is server software, not a service.
+- Voat (suggested: race) — Reddit-like forum and aggregator; Wikipedia categorizes it as an internet forum.
+- Call of Duty: Elite (suggested: heisenbug) — Online game service for one game, not a social network.
+- Cherry Blossoms (suggested: heisenbug) — Cherry Blossoms is a marriage agency and personals service, not a social network.
+- ChickClick (suggested: heisenbug) — Women's web portal and forums, not a profile graph.
+- DateMySchool (suggested: heisenbug) — Dating service only; no social graph shown.
+- Gaylactic Network (suggested: heisenbug) — Fan organization, not an online service
+- Google Lively (suggested: race) — 3D virtual world, not a profile-graph service
+- Hot or Not (suggested: npe) — Photo rating website, not a social graph
+- Intuic (suggested: heisenbug) — Public relations company, not a service
+- Lulu (suggested: race) — App for rating men, not a social network
+- PODSnet (suggested: heisenbug) — Bulletin board system network; BBS is out of scope
+- QuickRing (suggested: heisenbug) — Apple computer bus hardware
+- Socialthing (suggested: heisenbug) — Aggregator of other networks, not a network itself
+- Spoon Radio (suggested: race) — Live audio streaming service, not a social network
+- Trilulilu (suggested: heisenbug) — Video hosting site, not a social graph service
+- TwitCasting (suggested: race) — Livestreaming service, not a social network
+- Vokle (suggested: heisenbug) — Live video broadcasting platform, not a profile-and-connection social network

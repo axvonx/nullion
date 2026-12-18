@@ -23,3 +23,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Shortest path problem (suggested: npe) — Shortest path is a broad problem; solved by greedy and DP variants, too generic.
 - Shortest path (suggested: npe) — Generic shortest path; evidence refers to BFS, not DP.
 - Interval scheduling (suggested: race) — Interval scheduling is solved greedily; the weighted variant is DP, but this is the unweighted problem.
+
+## 2026-12-18
+
+- Wrapping (suggested: race) — Bare fragment; the real answer would be word wrap (Knuth–Plass).

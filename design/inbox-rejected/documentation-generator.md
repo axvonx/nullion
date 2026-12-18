@@ -14,3 +14,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - Storybook (suggested: leak) — UI component workshop; not generated from source comments as a documentation generator.
+
+## 2026-12-18
+
+- DocOps Collection (suggested: heisenbug) — A collection of docs-ops resources, not a single generator.
+- The API Handyman (suggested: heisenbug) — Arnaud Lauret's API design blog, not a documentation generator.
+- swagger-oss | swagger-oss 2 (suggested: heisenbug) — Umbrella label for Swagger's open-source tools, not one named generator.

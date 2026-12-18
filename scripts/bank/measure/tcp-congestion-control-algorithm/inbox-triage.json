@@ -1,0 +1,137 @@
+{
+ "Appropriate Byte Counting": [
+  {
+   "first_why": "ABC (RFC 3465) alters cwnd growth counting but is a mechanism, not a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "RFC 3465 rule that changes how cwnd grows by counting bytes."
+  }
+ ],
+ "Congestion Window Validation (RFC 7661)": [
+  {
+   "first_why": "RFC 7661 CWV is a mechanism for idle/app-limited windows, not clearly an algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "RFC 7661 defines cwnd adjustment for idle and rate-limited periods."
+  }
+ ],
+ "DECbit": [
+  {
+   "outcome": "left: the precision guard flagged it (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "DECbit is a real congestion control scheme, adjusting window on marked bits."
+  }
+ ],
+ "Limited Transmit": [
+  {
+   "first_why": "Limited Transmit (RFC 3042) is a loss-recovery trigger tweak, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Loss-recovery send trigger; explicitly leaves cwnd unchanged."
+  }
+ ],
+ "Proportional Rate Reduction (PRR)": [
+  {
+   "first_why": "PRR (RFC 6937) is a recovery window-reduction algorithm; borderline between loss recovery and congestion control.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "RFC 6937 rule for reducing cwnd during recovery; implemented in Linux."
+  }
+ ],
+ "RFC 3782 (NewReno)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:03 UTC",
+   "why": ""
+  }
+ ],
+ "Slow Start": [
+  {
+   "first_why": "Slow start is a core cwnd algorithm in RFC 5681, but generic phase, not a named variant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "RFC 5681 names slow start as a congestion control algorithm adjusting cwnd."
+  }
+ ],
+ "TCP Alternative Backoff (ABE)": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "ABE (RFC 8511) defines a window-reduction rule for ECN responses, in RFC."
+  }
+ ],
+ "TFRC": [
+  {
+   "first_why": "TFRC is rate-based equation congestion control (RFC 5348), but for DCCP/UDP, not window-based TCP.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Rate-based control for UDP/DCCP; does not adjust TCP's congestion window."
+  }
+ ],
+ "Vegas+ [ 37 ]": [
+  {
+   "outcome": "left: the precision guard flagged it (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Vegas+ is a published Vegas variant with its own name."
+  }
+ ],
+ "Vegas-A [ 39 ]": [
+  {
+   "outcome": "left: the precision guard flagged it (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Vegas-A is a named Vegas variant from research literature."
+  }
+ ],
+ "Vegas-V [ 40 ]": [
+  {
+   "outcome": "left: the precision guard flagged it (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "Vegas-V is a named Vegas variant from research literature."
+  }
+ ],
+ "tcp_roccet.c": [
+  {
+   "outcome": "left: the precision guard flagged it (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.)",
+   "run": "precision check 4/10; flagged (stayed in the Inbox): DECbit (DECbit is an early congestion avoidance scheme using router-set bits with a window adjustment, but it is not a TCP algorithm (designed for DECnet/ISO); out of scope.); Appropriate Byte Counting (RFC 3465 ABC is a cwnd-increase counting refinement of slow start/Reno, not a standalone named congestion control algorithm; borderline, treated as a mechanism.); Vegas-A [ 39 ] (Includes citation marker '[ 39 ]'; the entry is a Vegas variant listed in a survey table, not cleanly named here.); Vegas-V [ 40 ] (Includes citation marker '[ 40 ]'; Vegas variant from a survey table, not cleanly named here.); tcp_roccet.c (A source filename, not the algorithm name; the algorithm is ROCCET, so this is an alias/file form of that entry.); Vegas+ [ 37 ] (Citation-marked table string; the real name is Vegas+ (variant of Vegas), but this form carries a reference number and is a spelling variant; reject as listed.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:03 UTC",
+   "why": "ROCCET is a Linux tcp congestion control module; filename maps to name."
+  }
+ ]
+}

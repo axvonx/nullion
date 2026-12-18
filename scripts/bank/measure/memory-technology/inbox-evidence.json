@@ -85,13 +85,6 @@
    "when": "2026-12-06"
   }
  ],
- "CXL memory": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Charge trap flash": [
   {
    "source": "unknown",
@@ -257,13 +250,6 @@
    "when": "2026-12-06"
   }
  ],
- "Direct-view bistable storage tube": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
  "Dual-port RAM": [
   {
    "source": "unknown",
@@ -365,20 +351,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
    "text": "EOS memory",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
- "Electronic quantum holography": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "Electronic quantum holography",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "Electronic quantum holography",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
   }
@@ -524,27 +496,6 @@
    "when": "2026-12-06"
   }
  ],
- "Geer tube": [
-  {
-   "source": "unknown",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Holographic data storage": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Computer_memory",
-   "text": "Holographic data storage",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Non-volatile_memory",
-   "text": "Holographic data storage",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Hybrid Memory Cube": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
@@ -567,14 +518,6 @@
    "text": "IBM Millipede",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "Linear Flash": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Linear_Flash",
-   "text": "Linear Flash",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "MCDRAM": [
@@ -743,14 +686,6 @@
    "when": "2026-12-06"
   }
  ],
- "NoRMA": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
-   "text": "NoRMA",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Pipelined burst SRAM": [
   {
    "source": "unknown",
@@ -917,14 +852,6 @@
    "when": "2026-12-07"
   }
  ],
- "Reflective memory": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
-   "text": "Reflective memory",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Regenerative capacitor memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Computer_memory",
@@ -939,14 +866,6 @@
    "text": "Registered memory",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "Replay Protected Memory Block": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Replay_Protected_Memory_Block",
-   "text": "Computer memory block",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Rod memory": [
@@ -1124,14 +1043,6 @@
    "when": "2026-12-06"
   }
  ],
- "Thin film": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Template:Data_storage",
-   "text": "Thin film",
-   "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
-   "when": "2026-12-06"
-  }
- ],
  "Thin-film memory": [
   {
    "source": "https://en.wikipedia.org/wiki/Template:Memory_types",
@@ -1205,14 +1116,6 @@
    "text": "Twistor memory",
    "via": "authority-finds.py (memory-technology.md; discover-authorities pages)",
    "when": "2026-12-06"
-  }
- ],
- "ULLtraDIMM": [
-  {
-   "source": "https://en.wikipedia.org/wiki/ULLtraDIMM",
-   "text": "Solid state storage device",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "UltraRAM": [

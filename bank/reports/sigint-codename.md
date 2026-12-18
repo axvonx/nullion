@@ -289,3 +289,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): CO-TRAVELER / FASCIA -> CO-TRAVELER.
 - Rejected to design/inbox-rejected/sigint-codename.md: 6.
 - Left for you in the Inbox: 24 (24 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:01 UTC (Sonnet; its 17 unsure to Opus, which answered 11; precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): CHIMNEYPOT (Not sure it exists as an NSA/GCHQ program; no source line. Unverified from memory.); Unified Targeting Tool (A plain descriptive name for an NSA database query tool, not a codename; it surfaced via a Wikipedia article rather than as a leaked codename.); SIGINT Enabling Project (A program name in leaked budget documents, but it is a descriptive project title rather than a codename; Bullrun is the codename. Treated as generic description.); Olympic Games (Operation Olympic Games (Stuxnet) was exposed by journalism (Sanger), not leaked documents; it is a US/Israeli operation and the Stuxnet malware is researcher-named. Out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): ODDJOB, EWOKFRENZY, AQUACADE, CROSSHAIR, JUMPSEAT, TICKETWINDOW, XCONCORD.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/sigint-codename.md: 7.
+- Left for you in the Inbox: 10 (10 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -176,3 +176,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): LWW -> LWW-Register.
 - Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 61.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:26 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 2/3; flagged (stayed in the Inbox): Continuous Sequence (No source; I don't recognize 'Continuous Sequence' as a published CRDT name (could be confused with Logoot/LSEQ-style continuous-space identifiers). Not sure it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Op-based counter, Replayable Event Graph.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 2.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

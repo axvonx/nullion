@@ -265,6 +265,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/media-player.md: 5.
 - Left for you in the Inbox: 23 (23 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:43 UTC (Sonnet; its 6 unsure to Opus, which answered 6; precision check 8/10, second sample 5/5; flagged (stayed in the Inbox): Squeezelite (A headless software client emulating a Squeezebox player for Logitech Media Server; a client for a server with no player UI, out per scope (server client front-ends).); Sony Connect Player (Evidence is the Sony Connect page, a music store/service (streaming/download service); the SonicStage-based client is not clearly a standalone player named this way, and the alias is the service name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (13): aplay, CinePlayer, Freemake Music Box, Gnash, MX Player, ModPlug Player, Music MiniPlayer, OverDrive Media Console, ProgDVB, SageTV, SonicStage, Style Jukebox, Xawtv.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/media-player.md: 8.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## Precision sample
 
 19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: xmms2 (A client-server music daemon like MPD, which the scope excludes as a playback server rather than the player application.).

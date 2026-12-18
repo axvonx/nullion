@@ -1,0 +1,278 @@
+{
+ "Blue Whale Clustered file system": [
+  {
+   "first_why": "Blue Whale is a clustered filesystem; scope borderline",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Shared-disk filesystem implementation with Wikipedia article"
+  }
+ ],
+ "Captive NTFS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Captive NTFS is a driver wrapper running Windows NTFS driver, not own filesystem"
+  }
+ ],
+ "CrossDOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "CrossDOS is a real Amiga filesystem handler for FAT media"
+  }
+ ],
+ "FatFs": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "FatFs is a FAT driver library, an implementation of FAT, not separate filesystem"
+  }
+ ],
+ "GFS": [
+  {
+   "first_why": "GFS ambiguous: Global File System (shared-disk cluster) or Google FS; scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Red Hat Global File System; shared-disk filesystem in Linux kernel (gfs2)"
+  }
+ ],
+ "JXFS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "JXFS is a real file system listed in Wikipedia comparison"
+  }
+ ],
+ "Linear Tape File System": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "LTFS is a real filesystem format for tape"
+  }
+ ],
+ "MVFS": [
+  {
+   "first_why": "MVFS is ClearCase's virtual versioned filesystem; stacking/network-like, unclear scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "ClearCase MVFS serves views from networked VOB servers; network-backed, out of scope"
+  }
+ ],
+ "PolyServe File System": [
+  {
+   "first_why": "PolyServe is a clustered shared-disk fs; cluster scope unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Shared-disk cluster filesystem implementation on comparison list; not a network filesystem"
+  }
+ ],
+ "QDOS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "QDOS filesystem listed in Wikipedia comparison; real historic implementation"
+  }
+ ],
+ "QNX": [
+  {
+   "first_why": "QNX is an OS; its filesystem is QNX4 fs, name ambiguous",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "QNX filesystem (qnx4/qnx6), in Linux kernel and Wikipedia list"
+  }
+ ],
+ "RFS": [
+  {
+   "first_why": "RFS is ambiguous: Remote File Sharing (network, out) vs Reliance/other; no clear local fs",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Samsung Robust File System, a FAT-compatible flash filesystem used on phones"
+  }
+ ],
+ "SFS (Self-certifying File System)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:58 UTC",
+   "why": ""
+  }
+ ],
+ "ScoutFS": [
+  {
+   "first_why": "ScoutFS is a clustered archive filesystem; scope borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Versity's open-source Linux shared-block archive filesystem"
+  }
+ ],
+ "Semantic File System": [
+  {
+   "first_why": "Semantic file system is a concept/category more than one named implementation",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Concept/category of filesystems, not one named implementation"
+  }
+ ],
+ "StorNext File System": [
+  {
+   "first_why": "StorNext is a shared SAN clustered filesystem; scope borderline",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Quantum's shared-disk SAN filesystem; listed implementation, not network protocol"
+  }
+ ],
+ "Swiss Vault": [
+  {
+   "first_why": "Swiss Vault is a vendor storage product, not clearly a filesystem name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Appears to be vendor name; cannot confirm it names a filesystem"
+  }
+ ],
+ "UniFS": [
+  {
+   "first_why": "UniFS listed in comparison; obscure, unclear if local fs",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Comparison-list entry; cannot verify what UniFS is or its scope"
+  }
+ ],
+ "VDA-FS": [
+  {
+   "first_why": "VDA-FS is obscure; could be a real filesystem, needs checking",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "VDA-FS is a CAD surface data file format"
+  }
+ ],
+ "VaultFS": [
+  {
+   "first_why": "VaultFS listed in comparison; obscure, unclear if local fs",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Named filesystem implementation on Wikipedia comparison list"
+  }
+ ],
+ "inpp1": [
+  {
+   "first_why": "NetBSD filesystems.config entry is a Wikipedia INPP1 namesake? likely a kernel option, unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Misparsed config token, not a filesystem; namesake is a gene"
+  }
+ ],
+ "inpp2": [
+  {
+   "first_why": "NetBSD config entry; unclear if a real filesystem or a misparse",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Misparsed config token, not a filesystem"
+  }
+ ],
+ "lncntp": [
+  {
+   "first_why": "NetBSD config entry; unclear if a real filesystem or a misparse",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Misparsed config token, not a filesystem"
+  }
+ ],
+ "maxino": [
+  {
+   "first_why": "NetBSD config entry; unclear if a real filesystem or a misparse",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "Misparsed token (max inode variable), not a filesystem"
+  }
+ ],
+ "specfs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): StorNext File System (Listed in List of file systems, but StorNext (SNFS) is a SAN shared-disk clustered/distributed file system; out of scope as network/distributed.); PolyServe File System (Listed in comparison, but PSFS is a clustered shared-disk file system; borderline distributed/cluster. Still, it is a local-disk shared-storage implementation... treated as cluster FS, out of scope.); RFS (No source line; ambiguous name (Remote File Sharing is a network FS, out of scope; also Resident File System/others). Unsure it names an in-scope local filesystem.); Blue Whale Clustered file system (Listed in List of file systems and has an article, but it is a clustered (distributed) file system for IBM mainframes/Blue Whale; out of scope as clustered.); QNX (QNX is an operating system; the list entry refers to its filesystems (QNX4 fs, Power-Safe), not a filesystem name itself. It is a namesake/OS rather than a filesystem implementation, so it is not a valid answer.); GFS (GFS (Global File System, Red Hat) is a clustered/shared-disk filesystem, out of scope as network/distributed. Evidence only shows BeeGFS lines, which is a distributed filesystem and a different name; disambiguation page only. Tier 'Memory leak' also doesn't fit.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:58 UTC",
+   "why": "specfs is the real Unix SVR4 device special filesystem"
+  }
+ ]
+}

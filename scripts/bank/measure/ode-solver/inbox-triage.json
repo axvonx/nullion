@@ -1,0 +1,600 @@
+{
+ "BDF (dense output)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "Bulirsch–Stoer method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Bulirsch–Stoer is a named extrapolation ODE integrator."
+  }
+ ],
+ "CASH_5_2_4": [
+  {
+   "first_why": "SciML identifier for Cash's method; not a typed name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "ARKODE Butcher-table constant passed as parameter, not a typed solver name."
+  }
+ ],
+ "CASH_5_3_4": [
+  {
+   "first_why": "SciML identifier for Cash's method; not a typed name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "ARKODE Butcher-table constant passed as parameter, not a typed solver name."
+  }
+ ],
+ "Cash4": [
+  {
+   "first_why": "Cash4 is a SciML Rosenbrock/SDIRK method name; obscure but plausibly real.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Cash's fourth-order SDIRK method, a named OrdinaryDiffEq stiff solver."
+  }
+ ],
+ "Chebyshev pseudospectral method": [
+  {
+   "first_why": "Pseudospectral method is mainly for PDEs/BVPs; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Named collocation method for ODE boundary-value and optimal-control problems."
+  }
+ ],
+ "Crank–Nicolson method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Crank–Nicolson is a named implicit ODE integrator (trapezoidal rule)."
+  }
+ ],
+ "FEHLBERG_13_7_8": [
+  {
+   "first_why": "Fehlberg 13(7,8) method identifier; real method, but the name is a code constant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "ARKODE Butcher-table constant; parameter name, not how the method is called."
+  }
+ ],
+ "GIRK416": [
+  {
+   "first_why": "GIRK416 is a GeometricIntegrators solver name; real but obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RK4",
+   "outcome": "aliased to Runge-Kutta 4",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "GeometricIntegrators wrapper for classical RK4 with the 1/6 rule."
+  }
+ ],
+ "GISRK3": [
+  {
+   "first_why": "GISRK3 is a GeometricIntegrators solver name; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "GeometricIntegrators symmetric three-stage Runge-Kutta integrator exposed in DiffEq."
+  }
+ ],
+ "GeometricIntegratorsDiffEq.GIRK416": [
+  {
+   "first_why": "Package-qualified solver name; likely alias of GIRK416 but not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "RK4",
+   "outcome": "aliased to Runge-Kutta 4",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Package-qualified wrapper of GeometricIntegrators' RK416, classical RK4 (1/6 rule)."
+  }
+ ],
+ "HNV": [
+  {
+   "first_why": "HNV is a Runge-Kutta scheme name on Khashin's page; ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Khashin table label, possibly Hairer-Nørsett-Wanner tableau; cannot confirm."
+  }
+ ],
+ "Hairer4": [
+  {
+   "first_why": "Hairer4 is a SciML Rosenbrock method name; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Hairer's fourth-order SDIRK method, a named OrdinaryDiffEq stiff solver."
+  }
+ ],
+ "Heun's method (second order)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "Heun's method (third order)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "Kutta method": [
+  {
+   "first_why": "Kutta method is real; GIKutta is a SciML wrapper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Kutta's third-order method is a real named Runge-Kutta scheme."
+  }
+ ],
+ "Lie group integrator": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Lie group integrators are a named family for ODEs on manifolds."
+  }
+ ],
+ "Local linearization method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Local linearization methods are named integrators for ODEs."
+  }
+ ],
+ "Nonstandard finite difference scheme": [
+  {
+   "first_why": "Nonstandard FD schemes apply to ODEs and PDEs; a general scheme family, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Mickens' named scheme family, designed mainly for ODEs."
+  }
+ ],
+ "Numerov method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Numerov's method is a real multistep-style integrator for second-order ODEs."
+  }
+ ],
+ "Operator splitting": [
+  {
+   "first_why": "Splitting methods are ODE integrators, but the line names a package; owner should decide.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Operator splitting (Lie-Trotter, Strang) is a real ODE integration method family."
+  }
+ ],
+ "PRK": [
+  {
+   "first_why": "PRK is a SciML package name for parallel RK; ambiguous term.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Parallel/partitioned Runge-Kutta methods; SciML ships the OrdinaryDiffEqPRK solver package."
+  }
+ ],
+ "Parallel Diagonally Implicit Runge-Kutta Methods": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Section heading describing a class, not a named solver."
+  }
+ ],
+ "Parallel Explicit Runge-Kutta Methods": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Section heading describing a class, not a named solver."
+  }
+ ],
+ "Parallelized DIRK Methods": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Section heading describing a class, not a named solver."
+  }
+ ],
+ "Parallelized Explicit Extrapolation Methods": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Section heading describing a class, not a named solver."
+  }
+ ],
+ "Parallelized Implicit Extrapolation Methods": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Section heading describing a class, not a named solver."
+  }
+ ],
+ "Parareal": [
+  {
+   "first_why": "Parallel-in-time integrator for ODEs/PDEs; borderline as a named ODE method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Named parallel-in-time integrator for ODE initial-value problems."
+  }
+ ],
+ "RK44": [
+  {
+   "first_why": "Khashin's RK_44 table label; generic, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Generic stages/order label in Khashin's table, a description not a name."
+  }
+ ],
+ "RK44a": [
+  {
+   "first_why": "Khashin table label for an RK variant; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Variant label in Khashin's table, not a recognized solver name."
+  }
+ ],
+ "RK44b": [
+  {
+   "first_why": "Khashin table label for an RK variant; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Variant label in Khashin's table, not a recognized solver name."
+  }
+ ],
+ "RK56": [
+  {
+   "first_why": "Khashin table label for an RK variant; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Generic stages/order label in Khashin's table, a description not a name."
+  }
+ ],
+ "RK56a": [
+  {
+   "first_why": "Khashin table label for an RK variant; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Variant label in Khashin's table, not a recognized solver name."
+  }
+ ],
+ "RK56b": [
+  {
+   "first_why": "Khashin table label for an RK variant; uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Variant label in Khashin's table, not a recognized solver name."
+  }
+ ],
+ "RK67": [
+  {
+   "first_why": "Khashin table label; Verner-like order-7 RK, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Generic stages/order label in Khashin's table, a description not a name."
+  }
+ ],
+ "Reversible reference system propagation algorithm (RESPA)": [
+  {
+   "first_why": "Multiple time-step integrator for molecular dynamics ODEs; borderline, Verlet-like family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Named multiple time-step integrator for Hamiltonian equations of motion."
+  }
+ ],
+ "Runge's method": [
+  {
+   "first_why": "Runge's method is real; GIRunge is a wrapper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Runge's second-order method is a real named one-step method."
+  }
+ ],
+ "Runge-Kutta 3/8 method": [
+  {
+   "first_why": "Kutta's 3/8 rule is real; mapping to GIRK438 is not certain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Kutta's 3/8-rule fourth-order Runge-Kutta method is a real named method."
+  }
+ ],
+ "SDIRK_2_1_2": [
+  {
+   "first_why": "SDIRK 2(1)2 identifier from SciML; code constant.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "ARKODE Butcher-table constant passed as parameter, not a typed solver name."
+  }
+ ],
+ "Strang splitting": [
+  {
+   "first_why": "Splitting method applied to ODEs and PDEs; borderline membership.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Named splitting integrator for differential equations."
+  }
+ ],
+ "Strong stability preserving Runge-Kutta 3 (SSP-RK3)": [
+  {
+   "first_why": "SSPRK3 is a real method; GISSPRK3 is a wrapper name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "SSPRK3 (Shu-Osher) is a well-known named ODE time integrator."
+  }
+ ],
+ "TRBDF2_3_3_2": [
+  {
+   "of": "TR-BDF2",
+   "outcome": "left: alias of 'TR-BDF2', which is no tiered answer",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "TRBDF2_3_3_2 is a SciML variant of TR-BDF2."
+  }
+ ],
+ "Variational integrator": [
+  {
+   "first_why": "Structure-preserving integrator family for ODEs; plausibly in scope like symplectic methods.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Named structure-preserving integrator family, like symplectic methods."
+  }
+ ],
+ "Veldd4": [
+  {
+   "first_why": "Veldd4 is a SciML method (van der Houwen-style); obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Van Veldhuizen's fourth-order Rosenbrock method in OrdinaryDiffEq."
+  }
+ ],
+ "Velds4": [
+  {
+   "first_why": "Velds4 is a SciML method; obscure.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Van Veldhuizen's fourth-order Rosenbrock method in OrdinaryDiffEq."
+  }
+ ],
+ "Verner / AutoVern": [
+  {
+   "first_why": "Verner methods are real, but the line is a combined heading.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Combined doc heading, not one name; Verner methods belong on their own line."
+  }
+ ],
+ "mstep": [
+  {
+   "first_why": "mstep is a SciML multistep solver name; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "No known SciML solver by this name; may be a scraped fragment."
+  }
+ ],
+ "ode23 (Bogacki–Shampine BS3)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "ode23 (Bogacki–Shampine)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "ode23t (trapezoidal rule)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "ode23tb (TR-BDF2)": [
+  {
+   "of": "TR-BDF2",
+   "outcome": "left: alias of 'TR-BDF2', which is no tiered answer",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "ode23tb is MATLAB's TR-BDF2 implementation."
+  }
+ ],
+ "ode45 (Dormand–Prince)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "predictor–corrector method": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:33 UTC",
+   "why": "Predictor–corrector methods are a named family for integrating ODEs."
+  }
+ ],
+ "rk4 (deSolve)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ],
+ "rkMethod (deSolve)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 8/10, second sample 7/10; below 90%: every accepted line reviewed (3 more, 0 more flagged); flagged (stayed in the Inbox): Runge's method (GIRunge is a DiffEq.jl binding of Runge's method, which is the midpoint method, an instance of Runge-Kutta; an alias and not a separate entry.); Kutta method (Evidence is GIKutta, a DiffEq.jl solver for general-interface Kutta, and 'Kutta method' is not a distinct named kind; it is an alias of Runge-Kutta methods (Kutta's third-order method is a specific instance).); Runge-Kutta 3/8 method (The listed evidence is GIRK438, a different SciML method (generalized implicit RK). The 3/8 rule is a distinct classical method, so the name and alias do not match. GIRK438 is not an alias of it.); Chebyshev pseudospectral method (It is a spectral discretization approach, mainly for PDEs and optimal control, and is not a named ODE solver in this sense. It sits outside the scope.); Strong stability preserving Runge-Kutta 3 (SSP-RK3) (The evidence is GISSPRK3, which is a different method (generalized implicit SSPRK3). SSPRK3 itself is real, but the listed name is a mismatch with the alias, and the title is a prose-style label.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:33 UTC",
+   "why": ""
+  }
+ ]
+}

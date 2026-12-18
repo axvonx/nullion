@@ -1,0 +1,14 @@
+{
+ "Index locking": [
+  {
+   "first_why": "Real Wikipedia concurrency-control article, but a generic technique; scope lists key-range and next-key locking, not index locking.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Silberschatz's named index-locking protocol for phantom prevention; distinct from next-key locking."
+  }
+ ]
+}

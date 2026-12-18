@@ -1,0 +1,88 @@
+{
+ "Adaptive quadrature": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/4",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "General strategy, not a specific rule with fixed nodes and weights."
+  }
+ ],
+ "Bayesian quadrature": [
+  {
+   "first_why": "Named probabilistic quadrature method; scope doesn't clearly cover it.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Named probabilistic quadrature rule; Wikipedia article in Numerical integration category."
+  }
+ ],
+ "Chebyshev–Gauss": [
+  {
+   "of": "Gauss–Chebyshev",
+   "outcome": "left: alias of 'Gauss–Chebyshev', which is no tiered answer",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Chebyshev–Gauss is another name for Gauss–Chebyshev quadrature."
+  }
+ ],
+ "Gauss-Jacobi mechanical quadrature": [
+  {
+   "of": "Gauss–Jacobi",
+   "outcome": "left: alias of 'Gauss–Jacobi', which is no tiered answer",
+   "run": "precision check 4/4",
+   "verdict": "alias",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "MathWorld name for Gauss–Jacobi quadrature."
+  }
+ ],
+ "Recursive Monotone Stable Quadrature": [
+  {
+   "first_why": "MathWorld lists it, but the name is obscure and I can't verify it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Favati–Lotti–Romani RMS quadrature formulas; MathWorld entry exists."
+  }
+ ],
+ "Riemann sum": [
+  {
+   "first_why": "Basic integral approximation; arguably a rule (left/right Riemann), but not clearly named quadrature.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Left/right Riemann sums are standard weighted-sample integral approximation rules."
+  }
+ ],
+ "Sparse grids": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/4",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Smolyak sparse grids are named in scope's product and sparse-grid rules."
+  }
+ ],
+ "T-Integration": [
+  {
+   "first_why": "MathWorld-listed T-Integration; I can't verify it as a quadrature rule.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/4",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "MathWorld-listed, but I cannot confirm what rule this names."
+  }
+ ]
+}

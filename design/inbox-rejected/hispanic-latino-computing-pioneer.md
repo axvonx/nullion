@@ -128,3 +128,40 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - William Richard Cumpiano (suggested: heisenbug) — Luthier and guitar maker, not notable in computing.
 - Yajaira Sierra Sastre (suggested: heisenbug) — Chemist and analog-mission astronaut candidate, not notable for computing work.
 - Ángel Rivero Méndez (suggested: heisenbug) — Pharmacist and fire chief, not notable in computing.
+
+## 2026-12-18
+
+- Alexander Gelbukh (suggested: race) — Russian-born, works in Mexico; Wikipedia records no Hispanic or Latino background
+- Ali Guarneros Luna (suggested: heisenbug) — Aerospace engineer, small satellites; not notable for computing work
+- Amri Hernández-Pellerano (suggested: heisenbug) — NASA power electronics engineer; electrical, not computing
+- Angel M. Marchand (suggested: heisenbug) — Physician and Olympic sport shooter; not computing
+- Aracely Quispe Neira (suggested: heisenbug) — NASA systems engineer and astronomer; not notable for computing
+- Christina Hernández (suggested: heisenbug) — Aerospace systems engineer; not notable for computing work
+- Diego E. Hernández (suggested: heisenbug) — US Navy officer and aviator; not computing
+- Diego R. Solís (suggested: heisenbug) — Transplant surgeon; not computing
+- Félix Soto Toro (suggested: heisenbug) — NASA electrical engineer and inventor; not computing
+- Helen Arteaga Landaverde (suggested: heisenbug) — Public health figure and politician; not computing
+- Ismael Valenzuela (suggested: heisenbug) — Jockey; not computing
+- Lissette Martinez (suggested: heisenbug) — Rocket scientist and electrical engineer; not computing
+- Lloyd Monserratt (suggested: heisenbug) — Civil rights activist and politician; not computing
+- Margaret Zoila Dominguez (suggested: race) — Optical engineer at Goddard; not computing
+- Mercedes Reaves (suggested: heisenbug) — NASA research engineer working on solar sails; not computing
+- Olga D. González-Sanabria (suggested: race) — NASA battery and power engineer; not computing
+- Orlando Figueroa (suggested: heisenbug) — NASA mechanical engineer and program director; not computing
+- Patricio G. Espinoza (suggested: heisenbug) — Journalist; not computing
+- Pedro Beauchamp (suggested: heisenbug) — Endocrinologist; not computing
+- Ramón López Irizarry (suggested: heisenbug) — Educator and inventor of a food-processing machine; not computing
+- Ramón M. Suárez Calderón (suggested: heisenbug) — Puerto Rican physician and medical researcher; not computing
+- Raúl J. Fernández (suggested: heisenbug) — Businessman and Proxicom founder; not notable for computing work itself
+- Richard Velázquez (suggested: heisenbug) — Mechanical engineer known for race car design, not computing
+- Rosa Maria Calles (suggested: heisenbug) — Playwright, not computing
+- Rudolph W. Riefkohl (suggested: heisenbug) — Army officer and mayor, not computing
+- S. J. Main Muñoz (suggested: heisenbug) — Film director, not computing
+- Salvador E. Felices (suggested: heisenbug) — Air Force officer, not computing
+- Scarlin Hernandez (suggested: heisenbug) — Biomedical engineer and NASA flight controller, not computing work
+- Sixto González (suggested: race) — Space and atmospheric physicist, not computing
+- Sonny Guadarrama (suggested: race) — Soccer player
+- Soraida Martinez (suggested: race) — Painter
+- Theresa A. Maldonado (suggested: heisenbug) — Electrical engineer in photonics; not notable for computing work
+- Valentina L. Garza (suggested: heisenbug) — Television writer and producer
+- Cristiano Amon (suggested: race) — Brazilian Qualcomm executive; business notability, not clearly Hispanic-classified computing pioneer.

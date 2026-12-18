@@ -10,7 +10,7 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 ## Null pointer exception
 - decisional Diffie-Hellman | Decisional Diffie–Hellman assumption | DDH (auto)
 - discrete logarithm | discrete logarithm assumption | DLP | discrete log | discrete logarithm problem (auto)
-- Diffie-Hellman problem | Computational Diffie–Hellman assumption | CDH | Computational Diffie-Hellman assumption | DH problem | computational Diffie-Hellman | DHP | Computational Diffie–Hellman problem | CDH problem (auto)
+- Diffie-Hellman problem | Computational Diffie–Hellman assumption | CDH | Computational Diffie-Hellman assumption | DH problem | computational Diffie-Hellman | DHP | Computational Diffie–Hellman problem | CDH problem | Diffie–Hellman assumption | Diffie-Hellman (auto)
 - RSA problem | RSA assumption | RSA inversion (auto)
 - ECDLP | elliptic curve discrete log | elliptic curve discrete logarithm problem | EC discrete log (auto)
 - elliptic curve Diffie-Hellman problem | ECDH problem | ECDHP (auto)
@@ -88,5 +88,3 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 
 ## Inbox
 - Knapsack problem (suggested: race)
-- Diffie–Hellman assumption | Diffie-Hellman (suggested: off-by-one)
-- One-way functions (suggested: npe)

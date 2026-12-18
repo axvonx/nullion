@@ -179,3 +179,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Computational Diffie–Hellman problem -> Diffie-Hellman problem.
 - Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 7.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:27 UTC (Sonnet; its 1 unsure to Opus, which answered 1; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Diffie–Hellman assumption -> Diffie-Hellman problem.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -1,0 +1,293 @@
+{
+ "Conductive": [
+  {
+   "first_why": "Haskell library for music/sound control; a library, not clearly an application",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Renick Bell's Haskell live-coding music library, used to perform; conductive-base is its package name"
+  }
+ ],
+ "Cross DJ": [
+  {
+   "outcome": "left: the precision guard flagged it (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "DJ software for mixing and performing music live"
+  }
+ ],
+ "DarwinTunes": [
+  {
+   "first_why": "Research project evolving music; unclear if a program people use",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Research music-evolution software in the Computer music software category"
+  }
+ ],
+ "Early notation typesetter": [
+  {
+   "first_why": "Wikipedia article on historical notation typesetting, not a clear program name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Generic description of a category of early scorewriters, not a named program.)",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Named scorewriter for early-music notation, in the Scorewriters category"
+  }
+ ],
+ "Endel": [
+  {
+   "first_why": "Generative soundscape app; generates audio but is more a listening app",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Generative soundscape listening app; users don't compose or perform"
+  }
+ ],
+ "FarPlay": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Low-latency audio transport for remote playing, not music creation"
+  }
+ ],
+ "Incredibox": [
+  {
+   "first_why": "Musical beatbox game that lets users compose mixes; game vs tool",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Users compose and perform beatbox mixes; a music-making toy"
+  }
+ ],
+ "JamKazam": [
+  {
+   "first_why": "Online live-jamming platform; performance networking, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.)",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Music software for live online jamming and recording"
+  }
+ ],
+ "Jamulus": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Online jamming/low-latency network software; performance tool but not music-making itself... borderline"
+  }
+ ],
+ "LoLa": [
+  {
+   "first_why": "Low-latency remote performance software; not clearly music-making",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Low-latency audio/video transport, infrastructure rather than music-making"
+  }
+ ],
+ "Music Center for PC": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Sony music transfer/management software, not music-making"
+  }
+ ],
+ "NSynth": [
+  {
+   "first_why": "Neural audio synthesis model by Magenta; research synth, borderline software",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Magenta neural synthesizer, usable as a software instrument"
+  }
+ ],
+ "Patatap": [
+  {
+   "first_why": "Web app playing sounds/animations on keypress; casual instrument, borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Web and iOS keyboard instrument that plays sounds for live performance"
+  }
+ ],
+ "SF-A2 Miki": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Voice synthesizer software for making vocal music, like Vocaloid"
+  }
+ ],
+ "Sachiko": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Voice synthesizer software for making vocal music, like Vocaloid"
+  }
+ ],
+ "Serato Scratch Live": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "DJ performance software with vinyl control"
+  }
+ ],
+ "The Orchestra": [
+  {
+   "first_why": "Disambiguation-sourced app title; unclear what the app is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Educational iPad app about the orchestra, not for making music"
+  }
+ ],
+ "Tone Rion": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Voice synthesizer software for making vocal music"
+  }
+ ],
+ "Virtual Piano": [
+  {
+   "first_why": "Generic term for on-screen piano; not a single named program",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Generic term for on-screen pianos, not one named program"
+  }
+ ],
+ "Vocaloid 2": [
+  {
+   "of": "Vocaloid",
+   "outcome": "aliased to Vocaloid",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Version of Vocaloid; scope doesn't count versions separately"
+  }
+ ],
+ "Vocaloid 3": [
+  {
+   "of": "Vocaloid",
+   "outcome": "aliased to Vocaloid",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Version of Vocaloid; scope doesn't count versions separately"
+  }
+ ],
+ "Vocaloid 4": [
+  {
+   "of": "Vocaloid",
+   "outcome": "aliased to Vocaloid",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Version of Vocaloid; scope doesn't count versions separately"
+  }
+ ],
+ "Vocaloid 5": [
+  {
+   "of": "Vocaloid",
+   "outcome": "aliased to Vocaloid",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Version of Vocaloid; scope doesn't count versions separately"
+  }
+ ],
+ "Vocaloid 6": [
+  {
+   "of": "Vocaloid",
+   "outcome": "aliased to Vocaloid",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Version of Vocaloid; scope doesn't count versions separately"
+  }
+ ],
+ "Vocaloid Editor for Cubase": [
+  {
+   "of": "Vocaloid",
+   "outcome": "aliased to Vocaloid",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Editor variant of Vocaloid"
+  }
+ ],
+ "WildMIDI": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Software synthesizer, a MIDI software synth product"
+  }
+ ],
+ "Xwax": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Open-source DJ vinyl emulation software used for performing music"
+  }
+ ],
+ "ZOLA Project": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10, second sample 4/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): JamKazam (Online platform for real-time jamming with others; it's a networked jam/recording app, borderline. Real software for playing and recording music, but tier is too high.); Early notation typesetter (Generic description of a category of early scorewriters, not a named program.); Cross DJ (DJ mixing/performance software; the spec covers performing music, but DJ playback software is closer to playing than making. Weak; the Wikipedia article is a namesake page (Cross/CrossDJ) and the name 'Cross DJ' is a variant spelling.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:44 UTC",
+   "why": "Voice synthesizer software for making vocal music"
+  }
+ ]
+}

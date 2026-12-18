@@ -35,6 +35,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - ASCI Blue Mountain | Blue Mountain (auto)
 - ASCI Blue Pacific | Blue Pacific (auto)
 - IBM System/360 Model 195 | 360/195 (auto)
+- Cray XMS (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
@@ -89,15 +90,15 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - UNIVAC LARC | LARC | Livermore Advanced Research Computer (auto)
 - Elbrus (auto)
 - TI Advanced Scientific Computer | ASC | Texas Instruments Advanced Scientific Computer (auto)
-- Elbrus-3 (auto)
+- Elbrus-3 | Эльбрус-3 (auto)
 - NEC SX-6 | SX-6 (auto)
 - IBM System/360 Model 91 | 360/91 (auto)
 - Hitachi SR8000 (auto)
 - Hitachi S-3800 | Hitachi S-3800/380 | S-3800/380, | Hitachi S-3800/480 | S-3800/480, (auto)
 - Fujitsu VPP500 | Fujitsu VPP500/10 | VPP500/10, | Fujitsu VPP500/16 | VPP500/16, | Fujitsu VPP500/28 | VPP500/28, | Fujitsu VPP500/30 | VPP500/30, | Fujitsu VPP500/42 | VPP500/42, | Fujitsu VPP500/7 | VPP500/7, | Fujitsu VPP500/80 | VPP500/80, (auto)
 - NEC SX-3 | NEC SX-3/44 | SX-3/44 | SX-3 (auto)
-- Elbrus-1 (auto)
-- Elbrus-2 (auto)
+- Elbrus-1 | Эльбрус-1 (auto)
+- Elbrus-2 | Эльбрус-2 (auto)
 - Intel Touchstone Delta | Touchstone Delta | Intel Delta (auto)
 - Fujitsu AP1000 | AP1000 (auto)
 - MasPar MP-2 | MP-2 (auto)
@@ -115,25 +116,15 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Cray APP (auto)
 - GRAPE | Gravity Pipe (auto)
 - IBM Naval Ordnance Research Calculator | NORC | IBM NORC (auto)
-- ILLIAC II (auto)
+- ILLIAC II | ILLIAC 2 (auto)
+- IBM 7950 Harvest (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP
   note: Denelcor's HEP of around 1982 is widely cited as the first commercial computer with fine-grained hardware multithreading, and Burton Smith carried its design into the Tera MTA.
 
 ## Inbox
-- AN/FSQ-7 (suggested: leak)
-- SGI Challenge | Challenge (suggested: race)
-- Cray CS6400 (suggested: race)
-- Cray S-MP (suggested: heisenbug)
-- ENIAC (suggested: npe)
-- ERA 1103 (suggested: race)
 - Origin 2000 (suggested: leak)
 - SGI Origin 2000 (suggested: leak)
-- 1600SW (suggested: heisenbug)
-- Colossus (suggested: leak)
-- AN/FSQ-32 (suggested: heisenbug)
 - CDC Cyber (suggested: race)
-- Cray XMS (suggested: race)
-- IBM 7950 Harvest (suggested: heisenbug)
 - STARAN (suggested: race)

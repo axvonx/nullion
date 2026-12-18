@@ -12,6 +12,7 @@
  "Three.js": "Three.js JavaScript 3D graphics library",
  "Canvas 2D API": "HTML canvas 2D API",
  "SDL": "Simple DirectMedia Layer SDL library",
+ "Cairo": "Cairo 2D graphics library",
  "WebGPU": "WebGPU graphics API",
  "Direct2D": "Direct2D Microsoft graphics API",
  "SYCL": "SYCL parallel programming API",
@@ -62,7 +63,6 @@
  "JOGL": "JOGL Java OpenGL bindings",
  "M3G": "M3G Mobile 3D Graphics API",
  "RenderMan Interface Specification": "Pixar RenderMan Interface Specification",
- "Cairo": "Cairo 2D graphics library",
  "GX2": "GX2 Nintendo Wii U graphics API",
  "NVN": "NVN Nintendo Switch graphics API",
  "GNM": "GNM PlayStation 4 graphics API",
@@ -97,5 +97,6 @@
  "OpenGL++": "OpenGL++ graphics API extension",
  "TIGA": "TIGA Texas Instruments Graphics Architecture",
  "Sokol": "Sokol gfx graphics library",
+ "VTK": "VTK Visualization Toolkit graphics library",
  "deko3d": "deko3d Nintendo Switch graphics API"
 }

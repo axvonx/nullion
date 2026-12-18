@@ -1,0 +1,56 @@
+{
+ "BLS": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Curve family category on neuromancer.sk, not a specific named curve."
+  }
+ ],
+ "BN": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Family label (Barreto-Naehrig), not a specific curve; BN254 is the named curve."
+  }
+ ],
+ "Brainpool": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Category/family name on curve catalogues, not a single curve; specific ones are brainpoolP256r1 etc."
+  }
+ ],
+ "KSS": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Family label (Kachisa-Schaefer-Scott), not a specific named curve."
+  }
+ ],
+ "MNT": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Family label (Miyaji-Nakabayashi-Takano), not a specific curve; MNT4-753 is."
+  }
+ ],
+ "NUMS": [
+  {
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 01:53 UTC",
+   "why": "Category of curves (NUMS) on catalogues, not a specific curve name."
+  }
+ ]
+}

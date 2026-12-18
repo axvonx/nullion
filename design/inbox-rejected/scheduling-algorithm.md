@@ -19,3 +19,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Idle (suggested: race) — Bare 'Idle' is a disambiguation term, not a named scheduling algorithm.
 - Cycle stealing (suggested: race) — Cycle stealing is a DMA/resource-sharing technique, not a scheduling algorithm.
+
+## 2026-12-18
+
+- Activity selection problem (suggested: race) — Optimization problem, not a named scheduling algorithm or policy
+- Modified Due Date | Modified due-date scheduling heuristic (suggested: heisenbug) — Job-shop tardiness heuristic; operations research, ruled out like Johnson's rule
+- Fractional job scheduling (suggested: heisenbug) — Operations-research problem class, not a named computing scheduler
+- Loop scheduling (suggested: race) — Loop scheduling is compiler/parallel loop transformation or iteration distribution, not a named scheduler
+- Pilot job (suggested: race) — Names a grid placeholder job and technique, not a scheduling policy
+- Priority inheritance (suggested: leak) — Lock protocol against priority inversion, not a scheduling policy
+- Scheduler activations (suggested: heisenbug) — Kernel-to-user threading mechanism, not a scheduling policy

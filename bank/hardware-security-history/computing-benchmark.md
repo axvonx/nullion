@@ -74,13 +74,14 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - UserBenchmark (auto)
 - JMeter | Apache JMeter (auto)
 - ioping (auto)
-- ImageNet Large Scale Visual Recognition Challenge (auto)
+- ImageNet Large Scale Visual Recognition Challenge | ImageNet Challenge (auto)
 - Humanity's Last Exam | HLE (auto)
-- ARC-AGI (auto)
+- ARC-AGI | Abstraction and Reasoning Corpus for Artificial General Intelligence (auto)
 - GPQA | Graduate-Level Google-Proof Q&A (auto)
 - LoadRunner | HP LoadRunner (auto)
 - V-Ray Benchmark (auto)
 - FurMark (auto)
+- Lighthouse | Google Lighthouse (auto)
 
 ## Memory leak
 - YCSB | Yahoo Cloud Serving Benchmark | ycsb benchmark (auto)
@@ -94,7 +95,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - Artillery (auto)
 - BlazeMeter (auto)
 - CoreMark-PRO (auto)
-- TATP Benchmark (auto)
+- TATP Benchmark | Telecom Application Transaction Processing (auto)
 - autocannon (auto)
 - Molotov (auto)
 - OpenSearch Benchmark (auto)
@@ -104,6 +105,9 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - hdparm | hdparam (auto)
 - DxOMark (auto)
 - Fraps (auto)
+- PageSpeed Insights | PageSpeed (auto)
+- YSlow (auto)
+- httping (auto)
 
 ## Race condition
 - glmark2 (auto)
@@ -159,7 +163,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - rpc-perf (auto)
 - slapper (auto)
 - sockperf (auto)
-- warp (auto)
+- warp | MinIO Warp (auto)
 - vLLM Performance Benchmark (auto)
 - openssl speed (auto)
 - Application Center Test (auto)
@@ -169,6 +173,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - LiveBench (auto)
 - SemEval | Semantic Evaluation (auto)
 - WebLOAD (auto)
+- Epoch Capabilities Index (auto)
 
 ## Heisenbug
 - BIG-Bench Hard | BBH (auto)
@@ -219,7 +224,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - HellaSwag (auto)
 - BIG-bench | Beyond the Imitation Game Benchmark (auto)
 - NAS Parallel Benchmarks | NPB | NAS benchmarks | NASA Parallel Benchmarks (auto)
-- EEMBC (auto)
+- EEMBC | Embedded Microprocessor Benchmark Consortium (auto)
 - SPECvirt (auto)
 - NBench | BYTEmark (auto)
 - Novabench (auto)
@@ -308,7 +313,7 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
 - Vellamo (auto)
 - C-Ray (auto)
 - HPC Challenge Benchmark | HPC Challenge | HPCC (auto)
-- COSBench (auto)
+- COSBench | Cloud Object Storage Benchmark (auto)
 - DEISA Benchmark Suite (auto)
 - Gosbench (auto)
 - Ioblazer (auto)
@@ -357,12 +362,6 @@ id: computing-benchmark · domain: hardware-security-history · status: approved
   note: John Gustafson and Quinn Snell's Ames Laboratory benchmark scores machines in QUIPS, quality improvements per second, fixing neither problem size nor run time.
 
 ## Inbox
-- Epoch Capabilities Index (suggested: race)
 - LAMMPS Benchmarks (suggested: heisenbug)
-- PageSpeed Insights | PageSpeed (suggested: leak)
-- YSlow (suggested: leak)
-- httping (suggested: leak)
-- slowhttptest (suggested: race)
-- Lighthouse (suggested: npe)
 - Speedof.me (suggested: heisenbug)
 - TPTP (Test & Performance Tools Platform) | Test & Performance Tools Platform (suggested: heisenbug)

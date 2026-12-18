@@ -188,3 +188,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/dec-computer.md: 4.
 - Left for you in the Inbox: 39 (39 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:53 UTC (Sonnet; its 9 unsure to Opus, which answered 9; precision check 9/10; flagged (stayed in the Inbox): GAMMA-11 (GAMMA-11 was a PDP-11-based nuclear medicine imaging system/software package rather than a distinct DEC computer model; it is listed on the PDP-11 page as a product built on it, so it is not a separate machine.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): LINC, Digital Server 3300/3305, Digital Server 5300/5305, Digital Server 7300/7305/7310, Itsy Pocket Computer, VAX 7000 and VAX 10000, VAX 8500 and VAX 8550, VAXstation 3200/3500, DEC 2100, DEC 7000 AXP; DEC 10000 AXP.
+- Folded into an existing answer as an alias (11): DECpro -> Professional 350, 630QE -> MicroVAX II, VAX 6000 Model 2x0 -> VAX 6000, VAX 6000 Model 3x0 -> VAX 6000, VAX 6000 Model 4x0 -> VAX 6000, VAX 6000 Model 5x0 -> VAX 6000, VAX 6000 Model 6x0 -> VAX 6000, VAX 8810/8820/8830/8840 -> VAX 8800, VAXserver 3100 KA41-B -> VAXserver 3100, VAXserver 3100 KA41-E -> VAXserver 3100, VS60S -> VAXstation.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/dec-computer.md: 12.
+- Left for you in the Inbox: 6 (6 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

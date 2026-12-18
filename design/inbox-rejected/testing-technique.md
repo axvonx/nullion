@@ -27,3 +27,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Cleanroom (suggested: race) — Cleanroom is a development methodology, not a testing technique.
 - Partial concurrent thinking aloud (suggested: race) — Usability think-aloud protocol variant, not a software defect testing technique.
+
+## 2026-12-18
+
+- Spiral testing | Spiral (suggested: leak) — Spiral is a development model, not a testing technique; 'Spiral testing' is dubious.
+- V-model (suggested: npe) — Development lifecycle process model, not a testing technique.
+- Pluralistic walkthrough (suggested: race) — Usability inspection method for UI design, not a software testing technique.
+- Self-healing test automation (suggested: race) — Test maintenance practice that repairs tests; it does not find defects.
+- Tester-driven development (suggested: heisenbug) — Joke anti-pattern describing a development process, not a testing technique.

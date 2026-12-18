@@ -31,14 +31,6 @@
    "when": "2026-12-07"
   }
  ],
- "Dark": [
-  {
-   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
-   "text": "Dark",
-   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "DoWG": [
   {
    "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
@@ -100,14 +92,6 @@
    "text": "Optimistic Gradient Descent in a Bilinear Min-Max Problem",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Polyak step size": [
-  {
-   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
-   "text": "optax.scale_by_polyak",
-   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
-   "when": "2026-12-07"
   }
  ],
  "PowerSign": [

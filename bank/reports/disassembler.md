@@ -170,3 +170,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): IDA Freeware -> IDA Pro, Hex-Rays Decompiler -> Hex-Rays, IDA Free -> IDA Pro.
 - Rejected to design/inbox-rejected/disassembler.md: 14.
 - Left for you in the Inbox: 11 (10 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:53 UTC (Sonnet; its 4 unsure to Opus, which answered 4; precision check 4/8; flagged (stayed in the Inbox): UQBT (A binary translator, not a disassembler or decompiler, though it is listed on the Wikibooks page. The alias is just its expanded name.); angr (A binary analysis framework (lifts to VEX IR); it is not named as a disassembler or decompiler, and the source is a generic reverse-engineering list.); Online Disassembler (A generic description (the alias is a URL) for a website, onlinedisassembler.com (ODA), not a distinct name; the tool is ODA, so this reads as a generic description.); LDasm (Appears to be a length disassembler engine (instruction length decoder), not a full disassembler. The evidence is only a Tucows URL, so existence as a disassembler is uncertain.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): OllyDbg, Cerbero Profiler, PE Explorer, Relyze.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/disassembler.md: 1.
+- Left for you in the Inbox: 5 (4 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

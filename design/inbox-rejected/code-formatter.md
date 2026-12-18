@@ -55,3 +55,35 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Nickel (suggested: leak) — Names the Nickel language, not its formatter.
 - kwonly-transformer (suggested: heisenbug) — Transforms code to keyword-only arguments; not a layout formatter.
 - nbQA (suggested: race) — Runs other tools on notebooks; a wrapper, not a formatter.
+
+## 2026-12-18
+
+- Atlas fmt (suggested: heisenbug) — Atlas CLI subcommand; scope excludes subcommands
+- bicep format (suggested: heisenbug) — Bicep CLI subcommand; scope excludes subcommands
+- caddy fmt (suggested: race) — Caddy subcommand; scope excludes subcommands
+- CodeQL query format (suggested: heisenbug) — CodeQL CLI subcommand; scope excludes subcommands
+- crystal tool format | crystal:format (suggested: race) — Crystal compiler subcommand; scope excludes subcommands
+- cue fmt (suggested: race) — CUE CLI subcommand; scope excludes subcommands
+- d2 fmt (suggested: race) — D2 CLI subcommand; scope excludes subcommands
+- dhall format (suggested: race) — Dhall CLI subcommand; scope excludes subcommands
+- dune fmt (suggested: race) — Dune build-system subcommand; scope excludes subcommands
+- dune format-dune-file (suggested: heisenbug) — Dune build-system subcommand; scope excludes subcommands
+- Duster (suggested: heisenbug) — Laravel wrapper that runs linters and fixers, not itself a formatter
+- forge fmt (suggested: heisenbug) — Foundry forge subcommand; scope excludes subcommands
+- futhark fmt (suggested: heisenbug) — Futhark compiler subcommand; scope excludes subcommands
+- Joker (suggested: race) — Clojure interpreter and linter; formatting is only a mode
+- muon (suggested: leak) — Meson build implementation; fmt is only a subcommand
+- npm-groovy-lint (suggested: heisenbug) — Linter with autofix; scope counts these as linters
+- sqlparse | python-sqlparse (suggested: race) — Python parsing library; its format function is a library call
+- raco fmt (suggested: race) — raco subcommand invocation; scope excludes subcommands
+- ReScript format (suggested: race) — ReScript CLI subcommand; scope excludes subcommands
+- roc fmt (suggested: race) — Roc compiler subcommand; scope excludes subcommands.
+- rune fmt (suggested: heisenbug) — Rune subcommand; scope excludes subcommands.
+- Terraform (suggested: leak) — Infrastructure tool, not a formatter; only its fmt subcommand formats.
+- TypeSpec | tsp (suggested: heisenbug) — A language; its formatter is the tsp format subcommand.
+- uiua fmt (suggested: heisenbug) — Uiua subcommand; scope excludes subcommands.
+- v fmt (suggested: heisenbug) — V subcommand; scope excludes subcommands.
+- veryl fmt (suggested: heisenbug) — Veryl subcommand; scope excludes subcommands.
+- PSScriptAnalyzer (suggested: race) — PSScriptAnalyzer is a PowerShell linter, though it has a formatting mode; primarily a checker.
+- jupyterlab-code-formatter (suggested: race) — A JupyterLab extension wrapping formatters, not a formatter itself.
+- format-all-the-code | lassik / emacs-format-all-the-code (suggested: leak) — An Emacs package that runs other formatters; a wrapper, not a formatter itself.

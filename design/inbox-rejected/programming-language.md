@@ -18,3 +18,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - DialogOS (suggested: heisenbug) — DialogOS is a graphical dialog-design tool, not a language.
 - SOAP | Symbolic Optimal Assembly Program (suggested: heisenbug) — SOAP is an assembler, not a programming language per scope.
 - Tactile programming language (suggested: heisenbug) — A paradigm category, not a single named language.
+
+## 2026-12-18
+
+- Conversational Programming System (suggested: heisenbug) — IBM time-sharing system offering PL/I subset and BASIC; implementation
+- Gen (suggested: heisenbug) — Gen is an application development environment, not a language
+- IBM 1401 Symbolic Programming System (suggested: heisenbug) — A symbolic programming system is an assembler, which is out of scope
+- Namespace Routing Language (suggested: heisenbug) — XML schema routing standard, not a programming language
+- Perfect Developer (suggested: heisenbug) — Formal methods tool; its language is Perfect, not this name
+- Sola Access Information Language (suggested: heisenbug) — Financial trading protocol, not a programming language
+- Spacecraft command language (suggested: heisenbug) — Generic category of languages, not a single named language
+- Standard Interchange Language (suggested: heisenbug) — Standard Interchange Language is a data interchange format

@@ -1,0 +1,203 @@
+{
+ "AceMedia": [
+  {
+   "first_why": "AceMedia described as content management software package; obscure, unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Multimedia content analysis project, not a site CMS."
+  }
+ ],
+ "Elium": [
+  {
+   "first_why": "Elium is a knowledge-management tool; listed in category but not a site builder.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Knowledge-management tool and proprietary wiki; wikis are out."
+  }
+ ],
+ "Flok": [
+  {
+   "first_why": "Flok is a company; unclear whether product is a CMS.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Flok seems to be a loyalty-app company; its product's CMS status is unclear."
+  }
+ ],
+ "HUBzero": [
+  {
+   "first_why": "HUBzero is a science collaboration platform listed under CMS categories; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Joomla-based platform for building science gateway websites; listed as a free CMS."
+  }
+ ],
+ "Helpjuice": [
+  {
+   "first_why": "Helpjuice is a knowledge base software; borderline, not clearly a site CMS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.)",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Helpjuice publishes hosted knowledge-base sites; the knowledge-base publisher sub-kind covers it."
+  }
+ ],
+ "IBM FileNet Content Manager": [
+  {
+   "first_why": "FileNet is enterprise content management, not website CMS; borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Enterprise document management, not a website CMS."
+  }
+ ],
+ "Maneno": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Maneno is a blogging application, a blog engine."
+  }
+ ],
+ "Microsoft FrontPage": [
+  {
+   "first_why": "FrontPage is an HTML editor/site tool; counts only if cited as site builder.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Classic WYSIWYG website builder and site administration tool."
+  }
+ ],
+ "MindTouch": [
+  {
+   "first_why": "MindTouch is a wiki-based knowledge/help CMS; wiki scope borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Hosted help-center and knowledge-base publishing platform."
+  }
+ ],
+ "Mintlify": [
+  {
+   "first_why": "Mintlify is a documentation platform; borderline docs publisher like GitBook, no evidence.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Mintlify is a hosted documentation site publisher, like GitBook."
+  }
+ ],
+ "OpenKM": [
+  {
+   "first_why": "OpenKM is document management, listed in CMS categories, but DAM/DMS not site content.",
+   "found_n": 4,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Document management system, not a website content manager."
+  }
+ ],
+ "Oracle WebCenter Content": [
+  {
+   "first_why": "Oracle WebCenter Content is enterprise content management, not clearly website CMS.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Enterprise document management; Oracle's web CMS is WebCenter Sites."
+  }
+ ],
+ "Quark Publishing Platform NextGen": [
+  {
+   "first_why": "Quark Publishing Platform NextGen is enterprise publishing/content system, not clearly web CMS.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Print and component publishing system, not a website CMS."
+  }
+ ],
+ "ReadMe": [
+  {
+   "first_why": "ReadMe (readme.com) is a docs platform; evidence is only a namesake README article.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.)",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "ReadMe (readme.com) is a hosted developer documentation publisher, an in-scope sub-kind."
+  }
+ ],
+ "Shaoshiva": [
+  {
+   "first_why": "Shaoshiva is a Java CMS mentioned only on a talk page; unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Only mentioned on a talk page; cannot verify the product."
+  }
+ ],
+ "Traction TeamPage": [
+  {
+   "first_why": "Traction TeamPage is enterprise blog/wiki collaboration software; listed under blog software.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Enterprise blog and collaboration platform, listed under blog software."
+  }
+ ],
+ "Vialect": [
+  {
+   "first_why": "Vialect is obscure; listed in CMS list but unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/9; flagged (stayed in the Inbox): ReadMe (No evidence it exists as a CMS; ReadMe (readme.com) is an API documentation platform, and the Wikipedia hit is README the file. Out as a documentation publisher/generic term.); Helpjuice (Knowledge-base SaaS, not a CMS or site builder; no source line supports it.); Mintlify (Documentation platform, kept from memory with no source line; docs generator is out of scope, and existence as a CMS is unsupported.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:08 UTC",
+   "why": "Listed on Wikipedia's list of content management systems."
+  }
+ ]
+}

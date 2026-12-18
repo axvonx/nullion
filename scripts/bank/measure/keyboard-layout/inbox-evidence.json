@@ -249,6 +249,14 @@
    "when": "2026-12-07"
   }
  ],
+ "Colemak-DH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
+   "text": "EurKEY Colemak-DH",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
  "CyKey": [
   {
    "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
@@ -383,14 +391,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
    "text": "Ethiopic",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "EurKEY Colemak-DH": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
-   "text": "EurKEY Colemak-DH",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -663,14 +663,6 @@
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Kyrgyz Cyrillic",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Latam": [
-  {
-   "source": "https://man.archlinux.org/man/xkeyboard-config",
-   "text": "latam",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }
@@ -1446,20 +1438,6 @@
   {
    "source": "https://learn.microsoft.com/en-us/globalization/windows-keyboard-layouts",
    "text": "Uzbek Cyrillic",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  }
- ],
- "Velotype": [
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_Latin-script_keyboard_layouts",
-   "text": "Velotype",
-   "via": "inbox-evidence-backfill.py (reconstructed)",
-   "when": "2026-12-06"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/List_of_QWERTY_keyboard_language_variants",
-   "text": "Velotype",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
   }

@@ -210,3 +210,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/monitoring-system.md: 18.
 - Left for you in the Inbox: 100 (99 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 03:02 UTC (Sonnet; its 88 unsure to Opus, which answered 64; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (47): Capsa, Cedexis Radar, Checkmate, Collectl, FlowMon, GlassWire, IPAudit, NetFlow Auditor, NetMedic, NetFlow Tracker, Noction Flow Analyzer, OPNET Panorama, Observer, PingPlotter, Raritan PowerIQ, SysUptime, trafd, VisualPulse, sFlow-RT, BitDive, Eye-on Bandwidth, IR Collaborate, NetQoS VoIP Monitor, Prognosis, SMARTHawk 4, WebMetrics, WebWalk, ACE Live VoIP Monitoring, API Status Check, Aggregate Network Manager, Allegro Network Multimeter, AthTek NetWalk Enterprise Edition, Interface Traffic Indicator, NetVizura NetFlow Analyzer, Oracle Enterprise Manager Ops Center, Visual Performance Manager, WHSR Host Uptime Monitor, Prometheus Alertmanager, pingometer, Atera, Hard Disk Sentinel, IBM Director, ntopng, Performance Monitor, Server Monitor, SIPNMS, vnStat.
+- Folded into an existing answer as an alias (4): InterMapper Flows -> InterMapper, Orion IP SLA Monitor -> SolarWinds Orion, Orion VoIP Monitor -> SolarWinds Orion, SevOne NetFlow -> SevOne.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/monitoring-system.md: 20.
+- Left for you in the Inbox: 28 (27 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

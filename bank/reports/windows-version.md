@@ -156,6 +156,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/windows-version.md: 2.
 - Left for you in the Inbox: 45 (45 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:50 UTC (Sonnet; its 40 unsure to Opus, which answered 33; precision check 8/10, second sample 3/5; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): Pocket PC (Pocket PC is a device/platform class (Pocket PC 2000/2002 ran Windows CE), not itself a Windows version name; Windows Mobile covers it.); Champagne (Listed only as a prose fragment on the Windows Mobile page, not an identifiable Windows project name; the Wikipedia article is the drink.); Windows PE (Preinstallation Environment is a lightweight boot/deployment environment and a component/tool, not a Windows version; out of scope (a component, not a release by name).); Windows 10 IoT (An edition/SKU family (Windows 10 IoT Core/Enterprise) of Windows 10, not a separate version; editions are out.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Windows Storage Server, Windows Holographic, Windows Mobile for Automotive, Windows Small Business Server 2003, Windows Small Business Server 2008, Windows Thin PC, Windows Unified Data Storage Server, Andromeda, Vail, Windows Polaris, Windows 9x.
+- Folded into an existing answer as an alias (3): Windows NT Server -> Windows NT, Vanadium -> Windows 10, Venus -> Windows CE.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/windows-version.md: 19.
+- Left for you in the Inbox: 12 (12 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## windows-version
 _Name a Windows version_
 

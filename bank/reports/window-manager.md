@@ -300,3 +300,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): eggwm-qt5 -> eggwm, ionwl-git -> IonWL.
 - Rejected to design/inbox-rejected/window-manager.md: 2.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 03:04 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 3/10; flagged (stayed in the Inbox): https://github.com/igalmarino/pila (This is a URL, not a name. The project is pila, a Wayland compositor, but the URL string is not an answer.); ZWM: (The trailing colon is a scraping artifact. I cannot confirm ZWM as a real window manager from the evidence, and the form is a prose fragment.); GNOME Shell (GNOME Shell is the desktop shell of GNOME; its window manager is Mutter, which counts by its own name. The shell itself is a desktop environment component, out of scope.); https://github.com/codic12/worm (This is a URL, not a name. The project is worm, a real X11 window manager, but the URL string is an alias and not a proper answer.); https://github.com/mangowm/mango (This is a URL, not a name. The project is mango (MangoWM), a Wayland compositor, but the URL string is not an answer.); UDE (UDE (Unix Desktop Environment) is a desktop environment, which is out of scope. Its evidence is also only a URL alias.); https://github.com/jcs/progman (This is a URL, not a name. The project is progman, a Program Manager-style X11 window manager, but the URL string is not an answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): GNOME Kiosk, PlayWM, steamcompmgr.
+- Folded into an existing answer as an alias (1): OLWM/OLVWM -> olwm.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/window-manager.md: 2.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

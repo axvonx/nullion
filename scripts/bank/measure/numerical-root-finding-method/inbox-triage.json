@@ -1,0 +1,96 @@
+{
+ "Agarwal S-iteration": [
+  {
+   "first_why": "Agarwal S-iteration is an operator fixed-point scheme; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.)",
+   "run": "precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Named fixed-point iteration scheme by Agarwal, O'Regan and Sahu."
+  }
+ ],
+ "Brent's method (brenth)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:32 UTC",
+   "why": ""
+  }
+ ],
+ "Ishikawa iteration": [
+  {
+   "first_why": "Operator fixed-point iteration from approximation theory; scope fit unclear, no source.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
+   "run": "precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Named two-step fixed-point iteration, also used for solving nonlinear equations."
+  }
+ ],
+ "Krasnosel'skii iteration": [
+  {
+   "first_why": "Krasnosel'skii iteration is operator fixed-point averaging; scope fit unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Mann iteration",
+   "outcome": "left: alias of 'Mann iteration', which is no tiered answer",
+   "run": "precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Krasnosel'skii–Mann averaging; Mann iteration with constant step one half."
+  }
+ ],
+ "Mann iteration": [
+  {
+   "first_why": "Fixed-point scheme for operators; unclear whether it counts as root-finding under scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.)",
+   "run": "precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Named fixed-point iteration scheme; fixed-point methods are an in-scope sub-kind."
+  }
+ ],
+ "Noor iteration": [
+  {
+   "first_why": "Noor iteration is a fixed-point scheme; not clearly scalar root-finding.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.)",
+   "run": "precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Named three-step fixed-point iteration scheme by Muhammad Aslam Noor."
+  }
+ ],
+ "Quasi-Newton methods": [
+  {
+   "first_why": "Family of methods, used in both optimization and root-finding; not one named method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Named class of root-finding methods for systems, e.g. Broyden's."
+  }
+ ],
+ "Segner's method": [
+  {
+   "first_why": "Listed as a person on Wikipedia; unclear that Segner's method is a named method.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/5; flagged (stayed in the Inbox): Agarwal S-iteration (Fixed-point iterative scheme from operator theory, not a root-finding method for scalar equations or polynomials; no source.); Mann iteration (Mann iteration is a fixed-point approximation scheme from fixed-point theory (nonexpansive maps), not a named root-finding method for f(x)=0; no source evidence.); Noor iteration (Fixed-point iteration scheme from approximation theory; not a recognized root-finding method; kept only from memory.); Ishikawa iteration (Fixed-point iteration scheme in operator theory for approximating fixed points, not a named root-finding method; no source evidence.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Person's name; Segner is known for a rule-of-signs proof, not a method."
+  }
+ ]
+}

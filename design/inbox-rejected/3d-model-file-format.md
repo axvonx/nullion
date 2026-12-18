@@ -54,3 +54,20 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - WINGS 3D | WINGS (suggested: heisenbug) — Wings 3D is a modeler program; its format is .wings
 - MakerBot (suggested: leak) — MakerBot is a company/printer brand, not a format name
+
+## 2026-12-18
+
+- PDB (suggested: race) — Molecular structure data, not 3D model geometry.
+- MTL (suggested: leak) — Material library only, stores no geometry.
+- OpenSCAD | SCAD (suggested: leak) — Modelling software and its scripting language, not a geometry format.
+- POV-Ray (suggested: leak) — Renderer program name; programs are out of scope
+- UASSET (suggested: leak) — Unreal generic asset container, not specifically 3D model format
+- UMAP (suggested: race) — Unreal level/map container; not a model format per se
+- UNR (suggested: race) — Unreal Tournament map file; level container, not model format
+- UPK (suggested: race) — Unreal package container for assets
+- VMF (suggested: race) — Valve Map Format is level source file, not model format
+- MCTEMPLATE (suggested: heisenbug) — Minecraft Bedrock world template package, a world container rather than a model format
+- USGS DEM (suggested: race) — Terrain elevation data, not 3D model format
+- CGNS (suggested: race) — CFD data standard, not a 3D model format
+- MTV | MTV Ray Tracer graphic file (suggested: heisenbug) — Ray tracer output image format, not 3D geometry
+- XYZ | XYZ file format (suggested: race) — Chemical atom coordinate format, not a 3D model format

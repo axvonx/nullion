@@ -207,3 +207,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/string-similarity-measure.md: 5.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:34 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 1/2; flagged (stayed in the Inbox): Information distance (Wikipedia's Information distance is a general Kolmogorov-complexity-based distance between objects, not a string measure of its own; the string-specific form is normalized compression distance, which is a separate entry. Treated as a family or neighbouring concept rather than a named string similarity measure.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Van der Loo.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/string-similarity-measure.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

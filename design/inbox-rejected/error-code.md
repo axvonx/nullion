@@ -28,3 +28,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - ISMN (suggested: race) — ISMN is an identifier standard; its check digit is not separately named.
 - Time triple modular redundancy (suggested: heisenbug) — Redundancy technique in time, not a code.
 - Kasami code (suggested: heisenbug) — Kasami sequences are for spread spectrum, not error correction.
+
+## 2026-12-18
+
+- Memory ProteXion (suggested: heisenbug) — IBM product feature name (redundant bit steering), not a code.
+- RAIM | Redundant array of independent memory (suggested: heisenbug) — Memory subsystem redundancy architecture, like a RAID product scheme, not a code.
+- Summation check (suggested: leak) — Generic description of summing for a checksum, no distinct named scheme.
+- Triple modular redundancy (suggested: npe) — Hardware fault-tolerance technique with voting, not a data error code.
+- Modulo-N code (suggested: leak) — Modulo-N code is a distributed source compression scheme, not error detection.

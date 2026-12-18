@@ -137,3 +137,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): zlib -> DEFLATE, wlz4/wlz4hc 1.3.0 -> LZ4, x-compress -> LZW.
 - Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 4.
 - Left for you in the Inbox: 35 (35 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:31 UTC (Sonnet; its 24 unsure to Opus, which answered 21; precision check 9/10; flagged (stayed in the Inbox): JPEG 2000 (Primarily a lossy wavelet codec (wavelet is out of scope); the standard has a reversible mode but the name denotes the lossy-oriented standard. Not a named lossless algorithm.))
+
+- Accepted into their suggested tiers as (auto), no source names them (25): JPEG XL, JPEG XR, bsc, bzip3, LZFSE/LZVN, LZSSE2, LZSSE4, LZSSE8, MemLZ, misa77, OpenZL, Pack200, Tamp, Tornado, UCL, wflz 2015-09-16, yalz77, yappy 2014-03-22, Zling, rzip, SDCH, SQUOZE, Set redundancy compression, SheerVideo, Terse.
+- Folded into an existing answer as an alias (3): fast-lzma2 -> LZMA, mbrotli -> Brotli, SLZ -> DEFLATE.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

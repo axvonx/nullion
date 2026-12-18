@@ -443,3 +443,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/static-site-generator.md: 2.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:54 UTC (Sonnet; its 1 unsure to Opus, which answered 1; precision check 1/2; flagged (stayed in the Inbox): Umi (Listed in jamstack.org generators, but UmiJS is a React application framework (routing/build), not a static site generator per se; the source line only shows it is a listed framework. Judged as an app framework/bundler-style tool, out of scope. If kept, tier would be deep (race or heisenbug), not 'leak'.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Apache Doxia.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/static-site-generator.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

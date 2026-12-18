@@ -1,0 +1,134 @@
+{
+ "Dedup Est Machina": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Dedup Est Machina is a real memory deduplication side-channel attack (Bosman et al, 2016)."
+  }
+ ],
+ "LoongLeak": [
+  {
+   "first_why": "Unknown name; possibly a LoongArch attack, can't verify.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Unknown name with no source or lookup to verify"
+  }
+ ],
+ "MDS attacks": [
+  {
+   "first_why": "Family label for ZombieLoad/RIDL/Fallout; not a single named attack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Microarchitectural Data Sampling: family name from Intel disclosure, scope allows"
+  }
+ ],
+ "Meltdown-PK and Meltdown-BND": [
+  {
+   "first_why": "Two variants joined in one line; Meltdown-PK/BND are real Meltdown variants, but entry is a compound.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Compound of two Meltdown variants; not a single typeable name"
+  }
+ ],
+ "Osvik-Shamir-Tromer attack": [
+  {
+   "outcome": "left: the precision guard flagged it (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Osvik-Shamir-Tromer AES cache attack is a real named cache-timing attack."
+  }
+ ],
+ "RSA-PAD": [
+  {
+   "first_why": "RSA-PAD unclear; possibly a padding oracle attack, which is out of scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Possibly a benchmark target label in the paper, not an attack"
+  }
+ ],
+ "Spectre (CVE-2017-5715, variant 2)": [
+  {
+   "of": "Spectre v2 (Branch Target Injection)",
+   "outcome": "left: alias of 'Spectre v2 (Branch Target Injection)', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "CVE-2017-5715 is Spectre variant 2, branch target injection."
+  }
+ ],
+ "Spectre variant 2": [
+  {
+   "of": "Spectre v2 (Branch Target Injection)",
+   "outcome": "left: alias of 'Spectre v2 (Branch Target Injection)', which is no tiered answer",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Spectre variant 2 is the same as Branch Target Injection."
+  }
+ ],
+ "Spectre-BTB-SA-IP and Spectre-BTB-SA-OP": [
+  {
+   "first_why": "Compound of two real Spectre taxonomy variants; not a single typeable name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Compound of two Spectre taxonomy variants; not a single name"
+  }
+ ],
+ "Spectre-PHT-CA-OP": [
+  {
+   "first_why": "Spectre taxonomy variant name (PHT-CA-OP); a real variant but a classification label.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Spectre",
+   "outcome": "aliased to Spectre",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Canella et al. taxonomy variant of Spectre-PHT"
+  }
+ ],
+ "Speculative buffer overflows": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Speculative buffer overflows is a real Kiriansky-Waldspurger transient-execution attack."
+  }
+ ],
+ "Timer-Free L3 Cache": [
+  {
+   "first_why": "Appears to be a paper title fragment on timer-free cache attacks, not a named attack.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 3/4; flagged (stayed in the Inbox): Osvik-Shamir-Tromer attack (Evidence is only the author citation 'Osvik et al'; the attack itself is Prime+Probe/Evict+Time (cache attacks on AES), so this is an author-name alias of existing entries, not the name experts use for it.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:52 UTC",
+   "why": "Paper-title fragment describing a technique, not a named attack"
+  }
+ ]
+}

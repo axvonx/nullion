@@ -1,0 +1,83 @@
+{
+ "Blockly": [
+  {
+   "first_why": "Blockly is a visual block-programming editor library, not exactly a UI component library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework.)",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Blockly (Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework.); Raphaël (Raphaël is a vector graphics JavaScript library for drawing, not a UI component, rendering, state or styling library. It is graphics-focused, outside the UI-building scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Google's JavaScript library for building block-editor interfaces in the browser."
+  }
+ ],
+ "Eclipse Scout": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Blockly (Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework.); Raphaël (Raphaël is a vector graphics JavaScript library for drawing, not a UI component, rendering, state or styling library. It is graphics-focused, outside the UI-building scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Eclipse Scout is a Java/JavaScript framework for building business web UIs."
+  }
+ ],
+ "Expanz": [
+  {
+   "first_why": "Expanz is a rich web app framework, but obscure and the evidence is a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Blockly (Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework.); Raphaël (Raphaël is a vector graphics JavaScript library for drawing, not a UI component, rendering, state or styling library. It is graphics-focused, outside the UI-building scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Expanz: listed rich web application framework with browser client; disk-compression lookup is a namesake."
+  }
+ ],
+ "JackBe enterprise Ajax framework": [
+  {
+   "first_why": "Descriptive Wikipedia list entry for JackBe's Presto; product name unclear as typed answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Blockly (Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework.); Raphaël (Raphaël is a vector graphics JavaScript library for drawing, not a UI component, rendering, state or styling library. It is graphics-focused, outside the UI-building scope.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Descriptive phrase, not a typed library name; product was JackBe Presto."
+  }
+ ],
+ "Lightbox": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Blockly (Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework.); Raphaël (Raphaël is a vector graphics JavaScript library for drawing, not a UI component, rendering, state or styling library. It is graphics-focused, outside the UI-building scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Lightbox is a JavaScript UI library for image overlays in the browser."
+  }
+ ],
+ "Ozone Widget Framework": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Blockly (Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework.); Raphaël (Raphaël is a vector graphics JavaScript library for drawing, not a UI component, rendering, state or styling library. It is graphics-focused, outside the UI-building scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Ozone Widget Framework is a web-based widget/dashboard UI framework."
+  }
+ ],
+ "Raphaël": [
+  {
+   "outcome": "left: the precision guard flagged it (Raphaël is a vector graphics JavaScript library for drawing, not a UI component, rendering, state or styling library. It is graphics-focused, outside the UI-building scope.)",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Blockly (Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework.); Raphaël (Raphaël is a vector graphics JavaScript library for drawing, not a UI component, rendering, state or styling library. It is graphics-focused, outside the UI-building scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Raphaël is a JavaScript vector graphics library for browser UIs; named library."
+  }
+ ],
+ "Wakanda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 5/7; flagged (stayed in the Inbox): Blockly (Blockly is a JavaScript library for visual block-based programming editors, not a UI building library for components, rendering, state or styling. It is a niche editor widget rather than a UI framework.); Raphaël (Raphaël is a vector graphics JavaScript library for drawing, not a UI component, rendering, state or styling library. It is graphics-focused, outside the UI-building scope.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Wakanda is a JavaScript full-stack framework with a front-end UI/widget layer; listed as rich web app framework."
+  }
+ ]
+}

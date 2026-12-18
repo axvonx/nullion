@@ -1,0 +1,212 @@
+{
+ "Easy React State": [
+  {
+   "first_why": "Name looks like a description; unverified as a distinct library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "May be a garbled React Easy State; cannot confirm a distinct library"
+  }
+ ],
+ "Jumpsuit": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Jumpsuit is a real React state management framework built on Redux."
+  }
+ ],
+ "Redux ORM": [
+  {
+   "first_why": "Redux ORM is a real Redux-related library but is an ORM/selectors layer, not clearly a store.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Published library for holding and updating relational data in a Redux store"
+  }
+ ],
+ "Vuex-Alt": [
+  {
+   "first_why": "Obscure Vuex variant; cannot confirm what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Separate published package offering an alternative Vuex store API"
+  }
+ ],
+ "alfa": [
+  {
+   "first_why": "alfa is listed as a state library, but little is known.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "lsm/alfa is a published React state management library"
+  }
+ ],
+ "angular-model": [
+  {
+   "first_why": "Obscure Angular model library; unclear if it holds app state.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Lightweight Angular state management library (angular-extensions model)"
+  }
+ ],
+ "easy": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Flutter state manager, not front-end JS; listing text includes description."
+  }
+ ],
+ "elfi": [
+  {
+   "first_why": "elfi is listed, but little is known about it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "madx/elfi is a small functional app-state store library"
+  }
+ ],
+ "hez": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "hez is a real state management library by linq2js."
+  }
+ ],
+ "https://dakpan.houf.io/usage.html": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "A URL, not a typeable library name."
+  }
+ ],
+ "linkstate": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "linkstate binds events to state; it is a helper, not a store."
+  }
+ ],
+ "react-loadable-context": [
+  {
+   "first_why": "Context-based helper; unclear whether it is a store library.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Unknown package; cannot tell whether it is a store library"
+  }
+ ],
+ "react-simplified": [
+  {
+   "first_why": "Listed on a state page; unverified as a store library.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Published React library providing reactive shared state stores"
+  }
+ ],
+ "react-singleton-hook": [
+  {
+   "first_why": "Singleton hook helper; borderline between a store library and a pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Published library that shares a hook's state across components"
+  }
+ ],
+ "react-storage-context": [
+  {
+   "first_why": "Storage-backed context; borderline on the persistence exclusion.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Unknown package; may be persistence-only, which the scope excludes"
+  }
+ ],
+ "reim": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "reim is a real state management library for React."
+  }
+ ],
+ "vue-entity-adapter": [
+  {
+   "first_why": "Vue entity adapter, NgRx-style; a helper, borderline on scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Entity collection helper, not a state store library"
+  }
+ ],
+ "vuex-observable": [
+  {
+   "first_why": "Redux-observable-style middleware for Vuex; real but a plugin, not a store itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "reject",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "Side-effect middleware plugin for Vuex, not a state store itself"
+  }
+ ],
+ "vuex-redux": [
+  {
+   "first_why": "Redux with a Vuex-style API; a real library, but the name carries a description.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 9/10; flagged (stayed in the Inbox): react-singleton-hook (A hook helper for making singleton hooks and sharing state, listed on libhunt; closer to a utility/helper than a state store library, borderline. Rejected as a helper.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:53 UTC",
+   "why": "vuex-redux is a published Redux wrapper with a Vuex-style store API"
+  }
+ ]
+}

@@ -29,8 +29,9 @@ id: media-player · domain: everyday-computing · status: approved
 - cmus | C* Music Player | cmus player (auto)
 - ffplay (auto)
 - Movies & TV | Microsoft Movies & TV (auto)
-- WinDVD (auto)
-- Adobe Flash Player (auto)
+- WinDVD | Corel WinDVD (auto)
+- Adobe Flash Player | Flash Player (auto)
+- MX Player (auto)
 
 ## Memory leak
 - Windows Media Center | WMC (auto)
@@ -89,6 +90,9 @@ id: media-player · domain: everyday-computing · status: approved
 - Plex Media Player (auto)
 - Sayonara Player (auto)
 - WildMIDI (auto)
+- ProgDVB (auto)
+- SageTV (auto)
+- SonicStage | Sony SonicStage (auto)
 
 ## Heisenbug
 - moc | Music on Console (auto)
@@ -184,33 +188,21 @@ id: media-player · domain: everyday-computing · status: approved
 - EyeTV (auto)
 - Wax (auto)
 - BTR Amp (auto)
-- Jellyfin Media Player (auto)
+- Jellyfin Media Player | Jellyfin Desktop (auto)
+- aplay (auto)
+- CinePlayer (auto)
+- Freemake Music Box (auto)
+- Gnash (auto)
+- ModPlug Player | ModPlug (auto)
+- Music MiniPlayer (auto)
+- OverDrive Media Console (auto)
+- Style Jukebox (auto)
+- Xawtv (auto)
 
 ## Bit Flip
 - SoundJam MP | SoundJam
   note: Apple bought SoundJam MP from Casady & Greene's developers in 2000 and turned it into iTunes 1.0, released in January 2001.
 
 ## Inbox
-- DVD Player (suggested: npe)
-- Juice Box (suggested: heisenbug)
-- AntennaPod (suggested: race)
-- aplay (suggested: heisenbug)
-- CinePlayer (suggested: heisenbug)
-- Freemake Music Box (suggested: heisenbug)
-- Gnash (suggested: heisenbug)
-- MX Player (suggested: npe)
-- ModPlug Player | ModPlug (suggested: heisenbug)
-- Music (suggested: leak)
-- Music MiniPlayer (suggested: heisenbug)
-- OverDrive Media Console (suggested: heisenbug)
-- ProgDVB (suggested: race)
-- QLab (suggested: heisenbug)
-- QuickTime Alternative (suggested: race)
-- SageTV (suggested: race)
-- SonicStage (suggested: race)
 - Sony Connect Player | Sony Connect (suggested: heisenbug)
 - Squeezelite (suggested: heisenbug)
-- Style Jukebox (suggested: heisenbug)
-- Video Disk Recorder (suggested: race)
-- Xawtv (suggested: heisenbug)
-- xwax (suggested: heisenbug)

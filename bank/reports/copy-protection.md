@@ -365,3 +365,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/copy-protection.md: 2.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:39 UTC (Sonnet; its 6 unsure to Opus, which answered 5; precision check 1/3; flagged (stayed in the Inbox): Content ID (YouTube's Content ID is a content-matching system that detects and claims copyrighted uploads. It is listed in the DRM category on Wikipedia, but it does not technically restrict copying or use by licence holders. It is closer to a policy and enforcement tool than a copy-protection scheme.); Semantic Copyright (It is a proposed framework for expressing copyright terms in machine-readable form, not a technical scheme that restricts copying. The source line only calls it a 'Digital Rights Management tool', which is a vague description.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Protected Streaming.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/copy-protection.md: 3.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

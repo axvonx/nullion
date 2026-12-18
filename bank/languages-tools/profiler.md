@@ -80,7 +80,7 @@ id: profiler · domain: languages-tools · status: approved
 - dmalloc (auto)
 - gprof2dot (auto)
 - DevPartner | Compuware DevPartner (auto)
-- Intel GPA (auto)
+- Intel GPA | Intel Graphics Performance Analyzers (auto)
 - ROCProfiler | rocprof (auto)
 - Superluminal (auto)
 - Visual Studio Team System Profiler (auto)
@@ -102,6 +102,7 @@ id: profiler · domain: languages-tools · status: approved
 - Intel Parallel Studio (auto)
 - Adobe Scout (auto)
 - CodeXL (auto)
+- Performance Analyzer (auto)
 
 ## Heisenbug
 - Bootchart (auto)
@@ -112,7 +113,7 @@ id: profiler · domain: languages-tools · status: approved
 - Intel PCM | Intel Performance Counter Monitor (auto)
 - AMD uProf | uProf (auto)
 - Vampir (auto)
-- tprof (auto)
+- tprof | AIX tprof (auto)
 - DHAT | Dynamic Heap Analysis Tool (auto)
 - Shark (auto)
 - Pixie (auto)
@@ -149,18 +150,15 @@ id: profiler · domain: languages-tools · status: approved
 - NVIDIA Nsight Compute | NVIDIA NCU | ncu (auto)
 - conprof (auto)
 - fgprof (auto)
+- BitDive (auto)
+- PyLiveUpdate (auto)
+- Test & Performance Tools Platform | TPTP | Eclipse TPTP (auto)
 
 ## Bit Flip
 - Quantify | Rational Quantify
   note: Quantify was a performance profiler from Pure Software, the company Reed Hastings founded in 1991 before he co-founded Netflix.
 
 ## Inbox
-- JConsole (suggested: race)
-- BitDive (suggested: heisenbug)
 - echo-pprof (suggested: heisenbug)
 - Cpuusage (suggested: heisenbug)
 - JS-Profiler (suggested: race)
-- Performance Analyzer (suggested: race)
-- PyLiveUpdate (suggested: heisenbug)
-- Roofline (suggested: heisenbug)
-- Test & Performance Tools Platform (suggested: heisenbug)

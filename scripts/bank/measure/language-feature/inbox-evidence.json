@@ -213,26 +213,10 @@
    "when": "2026-12-06"
   }
  ],
- "C file input/output": [
-  {
-   "source": "https://en.wikipedia.org/wiki/C_file_input/output",
-   "text": "Input/output functionality in the C programming language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "C preprocessor": [
   {
    "source": "https://en.wikipedia.org/wiki/C_preprocessor",
    "text": "Text processor used with C and C++ and other programming tools",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "C signal handling": [
-  {
-   "source": "https://en.wikipedia.org/wiki/C_signal_handling",
-   "text": "Handling of signals in the C programming language",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -298,14 +282,6 @@
    "source": "https://en.wikipedia.org/wiki/Class_variable",
    "text": "Variable defined in a class whose objects all possess the same copy",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Classless": [
-  {
-   "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
-   "text": "classless",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -505,9 +481,7 @@
    "text": "Data type",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
    "when": "2026-12-07"
-  }
- ],
- "Data types": [
+  },
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
    "text": "Data types",
@@ -587,14 +561,6 @@
    "when": "2026-12-07"
   }
  ],
- "Distributed computing": [
-  {
-   "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
-   "text": "distributed",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Docstring": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
@@ -615,14 +581,6 @@
   {
    "source": "https://rosettacode.org/wiki/Category:Feature",
    "text": "Typing/Compatibility/Duck",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
- "Dynamic": [
-  {
-   "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
-   "text": "dynamic",
    "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
@@ -688,20 +646,6 @@
    "source": "https://en.wikipedia.org/wiki/Exception_chaining",
    "text": "Exception chaining",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Exception handling syntax": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
-   "text": "Exception handling syntax",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  },
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Control_flow",
-   "text": "Exception handling syntax",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -945,14 +889,6 @@
    "when": "2026-12-07"
   }
  ],
- "Hierarchical and recursive queries in SQL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL",
-   "text": "Hierarchical and recursive queries in SQL",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Higher-order function": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
@@ -1081,14 +1017,6 @@
    "when": "2026-12-07"
   }
  ],
- "Iteration in programming": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Control_flow",
-   "text": "Iteration in programming",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "JOIN": [
   {
    "source": "https://en.wikipedia.org/wiki/Join_%28SQL%29",
@@ -1175,14 +1103,6 @@
    "when": "2026-12-07"
   }
  ],
- "Linear syntax": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
-   "text": "Linear syntax",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
-   "when": "2026-12-07"
-  }
- ],
  "Literal": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
@@ -1211,14 +1131,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Magic_quotes",
    "text": "Feature of the PHP programming language",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Managed Extensions for C++": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Managed_Extensions_for_C%2B%2B",
-   "text": "Deprecated CLR extensions for C++ on .NET",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -1277,14 +1189,6 @@
    "text": "Mixin",
    "via": "inbox-evidence-backfill.py (reconstructed)",
    "when": "2026-12-06"
-  }
- ],
- "Module SQL": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Module_SQL",
-   "text": "Computer programming method",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
   }
  ],
  "Monitor": [
@@ -1474,14 +1378,6 @@
    "source": "https://en.wikipedia.org/wiki/Partial_template_specialization",
    "text": "Partial template specialization",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Partially implicit": [
-  {
-   "source": "https://rosettacode.org/wiki/Category:Feature",
-   "text": "Typing/Expression/Partially implicit",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],
@@ -1927,14 +1823,6 @@
    "when": "2026-12-07"
   }
  ],
- "Turtle graphics": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Turtle_graphics",
-   "text": "Vector graphics using a relative cursor on a Cartesian plane",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "Two-dimensional pattern matching": [
   {
    "source": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
@@ -2067,14 +1955,6 @@
   {
    "source": "https://en.wikipedia.org/wiki/Unit_type",
    "text": "Type that allows only one value",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "Update": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Update_%28SQL%29",
-   "text": "SQL statement",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
    "when": "2026-12-07"
   }
@@ -2287,14 +2167,6 @@
    "when": "2026-12-06"
   }
  ],
- "scanf": [
-  {
-   "source": "https://en.wikipedia.org/wiki/Scanf",
-   "text": "Control parameter used in programming languages",
-   "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
  "sizeof": [
   {
    "source": "https://en.wikipedia.org/wiki/Sizeof",
@@ -2332,14 +2204,6 @@
    "source": "https://en.wikipedia.org/wiki/Strictfp",
    "text": "Obsolete Java keyword for restricted floating-point calculations",
    "via": "route.py --all (Haiku routed the Wikipedia computing universe, 2026-12-07)",
-   "when": "2026-12-07"
-  }
- ],
- "structured": [
-  {
-   "source": "https://rosettacode.org/wiki/Language_Comparison_Table",
-   "text": "structured",
-   "via": "authority-finds.py (language-feature.md; discover-authorities pages)",
    "when": "2026-12-07"
   }
  ],

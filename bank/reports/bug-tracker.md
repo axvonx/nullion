@@ -208,3 +208,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/bug-tracker.md: 0.
 - Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:06 UTC (Sonnet; its 10 unsure to Opus, which answered 10; precision check 7/9; flagged (stayed in the Inbox): HP Quality Center (Test management/QA suite (ALM), explicitly out under the test-case management rule, despite a defect module.); Targetprocess (Agile project management tool (Targetprocess); mostly boards/planning, not a named bug tracker, and no source evidence; unsure it fits the category.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Azure DevOps Services, GLPI, OTRS, StarTeam, TeamForge, Omnitracker, PTC Integrity.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/bug-tracker.md: 3.
+- Left for you in the Inbox: 4 (4 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

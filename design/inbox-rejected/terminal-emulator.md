@@ -30,3 +30,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - 3270 emulator (suggested: race) — Generic category of software, not a named program.
+
+## 2026-12-18
+
+- https://gitlab.com/dphillips/paramano (suggested: heisenbug) — Paramano is a system tray battery monitor, not a terminal
+- https://maxmcd.github.io/webtty/ (suggested: heisenbug) — WebTTY shares terminal sessions over WebRTC; a remote-session tool
+- Moro | https://moro.js.org/ (suggested: heisenbug) — Moro is a command-line work-hours time tracker, not an emulator

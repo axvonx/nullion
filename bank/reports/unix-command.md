@@ -494,3 +494,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/unix-command.md: 1.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 03:03 UTC (Sonnet; its 13 unsure to Opus, which answered 13; precision check 2/3; flagged (stayed in the Inbox): Speak (The source is a disambiguation page, and 'Speak (Unix)' is described only as a 'Unix utility', which is too vague to confirm. I am unsure that a standard speak command exists in a POSIX, GNU, util-linux or BSD toolset, so it is rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): aplay, makedepend.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/unix-command.md: 10.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

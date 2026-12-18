@@ -30,18 +30,21 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - GreptimeDB | Greptime (auto)
 - GridDB (auto)
 - DolphinDB (auto)
+- Thanos (auto)
 
 ## Race condition
 - Riak TS | Riak TimeSeries (auto)
 - Warp 10 (auto)
 - Heroic | Spotify Heroic (auto)
 - RedisTimeSeries | https://oss.redislabs.com/redistimeseries (auto)
+- Argus (auto)
+- Informix TimeSeries | IBM Informix TimeSeries (auto)
 
 ## Heisenbug
 - Beringei | Facebook Beringei (auto)
 - Atlas | Netflix Atlas (auto)
 - Gnocchi | OpenStack Gnocchi (auto)
-- Monarch (auto)
+- Monarch | Google Monarch (auto)
 - Cortex (auto)
 - Blueflood (auto)
 - PI System | OSIsoft PI | AVEVA PI System (auto)
@@ -72,7 +75,7 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - IRONdb | Circonus IRONdb (auto)
 - QuasarDB (auto)
 - Whisper (auto)
-- Gorilla (auto)
+- Gorilla | Facebook Gorilla (auto)
 - BigGraphite (auto)
 - Khronus (auto)
 - LinDB (auto)
@@ -88,27 +91,15 @@ id: time-series-database · domain: data-graphics-algorithms · status: approved
 - Vulcan | https://github.com/digitalocean/vulcan (auto)
 - Seriesly | https://github.com/dustin/seriesly (auto)
 - TempoIQ | https://www.tempoiq.com/ (auto)
+- Lindorm | Alibaba Lindorm (auto)
+- μts (auto)
 
 ## Bit Flip
 - FAME | FAME (database)
   note: One of the first commercial time-series databases, from the early 1980s, long the workhorse for economic series at central banks and statistics agencies.
 
 ## Inbox
-- Lindorm (suggested: heisenbug)
-- Argus (suggested: race)
-- Thanos (suggested: leak)
-- Informix TimeSeries (suggested: race)
-- CloudWatch | https://aws.amazon.com/cloudwatch/ (suggested: leak)
 - https://github.com/mattbostock/timbala (suggested: heisenbug)
 - https://github.com/mixer/uts (suggested: heisenbug)
 - https://github.com/pinusdb/pinusdb (suggested: heisenbug)
-- PipelineDB | https://github.com/pipelinedb/pipelinedb (suggested: race)
 - https://github.com/richardartoul/tsdb-layer (suggested: heisenbug)
-- https://github.com/traildb/traildb (suggested: heisenbug)
-- Netdata | https://my-netdata.io/ (suggested: leak)
-- SignalFx | https://signalfx.com (suggested: race)
-- Circonus | https://www.circonus.com (suggested: heisenbug)
-- Librato | https://www.librato.com/ (suggested: race)
-- Outlyer | https://www.outlyer.com/ (suggested: heisenbug)
-- Wavefront | https://www.wavefront.com/ (suggested: race)
-- μts (suggested: heisenbug)

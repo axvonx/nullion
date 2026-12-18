@@ -190,6 +190,14 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/file-sharing.md: 8.
 - Left for you in the Inbox: 27 (27 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
 
+### 2026-12-18 01:41 UTC (Sonnet; its 20 unsure to Opus, which answered 19; precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Mainline DHT, Micro Transport Protocol, Magic Wormhole, Peer Distributed Transfer Protocol, PirateBox, Spots, The Circle.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/file-sharing.md: 12.
+- Left for you in the Inbox: 8 (8 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
 ## file-sharing
 _Name a file-sharing network or program_
 

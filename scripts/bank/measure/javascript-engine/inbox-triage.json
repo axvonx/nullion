@@ -1,0 +1,100 @@
+{
+ "Jinter": [
+  {
+   "first_why": "Jinter may be a JS interpreter (Jint-like), but I can't confirm it.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "LuanRT/Jinter: a small JavaScript interpreter written in TypeScript, used by YouTube.js."
+  }
+ ],
+ "PerryTS": [
+  {
+   "first_why": "PerryTS site; likely same project as Perry, engine status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "perry",
+   "outcome": "left: alias of 'perry', which is no tiered answer",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Same project as Perry (PerryTS website)."
+  }
+ ],
+ "QJSEngine": [
+  {
+   "first_why": "QJSEngine is Qt's JS engine class wrapping V8/QV4; engine status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Qt API class for embedding; the engine underneath is Qt's V4."
+  }
+ ],
+ "QuickJS-WASI": [
+  {
+   "first_why": "QuickJS port to WASI; likely a variant of QuickJS, not clearly separate engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "QuickJS",
+   "outcome": "aliased to QuickJS",
+   "run": "precision check 1/1",
+   "verdict": "alias",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "QuickJS built for the WASI target, not a separate engine."
+  }
+ ],
+ "Sable": [
+  {
+   "first_why": "Sable may be a JS engine, but unverified; Wikipedia hit likely a namesake.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Cannot confirm a JS engine named Sable; Wikipedia hit is the animal."
+  }
+ ],
+ "ScriptC": [
+  {
+   "first_why": "ScriptC unknown; may be a compiler rather than an engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Unknown project; may be a compiler rather than an engine."
+  }
+ ],
+ "mtjs": [
+  {
+   "first_why": "mtjs is a GitHub project; unclear if it is a JS engine.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Unknown GitHub project; cannot confirm it is a JS engine."
+  }
+ ],
+ "perry": [
+  {
+   "first_why": "Perry (PerryTS) appears to be a TypeScript compiler; engine status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 1/1",
+   "verdict": "unsure",
+   "when": "2026-12-18 02:13 UTC",
+   "why": "Ahead-of-time TypeScript-to-native compiler; unclear if it counts as an engine."
+  }
+ ]
+}

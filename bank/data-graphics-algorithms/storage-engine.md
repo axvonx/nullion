@@ -100,7 +100,7 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - VIDEX Storage Engine (auto)
 - Krati (auto)
 - Shore Storage Manager | Shore (auto)
-- libmdbx (auto)
+- libmdbx | MDBX (auto)
 - redb (auto)
 - Metakit (auto)
 - BabuDB (auto)
@@ -120,6 +120,8 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - FlashDB (auto)
 - HanoiDB (auto)
 - Pogreb (auto)
+- InfinityDB (auto)
+- Perst (auto)
 
 ## Bit Flip
 - OQGRAPH
@@ -127,5 +129,3 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - whippet-db (suggested: heisenbug)
-- InfinityDB (suggested: heisenbug)
-- Perst (suggested: heisenbug)

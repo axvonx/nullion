@@ -1,0 +1,306 @@
+{
+ "AirDrop": [
+  {
+   "first_why": "Device-to-device file sharing, not a P2P network in the usual sense.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Apple's peer-to-peer device file-sharing program"
+  }
+ ],
+ "Alluvium": [
+  {
+   "first_why": "Peercasting streaming network in file sharing category; streaming, not file sharing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Peercasting streaming system, not file sharing"
+  }
+ ],
+ "Bump": [
+  {
+   "first_why": "Discontinued phone file sharing app; not a P2P network clearly.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Phone app for sharing files between devices"
+  }
+ ],
+ "DarkMX HTTPS over Tor Protocol": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Named P2P file-sharing protocol listed in Wikipedia's list of P2P protocols."
+  }
+ ],
+ "Didiom": [
+  {
+   "first_why": "P2P audio place-shifting service in file sharing networks category.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Audio place-shifting streaming service, not file sharing"
+  }
+ ],
+ "File Service Protocol": [
+  {
+   "first_why": "UDP-based client-server file transfer protocol, not really P2P.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Client-server file transfer protocol, excluded by scope"
+  }
+ ],
+ "JXTA": [
+  {
+   "first_why": "Open-source P2P protocol, general-purpose rather than file sharing specifically.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "General-purpose P2P framework, not a file-sharing network"
+  }
+ ],
+ "MVGroup": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "A tracker community site, per-instance, not a network or client."
+  }
+ ],
+ "Magic Wormhole": [
+  {
+   "first_why": "Direct file transfer tool between two parties; arguably P2P, not a network.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Direct peer file-transfer program and protocol"
+  }
+ ],
+ "Mainline DHT": [
+  {
+   "first_why": "DHT used by BitTorrent; a network/protocol, but borderline as a named answer.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Named BitTorrent DHT network, like Kad"
+  }
+ ],
+ "Micro Transport Protocol": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "BitTorrent transport protocol (uTP); named protocol in Wikipedia's file sharing category."
+  }
+ ],
+ "Nearby Share": [
+  {
+   "first_why": "Device-to-device proximity sharing, not a P2P network in classic sense.",
+   "found_n": 1,
+   "judge": "opus",
+   "of": "Quick Share",
+   "outcome": "left: alias of 'Quick Share', which is no tiered answer",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "alias",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Former name of Google's Quick Share"
+  }
+ ],
+ "Ono": [
+  {
+   "first_why": "P2P plugin for Vuze for network proximity; not a network itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Vuze plugin for peer locality, not a network or client"
+  }
+ ],
+ "PPStream": [
+  {
+   "outcome": "left: the precision guard flagged it (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "PPStream is a real P2P streaming network and client in file sharing category."
+  }
+ ],
+ "PROPPER": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "ISP-cooperation scheme for P2P traffic, not a sharing network or client."
+  }
+ ],
+ "Peer Distributed Transfer Protocol": [
+  {
+   "first_why": "Obscure P2P file transfer protocol; real but marginal.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Named peer-to-peer file transfer protocol"
+  }
+ ],
+ "Peer Name Resolution Protocol": [
+  {
+   "first_why": "Microsoft P2P name resolution protocol; not file sharing specifically.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "P2P name resolution protocol, not file sharing"
+  }
+ ],
+ "PirateBox": [
+  {
+   "first_why": "Local offline file sharing device; not a network or client exactly.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Named local offline file-sharing network system"
+  }
+ ],
+ "Qtrax": [
+  {
+   "first_why": "Ad-supported music service that planned P2P Gnutella-based downloads.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "P2P music file-sharing software"
+  }
+ ],
+ "Quick Share": [
+  {
+   "first_why": "Device-to-device proximity sharing, not a P2P network in classic sense.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Samsung/Google peer-to-peer device file-sharing program"
+  }
+ ],
+ "Spots": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Spotnet-style Usenet-based file sharing network, real named system."
+  }
+ ],
+ "The Circle": [
+  {
+   "first_why": "Peer-to-peer distributed file system; obscure but plausibly in scope.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Named peer-to-peer distributed file-sharing system"
+  }
+ ],
+ "VeryCD": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "A website/community hosting eMule links, not a network or client."
+  }
+ ],
+ "YouTorrent": [
+  {
+   "first_why": "Torrent search engine, not a network, protocol or client.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Torrent search website, not a network, protocol or client"
+  }
+ ],
+ "iphex": [
+  {
+   "first_why": "Obscure name in P2P protocol list; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Unknown name on P2P protocol list; cannot verify what it is"
+  }
+ ],
+ "libp2p": [
+  {
+   "first_why": "P2P networking library/protocol stack used by IPFS; not strictly file sharing.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "General P2P networking library, not a file-sharing network or client"
+  }
+ ],
+ "opentracker": [
+  {
+   "first_why": "BitTorrent tracker software, not a client or network itself.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 6/10, second sample 1/3; below 90%: every accepted line reviewed (0 more, 0 more flagged); flagged (stayed in the Inbox): AirDrop (Proprietary Apple device-to-device sharing, not a P2P file-sharing network or protocol in the scope sense; also tier npe is too low.); Qtrax (Qtrax was an ad-supported legal music download service built on P2P tech, but it is a music store/service rather than a file-sharing network or client.); Bump (Discontinued phone-bump file sharing app; a generic common English word and not a P2P network/protocol; out of scope.); DarkMX HTTPS over Tor Protocol (Listed on Wikipedia's P2P protocols list, but this is a descriptive protocol label, an alias of DarkMX; not a commonly named entry. Too awkward as an answer.); PPStream (PPS.tv is a P2P video streaming network, not file sharing as such; listed in the file sharing category, but it is a streaming service rather than a file-sharing network or client. Borderline, so rejected as out of scope.); Quick Share (Samsung/Google nearby device-to-device transfer program (like AirDrop), not a P2P file-sharing network or protocol of the kind the category names; closer to a local data transfer tool.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:41 UTC",
+   "why": "Tracker server software, not a network, protocol or client"
+  }
+ ]
+}

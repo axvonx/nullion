@@ -28,3 +28,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Scorewriter (suggested: heisenbug) — Generic category term, not a specific program.
 - Suno (suggested: npe) — Prompt-to-audio AI generator; scope leaves Suno out until owner rules.
 - Udio (suggested: npe) — Prompt-to-audio AI generator; scope leaves Udio out until owner rules.
+
+## 2026-12-18
+
+- Jamulus (suggested: leak) — Online jamming/low-latency network software; performance tool but not music-making itself... borderline
+- Endel (suggested: race) — Generative soundscape listening app; users don't compose or perform
+- FarPlay (suggested: heisenbug) — Low-latency audio transport for remote playing, not music creation
+- LoLa (suggested: race) — Low-latency audio/video transport, infrastructure rather than music-making
+- Music Center for PC (suggested: heisenbug) — Sony music transfer/management software, not music-making
+- The Orchestra (suggested: leak) — Educational iPad app about the orchestra, not for making music
+- Virtual Piano (suggested: npe) — Generic term for on-screen pianos, not one named program

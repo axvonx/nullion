@@ -17,6 +17,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - BDAT (auto)
 - DBGP (auto)
 - PRMT | Platform Runtime Mechanism Table (auto)
+- S3PT | S3PT Pointer (auto)
 
 ## Race condition
 - CCEL (auto)
@@ -26,7 +27,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - SDEI | Software Delegated Exception Interface Table (auto)
 - STAO | Status Override Table (auto)
 - TCPA (auto)
-- WDDT (auto)
+- WDDT | Watchdog Descriptor Table (auto)
 - ACPI RAS Feature Table | 5.2.20. ACPI RAS Feature Table (auto)
 
 ## Heisenbug
@@ -90,13 +91,11 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - Platform Memory Topology Table | 5.2.22.12. Platform Memory Topology Table (auto)
 - CC Event Log Table | 5.2.34. CC Event Log ACPI Table (auto)
 - SVKL (auto)
+- Storage Volume Key Location Table | 5.2.35. Storage Volume Key Location Table (auto)
 
 ## Bit Flip
 - WPBT
   note: The Windows Platform Binary Table lets firmware hand Windows an executable to run at every boot; Lenovo used it in 2015 (Lenovo Service Engine) to reinstall its software even after a clean Windows install, and Eclypsium showed in 2021 that Windows would accept WPBT binaries signed with revoked or expired certificates.
 
 ## Inbox
-- Storage Volume Key Location Table | 5.2.35. Storage Volume Key Location Table (suggested: heisenbug)
 - SWFT (suggested: heisenbug)
-- AmHealthy (suggested: heisenbug)
-- S3PT | S3PT Pointer (suggested: leak)

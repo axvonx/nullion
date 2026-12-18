@@ -13,3 +13,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - random_bsd | gsl_rng_random_bsd (suggested: heisenbug) — random_bsd is the BSD random() function binding.
 - random_glibc2 | gsl_rng_random_glibc2 (suggested: heisenbug) — random_glibc2 is the glibc random() function binding.
 - random_libc5 | gsl_rng_random_libc5 (suggested: heisenbug) — random_libc5 is the libc5 random() function binding.
+
+## 2026-12-18
+
+- Maximum-length sequence (suggested: race) — A class of LFSR output sequences, not a named generator design
+- Pseudorandom binary sequence (suggested: race) — Describes a kind of bit stream, not a named generator.

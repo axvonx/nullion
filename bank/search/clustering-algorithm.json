@@ -11,6 +11,7 @@
  "OPTICS": "OPTICS density-based clustering algorithm",
  "mean shift": "Mean Shift clustering algorithm",
  "Consensus clustering": "consensus clustering ensemble of partitions",
+ "Expectation–maximization algorithm": "Expectation maximization algorithm",
  "self-organizing map": "self-organizing map clustering neural network",
  "LEACH": "LEACH Low Energy Adaptive Clustering Hierarchy",
  "HCS clustering algorithm": "HCS clustering Highly Connected Subgraphs algorithm",
@@ -18,7 +19,7 @@
  "Web-scale k-means clustering": "Web-scale k-means clustering Sculley mini-batch",
  "Hybrid Kohonen self-organizing map": "Hybrid Kohonen self-organizing map clustering",
  "Leiden algorithm": "Leiden algorithm graph clustering",
- "Louvain method": "Louvain method graph clustering",
+ "Information bottleneck method": "Information bottleneck method clustering",
  "Elkan's k-means": "Elkan's k-means clustering algorithm",
  "CLARANS": "CLARANS clustering algorithm",
  "ROCK": "ROCK categorical clustering algorithm",
@@ -80,5 +81,6 @@
  "KHOPCA": "KHOPCA k-hop clustering algorithm",
  "Suffix tree clustering": "suffix tree clustering algorithm document clustering",
  "UCLUST": "UCLUST clustering algorithm sequences USEARCH",
+ "Louvain method": "Louvain method graph clustering",
  "BIRCH": "BIRCH hierarchical clustering algorithm"
 }

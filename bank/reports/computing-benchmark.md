@@ -295,3 +295,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/computing-benchmark.md: 1.
 - Left for you in the Inbox: 9 (8 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:52 UTC (Sonnet; its 7 unsure to Opus, which answered 7; precision check 5/7; flagged (stayed in the Inbox): Speedof.me (Internet speed test service, a bandwidth measurement website rather than a benchmark program or suite; out of scope for benchmark tools.); LAMMPS Benchmarks (Workloads bundled with the LAMMPS molecular dynamics code, not a standalone named suite; a single-application benchmark set, listed generically.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Epoch Capabilities Index, PageSpeed Insights, YSlow, httping, Lighthouse.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/computing-benchmark.md: 1.
+- Left for you in the Inbox: 3 (2 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

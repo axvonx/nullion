@@ -9,6 +9,7 @@
  "simplex noise": "Simplex noise Ken Perlin algorithm",
  "Perlin-Worley noise": "Perlin-Worley noise procedural texture",
  "Inigo Quilez gradient noise": "Inigo Quilez gradient noise shader procedural",
+ "Wavelet turbulence": "wavelet turbulence procedural noise graphics",
  "OpenSimplex2S": "OpenSimplex2S noise algorithm",
  "wavelet noise": "wavelet noise procedural texture",
  "turbulence": "turbulence noise function computer graphics",
@@ -22,7 +23,6 @@
  "Blender Original": "Blender Original noise texture algorithm",
  "multifractal": "multifractal procedural noise",
  "Gabor noise": "Gabor noise procedural texture",
- "curl noise": "curl noise flow field procedural",
  "spot noise": "spot noise texture synthesis van Wijk",
  "heterogeneous multifractal": "heterogeneous multifractal noise procedural terrain",
  "Voronoise": "Voronoise Inigo Quilez noise",
@@ -36,5 +36,6 @@
  "Jenkins hash noise": "Bob Jenkins hash noise procedural graphics",
  "spectral noise synthesis": "spectral noise synthesis procedural noise",
  "psrdnoise": "psrdnoise Gustavson periodic simplex noise",
- "Weierstrass–Mandelbrot function": "Weierstrass Mandelbrot function fractal noise"
+ "Weierstrass–Mandelbrot function": "Weierstrass Mandelbrot function fractal noise",
+ "curl noise": "curl noise flow field procedural"
 }

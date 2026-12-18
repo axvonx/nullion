@@ -1,0 +1,252 @@
+{
+ "Dominating Nonunique Graphs": [
+  {
+   "first_why": "MathWorld topic heading for a set of graphs; not clearly a named family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Property class: graphs whose minimum dominating set is not unique."
+  }
+ ],
+ "Dominating Unique Graphs": [
+  {
+   "first_why": "MathWorld topic heading for a set of graphs; not clearly a named family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Property class: graphs with a unique minimum dominating set."
+  }
+ ],
+ "Fully Reconstructible C1 Graphs": [
+  {
+   "first_why": "MathWorld heading; reconstructible graphs concept, a list of instances, not a clear family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "MathWorld-named graph class defined by a reconstructibility property."
+  }
+ ],
+ "Fully Reconstructible C2 Graphs": [
+  {
+   "first_why": "MathWorld heading; reconstructible graphs concept, a list of instances, not a clear family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "MathWorld-named graph class defined by a reconstructibility property."
+  }
+ ],
+ "Fully Reconstructible C3 Graphs": [
+  {
+   "first_why": "MathWorld heading; reconstructible graphs concept, a list of instances, not a clear family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "MathWorld-named graph class defined by a reconstructibility property."
+  }
+ ],
+ "Grünbaum–Rigby graph": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "The Grünbaum–Rigby configuration has an associated named graph, its Levi graph."
+  }
+ ],
+ "Non-Cayley graphs": [
+  {
+   "first_why": "Non-Cayley graphs is a real class, but the MathWorld heading is a list of instances.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Real class: vertex-transitive graphs that are not Cayley graphs."
+  }
+ ],
+ "Noneulerian Graphs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Non-Eulerian graphs are a named graph class by property."
+  }
+ ],
+ "Nongeometric Graphs": [
+  {
+   "first_why": "Nongeometric graphs is a MathWorld heading, class status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Property class: graphs that are not geometric, per MathWorld."
+  }
+ ],
+ "Nonhamiltonian graphs": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Nonhamiltonian graphs are a named graph class by property."
+  }
+ ],
+ "Not Determined By Resistance Graphs": [
+  {
+   "first_why": "MathWorld heading, obscure class status.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Property class: graphs not determined by resistance distance."
+  }
+ ],
+ "Not Determined by Spectrum Graphs": [
+  {
+   "first_why": "Not determined by spectrum is a real concept, but the heading is a list of instances.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Real class: graphs not determined by their spectrum (non-DS graphs)."
+  }
+ ],
+ "Not Uniquely Embeddable Graphs": [
+  {
+   "first_why": "MathWorld heading, class status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Property class: graphs without a unique embedding."
+  }
+ ],
+ "Pathwidth 1 forbidden minor graphs": [
+  {
+   "first_why": "Forbidden minor sets are collections of graphs, not a clear single family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Descriptive list of forbidden minors, not a named graph kind."
+  }
+ ],
+ "Pathwidth 2 forbidden minor graphs": [
+  {
+   "first_why": "Forbidden minor sets are collections of graphs, not a clear single family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Descriptive list of forbidden minors, not a named graph kind."
+  }
+ ],
+ "Projective planar forbidden topological minor graphs": [
+  {
+   "first_why": "Forbidden minor sets are collections of graphs, not a clear single family.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Descriptive list of forbidden minors, not a named graph kind."
+  }
+ ],
+ "Smallest Fully Forested Graphs": [
+  {
+   "first_why": "MathWorld heading, obscure descriptive group.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Descriptive 'smallest' group heading, not a named graph kind."
+  }
+ ],
+ "Smallest cubic crossing graph": [
+  {
+   "first_why": "MathWorld heading of smallest cubic graphs by crossing number; a descriptive group.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Descriptive 'smallest by crossing number' group, not a named graph kind."
+  }
+ ],
+ "Smallest quartic crossing graph": [
+  {
+   "first_why": "MathWorld heading of smallest quartic graphs by crossing number; a descriptive group.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Descriptive 'smallest by crossing number' group, not a named graph kind."
+  }
+ ],
+ "balanced tree": [
+  {
+   "first_why": "Balanced tree is a real graph kind but the evidence is a namesake; unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Balanced r-ary tree is a standard named tree family (e.g. NetworkX)."
+  }
+ ],
+ "bond graph": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Bond graph is a physical-system modelling notation, not a graph family."
+  }
+ ],
+ "square of a graph": [
+  {
+   "of": "graph power",
+   "outcome": "left: alias of 'graph power', which is no tiered answer",
+   "run": "precision check 10/10",
+   "verdict": "alias",
+   "when": "2026-12-18 01:32 UTC",
+   "why": "Square of a graph is the second graph power."
+  }
+ ]
+}

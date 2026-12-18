@@ -25,7 +25,7 @@ id: ci-service · domain: languages-tools · status: approved
 - Drone | Drone CI | Drone.io (auto)
 - Cirrus CI (auto)
 - Snap CI (auto)
-- Azure DevOps (auto)
+- Azure DevOps | VSTS | Visual Studio Team Services (auto)
 
 ## Memory leak
 - Xcode Cloud (auto)
@@ -40,6 +40,7 @@ id: ci-service · domain: languages-tools · status: approved
 - CruiseControl (auto)
 - Codefresh (auto)
 - Harness (auto)
+- Azure DevOps Server (auto)
 
 ## Race condition
 - buddybuild (auto)
@@ -52,7 +53,7 @@ id: ci-service · domain: languages-tools · status: approved
 - Earthly CI (auto)
 - Kraken CI (auto)
 - Screwdriver (auto)
-- Vela (auto)
+- Vela | Go Vela (auto)
 - Magnum CI (auto)
 - Probo.CI (auto)
 - Scrutinizer CI | Scrutinizer (auto)
@@ -66,7 +67,7 @@ id: ci-service · domain: languages-tools · status: approved
 - Strider CI | Strider CD | Strider (auto)
 - Agola | Agola CI (auto)
 - Prow (auto)
-- builds.sr.ht (auto)
+- builds.sr.ht | sourcehut builds (auto)
 - Solano CI | Solano (auto)
 - Shippable (auto)
 - Buddy | Buddy Works (auto)
@@ -96,14 +97,8 @@ id: ci-service · domain: languages-tools · status: approved
 - Sail CI (auto)
 - dsari (auto)
 - flow.ci (auto)
+- CDS (auto)
 
 ## Bit Flip
 - Tinderbox
   note: Mozilla's Tinderbox, built at Netscape in the late 1990s, was one of the earliest continuous integration systems, and its colour-coded status page gave rise to 'the tree is burning' and closing the tree to check-ins when the build broke.
-
-## Inbox
-- SourceHut (suggested: race)
-- CloudBees (suggested: race)
-- FinalBuilder (suggested: race)
-- Azure DevOps Server (suggested: leak)
-- CDS (suggested: heisenbug)

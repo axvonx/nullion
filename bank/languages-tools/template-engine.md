@@ -40,7 +40,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Closure Templates | Google Closure Templates (auto)
 - Emblem.js (auto)
 - Maud (auto)
-- Volt (auto)
+- Volt | Phalcon Volt (auto)
 - PHP Text Template (auto)
 
 ## Race condition
@@ -48,7 +48,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Jakarta Server Pages | JSP | JavaServer Pages (auto)
 - Pystache (auto)
 - Jinjava (auto)
-- Latte (auto)
+- Latte | Nette Latte (auto)
 - swig (auto)
 - xtemplate (auto)
 - ctemplate | Google ctemplate (auto)
@@ -71,7 +71,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Scalate (auto)
 - Scriban (auto)
 - Soy (auto)
-- TinyButStrong (auto)
+- TinyButStrong | TBS (auto)
 - Trimou (auto)
 - Whisker (auto)
 - Consolidate.js (auto)
@@ -117,7 +117,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Kid (auto)
 - Qentem (auto)
 - Stubble (auto)
-- Fluid (auto)
+- Fluid | TYPO3 Fluid (auto)
 - JStachio (auto)
 - Hepek (auto)
 - Hero (auto)
@@ -127,11 +127,8 @@ id: template-engine · domain: languages-tools · status: approved
 - XSP | EXtensible Server Pages (auto)
 - Markaby (auto)
 - Spyce (auto)
+- Barber (auto)
 
 ## Bit Flip
 - WebMacro
   note: An early Java servlet template engine whose design inspired Apache Velocity, which Jakarta built as an Apache-licensed alternative to it.
-
-## Inbox
-- Barber (suggested: heisenbug)
-- Manifold | manifold-systems (suggested: race)

@@ -12,6 +12,9 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - secant method | secant | secant iteration (auto)
 - fixed-point iteration | fixed-point method (auto)
 
+## Memory leak
+- Quasi-Newton methods (auto)
+
 ## Race condition
 - Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin (auto)
 - Householder's methods (auto)
@@ -83,6 +86,4 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Krasnosel'skii iteration (suggested: race)
 - Noor iteration (suggested: heisenbug)
 - Agarwal S-iteration (suggested: heisenbug)
-- Segner's method | J. A. De Segner (suggested: heisenbug)
-- Quasi-Newton methods (suggested: leak)
 - Brent's method (brenth) | brenth (suggested: race)

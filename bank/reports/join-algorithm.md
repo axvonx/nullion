@@ -352,3 +352,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/join-algorithm.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:30 UTC (Sonnet; its 3 unsure to Opus, which answered 3; precision check 1/2; flagged (stayed in the Inbox): Parallel hash join (Generic description of running a hash join in parallel (a known parallel DBMS technique) rather than a distinct named algorithm; no source line. Not a separate named kind beyond the hash family. Tier 'race' is also too deep for something this generic.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Colocated join.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/join-algorithm.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

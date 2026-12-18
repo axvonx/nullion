@@ -26,3 +26,11 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Coda (suggested: leak) — Coda is a web development IDE-like tool; ambiguous namesakes; not plain text editor.
 - CSS HTML Validator (suggested: heisenbug) — HTML validator and editor; web development tool, not plain text editor.
 - CoffeeCup HTML Editor (suggested: race) — HTML WYSIWYG-style web development software, out of scope.
+
+## 2026-12-18
+
+- S5-DOS/MT (suggested: heisenbug) — S5-DOS/MT is FlexOS, an operating system, not an editor.
+- croft A VSCode-style TUI text editor (suggested: race) — Name plus description; the name croft should enter separately.
+- Hypertext Editing System (suggested: heisenbug) — Hypertext and document system, not a plain-text editor.
+- Skywriter | Mozilla Skywriter (suggested: heisenbug) — Web editor framework and component (Bespin), not a standalone editor.
+- TeXnicCenter (suggested: race) — TeXnicCenter is described as an IDE for LaTeX; out of scope.

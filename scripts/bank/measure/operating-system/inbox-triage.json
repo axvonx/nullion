@@ -1,0 +1,293 @@
+{
+ "AIDA/Web": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "AIDA/Web is a web application framework, not an OS"
+  }
+ ],
+ "BBN V6 with TCP/IP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Specific Unix research build, not a distinct OS name"
+  }
+ ],
+ "BeOS (BeIA)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:07 UTC",
+   "why": ""
+  }
+ ],
+ "Convergent Linux Platform": [
+  {
+   "first_why": "Convergent Linux Platform: Linux-based platform, may be a distribution",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Embedded Linux distribution; distributions are out of scope"
+  }
+ ],
+ "Corvus Concept": [
+  {
+   "first_why": "Corvus Concept is a computer; its OS is MERLIN, not the machine",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Computer hardware, not an operating system"
+  }
+ ],
+ "Cosmos (Olivetti)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:07 UTC",
+   "why": ""
+  }
+ ],
+ "EDX (Event Driven Executive)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:07 UTC",
+   "why": ""
+  }
+ ],
+ "ES/EVM": [
+  {
+   "first_why": "ES EVM is a Soviet mainframe family, not an OS itself",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Soviet mainframe hardware family; its OS was OS ES"
+  }
+ ],
+ "Epoch": [
+  {
+   "first_why": "Epoch in Unix history repo; unclear whether an OS name",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Not an operating system name; a time concept"
+  }
+ ],
+ "IBM LAN Server": [
+  {
+   "first_why": "IBM LAN Server is a network server product on OS/2",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Network server product running on OS/2, not a complete OS"
+  }
+ ],
+ "IBM Remote Access Computing": [
+  {
+   "first_why": "IBM Remote Access Computing is a time-sharing service, unclear OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "IBM time-sharing mainframe operating system (RAX)"
+  }
+ ],
+ "IBM System/3 DMS": [
+  {
+   "first_why": "IBM System/3 DMS: obscure disk management system; unclear if standalone OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: unsure",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "unsure",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Cannot confirm a System/3 DMS operating system; SCP was the System/3 OS"
+  }
+ ],
+ "ITRON": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "ITRON is a real-time OS specification family; name is commonly used"
+  }
+ ],
+ "Kerrighed": [
+  {
+   "first_why": "Kerrighed is a Linux-based single-system-image clustering OS; borderline",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Single-system-image cluster operating system"
+  }
+ ],
+ "MAI Basic Four": [
+  {
+   "first_why": "MAI Basic Four is a computer line; OS identity unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Computer company and hardware line; its OS was BOSS"
+  }
+ ],
+ "MERLIN": [
+  {
+   "first_why": "MERLIN was Corvus Concept's OS, but evidence is a namesake article",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "MERLIN was the Corvus Concept's operating system"
+  }
+ ],
+ "MOSIX": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "MOSIX is a distributed operating system"
+  }
+ ],
+ "OIS": [
+  {
+   "first_why": "OIS is a disambiguation page; the OS referred to is unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Wang OIS was an office word-processing system, not a named OS"
+  }
+ ],
+ "PDP-11 3+2": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Unix release/port build label, not a standalone OS name"
+  }
+ ],
+ "Serbian GNU/Linux": [
+  {
+   "first_why": "Serbian GNU/Linux is a distribution; distributions are out of scope",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Linux distribution; distributions are out of scope"
+  }
+ ],
+ "Smartmovie": [
+  {
+   "first_why": "Smartmovie is obscure; unclear if a real OS",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Video player application for Pocket PC"
+  }
+ ],
+ "System/88": [
+  {
+   "first_why": "System/88 is Stratus hardware; its OS was VOS, unclear",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Stratus-built IBM hardware; its OS was VOS"
+  }
+ ],
+ "TSS": [
+  {
+   "first_why": "TSS is an IBM time-sharing OS but name is ambiguous with TSS/360",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "IBM Time Sharing System for System/360 mainframes"
+  }
+ ],
+ "UNIX Program Generic Issue 3": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Specific Unix release label, a variant of Unix"
+  }
+ ],
+ "Xerox Star": [
+  {
+   "first_why": "Xerox Star is a workstation; its OS was Pilot/Star software",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "Workstation hardware; its OS was Pilot"
+  }
+ ],
+ "YouOS": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "reject",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "YouOS was a web-based pseudo-OS, runs in browser, not a real OS"
+  }
+ ],
+ "μC/OS-III": [
+  {
+   "outcome": "left: the precision guard flagged it (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.)",
+   "run": "precision check 4/7; flagged (stayed in the Inbox): μC/OS-III (Listed on the List of operating systems, but it is a version of μC/OS (MicroC/OS), the real-time kernel, so it is a release variant of that family, not a separate entry.); Kerrighed (Kerrighed is a clustering system/single-system-image layer for Linux (a patch/extension), not a complete OS or kernel in its own right.); IBM Remote Access Computing (Wikipedia describes it as an IBM time-sharing service/system; the source line says only 'Operating system', and the name denotes a service offering rather than a named OS as people say it. Unclear that it is a distinct OS, so rejected.)",
+   "verdict": "accept",
+   "when": "2026-12-18 03:07 UTC",
+   "why": "µC/OS-III is a real RTOS kernel; real-time OSes are in scope"
+  }
+ ]
+}

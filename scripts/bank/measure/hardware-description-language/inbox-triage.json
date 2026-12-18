@@ -1,0 +1,164 @@
+{
+ "ACT": [
+  {
+   "first_why": "ACT is an async circuit language from Caltech/Yale; ambiguous name, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.)",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Yale's ACT is a language for describing asynchronous circuits"
+  }
+ ],
+ "AMPLE": [
+  {
+   "first_why": "AMPLE is a Cadence-era/Hilbert-era language? Unclear; not clearly an HDL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Mentor Graphics AMPLE is a tool scripting language, not an HDL"
+  }
+ ],
+ "BSDL": [
+  {
+   "first_why": "BSDL is a boundary-scan subset of VHDL; arguably an HDL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Describes boundary-scan test features, not hardware for simulation or synthesis"
+  }
+ ],
+ "Calyx": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Calyx is an intermediate language for hardware accelerators; experts call it HDL-like."
+  }
+ ],
+ "DFiant": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "DFiant is a Scala-embedded HDL, later renamed DFHDL."
+  }
+ ],
+ "Esterel": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Esterel is a synchronous language used for hardware; Wikipedia lists it under HDLs."
+  }
+ ],
+ "Hierarchical Asynchronous Circuit Kompiler Toolkit": [
+  {
+   "first_why": "HACKT is an async circuit toolkit; full name unlikely typed, uncertain.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Names the HACKT toolkit, not its HAC language"
+  }
+ ],
+ "Julia-Verilog": [
+  {
+   "first_why": "Julia-Verilog is likely a Julia tool for Verilog, not clearly a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Julia-embedded hardware description that generates Verilog, listed as an HDL"
+  }
+ ],
+ "PHDL": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "PHDL is a Python-like hardware description language for PCB netlists; real named language."
+  }
+ ],
+ "PyCoRAM": [
+  {
+   "first_why": "PyCoRAM is a Python-based memory framework for FPGA; not clearly an HDL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Python CoRAM memory-architecture framework, not a hardware language"
+  }
+ ],
+ "Quokka": [
+  {
+   "first_why": "Quokka is an obscure hardware tool; not confirmed as an HDL.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Quokka is a C#-embedded hardware language targeting Verilog/VHDL"
+  }
+ ],
+ "Spatial": [
+  {
+   "first_why": "Spatial is a hardware-accelerator language; HDL status debatable, name ambiguous.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "Stanford Spatial is a high-level language for accelerator hardware"
+  }
+ ],
+ "XLS": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "XLS (Google) has DSLX, a hardware description language; named XLS toolchain."
+  }
+ ],
+ "autopiper": [
+  {
+   "first_why": "autopiper is a pipelined hardware generation tool; unclear if a language.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "autopiper is a DSL for describing pipelined hardware"
+  }
+ ],
+ "http://darkroom-lang.org": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 8/10; flagged (stayed in the Inbox): ACT (Only an awesome-hdl entry 'act' (async circuit synthesis tool from Yale/Cornell); the bare name 'ACT' is a generic word/disambiguation and unclear as a named HDL. Unsure, reject.); Julia-Verilog (A Julia package for parsing/generating Verilog, not a language itself; a tool/binding rather than a named HDL.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:55 UTC",
+   "why": "A URL, not a name; Darkroom is an image-processing language anyway."
+  }
+ ]
+}

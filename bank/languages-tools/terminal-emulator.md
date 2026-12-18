@@ -92,6 +92,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Maui Station | https://mauikit.org/apps/station/ (auto)
 - jQuery Terminal | jQuery Terminal Emulator (auto)
 - Deepin Terminal (GTK) | https://github.com/martyr-deepin/deepin-terminal-gtk (auto)
+- iSH (auto)
 
 ## Heisenbug
 - mlterm (auto)
@@ -140,22 +141,20 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Crosstalk Mk.4 (auto)
 - Relay Gold (auto)
 - WinComm (auto)
+- Kaku (auto)
+- AlphaCom (auto)
+- CBterm (auto)
 
 ## Bit Flip
 - x3270
   note: Emulates IBM's 3270, a block-mode terminal that sends the mainframe a whole screen of filled-in fields only when you press Enter, a PF key or another attention key.
 
 ## Inbox
-- iSH (suggested: race)
 - AgentBox (suggested: heisenbug)
 - Conterm (suggested: heisenbug)
-- Kaku (suggested: heisenbug)
 - https://apps.kde.org/kwi/ (suggested: heisenbug)
 - https://github.com/endaaman/tym/ (suggested: heisenbug)
-- https://gitlab.com/dphillips/paramano (suggested: heisenbug)
 - https://gt5.sourceforge.net (suggested: heisenbug)
-- https://maxmcd.github.io/webtty/ (suggested: heisenbug)
-- Moro | https://moro.js.org/ (suggested: heisenbug)
 - Odytty | https://odytty.unfinished-works.com/ (suggested: heisenbug)
 - OnePilot | https://onepilotapp.com (suggested: heisenbug)
 - xavionsfcronq | https://sites.google.com/site/xavionsfcronq/ (suggested: heisenbug)
@@ -163,5 +162,3 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - https://wess.io/sinclair/ (suggested: heisenbug)
 - https://www.muppetlabs.com/~breadbox/software/chd.html (suggested: heisenbug)
 - https://www.nongnu.org/gap/terminal/ (suggested: heisenbug)
-- AlphaCom (suggested: heisenbug)
-- CBterm (suggested: heisenbug)

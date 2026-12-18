@@ -28,6 +28,9 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Kaze (auto)
 - DFHDL (auto)
 - HWT (auto)
+- Esterel (auto)
+- XLS (auto)
+- Spatial | https://github.com/stanford-ppl/spatial (auto)
 
 ## Heisenbug
 - AHPL | A Hardware Programming Language (auto)
@@ -35,7 +38,7 @@ id: hardware-description-language · domain: hardware-security-history · status
 - Ruby HDL | Ruby (hardware description language) (auto)
 - Network Definition Language (auto)
 - Lava (auto)
-- Clash (auto)
+- Clash | CλaSH (auto)
 - SystemRDL (auto)
 - Spade (auto)
 - Filament (auto)
@@ -98,24 +101,16 @@ id: hardware-description-language · domain: hardware-security-history · status
 - DHDL | https://bitbucket.org/raghup17/dhdl/src/master/ (auto)
 - DFiant HDL | https://dfianthdl.github.io (auto)
 - SCALD (auto)
+- Quokka (auto)
+- autopiper (auto)
+- Calyx | https://calyxir.org (auto)
+- DFiant | https://github.com/DFiantHDL/DFiant (auto)
+- PHDL | https://github.com/wnew/phdl (auto)
 
 ## Bit Flip
 - Lola
   note: Lola is a hardware description language designed by Niklaus Wirth, creator of Pascal, and used with his Project Oberon hardware work.
 
 ## Inbox
-- AMPLE (suggested: leak)
-- Esterel (suggested: race)
 - ACT (suggested: heisenbug)
 - Julia-Verilog (suggested: heisenbug)
-- Quokka (suggested: heisenbug)
-- autopiper (suggested: heisenbug)
-- Hierarchical Asynchronous Circuit Kompiler Toolkit (suggested: heisenbug)
-- PyCoRAM (suggested: heisenbug)
-- XLS (suggested: race)
-- http://darkroom-lang.org (suggested: heisenbug)
-- Calyx | https://calyxir.org (suggested: heisenbug)
-- DFiant | https://github.com/DFiantHDL/DFiant (suggested: heisenbug)
-- Spatial | https://github.com/stanford-ppl/spatial (suggested: race)
-- PHDL | https://github.com/wnew/phdl (suggested: heisenbug)
-- BSDL | Boundary scan description language (suggested: race)

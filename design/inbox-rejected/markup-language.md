@@ -11,3 +11,9 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-07
 
 - RTFD | Rich Text Format Directory (suggested: race) — RTFD is a bundle directory format, not a markup language.
+
+## 2026-12-18
+
+- EPUB (suggested: npe) — Ebook packaging format; the content markup inside is XHTML.
+- Page Interchange Language (suggested: heisenbug) — Page layout and description language; page description languages are out.
+- XSL (suggested: race) — XSL is a stylesheet/transform language family, excluded like XSLT.

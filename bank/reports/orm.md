@@ -204,3 +204,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/orm.md: 0.
 - Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:16 UTC (Sonnet; its 5 unsure to Opus, which answered 4; precision check 6/7; flagged (stayed in the Inbox): CakePHP (CakePHP is a web framework; it contains an ORM but is listed on the Wikipedia ORM list as a framework with ORM. Not named as an ORM by itself; the ORM is part of it. Doubtful, so rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): WebObjects, beego, Prisma Client Go, relate, web2py, CLSQL.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/orm.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

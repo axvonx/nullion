@@ -1,0 +1,47 @@
+{
+ "Enterprise Integration Patterns": [
+  {
+   "first_why": "Book/pattern language by Hohpe and Woolf; it's a catalogue name, not one pattern.",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "A book/pattern catalogue, not a single named pattern."
+  }
+ ],
+ "Mixin": [
+  {
+   "first_why": "Mixin is a programming concept, listed in the category, but not a GoF pattern.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Mixin is a recognized named object-oriented design pattern."
+  }
+ ],
+ "Point of delivery": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Networking data-centre module design, not an object-oriented design pattern."
+  }
+ ],
+ "Skeleton": [
+  {
+   "first_why": "Skeleton is a programming pattern, but the evidence is thin and the scope is unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:11 UTC",
+   "why": "Skeleton code is a stub-writing practice, not a named reusable design pattern."
+  }
+ ]
+}

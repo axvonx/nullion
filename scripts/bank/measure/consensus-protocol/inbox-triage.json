@@ -1,0 +1,35 @@
+{
+ "OmniLedger": [
+  {
+   "first_why": "Sharded ledger design; its consensus is ByzCoinX, so it may be a system, not a protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Sharded ledger system; its consensus protocol is ByzCoinX, so OmniLedger is the product"
+  }
+ ],
+ "SecureRing": [
+  {
+   "first_why": "Byzantine-tolerant group communication and total-order protocol; consensus-equivalent but not clearly a consensus protocol.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Named Byzantine-tolerant total-order protocol (Kihlstrom, Moser, Melliar-Smith), cited among BFT consensus protocols"
+  }
+ ],
+ "TTP": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 01:26 UTC",
+   "why": "Time-Triggered Protocol is a fieldbus communication protocol, not a consensus algorithm."
+  }
+ ]
+}

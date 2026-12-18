@@ -205,3 +205,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): 3D Rage -> ATI Rage.
 - Rejected to design/inbox-rejected/gpu-microarchitecture.md: 4.
 - Left for you in the Inbox: 19 (18 unsure, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 01:55 UTC (Sonnet; its 13 unsure to Opus, which answered 13; precision check 4/10; flagged (stayed in the Inbox): Reality Coprocessor (The Reality Coprocessor is the N64's single graphics/audio chip (a product-level SoC), not a named GPU architecture generation; no source line supports it.); ATI Rage Pro (Rage Pro is a specific product/chip in the Rage family; the Rage family is the architecture name, so this is a SKU.); Riva TNT2 (TNT2 is a product line/chip; the architecture-level names are Riva TNT or the NV generation, so it's a product SKU.); Imageon (Imageon is ATI/Qualcomm's mobile multimedia product line, not an architecture generation; it's a brand rather than a microarchitecture.); Intel i740 (The i740 is a specific graphics chip/product (Intel740), not an architecture generation family.); NV2 (NV2 was a cancelled NVIDIA chip, a single-chip codename rather than a named architecture; listed only as a chip.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): NV2A, Intel GMA Gen3, Intel GMA Gen4, PICA200.
+- Folded into an existing answer as an alias (4): Navi 1x -> RDNA, Navi 2x -> RDNA 2, Navi 3X -> RDNA 3, Navi 4X -> RDNA 4.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/gpu-microarchitecture.md: 3.
+- Left for you in the Inbox: 8 (7 unsure, 0 proposed aliases, 1 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

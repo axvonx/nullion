@@ -888,3 +888,235 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - sshuttle (suggested: leak) — sshuttle is a VPN-like tunneling tool, not pentest tool per se
 - wordlistctl (suggested: race) — Wordlist manager, not a pentest tool itself; wordlists are out of scope
 - chkrootkit (suggested: race) — Defensive rootkit detector, not a pentest tool
+
+## 2026-12-18
+
+- $ restfulHarvest (suggested: heisenbug) — Command in the theHarvester package, not a separate tool
+- bulk-extractor $ bulk_extractor (suggested: race) — Forensics extraction tool, not for probing or exploiting systems
+- Faraday Agent Dispatcher (suggested: heisenbug) — Supporting component of the Faraday platform
+- gr-baz (suggested: heisenbug) — Block collection (plugin) for GNU Radio
+- neopi (suggested: race) — Defensive webshell detection, not testing systems
+- peepdf (suggested: race) — PDF malware analysis tool, not pentesting
+- Quark Engine | quark-engine $ freshquark (suggested: heisenbug) — Android malware scoring engine, analysis not testing
+- Steghide | steghide steghide $ steghide (suggested: leak) — Steganography utility, not for finding or exploiting weaknesses
+- Ubertooth firmware | ubertooth-firmware-source (suggested: heisenbug) — Firmware source package for Ubertooth hardware, not a testing tool
+- Volafox (suggested: heisenbug) — Memory forensics tool, outside the scope of finding or exploiting weaknesses
+- Volatility (suggested: npe) — Memory forensics framework, not a penetration testing tool
+- $ arpfetch (suggested: heisenbug) — arpwatch helper script for network monitoring, not a pentest tool
+- $ arpsnmp (suggested: heisenbug) — arpwatch helper script for network monitoring, not a pentest tool
+- autopasswd (suggested: heisenbug) — Example script from the expect package, not a pentest tool
+- $ b1ee (suggested: heisenbug) — BlueZ utility, not a penetration testing tool
+- $ bluemoon (suggested: off-by-one) — BlueZ configuration utility for Broadcom chips, not a pentest tool
+- $ bombardment (suggested: off-by-one) — Load-testing helper script bundled with siege
+- $ captype (suggested: heisenbug) — Wireshark utility that prints capture file types, not a pentest tool
+- ccguess (suggested: heisenbug) — ccrypt package key guesser, not a security testing tool
+- $ checkfy (suggested: heisenbug) — Utility within the OSRFramework suite, not a standalone tool
+- $ checkfy.py (suggested: heisenbug) — Script filename of an OSRFramework utility
+- $ dcrack (suggested: heisenbug) — Distributed cracking script bundled inside Aircrack-ng
+- DefectDojo (suggested: leak) — Vulnerability management platform, not a testing tool.
+- $ dictstat (suggested: heisenbug) — Script within the PACK password-analysis kit
+- Detect It Easy | $ die (suggested: race) — File type and packer identifier for reverse engineering, not pentesting
+- dnsmap-bulk (suggested: race) — Helper script bundled with dnsmap
+- dnstool.py | $ dnstool (suggested: heisenbug) — Script within krbrelayx
+- domainfy (suggested: heisenbug) — Utility within the OSRFramework suite
+- fab-cewl (suggested: heisenbug) — Metadata helper bundled with CeWL
+- fantaip (suggested: heisenbug) — Helper bundled with unicornscan, not a standalone tool
+- $ hci-tester (suggested: race) — BlueZ test-suite binary, not a pentest tool
+- hcxeiutool (suggested: heisenbug) — Single program inside the hcxtools suite
+- hexwalk (suggested: heisenbug) — General-purpose hex editor, outside the pentest sub-kinds
+- html2dic (suggested: race) — Helper program inside DIRB
+- ImHex (suggested: race) — General-purpose hex editor, not a pentest tool
+- ioctl-tester (suggested: heisenbug) — BlueZ test-suite binary, not a pentest tool
+- irdpresponder (suggested: heisenbug) — Single program inside the IRPAS suite
+- IVStools (suggested: heisenbug) — Single program inside the Aircrack-ng suite
+- kali-server-mcp (suggested: race) — MCP bridge exposing Kali tools to AI, not a tool itself
+- makeivs-ng (suggested: heisenbug) — Single program inside the Aircrack-ng suite
+- maskgen (suggested: race) — Single program inside PACK
+- masktest (suggested: heisenbug) — Single program inside PACK
+- mdsearch (suggested: heisenbug) — Samba Spotlight search client, not a pentest tool
+- $ mgmt-tester (suggested: heisenbug) — BlueZ kernel management test utility, not a pentest tool
+- $ mkvcalcproba (suggested: heisenbug) — John the Ripper helper command, not a standalone tool
+- $ mldq6 (suggested: heisenbug) — Single command inside THC-IPv6 toolkit
+- msfvenom (suggested: leak) — Command inside Metasploit Framework
+- msgsnarf (suggested: race) — Single command of the dsniff suite
+- msrpcfuzz (suggested: heisenbug) — Script within the SPIKE fuzzer package
+- msrpcfuzz_udp (suggested: heisenbug) — Script within the SPIKE fuzzer package
+- Ndiff (suggested: race) — Companion utility shipped inside Nmap
+- netenum (suggested: heisenbug) — Command of the IRPAS suite
+- osrf (suggested: heisenbug) — Launcher command of OSRFramework, not tool name
+- $ pmspike (suggested: heisenbug) — Script within the SPIKE fuzzer package
+- $ poc-console (suggested: heisenbug) — Console command of Pocsuite3
+- portspoof (suggested: race) — Defensive scan-deception tool, not for testing targets
+- PrinterBug (suggested: race) — Technique/script for coercing authentication, not a program
+- $ procan (suggested: heisenbug) — Helper command shipped with socat
+- raw2dyna (suggested: heisenbug) — John the Ripper helper conversion command
+- $ replay-proxify (suggested: heisenbug) — Command shipped with ProjectDiscovery proxify
+- rpcclient (suggested: race) — Samba suite client command, general utility
+- scan6 (suggested: heisenbug) — Single command in IPv6 toolkit
+- sfo (suggested: heisenbug) — Not a recognizable tool name; ambiguous with airport code
+- smali (suggested: race) — smali is an assembler/disassembler for dex, reverse engineering utility, not a pentest tool per se
+- ssh-argv0 (suggested: heisenbug) — OpenSSH convenience wrapper script, not a security tool
+- tcprewrite (suggested: heisenbug) — Single command within the tcpreplay suite
+- teredo-mire (suggested: heisenbug) — Miredo Teredo tunnelling utility, not a pentest tool
+- $ whoismac (suggested: heisenbug) — hcxtools OUI lookup helper, a component command
+- $ wmdb (suggested: heisenbug) — Shell-prompt fragment of a command, not a tool name as typed
+- AWS Tool Arsenal (suggested: heisenbug) — Collection of AWS tools and scripts, not one tool
+- GhostProject (suggested: heisenbug) — Leaked-credential database site, not a testing tool
+- KRACK Detector (suggested: race) — Defensive attack-detection script, not a testing tool
+- analyzepesig (suggested: heisenbug) — PE signature forensic analysis, not a testing tool
+- androick (suggested: heisenbug) — Android forensics helper, not a testing tool
+- antiransom (suggested: heisenbug) — Defensive anti-ransomware honeypot detector, not a testing tool
+- arpstraw (suggested: heisenbug) — Defensive ARP spoof detection tool
+- artlas (suggested: heisenbug) — Apache real-time log analyzer, a defensive tool
+- atstaketools (suggested: heisenbug) — Collection of @stake tools, not one tool
+- attk (suggested: heisenbug) — Trend Micro Anti-Threat Toolkit, a malware cleanup scanner, not pentest
+- auto-xor-decryptor (suggested: race) — XOR decryption utility for analysis, not testing systems
+- db_autopwn | autopwn (suggested: leak) — db_autopwn is a Metasploit command, out of scope
+- autovpn (suggested: race) — VPN connection helper, not a testing tool
+- balbuzard (suggested: heisenbug) — Malware analysis tool for obfuscated data
+- base64dump (suggested: heisenbug) — Didier Stevens forensic analysis utility
+- bdlogparser (suggested: heisenbug) — Bitdefender log parser, forensic utility
+- beholder (suggested: race) — Wireless intrusion detection, a defensive tool
+- bgrep (suggested: heisenbug) — Generic binary grep utility
+- Bindead (suggested: heisenbug) — Academic static binary analyzer, not a pentest tool
+- binflow (suggested: heisenbug) — Binary flow visualization proof of concept
+- Binwally (suggested: heisenbug) — Fuzzy-hash binary comparison utility
+- BlackNurse (suggested: heisenbug) — Named ICMP denial-of-service attack, a technique
+- box-js (suggested: leak) — Malware analysis sandbox for JavaScript; defensive, not security testing
+- Buttinsky (suggested: heisenbug) — Honeynet botnet monitoring framework, not offensive testing
+- capa (suggested: race) — Mandiant malware capability detector; defensive analysis
+- CapTipper (suggested: heisenbug) — Malicious HTTP traffic analysis; malware analysis, not pentest
+- centry (suggested: heisenbug) — Defensive cold boot and DMA protection, not testing
+- Chainsaw (suggested: race) — DFIR Windows event log hunting tool; defensive
+- ChopShop (suggested: race) — MITRE traffic decoder framework for analysis, not testing
+- damm (suggested: heisenbug) — Memory forensics malware analysis, not a pentest tool
+- densityscout (suggested: race) — Entropy-based malware detection for forensics, not offensive testing
+- dns-reverse-proxy (suggested: heisenbug) — Generic DNS reverse proxy for routing, not a testing tool
+- domain-stats (suggested: heisenbug) — Defensive threat-hunting domain-age service, not a pentest tool
+- DynamoRIO (suggested: race) — General-purpose dynamic binary instrumentation framework, not a pentest tool
+- elidecode (suggested: heisenbug) — Shellcode deobfuscation for analysis, not testing systems
+- evtkit (suggested: heisenbug) — Forensics tool repairing Windows .evt logs
+- exe2image (suggested: heisenbug) — Converts EXE files to images; not a pentest tool
+- exescan (suggested: heisenbug) — PE anomaly detector for malware analysis
+- expimp-lookup (suggested: heisenbug) — PE export/import string lookup for reversing
+- extracthosts (suggested: heisenbug) — Generic utility extracting hosts from files
+- extractusnjrnl (suggested: heisenbug) — NTFS USN journal forensics extractor
+- FLARE (suggested: heisenbug) — SWF script extractor/decompiler, not a pentest tool
+- flowinspect (suggested: heisenbug) — Network traffic inspection/analysis, not testing tool
+- frida-extract (suggested: race) — Frida-based RunPE extractor for malware analysis, not testing.
+- gg-images (suggested: heisenbug) — Generic bulk Google Images downloader, not a testing tool.
+- gr-paint (suggested: heisenbug) — GNU Radio module for spectrum painting; a plugin, out of scope.
+- hashdb (suggested: heisenbug) — Block-hash forensics toolkit, not pentest
+- hashrat (suggested: heisenbug) — General-purpose hashing utility
+- haystack (suggested: heisenbug) — Memory structure forensics framework, not pentest
+- hdcp-genkey (suggested: heisenbug) — HDCP key generator, not a security testing tool
+- hollows_hunter (suggested: heisenbug) — Defensive malware implant scanner
+- Honeycreds (suggested: heisenbug) — Defensive Responder/relay detection tool
+- hookanalyser (suggested: heisenbug) — Malware hook analysis, defensive reverse engineering
+- Hopper (suggested: npe) — General-purpose disassembler, reverse engineering not pentest
+- ifchk (suggested: heisenbug) — Defensive promiscuous-interface detector, not a testing tool
+- iheartxor (suggested: heisenbug) — Malware-analysis XOR string brute-forcer, out of scope
+- indx2csv (suggested: heisenbug) — NTFS forensic parser
+- INetSim (suggested: race) — Malware-analysis network service simulator
+- Intensio Obfuscator (suggested: race) — Generic Python code obfuscator, not a testing tool
+- interrogate (suggested: race) — Forensic crypto-key finder for memory dumps
+- Inzider (suggested: race) — Host process and port listing utility, defensive
+- ip2clue (suggested: race) — IP-to-country lookup utility
+- ipba2 (suggested: heisenbug) — iOS backup forensic analyzer
+- ipdecap (suggested: heisenbug) — Pcap decapsulation utility
+- jnetmap (suggested: heisenbug) — Network documentation and monitoring tool, not for security testing
+- jsonbee (suggested: heisenbug) — A collection of JSONP endpoints for CSP bypass, not a tool
+- latd (suggested: heisenbug) — LAT terminal daemon, not a security testing tool
+- lfle (suggested: heisenbug) — Event-log forensic recovery tool, not penetration testing
+- libfindrtp (suggested: heisenbug) — Library for RTP discovery, not a standalone tool
+- limeaide (suggested: heisenbug) — Memory acquisition tool for forensics and incident response
+- malmon (suggested: heisenbug) — Defensive exploit/backdoor detection daemon, not a pentest tool
+- malscan (suggested: heisenbug) — PE malware heuristics scanner; malware analysis, not pentest
+- mp3nema (suggested: heisenbug) — MP3 forensic and stego analysis tool, not for testing weaknesses
+- munin-hashchecker (suggested: heisenbug) — Hash reputation lookup for malware analysis, not pentesting
+- Net-SNMP (suggested: leak) — General SNMP admin suite, not a pentest tool.
+- netcon (suggested: heisenbug) — Network connection management script, not a security tool
+- nfcutils (suggested: heisenbug) — Lists NFC devices; general utility, not pentesting
+- ngrok (suggested: leak) — General tunneling service, not a pentest tool
+- nield (suggested: heisenbug) — Network interface event logger for monitoring; Wikipedia article is surname
+- nomorexor (suggested: heisenbug) — XOR key frequency-analysis utility for file analysis, not pentesting
+- ntfs-file-extractor (suggested: heisenbug) — Forensic file extractor for NTFS images, not a pentest tool
+- office-dde-payloads (suggested: race) — Collection of payload templates, not a named tool
+- oniongrok (suggested: heisenbug) — Tunnels local services to onion addresses; not a security testing tool
+- pcapfex (suggested: heisenbug) — Extracts forensic evidence from pcap files, not a pentest tool
+- pcode2code (suggested: heisenbug) — VBA p-code decompiler for reverse engineering
+- pdblaster (suggested: heisenbug) — Extracts PDB paths from executables for threat intel
+- pdfbook-analyzer (suggested: heisenbug) — Memory forensics utility, not a pentesting tool.
+- pdfid (suggested: leak) — PDF malware triage tool; defensive analysis, out of scope.
+- pdfresurrect (suggested: heisenbug) — PDF forensics tool, not security testing.
+- pdfwalker (suggested: heisenbug) — PDF structure viewer for analysis, not pentesting.
+- pe-bear (suggested: race) — PE reversing viewer for malware analysts.
+- PE-sieve (suggested: leak) — Malware detection and dumping tool; defensive.
+- peframe (suggested: heisenbug) — Static malware analysis tool, out of scope.
+- Periscope (suggested: heisenbug) — PE file inspection tool for malware analysis.
+- perl-cisco-copyconfig (suggested: heisenbug) — Perl library used by Cisco tools, not a tool.
+- PersistenceSniper (suggested: heisenbug) — Blue-team Windows persistence hunting tool.
+- petools (suggested: heisenbug) — PE editing and reversing toolkit, out of scope.
+- pev (suggested: race) — PE file analysis toolkit for reversing, out of scope.
+- PExtractor (suggested: heisenbug) — Forensic file extractor from executables.
+- pftriage (suggested: heisenbug) — Malware triage tool, defensive analysis.
+- php-findsock-shell (suggested: heisenbug) — Reverse shell payload script, not a tool.
+- php-rfi-payload-decoder (suggested: race) — Log forensics decoder for attack payloads.
+- pidense (suggested: heisenbug) — Defensive monitor for illegal wireless activity.
+- pius-pi (suggested: heisenbug) — PGP key-signing helper, not security testing.
+- pixd (suggested: heisenbug) — Binary data visualizer, not a pentesting tool.
+- pkt2flow (suggested: heisenbug) — Pcap-to-flow splitting utility, traffic processing rather than a pentest tool.
+- Plasma | plasma-disasm (suggested: race) — Interactive disassembler; reverse-engineering tool, outside listed pentest sub-kinds.
+- powermft (suggested: heisenbug) — $MFT record editor; forensics tool, not pentest.
+- ppee (suggested: heisenbug) — PE file explorer for reversers; analysis tool, not pentest.
+- proctal (suggested: heisenbug) — Process memory manipulation utility, cheat-engine-like; not a pentest tool.
+- prometheus-firewall (suggested: heisenbug) — A firewall, not a pentest tool.
+- proxyp (suggested: heisenbug) — Proxy list checker for the user's own use, not testing targets.
+- pwd-hash (suggested: heisenbug) — Simple crypt() hash generator utility.
+- pwned-search (suggested: heisenbug) — Pwned Passwords lookup utility, not a testing tool.
+- LIEF | python-lief (suggested: leak) — Binary parsing and modification library, not a pentest tool.
+- python-mmbot (suggested: heisenbug) — MaliciousMacroBot: defensive malware classifier for Office documents, not pentest
+- pcodedmp | python-pcodedmp (suggested: heisenbug) — VBA p-code disassembler for malware analysis, not pentesting
+- PEiD | python-peid (suggested: heisenbug) — Packer detector for reverse engineering and malware analysis
+- QBDI (suggested: heisenbug) — Generic dynamic binary instrumentation framework, reverse engineering
+- quicksand-lite (suggested: heisenbug) — Malicious document analysis tool, defensive
+- quickscope (suggested: heisenbug) — Static malware analysis tool, defensive
+- rVMI (suggested: heisenbug) — VMI full-system debugger for malware analysis and reverse engineering
+- rawsec-cli (suggested: heisenbug) — Client for the Rawsec tool inventory, not a testing tool
+- rbac-lookup (suggested: race) — Kubernetes RBAC admin lookup utility
+- rbasefind (suggested: heisenbug) — Firmware base address finder, reverse engineering
+- rcrdcarver (suggested: heisenbug) — Forensics record carver
+- Recaf (suggested: race) — Java bytecode editor for reverse engineering
+- redsocks (suggested: leak) — Generic TCP-to-SOCKS redirector networking utility
+- regreport (suggested: heisenbug) — Registry reporting tool, forensics
+- regview (suggested: heisenbug) — Registry viewer, forensics
+- replayproxy (suggested: heisenbug) — Forensic tool replaying captured HTTP attacks from pcaps
+- Rex (suggested: race) — Metasploit's internal Ruby library, a component rather than a standalone tool.
+- ROADlib (suggested: heisenbug) — Shared library component of ROADtools, not a standalone tool.
+- secure2csv (suggested: heisenbug) — Converts Secure Auditor XML reports to CSV; does not probe or exploit.
+- shellcodecs (suggested: heisenbug) — A collection of shellcode, loaders and generators; collections are out.
+- staekka (suggested: heisenbug) — Metasploit extensions, a plugin set, excluded by scope
+- Stegdetect (suggested: race) — Forensic steganography detector, not a pentest tool
+- Stegsolve (suggested: race) — Image steganography analysis for CTF/forensics; not probing or exploiting systems
+- stepic (suggested: heisenbug) — Python steganography library; not a pentest tool
+- tor-autocircuit (suggested: heisenbug) — Tor anonymity helper; does not probe or exploit targets
+- tor-router (suggested: heisenbug) — Tor routing utility; anonymity support, not testing
+- torctl (suggested: heisenbug) — Tor control utility; anonymity support, not testing
+- tyton (suggested: heisenbug) — Defensive kernel rootkit hunter, not a testing tool
+- udptunnel (suggested: heisenbug) — General-purpose UDP-over-TCP tunneling utility
+- uefi-firmware-parser (suggested: leak) — Firmware parsing and analysis, not pentesting
+- unblob (suggested: leak) — Firmware extraction for reverse engineering
+- undbx (suggested: heisenbug) — Outlook Express DBX email extractor; forensics
+- uro (suggested: race) — URL list declutter filter, helper utility not testing tool
+- usb-canary (suggested: heisenbug) — Defensive USB intrusion detection tool
+- vba2graph (suggested: heisenbug) — VBA macro malware analysis visualizer
+- Viper (suggested: race) — Malware binary analysis framework; Wikipedia hit is snakes
+- wcc (suggested: heisenbug) — Witchcraft Compiler Collection; binary reverse engineering tooling
+- winregfs (suggested: heisenbug) — Registry FUSE filesystem; forensics utility, not pentest
+- wmi-forensics (suggested: heisenbug) — WMI repository forensics scripts, not pentest
+- wotmate $ (suggested: heisenbug) — PGP web-of-trust visualizer, not a security testing tool
+- zelos (suggested: heisenbug) — Binary emulation platform for reverse engineering, not pentest
+- zipdump (suggested: heisenbug) — Didier Stevens ZIP analysis tool; forensics
+- zsteg (suggested: heisenbug) — Steganography detection tool; forensics/CTF
+- Attack Surface Analyzer (suggested: heisenbug) — Microsoft defensive attack-surface diffing tool, not pentest
+- ShieldsUP! (suggested: heisenbug) — Consumer web service probing only the visitor's own connection, not a tester's tool

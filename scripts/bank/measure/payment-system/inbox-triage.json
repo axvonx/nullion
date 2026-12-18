@@ -1,0 +1,857 @@
+{
+ "Apple Card": [
+  {
+   "first_why": "Bank-issued card product; individual card product versus scheme unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Named card product, like a bank's own payment product"
+  }
+ ],
+ "Archipel": [
+  {
+   "first_why": "Payment processor named only as a connector file; unclear what it is.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Archipel, French payment processing platform; Hyperswitch connector"
+  }
+ ],
+ "Barclaycard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Barclaycard is a bank's named payment processing and card brand; Smartpay is a gateway."
+  }
+ ],
+ "Barik card": [
+  {
+   "first_why": "Transit-only fare card; scope for transit cards undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Stored-value transit payment card scheme, like Octopus"
+  }
+ ],
+ "Bill.com": [
+  {
+   "first_why": "Accounts payable software company; may not itself settle money.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Payment service provider that moves payables and receivables"
+  }
+ ],
+ "BusPlus": [
+  {
+   "first_why": "Transit fare payment system; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Belgrade transit fare payment system"
+  }
+ ],
+ "CIPURSE": [
+  {
+   "first_why": "Transit security standard, not clearly a payment scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Open standard for secure fare payment cards"
+  }
+ ],
+ "CRED": [
+  {
+   "first_why": "Indian fintech app for card bill payments; platform status unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Indian payments app for card bills and UPI payments"
+  }
+ ],
+ "Cashnet": [
+  {
+   "first_why": "Campus payment processor; may be a company rather than a system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Indian interbank network; also the CASHNet campus payment gateway"
+  }
+ ],
+ "China T-Union": [
+  {
+   "first_why": "Transit card scheme; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Nationwide Chinese interoperable transit payment card scheme"
+  }
+ ],
+ "Clearstream": [
+  {
+   "first_why": "Securities settlement firm; in Wikipedia payment systems category but not money payments.",
+   "found_n": 3,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Securities depository and bank, not a payment scheme as such"
+  }
+ ],
+ "Clipper": [
+  {
+   "first_why": "Transit fare card system; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Bay Area stored-value transit payment card system"
+  }
+ ],
+ "DESUCA": [
+  {
+   "first_why": "Regional transit IC card; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Kōchi contactless fare payment card system"
+  }
+ ],
+ "Digital renminbi (e-CNY)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:45 UTC",
+   "why": ""
+  }
+ ],
+ "E-Toll": [
+  {
+   "first_why": "Toll smart card; toll scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Indonesian toll payment smart card scheme"
+  }
+ ],
+ "E-ZPass": [
+  {
+   "first_why": "Electronic toll system; toll scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Electronic toll payment system"
+  }
+ ],
+ "ECache": [
+  {
+   "first_why": "Digital gold currency provider; currency-like, borderline.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Chaumian digital cash scheme, like DigiCash ecash"
+  }
+ ],
+ "EZ TAG": [
+  {
+   "first_why": "Toll collection system; toll scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Houston electronic toll payment system"
+  }
+ ],
+ "EasyCard": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Taiwan stored-value smart card widely used for retail payments, like Octopus."
+  }
+ ],
+ "Escrow.com": [
+  {
+   "first_why": "Escrow payment company; service versus system unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Online escrow payment platform that holds and releases funds"
+  }
+ ],
+ "FASTag": [
+  {
+   "first_why": "Indian toll payment system; toll scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Indian electronic toll payment system"
+  }
+ ],
+ "FasTrak": [
+  {
+   "first_why": "California toll payment system; toll scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "California electronic toll payment system"
+  }
+ ],
+ "Faster Payment System (Hong Kong)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:45 UTC",
+   "why": ""
+  }
+ ],
+ "Faster Payment System (Russia)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 01:45 UTC",
+   "why": ""
+  }
+ ],
+ "Fortis": [
+  {
+   "first_why": "Gateway connector name; ambiguous and unverified as a payment system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Fortis Payment Systems, US payment gateway in Active Merchant"
+  }
+ ],
+ "Gravity Payments": [
+  {
+   "first_why": "Payment processing company; company versus system unclear.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Merchant payment processor"
+  }
+ ],
+ "Gyft": [
+  {
+   "first_why": "Gift card app; not clearly a payment system.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Mobile gift-card wallet used to pay at merchants"
+  }
+ ],
+ "HGS": [
+  {
+   "first_why": "Turkish toll system; toll scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Turkish electronic toll payment system"
+  }
+ ],
+ "Hi-pass": [
+  {
+   "first_why": "Korean toll payment system; toll scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Korean wireless toll payment system"
+  }
+ ],
+ "Hypur": [
+  {
+   "first_why": "Payment and banking platform for cannabis; unclear status.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Named payment and banking platform; listed in Wikipedia's Online payments category"
+  }
+ ],
+ "I-PASS": [
+  {
+   "first_why": "Illinois toll system; toll scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Electronic toll payment scheme; prepaid stored-value system, like Octopus"
+  }
+ ],
+ "IC e-card": [
+  {
+   "first_why": "Local transit IC card; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Stored-value contactless fare payment scheme, comparable to Octopus"
+  }
+ ],
+ "International Payments Framework": [
+  {
+   "first_why": "Real payments framework but obscure; confirm it moves money.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Cross-border payment standard and framework; Wikipedia lists it under Payment systems"
+  }
+ ],
+ "Istanbulkart": [
+  {
+   "first_why": "Transit card; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Stored-value transit payment card scheme, comparable to Octopus"
+  }
+ ],
+ "Jak Lingko": [
+  {
+   "first_why": "Transit payment program; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Named transit payment card and integration scheme"
+  }
+ ],
+ "Kitaca": [
+  {
+   "first_why": "Regional transit IC card; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Stored-value IC payment card scheme, comparable to Octopus"
+  }
+ ],
+ "Leaf": [
+  {
+   "first_why": "Ambiguous name; payment platform status unverified.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Named payment platform (mobile wallet service)"
+  }
+ ],
+ "LuLuCa": [
+  {
+   "first_why": "Regional transit IC card; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Stored-value IC payment card scheme"
+  }
+ ],
+ "MOBIB": [
+  {
+   "first_why": "Transit payment system; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Named transit payment system; Wikipedia lists it under Payment systems"
+  }
+ ],
+ "Macau Pass": [
+  {
+   "first_why": "Macau stored-value card with some retail use; scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Stored-value smartcard payment scheme, also used for retail"
+  }
+ ],
+ "Mejiron Nimoca": [
+  {
+   "first_why": "Regional transit IC card; transit scope undecided.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Stored-value IC payment card scheme"
+  }
+ ],
+ "Moniepoint Inc.": [
+  {
+   "first_why": "Nigerian fintech company/bank-like; a company, not clearly a payment system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Major Nigerian payments platform (POS and transfers), not merely a bank"
+  }
+ ],
+ "Mozilla WebPayment API": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "A browser API, not a payment system itself."
+  }
+ ],
+ "MyRapid Card": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Smart card payment scheme for Kuala Lumpur transit; in Payment systems category"
+  }
+ ],
+ "Naranja X": [
+  {
+   "first_why": "Argentine fintech company and card issuer; company, not clearly a system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "left: the precision guard flagged it (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.)",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Own card brand and payment product, which the scope allows"
+  }
+ ],
+ "National Parking Platform": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "UK open platform for parking payments; a named platform"
+  }
+ ],
+ "Nationwide Mutual Usage Service": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Japan's reciprocal transit IC card scheme; a named payment interoperability system"
+  }
+ ],
+ "Noda": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Open banking payment platform; in Payment systems category"
+  }
+ ],
+ "North": [
+  {
+   "first_why": "Payment processing company; name 'North' is generic, company not system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Payment processor; Wikipedia lists it under Payment systems"
+  }
+ ],
+ "OV-chipkaart": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Dutch national transit smart card payment system"
+  }
+ ],
+ "Oink": [
+  {
+   "first_why": "Defunct payment service by Oink; obscure, unclear if system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Named payment service and processor"
+  }
+ ],
+ "Oyster": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "London transit payment card system; well-known"
+  }
+ ],
+ "ParkMobile": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Parking payment platform/app that moves money"
+  }
+ ],
+ "Pingping": [
+  {
+   "first_why": "Pingping payment is obscure; unclear what the system is",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Named mobile payment system; Wikipedia lists it under Payment systems"
+  }
+ ],
+ "Powa Technologies": [
+  {
+   "first_why": "Defunct payments company; company rather than a named system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Mobile payments platform company (PowaTag); listed under Payment systems"
+  }
+ ],
+ "Presto": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Ontario transit fare smart card payment system"
+  }
+ ],
+ "Qchex": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Defunct online check-sending payment service"
+  }
+ ],
+ "RGK Mobile": [
+  {
+   "first_why": "Mobile payments solutions provider; company, obscure",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Mobile payments provider; Wikipedia lists it under Payment systems"
+  }
+ ],
+ "Rabbit Card": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Thai transit and payment smart card system"
+  }
+ ],
+ "Rain": [
+  {
+   "first_why": "Rain is a fintech company/card platform; ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Card-issuing payment platform; listed under Payment systems"
+  }
+ ],
+ "Rapid Pass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Bangladesh smart card fare payment system"
+  }
+ ],
+ "Ripple": [
+  {
+   "first_why": "Ripple payment protocol is crypto-adjacent; ambiguous name.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Ripple today means the XRP network; crypto is out of scope"
+  }
+ ],
+ "SUBE": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Argentine public transport payment card system"
+  }
+ ],
+ "Shanghai Public Transport Card": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Shanghai contactless fare payment card system"
+  }
+ ],
+ "Shenzhen Tong": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Shenzhen smart card payment system"
+  }
+ ],
+ "SmarTrip": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Washington DC transit payment card system"
+  }
+ ],
+ "SmartRider": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Western Australia transit smartcard payment system"
+  }
+ ],
+ "SunPass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Florida electronic toll payment system"
+  }
+ ],
+ "Telepass": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Italian electronic toll payment system and app"
+  }
+ ],
+ "Tipalti": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "B2B payables platform that moves money to suppliers"
+  }
+ ],
+ "TrueMoney": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Southeast Asian e-wallet and payment platform"
+  }
+ ],
+ "TxTag": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Texas electronic toll payment system"
+  }
+ ],
+ "Ualá": [
+  {
+   "first_why": "Argentine fintech with wallet and card; company, ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Argentine wallet and payment platform"
+  }
+ ],
+ "VisionPLUS": [
+  {
+   "first_why": "Card-processing software; system software, not clearly a payment scheme",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Card processing system that authorises and settles card payments"
+  }
+ ],
+ "Viva Wallet": [
+  {
+   "first_why": "Greek neobank and payment processor; bank-like company",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Payment processor and acquirer platform"
+  }
+ ],
+ "VugaPay": [
+  {
+   "first_why": "Obscure; in Payment systems category but nothing describes it",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Rwandan payment service; Wikipedia lists it under Payment networks"
+  }
+ ],
+ "Wave Financial": [
+  {
+   "first_why": "Wave Financial Canadian provider; company, name ambiguous",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "reject",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Primarily accounting software, which the scope excludes"
+  }
+ ],
+ "Zentoshin": [
+  {
+   "first_why": "Japanese payment provider company; obscure, company not system",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Bill.com (Accounts payable/invoicing software; scope excludes billing and invoicing software, though listed in Category:Payment systems.); Naranja X (Argentine fintech company/card issuer, a company rather than a payment system; also tier too shallow for such an obscure entity.); ECache (Digital gold currency provider; a currency-like/crypto-adjacent e-currency service, though listed in the Payment systems category. Out as currency, not clearly a payment system; leaning reject.)",
+   "verdict": "accept",
+   "when": "2026-12-18 01:45 UTC",
+   "why": "Japanese payment service provider (processor); processors and gateways are in scope"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "test.regrtest": [
+  {
+   "first_why": "Docs list test and test.support; test.regrtest is the runner behind python -m test, with no entry of its own.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "nothing accepted",
+   "verdict": "reject",
+   "when": "2026-12-18 02:50 UTC",
+   "why": "Internal submodule of test without its own docs entry; scope requires one."
+  }
+ ]
+}

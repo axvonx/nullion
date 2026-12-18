@@ -21,3 +21,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://github.com/nfomon/shok (suggested: heisenbug) — A URL, not a typeable name.
 - https://github.com/tdenniston/bish (suggested: heisenbug) — A URL, not a typeable name.
 - sqsh (suggested: heisenbug) — SQL client for databases, not a Unix shell.
+
+## 2026-12-18
+
+- Hamilton C shell (suggested: heisenbug) — Windows C shell; Windows command interpreters are out of scope
+- P.I.P.S (suggested: heisenbug) — P.I.P.S. is Symbian's POSIX library layer, not a shell
+- Xiki | http://xiki.org/ (suggested: heisenbug) — Xiki is an editor/command-menu tool, not a shell
+- ABS | https://github.com/abs-lang/abs (suggested: heisenbug) — ABS is a scripting language, not a command shell

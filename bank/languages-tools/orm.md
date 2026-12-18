@@ -59,7 +59,7 @@ id: orm · domain: languages-tools · status: approved
 - Drizzle ORM (auto)
 - Enterprise Objects Framework | Enterprise Objects (auto)
 - RedBeanPHP (auto)
-- Beanie (auto)
+- Beanie | Beanie ODM (auto)
 - Apache OJB | OJB (auto)
 
 ## Race condition
@@ -73,6 +73,10 @@ id: orm · domain: languages-tools · status: approved
 - TopLink for Smalltalk | TOPLink/Smalltalk (auto)
 - Base One Foundation Component Library (auto)
 - Apache Empire-db (auto)
+- WebObjects (auto)
+- beego (auto)
+- Prisma Client Go (auto)
+- web2py (auto)
 
 ## Heisenbug
 - Ming (auto)
@@ -92,7 +96,7 @@ id: orm · domain: languages-tools · status: approved
 - Peewee (auto)
 - DataMapper (auto)
 - minidb (auto)
-- upper/db (auto)
+- upper/db | upper.io (auto)
 - DBvolution (auto)
 - FreeSql (auto)
 - Kodo (auto)
@@ -111,6 +115,8 @@ id: orm · domain: languages-tools · status: approved
 - SQLBoiler (auto)
 - .NET Persistence API (auto)
 - Batoo JPA (auto)
+- relate (auto)
+- CLSQL (auto)
 
 ## Bit Flip
 - Java Data Objects | JDO
@@ -118,10 +124,4 @@ id: orm · domain: languages-tools · status: approved
 
 ## Inbox
 - CakePHP (suggested: leak)
-- WebObjects (suggested: race)
-- beego (suggested: race)
 - go-store (suggested: heisenbug)
-- Prisma Client Go (suggested: race)
-- relate (suggested: heisenbug)
-- web2py (suggested: race)
-- CLSQL (suggested: heisenbug)

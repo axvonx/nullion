@@ -10,3 +10,8 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - EL2S4 (suggested: heisenbug) — Looks like a hypervisor or vendor ID string, not a feature flag.
 - MBE1C-PC (suggested: heisenbug) — Looks like a hypervisor or vendor ID string, not a feature flag.
+
+## 2026-12-18
+
+- AMD64 Technology Indirect Branch Control Extension (suggested: heisenbug) — AMD whitepaper title describing IBRS/IBPB/STIBP, not a flag name
+- IFS | 31. In-Field Scan (suggested: heisenbug) — In-Field Scan is enumerated via MSR, no CPUID or cpuinfo flag

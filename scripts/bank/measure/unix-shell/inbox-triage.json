@@ -1,0 +1,218 @@
+{
+ "ABS": [
+  {
+   "first_why": "ABS is a scripting language with shell-like use; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "ABS is a scripting language, not a command shell"
+  }
+ ],
+ "Dancer's Shell": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Dancer's Shell (dsh) is a listed alternative Unix shell"
+  }
+ ],
+ "Gerbil Shell (gsh)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  }
+ ],
+ "Hamilton C shell": [
+  {
+   "first_why": "Hamilton C shell is a C shell for Windows, not Unix-like",
+   "found_n": 2,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Windows C shell; Windows command interpreters are out of scope"
+  }
+ ],
+ "Janet Shell": [
+  {
+   "first_why": "Janet Shell is a shell project built on Janet; details unverified",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Janet Shell (janetsh): interactive Unix shell built on the Janet language"
+  }
+ ],
+ "Mash": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Mash, Another Mash Shell, is a listed alternative Unix shell"
+  }
+ ],
+ "NYoSh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "NYoSh is a listed alternative shell, a YSH-like Unix shell project"
+  }
+ ],
+ "Neugram": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Neugram is a Go-based language with a shell mode"
+  }
+ ],
+ "P.I.P.S": [
+  {
+   "first_why": "P.I.P.S. is a POSIX layer for OS/390 with a shell; unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "P.I.P.S. is Symbian's POSIX library layer, not a shell"
+  }
+ ],
+ "Shell++": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Shell++ is a real shell project on GitHub"
+  }
+ ],
+ "Shok": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Shok is a real shell project listed in shell lists"
+  }
+ ],
+ "Xiki": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 10/10",
+   "verdict": "reject",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Xiki is an editor/command-menu tool, not a shell"
+  }
+ ],
+ "YSH (Oil shell)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  }
+ ],
+ "Zrc": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Zrc is a listed Unix shell, a Zsh-like Rust shell"
+  }
+ ],
+ "cash": [
+  {
+   "first_why": "cash is a listed alternative shell, but I can't verify details",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "Cash, the Caml shell: OCaml port of scsh for Unix"
+  }
+ ],
+ "daudin": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "daudin is a listed alternative POSIX shell project"
+  }
+ ],
+ "dgsh (Directed Graph Shell)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  }
+ ],
+ "execline": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "execline is a real scripting language and command interpreter from skarnet"
+  }
+ ],
+ "ibsh": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "ibsh is the Iron Bars Shell, a restricted login shell for Unix"
+  }
+ ],
+ "klish": [
+  {
+   "first_why": "klish is a CLI framework for routers; shell status unclear",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "klish: Cisco-style interactive command shell for Linux/BSD, in FreeBSD shells category"
+  }
+ ],
+ "mash (Inferno shell)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 10/10",
+   "verdict": "not asked",
+   "when": "2026-12-18 03:04 UTC",
+   "why": ""
+  }
+ ],
+ "shed": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 10/10",
+   "verdict": "accept",
+   "when": "2026-12-18 03:04 UTC",
+   "why": "shed is a listed Unix shell project on GitHub"
+  }
+ ]
+}

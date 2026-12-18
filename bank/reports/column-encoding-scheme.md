@@ -170,3 +170,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Byte dictionary -> dictionary encoding, Run Length Encoding / Bit-Packing Hybrid -> run-length encoding.
 - Rejected to design/inbox-rejected/column-encoding-scheme.md: 1.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-18 01:24 UTC (Sonnet; its 2 unsure to Opus, which answered 2; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Huffman coding.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/column-encoding-scheme.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

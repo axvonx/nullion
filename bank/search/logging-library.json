@@ -53,7 +53,7 @@
  "XCGLogger": "XCGLogger Swift logging library",
  "caarlos0/log": "caarlos0 log Go logging library",
  "EasyLogger": "EasyLogger C logging library",
- "Timber": "Timber Android logging library",
+ "tint": "tint Go slog logging library",
  "log4shib": "log4shib C++ logging library",
  "Avalon LogKit": "Avalon LogKit Java logging library",
  "Log::LogLite": "Log::LogLite Perl logging library",
@@ -90,5 +90,7 @@
  "Loggifier": "Loggifier logging library",
  "phuslu/log": "phuslu log Go logging library",
  "zkits-logger": "zkits-logger logging library",
+ "Timber": "Timber Android logging library",
+ "Perf4J": "Perf4J Java performance logging library",
  "NanoLog": "NanoLog C++ nanosecond logging library"
 }

@@ -1,0 +1,26 @@
+{
+ "Automatic Reference Counting": [
+  {
+   "first_why": "Clang/Swift ARC is compile-time reference counting; scope-ambiguous versus reference counting, so owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Apple/Clang's named automatic reference-counting scheme, a documented runtime collector design"
+  }
+ ],
+ "Tracing garbage collection": [
+  {
+   "first_why": "Generic category name for the tracing family; could be an umbrella term rather than a named algorithm.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/2",
+   "verdict": "accept",
+   "when": "2026-12-18 02:12 UTC",
+   "why": "Named GC family like reference counting; scope accepts such base schemes"
+  }
+ ]
+}

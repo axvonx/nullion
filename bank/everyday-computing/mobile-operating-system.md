@@ -44,6 +44,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Series 60 (auto)
 - Smart Feature OS (auto)
 - Fuchsia (auto)
+- BREW | Binary Runtime Environment for Wireless (auto)
 
 ## Race condition
 - S60 | S60 (software platform) (auto)
@@ -112,14 +113,12 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - LeWa OS (auto)
 - SavaJe (auto)
 - Uhuru Mobile (auto)
+- LiMo (auto)
 
 ## Bit Flip
 - Magic Cap
   note: General Magic, spun out of Apple in 1990, shipped it in 1994 on the Sony Magic Link and Motorola Envoy; alumni included Tony Fadell and Andy Rubin, and a 2018 documentary tells the flop.
 
 ## Inbox
-- LiMo (suggested: heisenbug)
 - Chai OS | Chai (suggested: heisenbug)
-- Zaurus OS | Zaurus (suggested: leak)
-- BREW | Binary Runtime Environment for Wireless (suggested: leak)
 - penguinphone (suggested: heisenbug)

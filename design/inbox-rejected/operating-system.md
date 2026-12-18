@@ -46,3 +46,22 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - MAX (suggested: heisenbug) — A Spanish Linux distribution, which is out of scope.
 - OSEK (suggested: heisenbug) — A specification standard, not an OS itself.
 - Virtual Object System (suggested: heisenbug) — Virtual Object System is a distributed object/virtual world platform, not an OS.
+
+## 2026-12-18
+
+- Corvus Concept (suggested: leak) — Computer hardware, not an operating system
+- ES/EVM (suggested: heisenbug) — Soviet mainframe hardware family; its OS was OS ES
+- MAI Basic Four (suggested: heisenbug) — Computer company and hardware line; its OS was BOSS
+- Xerox Star (suggested: race) — Workstation hardware; its OS was Pilot
+- OIS (suggested: heisenbug) — Wang OIS was an office word-processing system, not a named OS
+- System/88 (suggested: heisenbug) — Stratus-built IBM hardware; its OS was VOS
+- BBN V6 with TCP/IP (suggested: heisenbug) — Specific Unix research build, not a distinct OS name
+- Epoch (suggested: heisenbug) — Not an operating system name; a time concept
+- PDP-11 3+2 (suggested: heisenbug) — Unix release/port build label, not a standalone OS name
+- UNIX Program Generic Issue 3 (suggested: heisenbug) — Specific Unix release label, a variant of Unix
+- AIDA/Web (suggested: heisenbug) — AIDA/Web is a web application framework, not an OS
+- Convergent Linux Platform (suggested: race) — Embedded Linux distribution; distributions are out of scope
+- IBM LAN Server (suggested: race) — Network server product running on OS/2, not a complete OS
+- Smartmovie (suggested: heisenbug) — Video player application for Pocket PC
+- YouOS (suggested: heisenbug) — YouOS was a web-based pseudo-OS, runs in browser, not a real OS
+- Serbian GNU/Linux (suggested: heisenbug) — Linux distribution; distributions are out of scope

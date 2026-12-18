@@ -104,6 +104,7 @@
  "vfork": "vfork Linux system call",
  "getrusage": "getrusage Linux system call",
  "msgrcv": "msgrcv Linux system call message queue",
+ "wait3": "wait3 Linux system call",
  "socketpair": "socketpair Linux system call",
  "setitimer": "setitimer Linux system call",
  "setsid": "setsid Linux system call",
@@ -119,7 +120,6 @@
  "swapon": "swapon Linux system call",
  "rseq": "rseq restartable sequences Linux system call",
  "old_getrlimit": "old_getrlimit Linux system call",
- "old_mmap": "old_mmap Linux system call",
  "afs_syscall": "afs_syscall Linux system call Andrew File System",
  "alloc_hugepages": "alloc_hugepages Linux system call",
  "arm_fadvise64_64": "arm_fadvise64_64 Linux system call ARM",
@@ -518,5 +518,6 @@
  "ARM_usr26": "ARM usr26 Linux private system call",
  "ARM_usr32": "ARM usr32 Linux private system call",
  "sched_rr_get_interval_time64": "sched_rr_get_interval_time64 Linux system call 64-bit time",
+ "old_mmap": "old_mmap Linux system call",
  "tuxcall": "Linux tuxcall system call"
 }

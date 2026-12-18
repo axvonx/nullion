@@ -259,3 +259,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Planet -> Oracle iPlanet Web Server, Sun Java System Web Server -> Oracle iPlanet Web Server.
 - Rejected to design/inbox-rejected/web-server.md: 4.
 - Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:57 UTC (Sonnet; its 13 unsure to Opus, which answered 13; precision check 5/7; flagged (stayed in the Inbox): Copyparty (Copyparty is a file-sharing server, and the evidence only says 'File sharing software'. It is not recorded in any web server category, so web server membership is not shown.); Twisted (Twisted is a Python networking framework, not a named web server. The only evidence is a disambiguation page, and the comparison-page listing does not make it a server by name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): SAP NetWeaver, Perlbal, Virtuoso Universal Server, Mobile Web Server, RoadRunner.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/web-server.md: 6.
+- Left for you in the Inbox: 3 (3 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

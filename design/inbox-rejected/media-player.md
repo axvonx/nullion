@@ -15,3 +15,14 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - JW Player (suggested: leak) — Web embeddable video player library/platform, not a desktop player application.
 - Cortado (suggested: heisenbug) — Java applet streaming library for browsers, not a standalone player application.
 - Electric Jukebox (suggested: heisenbug) — Hardware/streaming music service device.
+
+## 2026-12-18
+
+- DVD Player (suggested: npe) — Generic DVD player term/hardware; Windows DVD Player ambiguous; namesake page is hardware
+- Juice Box (suggested: heisenbug) — Mattel Juice Box is a hardware handheld media player toy
+- AntennaPod (suggested: race) — Podcast app, not general media player; arguably but podcast client
+- Music (suggested: leak) — Generic word; Sony Xperia Music app, not distinct name
+- QLab (suggested: heisenbug) — QLab is live show control software, not a media player
+- QuickTime Alternative (suggested: race) — Codec pack, not a player application itself
+- Video Disk Recorder (suggested: race) — VDR is a DVR/recording server, not a player
+- xwax (suggested: heisenbug) — xwax is DJ vinyl emulation software, not a media player

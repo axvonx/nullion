@@ -34,6 +34,8 @@
  "SMPTE VC-1": "SMPTE VC-1 video codec",
  "Windows Media Video 9": "Windows Media Video 9 codec",
  "DVI": "DVI Digital Video Interactive video codec",
+ "RLE": "RLE run-length encoding video codec",
+ "JPEG 2000": "JPEG 2000 image compression codec",
  "DV": "DV digital video codec",
  "Bink Video": "Bink Video codec",
  "ProRes": "Apple ProRes video codec",
@@ -101,6 +103,7 @@
  "MPAI-EVC": "MPAI Essential Video Coding codec",
  "Avid DNx": "Avid DNx video codec",
  "Display Stream Compression (DSC)": "Display Stream Compression DSC VESA codec",
+ "NETVC": "NETVC Network Video Coding IETF codec",
  "4X Movie": "4X Movie video codec",
  "8BPS": "8BPS video codec",
  "AASC": "AASC Autodesk Animator video codec",
@@ -306,5 +309,9 @@
  "QuickTime Graphics": "QuickTime Graphics Apple video codec",
  "TICO": "TICO Intopix lightweight video codec",
  "YULS": "YULS lossless video codec",
+ "SANM": "SANM video codec",
+ "SGA video": "SGA video codec Sega",
+ "TechSmith Screen Capture Codec": "TechSmith Screen Capture Codec TSCC",
+ "ZPEG": "ZPEG video codec",
  "Sorenson Spark": "Sorenson Spark video codec"
 }

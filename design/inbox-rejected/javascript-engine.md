@@ -28,3 +28,7 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - https://github.com/ferus-web/bali (suggested: heisenbug) — A URL, not a typeable name; the engine would be Bali.
 - https://github.com/vercel-labs/scriptc (suggested: heisenbug) — A URL, not a typeable engine name.
 - zoo.js.org (suggested: heisenbug) — A website domain, not an engine.
+
+## 2026-12-18
+
+- QJSEngine | https://doc.qt.io/qt-6/qjsengine.html (suggested: race) — Qt API class for embedding; the engine underneath is Qt's V4.

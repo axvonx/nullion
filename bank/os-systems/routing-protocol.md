@@ -33,6 +33,7 @@ id: routing-protocol · domain: os-systems · status: approved
 - PIM-SSM (auto)
 - AMRoute (auto)
 - GeoGRID (auto)
+- LISP | Locator/Identifier Separation Protocol (auto)
 
 ## Heisenbug
 - HSLS | Hazy Sighted Link State Routing Protocol (auto)
@@ -99,7 +100,7 @@ id: routing-protocol · domain: os-systems · status: approved
 - SRv6 | Segment Routing over IPv6 (auto)
 - SR-MPLS | Segment Routing over MPLS | Segment Routing (auto)
 - OLSRv2 (auto)
-- DYMO (auto)
+- DYMO | Dynamic MANET On-demand (auto)
 - Babel | Babel (protocol) | Babel protocol | Babel routing protocol (auto)
 - RTMP | Routing Table Maintenance Protocol (auto)
 - Collection Tree Protocol (auto)
@@ -112,6 +113,7 @@ id: routing-protocol · domain: os-systems · status: approved
 - GGP | Gateway-to-Gateway Protocol (auto)
 - Netsukuku (auto)
 - PAROLI (auto)
+- MeshCore (auto)
 
 ## Bit Flip
 - DCN Hello
@@ -122,7 +124,4 @@ id: routing-protocol · domain: os-systems · status: approved
 - DSDV (Destination-Sequenced Distance-Vector) | Destination Sequence Distance Vector (suggested: leak)
 - GSR (Global State Routing) | GSR (suggested: race)
 - HARP (Hybrid Ad-hoc Routing Protocol) | HARP (suggested: race)
-- LISP | Locator/Identifier Separation Protocol (suggested: race)
 - MORE | MORE protocol (suggested: heisenbug)
-- MeshCore (suggested: heisenbug)
-- Server Routing Protocol (suggested: heisenbug)

@@ -1,0 +1,44 @@
+{
+ "Downgrade attack": [
+  {
+   "first_why": "Downgrade attack covers TLS/HTTPS (web) but is generic across protocols; owner should decide.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:03 UTC",
+   "why": "Generic protocol attack (TLS, SSH, Bluetooth); not web-specific, like man-in-the-middle"
+  }
+ ],
+ "Form grabbing": [
+  {
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:03 UTC",
+   "why": "Form grabbing is a malware technique for stealing form data, not a web attack class."
+  }
+ ],
+ "Pharming": [
+  {
+   "first_why": "Pharming redirects via DNS poisoning; targets DNS and users, borderline web-specific.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "rejected",
+   "run": "precision check 1/1",
+   "verdict": "reject",
+   "when": "2026-12-18 02:03 UTC",
+   "why": "DNS or hosts-file redirection to fake sites; phishing-adjacent, not an attack on web apps"
+  }
+ ],
+ "Website defacement": [
+  {
+   "outcome": "accepted",
+   "run": "precision check 1/1",
+   "verdict": "accept",
+   "when": "2026-12-18 02:03 UTC",
+   "why": "Website defacement is a named attack on websites, widely recognised."
+  }
+ ]
+}

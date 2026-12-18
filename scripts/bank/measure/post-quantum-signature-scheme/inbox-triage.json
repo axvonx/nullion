@@ -1,0 +1,44 @@
+{
+ "HFE": [
+  {
+   "first_why": "HFE is a multivariate family for encryption and signatures; Quartz is the signature scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): PRISM (No source; kept from model memory. I know no post-quantum signature scheme named PRISM (the Wikipedia PRISM is a surveillance program or model checker), so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:00 UTC",
+   "why": "Hidden Field Equations: Patarin's multivariate trapdoor, used as a named signature scheme."
+  }
+ ],
+ "LMS (Leighton-Micali Signature)": [
+  {
+   "outcome": "left: a title for the owner to name (not asked)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): PRISM (No source; kept from model memory. I know no post-quantum signature scheme named PRISM (the Wikipedia PRISM is a surveillance program or model checker), so I can't confirm it exists.)",
+   "verdict": "not asked",
+   "when": "2026-12-18 02:00 UTC",
+   "why": ""
+  }
+ ],
+ "PORS": [
+  {
+   "first_why": "PORS is a few-time signature component used in hash-based schemes, not clearly a standalone scheme.",
+   "found_n": 1,
+   "judge": "opus",
+   "outcome": "accepted",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): PRISM (No source; kept from model memory. I know no post-quantum signature scheme named PRISM (the Wikipedia PRISM is a surveillance program or model checker), so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:00 UTC",
+   "why": "PORS: hash-based few-time signature from Gravity-SPHINCS; Wikipedia article is a namesake."
+  }
+ ],
+ "PRISM": [
+  {
+   "outcome": "left: the precision guard flagged it (No source; kept from model memory. I know no post-quantum signature scheme named PRISM (the Wikipedia PRISM is a surveillance program or model checker), so I can't confirm it exists.)",
+   "run": "precision check 2/3; flagged (stayed in the Inbox): PRISM (No source; kept from model memory. I know no post-quantum signature scheme named PRISM (the Wikipedia PRISM is a surveillance program or model checker), so I can't confirm it exists.)",
+   "verdict": "accept",
+   "when": "2026-12-18 02:00 UTC",
+   "why": "PRISM is a 2025 isogeny-based signature scheme, as I recall."
+  }
+ ]
+}

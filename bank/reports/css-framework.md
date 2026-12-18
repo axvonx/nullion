@@ -198,3 +198,11 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/css-framework.md: 1.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).
+
+### 2026-12-18 02:10 UTC (Sonnet; its 3 unsure to Opus, which answered 2; precision check 1/2; flagged (stayed in the Inbox): Material Components for the Web (MDC Web is Google's JavaScript/Sass component library for Material Design, closer to a JS component set than a stylesheet framework; no source evidence. Tier race is also doubtful.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Open Props.
+- Folded into an existing answer as an alias (0): none.
+- Proposed as aliases of confirmed lines, left in the Inbox for you to apply (0): none.
+- Rejected to design/inbox-rejected/css-framework.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 proposed aliases, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

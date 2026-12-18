@@ -56,7 +56,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - BRender (auto)
 - MiniGL (auto)
 - RenderWare (auto)
-- DirectFB (auto)
+- DirectFB | Direct Frame Buffer (auto)
 - WebCL (auto)
 - ANGLE | Almost Native Graphics Layer Engine (auto)
 - bgfx (auto)
@@ -89,7 +89,7 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - Mantle | AMD Mantle (auto)
 - SDL_Renderer (auto)
 - HIP | AMD HIP | ROCm HIP | Heterogeneous-compute Interface for Portability (auto)
-- CyberGraphX (auto)
+- CyberGraphX | CGX (auto)
 - MiniGLX (auto)
 - Warp3D (auto)
 - GSK | GTK Scene Graph Kit (auto)
@@ -106,20 +106,17 @@ id: graphics-api · domain: data-graphics-algorithms · status: approved
 - Coin3D (auto)
 - Fahrenheit (auto)
 - Managed DirectX | MDX (auto)
-- Matrox Simple Interface (auto)
+- Matrox Simple Interface | MSI (auto)
 - Microsoft Talisman (auto)
 - O3D (auto)
 - OpenGL++ (auto)
 - TIGA | Texas Instruments Graphics Architecture (auto)
 - Sokol (auto)
+- VTK | Visualization Toolkit (auto)
 
 ## Bit Flip
 - deko3d
   note: devkitPro's open-source low-level API for the Nintendo Switch GPU, written by homebrew developers.
 
 ## Inbox
-- Renesis Player (suggested: heisenbug)
-- VTK (suggested: heisenbug)
-- X11 (suggested: leak)
 - Direct Graphics Access (suggested: heisenbug)
-- VDPAU (suggested: race)

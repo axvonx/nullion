@@ -21,3 +21,9 @@ Lines removed as not types of lock. Move one back to the bank's Inbox to rescue 
 
 - Hardware Spinlock Framework (suggested: heisenbug) — Kernel framework/API for hardware spinlocks, not a lock type itself.
 - Double-checked locking (suggested: npe) — Software design pattern for lazy init, not a lock type.
+
+## 2026-12-18
+
+- Automatic mutual exclusion (suggested: race) — Programming paradigm replacing locks with atomic sections, not a lock
+- Distributed lock manager (suggested: leak) — Lock-managing system component, not a type of lock itself
+- Double-ended synchronization (suggested: heisenbug) — Synchronization of double-ended queue ends; control scheme, not a lock type.

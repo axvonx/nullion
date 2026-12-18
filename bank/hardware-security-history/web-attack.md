@@ -42,6 +42,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Code injection (auto)
 - Drive-by download (auto)
 - HTTP flood (auto)
+- Website defacement (auto)
 
 ## Memory leak
 - mass assignment | autobinding (auto)
@@ -51,7 +52,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Cross-Site Tracing | XST (auto)
 - Direct Dynamic Code Evaluation (auto)
 - Double Encoding (auto)
-- Email injection (auto)
+- Email injection | Email header injection (auto)
 - Forced browsing | forceful browsing (auto)
 - Frame injection (auto)
 - IDN homograph attack | IDN spoofing (auto)
@@ -60,7 +61,7 @@ id: web-attack · domain: hardware-security-history · status: approved
 - Regular expression denial of service | ReDoS (auto)
 - Self-XSS (auto)
 - Server-Side Includes (auto)
-- Man-in-the-browser attack (auto)
+- Man-in-the-browser attack | MITB (auto)
 - Man-in-the-Browser (auto)
 
 ## Race condition
@@ -146,9 +147,3 @@ id: web-attack · domain: hardware-security-history · status: approved
 ## Bit Flip
 - JSON hijacking
   note: In 2006 Jeremiah Grossman showed that a malicious site could steal a logged-in user's Gmail contact list via JSON hijacking, which is why Google prefixes JSON responses with unparseable guards like while(1); or )]}'.
-
-## Inbox
-- Downgrade attack (suggested: leak)
-- Form grabbing (suggested: race)
-- Pharming (suggested: leak)
-- Website defacement (suggested: npe)
