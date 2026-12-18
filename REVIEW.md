@@ -76,6 +76,10 @@ queue current").
    ("tutor" scores the Tomy Tutor). Claude recommends dropping 9 (Tutor, Trial, Tach, Che, Chopper, Slingshot, Valley,
    Poly, Retire) and keeping 44 that are the names people use (Impala, Geode, Seam). Those reads are guessed, not
    sourced. A tick keeps and an untick drops; then tell Claude, and it drops them through bankedit.
+9. **`REVIEW-achievements.md`: the mechanics of the real achievements list (2026-12-17), 34 items, 25 ticked.**
+   Condition, tier (an estimate) and reward for each, names and descriptions blank for you. The first 7 need you: new
+   saved data (hearts per round, run length: a minor bump), the Void's waking, and the secret ones' definitions. Tick,
+   name what you like, then tell Claude: it builds the ticked ones into `src/game/` in place of the lorem ipsum.
 
 ## Three drafts just under the recall bar (2026-12-07)
 
@@ -342,7 +346,9 @@ owner name, 201 are borrowed copies, 252 are Endless-only props and 179 appear i
 
 The look is built in the debug build: open the cursor icon (top left) → Achievements, on Real or Sample. Feel-check
 the gold lock's rattle and the unlock drop, the pop-up, and the shelves on a phone. The list is placeholders (lorem
-ipsum) until you write the real one; decisions are in `USER-PROFILE-PLAN.md`. Five pins still wait on the real list:
+ipsum) until you write the real one; decisions are in `USER-PROFILE-PLAN.md`. **The mechanics are drafted
+(2026-12-17): `REVIEW-achievements.md`**, 34 items (25 ticked), conditions, tiers and rewards, names blank for you;
+its first 7 need you (new saved data or a definition). Five pins still wait on the real list:
 revives, past runs as tape cartridges, "The Full Stack", the fast-dive button, and machine unlocks.
 
 ## 4. Feel checks in the browser (can't be judged from screenshots)
