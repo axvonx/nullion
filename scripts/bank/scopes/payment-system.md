@@ -10,13 +10,14 @@ A named system, network, protocol, scheme or platform that moves money or author
 - real-time and instant payment schemes: FedNow, Faster Payments, UPI, Pix, SEPA Instant, RTP, PayNow, M-Pesa, iDEAL
 - wallets and mobile payments: PayPal, Apple Pay, Google Pay, Alipay, WeChat Pay, Venmo, Cash App, Samsung Pay
 - processors, gateways and platforms: Stripe, Adyen, Square, Braintree, Worldpay, Authorize.Net, Klarna
-- open-source and self-hosted payment software: Hyperswitch, Kill Bill, Open Payments, Interledger, Lightning Network, GNU Taler, BTCPay Server
+- open-source and self-hosted payment software: Hyperswitch, Kill Bill, Open Payments, Interledger, GNU Taler, BTCPay Server
 - historical and digital cash schemes: DigiCash (ecash), Mondex, CyberCash, First Virtual, Millicent, Octopus, Diners Club
 - standards and protocols: EMV, 3-D Secure, ISO 20022, ISO 8583, PCI DSS's ecosystem schemes, SET, Open Banking, PSD2
 
 ## In
 - Any country, era or medium: a scheme, rail, network or platform counts whether it is run by a bank, central bank, company or open-source project.
 - Payment protocols and standards that define how a payment is made or cleared (EMV, 3-D Secure, ISO 8583, SET).
+- A payment protocol stays in when it settles in a cryptocurrency or stablecoin (x402): the Out rule below is about currencies and chains, not protocols layered over them (owner, 2026-12-18).
 - A system by its brand or project name when that is how people say it (Stripe, PayPal, Taler).
 - Central bank digital currencies and public payment infrastructure (e-CNY, TIPS, Fedwire).
 - Proposed or research payment systems named in papers (Chaumian ecash, Millicent, PayWord).

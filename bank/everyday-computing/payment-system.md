@@ -184,7 +184,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Dankort (auto)
 - Digital euro (auto)
 - Digital pound (auto)
-- Digital ruble (auto)
+- Digital ruble | Digital rouble (auto)
 - Digital rupee | eRupee (auto)
 - Elo (auto)
 - LBCoin (auto)
@@ -520,7 +520,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - Hyperswitch | Juspay Hyperswitch (auto)
 - Interledger | ILP | Interledger Protocol (auto)
 - EZ-Link (auto)
-- Bancontact (auto)
+- Bancontact | Mister Cash (auto)
 - Zimswitch (auto)
 - SHAZAM (auto)
 - Accel (auto)
@@ -650,6 +650,7 @@ id: payment-system · domain: everyday-computing · status: approved
 - VisionPLUS (auto)
 - VugaPay (auto)
 - Zentoshin (auto)
+- x402 | x402 protocol (auto)
 
 ## Bit Flip
 - Mondex

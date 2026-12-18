@@ -140,7 +140,7 @@
 | office-program | Name a Microsoft Office program | everyday-computing | draft | 39 | 38 | 14 |
 | online-scam | Name a type of online scam | everyday-computing | draft | 91 | 90 | 0 |
 | online-shopping-site | Name an online shopping site | everyday-computing | draft | 378 | 377 | 34 |
-| payment-system | Name a payment system | everyday-computing | approved | 637 | 635 | 6 |
+| payment-system | Name a payment system | everyday-computing | approved | 638 | 636 | 6 |
 | pda | Name a PDA or handheld computer | everyday-computing | draft | 126 | 125 | 6 |
 | portable-media-player | Name a portable media player | everyday-computing | approved | 80 | 78 | 5 |
 | pre-web-online-service | Name a pre-web online service or network | everyday-computing | draft | 112 | 111 | 7 |
