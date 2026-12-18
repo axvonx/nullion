@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- Firmware's beeper, the Kernel's interrupt bell and the Libraries' stamp move once every 2 s, slower than the world-sound limit, ready for their own sounds. (patch)
+
 ## 0.26.0-alpha — 2026-12-16
 
 - An Endless run remembers being jumped into the Nulland Void (in its save and the run log), for the door that is in the debug build for now. (minor)

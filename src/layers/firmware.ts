@@ -110,7 +110,9 @@ const PROPS: EntityDef[] = [
     },
     {
       anim: (p, _w, _h, _v, t) => {
-        const on = mod(t * 0.8, 1) < 0.35;
+        // One beep per 2 s, slower than the 1.8 s world-sound limit, so every visible beep can be heard (owner,
+        // 2026-12-17, prop sounds).
+        const on = mod(t * 0.5, 1) < 0.35;
         if (!on) return;
         for (let j = 0; j < 3; j++) p.r(12 + j * 2, 4 - j, 1, 3 + j * 2, j === 0 ? G3 : G2);
       },

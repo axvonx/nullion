@@ -110,7 +110,8 @@ const PROPS: EntityDef[] = [
     },
     {
       anim: (p, _w, _h, _v, t) => {
-        const q = mod(t * 0.7, 1);
+        // One strike per 2 s, slower than the 1.8 s world-sound limit (owner, 2026-12-17, prop sounds).
+        const q = mod(t * 0.5, 1);
         if (q >= 0.25) return;
         const swing = R(Math.sin(q * 50) * 1.4);
         if (swing === 0) return;

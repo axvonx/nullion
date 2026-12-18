@@ -170,7 +170,8 @@ const PROPS: EntityDef[] = [
     },
     {
       anim: (p, _w, _h, _v, t) => {
-        const q = mod(t * 0.8, 1);
+        // One slam per 2 s, slower than the 1.8 s world-sound limit (owner, 2026-12-17, prop sounds).
+        const q = mod(t * 0.5, 1);
         const down = q > 0.8;
         const y = down ? 5 : R(1 + Math.sin(q * Math.PI) * 2);
         p.r(9, y, 3, 2, WOOD_DK);
