@@ -114,6 +114,13 @@ quietest step (0.67).
 - `node .lavish/sfx-lab/r11/tools/check11.mjs` (muted headless Chrome): waits for `r11.ready` (every recording loaded
   and every copy built), prints problems, recordings per layer and the loosest copies; exits 1 on any problem. A
   `--dump-dom` check is invalid: the page builds after the recordings load, so an empty page looks clean.
+- `render11.mjs <dir> <layer>` renders every option (every version of every recording) to WAV through the engine. It
+  fetches the files one by one: returned whole, a layer (~100 MB of base64) never arrives over the DevTools socket and
+  the script waits forever on a finished page.
+- What the check passes caught that the sourcing passes missed: second events inside a file (a rebound, a second
+  click, a second bird call), recordings tuned to a weaker partial or not at all, files ending at full level (clicks),
+  lead-in noise that makes a sound fire late, handling thumps under a tick, and one Freesound id used in two layers.
+  Measure A-weighted: an unweighted peak overstates a low knock by 10 dB.
 - Look, don't only measure: a spectrogram of source beside copy caught the hiss, the flicker and the cut tails that
   the fit number did not.
 
