@@ -7,7 +7,11 @@ with the digital/chiptune", in several variants. Read this before adding a recor
 language it must obey (C major, the layers' rooms) is `docs/sound.md`.
 
 Where the code lives: the lab is `.lavish/sfx-lab/r11/` (gitignored, draft). Its derivation module is snapshotted in
-`art/sound/chip.ts`; re-copy it when the lab's `chip.ts` changes. Nothing here ships yet: shipping a pick needs an
+`art/sound/chip.ts`; re-copy it when the lab's `chip.ts` changes. The lab's render and check tools are snapshotted in
+`art/sound/tools/` (`render11.mjs`, `check11.mjs`, `analyze.py`), and one sourcing agent's working scripts in
+`art/sound/tools/sourcing/` (Freesound search `fs.py` and download `dl.py`, cut-and-normalise `prep.sh`, candidate
+spectrograms `cand.sh`/`see.sh`, loudness against the direction median `loud.py` with `idx.mjs`). They keep that run's
+scratch paths: read them as the procedure, adjust paths before running. Nothing here ships yet: shipping a pick needs an
 engine change (below).
 
 ## 1. Sourcing a recording
