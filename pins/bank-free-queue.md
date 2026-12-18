@@ -28,8 +28,10 @@ modifying the bank. In order:
    so directly. Re-check planted clique against that rule (#6). **Done 2026-12-17** (`d0a405ae`): a ✗ chip
    "conjectures like P≠NP or ETH" says it; planted clique stays.
 
-4. **`software-metric`:** reword to "Name a code metric (like cyclomatic complexity)" (#6). **Held 2026-12-17:** the
-   bank's process metrics (DORA, MTTR, velocity, lead time) don't fit "code metric"; asked the owner again.
+4. **`software-metric`:** reword to "Name a code metric (like cyclomatic complexity)" (#6). **Dropped 2026-12-17**
+   (owner: keep "Name a software metric"): the bank's process metrics (DORA, MTTR, velocity, lead time) don't fit
+   "code metric", and the chips already turn away the performance reading.
+
 5. **`operating-system`:** add Eylenburg's OS family tree as a source (CC BY-SA 4.0, credit it in
    `bank/sources/operating-system.json`); its 983 rejected names go through ordinary triage (#8).
 6. **`system-on-chip`:** widen to the historical sense (a whole system on one die), so the Intel 5810 (CHM's first
