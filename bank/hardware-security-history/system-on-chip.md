@@ -474,6 +474,7 @@ id: system-on-chip · domain: hardware-security-history · status: approved
 - Ricoh 2A03 | 2A03 (auto)
 
 ## Heisenbug
+- Intel 5810
 - QCS404 | Qualcomm QCS404 (auto)
 - QRB5165 | qrb5165-rb5 | Qualcomm QRB5165 (auto)
 - SA8155P | Qualcomm SA8155P (auto)

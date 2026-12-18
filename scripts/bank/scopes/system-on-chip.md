@@ -68,6 +68,7 @@ A named integrated circuit design or product line that puts a processor and most
 
 ## Rulings
 - 2026-12-07 · the historical sense counts: a whole system on one die, so the Intel 5810 (CHM's first SoC) is in · by: owner (pin bank-free-queue item 6, GitHub #8)
+- 2026-12-17 · Intel 5810 (the 1974 Microma watch chip) enters at Heisenbug; the Sony Handheld Engine stays the Bit Flip · by: owner (Lavish pins-session (5))
 - 2026-12-14 · TI MSP430 is in · by: align (Opus tie-break) · owner may veto
 - 2026-12-14 · Atmel AVR is in · by: align (Opus tie-break) · owner may veto
 - 2026-12-14 · Freescale ColdFire is in · by: align (Opus tie-break) · owner may veto
