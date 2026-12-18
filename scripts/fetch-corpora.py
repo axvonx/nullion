@@ -23,7 +23,12 @@ Sources:
                  macos/
 
 Each file lands next to a <name>.source.json (a clone: its DONE file) saying where and when it came from. A file that is already there is
-kept (delete it to refetch). Every failure raises: a partial download is removed, never left looking complete.
+kept (delete it to refetch); clones are updated in place instead:
+
+  python3 -I scripts/fetch-corpora.py --refresh-clones
+
+moves every git clone in the corpora (src/*, kernel/*: this script's and harvest.py's plan clones) to its branch's
+current tip, refusing any clone with local edits. Every failure raises: a partial download is removed, never left looking complete.
 Requests carry a generic client name and nothing about the user.
 """
 import gzip
@@ -512,12 +517,81 @@ def fetch_ccs() -> None:
     download("https://dl.acm.org/pb-assets/dl_ccs/acm_ccs2012-1626988337597.xml", CORPORA / "ccs" / "ccs2012.xml")
 
 
+def case_collisions(tracked: list[str]) -> set[str]:
+    """Tracked paths that share a case-folded path with another. A case-insensitive disk (macOS) checks out only
+    one of each group, so git reports the others as modified: linux has xt_CONNMARK.h beside xt_connmark.h."""
+    groups: dict[str, list[str]] = {}
+    for p in tracked:
+        groups.setdefault(p.casefold(), []).append(p)
+    return {p for g in groups.values() if len(g) > 1 for p in g}
+
+
+def corpus_clones(root: pathlib.Path = CORPORA) -> list[pathlib.Path]:
+    """Every git clone in the corpora, one or two levels down (src/<dir>, kernel/linux)."""
+    return sorted(p.parent for p in [*root.glob("*/.git"), *root.glob("*/*/.git")])
+
+
+def refresh_clone(dest: pathlib.Path) -> tuple[str, str]:
+    """Moves a shallow clone to its branch's current tip (depth 1, sparse patterns kept) and returns the old and new
+    "<hash> <commit date>". A clone fetches once and was never updated, so its names fell behind upstream (owner,
+    2026-12-18). Local edits are refused, never discarded, except the case-collision files git always reports on
+    macOS. The fetch time goes in .git/nullion-fetched, and a DONE stamp (sparse_clone's) is moved to the new commit."""
+    git = lambda *a: subprocess.run(["git", "-C", str(dest), *a], check=True, capture_output=True, text=True).stdout  # noqa: E731
+    changed = set(git("diff", "HEAD", "--name-only", "-z").split("\0")) - {""}
+    stray = changed - case_collisions(git("ls-files", "-z").split("\0"))
+    if stray:
+        raise RuntimeError(f"{dest}: local changes to {sorted(stray)[:5]} ({len(stray)} files); refreshing would "
+                           f"discard them: commit, move or revert them first")
+    branch = git("symbolic-ref", "--short", "HEAD").strip()
+    old = git("log", "-1", "--format=%h %cs").strip()
+    git("fetch", "-q", "--depth", "1", "origin", branch)
+    git("reset", "-q", "--hard", "FETCH_HEAD")
+    head = git("log", "-1", "--format=%H %cI").strip()
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    git_dir = pathlib.Path(git("rev-parse", "--absolute-git-dir").strip())
+    (git_dir / "nullion-fetched").write_text(f"{now} {branch} {head}\n")
+    if (dest / "DONE").exists():
+        (dest / "DONE").write_text(head + "\n")
+        src = dest / "DONE.source.json"
+        meta = json.loads(src.read_text())
+        note, n = re.subn(r"^commit \S+ \S+;", f"commit {head};", meta["note"])
+        if n != 1:
+            raise RuntimeError(f"{src}: note does not start with 'commit <hash> <date>;': {meta['note'][:80]!r}")
+        meta.update(note=note, fetched=now)
+        src.write_text(json.dumps(meta, indent=1) + "\n")
+    return old, git("log", "-1", "--format=%h %cs").strip()
+
+
+def refresh_clones() -> int:
+    """--refresh-clones: every corpus clone to its branch tip. Mined bank lines change only when a category is mined
+    again; this only stops the sources falling behind."""
+    if subprocess.run(["pgrep", "-f", "scripts/bank/pipeline.py"], capture_output=True).returncode == 0:
+        raise SystemExit("a bank pipeline run is going: refreshing now would change its sources mid-run")
+    failed = []
+    for dest in corpus_clones():
+        try:
+            old, new = refresh_clone(dest)
+            print(f"  {dest.relative_to(CORPORA)}: {old} -> {new}" if old != new else f"  {dest.relative_to(CORPORA)}: {new}")
+        except (RuntimeError, subprocess.CalledProcessError) as e:
+            err = e.stderr.strip() if isinstance(e, subprocess.CalledProcessError) else e
+            print(f"  FAILED {dest.relative_to(CORPORA)}: {err}", file=sys.stderr)
+            failed.append(dest.relative_to(CORPORA))
+    if failed:
+        print(f"FAILED clones: {[str(f) for f in failed]}", file=sys.stderr)
+        return 1
+    return 0
+
+
 SOURCES = {"ccs": fetch_ccs, "wikipedia": fetch_wikipedia, "debian": fetch_debian, "homebrew": fetch_homebrew, "stackexchange": fetch_stackexchange,
            "repology": fetch_repology, "wikidata": fetch_wikidata, "kernel-src": fetch_kernel_src,
            "freebsd-daemons": fetch_freebsd_daemons, "macos": fetch_macos, "google-fonts": fetch_google_fonts}
 
 
 def main() -> int:
+    if "--refresh-clones" in sys.argv[1:]:
+        if sys.argv[1:] != ["--refresh-clones"]:
+            raise SystemExit("--refresh-clones takes no sources: it updates every clone")
+        return refresh_clones()
     want = sys.argv[1:] or list(SOURCES)
     bad = [w for w in want if w not in SOURCES]
     if bad:

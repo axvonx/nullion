@@ -4060,3 +4060,81 @@ class AlignHybridsHelpers(unittest.TestCase):
                 "purpose (MkDocs and VitePress stay in).")
         self.assertEqual(self.m.examples(line), ["MkDocs", "VitePress", "Hugo", "Jekyll"])
         self.assertEqual(self.m.examples("- Pure profilers that sample or count without recording a trace."), [])
+
+
+class RefreshClones(unittest.TestCase):
+    """fetch-corpora.py --refresh-clones (2026-12-18): corpus clones were fetched once and never updated, so names
+    added upstream after that could never be mined. A refresh moves each clone to its branch tip, keeps its sparse
+    patterns, moves a DONE stamp with it, and refuses a clone with local edits instead of discarding them."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.FC = load("fetch_corpora_for_tests", "scripts/fetch-corpora.py")
+
+    def git(self, cwd, *a):
+        env = {**os.environ, "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@t", "GIT_COMMITTER_NAME": "t",
+               "GIT_COMMITTER_EMAIL": "t@t", "GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_NOSYSTEM": "1"}
+        return subprocess.run(["git", "-C", str(cwd), *a], check=True, capture_output=True, text=True, env=env).stdout
+
+    def commit(self, up, files):
+        for rel, text in files.items():
+            (up / rel).parent.mkdir(parents=True, exist_ok=True)
+            (up / rel).write_text(text)
+        self.git(up, "add", "-A")
+        self.git(up, "commit", "-q", "-m", "c")
+
+    def setUp(self):
+        self.tmp = pathlib.Path(tempfile.mkdtemp())
+        self.up = self.tmp / "upstream"
+        self.up.mkdir()
+        self.git(self.up, "init", "-q", "-b", "main")
+        self.commit(self.up, {"man/a.2": "old", "other/x": "x"})
+        self.clone = self.tmp / "corpora" / "src" / "thing"
+        self.clone.parent.mkdir(parents=True)
+        self.git(self.tmp, "clone", "-q", "--depth", "1", "--no-checkout", f"file://{self.up}", str(self.clone))
+        self.git(self.clone, "sparse-checkout", "set", "--no-cone", "/man/")
+        self.git(self.clone, "checkout", "-q")
+
+    def tearDown(self):
+        import shutil
+        shutil.rmtree(self.tmp)
+
+    def test_moves_to_tip_and_keeps_sparse_patterns(self):
+        self.commit(self.up, {"man/a.2": "new", "man/b.2": "added upstream", "other/y": "y"})
+        old, new = self.FC.refresh_clone(self.clone)
+        self.assertNotEqual(old, new)
+        self.assertEqual((self.clone / "man" / "b.2").read_text(), "added upstream")
+        self.assertFalse((self.clone / "other").exists(), "the sparse patterns must survive the refresh")
+        self.assertIn(f" main {self.git(self.up, 'rev-parse', 'HEAD').strip()} ",
+                      (self.clone / ".git" / "nullion-fetched").read_text())
+
+    def test_done_stamp_follows_the_new_commit(self):
+        (self.clone / "DONE").write_text("0" * 40 + " 2026-11-27T00:00:00Z\n")
+        (self.clone / "DONE.source.json").write_text(json.dumps(
+            {"url": "u", "fetched": "then", "bytes": 67, "note": "commit abc 2026-11-27T00:00:00Z; sparse ['/man/']"}))
+        self.commit(self.up, {"man/a.2": "new"})
+        self.FC.refresh_clone(self.clone)
+        head = self.git(self.up, "rev-parse", "HEAD").strip()
+        self.assertTrue((self.clone / "DONE").read_text().startswith(head))
+        meta = json.loads((self.clone / "DONE.source.json").read_text())
+        self.assertTrue(meta["note"].startswith(f"commit {head} "), meta["note"])
+        self.assertTrue(meta["note"].endswith("; sparse ['/man/']"))
+        self.assertNotEqual(meta["fetched"], "then")
+
+    def test_local_edit_is_refused_not_discarded(self):
+        (self.clone / "man" / "a.2").write_text("my edit")
+        self.commit(self.up, {"man/a.2": "new"})
+        with self.assertRaisesRegex(RuntimeError, "local changes"):
+            self.FC.refresh_clone(self.clone)
+        self.assertEqual((self.clone / "man" / "a.2").read_text(), "my edit")
+
+    def test_case_collisions_are_not_local_edits(self):
+        # linux tracks xt_CONNMARK.h beside xt_connmark.h; macOS checks out one, git reports the pair as modified
+        got = self.FC.case_collisions(["net/xt_CONNMARK.h", "net/xt_connmark.h", "net/xt_DSCP.h", "README"])
+        self.assertEqual(got, {"net/xt_CONNMARK.h", "net/xt_connmark.h"})
+
+    def test_finds_clones_one_and_two_levels_down(self):
+        (self.tmp / "corpora" / "kernel" / "linux" / ".git").mkdir(parents=True)
+        (self.tmp / "corpora" / "wikipedia").mkdir()
+        got = [p.relative_to(self.tmp / "corpora").as_posix() for p in self.FC.corpus_clones(self.tmp / "corpora")]
+        self.assertEqual(got, ["kernel/linux", "src/thing"])
