@@ -1,0 +1,131 @@
+[
+ {
+  "name": "Uninett",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Connect Business Information Network",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GeoNet",
+  "aliases": [
+   "GeoNet (email host)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Defense Data Network",
+  "aliases": [
+   "DDN"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SWITCH Information Technology Services",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Prodigy",
+  "aliases": [
+   "Prodigy (online service)",
+   "Prodigy Services",
+   "Prodigy Classic"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "GameLine",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Delphi",
+  "aliases": [
+   "Delphi (online service)",
+   "Delphi Internet Services"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CARNET",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IBM VNET",
+  "aliases": [
+   "VNET"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Beltel",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NSFNET",
+  "aliases": [
+   "National Science Foundation Network"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SATNET",
+  "aliases": [
+   "Atlantic Packet Satellite Experiment"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Telecom Gold",
+  "aliases": [
+   "British Telecom Gold",
+   "BT Gold"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "International Packet Switched Service",
+  "aliases": [
+   "IPSS"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ConnNet",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Alex",
+  "aliases": [
+   "Alex (videotex service)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "AOL",
+  "aliases": [
+   "America Online",
+   "America Online Inc"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "FidoNet",
+  "aliases": [
+   "FTN"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Micronet 800",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

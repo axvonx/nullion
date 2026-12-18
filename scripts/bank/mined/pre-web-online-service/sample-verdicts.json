@@ -1,0 +1,102 @@
+{
+ "Uninett": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Norwegian academic research network (Category:National research and education networks); in scope as an institutional wide-area network that predates 1993."
+ },
+ "Connect Business Information Network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Category:Pre–World Wide Web online services; a named pre-web online service. Obscure, so heisenbug fits."
+ },
+ "GeoNet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as 'GeoNet (email host)' in Category:Pre–World Wide Web online services; a named 1980s email/online service. Obscure, so heisenbug fits."
+ },
+ "Defense Data Network": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wide-area network (Category:Wide area networks), operated from the 1980s; DDN is a known networking name, so race fits specialists."
+ },
+ "SWITCH Information Technology Services": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Operator of the named Swiss academic network SWITCH (Category:National research and education networks). Full organisation name is a slight stretch, but the network name is the answer. Heisenbug fits."
+ },
+ "Prodigy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as 'Prodigy (online service)' in Category:Pre–World Wide Web online services; matches the scope's off-by-one example."
+ },
+ "GameLine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Category:Pre–World Wide Web online services; a named 1980s game online service. Race fits specialists."
+ },
+ "Delphi": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed as 'Delphi (online service)' in Category:Pre–World Wide Web online services; a valid consumer service. The scope's examples place Delphi in the leak tier, not npe."
+ },
+ "CARNET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named academic network organisation and network (Category:National research and education networks), founded before 1993. Race fits specialists."
+ },
+ "IBM VNET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named IBM wide-area network (Category:Wide area networks, article 'IBM VNET'). Institutional operation before 1993; obscure, so heisenbug fits."
+ },
+ "Beltel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Belgian videotex service (Category:Videotex). Named pre-web videotex system; obscure, so heisenbug fits."
+ },
+ "NSFNET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "National Science Foundation Network, a research wide-area network (Category:Academic computer network organizations). Matches the scope's leak example; 'Memory leak' is the leak tier."
+ },
+ "SATNET": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named packet satellite research network (Category:History of the Internet), operating in the 1980s. Obscure, so heisenbug fits."
+ },
+ "Telecom Gold": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Category:Pre–World Wide Web online services; BT's pre-web online messaging service. Race fits specialists."
+ },
+ "International Packet Switched Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named public packet-switched network (Category:Wide area networks, X.25). Matches the scope's commercial data network sub-kind; race fits."
+ },
+ "ConnNet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named network listed in Category:History of the Internet, with a Wikipedia article. Obscure, so heisenbug fits."
+ },
+ "Alex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed as 'Alex (videotex service)' in Category:Pre–World Wide Web online services and Category:Videotex. The alias 'Alex' is a plain name binding, not a duplicate. Heisenbug fits."
+ },
+ "AOL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Category:Pre–World Wide Web online services; matches the scope's off-by-one example."
+ },
+ "FidoNet": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named BBS store-and-forward network (Category:Pre–World Wide Web online services, Category:Wide area networks). Matches the scope's npe example."
+ },
+ "Micronet 800": {
+  "member": true,
+  "tier_ok": true,
+  "why": "UK videotex/teletext service listed in Category:Pre–World Wide Web online services and Category:Teletext. Obscure, so heisenbug fits."
+ }
+}

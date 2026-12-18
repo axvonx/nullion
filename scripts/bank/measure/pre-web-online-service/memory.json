@@ -1,0 +1,692 @@
+{
+ "subkinds": [
+  {
+   "name": "consumer online services",
+   "answers": [
+    {
+     "name": "AOL",
+     "aliases": [
+      "America Online",
+      "America Online Inc"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CompuServe",
+     "aliases": [
+      "CIS",
+      "CompuServe Information Service",
+      "Compu-Serve"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Prodigy",
+     "aliases": [
+      "Prodigy Services",
+      "Prodigy Classic"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GEnie",
+     "aliases": [
+      "General Electric Network for Information Exchange",
+      "GEnie online service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Delphi",
+     "aliases": [
+      "Delphi Internet Services",
+      "Delphi online service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "The Source",
+     "aliases": [
+      "Source Telecomputing",
+      "The Source online service"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Q-Link",
+     "aliases": [
+      "QuantumLink",
+      "Quantum Link",
+      "Q Link"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AppleLink",
+     "aliases": [
+      "Apple Link"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MCI Mail",
+     "aliases": [
+      "MCIMail"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dow Jones News/Retrieval",
+     "aliases": [
+      "Dow Jones News Retrieval",
+      "DJNR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LexisNexis",
+     "aliases": [
+      "Lexis",
+      "Lexis-Nexis",
+      "Nexis"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Dialog",
+     "aliases": [
+      "DIALOG",
+      "Dialog Information Services",
+      "Lockheed Dialog"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BIX",
+     "aliases": [
+      "Byte Information Exchange"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CIX",
+     "aliases": [
+      "Compulink Information eXchange",
+      "Compulink"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Telecom Gold",
+     "aliases": [
+      "British Telecom Gold",
+      "BT Gold"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ImagiNation Network",
+     "aliases": [
+      "INN",
+      "The Sierra Network",
+      "Sierra Network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NIFTY-Serve",
+     "aliases": [
+      "Nifty Serve",
+      "NIFTY Serve",
+      "Niftyserve"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PlayNET",
+     "aliases": [
+      "Playnet",
+      "PlayNET Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NewsNet",
+     "aliases": [
+      "NewsNet newsletters"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Pre–World Wide Web online services",
+     "why": "direct category of pre-web online services"
+    }
+   ]
+  },
+  {
+   "name": "videotex and teletext systems",
+   "answers": [
+    {
+     "name": "Minitel",
+     "aliases": [
+      "Teletel",
+      "French Minitel"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Prestel",
+     "aliases": [
+      "British Telecom Prestel",
+      "Viewdata"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Ceefax",
+     "aliases": [
+      "BBC Ceefax"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bildschirmtext",
+     "aliases": [
+      "BTX",
+      "Btx",
+      "German Bildschirmtext"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Telidon",
+     "aliases": [
+      "Telidon Canada"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Viewtron",
+     "aliases": [
+      "Viewtron Videotex",
+      "Knight-Ridder Viewtron"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Antiope",
+     "aliases": [
+      "ANTIOPE",
+      "Acquisition Numerique et Television Image Organisee en Pages d'Ecriture"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Captain",
+     "aliases": [
+      "CAPTAIN system",
+      "Captain videotex",
+      "Character and Pattern Telephone Access Information Network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ORACLE",
+     "aliases": [
+      "Oracle teletext",
+      "ITV Oracle",
+      "Optional Reception of Announcements by Coded Line Electronics"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Micronet 800",
+     "aliases": [
+      "Micronet",
+      "Micronet800"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alex",
+     "aliases": [
+      "Bell Canada Alex",
+      "Alex videotex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Viditel",
+     "aliases": [
+      "Viditel Netherlands"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Telstra Viatel",
+     "aliases": [
+      "Viatel",
+      "Australian Viatel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "4-Tel",
+     "aliases": [
+      "4Tel",
+      "Channel 4 teletext"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gateway",
+     "aliases": [
+      "Times Mirror Gateway",
+      "Gateway videotex"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Videotex",
+     "why": "videotex services and systems"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Teletext",
+     "why": "teletext services such as Ceefax and Oracle"
+    }
+   ]
+  },
+  {
+   "name": "research and academic wide-area networks",
+   "answers": [
+    {
+     "name": "ARPANET",
+     "aliases": [
+      "ARPAnet",
+      "Advanced Research Projects Agency Network",
+      "ARPA Net"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BITNET",
+     "aliases": [
+      "Because It's Time Network",
+      "Because It's There Network",
+      "BITnet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NSFNET",
+     "aliases": [
+      "NSFnet",
+      "NSF Net",
+      "National Science Foundation Network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "JANET",
+     "aliases": [
+      "Joint Academic Network",
+      "Janet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CSNET",
+     "aliases": [
+      "CSnet",
+      "Computer Science Network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "MILNET",
+     "aliases": [
+      "Military Network",
+      "MILnet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EARN",
+     "aliases": [
+      "European Academic and Research Network",
+      "European Academic Research Network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CYCLADES",
+     "aliases": [
+      "Cyclades network",
+      "Cyclades packet network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ALOHAnet",
+     "aliases": [
+      "ALOHA net",
+      "Alohanet",
+      "ALOHA network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NPL network",
+     "aliases": [
+      "NPL Data Communications Network",
+      "Mark I NPL network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NORDUnet",
+     "aliases": [
+      "Nordunet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EUnet",
+     "aliases": [
+      "European UNIX Network",
+      "EUnet network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MFENET",
+     "aliases": [
+      "Magnetic Fusion Energy Network",
+      "MFEnet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HEPnet",
+     "aliases": [
+      "HEPNET",
+      "High Energy Physics Network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SPAN",
+     "aliases": [
+      "Space Physics Analysis Network",
+      "NASA SPAN"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DFN",
+     "aliases": [
+      "Deutsches Forschungsnetz",
+      "German Research Network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SURFnet",
+     "aliases": [
+      "SURFNET",
+      "Surfnet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AARNet",
+     "aliases": [
+      "Australian Academic and Research Network",
+      "AARNET"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CA*net",
+     "aliases": [
+      "CAnet",
+      "CA net",
+      "Canadian Network"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ESnet",
+     "aliases": [
+      "Energy Sciences Network",
+      "ESNET"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CREN",
+     "aliases": [
+      "Corporation for Research and Educational Networking"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Merit Network",
+     "aliases": [
+      "Merit",
+      "MERIT",
+      "Michigan Educational Research Information Triad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Defense Data Network",
+     "aliases": [
+      "DDN",
+      "Defence Data Network"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Academic computer network organizations",
+     "why": "academic and research network bodies"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:National research and education networks",
+     "why": "NRENs including early national networks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:History of the Internet",
+     "why": "early networks like ARPANET, CSNET, NSFNET"
+    }
+   ]
+  },
+  {
+   "name": "amateur and hobbyist store-and-forward networks",
+   "answers": [
+    {
+     "name": "FidoNet",
+     "aliases": [
+      "Fidonet",
+      "Fido Net",
+      "FTN"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Usenet",
+     "aliases": [
+      "USENET",
+      "Usenet news",
+      "Netnews",
+      "UUCPNET"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "WWIVnet",
+     "aliases": [
+      "WWIV Net",
+      "WWIV network"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RelayNet",
+     "aliases": [
+      "Relay Net",
+      "RIME",
+      "RelayNet International",
+      "PCRelay"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "AmigaNet",
+     "aliases": [
+      "Amiganet",
+      "Amiga Net"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:FidoNet",
+     "why": "FidoNet and related network articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Usenet",
+     "why": "Usenet-related network articles"
+    }
+   ]
+  },
+  {
+   "name": "public packet-switched and commercial data networks",
+   "answers": [
+    {
+     "name": "Telenet",
+     "aliases": [
+      "GTE Telenet",
+      "Sprintnet",
+      "SprintNet"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tymnet",
+     "aliases": [
+      "TYMNET",
+      "Tymnet network",
+      "Tymshare network"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Datapac",
+     "aliases": [
+      "DATAPAC",
+      "Datapac Canada"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Transpac",
+     "aliases": [
+      "TRANSPAC",
+      "Transpac France"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Easynet",
+     "aliases": [
+      "EASYnet",
+      "DEC Easynet",
+      "Digital Easynet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PSS",
+     "aliases": [
+      "Packet SwitchStream",
+      "British Telecom PSS",
+      "Packet Switch Stream"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Uninet",
+     "aliases": [
+      "UNINET",
+      "United Telecom Uninet"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Euronet",
+     "aliases": [
+      "EURONET",
+      "Euronet DIANE",
+      "Euronet-Diane"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Datex-P",
+     "aliases": [
+      "DATEX-P",
+      "Datex P",
+      "Deutsche Bundespost Datex-P"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Austpac",
+     "aliases": [
+      "AUSTPAC",
+      "Telecom Australia Austpac"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Infonet",
+     "aliases": [
+      "INFONET",
+      "CSC Infonet",
+      "Computer Sciences Infonet"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Wide area networks",
+     "why": "wide-area and packet networks"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:X.25",
+     "why": "X.25 public data networks such as Telenet, Datapac"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}
