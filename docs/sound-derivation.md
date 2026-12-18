@@ -62,6 +62,8 @@ Every 1/120 s, a 2048-point Hann spectrum around the frame:
    cap, a sound that is itself steady (an air hiss) was subtracted from itself.
 3. **Partials:** the three strongest spectral peaks (parabolic interpolation, ±2 bins of power each), each holding at
    least 4 % of the frame, below 8 kHz, snapped to C major (the game's key), distinct after snapping.
+   Snapped where they will sound: an option that retunes its recording with `rate` gets a copy snapped at f × rate
+   (copies are built per rate). Snapping first and retuning after put the chip bells 30 cents off key.
 4. **Noise share:** what the partials don't hold, scaled by the frame's spectral flatness on a log scale measured on
    these recordings: bird chirp 0.001, bell 0.005, clock tick 0.01, hatch slam 0.05, mapped none to all over
    10⁻³…10^−1.3. Without it a chirp, whose pitch moves faster than the window, smeared into hiss.

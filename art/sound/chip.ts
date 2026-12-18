@@ -51,7 +51,8 @@ export interface ChipFrame {
   noiseHz: number;
 }
 
-export function analyse(x: Float32Array, sr: number): ChipFrame[] {
+/** `rate`: the playback rate the option plays the copy at; pitches snap to C major where they will sound (f × rate). */
+export function analyse(x: Float32Array, sr: number, rate = 1): ChipFrame[] {
   const hop = Math.round(sr / HOP_HZ);
   const win = new Float64Array(N).map((_, i) => 0.5 - 0.5 * Math.cos((2 * Math.PI * i) / (N - 1)));
   const winPow = win.reduce((s, w) => s + w * w, 0);
@@ -117,7 +118,7 @@ export function analyse(x: Float32Array, sr: number): ChipFrame[] {
     for (const pk of peaks) {
       if (tones.length === 3) break;
       if (pk.f > 8000) continue; // above the chip's useful pulse range: left to the noise channel
-      const f = snap(pk.f);
+      const f = snap(pk.f * rate) / rate;
       if (tones.some((t) => t.f === f)) continue;
       // A partial counts only if it stands out: under 4% of the frame's power, it is the noise's.
       if (pk.pw / total < 0.04) break;
@@ -378,14 +379,14 @@ function synthDpcm(x: Float32Array, sr: number, length: number): Float32Array {
 }
 
 /** A chip copy of a recording (mono, the source's rate and length), at the recording's loudness. */
-export function chipify(b: AudioBuffer, style: ChipStyle): { buf: AudioBuffer; envCorr: number } {
+export function chipify(b: AudioBuffer, style: ChipStyle, rate = 1): { buf: AudioBuffer; envCorr: number } {
   const x = new Float32Array(b.length);
   for (let c = 0; c < b.numberOfChannels; c++) {
     const d = b.getChannelData(c);
     for (let i = 0; i < b.length; i++) x[i]! += d[i]! / b.numberOfChannels;
   }
   const sr = b.sampleRate;
-  const frames = style === 'dpcm' ? [] : analyse(x, sr);
+  const frames = style === 'dpcm' ? [] : analyse(x, sr, rate);
   const y = style === 'nes' ? synth(frames, sr, b.length) : style === 'arp' ? synthArp(frames, sr, b.length) : style === 'wave' ? synthWave(x, frames, sr, b.length) : synthDpcm(x, sr, b.length);
   const ly = loudest(y, sr);
   if (!(ly > 0)) throw new Error(`the ${style} copy is silent`);
