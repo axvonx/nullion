@@ -25,12 +25,16 @@ modifying the bank. In order:
    (map-projection was seen in play while retired; noted on #6). **Done 2026-12-17** (`f7156ca6`): the pool is
    approved-only, and map-projection's sighting came from a saved run, which keeps its own prompts.
 3. **`cryptographic-hardness-assumption`:** complexity conjectures (ETH, UGC, P ≠ NP) stay out, and the prompt says
-   so directly. Re-check planted clique against that rule (#6).
-4. **`software-metric`:** reword to "Name a code metric (like cyclomatic complexity)" (#6).
+   so directly. Re-check planted clique against that rule (#6). **Done 2026-12-17** (`d0a405ae`): a ✗ chip
+   "conjectures like P≠NP or ETH" says it; planted clique stays.
+
+4. **`software-metric`:** reword to "Name a code metric (like cyclomatic complexity)" (#6). **Held 2026-12-17:** the
+   bank's process metrics (DORA, MTTR, velocity, lead time) don't fit "code metric"; asked the owner again.
 5. **`operating-system`:** add Eylenburg's OS family tree as a source (CC BY-SA 4.0, credit it in
    `bank/sources/operating-system.json`); its 983 rejected names go through ordinary triage (#8).
 6. **`system-on-chip`:** widen to the historical sense (a whole system on one die), so the Intel 5810 (CHM's first
-   SoC) counts; it's a Bit Flip candidate for the owner (#8).
+   SoC) counts; it's a Bit Flip candidate for the owner (#8). **Done 2026-12-17** (`606bfddc`): Heisenbug, the PSP
+   chip stays the Bit Flip.
 
 7. **Run `npm run bank:near` wherever the pipeline approves a category** (build.py's approve step), so a newly
    approved category gets its known-name refusals (GitHub #10, 2aaaabed). Until then, rerun it by hand after
