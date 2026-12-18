@@ -3,6 +3,9 @@
 The sound language was set on 2026-12-02 (owner). The singularity finale's score is the strongest sound in the game,
 so everything else points toward it. Read this before adding or changing any sound.
 
+Real recordings (sourcing, licences, prep) and the chip copies derived from them (NES, arpeggio, Game Boy, DPCM)
+are in `docs/sound-derivation.md`.
+
 ## Tonal map: the game is in C
 
 - **The game's sound effects are in C major, home note C5, the same on every layer** (owner, 2026-12-06, picked by
