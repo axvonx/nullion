@@ -2452,6 +2452,25 @@ class InboxProvenanceReview(unittest.TestCase):
             self.assertEqual(got[0]["text"], "Kept")
             self.assertEqual(got[1], EV[0])
 
+
+class AliasKeysByCase(unittest.TestCase):
+    # 2026-12-17 drain: Haiku re-cased entry names in its alias keys, so data-structure's names stage failed every retry.
+    def setUp(self):
+        self.AP = load("alias_pass_rekey", "scripts/bank/alias-pass.py")
+
+    def test_a_key_differing_only_in_case_maps_to_the_listed_name(self):
+        names = {"Virtual method table", "discrete interval encoding tree"}
+        got = self.AP.rekey({"virtual method table": ["vtable"], "Discrete interval encoding tree": ["DIET"]}, names)
+        self.assertEqual(got, {"Virtual method table": ["vtable"], "discrete interval encoding tree": ["DIET"]})
+
+    def test_an_unknown_key_still_fails(self):
+        with self.assertRaisesRegex(ValueError, "not entry names"):
+            self.AP.rekey({"Rope": ["cord"]}, {"Virtual method table"})
+
+    def test_a_key_matching_two_names_by_case_fails(self):
+        with self.assertRaisesRegex(ValueError, "not entry names"):
+            self.AP.rekey({"rope": ["x"]}, {"Rope", "ROPE"})
+
 if __name__ == "__main__":
     unittest.main()
 

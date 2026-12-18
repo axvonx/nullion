@@ -67,6 +67,29 @@ def entries(path: pathlib.Path) -> tuple[list[dict], set[str]]:
     return out, {misses.norm(n) for e in b.inbox() for n in e.names}
 
 
+def rekey(aliases: dict, names: set[str]) -> dict:
+    """The model's alias keys mapped onto the entry names as listed. A key that differs only in case from exactly one
+    name is that name (Haiku re-cases them: "virtual method table" for "Virtual method table", and capitalises the
+    bank's lowercase "discrete interval encoding tree", so data-structure failed every retry of the 2026-12-17
+    drain). Raises on a key that matches no name, or more than one by case."""
+    folded: dict[str, list[str]] = {}
+    for n in names:
+        folded.setdefault(n.casefold(), []).append(n)
+    out: dict = {}
+    bad = []
+    for k, v in aliases.items():
+        m = [k] if k in names else folded.get(k.casefold(), []) if isinstance(k, str) else []
+        if len(m) != 1:
+            bad.append(k)
+            continue
+        if m[0] in out:
+            raise ValueError(f"alias keys name {m[0]!r} twice (differing in case)")
+        out[m[0]] = v
+    if bad:
+        raise ValueError(f"alias keys not entry names exactly as listed: {bad[:5]}")
+    return out
+
+
 def ask(cid: str, b: dict, chunk: list[dict], queries: list[str] | None = None) -> dict:
     """Aliases for `chunk`; with `queries`, the same call also writes each listed answer's web-search query (the
     search-names prompt's rules and check), so the pipeline walks the answer list once instead of twice."""
@@ -100,9 +123,7 @@ In "aliases" omit entries with no aliases; "queries" has every QUERY ANSWER."""
     def check(d):
         if not (isinstance(d, dict) and isinstance(d.get("aliases"), dict)):
             raise ValueError('expected {"aliases": {...}}')
-        bad = [k for k in d["aliases"] if k not in names]
-        if bad:
-            raise ValueError(f"alias keys not entry names exactly as listed: {bad[:5]}")
+        d["aliases"] = rekey(d["aliases"], names)
         for k, v in d["aliases"].items():
             if not (isinstance(v, list) and all(isinstance(x, str) and x.strip() for x in v)):
                 raise ValueError(f"{k!r}: aliases must be a list of non-empty strings")
