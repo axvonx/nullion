@@ -1,7 +1,7 @@
 ---
 kind: work
 pinned: 2026-12-07
-reviewed: 2026-12-08
+reviewed: 2026-12-17
 size: session
 wake: when: the other session's bank work (pre-web-online-service, Inbox triage) is committed and no bank run is active
 ---
@@ -19,9 +19,11 @@ modifying the bank. In order:
 1. **Fix #3** (found answers never reach play): the first pipeline item once the bank is free. Start with the
    precision check: a failed sample flags its own lines instead of blocking the whole category's Inbox
    (display-technology, cad-software, media-player, text-editor, ode-solver, game-engine were blocked in 8f00d00e).
-   Pipeline edits go in a worktree.
+   Pipeline edits go in a worktree. **Code done 2026-12-14** (`f64a9609`); what is left is the run itself,
+   `inbox-triage.py --approved` over the approved bank (it is also pin sibling-pass's wake).
 2. **Retire `refactoring`** (status line), and check that retired categories really stop being served
-   (map-projection was seen in play while retired; noted on #6).
+   (map-projection was seen in play while retired; noted on #6). **Done 2026-12-17** (`f7156ca6`): the pool is
+   approved-only, and map-projection's sighting came from a saved run, which keeps its own prompts.
 3. **`cryptographic-hardness-assumption`:** complexity conjectures (ETH, UGC, P ≠ NP) stay out, and the prompt says
    so directly. Re-check planted clique against that rule (#6).
 4. **`software-metric`:** reword to "Name a code metric (like cyclomatic complexity)" (#6).
@@ -32,7 +34,8 @@ modifying the bank. In order:
 
 7. **Run `npm run bank:near` wherever the pipeline approves a category** (build.py's approve step), so a newly
    approved category gets its known-name refusals (GitHub #10, 2aaaabed). Until then, rerun it by hand after
-   approvals; a category without a list just has no refusals.
+   approvals; a category without a list just has no refusals. **Done 2026-12-17** (`8144c9c5`): there is no
+   approve step (approval is a hand edit), so `npm test` fails when an approved category has no `bank/near.json` entry.
 
 8. **`video-game-console-1990s`:** a console counts if it launched in some major market during the 1990s (owner,
    2026-12-08: "(2) yes"), so the Genesis/Mega Drive (Europe 1990) and Game Boy (Europe 1990) count. Write it as a
@@ -43,19 +46,22 @@ modifying the bank. In order:
 
 9. **`xr-headset`: add OQPNVG** (owner, 2026-12-11: "yes"; Palmer Luckey's 2022 NerveGear tribute, a Quest Pro
    with explosive charges, press-only). The card ruling is written (2026-12-11). Through bankedit, at the tier the
-   owner picks (`REVIEW.md`, Smaller decisions: Works on my machine or Bit Flip in place of Sega VR) (#8).
+   owner picks (`REVIEW.md`, Smaller decisions: Works on my machine or Bit Flip in place of Sega VR) (#8). **Done
+   2026-12-17** (`5b088010`): Bit Flip, Sega VR to Heisenbug.
 
 10. **`operating-system`: two alias bugs that merge distinct systems** (owner, 2026-12-14: "(3) yes"; #10). Line
    `Haiku | beos` makes BeOS an alias of Haiku, so "BeeOS" is corrected to Haiku; BeOS gets its own line or joins
    `BeOS R5`, not Haiku. Line `BRLix | Famelix | Famelix GNU/Linux | Serbian GNU/Linux` folds other distros into
    BRLix, so "Debian GNU/Linux" is corrected to BRLix (2 edits from "Serbian GNU/Linux"). Check each alias against
    its source before splitting (whether Famelix and Serbian GNU/Linux are distinct was not checked). Then rerun
-   `npm run bank:near`.
+   `npm run bank:near`. **Done 2026-12-17** (`2eda43c7`): BeOS is an alias of BeOS R5; Famelix is BRLix's other
+   name (Wikidata Q4817963), Serbian GNU/Linux (Q134727472) went to the Inbox.
 
 11. **`process-vm`: a bare language name counts as its VM** (owner, 2026-12-14: "(1) yes"; GitHub #5). The matcher
    (`fix/matcher`, merged) accepts "java" → JVM, "ruby" → YARV, "erlang" → BEAM through the entries' "<language>
    virtual machine" aliases, while the card says "not … languages". Add a Ruling to `scripts/bank/scopes/process-vm.md`
    saying a language's name means its reference VM, and reword the Out line to "languages as such (a spec or a
    grammar)"; then "Python VM" needs `Python VM | Python virtual machine` as aliases of CPython through bankedit.
+   **Done 2026-12-17** (`b16ee98a`).
 
 `proof-system` needs no item: its reword is `REVIEW-prompts.md` item 5, waiting for the owner's tick.
