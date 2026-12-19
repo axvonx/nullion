@@ -1,7 +1,9 @@
 // Render every r11 option to WAV through the game's engine, in headless Chrome (muted), over the DevTools protocol.
-//   [DRAFT=1] node render11.mjs <outdir> [layer]   -> <outdir>/<layer>/<direction>/<prop|newN|critter>-<i>.wav
+//   [DRAFT=1] [SKIP=<harsh.json>] [NO_ANSWERS=1] node render11.mjs <outdir> [layer]
+//     -> <outdir>/<fingerprint>.wav: <layer>/<direction>/<scope>/<hash>[-t<tier>] (the harsh gate's key, r11/lab.ts), and
+//        <layer>/<direction>/answers/<room>-open|miss.wav. SKIP leaves out fingerprints that file already scores.
 import { spawn } from 'node:child_process';
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
 const out = process.argv[2];
@@ -41,8 +43,10 @@ try {
     if (r.result?.exceptionDetails) throw new Error('render: ' + JSON.stringify(r.result.exceptionDetails).slice(0, 800));
     return r.result?.result?.value;
   };
-  const keys = await ev('window.r11.renderAll(' + JSON.stringify(process.argv[3] ?? '') + ' || undefined).then((o) => { window.__renders = o; return Object.keys(o); })');
-  if (!Array.isArray(keys) || !keys.length) throw new Error(`render: nothing rendered (${JSON.stringify(keys)})`);
+  const skip = process.env.SKIP ? Object.keys(JSON.parse(readFileSync(process.env.SKIP, 'utf8'))) : [];
+  const args = [process.argv[3] || null, skip, !process.env.NO_ANSWERS].map((a) => JSON.stringify(a)).join(', ');
+  const keys = await ev(`window.r11.renderAll(${args}).then((o) => { window.__renders = o; return Object.keys(o); })`);
+  if (!Array.isArray(keys) || (!keys.length && !skip.length)) throw new Error(`render: nothing rendered (${JSON.stringify(keys)})`);
   const files = {};
   for (const k of keys) {
     const b64 = await ev(`window.__renders[${JSON.stringify(k)}]`);

@@ -16,6 +16,7 @@ const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chro
   '--autoplay-policy=no-user-gesture-required', 'about:blank',
 ], { stdio: 'ignore' });
 let code = 1;
+let out = "";
 try {
   let ws;
   for (let i = 0; i < 50 && !ws; i++) {
@@ -51,9 +52,10 @@ try {
   const res = await send('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true });
   const v = res.result?.result?.value;
   if (!v) throw new Error(`check11: ${JSON.stringify(res.result?.exceptionDetails ?? res).slice(0, 600)}`);
-  console.log(JSON.stringify({ ...v, pageErrors: errs }, null, 1));
+  out = JSON.stringify({ ...v, pageErrors: errs }, null, 1) + '\n';
   code = v.fatal || v.problems.length || v.checkerBox || errs.length ? 1 : 0;
 } finally {
   chrome.kill('SIGTERM');
 }
-process.exit(code);
+// Exit only once stdout has drained: process.exit cuts a piped report off at the pipe's buffer (64 KB).
+process.stdout.write(out, () => process.exit(code));

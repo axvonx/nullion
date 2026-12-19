@@ -124,6 +124,26 @@ quietest step (0.67).
 - Look, don't only measure: a spectrogram of source beside copy caught the hiss, the flicker and the cut tails that
   the fit number did not.
 
+## 4a. The harsh gate (owner, 2026-12-18)
+
+"Certain sounds are rather jarring and can be overly loud or bothersome, add this as a gate to prevent such noises from
+coming in." Every option, synth or recording, is measured before the page accepts it.
+
+- **Measure:** Zwicker's psychoacoustic annoyance (Zwicker & Fastl, *Psychoacoustics*, §16.3) from MoSQITo:
+  loudness N5 (ISO 532-1), sharpness (DIN 45692) and roughness (Daniel & Weber), on the option rendered through the
+  engine in its direction's room (`art/sound/tools/harsh11.py`). Fluctuation strength is left out (one-shots).
+- **Bar, relative to the direction's median:** harsh above 1.6×; above 1.2× for a prop that sounds every 3 s or less
+  (repetition wears: the owner's example, the interrupt bell, rings every 2 s and sat at 1.2–1.5×); above 1.0× for a
+  clock, which sounds every second. An absolute bar fails: rooms and layers differ by design.
+- **Fingerprints:** scores live in `r11/harsh.json` keyed by a hash of the option's recipe source, label, version and
+  recording bytes. Any edit makes the option unscored, and an unscored option fails the page: nothing comes in
+  unmeasured. `harsh-gate.sh` renders what is unscored, scores it, rebuilds, and repeats until nothing is new.
+- **Toned down, not replaced:** a harsh option stays (tagged HARSH) and is followed by a TONED DOWN copy: the same
+  notes, rhythm and recording, through a kit that lowers gain, raises the attack floor, lowpasses, cuts FM index and
+  caps the ring. Three tiers (−3/−6/−9 dB, 3.5/2.2/1.4 kHz, 6/12/20 ms, FM ×0.6/0.4/0.25, ring 1.2/0.8/0.6 s); the
+  page shows the gentlest that passes. If none passes, the page fails: revise that sound by hand.
+- **Recommendations** may not name a harsh option.
+
 ## 5. Shipping a pick (not done)
 
 - A chip copy ships as its frame table (per frame: up to three notes and levels, noise level and clock), a few hundred
