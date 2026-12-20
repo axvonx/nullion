@@ -2098,6 +2098,12 @@ RARE_IS_MEMBER = """Obscure is not a reason to reject. A real, named member of t
 (a codename, a tool or variant almost nobody has heard of): the game wants those. Say false only for what is not a
 member (out of scope, another kind of thing, a variant of another answer, a description, a fragment) or not real."""
 
+ALIAS_RARE_OK = """Rarity is not a reason to refuse an other name (owner, 2026-12-19, GitHub #14). A part number, codename,
+former name, official long name or expansion almost nobody types is still right when it names exactly this answer: only
+someone who knows the thing types it, and then they mean this answer. Refuse a name because of what it would capture
+(another answer, a broader, narrower or sibling thing, a version or variant, a company or person behind several
+things) or because it is not a real name of this thing, never because it is rare, old or seldom used."""
+
 
 def verdicts_by_name(d, names: list[str]) -> dict[str, dict]:
     """A reviewer's {answer: {member, tier_ok, why}} keyed by `names` exactly. A key may come back with a stray JSON

@@ -345,9 +345,12 @@ def wiki(alias: str) -> str:
 
 
 def guard(cid: str, prompt: str, rows: list[dict], bank: BE.Bank, links: dict, common: set[str],
-          log: pathlib.Path, template: str = GUARD, label: str = "short form") -> dict[str, list[str]]:
+          log: pathlib.Path, template: str = GUARD, label: str = "short form",
+          wiki_of=None) -> dict[str, list[str]]:
     """Sonnet's yes/no per {name, alias} row, keyed "name\talias". alias-pass.py passes its own template and label
-    (an other name, not a short form) and the same evidence."""
+    (an other name, not a short form), `wiki_of` (its evidence comes from the alias-sources cache, not the local
+    index) and rows that may carry "found" (where the name was found: the answer's lead, Wikidata, a redirect)."""
+    wiki_of = wiki_of or wiki
     out: dict[str, list[str]] = {}
     allnames = [e.names for _, e in bank.tiered()]
     for i in range(0, len(rows), GUARD_CHUNK):
@@ -358,7 +361,8 @@ def guard(cid: str, prompt: str, rows: list[dict], bank: BE.Bank, links: dict, c
             share = [ns[0] for ns in allnames if ns[0] != r["name"] and toks & {k for n in ns for k in word_runs(n)}]
             items.append(json.dumps({
                 "id": str(j), label: r["alias"], "answer": " | ".join(bank_entry(bank, r["name"]).names),
-                f"wikipedia for the {label}": wiki(r["alias"]),
+                f"wikipedia for the {label}": wiki_of(r["alias"]),
+                **({f"where the {label} was found": r["found"]} if r.get("found") else {}),
                 "answer's article": links.get(r["name"], "none recorded"),
                 "common English word": any(t in common for t in toks),
                 "answers sharing a word": share[:8] or "none"}, ensure_ascii=False))

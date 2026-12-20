@@ -2,7 +2,8 @@
 """Alias pass: ask Haiku for the other names players type for answers already in a category, then filter the
 proposals mechanically. Entries that name the same thing (DXT5 / BC3) are samename.py's job, not this pass's. Stdlib + the lean Claude CLI (llm.py).
 
-Usage: python3 -I scripts/bank/alias-pass.py <id>... | --drafts | --approved | --all [--dry-run] [--bare-only] [--with-search] [--jobs J]
+Usage: python3 -I scripts/bank/alias-pass.py <id>... | --drafts | --approved | --all [--dry-run] [--bare-only] [--with-search]
+       [--rejudge] [--jobs J]
 
 --bare-only asks only about entries with no aliases yet (the pipeline's aliases stage: the filter already gave the rest
 theirs). --with-search also writes bank/search/<id>.json queries for answers that have none, in the same calls
@@ -24,6 +25,11 @@ with evidence (what the name is on English Wikipedia against the answer's own ar
 then the write, then the matcher on the bank as written (each alias resolves to its answer, and no other answer's own
 words move to it), or the run fails. So a line inbox-triage promotes gets its aliases from the aliases stage it reruns.
 A confirmed line only gets a proposal in the report: scripts never edit confirmed lines.
+Sources (GitHub #14, 2026-12-19): in an approved category the (auto) lines asked about also get candidates from
+alias-sources.py (their own article's lead bold names, Wikidata aliases, incoming redirects), each carrying where it was
+found, which the guard sees; the guard judges identity, never rarity (pipeline.ALIAS_RARE_OK). There the containment
+check is left to the matcher and the common-word check drops only a lowercase word. --rejudge also re-asks the earlier
+containment and common-word drops and guard refusals listed in the category's last report.
 Each call sees only its chunk of entries; collisions with the rest of the category are caught by the checks above.
 
 Reports: design/aliases/<id>.md per category (applied, proposed, dropped with the reason) and
@@ -47,6 +53,10 @@ import importlib.util  # noqa: E402
 _sn = importlib.util.spec_from_file_location("search_names", HERE / "search-names.py")
 SN = importlib.util.module_from_spec(_sn)  # pyright: ignore[reportArgumentType]
 _sn.loader.exec_module(SN)  # pyright: ignore[reportOptionalMemberAccess]  (PROMPT rules, check_query, parse, write, OUT)
+
+_as = importlib.util.spec_from_file_location("alias_sources", HERE / "alias-sources.py")
+AS = importlib.util.module_from_spec(_as)  # pyright: ignore[reportArgumentType]
+_as.loader.exec_module(AS)  # pyright: ignore[reportOptionalMemberAccess]  (candidates from the answer's own article)
 
 OUT = REPO / "design" / "aliases"
 WORDS_FILE = pathlib.Path("/usr/share/dict/words")
@@ -154,16 +164,21 @@ def embedded(alias: str, name: str, owner_of: dict[str, str]) -> str | None:
 
 
 ALIAS_GUARD = """A computing trivia game's prompt is "{prompt}". Each line below proposes an OTHER NAME as an extra
-accepted name for one answer: a player who types it would score that answer. Answer "yes" only if working programmers
-and enthusiasts really use this name, typed for this prompt, for exactly that answer and no other answer or well-known
-thing. Evidence per line: what the name is on English Wikipedia, the answer's own article, whether it is a common
-English word, other answers in the category that share a word with it.
+accepted name for one answer: a player who types it would score that answer. Answer "yes" when it is a real name of
+exactly that answer (another name, a former name, an official long name or expansion, an initialism, a part number or
+codename of that very thing) and, typed for this prompt, means that answer and no other answer or well-known thing.
+Evidence per line: what the name is on English Wikipedia; where it was found (the answer's own article's first
+paragraph, its Wikidata item, a redirect to its article; absent means a model proposed it from memory); the answer's
+own article; whether it is a common English word; other answers in the category that share a word with it.
 - yes: "ReDoS" for Regular expression denial of service (Wikipedia: ReDoS redirects to that answer's article).
-- no: a name you cannot confirm is in real use (an invented initialism), a broader, narrower or sibling thing, a
-  version or variant, a person or company behind several things, or a name a player would mean as something else;
-  when unsure, no.
+- yes: "DC333" for MicroVAX 78032 (its article opens "The MicroVAX 78032 (otherwise known as the DC333)").
+- no: a broader, narrower or sibling thing; a version or variant; a part of it or a thing that goes with it (its
+  tool, file format, library, company, developer); a person or company behind several things; a name a player would
+  mean as something else; a name you cannot confirm is real (an invented initialism, a memory proposal with no
+  evidence that you do not know).
+RARITY_RULE
 Reply with ONLY a JSON object mapping each line's id to [verdict, reason]: verdict "yes" or "no", reason under 15 words.
-{items}"""
+{items}""".replace("RARITY_RULE", pipeline.ALIAS_RARE_OK)
 
 
 def short_forms():
@@ -176,8 +191,9 @@ def short_forms():
 
 def guarded(cid: str, prompt: str, path: pathlib.Path, rows: list[dict], dropped: list[str],
             refused: list[str]) -> list[dict]:
-    """An approved category's (auto)-line proposals ({name, alias}) that the matcher leaves free and the guard says
-    yes to. Drops go to `dropped`, the guard's no to `refused`, each with its reason."""
+    """An approved category's (auto)-line proposals ({name, alias, found}) that the matcher leaves free and the guard
+    says yes to. Drops go to `dropped`, the guard's no to `refused`, each with its reason. What each alias is on
+    Wikipedia comes from the alias-sources cache (fetched here for memory proposals), not the local index."""
     SF = short_forms()
     now = SF.match({cid: [r["alias"] for r in rows]})[cid]
     free = []
@@ -192,15 +208,16 @@ def guarded(cid: str, prompt: str, path: pathlib.Path, rows: list[dict], dropped
     if not free:
         return []
     log = REPO / "scripts" / "bank" / "runs" / cid / "logs" / "aliases.log"
+    cache = AS.ensure(cid, [], [r["alias"] for r in free])
     verdicts = SF.guard(cid, prompt, free, BE.Bank(path), SF.links_of(cid), SF.lowercase_words(), log,
-                        template=ALIAS_GUARD, label="other name")
+                        template=ALIAS_GUARD, label="other name", wiki_of=lambda a: AS.evidence(a, cache))
     yes = []
     for r in free:
         verdict, why = verdicts[f"{r['name']}\t{r['alias']}"]
         if verdict == "yes":
             yes.append(r)
         else:
-            refused.append(f"{r['name']} | {r['alias']}: {why}")
+            refused.append(f"{r['name']} | {r['alias']}: {why}" + (f" [{origin(r)}]" if r.get("found") else ""))
     return yes
 
 
@@ -226,7 +243,68 @@ def plural_of(a: str, keys: set[str]) -> bool:
     return any(a == k + s for k in keys for s in ("s", "es")) or any(k == a + s for k in keys for s in ("s", "es"))
 
 
-def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_search: bool = False) -> dict:
+def origin(r: dict) -> str:
+    """Where a proposal came from, for the report: its sources' kinds ("lead, Wikidata"), or memory."""
+    kinds = []
+    for f in r.get("found") or []:
+        k = f.split(":", 1)[0] if f.startswith(("lead:", "earlier")) else "redirect" if f.startswith("Wikipedia redirect") else f
+        if k not in kinds:
+            kinds.append(k)
+    return ", ".join(kinds) or "memory"
+
+
+# Earlier drops the 2026-12-19 rules no longer make (GitHub #14): re-asked once, through the new checks and guard.
+REJUDGE = re.compile(r"^- (.+?) \| (.+?): (contains another entry's name|a common English word)")
+
+
+def earlier_drops(cid: str) -> dict[str, list[str]]:
+    """{answer: [alias]} from the category's last report: what the containment and common-word checks dropped, and
+    every guard refusal (the guard refused on rarity before ALIAS_RARE_OK)."""
+    f = OUT / f"{cid}.md"
+    if not f.exists():
+        return {}
+    out: dict[str, list[str]] = {}
+    sec = ""
+    for line in f.read_text().splitlines():
+        if line.startswith("## "):
+            sec = line
+            continue
+        m = REJUDGE.match(line)
+        if not m and sec.startswith("## Refused by the Sonnet guard"):
+            m = re.match(r"^- (.+?) \| (.+?): ", line)
+        if m:
+            out.setdefault(m.group(1), []).append(m.group(2))
+    return out
+
+
+def drop_reason(a: str, name: str, own: dict[str, set[str]], owner_of: dict[str, str], inbox_keys: set[str],
+                proposed_by: dict[str, set[str]], dictionary: set[str], approved: bool) -> str | None:
+    """Why a proposed alias is dropped before the matcher and guard, or None to keep it."""
+    k = misses.norm(a)
+    if len(k) < 3:
+        return "shorter than 3 characters"
+    if k in own[name] or plural_of(k, own[name]):
+        return "matching already reaches it"
+    if k in owner_of:
+        return f"already a key of {owner_of[k]!r}"
+    if k in inbox_keys:
+        return "already in the Inbox"
+    if len(proposed_by[k]) > 1:
+        return f"proposed for several entries ({', '.join(sorted(proposed_by[k]))}): ambiguous"
+    word = re.fullmatch(r"[a-z]+", a) if approved else " " not in a and re.fullmatch(r"[A-Za-z]+", a)
+    if word and a.lower() in dictionary:
+        # Approved categories drop only a word written lowercase: TST, IDA and Neptune go on to the guard (GitHub #14,
+        # 157 all-caps acronyms had been dropped). Drafts have no guard, so any spelling of one stays out there.
+        return "a common English word"
+    # Containment ("Basic Combined Programming Language" holds BASIC) dropped 909, about 17 in 20 of them wrongly (#14): an exact
+    # alias matches first, and approved categories check the real risk with the matcher before and after the write.
+    if not approved and (other := embedded(a, name, owner_of)):
+        return f"contains another entry's name ({other!r}): a guess would land on the wrong entry"
+    return None
+
+
+def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_search: bool = False,
+        rejudge: bool = False) -> dict:
     path = misses.bank_file(cid)
     b = pipeline.parse_bank(path)
     approved = b["status"] == "approved"
@@ -249,6 +327,25 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
             SN.write(sfile, path, got_q)  # progress survives a later chunk failing
         for k, v in got["aliases"].items():
             proposals.setdefault(k, []).extend(v)
+    # Sources (GitHub #14): an approved category's (auto) lines also take the other names their own article and
+    # Wikidata item give, each carrying where it was found; the guard sees that. Drafts have no guard: memory only.
+    found: dict[tuple[str, str], list[str]] = {}
+    n_source = 0
+    if approved:
+        auto = [e for e in asked if e["auto"]]
+        src, _ = AS.candidates(cid, auto, AS.ensure(cid, [e["name"] for e in auto]))
+        for name, als in src.items():
+            for a, ev in als.items():
+                proposals.setdefault(name, []).append(a)
+                found[(name, a)] = ev
+                n_source += 1
+        if rejudge:
+            names = {e["name"] for e in auto}
+            for name, als in earlier_drops(cid).items():
+                if name in names:
+                    for a in als:
+                        proposals.setdefault(name, []).append(a)
+                        found.setdefault((name, a), ["earlier proposal (dropped or refused before 2026-12-19)"])
 
     own = {e["name"]: {misses.norm(n) for n in [e["name"], *e["aliases"]]} for e in es}
     owner_of = {k: e["name"] for e in es for k in own[e["name"]]}
@@ -262,24 +359,10 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
         seen = set()
         for a in (x.strip() for x in als):
             k = misses.norm(a)
-            why = None
             if k in seen:
                 continue
             seen.add(k)
-            if len(k) < 3:
-                why = "shorter than 3 characters"
-            elif k in own[name] or plural_of(k, own[name]):
-                why = "matching already reaches it"
-            elif k in owner_of:
-                why = f"already a key of {owner_of[k]!r}"
-            elif k in inbox_keys:
-                why = "already in the Inbox"
-            elif len(proposed_by[k]) > 1:
-                why = f"proposed for several entries ({', '.join(sorted(proposed_by[k]))}): ambiguous"
-            elif " " not in a.strip() and re.fullmatch(r"[A-Za-z]+", a.strip()) and a.strip().lower() in dictionary:
-                why = "a common English word"
-            elif other := embedded(a, name, owner_of):
-                why = f"contains another entry's name ({other!r}): a guess would land on the wrong entry"
+            why = drop_reason(a, name, own, owner_of, inbox_keys, proposed_by, dictionary, approved)
             if why:
                 dropped.append(f"{name} | {a}: {why}")
             else:
@@ -289,8 +372,13 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
     applied, report_only, refused = [], [], []
     yes: set[tuple[str, str]] = set()
     if approved:
-        rows = [{"name": e["name"], "alias": a} for e in es if e["auto"] for a in keep.get(e["name"], [])]
+        rows = [{"name": e["name"], "alias": a, "found": next((v for (n, x), v in found.items()
+                                                                if n == e["name"] and misses.norm(x) == misses.norm(a)), None)}
+                for e in es if e["auto"] for a in keep.get(e["name"], [])]
         yes = {(r["name"], r["alias"]) for r in guarded(cid, b["prompt"], path, rows, dropped, refused)} if rows else set()
+    def origin_of(n: str, a: str) -> str:
+        return origin({"found": next((v for (n2, x), v in found.items() if n2 == n and misses.norm(x) == misses.norm(a)), None)})
+
     pairs: list[tuple[str, str]] = []
     for e in es:
         new = keep.get(e["name"])
@@ -300,7 +388,7 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
             new = [a for a in new if (e["name"], a) in yes] if approved else new
             got = bank.add_aliases(e["name"], new) if new else []
             if got:
-                applied.append(f"{e['name']}: + {', '.join(got)}")
+                applied.append(f"{e['name']}: + {', '.join(f'{a} [{origin_of(e['name'], a)}]' for a in got)}")
                 pairs += [(e["name"], a) for a in got]
         else:
             report_only.append(f"{e['name']}: + {', '.join(new)} (confirmed line)")
@@ -330,7 +418,7 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
                 if still:
                     raise ValueError(f"{cid}: aliases still fail the matcher after dropping the first failures "
                                      f"(they are written: drop them with bankedit.drop_aliases): {still}")
-                applied = [f"{n}: + {', '.join(a for n2, a in pairs if n2 == n)}"
+                applied = [f"{n}: + {', '.join(f'{a} [{origin_of(n, a)}]' for n2, a in pairs if n2 == n)}"
                            for n in dict.fromkeys(n for n, _ in pairs)]
 
     md = [f"# Alias pass: {cid} ({b['prompt']})", "",
@@ -345,7 +433,7 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{cid}.md").write_text("\n".join(md))
     return {"cid": cid, "applied": len(applied), "proposed": len(report_only), "refused": len(refused),
-            "dropped": len(dropped)}
+            "dropped": len(dropped), "from_sources": n_source}
 
 
 def main() -> int:
@@ -367,7 +455,7 @@ def main() -> int:
     dictionary = words()
     results, failed = [], []
     with concurrent.futures.ThreadPoolExecutor(jobs) as ex:
-        futs = {ex.submit(run, c, dry, dictionary, bare, with_search): c for c in ids}
+        futs = {ex.submit(run, c, dry, dictionary, bare, with_search, "--rejudge" in argv): c for c in ids}
         for f in concurrent.futures.as_completed(futs):
             c = futs[f]
             try:
