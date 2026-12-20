@@ -79,6 +79,16 @@ nothing to judge them by: the first Kernel draft of 2026-12-20 was dark grey lin
 full set piece and dimmed only in pass 5. In restricted palettes, flat faces sit at a ramp step's centre and dither
 only marks the step edges; a blanket dither reads as stipple.
 
+Dim per material, not by one factor: scaling every ramp the same walks hue-shifting ramps into their dark ends
+(greens went olive, water hard blue, wood to mud in the 2026-12-20 round). A material whose identity is its colour
+gets its own quieter ramp in the same hue family; judge it behind the props, where it must recede yet still look like
+itself (the same round's iron book tiers kept full gold and competed with the props). Moving parts get a keep-out over
+their whole travel so props never land on them; broad ambient motion (water, dust, wind) stays open.
+
+Build through the shared light and material passes, not by painting final pixels: a version painted pixel by pixel
+(two Kernel versions of that round, to meet a reviewer's pixel-exact fixes) loses its passes, its per-material dim and
+its atmosphere, and reads as a diagram.
+
 Detail comes from rules (noise, scatter, growth, wear, grammars) drawn from the takes, not hand-placed vertices or
 pixels. Detail follows physicality (rule S4): it varies because materials do, not because one piece got more time.
 
