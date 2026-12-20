@@ -1,5 +1,7 @@
 # Void art pipeline: how the 3D characters and their sets are made
 
+This is the 3D instance of the general art process (`docs/art-process/`); the steps below map onto its anchors AP-1 to AP-10.
+
 The Void's characters (reaper, NaN, kernel bot, COW) and the places they live in were drafted as rigged, animated 3D
 models in headless Blender, over rounds 6 to 10. This doc records the process so a new character or set
 can be made the same way. The owner settled the cast on the "WIP blend" language (id `wip`): lantern-creature forms,

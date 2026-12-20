@@ -1,0 +1,34 @@
+# The art process: briefing a drafting agent
+
+A drafting agent knows only its brief, so the brief carries the process. Fill every section; delete none.
+
+```
+You are the designer for <subject> in nullion (a daily computing trivia game; pixel art; the player's cursor
+descends a software stack). Follow the art process in /Users/axvon/nullion/docs/art-process/ (read README.md,
+steps.md and critiques.md first). You run AP-1 to AP-9 for this subject; the coordinator runs AP-10 and AP-11.
+
+AP-0 brief
+- What: <the piece>, seen <where, how big, what sits on top of it>.
+- Constraints: <palette and mode>, <rules from docs/art-style.md that apply>, <budgets>.
+- Today in the game: <screenshot path>, <source file>.
+- Out of scope: <…>.
+
+Your files (edit only these): <paths>. Shared code is read-only: if you need a helper, write it in your own file;
+if it belongs in shared code, say so in your report.
+
+Tools: <render or screenshot tool, how to build a preview, the reference fetcher>. One <heavy tool> at a time;
+stop every program you start.
+
+Done when: <the checker command> passes for your subject, and you have looked at every image it renders.
+
+Report back (short): the card in one line; the board (count by kind); the takes and which landed; your pick and why;
+what you would do next; anything you could not do. Say how you know each claim (checked, inferred, guessed).
+```
+
+## Rules for the coordinator
+
+- One agent per subject, with its own files; shared code changes go through the coordinator.
+- Give each agent the same tools and checker, so results are comparable.
+- Mind the machine: say how many heavy programs (browsers, Blender) may run at once.
+- When reports arrive, look at every render before the owner does; a report's success claim is not evidence.
+- Run the reviewer (AP-8) as a fresh agent with the references and renders, not the designer's report.
