@@ -3972,7 +3972,7 @@ class AliasPassApproved(unittest.TestCase):
 
     def test_an_approved_auto_line_gets_what_the_guard_says_yes_to(self):
         with Sandbox() as sb:
-            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "invented"]},
+            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "invented"], "Alpha-Z": ["yes", "real"]},
                               now={"Echoish Taken": "accepted:Alpha"}, after={"Swift-X": "accepted:Swift"})
             got, text, report = self.alias_pass(sb, sf)
         self.assertIn("- Swift | Swift-X (auto)\n", text)
@@ -3981,7 +3981,8 @@ class AliasPassApproved(unittest.TestCase):
         self.assertIn("- Alpha | alpha-alias\n", text)  # a confirmed line: proposal only
         self.assertEqual((got["applied"], got["refused"], got["proposed"]), (1, 1, 1))
         self.assertIn("Plain | Plain-Q: invented", report)
-        self.assertIn("Alpha: + Alpha-Z (confirmed line)", report)
+        self.assertIn("Alpha: + Alpha-Z [memory] (confirmed line)", report)  # guarded too (review of #14)
+        self.assertIn("Alpha", [r["name"] for r in self.guarded_rows])
         self.assertIn("gives it to another answer today (accepted:Alpha)", report)
 
     def test_a_promoted_line_gets_aliases_from_the_names_stage(self):
@@ -3999,7 +4000,8 @@ class AliasPassApproved(unittest.TestCase):
 
     def test_an_alias_the_matcher_does_not_resolve_after_the_write_is_dropped(self):
         with Sandbox() as sb:
-            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "x"], "Echoish Taken": ["no", "x"]},
+            sf = self.fake_sf({"Swift-X": ["yes", "real"], "Plain-Q": ["no", "x"], "Echoish Taken": ["no", "x"],
+                               "Alpha-Z": ["no", "x"]},
                               after={"Swift-X": "accepted:Plain"})
             got, text, report = self.alias_pass(sb, sf)
         self.assertIn("- Swift (auto)\n", text)
@@ -4008,7 +4010,8 @@ class AliasPassApproved(unittest.TestCase):
 
     def test_a_failure_that_survives_the_drop_fails_the_run(self):
         with Sandbox() as sb:
-            sf = self.fake_sf({"Swift-X": ["yes", "x"], "Plain-Q": ["yes", "x"], "Echoish Taken": ["no", "x"]},
+            sf = self.fake_sf({"Swift-X": ["yes", "x"], "Plain-Q": ["yes", "x"], "Echoish Taken": ["no", "x"],
+                               "Alpha-Z": ["no", "x"]},
                               after={"Swift-X": "accepted:Plain", "Plain-Q": "accepted:Plain"},
                               after2={"Plain-Q": "accepted:Swift"})
             with self.assertRaisesRegex(ValueError, "still fail the matcher"):
@@ -4083,10 +4086,7 @@ class AliasPassApproved(unittest.TestCase):
         self.assertIsNone(AP.drop_reason(*args("TST"), approved=True))
         self.assertEqual(AP.drop_reason(*args("TST"), approved=False), "a common English word")
         self.assertEqual(AP.drop_reason(*args("cat"), approved=True), "a common English word")
-        # review of #14: a confirmed line's proposal skips the matcher and guard, so it keeps containment
-        self.assertIn("rejudge", (ROOT / "scripts/bank/alias-pass.py").read_text())
-        src = (ROOT / "scripts/bank/alias-pass.py").read_text()
-        self.assertIn("approved and auto_of[name]", src)
+
 
     def test_rejudge_re_asks_earlier_drops_and_refusals(self):
         report = ("# Alias pass: x\n\n## Refused by the Sonnet guard\n\n- Plain | Plain Old Name: rarely used\n\n"

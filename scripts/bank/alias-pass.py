@@ -177,6 +177,10 @@ own article; whether it is a common English word; other answers in the category 
   tool, file format, library, company, developer); a person or company behind several things; a name a player would
   mean as something else; a name you cannot confirm is real (an invented initialism, a memory proposal with no
   evidence that you do not know).
+A redirect alone is weak evidence: Wikipedia also redirects parts, subtopics, variants and related terms to an article
+("Layer 2.5" to MPLS, "Central Delannoy number" to Delannoy number), so judge the name itself. Other meanings outside
+this prompt (a disambiguation page, another field's use of the letters) are no reason to refuse: judge what a player
+means typing it for this prompt ("TST" for a data structure is the ternary search tree).
 RARITY_RULE
 Reply with ONLY a JSON object mapping each line's id to [verdict, reason]: verdict "yes" or "no", reason under 15 words.
 {items}""".replace("RARITY_RULE", pipeline.ALIAS_RARE_OK)
@@ -376,7 +380,6 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
                         found.setdefault((name, misses.norm(a)), ["earlier proposal (dropped or refused before 2026-12-19)"])
 
     own = {e["name"]: {misses.norm(n) for n in [e["name"], *e["aliases"]]} for e in es}
-    auto_of = {e["name"]: e["auto"] for e in es}
     owner_of = {k: e["name"] for e in es for k in own[e["name"]]}
     proposed_by: dict[str, set[str]] = {}
     for name, als in proposals.items():
@@ -391,9 +394,8 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
             if k in seen:
                 continue
             seen.add(k)
-            # The matcher and guard check only an approved category's (auto) lines; a confirmed line's proposal keeps
-            # the old checks (review of #14).
-            why = drop_reason(a, name, own, owner_of, inbox_keys, proposed_by, dictionary, approved and auto_of[name])
+            # In an approved category every proposal, a confirmed line's too, goes on to the matcher and guard.
+            why = drop_reason(a, name, own, owner_of, inbox_keys, proposed_by, dictionary, approved)
             if why:
                 dropped.append(f"{name} | {a}: {why}")
             else:
@@ -404,7 +406,7 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
     yes: set[tuple[str, str]] = set()
     if approved:
         rows = [{"name": e["name"], "alias": a, "found": found.get((e["name"], misses.norm(a)))}
-                for e in es if e["auto"] for a in keep.get(e["name"], [])]
+                for e in es for a in keep.get(e["name"], [])]  # confirmed lines too: their survivors are proposals
         yes = {(r["name"], r["alias"]) for r in guarded(cid, b["prompt"], path, rows, dropped, refused)} if rows else set()
     def origin_of(n: str, a: str) -> str:
         return origin({"found": found.get((n, misses.norm(a)))})
@@ -421,7 +423,9 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
                 applied.append(f"{e['name']}: + {', '.join(f'{a} [{origin_of(e['name'], a)}]' for a in got)}")
                 pairs += [(e["name"], a) for a in got]
         else:
-            report_only.append(f"{e['name']}: + {', '.join(new)} (confirmed line)")
+            new = [a for a in new if (e["name"], a) in yes] if approved else new
+            if new:
+                report_only.append(f"{e['name']}: + {', '.join(f'{a} [{origin_of(e['name'], a)}]' for a in new)} (confirmed line)")
     if applied and not dry:
         if approved:  # the other answers' own words, resolved before the write, for verify() to compare
             SF = short_forms()
