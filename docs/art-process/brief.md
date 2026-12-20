@@ -37,3 +37,11 @@ what you would do next; anything you could not do. Say how you know each claim (
   can never pass (three colours in a one-bit palette) costs that agent its done-when.
 - When reports arrive, look at every render before the owner does; a report's success claim is not evidence.
 - Run the reviewer (AP-8) as a fresh agent with the references and renders, not the designer's report.
+- Parallel designers converge on the same subject: in the 2026-12-20 round, three layer agents each drew a container
+  port at night and two drew a theatre. Give every brief the subjects already taken (picked versions and the other
+  agents' working titles), or have agents claim a subject in a shared list before drafting.
+- Give each agent its own scratch folder (`<scratchpad>/<agent>/`): agents sharing one overwrote each other's
+  harnesses, fetch scripts and review files.
+- Readability at a glance is judged at the size seen and smaller: shrink the forms pass and the in-game pass to 300 px
+  and 75 px wide; if the place can't be named there, the composition is wrong, not the texture (the one-bit die,
+  2026-12-20; [one-bit research](../research/one-bit-pixel-art.md)).
