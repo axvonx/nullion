@@ -4159,6 +4159,16 @@ class AliasSources(unittest.TestCase):
         self.assertEqual(als["DC333"][1:], ["Wikidata alias", "Wikipedia redirect to 'MicroVAX 78032'"])
         self.assertEqual(skipped, {})
 
+    def test_saves_merge_with_the_file_on_disk(self):
+        # 2026-12-19: two processes on one category each saved their own copy; the later save dropped the other's
+        # entries, and own_article raised on them.
+        with tempfile.TemporaryDirectory() as td, mock.patch.object(AS, "CACHE", pathlib.Path(td)):
+            AS.save("x", {"articles": {"A": {"title": "A"}}, "names": {}})
+            AS.save("x", {"articles": {"B": {"title": "B"}}, "names": {"n": {"to": None}}})
+            got = AS.load("x")
+        self.assertEqual(sorted(got["articles"]), ["A", "B"])
+        self.assertEqual(list(got["names"]), ["n"])
+
     def test_evidence_reads_the_cache(self):
         c = {"names": {"ReDoS": {"to": "ReDoS", "redirect": False, "disambiguation": False, "rcats": []},
                        "Alice": {"to": "Alice", "redirect": False, "disambiguation": True, "rcats": []},

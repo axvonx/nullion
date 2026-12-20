@@ -27,6 +27,7 @@ Usage: python3 -I scripts/bank/alias-sources.py fetch <id>... | --approved [--re
        python3 -I scripts/bank/alias-sources.py show <id> [<answer>]
 """
 import datetime
+import fcntl
 import html
 import os
 import json
@@ -79,7 +80,8 @@ def norm(s: str) -> str:
 
 def api(url: str, params: dict) -> dict:
     """One paced GET; 429/503 wait (Retry-After when given) and retry, anything else raises."""
-    q = url + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": 2, "maxlag": 5})
+    # No maxlag: it is for bots that write; Wikidata's lag often exceeds 5 s, and every read was refused (2026-12-19).
+    q = url + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": 2})
     for attempt in range(8):
         with _lock:
             wait = _last[0] + PACE - time.monotonic()
@@ -99,9 +101,6 @@ def api(url: str, params: dict) -> dict:
                 time.sleep(pause)
                 continue
             raise
-        if d.get("error", {}).get("code") == "maxlag":
-            time.sleep(5 * (attempt + 1))
-            continue
         if "error" in d:
             raise RuntimeError(f"{url}: {d['error']}")
         return d
@@ -141,7 +140,19 @@ def load(cid: str) -> dict:
 
 
 def save(cid: str, c: dict) -> None:
+    """Merge `c` into the cache file under a lock: two processes on one category (a pipeline stage and a backfill)
+    each add their entries; a plain overwrite had dropped the other's, and own_article then raised on them."""
     CACHE.mkdir(parents=True, exist_ok=True)
+    with open(CACHE / f".{cid}.lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        on_disk = load(cid)
+        for part in ("articles", "names"):
+            on_disk[part].update(c[part])
+        c.update(on_disk)
+        _write(cid, on_disk)
+
+
+def _write(cid: str, c: dict) -> None:
     tmp = CACHE / f".{cid}.json.{os.getpid()}.{threading.get_ident()}.tmp"  # one per writer
     tmp.write_text(json.dumps(c, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     tmp.replace(CACHE / f"{cid}.json")
