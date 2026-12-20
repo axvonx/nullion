@@ -39,6 +39,7 @@ import concurrent.futures
 import json
 import pathlib
 import re
+import subprocess
 import sys
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -247,7 +248,8 @@ def origin(r: dict) -> str:
     """Where a proposal came from, for the report: its sources' kinds ("lead, Wikidata"), or memory."""
     kinds = []
     for f in r.get("found") or []:
-        k = f.split(":", 1)[0] if f.startswith(("lead:", "earlier")) else "redirect" if f.startswith("Wikipedia redirect") else f
+        k = ("lead" if f.startswith("lead:") else "Wikidata" if f == "Wikidata alias" else "redirect"
+             if f.startswith("Wikipedia redirect") else "earlier" if f.startswith("earlier") else f)
         if k not in kinds:
             kinds.append(k)
     return ", ".join(kinds) or "memory"
@@ -257,15 +259,29 @@ def origin(r: dict) -> str:
 REJUDGE = re.compile(r"^- (.+?) \| (.+?): (contains another entry's name|a common English word)")
 
 
-def earlier_drops(cid: str) -> dict[str, list[str]]:
-    """{answer: [alias]} from the category's last report: what the containment and common-word checks dropped, and
+REJUDGE_FROM = "056b4879"  # the last commit before the 2026-12-19 rules: its reports hold the drops to re-ask
+
+
+def report_before(cid: str) -> str | None:
+    """The category's report as of REJUDGE_FROM (git), so a run without --rejudge in between loses nothing (review
+    of #14); None if it had none then."""
+    r = subprocess.run(["git", "show", f"{REJUDGE_FROM}:design/aliases/{cid}.md"], cwd=REPO, capture_output=True,
+                       text=True)
+    if r.returncode != 0:
+        if "does not exist" in r.stderr or "exists on disk, but not in" in r.stderr:
+            return None
+        raise RuntimeError(f"git show {REJUDGE_FROM}:design/aliases/{cid}.md: {r.stderr.strip()}")
+    return r.stdout
+
+
+def earlier_drops(cid: str, text: str | None) -> dict[str, list[str]]:
+    """{answer: [alias]} from a report (`report_before`): what the containment and common-word checks dropped, and
     every guard refusal (the guard refused on rarity before ALIAS_RARE_OK)."""
-    f = OUT / f"{cid}.md"
-    if not f.exists():
+    if text is None:
         return {}
     out: dict[str, list[str]] = {}
     sec = ""
-    for line in f.read_text().splitlines():
+    for line in text.splitlines():
         if line.startswith("## "):
             sec = line
             continue
@@ -303,6 +319,9 @@ def drop_reason(a: str, name: str, own: dict[str, set[str]], owner_of: dict[str,
     return None
 
 
+REPORT_BEFORE = report_before  # tests point it at a fixture
+
+
 def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_search: bool = False,
         rejudge: bool = False) -> dict:
     path = misses.bank_file(cid)
@@ -329,25 +348,30 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
             proposals.setdefault(k, []).extend(v)
     # Sources (GitHub #14): an approved category's (auto) lines also take the other names their own article and
     # Wikidata item give, each carrying where it was found; the guard sees that. Drafts have no guard: memory only.
-    found: dict[tuple[str, str], list[str]] = {}
+    found: dict[tuple[str, str], list[str]] = {}  # (answer, normalized alias) -> where it was found
     n_source = 0
+    no_source: dict[str, int] = {}  # why answers had no own article, counted, for the report
     if approved:
         auto = [e for e in asked if e["auto"]]
-        src, _ = AS.candidates(cid, auto, AS.ensure(cid, [e["name"] for e in auto]))
+        src, skipped = AS.candidates(cid, auto, AS.ensure(cid, [e["name"] for e in auto]))
+        for why in skipped.values():
+            k = re.sub(r" \(.*|'.*", "", why).strip()
+            no_source[k] = no_source.get(k, 0) + 1
         for name, als in src.items():
             for a, ev in als.items():
                 proposals.setdefault(name, []).append(a)
-                found[(name, a)] = ev
+                found[(name, misses.norm(a))] = ev
                 n_source += 1
         if rejudge:
             names = {e["name"] for e in auto}
-            for name, als in earlier_drops(cid).items():
+            for name, als in earlier_drops(cid, REPORT_BEFORE(cid)).items():
                 if name in names:
                     for a in als:
                         proposals.setdefault(name, []).append(a)
-                        found.setdefault((name, a), ["earlier proposal (dropped or refused before 2026-12-19)"])
+                        found.setdefault((name, misses.norm(a)), ["earlier proposal (dropped or refused before 2026-12-19)"])
 
     own = {e["name"]: {misses.norm(n) for n in [e["name"], *e["aliases"]]} for e in es}
+    auto_of = {e["name"]: e["auto"] for e in es}
     owner_of = {k: e["name"] for e in es for k in own[e["name"]]}
     proposed_by: dict[str, set[str]] = {}
     for name, als in proposals.items():
@@ -362,7 +386,9 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
             if k in seen:
                 continue
             seen.add(k)
-            why = drop_reason(a, name, own, owner_of, inbox_keys, proposed_by, dictionary, approved)
+            # The matcher and guard check only an approved category's (auto) lines; a confirmed line's proposal keeps
+            # the old checks (review of #14).
+            why = drop_reason(a, name, own, owner_of, inbox_keys, proposed_by, dictionary, approved and auto_of[name])
             if why:
                 dropped.append(f"{name} | {a}: {why}")
             else:
@@ -372,12 +398,11 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
     applied, report_only, refused = [], [], []
     yes: set[tuple[str, str]] = set()
     if approved:
-        rows = [{"name": e["name"], "alias": a, "found": next((v for (n, x), v in found.items()
-                                                                if n == e["name"] and misses.norm(x) == misses.norm(a)), None)}
+        rows = [{"name": e["name"], "alias": a, "found": found.get((e["name"], misses.norm(a)))}
                 for e in es if e["auto"] for a in keep.get(e["name"], [])]
         yes = {(r["name"], r["alias"]) for r in guarded(cid, b["prompt"], path, rows, dropped, refused)} if rows else set()
     def origin_of(n: str, a: str) -> str:
-        return origin({"found": next((v for (n2, x), v in found.items() if n2 == n and misses.norm(x) == misses.norm(a)), None)})
+        return origin({"found": found.get((n, misses.norm(a)))})
 
     pairs: list[tuple[str, str]] = []
     for e in es:
@@ -426,6 +451,9 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
           + ("; in an approved category, the matcher and a Sonnet guard" if approved else "") + ").", ""]
     md += ["## Applied to (auto) lines" + (" (dry run: not written)" if dry else ""), "", *([f"- {x}" for x in applied] or ["- none"]), ""]
     if approved:
+        md += ["## Sources", "", f"- {n_source} candidates from answers' own articles and Wikidata items",
+               *[f"- no own article, {why}: {n}" for why, n in sorted(no_source.items(), key=lambda x: -x[1])], ""]
+    if approved:
         md += ["## Refused by the Sonnet guard", "", *([f"- {x}" for x in refused] or ["- none"]), ""]
     md += ["## Proposed (confirmed lines: add by hand if right)", "",
            *([f"- {x}" for x in report_only] or ["- none"]), ""]
@@ -433,7 +461,7 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{cid}.md").write_text("\n".join(md))
     return {"cid": cid, "applied": len(applied), "proposed": len(report_only), "refused": len(refused),
-            "dropped": len(dropped), "from_sources": n_source}
+            "dropped": len(dropped), "source_candidates": n_source}
 
 
 def main() -> int:

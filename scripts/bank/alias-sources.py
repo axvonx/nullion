@@ -28,6 +28,7 @@ Usage: python3 -I scripts/bank/alias-sources.py fetch <id>... | --approved [--re
 """
 import datetime
 import html
+import os
 import json
 import pathlib
 import re
@@ -47,7 +48,7 @@ import bankedit as BE  # noqa: E402  # pyright: ignore[reportMissingImports]
 CACHE = REPO / "design" / "aliases" / "sources"
 WP = "https://en.wikipedia.org/w/api.php"
 WD = "https://www.wikidata.org/w/api.php"
-UA = {"User-Agent": "nullion-alias-sources/1.0 (offline batch; paced)"}
+UA = {"User-Agent": "alias-sources-batch/1.0 (paced research client)"}  # no project name to outside services
 PACE = 1.0  # seconds between API calls, across threads
 TITLES_PER_CALL = 20  # extracts allow 20 pages a call
 NAMES_PER_CALL = 50
@@ -85,6 +86,9 @@ def api(url: str, params: dict) -> dict:
             if wait > 0:
                 time.sleep(wait)
             _last[0] = time.monotonic()
+            CALLS[0] += 1
+            if CALLS[0] % 25 == 0:
+                print(f"alias-sources: {CALLS[0]} API calls", file=sys.stderr, flush=True)
         try:
             with urllib.request.urlopen(urllib.request.Request(q, headers=UA), timeout=90) as r:
                 d = json.load(r)
@@ -95,9 +99,6 @@ def api(url: str, params: dict) -> dict:
                 time.sleep(pause)
                 continue
             raise
-        CALLS[0] += 1
-        if CALLS[0] % 25 == 0:
-            print(f"alias-sources: {CALLS[0]} API calls", file=sys.stderr, flush=True)
         if d.get("error", {}).get("code") == "maxlag":
             time.sleep(5 * (attempt + 1))
             continue
@@ -141,7 +142,7 @@ def load(cid: str) -> dict:
 
 def save(cid: str, c: dict) -> None:
     CACHE.mkdir(parents=True, exist_ok=True)
-    tmp = CACHE / f".{cid}.json.tmp"
+    tmp = CACHE / f".{cid}.json.{os.getpid()}.{threading.get_ident()}.tmp"  # one per writer
     tmp.write_text(json.dumps(c, ensure_ascii=False, indent=1, sort_keys=True) + "\n")
     tmp.replace(CACHE / f"{cid}.json")
 
@@ -225,7 +226,11 @@ def fetch_names(names: list[str]) -> dict[str, dict]:
     """What each name is on English Wikipedia: {name: {to: title|None, redirect: bool, disambiguation: bool,
     rcats: [...]}}. The guard's evidence, as short-forms.wiki gives it from the local index."""
     out: dict[str, dict] = {}
-    names = [n for n in names if n.strip() and not re.search(r"[#<>\[\]{}|]", n)]
+    # A title can't hold these (C#, F#: "#" starts a section): no article by that name, said so in the cache.
+    for n in names:
+        if not n.strip() or re.search(r"[#<>\[\]{}|]", n):
+            out[n] = {"to": None, "redirect": False, "disambiguation": False, "invalid_title": True, "fetched": today()}
+    names = [n for n in names if n not in out]
     for i in range(0, len(names), NAMES_PER_CALL):
         batch = names[i:i + NAMES_PER_CALL]
         got = query_all({"action": "query", "titles": "|".join(batch), "redirects": 1, "prop": "pageprops",
@@ -260,8 +265,12 @@ def link_title(url: str) -> str | None:
 
 
 def links_of(cid: str) -> dict[str, str]:
+    """bank/links/<id>.json's answers. Every approved category has one (the links stage), so a missing file is an
+    error, not "no sources"."""
     f = REPO / "bank" / "links" / f"{cid}.json"
-    return json.loads(f.read_text()).get("answers", {}) if f.exists() else {}
+    if not f.exists():
+        raise FileNotFoundError(f"{f}: no links file (run the pipeline's links stage)")
+    return json.loads(f.read_text()).get("answers", {})
 
 
 def ensure(cid: str, answers: list[str], extra_names: list[str] = (), refresh: bool = False) -> dict:  # pyright: ignore
@@ -302,13 +311,25 @@ def own_article(name: str, aliases: list[str], url: str, c: dict) -> tuple[dict 
     if tk in keys or norm(a["title"]) in keys:
         return a, "title"
     in_lead = {norm(b) for b in bold_names(a.get("lead", ""))}
-    if any(k and tk and k != tk and tk in k for k in keys) and not keys & in_lead:
+    names = [name, *aliases]
+    # Whole words, not substrings: "Go" linked to "Google" is not Google's other name (review of #14).
+    if any(holds_words(n, title) and norm(n) != tk for n in names) and not keys & in_lead:
         return None, f"a narrower thing than {a['title']!r}"
-    if any(k and tk and k in tk for k in keys):
+    if any(holds_words(title, n) for n in names):
         return a, "title holds the name"
     if keys & in_lead:
         return a, "named in bold in the lead"
     return None, f"{a['title']!r} is another subject (name not in its title or lead)"
+
+
+WORD = re.compile(r"[^\W_]+")
+
+
+def holds_words(outer: str, inner: str) -> bool:
+    """`inner`'s words, normalized, are a run of `outer`'s words ("Sunway SW26010" holds "SW26010")."""
+    o = [w for w in (norm(x) for x in WORD.findall(outer)) if w]
+    i = [w for w in (norm(x) for x in WORD.findall(inner)) if w]
+    return bool(i) and any(o[j:j + len(i)] == i for j in range(len(o) - len(i) + 1))
 
 
 def sentence_with(lead_html: str, alias: str) -> str:

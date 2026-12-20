@@ -3956,21 +3956,18 @@ class AliasPassApproved(unittest.TestCase):
 
     SOURCES: dict = {}  # {answer: {alias: [evidence]}}: what the stubbed alias-sources finds
 
-    def alias_pass(self, sb, sf, bare=False, rejudge=False, report=None):
+    def alias_pass(self, sb, sf, bare=False, rejudge=False, report=None, dictionary=frozenset()):
         AP = load("alias_pass_approved", "scripts/bank/alias-pass.py")
         stub = mock.Mock()  # alias-sources.py without the network
         stub.ensure = lambda cid, answers, extra=(): {"names": {}}
         stub.candidates = lambda cid, entries, c: ({n: a for n, a in self.SOURCES.items()
                                                     if n in {e["name"] for e in entries}}, {})
         stub.evidence = lambda a, c: "no article"
-        if report is not None:
-            (sb.root / "aliases").mkdir(parents=True, exist_ok=True)
-            (sb.root / "aliases" / f"{sb.cid}.md").write_text(report)
         with mock.patch.object(AP, "ask", lambda cid, b, chunk, q=None: {"aliases": {
                 e["name"]: self.PROPOSED[e["name"]] for e in chunk if e["name"] in self.PROPOSED}}), \
                 mock.patch.object(AP, "short_forms", lambda: sf), mock.patch.object(AP, "OUT", sb.root / "aliases"), \
-                mock.patch.object(AP, "AS", stub):
-            got = AP.run(sb.cid, False, set(), bare, rejudge=rejudge)
+                mock.patch.object(AP, "AS", stub), mock.patch.object(AP, "REPORT_BEFORE", lambda cid: report):
+            got = AP.run(sb.cid, False, set(dictionary), bare, rejudge=rejudge)
         return got, sb.bank.read_text(), (sb.root / "aliases" / f"{sb.cid}.md").read_text()
 
     def test_an_approved_auto_line_gets_what_the_guard_says_yes_to(self):
@@ -4063,23 +4060,16 @@ class AliasPassApproved(unittest.TestCase):
             got, text, report = self.alias_pass(sb, sf)
         self.assertIn("- Swift | DC333 (auto)", text)
         self.assertEqual(self.guarded_rows[0]["found"][1], "Wikidata alias")
-        self.assertIn("Swift: + DC333 [lead, Wikidata alias]", report)
-        self.assertEqual(got["from_sources"], 1)
+        self.assertIn("Swift: + DC333 [lead, Wikidata]", report)
+        self.assertEqual(got["source_candidates"], 1)
 
     def test_an_acronym_that_is_a_dictionary_word_reaches_the_guard(self):
         # GitHub #14: 157 all-caps acronyms (TST, IDA, ARC) were dropped as "a common English word".
         with Sandbox() as sb:
             self.PROPOSED, self.SOURCES = {"Swift": ["TST"]}, {}
-            AP = load("alias_pass_dict", "scripts/bank/alias-pass.py")
-            got, text, _ = (None, None, None)
-            words = {"tst"}
             sf = self.fake_sf({"TST": ["yes", "its initialism"]}, after={"TST": "accepted:Swift"})
-            with mock.patch.object(AP, "ask", lambda cid, b, chunk, q=None: {"aliases": {"Swift": ["TST"]}}), \
-                    mock.patch.object(AP, "short_forms", lambda: sf), mock.patch.object(AP, "OUT", sb.root / "aliases"), \
-                    mock.patch.object(AP, "AS", mock.Mock(ensure=lambda *a: {"names": {}},
-                                                          candidates=lambda *a: ({}, {}), evidence=lambda *a: "")):
-                AP.run(sb.cid, False, words)
-            self.assertIn("- Swift | TST (auto)", sb.bank.read_text())
+            _, text, _ = self.alias_pass(sb, sf, dictionary={"tst"})
+        self.assertIn("- Swift | TST (auto)", text)
 
     def test_drop_reasons_by_status(self):
         AP = load("alias_pass_drop", "scripts/bank/alias-pass.py")
@@ -4093,6 +4083,10 @@ class AliasPassApproved(unittest.TestCase):
         self.assertIsNone(AP.drop_reason(*args("TST"), approved=True))
         self.assertEqual(AP.drop_reason(*args("TST"), approved=False), "a common English word")
         self.assertEqual(AP.drop_reason(*args("cat"), approved=True), "a common English word")
+        # review of #14: a confirmed line's proposal skips the matcher and guard, so it keeps containment
+        self.assertIn("rejudge", (ROOT / "scripts/bank/alias-pass.py").read_text())
+        src = (ROOT / "scripts/bank/alias-pass.py").read_text()
+        self.assertIn("approved and auto_of[name]", src)
 
     def test_rejudge_re_asks_earlier_drops_and_refusals(self):
         report = ("# Alias pass: x\n\n## Refused by the Sonnet guard\n\n- Plain | Plain Old Name: rarely used\n\n"
@@ -4105,7 +4099,7 @@ class AliasPassApproved(unittest.TestCase):
             _, text, report_out = self.alias_pass(sb, sf, rejudge=True, report=report)
         self.assertIn("- Plain | Plain Old Name (auto)", text)
         self.assertEqual(sorted(r["alias"] for r in self.guarded_rows), ["Plain Old Name", "Swift BASIC Thing"])
-        self.assertIn("[earlier proposal (dropped or refused before 2026-12-19)]", report_out)
+        self.assertIn("- Plain: + Plain Old Name [earlier]", report_out)
 
 
 AS = load("alias_sources", "scripts/bank/alias-sources.py")
@@ -4132,13 +4126,23 @@ class AliasSources(unittest.TestCase):
         self.assertEqual(self.own("SW26010", "Sunway SW26010", self.art("Sunway SW26010"))[1], "title holds the name")
         # links that point at a parent article (~10% of bank/links): their names belong to something else
         self.assertIsNone(self.own("LR35902", "Game Boy#Hardware", self.art("Game Boy"))[0])
-        self.assertIn("narrower", self.own("PureDarwin", "Darwin (operating system)",
-                                           self.art("Darwin (operating system)"))[1])
+        self.assertIsNone(self.own("PureDarwin", "Darwin (operating system)", self.art("Darwin (operating system)"))[0])
+        self.assertIn("narrower", self.own("watchOS 1", "WatchOS", self.art("WatchOS"))[1])
         self.assertIn("another subject", self.own("Qdrant", "Vector database", self.art("Vector database"))[1])
         self.assertEqual(self.own("ACE", "Access Database Engine",
                                   self.art("Access Database Engine", lead="the <b>ACE</b> engine"))[1],
                          "named in bold in the lead")
         self.assertIsNone(self.own("Mica", "Mica", self.art("Mica", disambiguation=True))[0])
+        # review of #14: whole words, not substrings ("dart" is in "dartmouthbasic")
+        self.assertIsNone(self.own("Dart", "Dartmouth BASIC", self.art("Dartmouth BASIC"))[0])
+        self.assertIsNone(self.own("Go", "Google", self.art("Google"))[0])
+
+    def test_a_name_no_title_can_hold_is_cached_as_no_article(self):
+        # review of #14: "C#" was skipped by fetch_names and never cached, so evidence() crashed the category
+        with mock.patch.object(AS, "query_all", lambda p: [{"_normalized": [], "_redirects": []}]), \
+                mock.patch.object(AS, "page_rcats", lambda titles: {}):
+            got = AS.fetch_names(["C#", "F#"])
+        self.assertEqual(AS.evidence("C#", {"names": got}), "no article")
 
     def test_candidates_and_their_filters(self):
         art = self.art("MicroVAX 78032", lead=self.LEAD, wikidata=["DC333", "MicroVAX 78032 Inc."],
