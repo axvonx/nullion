@@ -23,3 +23,7 @@ bank/drafts/
 
 # Review surface: which sheet items the owner has looked at (progress, not decisions)
 .review-seen/
+
+# alias-sources cache locks (scripts/bank/alias-sources.py)
+design/aliases/sources/.*.lock
+design/aliases/sources/.*.tmp

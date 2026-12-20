@@ -323,7 +323,8 @@ REPORT_BEFORE = report_before  # tests point it at a fixture
 
 
 def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_search: bool = False,
-        rejudge: bool = False) -> dict:
+        rejudge: bool = False, only: set[str] | None = None) -> dict:
+    """One category. `only` asks about just these answers (an evaluation sample); every check still sees them all."""
     path = misses.bank_file(cid)
     b = pipeline.parse_bank(path)
     approved = b["status"] == "approved"
@@ -332,6 +333,10 @@ def run(cid: str, dry: bool, dictionary: set[str], bare: bool = False, with_sear
         return {"cid": cid, "skipped": "no tiered answers"}
     proposals: dict[str, list[str]] = {}
     asked = [e for e in es if not e["aliases"]] if bare else es
+    if only is not None:
+        if missing := only - {e["name"] for e in es}:
+            raise ValueError(f"{cid}: not tiered answers: {sorted(missing)[:5]}")
+        asked = [e for e in asked if e["name"] in only]
     sfile = SN.OUT / f"{cid}.json"
     scat = SN.parse(path)
     have_q = json.loads(sfile.read_text()) if sfile.exists() else {}

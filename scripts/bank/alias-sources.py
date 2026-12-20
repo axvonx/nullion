@@ -285,8 +285,8 @@ def links_of(cid: str) -> dict[str, str]:
 
 
 def ensure(cid: str, answers: list[str], extra_names: list[str] = (), refresh: bool = False) -> dict:  # pyright: ignore
-    """Fill the cache for these answers' linked articles, the answer names themselves and `extra_names` (guard
-    evidence); returns the cache."""
+    """Fill the cache for these answers' linked articles and for `extra_names` (what each is on Wikipedia: the
+    guard's evidence); returns the cache."""
     c = load(cid)
     links = links_of(cid)
     titles = sorted({t for a in answers if (t := link_title(links.get(a, ""))) and "#" not in t})
@@ -294,7 +294,7 @@ def ensure(cid: str, answers: list[str], extra_names: list[str] = (), refresh: b
     for i in range(0, len(need_t), SAVE_EVERY):  # progress survives a later failure
         c["articles"].update(fetch_articles(need_t[i:i + SAVE_EVERY]))
         save(cid, c)
-    names = sorted({*answers, *extra_names})
+    names = sorted(set(extra_names))  # the guard's evidence; answers' own names are not read (the gate uses the article)
     need_n = [n for n in names if refresh or n not in c["names"]]
     for i in range(0, len(need_n), SAVE_EVERY * 2):
         c["names"].update(fetch_names(need_n[i:i + SAVE_EVERY * 2]))
