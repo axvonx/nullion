@@ -125,6 +125,9 @@ full text folded away (a 15-take table is a wall of prose) (a failing check is a
 page, numbered, each answerable by itself. Superseded iterations are removed from the page and archived. For feel
 (motion, timing), record from the real game with the addition overlaid.
 
+No annotation overlays (boxes or pins on the render marking where each take landed) unless the owner asks for them:
+the landed list already says it, and the owner found the overlay unnecessary (2026-12-20).
+
 ## AP-11 Record
 
 The owner's picks and answers, which takes landed, and any lesson go into the medium's doc (the instances in the
