@@ -49,7 +49,10 @@ Each medium has a document that maps the loop onto its tools and keeps its own l
   recordings, chip copies, the harsh gate); the round 11 SFX lab showed directions, master references and per-prop
   options on one page.
 - 2D world art (set pieces, props, critters): the style rules in [`docs/art-style.md`](../art-style.md) are the
-  constraints for AP-0; the set-piece spike in `.lavish/fidelity/` (local) prototypes AP-6 as a ramp-shaded renderer.
+  constraints for AP-0; the set-piece spike in `.lavish/fidelity/` (local, gitignored) prototypes AP-6 as a ramp-shaded
+  renderer with one scene file per layer, a build that inlines each board, and `tools/check.mjs`, which fails on missing
+  steps (board, takes, landed, thumbnails, passes, palette, motion, cost). Its first round (2026-12-20) drafted
+  Application, Libraries, Kernel, Firmware and Ring −3 with five parallel agents.
   The pinned re-draft of the 2D world (`pins/world-redraft-void-process.md`) is this loop applied to v4.
 
 ## Running it with agents

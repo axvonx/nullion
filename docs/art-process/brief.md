@@ -30,5 +30,10 @@ what you would do next; anything you could not do. Say how you know each claim (
 - One agent per subject, with its own files; shared code changes go through the coordinator.
 - Give each agent the same tools and checker, so results are comparable.
 - Mind the machine: say how many heavy programs (browsers, Blender) may run at once.
+- Parallel fetchers share one address: Wikimedia Commons throttles five agents at once (HTTP 429, "search too busy").
+  Point agents at museum open-access APIs (Art Institute of Chicago, Library of Congress) and CC0 libraries as well,
+  and make the fetch tool fail loudly when it gets nothing.
+- Test the shared checker against every palette and medium in the round before launching: a rule that one subject
+  can never pass (three colours in a one-bit palette) costs that agent its done-when.
 - When reports arrive, look at every render before the owner does; a report's success claim is not evidence.
 - Run the reviewer (AP-8) as a fresh agent with the references and renders, not the designer's report.

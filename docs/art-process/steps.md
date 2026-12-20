@@ -74,6 +74,11 @@ Build the pick in passes, each kept and shown:
 5. **In context:** as the player sees it: palette snap and post-processing on, dimmed for rule S2, the layer's real
    props and critters on top, at game scale. Show the unfiltered look beside the in-game one (C16).
 
+The in-context pass is the only one that dims or filters for play. Pre-dimming the earlier passes "for S2" leaves
+nothing to judge them by: the first Kernel draft of 2026-12-20 was dark grey line on black until it was relit as a
+full set piece and dimmed only in pass 5. In restricted palettes, flat faces sit at a ramp step's centre and dither
+only marks the step edges; a blanket dither reads as stipple.
+
 Detail comes from rules (noise, scatter, growth, wear, grammars) drawn from the takes, not hand-placed vertices or
 pixels. Detail follows physicality (rule S4): it varies because materials do, not because one piece got more time.
 
@@ -105,7 +110,8 @@ round or named as the next step. A take that reaches no draft is either dropped 
 
 The owner page (usually Lavish) shows, per subject: the game today, the reference strip with credits, the takes with
 their landed column, the thumbnails with the pick, the build passes, and the in-context version, ideally moving.
-Pictures first, few words; no metrics or check summaries (a failing check is a plain sentence). Questions go in the
+Pictures first, few words; no metrics or check summaries; takes as a short list with a yes/partly/no mark, the
+full text folded away (a 15-take table is a wall of prose) (a failing check is a plain sentence). Questions go in the
 page, numbered, each answerable by itself. Superseded iterations are removed from the page and archived. For feel
 (motion, timing), record from the real game with the addition overlaid.
 
