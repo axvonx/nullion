@@ -8,6 +8,8 @@ player-facing release notes, when they exist, live in `writing/`.
 
 ## Unreleased
 
+- The Kernel no longer crashes when its semaphore prop is drawn at a negative clock (`?depth=18&seed=7` failed with "v4 colour must be #rrggbb"); a test now draws every prop animation at negative and large times. (patch)
+
 ## 0.26.2-alpha — 2026-12-19
 
 - Sounds no longer click now and then at their very start: one-shot voices begin silent instead of at full level for a sample. (patch)

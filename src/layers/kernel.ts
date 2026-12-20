@@ -144,7 +144,7 @@ const PROPS: EntityDef[] = [
     },
     {
       anim: (p, _w, _h, _v, t) => {
-        const s = Math.floor(t * 0.7) % 3;
+        const s = ((Math.floor(t * 0.7) % 3) + 3) % 3; // t can be negative: keep the index in 0..2
         p.r(2, 1 + s * 4, 4, 3, [C.R, C.Y, C.G][s]!);
       },
       noFlip: true,
