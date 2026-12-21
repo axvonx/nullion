@@ -83,7 +83,7 @@
 | barcode-symbology | Name a barcode type | everyday-computing | draft | 63 | 62 | 1 |
 | browser-extension | Name a browser extension | everyday-computing | draft | 96 | 95 | 4 |
 | character-encoding | Name a character encoding | everyday-computing | approved | 578 | 577 | 103 |
-| chatbot | Name a chatbot or AI assistant | everyday-computing | approved | 145 | 143 | 9 |
+| chatbot | Name a chatbot or AI assistant | everyday-computing | approved | 147 | 145 | 9 |
 | cheat-code | Name a video game cheat code | everyday-computing | draft | 60 | 59 | 11 |
 | cloud-storage | Name a cloud storage or file sync service | everyday-computing | draft | 85 | 84 | 5 |
 | collaboration-tool | Name a project management or team collaboration tool | everyday-computing | draft | 0 | 0 | 0 |
@@ -377,7 +377,7 @@
 | monitoring-system | Name a monitoring system | os-systems | approved | 309 | 308 | 28 |
 | network-protocol | Name a network protocol | os-systems | approved | 1299 | 1297 | 51 |
 | nvme-command | Name an NVMe command | os-systems | retired | 0 | 0 | 7 |
-| operating-system | Name an operating system | os-systems | approved | 2234 | 2212 | 7 |
+| operating-system | Name an operating system | os-systems | approved | 2235 | 2213 | 7 |
 | routing-protocol | Name a routing protocol | os-systems | approved | 101 | 99 | 5 |
 | scheduling-algorithm | Name a scheduling algorithm | os-systems | approved | 146 | 144 | 2 |
 | self-hosted-app | Name a self-hosted app | os-systems | draft | 296 | 295 | 3 |

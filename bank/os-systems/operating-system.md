@@ -2248,6 +2248,7 @@ id: operating-system · domain: os-systems · status: approved
 - VP/MS (auto)
 - MERLIN | MERLIN for the Corvus Concept (auto)
 - MOSIX (auto)
+- Omarchy (auto)
 
 ## Bit Flip
 - Atlas Supervisor

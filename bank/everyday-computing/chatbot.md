@@ -125,7 +125,7 @@ id: chatbot · domain: everyday-computing · status: approved
 - Nina (auto)
 - Braina (auto)
 - FreeHAL (auto)
-- OpenClaw (auto)
+- OpenClaw | Clawdbot | Moltbot (auto)
 - Verbot (auto)
 - Vlingo (auto)
 - Butler in a Box (auto)
@@ -158,6 +158,8 @@ id: chatbot · domain: everyday-computing · status: approved
 - Muse (auto)
 - Musio (auto)
 - Prody Parrot (auto)
+- Claude Cowork | Cowork (auto)
+- OpenCode (auto)
 
 ## Bit Flip
 - Robot Monk Xian'er
