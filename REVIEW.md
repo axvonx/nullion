@@ -37,7 +37,7 @@ queue current").
    (`scripts/bank/vet.py`): simulated players read each prompt cold, the game's matcher scored their guesses, each
    player saw the reveal, and Sonnet judged everything against the scope. Section 1 is the 40 highest-risk prompts,
    each with a recommended fix from Opus (32 rewords, 6 trims, 2 widens), topped by 3 your playtest misread
-   (2026-12-07: malware family, Macintosh model, Intel microarchitecture; GitHub #6). The worst are guesses a sensible reading
+   (2026-12-07: malware family, Macintosh model, Intel microarchitecture; GitHub #6; malware family reworded 2026-12-21). The worst are guesses a sensible reading
    includes but the scope turns away: `microprocessor` rejects Ryzen and M1, `file-sharing` rejects Dropbox,
    `image-filter` rejects blur. Section 3 lists near-repeats and topic clusters (the clusters now space the schedule:
    `bank/clusters.md`, edit freely). Tick the fixes you accept; nothing is applied yet.
@@ -169,6 +169,10 @@ is free, and the rulings above still decide the lines Opus is unsure of.
   name shows on the reveal, and typing the other spelling asks for a correction. Say yes, and Claude renames both.
   Left as they are: 58 names written as brands (Audi, Abu Dhabi, AAA), 5 capitalised Inbox lines (Microsoft, NEC,
   AlSaudiah) and Inbox `volvo` (it clashes with the tiered `.volvo`, one of the 14 clash lines).
+- **malware-type's picks (approved 2026-12-21, so Botnet and trojan have a home): confirm or swap.** Its Bit Flip
+  (Warhol worm) is the pipeline's preliminary pick and it has no Works on my machine (contenders in
+  `bank/reports/malware-type.md`; `REVIEW-categories.md` item 9 proposed rabbit). Claude wrote the Warhol worm quip from
+  memory and hasn't checked it.
 - **software-easter-egg can be approved (2026-12-14) once you confirm its picks.** Its Inbox triage and rerun took head
   recall from 62% to 88% (bar 80%), and the run is complete. Its Bit Flip (The Book of Mozilla) and Works on my
   machine (Emacs M-x doctor) are the pipeline's preliminary picks (reasons and contenders are in

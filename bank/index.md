@@ -2,7 +2,7 @@
 
 <!-- Generated from the category files by `npm run bank:index`; CI fails if it is stale. Edit the category files, not this. -->
 
-392 categories: 147 draft, 221 approved, 24 retired.
+392 categories: 146 draft, 222 approved, 24 retired.
 
 | id | prompt | domain | status | answers | unconfirmed | inbox |
 |---|---|---|---|---|---|---|
@@ -129,7 +129,7 @@
 | mac-bundled-app | Name a program that came with a Mac | everyday-computing | draft | 90 | 88 | 1 |
 | machine-translation | Name a machine translation system | everyday-computing | draft | 72 | 71 | 1 |
 | macos-version | Name a macOS or classic Mac OS version | everyday-computing | draft | 97 | 95 | 14 |
-| malware-type | Name a type of malware | everyday-computing | draft | 64 | 63 | 4 |
+| malware-type | Name a type of malware | everyday-computing | approved | 64 | 63 | 4 |
 | map-software | Name a map app or GIS program | everyday-computing | approved | 466 | 465 | 1 |
 | media-player | Name a media player | everyday-computing | approved | 188 | 187 | 2 |
 | mobile-game | Name a mobile game | everyday-computing | draft | 0 | 0 | 0 |
@@ -230,7 +230,7 @@
 | key-derivation-function | Name a key derivation function | hardware-security-history | retired | 0 | 0 | 7 |
 | lgbtq-person-in-computing | Name an LGBTQ+ person in computing | hardware-security-history | approved | 31 | 30 | 0 |
 | logic-gate | Name a logic gate | hardware-security-history | retired | 0 | 0 | 7 |
-| malware-family | Name a malware family | hardware-security-history | approved | 1219 | 1217 | 8 |
+| malware-family | Name a famous piece of malware (like WannaCry or Stuxnet) | hardware-security-history | approved | 1219 | 1217 | 8 |
 | memory-technology | Name a computer memory technology | hardware-security-history | approved | 131 | 128 | 10 |
 | microprocessor | Name a microprocessor | hardware-security-history | approved | 608 | 606 | 35 |
 | penetration-testing-tool | Name a penetration testing tool | hardware-security-history | approved | 2342 | 2341 | 174 |

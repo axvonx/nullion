@@ -97,6 +97,7 @@ Edit freely. Every approved category needs a line (`npm test` fails without one)
 | lock | 2 |
 | lossless-compression-algorithm | 2 |
 | malware-family | 2 |
+| malware-type | 1 |
 | memory-technology | 2 |
 | microprocessor | 2 |
 | music-software | 2 |

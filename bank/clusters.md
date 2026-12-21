@@ -197,6 +197,7 @@ without one): give a new category the cluster of its nearest neighbour, or a new
 | exploit-mitigation | security-attacks-and-defence |
 | fuzzer | security-attacks-and-defence |
 | malware-family | security-attacks-and-defence |
+| malware-type | security-attacks-and-defence |
 | penetration-testing-tool | security-attacks-and-defence |
 | sigint-codename | security-attacks-and-defence |
 | web-attack | security-attacks-and-defence |
