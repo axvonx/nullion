@@ -210,6 +210,7 @@ def guarded(cid: str, prompt: str, path: pathlib.Path, rows: list[dict], dropped
     Wikipedia comes from the alias-sources cache (fetched here for memory proposals), not the local index."""
     SF = short_forms()
     now = SF.match({cid: [r["alias"] for r in rows]})[cid]
+    keys_of = {e.names[0]: {misses.norm(n) for n in e.names} for _, e in BE.Bank(path).tiered()}
     free = []
     for r in rows:
         v = now[r["alias"]]
@@ -217,9 +218,10 @@ def guarded(cid: str, prompt: str, path: pathlib.Path, rows: list[dict], dropped
             free.append(r)
         elif v == f"accepted:{r['name']}":
             dropped.append(f"{r['name']} | {r['alias']}: the matcher already accepts it")
-        elif v.startswith("corrected:"):
-            # Only a correction ("Android Q" to Android): an exact alias beats it, so the guard judges the name, told
-            # where the matcher sends it now; verify() checks the bank as written (GitHub #14).
+        elif v.startswith("corrected:") and extends(r["alias"], keys_of[v.split(":", 1)[1]]):
+            # Only a correction, and the alias is the other answer's name with more at one end ("Android Q" to
+            # Android): an exact alias beats the correction, so the guard judges it, told where it goes now. A
+            # misspelling of the other answer ("Kubernets") stays dropped: verify() cannot see it (review of #14).
             free.append({**r, "corrects_to": v.split(":", 1)[1]})
         else:
             dropped.append(f"{r['name']} | {r['alias']}: the matcher gives it to another answer today ({v})")
@@ -237,6 +239,12 @@ def guarded(cid: str, prompt: str, path: pathlib.Path, rows: list[dict], dropped
         else:
             refused.append(f"{r['name']} | {r['alias']}: {why}" + (f" [{origin(r)}]" if r.get("found") else ""))
     return yes
+
+
+def extends(alias: str, keys: set[str]) -> bool:
+    """The alias, normalized, is one of these keys with more at the start or end (androidq from android)."""
+    k = misses.norm(alias)
+    return any(k != o and (k.startswith(o) or k.endswith(o)) for o in keys if o)
 
 
 def verify(cid: str, applied: list[tuple[str, str]], before: dict[str, str], sib: dict[str, set[str]]) -> dict:

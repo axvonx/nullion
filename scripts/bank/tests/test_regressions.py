@@ -3988,15 +3988,29 @@ class AliasPassApproved(unittest.TestCase):
     def test_a_proposal_the_matcher_only_corrects_to_another_answer_reaches_the_guard(self):
         # GitHub #14: "Android Q" (Android 10) was dropped because the matcher corrected it to "Android" today; an
         # exact alias beats a correction, so the guard judges it, told where the matcher sends it now.
+        self.PROPOSED = {**type(self).PROPOSED, "Echo-ish": ["Alpha Echo"]}
         with Sandbox() as sb:
-            sf = self.fake_sf({"Echoish Taken": ["yes", "real"], "Swift-X": ["no", "x"], "Plain-Q": ["no", "x"],
-                               "Alpha-Z": ["no", "x"]}, now={"Echoish Taken": "corrected:Alpha"},
-                              after={"Echoish Taken": "accepted:Echo-ish"})
+            sf = self.fake_sf({"Alpha Echo": ["yes", "real"], "Swift-X": ["no", "x"], "Plain-Q": ["no", "x"],
+                               "Alpha-Z": ["no", "x"]}, now={"Alpha Echo": "corrected:Alpha"},
+                              after={"Alpha Echo": "accepted:Echo-ish"})
             got, text, report = self.alias_pass(sb, sf)
-        row = next(r for r in self.guarded_rows if r["alias"] == "Echoish Taken")
+        row = next(r for r in self.guarded_rows if r["alias"] == "Alpha Echo")
         self.assertEqual(row["corrects_to"], "Alpha")
-        self.assertIn("- Echo-ish | Echoish Taken (auto)\n", text)
+        self.assertIn("- Echo-ish | Alpha Echo (auto)\n", text)
         self.assertNotIn("gives it to another answer today", report)
+
+    def test_a_misspelling_of_another_answer_stays_dropped(self):
+        # Review of #14: "Kubernets" for K3s corrects to Kubernetes; written as an exact key, it would score a typo of
+        # Kubernetes as K3s, and verify() probes only real name words, so it could not see it. Only "the other
+        # answer's name plus more" (androidq from android) goes on to the guard.
+        self.PROPOSED = {**type(self).PROPOSED, "Echo-ish": ["Alpah"]}
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Alpah": ["yes", "real"], "Swift-X": ["no", "x"], "Plain-Q": ["no", "x"],
+                               "Alpha-Z": ["no", "x"]}, now={"Alpah": "corrected:Alpha"})
+            got, text, report = self.alias_pass(sb, sf)
+        self.assertNotIn("Alpah", [r["alias"] for r in self.guarded_rows])
+        self.assertIn("- Echo-ish (auto)\n", text)
+        self.assertIn("Echo-ish | Alpah: the matcher gives it to another answer today (corrected:Alpha)", report)
 
     def test_the_guard_keeps_rare_apart_from_unconfirmed(self):
         # GitHub #14, held-out sample 3: with the rarity rule alone the guard said yes to memory names it could not
