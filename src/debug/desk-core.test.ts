@@ -63,7 +63,9 @@ describe('prompt desk', () => {
   });
 
   it('a different model is rejected, not scored as its neighbour (GitHub #7)', async () => {
-    expect((await desk.judge(q('home-computer-1980s'), 'Macintosh SE')).kind).toBe('rejected');
+    // Macintosh 512K is no answer of its own; its neighbour Macintosh 128K is. (Macintosh SE was the example until
+    // the Inbox drain, f16d6ed8, made it a real answer.)
+    expect((await desk.judge(q('home-computer-1980s'), 'Macintosh 512K')).kind).toBe('rejected');
   });
 
   it('search matches every word of the query; random draws from the whole pool', () => {
