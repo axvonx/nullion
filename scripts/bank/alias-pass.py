@@ -20,7 +20,8 @@ an acronym's expansion or an expansion's acronym. Every proposal is then checked
   - dropped when it is shorter than 3 characters normalized, or a single common English word (/usr/share/dict/words).
 What survives is applied directly to an `(auto)` line in a draft category (owner decision, 2026-11-29). In an approved
 category (owner, 2026-12-14: "your recommendations for all") an `(auto)` line's survivors go on, as short-forms.py's
-do: the game's matcher (dropped when it already accepts the alias or gives it to another answer), then a Sonnet guard
+do: the game's matcher (dropped when it already accepts the alias or accepts it for another answer; one it only
+corrects to another answer goes on, GitHub #14), then a Sonnet guard
 with evidence (what the name is on English Wikipedia against the answer's own article: Haiku invents names, RGBE9995),
 then the write, then the matcher on the bank as written (each alias resolves to its answer, and no other answer's own
 words move to it), or the run fails. So a line inbox-triage promotes gets its aliases from the aliases stage it reruns.
@@ -181,6 +182,9 @@ A redirect alone is weak evidence: Wikipedia also redirects parts, subtopics, va
 ("Layer 2.5" to MPLS, "Central Delannoy number" to Delannoy number), so judge the name itself. Other meanings outside
 this prompt (a disambiguation page, another field's use of the letters) are no reason to refuse: judge what a player
 means typing it for this prompt ("TST" for a data structure is the ternary search tree).
+A line may say which other answer the game's typo correction sends the name to today: say yes only when the name
+is this answer's own, not a misspelling or a name of that other answer ("Android Q" is Android 10's codename, though
+it corrects to Android).
 RARITY_RULE
 Reply with ONLY a JSON object mapping each line's id to [verdict, reason]: verdict "yes" or "no", reason under 15 words.
 {items}""".replace("RARITY_RULE", pipeline.ALIAS_RARE_OK)
@@ -196,7 +200,7 @@ def short_forms():
 
 def guarded(cid: str, prompt: str, path: pathlib.Path, rows: list[dict], dropped: list[str],
             refused: list[str]) -> list[dict]:
-    """An approved category's (auto)-line proposals ({name, alias, found}) that the matcher leaves free and the guard
+    """An approved category's proposals ({name, alias, found}) that the matcher leaves free or only corrects and the guard
     says yes to. Drops go to `dropped`, the guard's no to `refused`, each with its reason. What each alias is on
     Wikipedia comes from the alias-sources cache (fetched here for memory proposals), not the local index."""
     SF = short_forms()
@@ -208,6 +212,10 @@ def guarded(cid: str, prompt: str, path: pathlib.Path, rows: list[dict], dropped
             free.append(r)
         elif v == f"accepted:{r['name']}":
             dropped.append(f"{r['name']} | {r['alias']}: the matcher already accepts it")
+        elif v.startswith("corrected:"):
+            # Only a correction ("Android Q" to Android): an exact alias beats it, so the guard judges the name, told
+            # where the matcher sends it now; verify() checks the bank as written (GitHub #14).
+            free.append({**r, "corrects_to": v.split(":", 1)[1]})
         else:
             dropped.append(f"{r['name']} | {r['alias']}: the matcher gives it to another answer today ({v})")
     if not free:

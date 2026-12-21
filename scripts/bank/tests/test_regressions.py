@@ -3985,6 +3985,19 @@ class AliasPassApproved(unittest.TestCase):
         self.assertIn("Alpha", [r["name"] for r in self.guarded_rows])
         self.assertIn("gives it to another answer today (accepted:Alpha)", report)
 
+    def test_a_proposal_the_matcher_only_corrects_to_another_answer_reaches_the_guard(self):
+        # GitHub #14: "Android Q" (Android 10) was dropped because the matcher corrected it to "Android" today; an
+        # exact alias beats a correction, so the guard judges it, told where the matcher sends it now.
+        with Sandbox() as sb:
+            sf = self.fake_sf({"Echoish Taken": ["yes", "real"], "Swift-X": ["no", "x"], "Plain-Q": ["no", "x"],
+                               "Alpha-Z": ["no", "x"]}, now={"Echoish Taken": "corrected:Alpha"},
+                              after={"Echoish Taken": "accepted:Echo-ish"})
+            got, text, report = self.alias_pass(sb, sf)
+        row = next(r for r in self.guarded_rows if r["alias"] == "Echoish Taken")
+        self.assertEqual(row["corrects_to"], "Alpha")
+        self.assertIn("- Echo-ish | Echoish Taken (auto)\n", text)
+        self.assertNotIn("gives it to another answer today", report)
+
     def test_a_promoted_line_gets_aliases_from_the_names_stage(self):
         # inbox-triage reruns the pipeline's aliases stage (alias-pass --bare-only) after promoting: an approved
         # category's newly promoted (auto) line, which has no alias yet, must come out with one.

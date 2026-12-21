@@ -363,6 +363,7 @@ def guard(cid: str, prompt: str, rows: list[dict], bank: BE.Bank, links: dict, c
                 "id": str(j), label: r["alias"], "answer": " | ".join(bank_entry(bank, r["name"]).names),
                 f"wikipedia for the {label}": wiki_of(r["alias"]),
                 **({f"where the {label} was found": r["found"]} if r.get("found") else {}),
+                **({"the game's typo correction sends it to": r["corrects_to"]} if r.get("corrects_to") else {}),
                 "answer's article": links.get(r["name"], "none recorded"),
                 "common English word": any(t in common for t in toks),
                 "answers sharing a word": share[:8] or "none"}, ensure_ascii=False))
